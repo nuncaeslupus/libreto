@@ -8,7 +8,7 @@ Status: **research note** (2026-11-28). Read-only look at Sudowrite to learn fro
 - **Story Bible**: braindump, genre, style, synopsis, characters, worldbuilding, outline, scenes, draft.
 - **Saliency Engine**: a hidden first pass that picks which Story Bible items reach the model. Items can be hidden with an eye icon.
 - Models: in-house fiction models (Muse, Ballad) plus "30+" third-party models (Claude, OpenAI, open source). Exact list unverified.
-- Pricing by credits: 10 / 22 / 44 USD a month (225k / 1M / 2M credits; top plan rolls credits over).
+- Pricing by credits: 10 / 22 / 44 USD a month billed yearly, 19 / 29 / 59 USD billed monthly ([plans](https://docs.sudowrite.com/plans--account/wBnmhtSyMcWtk2BLzifGkz/what-plans-are-available/mwfVvj2rGcKYs1BQy4Pdcb)); 225k / 1M / 2M credits, top plan rolls credits over.
 
 ## Observed failure: output unrelated to the writer's text
 
@@ -52,7 +52,7 @@ A two-sentence test in a new document produced text with nothing to do with what
 - [Write docs](https://docs.sudowrite.com/using-sudowrite/1ow1qkGqof9rtcyGnrWUBS/write/pvxUvbQqYybfEosqx1sXjY)
 - [Saliency Engine docs](https://docs.sudowrite.com/using-sudowrite/1ow1qkGqof9rtcyGnrWUBS/saliency-engine/4KL8gFeLZNvk8CEeXpfwB2)
 - [Feedback: Muse ignores outline, character bible and logic](https://feedback.sudowrite.com/p/muse-ignores-outline-character-bible-and-logic)
-- [Feedback: AI missing details in text](https://feedback.sudowrite.com/feedback/80442)
+- [Feedback board](https://feedback.sudowrite.com/) (report "AI missing details in text"; its direct link no longer resolves)
 - [Pricing](https://www.sudowrite.com/pricing)
 - [Review: 70,000 words vs ChatGPT](https://ucstrategies.com/news/sudowrite-review-i-tested-the-22-month-ai-against-chatgpt-across-70000-words/) (third party)
 - [Muse 1.5 overview](https://aimojo.io/sudowrite-muse-1-5/) (third party, affiliate)
