@@ -140,6 +140,9 @@ The Index is the heart of the app and gets its own specification. Agreed shape:
 - The book is a folder while you work. A `.libreto` file is a copy to send or keep; it
   never replaces a book and is never unpacked into a folder that holds one. Each book
   carries its identity in its own files.
+- Opening a copy of a book you already have first says whether it is the same as yours
+  or how many passages differ, and then offers "See what is different". That is the
+  one way to compare two versions; there is no separate compare tool.
 - Free up space is offered when the history of text passes 50 MB, a figure to confirm
   in the first build. Pictures are counted apart.
 
@@ -169,8 +172,8 @@ technical test uses Claude and a local model.
 4. One set of controls everywhere.
 5. Things appear and leave with a short fade; a message leaves when its ✕ is pressed.
 6. Every change to the interface updates Help in the same change.
-7. Typing help and spelling per language without AI; "Tidy up" in Tools and before
-   export; grammar without AI as an optional download.
+7. Typing help and spelling per language without AI; "Tidy up" in Tools, and offered
+   before export and before sending a copy; grammar without AI as an optional download.
 8. The AI share of a book is a record the writer declares, not proof.
 9. A first-start tutorial of two minutes, done by the writer on a sample chapter.
 10. Text of the interface is translated by its intention, not word for word.
