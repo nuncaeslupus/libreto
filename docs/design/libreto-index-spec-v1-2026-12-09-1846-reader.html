@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="arsenal-source-sha256" content="01e0e7ad4cd0ed26ca460d0324812084c3d3ce574fb6f545a81fce2a088b3696">
+<meta name="arsenal-source-sha256" content="99772fc2a0e12fab01703fb933e4ff4077388125cbbb86e66035e9443a9188b0">
 <title>Libreto — Specification (annotatable)</title>
 <style>
 :root{
@@ -212,7 +212,7 @@ body.baked .bn-btn,body.baked #warnbar{display:none!important}
     <button class="btn primary" id="btn-export">Save / Export</button>
   </div>
 </div>
-<div class="statusbar"><div class="wrap"><span class="count" id="count">0 / 41 notes</span><span class="hint"> · notes save automatically; <strong>Save / Export</strong> keeps a file you can send back</span></div></div>
+<div class="statusbar"><div class="wrap"><span class="count" id="count">0 / 42 notes</span><span class="hint"> · notes save automatically; <strong>Save / Export</strong> keeps a file you can send back</span></div></div>
 <div id="warnbar"><div class="wrap"><strong>Heads up —</strong> this browser isn't storing your notes automatically (private/incognito mode or restricted file view). Tap <strong>Save / Export</strong> regularly.</div></div>
 
 <div class="wrap">
@@ -235,6 +235,7 @@ body.baked .bn-btn,body.baked #warnbar{display:none!important}
 <ul class="toc-flat">
 <li><a href="#s-spec-intro">Preamble &amp; scope</a></li>
 <li><a href="#s-spec-1">§1 Purpose and scope</a></li>
+<li class="sub"><a href="#s-spec-1-1">§1.1 What existing systems teach</a></li>
 <li><a href="#s-spec-2">§2 Ground rules</a></li>
 <li><a href="#s-spec-3">§3 What the Index reads</a></li>
 <li class="sub"><a href="#s-spec-3-1">§3.1 The writer's data (inputs)</a></li>
@@ -292,7 +293,7 @@ Notebook. The Canon is a view of it, the Prompter answers from it, and Pending i
 it. This document specifies what the Index holds, how it is built and kept fresh, what
 it costs, and how we prove it works. It is a new design. literary-critic was read for
 ideas only; no code or format is reused.</p>
-<p>Inputs: the decisions of the four d9 rounds (<code>core-rethink-d9.md</code> to <code>core-rethink-d9-r4.md</code>,
+<p>Inputs: what existing systems teach (1.1), the decisions of the four d9 rounds (<code>core-rethink-d9.md</code> to <code>core-rethink-d9-r4.md</code>,
 part B1 of rounds 2, 3 and 4 above all), <code>storage.md</code> and <code>app-type.md</code>.</p>
 <p>Each section ends with what it asks of the reviewer, when it asks anything. Rules are
 numbered <code>IX-n</code> so tests, code and later documents can point at them.</p></div>
@@ -326,6 +327,77 @@ results, the Prompter's answers, the notes filed by themselves and the points in
 Pending. The words "Index", "layer", "fact" and "fingerprint" are internal; screens use
 the writer's words (rule 2 of the rules of use).</p></div>
 <div class="note" data-for="s-spec-1"><label class="note-head" for="n-s-spec-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §1</span></label><textarea class="note-ta" data-key="s-spec-1" id="n-s-spec-1" data-label="§1 Purpose and scope" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-1-1" data-ref="SPEC §1.1" data-label="§1.1 What existing systems teach" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§1.1</span><span class="sec-title">What existing systems teach</span></h4>
+<div class="sec-body"><p>Several systems build a knowledge base from text with language models. None fits a
+book that is being written, but each teaches something. This section says what we take
+and what we leave; the rest of the document applies it.</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>What it is</th>
+<th>We take</th>
+<th>We leave, and why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/pdf/2502.09891">GraphRAG</a> (Microsoft)</td>
+<td>Entities and relations from chunks, grouped into "communities", each summarized by a model</td>
+<td>Summaries built from summaries, never from the raw text</td>
+<td>Communities are found by clustering and all their reports are remade on updates: costly. A book already has its hierarchy (scene, chapter, book) for free.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2410.05779v3">LightRAG</a></td>
+<td>Lighter graph; one short profile per entity and relation; new text is merged into the graph</td>
+<td>One profile per entity (our portrait); answering at two levels, specific (entries, scenes) and broad (chapters, book); one call per question</td>
+<td>Its update only adds: what is deleted from the text leaves traces. A novel is rewritten, not appended to, so we remake from sources instead (IX-3). Needs embeddings.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/getzep/graphiti">Graphiti</a> (Zep)</td>
+<td>Graph that grows episode by episode; a fact that stops being true is closed with a date, not erased</td>
+<td>Facts with a validity range in story time, so a change in the story is not a contradiction (4.3)</td>
+<td>Several model calls per episode, a graph database server, embeddings.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/pdf/2506.05939">E²RAG</a></td>
+<td>Entities and events of a narrative kept per passage, not merged, to keep how characters change</td>
+<td>A one-line state of each entry in each scene, so portraits can show change (4.2)</td>
+<td>Similarity search over passages; we use the Index's structure instead.</td>
+</tr>
+<tr>
+<td><a href="https://www.github.com/booknlp/booknlp">BookNLP</a></td>
+<td>Classic pipeline for novels: names, coreference, who speaks each line</td>
+<td>The list of tasks that matter in fiction: names, aliases, speakers, point of view</td>
+<td>English only, Python, no model calls to control.</td>
+</tr>
+<tr>
+<td><a href="https://rustc-dev-guide.rust-lang.org/salsa.html">Salsa</a> (rust-analyzer)</td>
+<td>Incremental computation used by code editors to stay fresh on every keystroke</td>
+<td>Fingerprints, <strong>early cutoff</strong> (if a remade record equals the old one, nothing above it is remade) and <strong>durability</strong> (inputs that rarely change are not checked on every keystroke) (6.2)</td>
+<td>It is a library for Rust; we take the method.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/urchade/GLiNER">GLiNER</a></td>
+<td>Small multilingual model (hundreds of MB, Apache 2.0) that tags names by kind on a normal CPU, without generating text</td>
+<td>Candidate to type names for free and offline before any language model (5)</td>
+<td>To be measured in Spanish in the technical test.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2603.05890">ConStory-Bench</a></td>
+<td>2026 benchmark of contradictions in long stories</td>
+<td>Realistic targets: a good model checker finds about 55 % of contradictions with about 88 % precision, quoting the text. So precision first, every point quotes its evidence (9.1, 15.3)</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conclusion.</strong> The parts are known; the combination is not. What no system does, and
+what Libreto needs, is: anchoring to paragraphs of a text that keeps changing; the
+writer's decisions surviving every rebuild; the same result step by step as in one
+pass; and a strict cost budget. That is what this specification adds.</p></div>
+<div class="note" data-for="s-spec-1-1"><label class="note-head" for="n-s-spec-1-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §1.1</span></label><textarea class="note-ta" data-key="s-spec-1-1" id="n-s-spec-1-1" data-label="§1.1 What existing systems teach" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
 </article>
 <article class="sec l2" id="s-spec-2" data-ref="SPEC §2" data-label="§2 Ground rules" data-part="Index Spec">
 <h3 class="sec-h"><span class="chip">§2</span><span class="sec-title">Ground rules</span></h3>
@@ -525,6 +597,9 @@ data about the Canon; nothing derived is ever written there (IX-1).</p></div>
 <li>A summary of at most 60 words.</li>
 <li>Point of view, place and story time, when the text makes them clear; empty otherwise.</li>
 <li>The entries present, and new name candidates with their proposed kind.</li>
+<li>For each entry present, one line on its state in this scene ("Lena, wounded, hides
+  that she knows Kit"). Kept per scene and never merged, so the Canon can show how a
+  character changes along the book (1.1, E²RAG).</li>
 <li>The facts the scene states (4.3).</li>
 <li>Open questions the scene raises and answers it gives, as short lines tied to
   paragraphs. These feed chapter summaries and wish checks.</li>
@@ -569,6 +644,11 @@ data about the Canon; nothing derived is ever written there (IX-1).</p></div>
 <td>"summer 1987"</td>
 </tr>
 <tr>
+<td><code>until</code></td>
+<td>For a <code>state</code>: where a later fact about the same subject and property replaces it; filled by the join step</td>
+<td>"chapter 9"</td>
+</tr>
+<tr>
 <td><code>kind</code></td>
 <td><code>trait</code> (lasting), <code>state</code> (can change), <code>event</code> (happens once), <code>relation</code></td>
 <td><code>trait</code></td>
@@ -590,6 +670,9 @@ relations, where someone is, alive or dead, what someone knows, what someone own
 grows by version (IX-9). Free-text properties are kept but take part in contradiction
 checks only after the large model has matched them to a listed property or to each
 other.</p>
+<p>A <code>state</code> that a later fact replaces is closed, not erased (1.1, Graphiti): Lena living
+in Madrid until chapter 9 and in Barcelona after it is a change, not a contradiction.
+<code>until</code> is derived, so it is remade with everything else.</p>
 <p><code>knowers</code> exists because mysteries, and Libreto's game modules later, turn on who
 knows what. It is filled only when the text says it; it is never guessed.</p></div>
 <div class="note" data-for="s-spec-4-3"><label class="note-head" for="n-s-spec-4-3"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §4.3</span></label><textarea class="note-ta" data-key="s-spec-4-3" id="n-s-spec-4-3" data-label="§4.3 Facts" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
@@ -695,6 +778,11 @@ book (section 10) and the finding stops showing.</p></div>
   whether a local model is good enough for chapter summaries; if it is, that moves to
   layer 1 by version.</li>
 </ul>
+<p><strong>Typing names without a language model.</strong> A small tagging model of the GLiNER kind
+(1.1) can say whether a candidate is a person, a place or an object, on a normal CPU, in
+a few hundred MB and without generating text. If the technical test shows it good
+enough in Spanish, it types names for free even with no AI connected, and layer 1 only
+confirms.</p>
 <p><strong>Which small model.</strong> The local model is offered as an optional download (3 to 4 GB,
 round 2). The technical test picks it by measured quality on Spanish and English
 (section 15.3), speed on a reference laptop, and licence.</p></div>
@@ -726,8 +814,23 @@ recomputes fingerprints from the bottom up (paragraph, scene, chapter, book; ent
 its scene results) using plain code. A record whose stored fingerprint differs from the
 new one is out of date and is remade whole (IX-2). Records whose sources disappear are
 dropped with them; there is nothing to clean afterwards.</p>
-<p>This is the same method build systems use: work is reused only when its inputs are
-identical, so reuse can never change a result.</p></div>
+<p>This is the same method build systems and code editors use (1.1, Salsa): work is reused
+only when its inputs are identical, so reuse can never change a result. Two refinements
+from the same source:</p>
+<ul>
+<li><strong>Early cutoff.</strong> When a record is remade and comes out equal to the old one, nothing
+  above it is remade. Fixing a comma changes the paragraph's text but not its
+  normalized hash, so nothing at all happens; a scene edit whose new scene card equals
+  the old one costs one small call and no chapter, book or portrait call.</li>
+<li><strong>Durability.</strong> Inputs are grouped by how often they change: the text (every
+  keystroke), notes, decisions and confirmed names (a few times a day), settings and
+  versions (rarely). A keystroke only checks what depends on the text.</li>
+</ul>
+<p><strong>Small edits wait.</strong> When the words of a scene changed by less than 2 % and no name
+changed, its new scene step waits for idle or the end of the session instead of running
+on leaving the scene. The scene card is marked "slightly out of date" meanwhile. Once
+the queue is empty the Index is again exactly what a full pass would give (IX-3); in
+between, it is a little behind, never wrong in a different way.</p></div>
 <div class="note" data-for="s-spec-6-2"><label class="note-head" for="n-s-spec-6-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §6.2</span></label><textarea class="note-ta" data-key="s-spec-6-2" id="n-s-spec-6-2" data-label="§6.2 Fingerprints decide what is out of date" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
 </article>
 <article class="sec l3" id="s-spec-6-3" data-ref="SPEC §6.3" data-label="§6.3 Model answers are remembered by fingerprint" data-part="Index Spec">
@@ -932,7 +1035,7 @@ with its picture and aliases, and comes back intact if the name is written again
 <li><strong>Judge with the large model.</strong> The pair is sent with its source paragraphs and
    their scene cards only. The model answers one of: contradiction, change explained by
    the story, not the same thing, cannot tell. Only "contradiction" becomes a point in
-   Pending.</li>
+   Pending, and every point quotes both passages, so the writer judges it in one look.</li>
 <li><strong>Respect decisions.</strong> Before showing it, the point is compared with dismissed
    points by subject and kind (section 10).</li>
 </ol>
@@ -1059,7 +1162,9 @@ the paragraph part is added at the moment of asking. Target: pack ready in under
 </article>
 <article class="sec l3" id="s-spec-11-3" data-ref="SPEC §11.3" data-label="§11.3 Which model answers" data-part="Index Spec">
 <h4 class="sec-h"><span class="chip">§11.3</span><span class="sec-title">Which model answers</span></h4>
-<div class="sec-body"><p>The rules look at what a question touches, never at its words (IX-7):</p>
+<div class="sec-body"><p>The rules look at what a question touches, never at its words (IX-7). As in LightRAG
+(1.1), a question is answered at one of two levels: specific (entries, scenes,
+paragraphs) or broad (chapter summaries, the book card).</p>
 <ul>
 <li><strong>Small model</strong> if the pack and one command round can answer it: one entry, one
   scene, a lookup.</li>
@@ -1313,8 +1418,8 @@ public-domain ones:</p>
 <td>85 %</td>
 </tr>
 <tr>
-<td>Seeded contradictions found / false points per 100 pages</td>
-<td>70 % / at most 2</td>
+<td>Seeded contradictions found / points that are right / false points per 100 pages</td>
+<td>55 % / 85 % / at most 2</td>
 </tr>
 <tr>
 <td>Wish states correct</td>
@@ -1326,12 +1431,18 @@ public-domain ones:</p>
 </tr>
 </tbody>
 </table>
+<p>The contradiction targets follow the best published result on long stories (1.1,
+ConStory-Bench: 55 % found, 88 % right). Precision comes first: a writer forgives a
+missed point more than a wrong one.</p>
 <p>These numbers are also how we choose the local model and the instructions.</p></div>
 <div class="note" data-for="s-spec-15-3"><label class="note-head" for="n-s-spec-15-3"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §15.3</span></label><textarea class="note-ta" data-key="s-spec-15-3" id="n-s-spec-15-3" data-label="§15.3 Quality (needs a model; run in the technical test and before each release)" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
 </article>
 <article class="sec l2" id="s-spec-16" data-ref="SPEC §16" data-label="§16 What other parts of Libreto get from it" data-part="Index Spec">
 <h3 class="sec-h"><span class="chip">§16</span><span class="sec-title">What other parts of Libreto get from it</span></h3>
-<div class="sec-body"><p>One module, used by the app, the command line and Connect Claude alike:
+<div class="sec-body"><p>The Index is a package of its own (<code>libreto-index</code>), with no dependency on the app's
+interface, its own tests and its own version. It lives in the libreto repository while
+v1 is built and can move to its own repository unchanged when another program needs it.
+It is used by the app, the command line and Connect Claude alike:
 <code>search</code>, <code>entry</code>, <code>scene</code>, <code>paragraphs</code>, <code>facts</code>, <code>notes</code>, <code>pending</code>, <code>pack</code>,
 <code>estimate(job)</code>, <code>rebuild(ask_again?)</code>, <code>status</code> (queue, what is out of date, spending).
 The app shows the Canon, search, Pending and the Prompter from these calls only.</p></div>

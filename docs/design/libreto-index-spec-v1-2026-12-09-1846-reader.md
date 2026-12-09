@@ -1,6 +1,6 @@
 # Libreto — Specification
 
-> Readable copy of the specification: the document and its pictures. Generated 2026-12-09. The annotatable version is [`libreto-index-spec-v1-2026-12-09-1629-reader.html`](libreto-index-spec-v1-2026-12-09-1629-reader.html).
+> Readable copy of the specification: the document and its pictures. Generated 2026-12-09. The annotatable version is [`libreto-index-spec-v1-2026-12-09-1846-reader.html`](libreto-index-spec-v1-2026-12-09-1846-reader.html).
 
 ## Preamble & scope
 
@@ -12,7 +12,7 @@ it. This document specifies what the Index holds, how it is built and kept fresh
 it costs, and how we prove it works. It is a new design. literary-critic was read for
 ideas only; no code or format is reused.
 
-Inputs: the decisions of the four d9 rounds (`core-rethink-d9.md` to `core-rethink-d9-r4.md`,
+Inputs: what existing systems teach (1.1), the decisions of the four d9 rounds (`core-rethink-d9.md` to `core-rethink-d9-r4.md`,
 part B1 of rounds 2, 3 and 4 above all), `storage.md` and `app-type.md`.
 
 Each section ends with what it asks of the reviewer, when it asks anything. Rules are
@@ -47,6 +47,28 @@ vector search (settled in the requirements).
 results, the Prompter's answers, the notes filed by themselves and the points in
 Pending. The words "Index", "layer", "fact" and "fingerprint" are internal; screens use
 the writer's words (rule 2 of the rules of use).
+
+### §1.1 What existing systems teach
+
+Several systems build a knowledge base from text with language models. None fits a
+book that is being written, but each teaches something. This section says what we take
+and what we leave; the rest of the document applies it.
+
+| System | What it is | We take | We leave, and why |
+|---|---|---|---|
+| [GraphRAG](https://arxiv.org/pdf/2502.09891) (Microsoft) | Entities and relations from chunks, grouped into "communities", each summarized by a model | Summaries built from summaries, never from the raw text | Communities are found by clustering and all their reports are remade on updates: costly. A book already has its hierarchy (scene, chapter, book) for free. |
+| [LightRAG](https://arxiv.org/html/2410.05779v3) | Lighter graph; one short profile per entity and relation; new text is merged into the graph | One profile per entity (our portrait); answering at two levels, specific (entries, scenes) and broad (chapters, book); one call per question | Its update only adds: what is deleted from the text leaves traces. A novel is rewritten, not appended to, so we remake from sources instead (IX-3). Needs embeddings. |
+| [Graphiti](https://github.com/getzep/graphiti) (Zep) | Graph that grows episode by episode; a fact that stops being true is closed with a date, not erased | Facts with a validity range in story time, so a change in the story is not a contradiction (4.3) | Several model calls per episode, a graph database server, embeddings. |
+| [E²RAG](https://arxiv.org/pdf/2506.05939) | Entities and events of a narrative kept per passage, not merged, to keep how characters change | A one-line state of each entry in each scene, so portraits can show change (4.2) | Similarity search over passages; we use the Index's structure instead. |
+| [BookNLP](https://www.github.com/booknlp/booknlp) | Classic pipeline for novels: names, coreference, who speaks each line | The list of tasks that matter in fiction: names, aliases, speakers, point of view | English only, Python, no model calls to control. |
+| [Salsa](https://rustc-dev-guide.rust-lang.org/salsa.html) (rust-analyzer) | Incremental computation used by code editors to stay fresh on every keystroke | Fingerprints, **early cutoff** (if a remade record equals the old one, nothing above it is remade) and **durability** (inputs that rarely change are not checked on every keystroke) (6.2) | It is a library for Rust; we take the method. |
+| [GLiNER](https://github.com/urchade/GLiNER) | Small multilingual model (hundreds of MB, Apache 2.0) that tags names by kind on a normal CPU, without generating text | Candidate to type names for free and offline before any language model (5) | To be measured in Spanish in the technical test. |
+| [ConStory-Bench](https://arxiv.org/html/2603.05890) | 2026 benchmark of contradictions in long stories | Realistic targets: a good model checker finds about 55 % of contradictions with about 88 % precision, quoting the text. So precision first, every point quotes its evidence (9.1, 15.3) | — |
+
+**Conclusion.** The parts are known; the combination is not. What no system does, and
+what Libreto needs, is: anchoring to paragraphs of a text that keeps changing; the
+writer's decisions surviving every rebuild; the same result step by step as in one
+pass; and a strict cost budget. That is what this specification adds.
 
 ## §2 Ground rules
 
@@ -124,6 +146,9 @@ One per scene (or slice):
 - A summary of at most 60 words.
 - Point of view, place and story time, when the text makes them clear; empty otherwise.
 - The entries present, and new name candidates with their proposed kind.
+- For each entry present, one line on its state in this scene ("Lena, wounded, hides
+  that she knows Kit"). Kept per scene and never merged, so the Canon can show how a
+  character changes along the book (1.1, E²RAG).
 - The facts the scene states (4.3).
 - Open questions the scene raises and answers it gives, as short lines tied to
   paragraphs. These feed chapter summaries and wish checks.
@@ -139,6 +164,7 @@ A fact is one thing the text states, in a form that can be compared with others.
 | `value` | Normalized value, plus the words of the text | `green` · "sus ojos verdes" |
 | `object` | Second entry, for relations | Kit (for `sister_of`) |
 | `when` | Story time if stated, otherwise the paragraph's place in the book | "summer 1987" |
+| `until` | For a `state`: where a later fact about the same subject and property replaces it; filled by the join step | "chapter 9" |
 | `kind` | `trait` (lasting), `state` (can change), `event` (happens once), `relation` | `trait` |
 | `knowers` | Who in the story knows it, when the text says so | Gómez |
 | `sources` | The paragraphs that state it | ¶ 4f2a… |
@@ -148,6 +174,10 @@ relations, where someone is, alive or dead, what someone knows, what someone own
 grows by version (IX-9). Free-text properties are kept but take part in contradiction
 checks only after the large model has matched them to a listed property or to each
 other.
+
+A `state` that a later fact replaces is closed, not erased (1.1, Graphiti): Lena living
+in Madrid until chapter 9 and in Barcelona after it is a change, not a contradiction.
+`until` is derived, so it is remade with everything else.
 
 `knowers` exists because mysteries, and Libreto's game modules later, turn on who
 knows what. It is filled only when the text says it; it is never guessed.
@@ -196,6 +226,12 @@ Made by plain code in milliseconds, for wherever the writer is (section 11.2).
   whether a local model is good enough for chapter summaries; if it is, that moves to
   layer 1 by version.
 
+**Typing names without a language model.** A small tagging model of the GLiNER kind
+(1.1) can say whether a candidate is a person, a place or an object, on a normal CPU, in
+a few hundred MB and without generating text. If the technical test shows it good
+enough in Spanish, it types names for free even with no AI connected, and layer 1 only
+confirms.
+
 **Which small model.** The local model is offered as an optional download (3 to 4 GB,
 round 2). The technical test picks it by measured quality on Spanish and English
 (section 15.3), speed on a reference laptop, and licence.
@@ -225,8 +261,23 @@ its scene results) using plain code. A record whose stored fingerprint differs f
 new one is out of date and is remade whole (IX-2). Records whose sources disappear are
 dropped with them; there is nothing to clean afterwards.
 
-This is the same method build systems use: work is reused only when its inputs are
-identical, so reuse can never change a result.
+This is the same method build systems and code editors use (1.1, Salsa): work is reused
+only when its inputs are identical, so reuse can never change a result. Two refinements
+from the same source:
+
+- **Early cutoff.** When a record is remade and comes out equal to the old one, nothing
+  above it is remade. Fixing a comma changes the paragraph's text but not its
+  normalized hash, so nothing at all happens; a scene edit whose new scene card equals
+  the old one costs one small call and no chapter, book or portrait call.
+- **Durability.** Inputs are grouped by how often they change: the text (every
+  keystroke), notes, decisions and confirmed names (a few times a day), settings and
+  versions (rarely). A keystroke only checks what depends on the text.
+
+**Small edits wait.** When the words of a scene changed by less than 2 % and no name
+changed, its new scene step waits for idle or the end of the session instead of running
+on leaving the scene. The scene card is marked "slightly out of date" meanwhile. Once
+the queue is empty the Index is again exactly what a full pass would give (IX-3); in
+between, it is a little behind, never wrong in a different way.
 
 ### §6.3 Model answers are remembered by fingerprint
 
@@ -343,7 +394,7 @@ Models are still poor at finding contradictions in long texts by themselves. So:
 2. **Judge with the large model.** The pair is sent with its source paragraphs and
    their scene cards only. The model answers one of: contradiction, change explained by
    the story, not the same thing, cannot tell. Only "contradiction" becomes a point in
-   Pending.
+   Pending, and every point quotes both passages, so the writer judges it in one look.
 3. **Respect decisions.** Before showing it, the point is compared with dismissed
    points by subject and kind (section 10).
 
@@ -415,7 +466,9 @@ the paragraph part is added at the moment of asking. Target: pack ready in under
 
 ### §11.3 Which model answers
 
-The rules look at what a question touches, never at its words (IX-7):
+The rules look at what a question touches, never at its words (IX-7). As in LightRAG
+(1.1), a question is answered at one of two levels: specific (entries, scenes,
+paragraphs) or broad (chapter summaries, the book card).
 
 - **Small model** if the pack and one command round can answer it: one entry, one
   scene, a lookup.
@@ -543,15 +596,22 @@ public-domain ones:
 | Names found (recall) / correct (precision) | 95 % / 90 % |
 | Kind of name correct | 90 % |
 | Facts correct, with the right source paragraph | 85 % |
-| Seeded contradictions found / false points per 100 pages | 70 % / at most 2 |
+| Seeded contradictions found / points that are right / false points per 100 pages | 55 % / 85 % / at most 2 |
 | Wish states correct | 80 % |
 | Questions from a fixed list answered correctly | 85 % |
+
+The contradiction targets follow the best published result on long stories (1.1,
+ConStory-Bench: 55 % found, 88 % right). Precision comes first: a writer forgives a
+missed point more than a wrong one.
 
 These numbers are also how we choose the local model and the instructions.
 
 ## §16 What other parts of Libreto get from it
 
-One module, used by the app, the command line and Connect Claude alike:
+The Index is a package of its own (`libreto-index`), with no dependency on the app's
+interface, its own tests and its own version. It lives in the libreto repository while
+v1 is built and can move to its own repository unchanged when another program needs it.
+It is used by the app, the command line and Connect Claude alike:
 `search`, `entry`, `scene`, `paragraphs`, `facts`, `notes`, `pending`, `pack`,
 `estimate(job)`, `rebuild(ask_again?)`, `status` (queue, what is out of date, spending).
 The app shows the Canon, search, Pending and the Prompter from these calls only.
