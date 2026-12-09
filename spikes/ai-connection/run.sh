@@ -11,5 +11,5 @@ echo "== A. claude -p, lean (Libreto's prompt, no tools)"; run node claude_print
 run node claude_print.mjs lean 2 sonnet
 echo "== B. claude -p, Claude Code's default prompt (for comparison)"; run node claude_print.mjs default 2 haiku
 echo "== C. ACP adapter (as Zed)"; run timeout 180 node acp_client.mjs 2
-echo "== D. local models"; run node local_model.mjs ${MODELS:-qwen3:4b gemma3:4b qwen3:1.7b}
+echo "== D. local models"; run node local_model.mjs ${MODELS:-qwen3:1.7b}
 exit $fail
