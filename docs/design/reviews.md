@@ -12,7 +12,7 @@ Every round of the Libreto concept was reviewed on an annotatable reader (claude
 | Walkthrough, draft 5 | 2026-11-13 | [libreto-screens-d5 (reviewed)](concepts-d4/libreto-screens-d5-v1-2026-11-11-0006-reviewed.md) | 73 | [HTML](concepts-d4/libreto-screens-d5-v1-2026-11-11-0006-reader.html) |
 | Walkthrough, draft 6 | 2026-11-15 | [libreto-screens-d6 (reviewed)](concepts-d4/libreto-screens-d6-v1-2026-11-13-1917-reviewed.md) | 80 | [HTML](concepts-d4/libreto-screens-d6-v1-2026-11-13-1917-reader.html) |
 | Walkthrough, draft 7 | in review | [libreto-screens-d7](concepts-d4/libreto-screens-d7-v1-2026-11-15-1931-reader.md) | — | [HTML](concepts-d4/libreto-screens-d7-v1-2026-11-15-1931-reader.html) |
-| Index specification v1 | in review | [libreto-index-spec](libreto-index-spec-v1-2026-12-09-1846-reader.md) | — | [HTML](libreto-index-spec-v1-2026-12-09-1846-reader.html) |
+| Index specification v1 | in review | [libreto-index-spec](libreto-index-spec-v1-2026-12-09-1944-reader.md) | — | [HTML](libreto-index-spec-v1-2026-12-09-1944-reader.html) |
 
 The notes exports themselves are in `concepts/review-notes-*.md` and `../../status/*-notes.md`; the current text of the walkthrough is `walkthrough.md`, and its screens are built from `concepts-d4/`.
 

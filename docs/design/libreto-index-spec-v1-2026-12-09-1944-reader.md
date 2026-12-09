@@ -1,6 +1,6 @@
 # Libreto — Specification
 
-> Readable copy of the specification: the document and its pictures. Generated 2026-12-09. The annotatable version is [`libreto-index-spec-v1-2026-12-09-1846-reader.html`](libreto-index-spec-v1-2026-12-09-1846-reader.html).
+> Readable copy of the specification: the document and its pictures. Generated 2026-12-09. The annotatable version is [`libreto-index-spec-v1-2026-12-09-1944-reader.html`](libreto-index-spec-v1-2026-12-09-1944-reader.html).
 
 ## Preamble & scope
 
@@ -69,6 +69,19 @@ and what we leave; the rest of the document applies it.
 what Libreto needs, is: anchoring to paragraphs of a text that keeps changing; the
 writer's decisions surviving every rebuild; the same result step by step as in one
 pass; and a strict cost budget. That is what this specification adds.
+
+**No vectors, no graph database.** The Index is a graph (entries, facts and relations
+are linked), but a book fits in tables of one SQLite file, so no graph server is needed.
+Vectors (embeddings) serve searches by vague meaning over large collections; in one book,
+names, full-text search and the summaries find what is asked, and the model covers the
+rest. If the quality tests (15.3) show questions that fail for want of them, vectors can
+be added later as an optional layer, without changing anything else (IX-9).
+
+**Reusable beyond novels.** Only two things are specific to fiction: the instructions
+of the layer 1 and 2 steps, and the list of fact properties. Both form a **profile**.
+v1 ships the novel profile; other profiles (screenplay, essay or paper, where entries are
+concepts and facts are claims and figures) are added as data, not code, when Libreto's
+templates for those texts arrive.
 
 ## §2 Ground rules
 
@@ -230,7 +243,9 @@ Made by plain code in milliseconds, for wherever the writer is (section 11.2).
 (1.1) can say whether a candidate is a person, a place or an object, on a normal CPU, in
 a few hundred MB and without generating text. If the technical test shows it good
 enough in Spanish, it types names for free even with no AI connected, and layer 1 only
-confirms.
+confirms. The multilingual model (`gliner_multi-v2.1`, 289 M parameters, Apache 2.0) is
+built on a base trained on about a hundred languages; it runs on the CPU through ONNX,
+which works inside Electron. It is an optional download, off by default.
 
 **Which small model.** The local model is offered as an optional download (3 to 4 GB,
 round 2). The technical test picks it by measured quality on Spanish and English
@@ -603,6 +618,11 @@ public-domain ones:
 The contradiction targets follow the best published result on long stories (1.1,
 ConStory-Bench: 55 % found, 88 % right). Precision comes first: a writer forgives a
 missed point more than a wrong one.
+
+We also run ConStory-Bench's own method (one model reading the whole text) on our test
+books as the baseline to beat. Our expected advantage is on long books: comparing stored
+facts does not depend on how much text a model can read at once. Our limit is extraction:
+a fact the scene step misses is never compared. Both are measured, not assumed.
 
 These numbers are also how we choose the local model and the instructions.
 
