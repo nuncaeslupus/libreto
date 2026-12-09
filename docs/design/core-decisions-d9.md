@@ -141,8 +141,9 @@ The Index is the heart of the app and gets its own specification. Agreed shape:
   never replaces a book and is never unpacked into a folder that holds one. Each book
   carries its identity in its own files.
 - Opening a copy of a book you already have first says whether it is the same as yours
-  or how many passages differ, and then offers "See what is different". That is the
-  one way to compare two versions; there is no separate compare tool.
+  or how many passages differ, and then offers "See what is different" or "Open as a
+  separate copy". Two copies of a book are compared this way; there is no separate
+  tool for it.
 - Free up space is offered when the history of text passes 50 MB, a figure to confirm
   in the first build. Pictures are counted apart.
 
@@ -178,7 +179,22 @@ technical test uses Claude and a local model.
 9. A first-start tutorial of two minutes, done by the writer on a sample chapter.
 10. Text of the interface is translated by its intention, not word for word.
 
-## 13. What follows
+## 13. Where each point comes from
+
+Most points are the last answer given in the notes exports of the four rounds. Three
+kinds are not, and are marked here so that a later specification does not take them
+for more than they are.
+
+- **Asked for after round 4, in the project thread:** "Tidy up" offered before sending
+  a copy; a copy saying whether it differs from your book.
+- **Proposed in answer to the round 4 notes and not yet reviewed:** a word judged not
+  to be a name is remembered and looked at again (section 4); the conversation summary
+  made by a small model every so often (section 6); styles copied from a `.libreto`
+  copy (section 10); the 50 MB figure (section 9).
+- **Facts about AI providers** in rounds 1 and 2 are dated December 2026 and are
+  checked again in the technical test.
+
+## 14. What follows
 
 1. The Index specification, in its own thread.
 2. The technical test of the AI connection.
