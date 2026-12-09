@@ -51,4 +51,21 @@ Test text: an invented Spanish scene with the placeholder cast (`sample.mjs`).
   prompts need a signed-in machine.
 - **`--bare` cannot be used**: it ignores the subscription login (API key only).
 
-Numbers: see `results.md` once `run.sh` has run on a real machine.
+Numbers: `results.md` (one laptop, i5-12450H, 14 GiB RAM, GPU unusable).
+
+## Conclusions
+
+1. **`claude -p` with Libreto's own prompt is the route.** ~1.0k input tokens,
+   first text 0.7–1.5 s, total 2–3 s; Haiku $0.0003 and Sonnet $0.005 a question.
+   Claude Code's default prompt costs ~15x more (43k tokens) for the same answer.
+2. **ACP adapter: not as is.** 21 s to start, picked Opus by default, and its
+   second turn grew to 79k tokens ($0.63). Libreto cannot control what it adds.
+   If Libreto ever needs ACP, it must set the model and keep each call one-shot.
+3. **One-shot calls with Libreto's own package** (no provider-side memory) give
+   predictable cost; confirms the r4 rule "Libreto sends its own short package".
+4. **Local model: not a default.** On this laptop (CPU only) a 3B model ran the
+   machine out of memory and closed other apps; a 1.7B model answered simple
+   questions but failed structured JSON (0/5). A local model must be opt-in,
+   small, loaded only while used, with a memory check first; Index typing
+   cannot rely on it.
+5. Still to test: sign-in from a machine with no Claude Code session, ChatGPT.
