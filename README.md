@@ -21,4 +21,4 @@ Born while writing a graphic adventure, but meant to be useful for any writer of
 
 ## License
 
-[MIT](LICENSE)
+[PolyForm Shield 1.0.0](LICENSE.md), with an additional permission for free forks. Contributors agree to the [Contributor License Agreement](CLA.md).
