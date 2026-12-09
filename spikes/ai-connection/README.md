@@ -35,11 +35,12 @@ Test text: an invented Spanish scene with the placeholder cast (`sample.mjs`).
   own plan. So Libreto must never touch credentials: it starts `claude`, and the
   sign-in is Claude Code's own (`claude auth login --claudeai`, a browser page).
   Still a gray area for a product: ask Anthropic in writing before release.
-- **Billing.** Since May 2026, programmatic use (`claude -p`, Agent SDK, ACP)
-  draws from a monthly **Agent SDK credit** at API prices (Pro $20, Max 5x $100,
-  Max 20x $200), not from the chat limits; no roll-over; past it, pay-as-you-go
-  or stop. So for the writer every token Libreto sends is real money: the
-  "save tokens" rule is a hard requirement, not a nicety.
+- **Billing.** With a Claude-plan sign-in, `claude -p`, Agent SDK and ACP use
+  draw from the writer's **plan limits**, like chat (support.claude.com article
+  15036540: a separate Agent SDK credit was announced in May 2026 and paused on
+  2026-06-15). So Libreto's tokens eat the same limits the writer uses to chat
+  with Claude: the "save tokens" rule stays a hard requirement. The dollar costs
+  below are Claude Code's API-price estimates, useful to compare routes.
 - **No terminal needed for sign-in.** The ACP adapter advertises its login as a
   command (`claude auth login --claudeai`) that the client can run itself; it
   opens the browser. Libreto can run it behind a "Connect Claude" button.

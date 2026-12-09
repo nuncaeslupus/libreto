@@ -17,6 +17,7 @@ const call = (method, params) => new Promise((resolve, reject) => {
   const id = nextId++; pending.set(id, { resolve, reject }); send({ id, method, params });
 });
 
+agent.stdout.setEncoding('utf8');
 agent.stdout.on('data', (d) => {
   buf += d;
   let i;
@@ -53,7 +54,7 @@ console.log(`[${ms()}ms] initialize ok; auth methods:`,
 const s = await call('session/new', {
   cwd: '/tmp', mcpServers: [],
   systemPrompt: { mode: 'override', content: [{ type: 'text', text: SYSTEM }] },
-  _meta: { claudeCode: { options: { tools: [], settingSources: [] } } },
+  _meta: { claudeCode: { options: { tools: [], settingSources: [], strictMcpConfig: true } } },
 });
 console.log(`[${ms()}ms] session/new ok`);
 

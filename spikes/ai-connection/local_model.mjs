@@ -21,10 +21,12 @@ async function chat(model, prompt, json) {
     let i;
     while ((i = buf.indexOf('\n')) >= 0) {
       const m = JSON.parse(buf.slice(0, i)); buf = buf.slice(i + 1);
+      if (m.error) throw new Error(`ollama: ${m.error}`);
       if (m.message?.content) { first ??= performance.now() - t0; text += m.message.content; }
       if (m.done) last = m;
     }
   }
+  if (!last) throw new Error('ollama: stream ended early');
   return { text, firstMs: Math.round(first), totalMs: Math.round(performance.now() - t0),
     loadMs: Math.round(last.load_duration / 1e6), inTok: last.prompt_eval_count,
     outTok: last.eval_count, tokPerS: +(last.eval_count / (last.eval_duration / 1e9)).toFixed(1) };

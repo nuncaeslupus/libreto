@@ -19,6 +19,7 @@ function once() {
     const args = [...base, ...(profile === 'lean' ? lean : []), '--', QUESTION];
     const p = spawn('claude', args, { cwd: '/tmp', stdio: ['ignore', 'pipe', 'pipe'] });
     let buf = '', first = null, result = null, text = '';
+    p.stdout.setEncoding('utf8');
     p.stdout.on('data', (d) => {
       buf += d;
       let i;
