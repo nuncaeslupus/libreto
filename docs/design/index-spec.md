@@ -1,6 +1,7 @@
-# Libreto: the Index, specification v1
+# Libreto: the Index, specification v2
 
-**Status**: draft for review
+**Status**: draft for review (round 2)
+**Revision**: 2
 
 The Index is Libreto's local, continuously updated knowledge of one book and its
 Notebook. The Canon is a view of it, the Prompter answers from it, and Pending is fed by
@@ -11,8 +12,34 @@ ideas only; no code or format is reused.
 Inputs: what existing systems teach (1.1), the decisions of the four d9 rounds (`core-rethink-d9.md` to `core-rethink-d9-r4.md`,
 part B1 of rounds 2, 3 and 4 above all), `storage.md` and `app-type.md`.
 
-Each section ends with what it asks of the reviewer, when it asks anything. Rules are
-numbered `IX-n` so tests, code and later documents can point at them.
+Rules are numbered `IX-n` so tests, code and later documents can point at them.
+
+### What changed in v2
+
+v1 got 22 notes (reviewed copy: `libreto-index-spec-v1-2026-12-10-0029-reviewed.md`).
+Each answer below points to the section that now carries it.
+
+| Note | Answer | Where |
+|---|---|---|
+| IX-4: decisions cannot come from the text | Right: decisions are the writer's data, kept in the book. The Index does not hold them; it reads them on every build. Rule reworded. | 2 |
+| When the AI needs more, a second turn or a tool? | A tool call inside the same answer. Each round trip is one more model call, counted; at most three per answer. | 11.1 |
+| Does every hash change when a paragraph changes? | The hashes up the chain do (microseconds of plain code). What matters is what is remade, and that is decided by each record's own inputs, which stop early. | 3.2, 6.2 |
+| "—You're right —he told her." | One paragraph, a dialogue line. Plain code stores the text and that it is dialogue; the scene step says who speaks and to whom, and who "he" and "her" are. | 4.2 |
+| Undefined places, dreams | Place can be named, described or unknown; each scene has a mode (real, dream, imagined, flashback, story within the story). Facts from dreams are not compared as true. | 4.2, 9.1 |
+| What does "merged" mean? | Reworded: each scene keeps its own line; they are not combined into one description. | 4.2 |
+| Flashbacks and time jumps | Story time is kept apart from book order; states close in story order, never in book order when story time is unknown and the scene is a flashback. | 4.2, 4.3 |
+| A scene that only says "him" | The scene step receives a short hand-over from the previous scene: point of view, place, time and who was present. Still one scene of text per call. | 6.1 |
+| "Lena was blonde in earlier versions" | New: a journal of fact changes, with dates. | 6.6 |
+| Idle | No typing or clicking for two minutes; in the background for two minutes, not one second. | 6.5 |
+| Dates with a portrait | Dates are kept as story time now; "moments" as Canon entries come with the timeline module. | 8.1 |
+| Misspelled names | Yes: a form one or two letters away from a confirmed name becomes a point "Possible typo", fixed in one click. | 8.7 |
+| A character renamed by hand | Noticed: same paragraphs, old name gone, new name there. Libreto offers to move the entry. | 8.8 |
+| "Are Jackson and the inspector the same person?" | Yes, as a quiet question in Pending, only when the model is unsure. | 8.4 |
+| Two entries with the same name | Allowed: entries have ids, names are not unique. | 8.9, 11.1 |
+| Gold index made by hand | Agreed; it is now the core of the quality tests, with its cost. | 15.3 |
+| Derived data not backed up? | The database is not; paid model answers now are, inside the book, unless the writer turns it off. | 12 |
+| Notice of large updates | Yes. | 14 |
+| Questions 1–4 | Auto; option kept (and conversations apart); `knowers` yes; portraits as proposed. | 8.3, 12, 4.3, 7 |
 
 ## 1. Purpose and scope
 
@@ -88,7 +115,7 @@ These rules hold for every part of the Index. Each has a test in section 15.
 | IX-1 | **The writer's data and the derived data are kept apart.** The writer's data is kept in the book's files and is never changed by the Index. Derived data can be thrown away and made again at any time. |
 | IX-2 | **Nothing derived is ever patched.** When an input changes, every derived record that rests on it is thrown away and made again, whole. |
 | IX-3 | **Growing step by step gives the same Index as a full pass**, given the same model answers (section 6.4). |
-| IX-4 | **The writer's decisions survive every rebuild.** A dismissed point stays dismissed; a confirmed name keeps its picture. |
+| IX-4 | **The writer's decisions survive every rebuild.** They are not in the Index: they are the writer's data, kept in the book, and every build reads them. A dismissed point stays dismissed; a confirmed name keeps its picture. |
 | IX-5 | **Without any AI, the Index still works**: search, names (as candidates), mentions, counts and appearances. |
 | IX-6 | **The AI never reads the book whole to answer.** It gets a short pack and asks for more through Libreto's commands. |
 | IX-7 | **Rules decide by structure, not by words.** Which model answers, what is out of date and what is a candidate never depend on the language of the book. |
@@ -121,6 +148,11 @@ data about the Canon; nothing derived is ever written there (IX-1).
   list of its paragraph hashes, in order.
 - **Chapter and book.** Their hashes are made from the scene hashes beneath them, in
   binder order.
+- So one edited paragraph changes the hashes of its scene, chapter and book. That is
+  plain code and takes microseconds. It does not mean everything is remade: each derived
+  record has its own inputs, and the chapter summary, for example, rests on the scene
+  cards, not on the text. If the new scene card equals the old one, nothing above it is
+  remade (6.2, early cutoff).
 - A scene with no explicit breaks is the whole chapter. A chapter longer than 6,000
   words without breaks is cut, for the Index only, into slices at paragraph boundaries
   of about 3,000 words, so no AI step receives an oversized input. Slicing depends only
@@ -153,10 +185,22 @@ Every derived record carries the same envelope:
 One per scene (or slice):
 
 - A summary of at most 60 words.
-- Point of view, place and story time, when the text makes them clear; empty otherwise.
+- **Mode**: real, dream, imagined, flashback, story within the story, or unclear. Facts
+  from a scene that is not real are kept but marked, and not compared as true (9.1).
+- **Point of view.**
+- **Place**: a named place (an entry), a described one ("a white room"), or unknown.
+- **Story time**: absolute ("May 1987"), relative to another scene ("ten years
+  before"), or unknown. It is kept apart from the scene's place in the book, so
+  flashbacks and time jumps are ordered by story time.
+- **Dialogue lines.** A paragraph is a dialogue line when plain code sees the marks of
+  speech (dash, quotes). For each, the scene step records who speaks and to whom, by
+  entry: in "—You're right —he told her.", that "he" is Kit and "her" is Lena. Plain
+  code stores the paragraph and that it is speech; the speaker, the listener and the
+  people meant by pronouns come from the model, with the paragraph as source.
 - The entries present, and new name candidates with their proposed kind.
 - For each entry present, one line on its state in this scene ("Lena, wounded, hides
-  that she knows Kit"). Kept per scene and never merged, so the Canon can show how a
+  that she knows Kit"). Each scene keeps its own line; the lines are not combined into
+  one description that would lose the earlier ones. So the Canon can show how a
   character changes along the book (1.1, E²RAG).
 - The facts the scene states (4.3).
 - Open questions the scene raises and answers it gives, as short lines tied to
@@ -186,7 +230,9 @@ other.
 
 A `state` that a later fact replaces is closed, not erased (1.1, Graphiti): Lena living
 in Madrid until chapter 9 and in Barcelona after it is a change, not a contradiction.
-`until` is derived, so it is remade with everything else.
+`until` is derived, so it is remade with everything else. States close in story order
+when story time is known. When it is not, book order is used, except for scenes marked
+flashback or with a relative time, whose states close nothing.
 
 `knowers` exists because mysteries, and Libreto's game modules later, turn on who
 knows what. It is filled only when the text says it; it is never guessed.
@@ -253,9 +299,15 @@ round 2). The technical test picks it by measured quality on Spanish and English
 
 Everything derived comes from two pure steps.
 
-1. **Scene step.** `scene_step(scene text, confirmed names, decisions that touch names,
-   versions) → scene result` (mentions, appearances, candidates, scene card, facts).
-   It reads one scene and nothing else.
+1. **Scene step.** `scene_step(scene text, hand-over, confirmed names, decisions that
+   touch names, versions) → scene result` (mentions, appearances, candidates, scene
+   card, facts). It reads the text of one scene and nothing else.
+   The **hand-over** is a few lines taken from the previous scene's card: point of view,
+   place, story time and who was present at its end. It solves scenes that only say
+   "him". It is an input like any other, inside the fingerprint, so both build modes
+   stay equal. Because it changes rarely, editing one scene seldom reaches the next
+   (early cutoff). What a scene still cannot resolve is recorded as unresolved ("a man,
+   not named") and the join step matches it with the scenes around it.
 2. **Join step.** `join(all scene results in book order, confirmed names, decisions,
    versions) → entries, summaries, book card, portraits, findings`. It never reads the
    text.
@@ -315,7 +367,8 @@ The test that proves IX-3 is in section 15.1.
 
 - Work is queued by priority: what the writer is looking at, then the scene they just
   left, then summaries above it, then the rest of the book in reading order.
-- Idle means no typing for two minutes, or the window in the background.
+- Idle means no typing or clicking for two minutes, or the window in the background for
+  two minutes. A quick switch to another window is not idle.
 - Every job checks, before saving, that the fingerprint of its inputs is still the
   current one. If the scene changed while the model was working, the result is stored
   under its own fingerprint (it may be useful after an Undo) but not shown, and the
@@ -325,6 +378,15 @@ The test that proves IX-3 is in section 15.1.
   fingerprints.
 - Libreto also compares the Index with the text when idle (round 4). A mismatch is
   logged and fixed by remaking the records involved.
+
+### 6.6 A journal of changes in the book
+
+Each time a scene step replaces a scene's facts, plain code compares the old and new
+facts and writes what was added and removed to a journal, with the date and the History
+snapshot it belongs to. It costs no AI. So the Prompter can answer "Lena was blonde in
+earlier versions; she is brunette since May 5", and Pending can say when a fact that a
+note relies on disappeared. The journal is kept with the stored model answers (12). If
+it is lost, it can be remade from History snapshots, at the AI cost shown first.
 
 ## 7. What is refreshed when
 
@@ -366,11 +428,14 @@ object, group, other, or not a name) and possible links (alias of, same as). It 
 finds names without capitals, such as "the golden cross", when the text treats them
 as names. Until the writer or the rules confirm one, it shows quietly as "new name?".
 
+Dates are not entries in v1: they are kept as story time (4.2) and found by search.
+"Moments" as Canon entries, with their own page, come with the timeline module.
+
 ### 8.3 Confirming
 
 A name becomes confirmed when the writer confirms it, or automatically when it is
 proposed with the same kind in three or more scenes and the writer has not said
-otherwise (see question 1). Confirmed names, their aliases, kind and picture are the
+otherwise (settled in v1 review), with a quiet line and Undo. Confirmed names, their aliases, kind and picture are the
 writer's data (IX-1).
 
 ### 8.4 Merging and separating
@@ -378,6 +443,11 @@ writer's data (IX-1).
 "Same as" and "not the same as" are decisions (section 10). Aliases are matched as
 whole words, longest form first. A title ("the inspector") counts as a mention only in
 scenes that also name the entry, or where the writer linked the title to it.
+
+When the scene step is unsure whether two names are one person ("Jackson" and "the
+inspector"), Libreto asks, as a quiet question in Pending: "Are Jackson and the
+inspector the same person?" Yes / No / Not yet known. The answer is a decision. It asks
+only when unsure, and at most a few at a time.
 
 ### 8.5 Listed and folded
 
@@ -392,6 +462,27 @@ in the text.
 
 When no mention of a confirmed name is left, its entry moves to "No longer in the book"
 with its picture and aliases, and comes back intact if the name is written again.
+
+### 8.7 Misspelled names
+
+Plain code compares every candidate with the confirmed names. A rare form one or two
+letters away from a frequent confirmed name ("Lnea", "Lean" beside "Lena") becomes a
+point "Possible typo: Lnea → Lena", with one-click fix as a suggestion. Real near-pairs
+(Lena and Elena) are settled with "Not a typo", a decision.
+
+### 8.8 A character renamed by hand
+
+If the mentions of a confirmed name disappear and a new candidate appears in the same
+paragraphs, at the same places, plain code sees a rename. Libreto offers "Did you
+rename Kit to Kip?"; yes moves the entry, its picture, aliases and decisions to the new
+name. Renaming with Libreto's own command does this directly.
+
+### 8.9 Two entries with the same name
+
+Allowed: two characters can both be "Juan". Entries have ids, and names are not
+unique. When the writer says there are two (a "not the same" decision, splitting the
+entry), the scene step tells which one each mention is, from context; unclear mentions
+are left to the writer as a quiet question.
 
 ## 9. Facts, contradictions and wishes
 
@@ -449,12 +540,15 @@ so they are applied again after every rebuild (IX-4).
 Every question sends a fresh, short package (round 4): the book card; Libreto's own
 summary of the conversation so far; the last few exchanges; the context pack; and the
 question. The provider's session is discarded afterwards. The model can ask for more
-through Libreto's commands:
+through Libreto's commands. These are tool calls inside the same answer, not a new turn
+of the conversation: the writer sees one answer. Each round trip is one more model call,
+counted in the cost; an answer may make at most three, and the pack is built so that
+most answers need none.
 
 | Command | Returns |
 |---|---|
 | `search(words)` | Paragraphs and notes, with their place |
-| `entry(name)` | Entry, aliases, appearances, facts, portrait |
+| `entry(name or id)` | Entry, aliases, appearances, facts, portrait; all of them if the name is shared |
 | `scene(id)` | Scene card |
 | `paragraphs(ids)` | The text of those paragraphs |
 | `facts(subject, property?)` | Facts with sources |
@@ -496,8 +590,14 @@ computer's cache folder, keyed by the book's own id (round 3: the book's identit
 inside its files), as `storage.md` §9 decided. Nothing derived is written into the
 book's folder, so cloud backup of the book never copies a database while it changes.
 
-**Stored model answers** (6.3) are kept in a second file next to it, so that losing the
-Index never loses paid work, and "Rebuild the Index" can reuse them.
+**What is backed up.** The database is not backed up and does not need to be: it is
+remade from the book. The paid part is different. Stored model answers (6.3) and the
+journal (6.6) are kept **inside the book's folder**, in `.libreto-ai/`, as files that
+are only ever added to, one per scene and kind. Files that only grow are safe for cloud
+backup, so they travel with the book: another computer or a restored backup does not
+pay again. A Book setting, "Keep AI work with the book", is on by default; off, they stay
+only on this computer and out of the one-file copy. Conversations are a separate
+choice: "Include conversations in the copy", off by default.
 
 **Targets** on a reference laptop (to be fixed in the technical test), for a book of
 150,000 words:
@@ -568,6 +668,9 @@ scene by scene, so its confirmation says so in plain words.
 - Out-of-date records that cost AI are remade little by little, as scenes are visited,
   or all at once if the writer asks; if that costs AI use, Libreto says how much first
   (round 4).
+- When an upgrade, or a change of AI, leaves more than a tenth of the AI work out of
+  date, a one-line notice says so, with the cost: "Update now", "Little by little" or
+  "Later".
 - The book's files are changed by an upgrade only to add (a new folder, a new field),
   after a backup (IX-9).
 
@@ -599,8 +702,14 @@ The targets of section 12, measured on the reference laptop at each release.
 
 ### 15.3 Quality (needs a model; run in the technical test and before each release)
 
-Measured against the invented book's answer key and a hand-checked sample of the
-public-domain ones:
+**The gold index.** For two public-domain novels (one Spanish, one English) and the
+invented book, a reference Index is made by hand: the large model works slowly, in
+several passes, with the whole book, and a person checks a sample. This is a one-off
+cost of roughly 1 to 2 million tokens per novel. Libreto's own Index is then compared
+with it, record by record; every gap becomes a test or a change in the instructions,
+and new ideas go to the backlog. It is redone when the instructions change a lot.
+
+Measured against the gold index:
 
 | Measure | First target |
 |---|---|
@@ -634,13 +743,5 @@ The app shows the Canon, search, Pending and the Prompter from these calls only.
 
 ## 17. Questions for the reviewer
 
-1. **Confirming names.** Confirm a name automatically after three scenes with the same
-   kind (with a quiet line and Undo), or always wait for the writer? Recommendation:
-   automatically, because the Canon is meant to fill itself.
-2. **Stored model answers with the book.** Keep them only on this computer (as now), or
-   also inside the `.libreto` one-file copy, so another computer does not pay again for
-   the first Index? Recommendation: include them in the copy, as an option on by default.
-3. **Who knows what.** Keep the `knowers` field in v1? It costs little and matters for
-   mysteries and the game. Recommendation: yes.
-4. **Portraits.** Made at idle for every listed entry, or only when a page is opened?
-   Recommendation: listed entries at idle within the limit; folded ones only when opened.
+None new. The four questions of v1 were answered in the review and are now part of the
+text (8.3, 12, 4.3, 7).
