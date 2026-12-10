@@ -69,7 +69,9 @@ it is their call to make, not an assumption to act on while waiting.
 The export is named like the reader, `<repo>-<doc>-v<N>-<YYYY-MM-DD-HHMM>-notes.md`, N
 being the document's `**Revision**` header line and the stamp the export's. When one
 arrives — a path in `~/Downloads`, an upload, a paste — move it into the
-document's directory beside the reader.
+document's directory beside the reader. Besides its Markdown it carries one
+`<!-- review-notes {…} -->` block, the format proofsheet pages and the digest export
+too: `proofsheet.py import EXPORT --json` prints its notes per section.
 
 **An export with pictures is a `.zip`** (`…-notes.zip`): the reviewer pasted or
 dropped screenshots into notes. Unzip it there — it holds `…-notes.md` and
@@ -112,7 +114,11 @@ when a note loses its meaning without one, ask the reviewer. `--bake` warns on
 emails and home paths it finds in the notes. It cannot see names, so the read is
 still yours. **Pictures too: open every one in `…-notes-img/` before committing it**,
 including those no note needed, since a screenshot can show any of the above; redact
-or crop it, or ask the reviewer when that would lose what the note points at. Left in Downloads it is gone by
+or crop it, or ask the reviewer when that would lose what the note points at.
+`--bake` copies those pictures into `…-reviewed-img/`, so redact the originals in
+`…-notes-img/` (unzip a `.zip` export first and pass the unzipped `.md` to `--notes`;
+the archive still holds the originals) **before** running `--bake`, or re-run
+`--bake` after redacting. Never commit a reviewed copy baked from un-redacted pictures. Left in Downloads it is gone by
 the next session; `query_status.py` names any export of this project's still
 sitting in a Downloads folder (`~/Downloads`, `~/Descargas`, the XDG download
 dir, …) that the repo does not track.
@@ -140,7 +146,7 @@ removes the earlier reader from its folder), then open the new reader and
 one whose section is gone goes to *Unplaced notes*, and the import says how many.
 
 A note under `> ¶ “…”` was taken on that exact paragraph, list item or table
-(the ✎ beside it), not on the section as a whole: act on the quoted text. One
+(the speech-bubble button beside it), not on the section as a whole: act on the quoted text. One
 reading `(text changed since this note)` was taken on a paragraph a later
 revision rewrote; it is shown at the end of its section.
 
@@ -148,6 +154,12 @@ Pictures and SVG diagrams in a reader zoom in place: a tap or click widens one t
 the window (a wide screen shows more of it) and pushes the note field down, pinch or Ctrl+wheel zooms the
 picture only, a second tap fits it again. Local images are embedded, so the HTML
 works alone from a Downloads folder or a phone.
+
+**Known limits of notes kept in the browser.** A note on one of several identical
+paragraphs is keyed by its position among them, so reordering or deleting one of
+those copies can move the note onto another. Two tabs of the same page don't merge
+their pictures: the last one to save wins, the same as for the notes. Export before
+you restructure duplicated text or switch tabs.
 
 ## A screens review — optional, when pictures say it faster
 
@@ -170,7 +182,7 @@ One or two sentences: what this screen is for, and what to look at.
 - Optional numbered callouts, when the picture needs them.
 ```
 
-One `##` per screen, so each gets its own note field; the ✎ on the summary or a
+One `##` per screen, so each gets its own note field; the speech bubble on the summary or a
 callout notes that exact line. Mark the picture itself (arrows, numbered badges)
 when the project calls for it; a plain capture is enough when the summary says
 where to look.
