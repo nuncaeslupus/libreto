@@ -1,0 +1,21 @@
+const L = require('../lib');
+const pt = (k, body, acts, sel) => L.card(`<span class="dot o"></span>${k}`, body, acts, sel ? 'sel' : '');
+const insp = `<div class="ih">Pending<span class="sp"></span><span class="mut">✕</span></div><div class="ib2">
+<div class="row"><span class="seg sm"><span>This scene</span><span class="on">Whole book</span></span><span class="sp"></span>${L.chip('Everything ▾')}</div>
+<div class="row" style="gap:14px;border-bottom:1px solid var(--line2);padding-bottom:6px"><b style="border-bottom:2px solid var(--accent);padding-bottom:5px;margin-bottom:-7px">Open · 7</b><span class="g2">Done recently · 4</span><span class="g2">Dismissed · 12</span></div>
+<div class="lbl" style="margin:2px 0 -4px">Questions for you · 1</div>
+${pt('Same person?', '<div>Are <b>Jackson</b> and <b>the inspector</b> the same person?</div>', L.btn('Yes') + L.btn('No') + L.btn('Not yet known', 'q'))}
+<div class="lbl" style="margin:2px 0 -4px">Wishes · 2</div>
+${pt('Wish · at risk <span class="sp"></span><span class="mut" style="text-transform:none;letter-spacing:0">ch. 7</span>', '<div>The reader must know that Lena fears water by ch. 10.</div>', '', 1)}
+${pt('Wish · open', '<div>The bar closes for good in the last chapter.</div>', '')}
+<div class="lbl" style="margin:2px 0 -4px">Found in the text · 3</div>
+${pt('Possible contradiction <span class="sp"></span><span class="mut" style="text-transform:none;letter-spacing:0">ch. 3 · ch. 7</span>', '<div>Lena cannot swim / swam the harbor twice.</div>', '')}
+${pt('Possible typo <span class="sp"></span><span class="mut" style="text-transform:none;letter-spacing:0">ch. 6</span>', '<div><span class="del">Lnea</span> <span class="ins">Lena</span></div>', L.btn('Fix') + L.btn('Not a typo', 'q'))}
+<div class="lbl" style="margin:2px 0 -4px">Reviews</div>
+<div class="card" style="flex-direction:row;align-items:center"><b>Marta’s review</b><span class="mut">14 comments · 9 edits</span><span class="sp"></span>›</div></div>`;
+const text = L.page(`<h1>7. The ledger</h1><p>${L.P.a}</p><div class="brk">* * *</div><p class="f"><span style="background:var(--atint);box-shadow:0 0 0 3px var(--atint)">Lena stood in the doorway with the sea still in her hair. Nobody at the bar turned round. She had swum the harbor twice that summer, and she said so before anyone asked.</span><span class="gut pend" style="margin-top:-60px;background:var(--accent)"></span></p>
+<div class="pop card sel chg" style="left:60px;top:262px;width:470px"><div class="k"><span class="dot o"></span>Wish · at risk · from your note of 8 Dec</div><div>“By chapter 10 the reader must know that Lena fears water.” <span class="g2">Here she swims the harbor.</span></div><div class="acts">${L.btn('It is fine: she lies')}${L.btn('Open the note')}${L.btn('Ask the Prompter')}${L.btn('Dismiss', 'q')}${L.btn('⋯', 'q')}</div></div>`);
+module.exports = { id: 'S18', file: 's18-pending', title: 'Pending, the whole list', tag: 'NEW', what: 'replaces the Review margin, Review as a list and Review all (d8 S17, S18, S19)',
+  html: L.stage(`<div style="position:relative">${L.win({ center: text, insp, crumb: '<b>7. The ledger</b> › Lena at the door', chgPend: 1, h: 800, look: 'Looking at: Lena at the door' })}${L.co(1, 'left:1040px;top:752px')}${L.co(2, 'left:978px;top:112px')}${L.co(3, 'left:978px;top:140px')}${L.co(4, 'left:978px;top:176px')}${L.co(5, 'left:300px;top:404px')}</div>`).replace('class="insp"', 'class="insp chg" style="width:340px"') +
+  L.legend(['Pending opens from its count in the status bar (always visible), from a hollow circle in the margin, or from the Inspector’s “Whole book”. It is the Inspector, not a new window: the text stays in the middle.', 'One selector: Everything, Wishes, Found in the text, or one review. Nothing else filters.', 'Three tabs: Open, Done recently (closed by itself or by you, last 30 days, with Undo), Dismissed (your “no”, kept for good).',
+    'Order: questions first (one click each), then wishes, then findings in book order. A review is one row that opens its own list.', 'Click a point: the text moves to the passage, tints it, and the point’s card opens there with its actions. You judge it where it happens; no dialog, no separate view.', 'Next and previous point: Alt+↓ and Alt+↑, also in the Go menu. Nothing in Pending ever changes the text by itself.']) };
