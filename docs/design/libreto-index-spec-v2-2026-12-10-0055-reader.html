@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="arsenal-source-sha256" content="a6cb3113c358643de86dc6b6212c6a9731765a7f5cd02ef474f42644975ecf52">
+<meta name="arsenal-source-sha256" content="8de83bacb9abbea4464474ee5e021d475ddd901e3f5e674189f09a8a92aeae56">
 <title>Libreto — Specification (annotatable)</title>
 <style>
 :root{
@@ -293,7 +293,7 @@ body.baked .bn-btn,body.baked #warnbar{display:none!important}
   <section class="part">
 <article class="sec l2" id="s-spec-intro" data-ref="SPEC · intro" data-label="Preamble &amp; scope" data-part="Index Spec">
 <h3 class="sec-h"><span class="chip">overview</span><span class="sec-title">Preamble &amp; scope</span></h3>
-<div class="sec-body"><p><strong>Status</strong>: approved<br />
+<div class="sec-body"><p><strong>Status</strong>: approved (2026-12-10, revision 2) without annotations on revision 2; revision 1 notes in <code>libreto-index-spec-v1-2026-12-10-0129-notes.md</code><br />
 <strong>Revision</strong>: 2</p>
 <p>The Index is Libreto's local, continuously updated knowledge of one book and its
 Notebook. The Canon is a view of it, the Prompter answers from it, and Pending is fed by
@@ -371,7 +371,7 @@ Each answer below points to the section that now carries it.</p>
 <tr>
 <td>Dates with a portrait</td>
 <td>Dates are kept as story time now; "moments" as Canon entries come with the timeline module.</td>
-<td>8.1</td>
+<td>8.2</td>
 </tr>
 <tr>
 <td>Misspelled names</td>
@@ -729,8 +729,10 @@ data about the Canon; nothing derived is ever written there (IX-1).</p></div>
 <div class="sec-body"><p>One per scene (or slice):</p>
 <ul>
 <li>A summary of at most 60 words.</li>
-<li><strong>Mode</strong>: real, dream, imagined, flashback, story within the story, or unclear. Facts
-  from a scene that is not real are kept but marked, and not compared as true (9.1).</li>
+<li><strong>Mode</strong>: real, dream, imagined, flashback, story within the story, or unclear. A
+  flashback is real, only told out of order: its facts are compared like any other,
+  placed by story time. Facts from a dream, an imagined scene or a story within the
+  story are kept but marked, and not compared as true (9.1).</li>
 <li><strong>Point of view.</strong></li>
 <li><strong>Place</strong>: a named place (an entry), a described one ("a white room"), or unknown.</li>
 <li><strong>Story time</strong>: absolute ("May 1987"), relative to another scene ("ten years
@@ -975,8 +977,11 @@ only when its inputs are identical, so reuse can never change a result. Two refi
 from the same source:</p>
 <ul>
 <li><strong>Early cutoff.</strong> When a record is remade and comes out equal to the old one, nothing
-  above it is remade. Fixing a comma changes the paragraph's text but not its
-  normalized hash, so nothing at all happens; a scene edit whose new scene card equals
+  above it is remade. Fixing a comma changes the paragraph's text, so plain
+  code updates its offsets and search at once; but if the text sent to the model is the
+  same once spaces and typographic quotes are normalized, the stored model answer is
+  reused and no call is made. Punctuation that can change meaning (a comma, a question
+  mark) is part of the model's input. A scene edit whose new scene card equals
   the old one costs one small call and no chapter, book or portrait call.</li>
 <li><strong>Durability.</strong> Inputs are grouped by how often they change: the text (every
   keystroke), notes, decisions and confirmed names (a few times a day), settings and
@@ -1280,15 +1285,15 @@ To do done with a one-line notice and Undo (round 2, notes that look after thems
 <tbody>
 <tr>
 <td>Confirm a name, set its kind</td>
-<td>In <code>canon/names.yaml</code></td>
+<td>In <code>canon/names.yaml</code>, with a stable entry id; the name and label are only for display</td>
 </tr>
 <tr>
 <td>Alias of, same as, not the same as</td>
-<td>Pair of names</td>
+<td>Pair of entry ids</td>
 </tr>
 <tr>
 <td>Pin up, send down</td>
-<td>Name and choice</td>
+<td>Entry id and choice</td>
 </tr>
 <tr>
 <td>Dismiss a point</td>
@@ -1528,8 +1533,9 @@ the plan's usage instead of money.</p></div>
   money. Libreto counts every call it makes.</li>
 <li>Any job estimated above 5 % of the limit (or a first full Index) shows its estimate
   and waits for a yes.</li>
-<li>At 80 % a quiet notice appears. At 100 %, idle AI work stops; questions still work,
-  each showing its estimate; layer 0, and layer 1 on a local model, go on as always.</li>
+<li>At 80 % a quiet notice appears. At 100 %, every remote AI call stops, questions
+  included, until the writer raises the limit or the month ends; the notice offers
+  "Raise the limit" in one click. Layer 0, and layer 1 on a local model, go on as always.</li>
 <li>The cost of each answer is visible on hover.</li>
 </ul></div>
 <div class="note" data-for="s-spec-13-2"><label class="note-head" for="n-s-spec-13-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §13.2</span></label><textarea class="note-ta" data-key="s-spec-13-2" id="n-s-spec-13-2" data-label="§13.2 The monthly limit" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
@@ -1588,7 +1594,7 @@ receives.</p>
 <td>IX-4</td>
 </tr>
 <tr>
-<td><strong>Files untouched</strong>: hash the book folder before and after any Index operation</td>
+<td><strong>Files untouched</strong>: hash the writer's files (text, notes, <code>canon/</code>, reviews, settings) before and after any Index operation; <code>.libreto-ai/</code> may only gain files</td>
 <td>IX-1</td>
 </tr>
 <tr>

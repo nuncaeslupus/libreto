@@ -1,10 +1,10 @@
 # Libreto — Specification
 
-> Readable copy of the specification: the document and its pictures. Generated 2026-12-10. The annotatable version is [`libreto-index-spec-v2-2026-12-10-0043-reader.html`](libreto-index-spec-v2-2026-12-10-0043-reader.html).
+> Readable copy of the specification: the document and its pictures. Generated 2026-12-10. The annotatable version is [`libreto-index-spec-v2-2026-12-10-0055-reader.html`](libreto-index-spec-v2-2026-12-10-0055-reader.html).
 
 ## Preamble & scope
 
-**Status**: approved
+**Status**: approved (2026-12-10, revision 2) without annotations on revision 2; revision 1 notes in `libreto-index-spec-v1-2026-12-10-0129-notes.md`
 **Revision**: 2
 
 The Index is Libreto's local, continuously updated knowledge of one book and its
@@ -35,7 +35,7 @@ Each answer below points to the section that now carries it.
 | A scene that only says "him" | The scene step receives a short hand-over from the previous scene: point of view, place, time and who was present. Still one scene of text per call. | 6.1 |
 | "Lena was blonde in earlier versions" | New: a journal of fact changes, with dates. | 6.6 |
 | Idle | No typing or clicking for two minutes; in the background for two minutes, not one second. | 6.5 |
-| Dates with a portrait | Dates are kept as story time now; "moments" as Canon entries come with the timeline module. | 8.1 |
+| Dates with a portrait | Dates are kept as story time now; "moments" as Canon entries come with the timeline module. | 8.2 |
 | Misspelled names | Yes: a form one or two letters away from a confirmed name becomes a point "Possible typo", fixed in one click. | 8.7 |
 | A character renamed by hand | Noticed: same paragraphs, old name gone, new name there. Libreto offers to move the entry. | 8.8 |
 | "Are Jackson and the inspector the same person?" | Yes, as a quiet question in Pending, only when the model is unsure. | 8.4 |
@@ -189,8 +189,10 @@ Every derived record carries the same envelope:
 One per scene (or slice):
 
 - A summary of at most 60 words.
-- **Mode**: real, dream, imagined, flashback, story within the story, or unclear. Facts
-  from a scene that is not real are kept but marked, and not compared as true (9.1).
+- **Mode**: real, dream, imagined, flashback, story within the story, or unclear. A
+  flashback is real, only told out of order: its facts are compared like any other,
+  placed by story time. Facts from a dream, an imagined scene or a story within the
+  story are kept but marked, and not compared as true (9.1).
 - **Point of view.**
 - **Place**: a named place (an entry), a described one ("a white room"), or unknown.
 - **Story time**: absolute ("May 1987"), relative to another scene ("ten years
@@ -333,8 +335,11 @@ only when its inputs are identical, so reuse can never change a result. Two refi
 from the same source:
 
 - **Early cutoff.** When a record is remade and comes out equal to the old one, nothing
-  above it is remade. Fixing a comma changes the paragraph's text but not its
-  normalized hash, so nothing at all happens; a scene edit whose new scene card equals
+  above it is remade. Fixing a comma changes the paragraph's text, so plain
+  code updates its offsets and search at once; but if the text sent to the model is the
+  same once spaces and typographic quotes are normalized, the stored model answer is
+  reused and no call is made. Punctuation that can change meaning (a comma, a question
+  mark) is part of the model's input. A scene edit whose new scene card equals
   the old one costs one small call and no chapter, book or portrait call.
 - **Durability.** Inputs are grouped by how often they change: the text (every
   keystroke), notes, decisions and confirmed names (a few times a day), settings and
@@ -538,9 +543,9 @@ Kept in `canon/decisions.yaml`, one entry each, with its date:
 
 | Decision | Recorded as |
 |---|---|
-| Confirm a name, set its kind | In `canon/names.yaml` |
-| Alias of, same as, not the same as | Pair of names |
-| Pin up, send down | Name and choice |
+| Confirm a name, set its kind | In `canon/names.yaml`, with a stable entry id; the name and label are only for display |
+| Alias of, same as, not the same as | Pair of entry ids |
+| Pin up, send down | Entry id and choice |
 | Dismiss a point | Subject (entries involved, property) and kind |
 | Don't suggest this kind of thing | Kind, optionally limited to one entry |
 | Wish done or reopened | Note id |
@@ -668,8 +673,9 @@ the plan's usage instead of money.
   money. Libreto counts every call it makes.
 - Any job estimated above 5 % of the limit (or a first full Index) shows its estimate
   and waits for a yes.
-- At 80 % a quiet notice appears. At 100 %, idle AI work stops; questions still work,
-  each showing its estimate; layer 0, and layer 1 on a local model, go on as always.
+- At 80 % a quiet notice appears. At 100 %, every remote AI call stops, questions
+  included, until the writer raises the limit or the month ends; the notice offers
+  "Raise the limit" in one click. Layer 0, and layer 1 on a local model, go on as always.
 - The cost of each answer is visible on hover.
 
 ### §13.3 What leaves the computer
@@ -706,7 +712,7 @@ receives.
 | **Same result**: build the test book by random sequences of edits (type, delete, move scenes, split and merge, undo) and build the final text in one pass; compare every record except `made` | IX-3 |
 | **No leftovers**: delete every mention of an entry, or a whole chapter; nothing derived refers to a missing paragraph | IX-2 |
 | **Decisions survive**: dismiss, confirm, pin; throw the Index away; rebuild; same decisions applied, same points hidden | IX-4 |
-| **Files untouched**: hash the book folder before and after any Index operation | IX-1 |
+| **Files untouched**: hash the writer's files (text, notes, `canon/`, reviews, settings) before and after any Index operation; `.libreto-ai/` may only gain files | IX-1 |
 | **No AI**: with no model, search, candidates, mentions and counts are complete | IX-5 |
 | **Language**: the same routing and staleness on the Spanish and English test books | IX-7 |
 | **Limit**: a simulated month of use never passes the limit; jobs above 5 % wait | IX-10 |
