@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="arsenal-source-sha256" content="3c7fe4a3b61bb7c3d0c168816aee138a09b56ffbc14bb6b3c2fe53b3781430e1">
+<meta name="arsenal-source-sha256" content="a6cb3113c358643de86dc6b6212c6a9731765a7f5cd02ef474f42644975ecf52">
 <title>Libreto — Specification (annotatable)</title>
 <style>
 :root{
@@ -212,7 +212,7 @@ body.baked .bn-btn,body.baked #warnbar{display:none!important}
     <button class="btn primary" id="btn-export">Save / Export</button>
   </div>
 </div>
-<div class="statusbar"><div class="wrap"><span class="count" id="count">0 / 47 notes</span><span class="hint"> · notes save automatically; <strong>Save / Export</strong> keeps a file you can send back</span></div></div>
+<div class="statusbar"><div class="wrap"><span class="count" id="count">0 / 48 notes</span><span class="hint"> · notes save automatically; <strong>Save / Export</strong> keeps a file you can send back</span></div></div>
 <div id="warnbar"><div class="wrap"><strong>Heads up —</strong> this browser isn't storing your notes automatically (private/incognito mode or restricted file view). Tap <strong>Save / Export</strong> regularly.</div></div>
 
 <div class="wrap">
@@ -269,7 +269,8 @@ body.baked .bn-btn,body.baked #warnbar{display:none!important}
 <li class="sub"><a href="#s-spec-8-9">§8.9 Two entries with the same name</a></li>
 <li><a href="#s-spec-9">§9 Facts, contradictions and wishes</a></li>
 <li class="sub"><a href="#s-spec-9-1">§9.1 Possible contradictions</a></li>
-<li class="sub"><a href="#s-spec-9-2">§9.2 Wishes</a></li>
+<li class="sub"><a href="#s-spec-9-2">§9.2 One character, two names</a></li>
+<li class="sub"><a href="#s-spec-9-3">§9.3 Wishes</a></li>
 <li><a href="#s-spec-10">§10 The writer's decisions</a></li>
 <li><a href="#s-spec-11">§11 Answering the writer</a></li>
 <li class="sub"><a href="#s-spec-11-1">§11.1 The package of each question</a></li>
@@ -292,7 +293,7 @@ body.baked .bn-btn,body.baked #warnbar{display:none!important}
   <section class="part">
 <article class="sec l2" id="s-spec-intro" data-ref="SPEC · intro" data-label="Preamble &amp; scope" data-part="Index Spec">
 <h3 class="sec-h"><span class="chip">overview</span><span class="sec-title">Preamble &amp; scope</span></h3>
-<div class="sec-body"><p><strong>Status</strong>: draft for review (round 2)<br />
+<div class="sec-body"><p><strong>Status</strong>: approved<br />
 <strong>Revision</strong>: 2</p>
 <p>The Index is Libreto's local, continuously updated knowledge of one book and its
 Notebook. The Canon is a view of it, the Prompter answers from it, and Pending is fed by
@@ -1034,7 +1035,8 @@ cases differ on purpose, and both are visible to the writer:</p>
 <h4 class="sec-h"><span class="chip">§6.6</span><span class="sec-title">A journal of changes in the book</span></h4>
 <div class="sec-body"><p>Each time a scene step replaces a scene's facts, plain code compares the old and new
 facts and writes what was added and removed to a journal, with the date and the History
-snapshot it belongs to. It costs no AI. So the Prompter can answer "Lena was blonde in
+snapshot it belongs to. It costs no AI. History itself (the snapshots of the text) is
+Libreto's, part of the writer's data; the Index only reads it and points at it. So the Prompter can answer "Lena was blonde in
 earlier versions; she is brunette since May 5", and Pending can say when a fact that a
 note relies on disappeared. The journal is kept with the stored model answers (12). If
 it is lost, it can be remade from History snapshots, at the AI cost shown first.</p></div>
@@ -1212,8 +1214,10 @@ name. Renaming with Libreto's own command does this directly.</p></div>
 </article>
 <article class="sec l3" id="s-spec-8-9" data-ref="SPEC §8.9" data-label="§8.9 Two entries with the same name" data-part="Index Spec">
 <h4 class="sec-h"><span class="chip">§8.9</span><span class="sec-title">Two entries with the same name</span></h4>
-<div class="sec-body"><p>Allowed: two characters can both be "Juan". Entries have ids, and names are not
-unique. When the writer says there are two (a "not the same" decision, splitting the
+<div class="sec-body"><p>Allowed: two characters can both be "Juan", or both "the policeman". Entries have ids,
+and names are not unique. In the Canon and in answers they are told apart by a label:
+"Policeman 1", "Policeman 2" by default, which the writer can change ("the young
+policeman"). The label is the writer's data; the text is not touched. When the writer says there are two (a "not the same" decision, splitting the
 entry), the scene step tells which one each mention is, from context; unclear mentions
 are left to the writer as a quiet question.</p></div>
 <div class="note" data-for="s-spec-8-9"><label class="note-head" for="n-s-spec-8-9"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §8.9</span></label><textarea class="note-ta" data-key="s-spec-8-9" id="n-s-spec-8-9" data-label="§8.9 Two entries with the same name" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
@@ -1240,14 +1244,28 @@ same night) are found the same way when the facts use the shared <code>where</co
 story time; reasoning beyond that is out of scope for v1.</p></div>
 <div class="note" data-for="s-spec-9-1"><label class="note-head" for="n-s-spec-9-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §9.1</span></label><textarea class="note-ta" data-key="s-spec-9-1" id="n-s-spec-9-1" data-label="§9.1 Possible contradictions" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
 </article>
-<article class="sec l3" id="s-spec-9-2" data-ref="SPEC §9.2" data-label="§9.2 Wishes" data-part="Index Spec">
-<h4 class="sec-h"><span class="chip">§9.2</span><span class="sec-title">Wishes</span></h4>
+<article class="sec l3" id="s-spec-9-2" data-ref="SPEC §9.2" data-label="§9.2 One character, two names" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§9.2</span><span class="sec-title">One character, two names</span></h4>
+<div class="sec-body"><p>Beyond typos (8.7), a character may be called by two different full names in
+different places: the lawyer is "Arturo Gómez" in chapter 2 and "Rogelio Sánchez" in
+chapter 11. Plain code narrows the candidates: two entries that share a role that only
+one person should hold (the same <code>occupation</code> with the same <code>object</code>, as "lawyer of
+Lena", or the same family relation, as "Lena's father"), that never appear in the same
+scene, and whose scenes do not overlap. The large model then reads both with their
+scenes and answers: same character, different characters, or cannot tell. "Same
+character" becomes a point in Pending quoting both places, with "Use one name" as a
+suggestion. The answer is a decision, so a "different characters" never comes back. The
+gold index (15.3) seeds cases of this kind.</p></div>
+<div class="note" data-for="s-spec-9-2"><label class="note-head" for="n-s-spec-9-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §9.2</span></label><textarea class="note-ta" data-key="s-spec-9-2" id="n-s-spec-9-2" data-label="§9.2 One character, two names" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-9-3" data-ref="SPEC §9.3" data-label="§9.3 Wishes" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§9.3</span><span class="sec-title">Wishes</span></h4>
 <div class="sec-body"><p>A wish is a note with a To do about the text ("By chapter 10 the reader must know that
 Lena fears water"). When a scene changes that mentions what the wish is about, the large
 model reads the wish with the relevant scene cards and facts and answers: still open,
 looks done (with the paragraphs), or at risk (with the reason). "Looks done" marks the
 To do done with a one-line notice and Undo (round 2, notes that look after themselves).</p></div>
-<div class="note" data-for="s-spec-9-2"><label class="note-head" for="n-s-spec-9-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §9.2</span></label><textarea class="note-ta" data-key="s-spec-9-2" id="n-s-spec-9-2" data-label="§9.2 Wishes" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+<div class="note" data-for="s-spec-9-3"><label class="note-head" for="n-s-spec-9-3"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §9.3</span></label><textarea class="note-ta" data-key="s-spec-9-3" id="n-s-spec-9-3" data-label="§9.3 Wishes" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
 </article>
 <article class="sec l2" id="s-spec-10" data-ref="SPEC §10" data-label="§10 The writer's decisions" data-part="Index Spec">
 <h3 class="sec-h"><span class="chip">§10</span><span class="sec-title">The writer's decisions</span></h3>

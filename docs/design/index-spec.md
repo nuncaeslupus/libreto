@@ -1,6 +1,6 @@
 # Libreto: the Index, specification v2
 
-**Status**: draft for review (round 2)
+**Status**: approved
 **Revision**: 2
 
 The Index is Libreto's local, continuously updated knowledge of one book and its
@@ -383,7 +383,8 @@ The test that proves IX-3 is in section 15.1.
 
 Each time a scene step replaces a scene's facts, plain code compares the old and new
 facts and writes what was added and removed to a journal, with the date and the History
-snapshot it belongs to. It costs no AI. So the Prompter can answer "Lena was blonde in
+snapshot it belongs to. It costs no AI. History itself (the snapshots of the text) is
+Libreto's, part of the writer's data; the Index only reads it and points at it. So the Prompter can answer "Lena was blonde in
 earlier versions; she is brunette since May 5", and Pending can say when a fact that a
 note relies on disappeared. The journal is kept with the stored model answers (12). If
 it is lost, it can be remade from History snapshots, at the AI cost shown first.
@@ -479,8 +480,10 @@ name. Renaming with Libreto's own command does this directly.
 
 ### 8.9 Two entries with the same name
 
-Allowed: two characters can both be "Juan". Entries have ids, and names are not
-unique. When the writer says there are two (a "not the same" decision, splitting the
+Allowed: two characters can both be "Juan", or both "the policeman". Entries have ids,
+and names are not unique. In the Canon and in answers they are told apart by a label:
+"Policeman 1", "Policeman 2" by default, which the writer can change ("the young
+policeman"). The label is the writer's data; the text is not touched. When the writer says there are two (a "not the same" decision, splitting the
 entry), the scene step tells which one each mention is, from context; unclear mentions
 are left to the writer as a quiet question.
 
@@ -504,7 +507,20 @@ Contradictions that need reasoning across several facts (someone in two places o
 same night) are found the same way when the facts use the shared `where` property with
 story time; reasoning beyond that is out of scope for v1.
 
-### 9.2 Wishes
+### 9.2 One character, two names
+
+Beyond typos (8.7), a character may be called by two different full names in
+different places: the lawyer is "Arturo Gómez" in chapter 2 and "Rogelio Sánchez" in
+chapter 11. Plain code narrows the candidates: two entries that share a role that only
+one person should hold (the same `occupation` with the same `object`, as "lawyer of
+Lena", or the same family relation, as "Lena's father"), that never appear in the same
+scene, and whose scenes do not overlap. The large model then reads both with their
+scenes and answers: same character, different characters, or cannot tell. "Same
+character" becomes a point in Pending quoting both places, with "Use one name" as a
+suggestion. The answer is a decision, so a "different characters" never comes back. The
+gold index (15.3) seeds cases of this kind.
+
+### 9.3 Wishes
 
 A wish is a note with a To do about the text ("By chapter 10 the reader must know that
 Lena fears water"). When a scene changes that mentions what the wish is about, the large
