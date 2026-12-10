@@ -1,6 +1,6 @@
 # Libreto — Specification
 
-> Readable copy of the specification: the document and its pictures. Generated 2026-12-10. The annotatable version is [`libreto-screens-d9-v1-2026-12-10-0122-reader.html`](libreto-screens-d9-v1-2026-12-10-0122-reader.html).
+> Readable copy of the specification: the document and its pictures. Generated 2026-12-10. The annotatable version is [`libreto-screens-d9-v1-2026-12-10-1416-reader.html`](libreto-screens-d9-v1-2026-12-10-1416-reader.html).
 
 ## Preamble & scope
 
@@ -105,7 +105,7 @@ This is the whole app in one picture, and every later screen is a detail of it. 
 
 **Changed from draft 8:** Places switch instead of Navigator sections; Undo and Redo buttons; Pages left the view switch; Jot and Split buttons; the side panel is the Inspector; the Ask button became the Prompter bar; Review toggle, goal ring, style chip and page number left the frame; Pending count and Index sign arrived.
 
-![The window](libreto-screens-d9-v1-2026-12-10-0122-img/01-s01-the-window.jpg)
+![The window](libreto-screens-d9-v1-2026-12-10-1416-img/01-s01-the-window.jpg)
 
 ## S02 · The three places, and how information moves
 
@@ -115,7 +115,7 @@ Not a screen but the model behind all of them. The Book is yours. The Notebook i
 
 **Changed from draft 8:** Codex is the Canon and is read-only; Research, Inbox, Threads and the Brief are the Notebook; the writer never files, links or assigns.
 
-![The three places, and how information moves](libreto-screens-d9-v1-2026-12-10-0122-img/02-s02-the-three-places-and-how-information-moves.jpg)
+![The three places, and how information moves](libreto-screens-d9-v1-2026-12-10-1416-img/02-s02-the-three-places-and-how-information-moves.jpg)
 
 ## S03 · Three kinds of surface
 
@@ -125,7 +125,7 @@ Everything Libreto shows is one of three things, and each looks different so nob
 
 **Changed from draft 8:** Sheets and floating windows are replaced by workspaces and dialogs; the list of which is which is fixed.
 
-![Three kinds of surface](libreto-screens-d9-v1-2026-12-10-0122-img/03-s03-three-kinds-of-surface.jpg)
+![Three kinds of surface](libreto-screens-d9-v1-2026-12-10-1416-img/03-s03-three-kinds-of-surface.jpg)
 
 ## S04 · Split: two editors
 
@@ -135,7 +135,7 @@ Press Split in the toolbar and the center divides into two editors. Use it to wr
 
 **Changed from draft 8:** Both halves edit; one button; each half scrolls the whole book and has its own “where am I”; “Open in the other half” on every link, search hit and pending point.
 
-![Split: two editors](libreto-screens-d9-v1-2026-12-10-0122-img/04-s04-split-two-editors.jpg)
+![Split: two editors](libreto-screens-d9-v1-2026-12-10-1416-img/04-s04-split-two-editors.jpg)
 
 ## S05 · Start and New book
 
@@ -145,7 +145,7 @@ What you see when Libreto opens with no book, and the one dialog that creates on
 
 **Changed from draft 8:** No letter, icon, color or daily goal here (they moved to Book settings); the folder has its own line and shows the full path; a taken name stops with a clear choice instead of silently adding “2”; the optional “What is it about?”; the sample book is the two-minute tour and resets every time.
 
-![Start and New book](libreto-screens-d9-v1-2026-12-10-0122-img/05-s05-start-and-new-book.jpg)
+![Start and New book](libreto-screens-d9-v1-2026-12-10-1416-img/05-s05-start-and-new-book.jpg)
 
 ## S06 · Set up the AI
 
@@ -155,7 +155,7 @@ Reached from the first start (“Not now” is always there), from Tools ▸ Set
 
 **Changed from draft 8:** Replaces the Claude Desktop-first settings page; a local model is offered only when the computer can run it; the limit and the privacy sentence are part of setup.
 
-![Set up the AI](libreto-screens-d9-v1-2026-12-10-0122-img/06-s06-set-up-the-ai.jpg)
+![Set up the AI](libreto-screens-d9-v1-2026-12-10-1416-img/06-s06-set-up-the-ai.jpg)
 
 ## S07 · The two-minute tour
 
@@ -165,7 +165,7 @@ Offered at the first start and from Help. It is not a video and not a set of arr
 
 **Changed from draft 8:** New. Tips are otherwise limited to one per session, shown in the status bar, never over the text.
 
-![The two-minute tour](libreto-screens-d9-v1-2026-12-10-0122-img/07-s07-the-two-minute-tour.jpg)
+![The two-minute tour](libreto-screens-d9-v1-2026-12-10-1416-img/07-s07-the-two-minute-tour.jpg)
 
 ## S08 · Writing: marks, the selection bar and the cards
 
@@ -175,7 +175,7 @@ The page while you write. Four marks can appear, each with its own shape: a wavy
 
 **Changed from draft 8:** The selection bar is fixed at five items; “new name?” and the pending circle are new marks; suggestions are no longer underlines; keys are never printed on buttons (they are in tooltips and in Help ▸ Keys); underlines are 2 px thick.
 
-![Writing: marks, the selection bar and the cards](libreto-screens-d9-v1-2026-12-10-0122-img/08-s08-writing-marks-the-selection-bar-and-the-card.jpg)
+![Writing: marks, the selection bar and the cards](libreto-screens-d9-v1-2026-12-10-1416-img/08-s08-writing-marks-the-selection-bar-and-the-card.jpg)
 
 ## S09 · Coming back
 
@@ -185,7 +185,7 @@ When you open a book you have worked on, the cursor is where you left it and one
 
 **Changed from draft 8:** No “catch up”, no summary of the last session, no goal line, no clippings or inbox; closes only by ✕ or a button, with a fade.
 
-![Coming back](libreto-screens-d9-v1-2026-12-10-0122-img/09-s09-coming-back.jpg)
+![Coming back](libreto-screens-d9-v1-2026-12-10-1416-img/09-s09-coming-back.jpg)
 
 ## S10 · Two ways to write a note
 
@@ -195,7 +195,7 @@ There is one kind of note and two ways to write it. On a passage: select, press 
 
 **Changed from draft 8:** Jot is new; Enter saves and Shift+Enter makes a new line (reversed from draft 8, as asked); Libreto files the note and says so; a note on a place (no words selected) shows as a small amber bar.
 
-![Two ways to write a note](libreto-screens-d9-v1-2026-12-10-0122-img/10-s10-two-ways-to-write-a-note.jpg)
+![Two ways to write a note](libreto-screens-d9-v1-2026-12-10-1416-img/10-s10-two-ways-to-write-a-note.jpg)
 
 ## S11 · The Inspector
 
@@ -205,7 +205,7 @@ The right column has a name now and two jobs. It shows what there is about whate
 
 **Changed from draft 8:** It no longer holds the conversation, the book layout or a chapter to read; “This scene / Whole book” turns it into Pending.
 
-![The Inspector](libreto-screens-d9-v1-2026-12-10-0122-img/11-s11-the-inspector.jpg)
+![The Inspector](libreto-screens-d9-v1-2026-12-10-1416-img/11-s11-the-inspector.jpg)
 
 ## S12 · The Notebook
 
@@ -215,7 +215,7 @@ The second place. Everything the writer keeps that is not the manuscript: ideas,
 
 **Changed from draft 8:** Replaces Research, the Inbox, Threads and the Brief. The book's premise (“What is it about?”) is the first note of the Notebook, pinned.
 
-![The Notebook](libreto-screens-d9-v1-2026-12-10-0122-img/12-s12-the-notebook.jpg)
+![The Notebook](libreto-screens-d9-v1-2026-12-10-1416-img/12-s12-the-notebook.jpg)
 
 ## S13 · A wish, through its life
 
@@ -225,7 +225,7 @@ A wish is a note with a To do about the book: something the writer wants to be t
 
 **Changed from draft 8:** New. Wishes are checked only when a scene that concerns them changes; they never interrupt.
 
-![A wish, through its life](libreto-screens-d9-v1-2026-12-10-0122-img/13-s13-a-wish-through-its-life.jpg)
+![A wish, through its life](libreto-screens-d9-v1-2026-12-10-1416-img/13-s13-a-wish-through-its-life.jpg)
 
 ## S14 · How things get into the Notebook
 
@@ -235,7 +235,7 @@ Five ways in, and none of them is a form. The picture shows the fourth: after a 
 
 **Changed from draft 8:** No Inbox; no “add a fact to the Codex”; notes from conversations carry the lines they came from; a setting chooses between by itself, ask me, never.
 
-![How things get into the Notebook](libreto-screens-d9-v1-2026-12-10-0122-img/14-s14-how-things-get-into-the-notebook.jpg)
+![How things get into the Notebook](libreto-screens-d9-v1-2026-12-10-1416-img/14-s14-how-things-get-into-the-notebook.jpg)
 
 ## S15 · The Canon
 
@@ -245,7 +245,7 @@ The third place: what the book says, as Libreto read it. The list shows the name
 
 **Changed from draft 8:** Listed by weight, not by kind or alphabet; Minor, No longer in the book and New names? are new; no “New entry” button.
 
-![The Canon](libreto-screens-d9-v1-2026-12-10-0122-img/15-s15-the-canon.jpg)
+![The Canon](libreto-screens-d9-v1-2026-12-10-1416-img/15-s15-the-canon.jpg)
 
 ## S16 · An entry of the Canon
 
@@ -255,7 +255,7 @@ One entry. At the top the name, its optional picture and the two buttons every e
 
 **Changed from draft 8:** A written portrait instead of lists of facts; sections fold so a long entry stays one page; your notes sit beside the portrait and are never mixed into it; the kind selector is gone from the page (it is in the right-click menu).
 
-![An entry of the Canon](libreto-screens-d9-v1-2026-12-10-0122-img/16-s16-an-entry-of-the-canon.jpg)
+![An entry of the Canon](libreto-screens-d9-v1-2026-12-10-1416-img/16-s16-an-entry-of-the-canon.jpg)
 
 ## S17 · Names: everything Libreto may ask
 
@@ -265,7 +265,7 @@ Six small situations, and the whole of how entries come to exist, merge, split a
 
 **Changed from draft 8:** New, from the Index specification. The memory of “Not a name” is a point proposed but not yet reviewed.
 
-![Names: everything Libreto may ask](libreto-screens-d9-v1-2026-12-10-0122-img/17-s17-names-everything-libreto-may-ask.jpg)
+![Names: everything Libreto may ask](libreto-screens-d9-v1-2026-12-10-1416-img/17-s17-names-everything-libreto-may-ask.jpg)
 
 ## S18 · Pending, the whole list
 
@@ -275,7 +275,7 @@ One list of everything that waits: the writer's wishes and tasks, what Libreto f
 
 **Changed from draft 8:** Replaces the Review toggle, the Review margin with its filters, Review as a list and Review all. One selector, three tabs.
 
-![Pending, the whole list](libreto-screens-d9-v1-2026-12-10-0122-img/18-s18-pending-the-whole-list.jpg)
+![Pending, the whole list](libreto-screens-d9-v1-2026-12-10-1416-img/18-s18-pending-the-whole-list.jpg)
 
 ## S19 · A pending point, up close
 
@@ -285,7 +285,7 @@ Every point has the same shape whatever made it: its kind, who and when; the evi
 
 **Changed from draft 8:** New.
 
-![A pending point, up close](libreto-screens-d9-v1-2026-12-10-0122-img/19-s19-a-pending-point-up-close.jpg)
+![A pending point, up close](libreto-screens-d9-v1-2026-12-10-1416-img/19-s19-a-pending-point-up-close.jpg)
 
 ## S20 · Points that close themselves, and points you dismissed
 
@@ -295,7 +295,7 @@ The other two tabs of Pending. Done recently holds what closed in the last thirt
 
 **Changed from draft 8:** New.
 
-![Points that close themselves, and points you dismissed](libreto-screens-d9-v1-2026-12-10-0122-img/20-s20-points-that-close-themselves-and-points-you.jpg)
+![Points that close themselves, and points you dismissed](libreto-screens-d9-v1-2026-12-10-1416-img/20-s20-points-that-close-themselves-and-points-you.jpg)
 
 ## S21 · The Prompter
 
@@ -305,7 +305,7 @@ The AI has a name, the Prompter, a small mark and no face. It lives in one bar a
 
 **Changed from draft 8:** One bar instead of the floating button and the search-or-ask box; the conversation is a sheet, not the side panel; New subject and Earlier replace the list of chats; the cost of each answer is shown.
 
-![The Prompter](libreto-screens-d9-v1-2026-12-10-0122-img/21-s21-the-prompter.jpg)
+![The Prompter](libreto-screens-d9-v1-2026-12-10-1416-img/21-s21-the-prompter.jpg)
 
 ## S22 · What the Prompter gets, and the three things it gives back
 
@@ -315,7 +315,7 @@ Two halves of one contract. On the left, what goes with a question: a short pack
 
 **Changed from draft 8:** New.
 
-![What the Prompter gets, and the three things it gives back](libreto-screens-d9-v1-2026-12-10-0122-img/22-s22-what-the-prompter-gets-and-the-three-things.jpg)
+![What the Prompter gets, and the three things it gives back](libreto-screens-d9-v1-2026-12-10-1416-img/22-s22-what-the-prompter-gets-and-the-three-things.jpg)
 
 ## S23 · A long job
 
@@ -325,7 +325,7 @@ Some requests take minutes: read eight chapters for pace, draft a scene from a n
 
 **Changed from draft 8:** No agent chip, scope form, quota form or “AI activity” page; a job's remarks arrive as one review.
 
-![A long job](libreto-screens-d9-v1-2026-12-10-0122-img/23-s23-a-long-job.jpg)
+![A long job](libreto-screens-d9-v1-2026-12-10-1416-img/23-s23-a-long-job.jpg)
 
 ## S24 · One suggestion, any size
 
@@ -335,7 +335,7 @@ Whoever proposes a change to the text, and however large, it looks the same: old
 
 **Changed from draft 8:** One mechanism replaces proposal cards, readers' changes and agent drafts; typing inside makes it yours (Keep / Restore original) and it is kept on leaving the scene.
 
-![One suggestion, any size](libreto-screens-d9-v1-2026-12-10-0122-img/24-s24-one-suggestion-any-size.jpg)
+![One suggestion, any size](libreto-screens-d9-v1-2026-12-10-1416-img/24-s24-one-suggestion-any-size.jpg)
 
 ## S25 · A review
 
@@ -345,7 +345,7 @@ A review is one pass by one reader: a person who sent a copy back, the Prompter 
 
 **Changed from draft 8:** No Review toggle, rounds or filters; reviews are objects in a list; bringing one in never changes the text.
 
-![A review](libreto-screens-d9-v1-2026-12-10-0122-img/25-s25-a-review.jpg)
+![A review](libreto-screens-d9-v1-2026-12-10-1416-img/25-s25-a-review.jpg)
 
 ## S26 · Send a copy, open a copy
 
@@ -355,7 +355,7 @@ The book is a folder while you work. To give it to someone you send a copy: one 
 
 **Changed from draft 8:** Tidy up is offered before sending; the copy says how it differs; no separate compare tool; a copy never replaces a book.
 
-![Send a copy, open a copy](libreto-screens-d9-v1-2026-12-10-0122-img/26-s26-send-a-copy-open-a-copy.jpg)
+![Send a copy, open a copy](libreto-screens-d9-v1-2026-12-10-1416-img/26-s26-send-a-copy-open-a-copy.jpg)
 
 ## S27 · History
 
@@ -365,7 +365,7 @@ A workspace, opened from File ▸ History. Libreto keeps a full copy of every sc
 
 **Changed from draft 8:** A workspace instead of a sheet; thinning stated in one sentence; named versions made by Libreto before large changes; moved paragraphs shown as moved; unchanged paragraphs fold and unfold; search in the past.
 
-![History](libreto-screens-d9-v1-2026-12-10-0122-img/27-s27-history.jpg)
+![History](libreto-screens-d9-v1-2026-12-10-1416-img/27-s27-history.jpg)
 
 ## S28 · Restore one change
 
@@ -375,7 +375,7 @@ Inside History, click one change. A small card floats beside it with the old and
 
 **Changed from draft 8:** Per change instead of per paragraph; “Edit” allows a mix; Done is defined; the word Revert is gone (it is Undo for the last thing, Restore for the past).
 
-![Restore one change](libreto-screens-d9-v1-2026-12-10-0122-img/28-s28-restore-one-change.jpg)
+![Restore one change](libreto-screens-d9-v1-2026-12-10-1416-img/28-s28-restore-one-change.jpg)
 
 ## S29 · Story of this paragraph
 
@@ -385,7 +385,7 @@ Right-click a paragraph and choose Story of this paragraph. The Inspector shows 
 
 **Changed from draft 8:** New. It also answers which words came from the AI, without tinting the page.
 
-![Story of this paragraph](libreto-screens-d9-v1-2026-12-10-0122-img/29-s29-story-of-this-paragraph.jpg)
+![Story of this paragraph](libreto-screens-d9-v1-2026-12-10-1416-img/29-s29-story-of-this-paragraph.jpg)
 
 ## S30 · The Index, as the writer sees it
 
@@ -395,7 +395,7 @@ The Index is the heart of the app and has no screen. The writer meets it twice: 
 
 **Changed from draft 8:** New, from the Index specification.
 
-![The Index, as the writer sees it](libreto-screens-d9-v1-2026-12-10-0122-img/30-s30-the-index-as-the-writer-sees-it.jpg)
+![The Index, as the writer sees it](libreto-screens-d9-v1-2026-12-10-1416-img/30-s30-the-index-as-the-writer-sees-it.jpg)
 
 ## S31 · Cost and the monthly limit
 
@@ -405,7 +405,7 @@ Book settings ▸ AI in this book. The monthly limit, how much is used, where it
 
 **Changed from draft 8:** Replaces “AI activity” with its sessions and “revert a session”.
 
-![Cost and the monthly limit](libreto-screens-d9-v1-2026-12-10-0122-img/31-s31-cost-and-the-monthly-limit.jpg)
+![Cost and the monthly limit](libreto-screens-d9-v1-2026-12-10-1416-img/31-s31-cost-and-the-monthly-limit.jpg)
 
 ## S32 · Design & export
 
@@ -415,7 +415,7 @@ What draft 8 called the Pages view is a workspace. Here the writer decides which
 
 **Changed from draft 8:** A workspace; the list of usual pages in their usual order; Many pages; Libreto points at lonely lines; one-sided or two-sided paper decides which options show; scene break look.
 
-![Design & export](libreto-screens-d9-v1-2026-12-10-0122-img/32-s32-design-export.jpg)
+![Design & export](libreto-screens-d9-v1-2026-12-10-1416-img/32-s32-design-export.jpg)
 
 ## S33 · Styles
 
@@ -425,7 +425,7 @@ Styles say what a piece of text is (a letter, a thought), not how it looks. Crea
 
 **Changed from draft 8:** Two dialogs; Serif, Sans, Typewriter instead of “face role”; Underline; styles live only in the book. Taking styles from a `.libreto` copy is a point proposed but not yet reviewed.
 
-![Styles](libreto-screens-d9-v1-2026-12-10-0122-img/33-s33-styles.jpg)
+![Styles](libreto-screens-d9-v1-2026-12-10-1416-img/33-s33-styles.jpg)
 
 ## S34 · Settings, and Book settings
 
@@ -435,7 +435,7 @@ Two windows that never mix. Settings is about Libreto on this computer and is in
 
 **Changed from draft 8:** Two windows instead of one with two scopes; no shared search; a reset per page; page color is the theme (Light, Dark, As the system).
 
-![Settings, and Book settings](libreto-screens-d9-v1-2026-12-10-0122-img/34-s34-settings-and-book-settings.jpg)
+![Settings, and Book settings](libreto-screens-d9-v1-2026-12-10-1416-img/34-s34-settings-and-book-settings.jpg)
 
 ## S35 · Tidy up
 
@@ -445,7 +445,7 @@ Tools ▸ Tidy up: one dialog with the usual suspects of a manuscript (double sp
 
 **Changed from draft 8:** New.
 
-![Tidy up](libreto-screens-d9-v1-2026-12-10-0122-img/35-s35-tidy-up.jpg)
+![Tidy up](libreto-screens-d9-v1-2026-12-10-1416-img/35-s35-tidy-up.jpg)
 
 ## S36 · All the menus
 
@@ -455,7 +455,7 @@ Every menu of the menu bar and the six right-click menus. Tinted rows are new or
 
 **Changed from draft 8:** Book menu; View lists the three places and Split; “Plain (no style)” instead of “Clear style”; “This passage is in…” instead of “Language of this passage”; “Keys” instead of “Keys here”; “Open in the other half” instead of “Open beside the text”.
 
-![All the menus](libreto-screens-d9-v1-2026-12-10-0122-img/36-s36-all-the-menus.jpg)
+![All the menus](libreto-screens-d9-v1-2026-12-10-1416-img/36-s36-all-the-menus.jpg)
 
 ## S37 · When things go wrong
 
@@ -465,7 +465,7 @@ Nine failures and what the writer sees for each. Every message says what happene
 
 **Changed from draft 8:** The unsaved state is a red band, much louder than before; one recovery after a crash, never a list; the AI cases are new.
 
-![When things go wrong](libreto-screens-d9-v1-2026-12-10-0122-img/37-s37-when-things-go-wrong.jpg)
+![When things go wrong](libreto-screens-d9-v1-2026-12-10-1416-img/37-s37-when-things-go-wrong.jpg)
 
 ## S38 · Empty places
 
@@ -475,7 +475,7 @@ What each place shows before it has anything: one sentence and one action.
 
 **Changed from draft 8:** The AI door on an empty chapter says so when the AI is not set up; the Canon without AI is a plain list of names; Pending 0 keeps its place.
 
-![Empty places](libreto-screens-d9-v1-2026-12-10-0122-img/38-s38-empty-places.jpg)
+![Empty places](libreto-screens-d9-v1-2026-12-10-1416-img/38-s38-empty-places.jpg)
 
 ## Frequent tasks, counted
 

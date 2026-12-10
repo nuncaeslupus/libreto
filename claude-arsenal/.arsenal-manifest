@@ -61,6 +61,9 @@ scripts/branch_protection.py
 scripts/ci_shape.py
 scripts/create_reader.py
 scripts/digest.py
+scripts/fonts/OFL.md
+scripts/fonts/source-serif-4-italic.woff2
+scripts/fonts/source-serif-4-roman.woff2
 scripts/gate_evidence.py
 scripts/handle_sync.py
 scripts/ideas_log.py
