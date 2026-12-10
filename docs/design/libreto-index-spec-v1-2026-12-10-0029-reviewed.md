@@ -1,6 +1,6 @@
 # Libreto — Specification
 
-> Readable copy of the specification: the document and its pictures. Generated 2026-12-09. The annotatable version is [`libreto-index-spec-v1-2026-12-09-1944-reader.html`](libreto-index-spec-v1-2026-12-09-1944-reader.html).
+> Reviewed copy of the specification: the document as reviewed, with 22 notes under the sections they are about. Generated 2026-12-10. The annotatable version is [`libreto-index-spec-v1-2026-12-10-0029-reviewed.html`](libreto-index-spec-v1-2026-12-10-0029-reviewed.html).
 
 ## Preamble & scope
 
@@ -100,6 +100,12 @@ These rules hold for every part of the Index. Each has a test in section 15.
 | IX-9 | **Upgrades only add.** A new version of Libreto may add to the book's files after a backup; it never rewrites the writer's data. |
 | IX-10 | **The writer sees the cost before it is spent**, for any job above a small threshold, and a monthly limit is never passed. |
 
+> [!NOTE]
+> **Review note** on _“# Rule IX-1 The writer's data and the derived data are kept apart. The writer's data is…”_
+>
+> Isn't IX-4 out of the Index? If it is rebuilt from text, that part can't come from there.
+> IX-8: So if the user asks a question to the AI, the AI has some context extracted from the index, conversation and so. But if then the AI needs to query the index, is it a second turn or a tool use?
+
 ## §3 What the Index reads
 
 ### §3.1 The writer's data (inputs)
@@ -130,6 +136,11 @@ data about the Canon; nothing derived is ever written there (IX-1).
   of about 3,000 words, so no AI step receives an oversized input. Slicing depends only
   on the chapter's text, so it is the same in both build modes (IX-3).
 
+> [!NOTE]
+> **Review note** · §3.2 Units and identities
+>
+> So hashes of everything changes when a paragraph changes?
+
 ## §4 What the Index holds
 
 Every derived record carries the same envelope:
@@ -152,6 +163,13 @@ Every derived record carries the same envelope:
 | Appearance | Entry, scene, number of mentions, whether it speaks, whether it is the point of view (when known). |
 | Counts | Words per scene, chapter and book; mentions per entry per chapter. |
 
+> [!NOTE]
+> **Review note** · §4.1 Text records (layer 0)
+>
+> Something I don't understand. Let's suppose the next dialog line:
+> --You're right --he told her.
+> Is this a paragraph? How is determined who is he and who is her? What is stored about this line and how?
+
 ### §4.2 Scene card (layer 1)
 
 One per scene (or slice):
@@ -165,6 +183,16 @@ One per scene (or slice):
 - The facts the scene states (4.3).
 - Open questions the scene raises and answers it gives, as short lines tied to
   paragraphs. These feed chapter summaries and wish checks.
+
+> [!NOTE]
+> **Review note** on _“Point of view, place and story time, when the text makes them clear; empty otherwise.”_
+>
+> What about undefined places? Or if it is a dream, for example.
+
+> [!NOTE]
+> **Review note** on _“For each entry present, one line on its state in this scene ("Lena, wounded, hides that…”_
+>
+> What do you mean by "merged"?
 
 ### §4.3 Facts
 
@@ -194,6 +222,11 @@ in Madrid until chapter 9 and in Barcelona after it is a change, not a contradic
 
 `knowers` exists because mysteries, and Libreto's game modules later, turn on who
 knows what. It is filled only when the text says it; it is never guessed.
+
+> [!NOTE]
+> **Review note** on _“A state that a later fact replaces is closed, not erased (1.1, Graphiti): Lena living i…”_
+>
+> What about flashbacks an time jumps?
 
 ### §4.4 Summaries and portraits (layer 2)
 
@@ -268,6 +301,11 @@ Inside each step, every record is a function of its inputs only: no clock, no ra
 choice, no dependence on which scene was processed first. Sets are sorted before use.
 Ids are made from content (section 4).
 
+> [!NOTE]
+> **Review note** on _“Inside each step, every record is a function of its inputs only: no clock, no random ch…”_
+>
+> What if a whole scene only tells about "him"? How reading only a scene can fill all the info?
+
 ### §6.2 Fingerprints decide what is out of date
 
 Each record stores the fingerprint of its inputs. When anything changes, Libreto
@@ -293,6 +331,11 @@ changed, its new scene step waits for idle or the end of the session instead of 
 on leaving the scene. The scene card is marked "slightly out of date" meanwhile. Once
 the queue is empty the Index is again exactly what a full pass would give (IX-3); in
 between, it is a little behind, never wrong in a different way.
+
+> [!NOTE]
+> **Review note** · §6.2 Fingerprints decide what is out of date
+>
+> What about Libreto history? Can our index manage old changes, to be able to answer things like "Lena was blonde in previous versions, but she is brunette since May 5"?
 
 ### §6.3 Model answers are remembered by fingerprint
 
@@ -330,6 +373,12 @@ The test that proves IX-3 is in section 15.1.
 - Libreto also compares the Index with the text when idle (round 4). A mismatch is
   logged and fixed by remaking the records involved.
 
+> [!NOTE]
+> **Review note** on _“Idle means no typing for two minutes, or the window in the background.”_
+>
+> No typing or clicking.
+> In the background for some time, it could be just a one second window switch.
+
 ## §7 What is refreshed when
 
 The full table. "Changed" means its fingerprint changed.
@@ -353,6 +402,11 @@ The full table. "Changed" means its fingerprint changed.
 Batches: layer 2 checks of the same kind are sent together, up to a size limit, when
 idle.
 
+> [!NOTE]
+> **Review note** · §7 What is refreshed when
+>
+> I like the queue idea. It can be managed by scripts and only updated when idle or when needed.
+
 ## §8 Names and the Canon
 
 ### §8.1 Finding candidates (layer 0)
@@ -363,12 +417,22 @@ confirmed list. The only language-dependent part is a short list of common words
 language (articles, weekdays, months) that are never candidates. Plain code does not
 decide what a candidate is (round 4).
 
+> [!NOTE]
+> **Review note** · §8.1 Finding candidates (layer 0)
+>
+> Maybe dates could also have a portrait. Or maybe when we add timelines.
+
 ### §8.2 Typing them (layer 1)
 
 The scene step proposes, for each candidate in the scene, a kind (character, place,
 object, group, other, or not a name) and possible links (alias of, same as). It also
 finds names without capitals, such as "the golden cross", when the text treats them
 as names. Until the writer or the rules confirm one, it shows quietly as "new name?".
+
+> [!NOTE]
+> **Review note** · §8.2 Typing them (layer 1)
+>
+> Can our system detect misspelled names?
 
 ### §8.3 Confirming
 
@@ -396,6 +460,11 @@ in the text.
 
 When no mention of a confirmed name is left, its entry moves to "No longer in the book"
 with its picture and aliases, and comes back intact if the name is written again.
+
+> [!NOTE]
+> **Review note** · §8.6 Gone from the book
+>
+> What if the writer renames a character by hand in all the book? Will the system notice that?
 
 ## §9 Facts, contradictions and wishes
 
@@ -446,6 +515,16 @@ where a dismissal can be undone.
 Decisions are inputs of the join step (and of the scene step, for those about names),
 so they are applied again after every rebuild (IX-4).
 
+> [!NOTE]
+> **Review note** · §10 The writer's decisions
+>
+> To check if indexing works, we will need to spend good tokens by manually analyzing some novels and creating an index and then running our indexing process and compare both to identify gaps and new ideas.
+
+> [!NOTE]
+> **Review note** on _“Decision Recorded as Confirm a name, set its kind In canon/names.yaml Alias of, same as…”_
+>
+> Will Libreto ask things like "Are Jackson and the inspector the same person?"?
+
 ## §11 Answering the writer
 
 ### §11.1 The package of each question
@@ -466,6 +545,11 @@ through Libreto's commands:
 | `pending(kind?)` | Open points |
 
 Every command result has a size limit and says when it was cut.
+
+> [!NOTE]
+> **Review note** on _“Command Returns search(words) Paragraphs and notes, with their place entry(name) Entry,…”_
+>
+> Could two entries have the same name?
 
 ### §11.2 The context pack follows the writer
 
@@ -515,6 +599,11 @@ Index never loses paid work, and "Rebuild the Index" can reuse them.
 | First layer 0 pass of the whole book | under 5 s |
 | Scene step with the local model, 3,000-word scene | under 60 s, in the background |
 | Index size on disk | under 50 MB, model answers included |
+
+> [!NOTE]
+> **Review note** on _“Where. The Index is a single SQLite database with its full-text search, in the computer…”_
+>
+> Does it mean derived data is not backed up?
 
 ## §13 Cost, limit and privacy
 
@@ -574,6 +663,11 @@ scene by scene, so its confirmation says so in plain words.
   (round 4).
 - The book's files are changed by an upgrade only to add (a new folder, a new field),
   after a backup (IX-9).
+
+> [!NOTE]
+> **Review note** on _“Out-of-date records that cost AI are remade little by little, as scenes are visited, or…”_
+>
+> A notice about big outdates should be given to the user.
 
 ## §15 Proof
 
@@ -648,3 +742,23 @@ The app shows the Canon, search, Pending and the Prompter from these calls only.
    mysteries and the game. Recommendation: yes.
 4. **Portraits.** Made at idle for every listed entry, or only when a page is opened?
    Recommendation: listed entries at idle within the limit; folded ones only when opened.
+
+> [!NOTE]
+> **Review note** on _“Stored model answers with the book. Keep them only on this computer (as now), or also i…”_
+>
+> Ok, but let's add an option, maybe someone does not want to share chats.
+
+> [!NOTE]
+> **Review note** on _“Portraits. Made at idle for every listed entry, or only when a page is opened? Recommen…”_
+>
+> Ok.
+
+> [!NOTE]
+> **Review note** on _“Who knows what. Keep the knowers field in v1? It costs little and matters for mysteries…”_
+>
+> Yes.
+
+> [!NOTE]
+> **Review note** on _“Confirming names. Confirm a name automatically after three scenes with the same kind (w…”_
+>
+> Auto.
