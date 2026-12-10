@@ -15,6 +15,7 @@ Every round of the Libreto concept was reviewed on an annotatable reader (claude
 | Index specification v1 | 2026-12-10 | [libreto-index-spec v1 (reviewed)](libreto-index-spec-v1-2026-12-10-0029-reviewed.md) | 22 | [HTML](libreto-index-spec-v1-2026-12-10-0029-reviewed.html) |
 | Index specification v2 | 2026-12-10, approved in the project thread with no new notes | [libreto-index-spec v2](libreto-index-spec-v2-2026-12-10-0055-reader.md) | 0 | [HTML](libreto-index-spec-v2-2026-12-10-0055-reader.html) |
 | Screens, draft 9 | in review | [libreto-screens-d9](concepts-d9/libreto-screens-d9-v1-2026-12-10-1416-reader.md) | — | [HTML](concepts-d9/libreto-screens-d9-v1-2026-12-10-1416-reader.html) |
+| Notes, Notebook and the Prompter: questions after the draft 9 notes | in review | [libreto-notes-rethink-d9](concepts-d9/libreto-notes-rethink-d9-v1-2026-12-10-1845-reader.md) | — | [HTML](concepts-d9/libreto-notes-rethink-d9-v1-2026-12-10-1845-reader.html) |
 
 The notes exports themselves are in `concepts/review-notes-*.md` and `../../status/*-notes.md`; the current text of the walkthrough is `walkthrough.md`, and its screens are built from `concepts-d4/`.
 
