@@ -1,0 +1,2488 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="arsenal-source-sha256" content="8de83bacb9abbea4464474ee5e021d475ddd901e3f5e674189f09a8a92aeae56">
+<title>Libreto — Specification (annotatable)</title>
+<style>
+:root{
+  --bg:#fbfaf7;--fg:#1d1c1a;--muted:#5f5c56;--line:#e3ded4;
+  --card:#ffffff;--accent:#0f766e;--accent2:#9a4a0b;--chip:#e8efed;
+  --note:#fffaf0;--note-line:#d9a441;--note-fg:#7a3b06;--code:#f1eee8;--link:#0f766e;
+  --measure:70ch;
+  --serif:Charter,"Bitstream Charter","Iowan Old Style","Sitka Text",Cambria,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--fg);
+  font:17px/1.65 var(--sans);
+  padding-bottom:48px;
+}
+/* The document reads in a book face; the reader's own chrome (bars, buttons,
+   headings, notes) stays in the UI face, so the two never blur together. */
+.sec-body{font-family:var(--serif);font-size:1.06em;line-height:1.7}
+.sec-body table,.sec-body pre{font-family:var(--sans)}
+.sec-body pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.wrap{max-width:calc(var(--measure) + 120px);margin:0 auto;padding:0 16px}
+a{color:var(--link);text-underline-offset:2px}
+code{background:var(--code);padding:.08em .35em;border-radius:5px;font-size:.86em;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-word}
+pre{background:var(--code);padding:12px;border-radius:8px;overflow:auto;font-size:.88em;line-height:1.5}
+pre code{background:none;padding:0;font-size:1em}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bg);
+  border-bottom:1px solid var(--line);backdrop-filter:saturate(120%) blur(6px)}
+.topbar .wrap{display:flex;align-items:center;gap:8px;padding-top:10px;padding-bottom:10px}
+.brand{font-weight:700;font-size:16px;margin-right:auto;letter-spacing:.2px;min-width:0;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brand small{font-weight:500;color:var(--muted);display:block;font-size:11px;letter-spacing:0}
+.btn{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--fg);
+  border-radius:9px;padding:8px 11px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.count{font-size:12px;color:var(--muted);white-space:nowrap;font-weight:600}
+.savestate{font-size:12px;font-weight:700;white-space:nowrap;transition:color .2s}
+.savestate.ok{color:var(--accent)}
+.savestate.warn{color:#9a4a0b}
+.statusbar{border-bottom:1px solid var(--line);background:var(--card)}
+.statusbar .wrap{padding:7px 16px;font-size:12px;color:var(--muted)}
+#warnbar{display:none;background:#fff4e5;border-bottom:1px solid var(--note-line);color:#7c2d12}
+#warnbar .wrap{padding:10px 16px;font-size:13px;line-height:1.45}
+.hero{padding:34px 0 8px}
+.hero h1{font-size:2rem;line-height:1.15;margin:.1em 0 .3em;letter-spacing:-.02em}
+.hero p{color:var(--muted);margin:.3em 0;max-width:var(--measure)}
+.help{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:4px 14px;margin:14px 0}
+.help summary{cursor:pointer;font-weight:600;padding:10px 0}
+.help ul{margin:.2em 0 1em;padding-left:1.2em}
+.help li{margin:.3em 0}
+.toc{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:4px 14px;margin:14px 0}
+.toc>summary{cursor:pointer;font-weight:700;padding:11px 0;font-size:15px}
+.toc-part{margin:2px 0;border-top:1px solid var(--line)}
+.toc-part>summary{cursor:pointer;padding:9px 2px;font-weight:600;font-size:14px}
+.toc-part ul{margin:.1em 0 .7em;padding-left:1.1em}
+.toc-part li{margin:.22em 0;font-size:13.5px;line-height:1.4}
+.toc-part a,.toc-flat a{text-decoration:none}
+.toc-flat{margin:.1em 0 .8em;padding-left:1.1em}
+.toc-flat li{margin:.25em 0;font-size:14px;line-height:1.4;break-inside:avoid}
+.toc-flat li.sub{margin-left:1.1em;font-size:13px}
+.toc-flat a:hover{text-decoration:underline}
+.toc-part a:hover{text-decoration:underline}
+.part{margin:30px 0}
+.part-title{font-size:1.45rem;line-height:1.25;border-bottom:2px solid var(--accent);
+  padding-bottom:8px;margin:18px 0 10px}
+.badge{display:inline-block;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;
+  vertical-align:middle;padding:3px 7px;border-radius:6px;margin-right:8px}
+.badge.spec,.badge.plan{background:var(--chip);color:var(--accent)}
+.badge.workspace{background:var(--chip);color:var(--accent2)}
+/* Two heading levels, told apart by size, weight and a rule: a ## section opens
+   with a full-width rule; a ### section sits indented under it on a side rule. */
+.sec{scroll-margin-top:72px}
+.sec.l2{padding:22px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.part>.sec.l2:first-of-type{border-top:none;margin-top:0}
+.sec.l3{margin:6px 0 6px 2px;padding:2px 0 2px 14px;border-left:3px solid var(--line)}
+.sec-h{margin:6px 0 8px;line-height:1.3}
+h3.sec-h{font-size:1.3rem;font-weight:750}
+h4.sec-h{font-size:1.08rem;font-weight:650;color:var(--fg)}
+.sec.bare>.sec-h{margin-bottom:2px}
+.chip{display:inline-block;font-family:ui-monospace,Menlo,monospace;font-size:12px;font-weight:700;
+  color:var(--accent);background:var(--chip);border-radius:6px;padding:2px 7px;margin-right:8px;vertical-align:middle}
+h4 .chip{font-size:11px;color:var(--muted)}
+.sec-title{vertical-align:middle}
+.sec-body{margin:.2em 0 .4em}
+.sec-body p,.sec-body li,.sec-body blockquote{max-width:var(--measure)}
+.sec-body p{margin:.6em 0}
+.sec-body ul,.sec-body ol{margin:.5em 0;padding-left:1.35em}
+.sec-body li{margin:.3em 0}
+.sec-body h4,.sec-body h5,.sec-body h6{font-size:1em;margin:1em 0 .3em}
+.sec-body blockquote{margin:.7em 0;padding:.5em .9em;border-left:3px solid var(--accent);
+  background:var(--code);border-radius:0 8px 8px 0;color:var(--fg)}
+.sec-body blockquote p{margin:.3em 0}
+.sec-body figure.drawspec{margin:.8em 0;overflow-x:auto}
+.sec-body figure.drawspec svg{display:block;max-width:100%;height:auto;margin:0 auto}
+.sec-body table{border-collapse:separate;border-spacing:0;font-size:14px;line-height:1.45;margin:.8em 0;
+  display:block;width:max-content;max-width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.sec-body th,.sec-body td{border-bottom:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}
+.sec-body tr:last-child td{border-bottom:none}
+.sec-body tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--chip) 45%,transparent)}
+.sec-body th{background:var(--chip);font-weight:700;font-size:12.5px;letter-spacing:.02em}
+.sec-body strong{font-weight:700}
+/* The note field: the one thing on the page that is the reviewer's, so it must
+   not read as more document — but an empty one must not shout over the text
+   either. Empty: a quiet dashed margin slip. Focused: it opens into a writing
+   card. Written in: a solid amber card that stands out on a skim. */
+.note{max-width:var(--measure);background:transparent;border:1.5px dashed var(--note-line);
+  border-radius:10px;padding:6px 12px;margin:14px 0 20px;opacity:.78;
+  transition:background .15s,box-shadow .15s,opacity .15s,padding .15s}
+.note:hover{opacity:1}
+.note:focus-within,.note.filled{opacity:1;background:var(--note);border-style:solid;
+  border-left:4px solid var(--note-line);padding:10px 14px}
+.note:focus-within{box-shadow:0 0 0 3px color-mix(in srgb,var(--note-line) 28%,transparent),0 6px 20px #0000000f}
+.note-head{display:flex;align-items:center;gap:8px;cursor:text}
+.note-ico{color:var(--note-fg);font-weight:800}
+.note-label{font-size:11px;font-weight:800;color:var(--note-fg);text-transform:uppercase;letter-spacing:.07em}
+.note-ref{margin-left:auto;font-family:ui-monospace,Menlo,monospace;font-size:10.5px;color:var(--muted);
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+/* While empty the label row collapses into the placeholder line beside the icon. */
+.note:not(.filled):not(:focus-within){display:flex;align-items:center;gap:8px}
+.note:not(.filled):not(:focus-within) .note-label,
+.note:not(.filled):not(:focus-within) .note-ref{display:none}
+.note:focus-within .note-head,.note.filled .note-head{margin-bottom:4px}
+.note-ta{display:block;width:100%;border:none;background:transparent;color:var(--fg);font:inherit;font-size:16px;
+  resize:none;outline:none;line-height:1.55;padding:2px 0;overflow:hidden;min-height:1.6em}
+.note:focus-within .note-ta{min-height:4.8em}
+.note-ta::placeholder{color:var(--muted);opacity:1;font-style:italic}
+/* Pictures attached to a note: thumbnails under its field; tap one to see it at column width. */
+.npics{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.npic{position:relative;margin:0}
+.npic-view{display:block;padding:0;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:zoom-in;line-height:0}
+.npic-view img{display:block;max-width:160px;max-height:110px;object-fit:contain;border-radius:5px}
+.npic.big{flex-basis:100%}
+.npic.big .npic-view{cursor:zoom-out}
+.npic.big .npic-view img{max-width:100%;max-height:none}
+.npic-del{position:absolute;top:-8px;right:-8px;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--fg);font-size:15px;line-height:1;cursor:pointer;padding:0}
+.npic-view:focus-visible,.npic-del:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.npic-warn{margin:6px 0 0;font-size:13px;color:#7c2d12}
+.note.dropping{outline:2px dashed var(--note-line);outline-offset:2px}
+.modal{position:fixed;inset:0;z-index:60;background:#0008;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.open{display:flex}
+.modal-card{background:var(--card);border:1px solid var(--line);border-radius:14px;max-width:680px;width:100%;
+  max-height:86vh;display:flex;flex-direction:column;padding:16px}
+.modal-card h3{margin:.1em 0 .5em}
+.modal-card p{color:var(--muted);font-size:13.5px;margin:.2em 0 .6em}
+.modal-card textarea{width:100%;flex:1;min-height:220px;border:1px solid var(--line);border-radius:8px;
+  background:var(--bg);color:var(--fg);font:13px/1.5 ui-monospace,Menlo,monospace;padding:10px;resize:vertical}
+.modal-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.hidden-input{display:none}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:32px;z-index:70;background:#111;color:#fff;
+  padding:9px 14px;border-radius:9px;font-size:13px;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.show{opacity:.96}
+/* Phone width: smaller type, the hint dropped. */
+@media(max-width:600px){
+  body{font-size:16px}
+  .hero h1{font-size:1.45rem}
+  .part-title{font-size:1.25rem}
+  h3.sec-h{font-size:1.15rem}
+  h4.sec-h{font-size:1rem}
+  .sec.l3{padding-left:10px}
+  .statusbar .hint{display:none}
+  .topbar .btn{padding:7px 9px}
+  .toast{bottom:24px}
+}
+/* Block notes: a faint ✎ in the right margin of every paragraph, item and table. */
+.bn-host{position:relative}
+.bn-btn{position:absolute;top:0;right:-34px;width:26px;height:26px;border-radius:7px;border:1px solid transparent;
+  background:transparent;color:var(--note-fg);font-size:14px;line-height:1;cursor:pointer;opacity:.3;padding:0}
+.bn-host:hover>.bn-btn,.bn-btn:focus-visible,.bn-btn.has{opacity:1;border-color:var(--note-line);background:var(--note)}
+.bn-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.note.bnote{margin:6px 0 12px}
+li>.note.bnote{margin:6px 0}
+@media(max-width:820px){.bn-host{padding-right:30px}.bn-btn{right:0}}
+@media print{.topbar,.statusbar,.help,.bn-btn,.note:not(.filled){display:none}}
+/* Pictures: full column width, zoomed in place (see the zoom script). The frame
+   scrolls sideways; its height follows the picture, so the page scrolls past it. */
+.sec-body p:has(img){max-width:none}
+.zwrap{margin:.6em 0}
+.zbox{overflow-x:auto;overflow-y:hidden;touch-action:pan-x pan-y;border:1px solid var(--line);border-radius:8px;
+  background:#fff;overscroll-behavior-x:contain}
+.zbox>img,.zbox>svg{display:block;margin:0 auto;width:100%;max-width:none!important;height:auto;cursor:zoom-in;-webkit-user-drag:none;user-select:none}
+.zwrap.on .zbox>img,.zwrap.on .zbox>svg{cursor:zoom-out}
+.zbar{display:none;position:sticky;top:58px;z-index:5;align-items:center;gap:6px;padding:4px 0;background:var(--bg)}
+.zwrap.on .zbar{display:flex}
+.zbar button{font:inherit;font-size:14px;min-width:34px;height:30px;border:1px solid var(--line);border-radius:7px;
+  background:var(--card);color:var(--fg);cursor:pointer}
+.zpct{font-size:12px;color:var(--muted);min-width:3.4em;text-align:center}
+.zhint{font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+/* Reviewed copy (--bake): the notes as text, no controls. */
+.note-text{white-space:pre-wrap;font-size:16px;line-height:1.55;overflow-wrap:anywhere}
+body.baked #btn-import,body.baked #btn-export,body.baked .savestate,body.baked .statusbar,body.baked .help,
+body.baked .bn-btn,body.baked #warnbar{display:none!important}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand">Libreto — Specification<small>annotatable reader · 2026-12-10</small></div>
+    <span class="savestate ok" id="savestate">✓ Auto-saving</span>
+    <button class="btn" id="btn-import">Import</button>
+    <button class="btn primary" id="btn-export">Save / Export</button>
+  </div>
+</div>
+<div class="statusbar"><div class="wrap"><span class="count" id="count">0 / 48 notes</span><span class="hint"> · notes save automatically; <strong>Save / Export</strong> keeps a file you can send back</span></div></div>
+<div id="warnbar"><div class="wrap"><strong>Heads up —</strong> this browser isn't storing your notes automatically (private/incognito mode or restricted file view). Tap <strong>Save / Export</strong> regularly.</div></div>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>Libreto — Specification</h1>
+    <p>Read at your own pace and leave a note on any point you want to discuss.</p>
+  </div>
+  <details class="help">
+    <summary>How to annotate (tap)</summary>
+    <ul>
+      <li>Tap the note field under any section and type. Each note is tagged so your feedback maps to an exact point.</li>
+      <li>Tap <strong>✎</strong> at the right of any paragraph, list item or table to note on that exact spot — the box opens right below it, with the text still in view.</li>
+      <li><strong>Notes save automatically</strong> in this browser as you type.</li>
+      <li><strong>Save / Export</strong> downloads a Markdown file of your notes — the copy to send back. Tap whenever you pause, especially on a phone.</li>
+      <li>To add a picture to a note, paste it into the field (Ctrl+V or ⌘V) or drop a picture file on it. It shows under the field: tap it to enlarge, × to remove. With pictures, <strong>Save / Export</strong> downloads a .zip.</li>
+      <li><strong>Import</strong> reloads notes from a file you exported earlier (after clearing the browser, switching devices, or opening a newer copy of this document) — the .md, or the .zip when it has pictures.</li>
+    </ul>
+  </details>
+  <details class="toc"><summary>Contents</summary>
+<ul class="toc-flat">
+<li><a href="#s-spec-intro">Preamble &amp; scope</a></li>
+<li class="sub"><a href="#s-spec-what-changed-in-v2">What changed in v2</a></li>
+<li><a href="#s-spec-1">§1 Purpose and scope</a></li>
+<li class="sub"><a href="#s-spec-1-1">§1.1 What existing systems teach</a></li>
+<li><a href="#s-spec-2">§2 Ground rules</a></li>
+<li><a href="#s-spec-3">§3 What the Index reads</a></li>
+<li class="sub"><a href="#s-spec-3-1">§3.1 The writer's data (inputs)</a></li>
+<li class="sub"><a href="#s-spec-3-2">§3.2 Units and identities</a></li>
+<li><a href="#s-spec-4">§4 What the Index holds</a></li>
+<li class="sub"><a href="#s-spec-4-1">§4.1 Text records (layer 0)</a></li>
+<li class="sub"><a href="#s-spec-4-2">§4.2 Scene card (layer 1)</a></li>
+<li class="sub"><a href="#s-spec-4-3">§4.3 Facts</a></li>
+<li class="sub"><a href="#s-spec-4-4">§4.4 Summaries and portraits (layer 2)</a></li>
+<li class="sub"><a href="#s-spec-4-5">§4.5 Findings (layers 0 to 2)</a></li>
+<li class="sub"><a href="#s-spec-4-6">§4.6 Context pack</a></li>
+<li><a href="#s-spec-5">§5 The three layers</a></li>
+<li><a href="#s-spec-6">§6 How the Index is built and kept fresh</a></li>
+<li class="sub"><a href="#s-spec-6-1">§6.1 Two steps</a></li>
+<li class="sub"><a href="#s-spec-6-2">§6.2 Fingerprints decide what is out of date</a></li>
+<li class="sub"><a href="#s-spec-6-3">§6.3 Model answers are remembered by fingerprint</a></li>
+<li class="sub"><a href="#s-spec-6-4">§6.4 Growing step by step equals a full pass</a></li>
+<li class="sub"><a href="#s-spec-6-5">§6.5 Ordering, idle work and interruptions</a></li>
+<li class="sub"><a href="#s-spec-6-6">§6.6 A journal of changes in the book</a></li>
+<li><a href="#s-spec-7">§7 What is refreshed when</a></li>
+<li><a href="#s-spec-8">§8 Names and the Canon</a></li>
+<li class="sub"><a href="#s-spec-8-1">§8.1 Finding candidates (layer 0)</a></li>
+<li class="sub"><a href="#s-spec-8-2">§8.2 Typing them (layer 1)</a></li>
+<li class="sub"><a href="#s-spec-8-3">§8.3 Confirming</a></li>
+<li class="sub"><a href="#s-spec-8-4">§8.4 Merging and separating</a></li>
+<li class="sub"><a href="#s-spec-8-5">§8.5 Listed and folded</a></li>
+<li class="sub"><a href="#s-spec-8-6">§8.6 Gone from the book</a></li>
+<li class="sub"><a href="#s-spec-8-7">§8.7 Misspelled names</a></li>
+<li class="sub"><a href="#s-spec-8-8">§8.8 A character renamed by hand</a></li>
+<li class="sub"><a href="#s-spec-8-9">§8.9 Two entries with the same name</a></li>
+<li><a href="#s-spec-9">§9 Facts, contradictions and wishes</a></li>
+<li class="sub"><a href="#s-spec-9-1">§9.1 Possible contradictions</a></li>
+<li class="sub"><a href="#s-spec-9-2">§9.2 One character, two names</a></li>
+<li class="sub"><a href="#s-spec-9-3">§9.3 Wishes</a></li>
+<li><a href="#s-spec-10">§10 The writer's decisions</a></li>
+<li><a href="#s-spec-11">§11 Answering the writer</a></li>
+<li class="sub"><a href="#s-spec-11-1">§11.1 The package of each question</a></li>
+<li class="sub"><a href="#s-spec-11-2">§11.2 The context pack follows the writer</a></li>
+<li class="sub"><a href="#s-spec-11-3">§11.3 Which model answers</a></li>
+<li><a href="#s-spec-12">§12 Storage and performance</a></li>
+<li><a href="#s-spec-13">§13 Cost, limit and privacy</a></li>
+<li class="sub"><a href="#s-spec-13-1">§13.1 Calls per action</a></li>
+<li class="sub"><a href="#s-spec-13-2">§13.2 The monthly limit</a></li>
+<li class="sub"><a href="#s-spec-13-3">§13.3 What leaves the computer</a></li>
+<li><a href="#s-spec-14">§14 Versions and upgrades</a></li>
+<li><a href="#s-spec-15">§15 Proof</a></li>
+<li class="sub"><a href="#s-spec-15-1">§15.1 Tests of the rules (run in CI, no AI needed)</a></li>
+<li class="sub"><a href="#s-spec-15-2">§15.2 Speed</a></li>
+<li class="sub"><a href="#s-spec-15-3">§15.3 Quality (needs a model; run in the technical test and before each release)</a></li>
+<li><a href="#s-spec-16">§16 What other parts of Libreto get from it</a></li>
+<li><a href="#s-spec-17">§17 Questions for the reviewer</a></li>
+</ul>
+</details>
+  <section class="part">
+<article class="sec l2" id="s-spec-intro" data-ref="SPEC · intro" data-label="Preamble &amp; scope" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">overview</span><span class="sec-title">Preamble &amp; scope</span></h3>
+<div class="sec-body"><p><strong>Status</strong>: approved (2026-12-10, revision 2) without annotations on revision 2; revision 1 notes in <code>libreto-index-spec-v1-2026-12-10-0129-notes.md</code><br />
+<strong>Revision</strong>: 2</p>
+<p>The Index is Libreto's local, continuously updated knowledge of one book and its
+Notebook. The Canon is a view of it, the Prompter answers from it, and Pending is fed by
+it. This document specifies what the Index holds, how it is built and kept fresh, what
+it costs, and how we prove it works. It is a new design. literary-critic was read for
+ideas only; no code or format is reused.</p>
+<p>Inputs: what existing systems teach (1.1), the decisions of the four d9 rounds (<code>core-rethink-d9.md</code> to <code>core-rethink-d9-r4.md</code>,
+part B1 of rounds 2, 3 and 4 above all), <code>storage.md</code> and <code>app-type.md</code>.</p>
+<p>Rules are numbered <code>IX-n</code> so tests, code and later documents can point at them.</p></div>
+<div class="note" data-for="s-spec-intro"><label class="note-head" for="n-s-spec-intro"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC · intro</span></label><textarea class="note-ta" data-key="s-spec-intro" id="n-s-spec-intro" data-label="Preamble &amp; scope" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-what-changed-in-v2" data-ref="SPEC › What changed in v2" data-label="What changed in v2" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">What changed in v2</span></h4>
+<div class="sec-body"><p>v1 got 22 notes (reviewed copy: <code>libreto-index-spec-v1-2026-12-10-0029-reviewed.md</code>).
+Each answer below points to the section that now carries it.</p>
+<table>
+<thead>
+<tr>
+<th>Note</th>
+<th>Answer</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IX-4: decisions cannot come from the text</td>
+<td>Right: decisions are the writer's data, kept in the book. The Index does not hold them; it reads them on every build. Rule reworded.</td>
+<td>2</td>
+</tr>
+<tr>
+<td>When the AI needs more, a second turn or a tool?</td>
+<td>A tool call inside the same answer. Each round trip is one more model call, counted; at most three per answer.</td>
+<td>11.1</td>
+</tr>
+<tr>
+<td>Does every hash change when a paragraph changes?</td>
+<td>The hashes up the chain do (microseconds of plain code). What matters is what is remade, and that is decided by each record's own inputs, which stop early.</td>
+<td>3.2, 6.2</td>
+</tr>
+<tr>
+<td>"—You're right —he told her."</td>
+<td>One paragraph, a dialogue line. Plain code stores the text and that it is dialogue; the scene step says who speaks and to whom, and who "he" and "her" are.</td>
+<td>4.2</td>
+</tr>
+<tr>
+<td>Undefined places, dreams</td>
+<td>Place can be named, described or unknown; each scene has a mode (real, dream, imagined, flashback, story within the story). Facts from dreams are not compared as true.</td>
+<td>4.2, 9.1</td>
+</tr>
+<tr>
+<td>What does "merged" mean?</td>
+<td>Reworded: each scene keeps its own line; they are not combined into one description.</td>
+<td>4.2</td>
+</tr>
+<tr>
+<td>Flashbacks and time jumps</td>
+<td>Story time is kept apart from book order; states close in story order, never in book order when story time is unknown and the scene is a flashback.</td>
+<td>4.2, 4.3</td>
+</tr>
+<tr>
+<td>A scene that only says "him"</td>
+<td>The scene step receives a short hand-over from the previous scene: point of view, place, time and who was present. Still one scene of text per call.</td>
+<td>6.1</td>
+</tr>
+<tr>
+<td>"Lena was blonde in earlier versions"</td>
+<td>New: a journal of fact changes, with dates.</td>
+<td>6.6</td>
+</tr>
+<tr>
+<td>Idle</td>
+<td>No typing or clicking for two minutes; in the background for two minutes, not one second.</td>
+<td>6.5</td>
+</tr>
+<tr>
+<td>Dates with a portrait</td>
+<td>Dates are kept as story time now; "moments" as Canon entries come with the timeline module.</td>
+<td>8.2</td>
+</tr>
+<tr>
+<td>Misspelled names</td>
+<td>Yes: a form one or two letters away from a confirmed name becomes a point "Possible typo", fixed in one click.</td>
+<td>8.7</td>
+</tr>
+<tr>
+<td>A character renamed by hand</td>
+<td>Noticed: same paragraphs, old name gone, new name there. Libreto offers to move the entry.</td>
+<td>8.8</td>
+</tr>
+<tr>
+<td>"Are Jackson and the inspector the same person?"</td>
+<td>Yes, as a quiet question in Pending, only when the model is unsure.</td>
+<td>8.4</td>
+</tr>
+<tr>
+<td>Two entries with the same name</td>
+<td>Allowed: entries have ids, names are not unique.</td>
+<td>8.9, 11.1</td>
+</tr>
+<tr>
+<td>Gold index made by hand</td>
+<td>Agreed; it is now the core of the quality tests, with its cost.</td>
+<td>15.3</td>
+</tr>
+<tr>
+<td>Derived data not backed up?</td>
+<td>The database is not; paid model answers now are, inside the book, unless the writer turns it off.</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Notice of large updates</td>
+<td>Yes.</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Questions 1–4</td>
+<td>Auto; option kept (and conversations apart); <code>knowers</code> yes; portraits as proposed.</td>
+<td>8.3, 12, 4.3, 7</td>
+</tr>
+</tbody>
+</table></div>
+<div class="note" data-for="s-spec-what-changed-in-v2"><label class="note-head" for="n-s-spec-what-changed-in-v2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC › What changed in v2</span></label><textarea class="note-ta" data-key="s-spec-what-changed-in-v2" id="n-s-spec-what-changed-in-v2" data-label="What changed in v2" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-1" data-ref="SPEC §1" data-label="§1 Purpose and scope" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§1</span><span class="sec-title">Purpose and scope</span></h3>
+<div class="sec-body"><p><strong>What the Index is for.</strong> Answering, in milliseconds and without the writer's help:
+who and what is in the book, where each appears, what the text says about them, what
+each scene, chapter and the whole book are about, which notes concern what, which
+wishes are still open, and where the text may contradict itself. And packing exactly
+that knowledge for the AI, so that a question costs one short call.</p>
+<p><strong>In scope (v1):</strong></p>
+<ul>
+<li>Search over the text and the Notebook.</li>
+<li>Names: candidates, their kind, mentions, appearances per scene and chapter.</li>
+<li>Facts the text states, in a form that can be compared.</li>
+<li>Scene cards, chapter and book summaries.</li>
+<li>Canon portraits.</li>
+<li>Possible contradictions, and the state of wishes.</li>
+<li>Filing of notes (what and where they are about).</li>
+<li>Context packs for the Prompter.</li>
+<li>Cost estimate and monthly limit for the AI work it starts.</li>
+</ul>
+<p><strong>Out of scope (v1):</strong> story timeline and maps, the game modules (node model, ink,
+translations), series (several books sharing one Canon), style or grammar analysis
+(LanguageTool is a separate component), sync between computers, and any embedding or
+vector search (settled in the requirements).</p>
+<p><strong>Who sees it.</strong> The writer never sees the Index as such. They see the Canon, search
+results, the Prompter's answers, the notes filed by themselves and the points in
+Pending. The words "Index", "layer", "fact" and "fingerprint" are internal; screens use
+the writer's words (rule 2 of the rules of use).</p></div>
+<div class="note" data-for="s-spec-1"><label class="note-head" for="n-s-spec-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §1</span></label><textarea class="note-ta" data-key="s-spec-1" id="n-s-spec-1" data-label="§1 Purpose and scope" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-1-1" data-ref="SPEC §1.1" data-label="§1.1 What existing systems teach" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§1.1</span><span class="sec-title">What existing systems teach</span></h4>
+<div class="sec-body"><p>Several systems build a knowledge base from text with language models. None fits a
+book that is being written, but each teaches something. This section says what we take
+and what we leave; the rest of the document applies it.</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>What it is</th>
+<th>We take</th>
+<th>We leave, and why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/pdf/2502.09891">GraphRAG</a> (Microsoft)</td>
+<td>Entities and relations from chunks, grouped into "communities", each summarized by a model</td>
+<td>Summaries built from summaries, never from the raw text</td>
+<td>Communities are found by clustering and all their reports are remade on updates: costly. A book already has its hierarchy (scene, chapter, book) for free.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2410.05779v3">LightRAG</a></td>
+<td>Lighter graph; one short profile per entity and relation; new text is merged into the graph</td>
+<td>One profile per entity (our portrait); answering at two levels, specific (entries, scenes) and broad (chapters, book); one call per question</td>
+<td>Its update only adds: what is deleted from the text leaves traces. A novel is rewritten, not appended to, so we remake from sources instead (IX-3). Needs embeddings.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/getzep/graphiti">Graphiti</a> (Zep)</td>
+<td>Graph that grows episode by episode; a fact that stops being true is closed with a date, not erased</td>
+<td>Facts with a validity range in story time, so a change in the story is not a contradiction (4.3)</td>
+<td>Several model calls per episode, a graph database server, embeddings.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/pdf/2506.05939">E²RAG</a></td>
+<td>Entities and events of a narrative kept per passage, not merged, to keep how characters change</td>
+<td>A one-line state of each entry in each scene, so portraits can show change (4.2)</td>
+<td>Similarity search over passages; we use the Index's structure instead.</td>
+</tr>
+<tr>
+<td><a href="https://www.github.com/booknlp/booknlp">BookNLP</a></td>
+<td>Classic pipeline for novels: names, coreference, who speaks each line</td>
+<td>The list of tasks that matter in fiction: names, aliases, speakers, point of view</td>
+<td>English only, Python, no model calls to control.</td>
+</tr>
+<tr>
+<td><a href="https://rustc-dev-guide.rust-lang.org/salsa.html">Salsa</a> (rust-analyzer)</td>
+<td>Incremental computation used by code editors to stay fresh on every keystroke</td>
+<td>Fingerprints, <strong>early cutoff</strong> (if a remade record equals the old one, nothing above it is remade) and <strong>durability</strong> (inputs that rarely change are not checked on every keystroke) (6.2)</td>
+<td>It is a library for Rust; we take the method.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/urchade/GLiNER">GLiNER</a></td>
+<td>Small multilingual model (hundreds of MB, Apache 2.0) that tags names by kind on a normal CPU, without generating text</td>
+<td>Candidate to type names for free and offline before any language model (5)</td>
+<td>To be measured in Spanish in the technical test.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2603.05890">ConStory-Bench</a></td>
+<td>2026 benchmark of contradictions in long stories</td>
+<td>Realistic targets: a good model checker finds about 55 % of contradictions with about 88 % precision, quoting the text. So precision first, every point quotes its evidence (9.1, 15.3)</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conclusion.</strong> The parts are known; the combination is not. What no system does, and
+what Libreto needs, is: anchoring to paragraphs of a text that keeps changing; the
+writer's decisions surviving every rebuild; the same result step by step as in one
+pass; and a strict cost budget. That is what this specification adds.</p>
+<p><strong>No vectors, no graph database.</strong> The Index is a graph (entries, facts and relations
+are linked), but a book fits in tables of one SQLite file, so no graph server is needed.
+Vectors (embeddings) serve searches by vague meaning over large collections; in one book,
+names, full-text search and the summaries find what is asked, and the model covers the
+rest. If the quality tests (15.3) show questions that fail for want of them, vectors can
+be added later as an optional layer, without changing anything else (IX-9).</p>
+<p><strong>Reusable beyond novels.</strong> Only two things are specific to fiction: the instructions
+of the layer 1 and 2 steps, and the list of fact properties. Both form a <strong>profile</strong>.
+v1 ships the novel profile; other profiles (screenplay, essay or paper, where entries are
+concepts and facts are claims and figures) are added as data, not code, when Libreto's
+templates for those texts arrive.</p></div>
+<div class="note" data-for="s-spec-1-1"><label class="note-head" for="n-s-spec-1-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §1.1</span></label><textarea class="note-ta" data-key="s-spec-1-1" id="n-s-spec-1-1" data-label="§1.1 What existing systems teach" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-2" data-ref="SPEC §2" data-label="§2 Ground rules" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§2</span><span class="sec-title">Ground rules</span></h3>
+<div class="sec-body"><p>These rules hold for every part of the Index. Each has a test in section 15.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IX-1</td>
+<td><strong>The writer's data and the derived data are kept apart.</strong> The writer's data is kept in the book's files and is never changed by the Index. Derived data can be thrown away and made again at any time.</td>
+</tr>
+<tr>
+<td>IX-2</td>
+<td><strong>Nothing derived is ever patched.</strong> When an input changes, every derived record that rests on it is thrown away and made again, whole.</td>
+</tr>
+<tr>
+<td>IX-3</td>
+<td><strong>Growing step by step gives the same Index as a full pass</strong>, given the same model answers (section 6.4).</td>
+</tr>
+<tr>
+<td>IX-4</td>
+<td><strong>The writer's decisions survive every rebuild.</strong> They are not in the Index: they are the writer's data, kept in the book, and every build reads them. A dismissed point stays dismissed; a confirmed name keeps its picture.</td>
+</tr>
+<tr>
+<td>IX-5</td>
+<td><strong>Without any AI, the Index still works</strong>: search, names (as candidates), mentions, counts and appearances.</td>
+</tr>
+<tr>
+<td>IX-6</td>
+<td><strong>The AI never reads the book whole to answer.</strong> It gets a short pack and asks for more through Libreto's commands.</td>
+</tr>
+<tr>
+<td>IX-7</td>
+<td><strong>Rules decide by structure, not by words.</strong> Which model answers, what is out of date and what is a candidate never depend on the language of the book.</td>
+</tr>
+<tr>
+<td>IX-8</td>
+<td><strong>Everything stays on the computer</strong> except the package of a call to the AI provider the writer chose (section 13).</td>
+</tr>
+<tr>
+<td>IX-9</td>
+<td><strong>Upgrades only add.</strong> A new version of Libreto may add to the book's files after a backup; it never rewrites the writer's data.</td>
+</tr>
+<tr>
+<td>IX-10</td>
+<td><strong>The writer sees the cost before it is spent</strong>, for any job above a small threshold, and a monthly limit is never passed.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="note" data-for="s-spec-2"><label class="note-head" for="n-s-spec-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §2</span></label><textarea class="note-ta" data-key="s-spec-2" id="n-s-spec-2" data-label="§2 Ground rules" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2 bare" id="s-spec-3" data-ref="SPEC §3" data-label="§3 What the Index reads" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§3</span><span class="sec-title">What the Index reads</span></h3>
+</article>
+<article class="sec l3" id="s-spec-3-1" data-ref="SPEC §3.1" data-label="§3.1 The writer's data (inputs)" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§3.1</span><span class="sec-title">The writer's data (inputs)</span></h4>
+<div class="sec-body"><table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Where it lives in the book</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Text</td>
+<td><code>manuscript/&lt;id&gt;.md</code>, order in <code>binder.yaml</code></td>
+<td>Units: part, chapter, scene, paragraph.</td>
+</tr>
+<tr>
+<td>Notebook notes</td>
+<td><code>notes/&lt;id&gt;.md</code></td>
+<td>One kind of note: About, Where, To do.</td>
+</tr>
+<tr>
+<td>Confirmed names</td>
+<td><code>canon/names.yaml</code> (new)</td>
+<td>Name, aliases, kind, picture, pinned or folded.</td>
+</tr>
+<tr>
+<td>Decisions</td>
+<td><code>canon/decisions.yaml</code> (new)</td>
+<td>Section 10.</td>
+</tr>
+<tr>
+<td>Reviews and their open points</td>
+<td><code>reviews/&lt;id&gt;.yaml</code></td>
+<td>As settled in round 2 (reviews are objects).</td>
+</tr>
+<tr>
+<td>Book settings that matter</td>
+<td><code>libreto.yaml</code></td>
+<td>Language of the book, monthly limit, local model on or off.</td>
+</tr>
+</tbody>
+</table>
+<p><code>canon/</code> is a new folder in the layout of <code>storage.md</code> §4. It holds only the writer's
+data about the Canon; nothing derived is ever written there (IX-1).</p></div>
+<div class="note" data-for="s-spec-3-1"><label class="note-head" for="n-s-spec-3-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §3.1</span></label><textarea class="note-ta" data-key="s-spec-3-1" id="n-s-spec-3-1" data-label="§3.1 The writer's data (inputs)" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-3-2" data-ref="SPEC §3.2" data-label="§3.2 Units and identities" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§3.2</span><span class="sec-title">Units and identities</span></h4>
+<div class="sec-body"><ul>
+<li><strong>Paragraph.</strong> Every paragraph has a stable id, kept in the scene file, that survives
+  edits, moves and reordering. A new paragraph gets a new id; splitting one keeps the id
+  on the first half. Each paragraph has a <strong>content hash</strong> (of its normalized text).</li>
+<li><strong>Scene.</strong> The unit of AI work. Its id comes from storage. Its hash is the hash of the
+  list of its paragraph hashes, in order.</li>
+<li><strong>Chapter and book.</strong> Their hashes are made from the scene hashes beneath them, in
+  binder order.</li>
+<li>So one edited paragraph changes the hashes of its scene, chapter and book. That is
+  plain code and takes microseconds. It does not mean everything is remade: each derived
+  record has its own inputs, and the chapter summary, for example, rests on the scene
+  cards, not on the text. If the new scene card equals the old one, nothing above it is
+  remade (6.2, early cutoff).</li>
+<li>A scene with no explicit breaks is the whole chapter. A chapter longer than 6,000
+  words without breaks is cut, for the Index only, into slices at paragraph boundaries
+  of about 3,000 words, so no AI step receives an oversized input. Slicing depends only
+  on the chapter's text, so it is the same in both build modes (IX-3).</li>
+</ul></div>
+<div class="note" data-for="s-spec-3-2"><label class="note-head" for="n-s-spec-3-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §3.2</span></label><textarea class="note-ta" data-key="s-spec-3-2" id="n-s-spec-3-2" data-label="§3.2 Units and identities" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-4" data-ref="SPEC §4" data-label="§4 What the Index holds" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§4</span><span class="sec-title">What the Index holds</span></h3>
+<div class="sec-body"><p>Every derived record carries the same envelope:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>Deterministic: made from the record's kind and its defining inputs (never a counter), so both build modes give the same ids.</td>
+</tr>
+<tr>
+<td><code>inputs</code></td>
+<td>The fingerprint: a hash of every input it was made from, the producer's version, and for AI results the model and the instructions version.</td>
+</tr>
+<tr>
+<td><code>layer</code></td>
+<td>0, 1 or 2 (section 5).</td>
+</tr>
+<tr>
+<td><code>sources</code></td>
+<td>The paragraphs it rests on.</td>
+</tr>
+<tr>
+<td><code>made</code></td>
+<td>When it was made. Not compared by the equality test.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="note" data-for="s-spec-4"><label class="note-head" for="n-s-spec-4"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §4</span></label><textarea class="note-ta" data-key="s-spec-4" id="n-s-spec-4" data-label="§4 What the Index holds" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-4-1" data-ref="SPEC §4.1" data-label="§4.1 Text records (layer 0)" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§4.1</span><span class="sec-title">Text records (layer 0)</span></h4>
+<div class="sec-body"><table>
+<thead>
+<tr>
+<th>Record</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search index</td>
+<td>Full-text index of paragraphs and notes, accent- and case-insensitive.</td>
+</tr>
+<tr>
+<td>Name candidate</td>
+<td>A form that looks like a name (section 8.1), with its count.</td>
+</tr>
+<tr>
+<td>Mention</td>
+<td>Entry or candidate, paragraph, offset, the form used (name, alias, title).</td>
+</tr>
+<tr>
+<td>Appearance</td>
+<td>Entry, scene, number of mentions, whether it speaks, whether it is the point of view (when known).</td>
+</tr>
+<tr>
+<td>Counts</td>
+<td>Words per scene, chapter and book; mentions per entry per chapter.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="note" data-for="s-spec-4-1"><label class="note-head" for="n-s-spec-4-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §4.1</span></label><textarea class="note-ta" data-key="s-spec-4-1" id="n-s-spec-4-1" data-label="§4.1 Text records (layer 0)" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-4-2" data-ref="SPEC §4.2" data-label="§4.2 Scene card (layer 1)" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§4.2</span><span class="sec-title">Scene card (layer 1)</span></h4>
+<div class="sec-body"><p>One per scene (or slice):</p>
+<ul>
+<li>A summary of at most 60 words.</li>
+<li><strong>Mode</strong>: real, dream, imagined, flashback, story within the story, or unclear. A
+  flashback is real, only told out of order: its facts are compared like any other,
+  placed by story time. Facts from a dream, an imagined scene or a story within the
+  story are kept but marked, and not compared as true (9.1).</li>
+<li><strong>Point of view.</strong></li>
+<li><strong>Place</strong>: a named place (an entry), a described one ("a white room"), or unknown.</li>
+<li><strong>Story time</strong>: absolute ("May 1987"), relative to another scene ("ten years
+  before"), or unknown. It is kept apart from the scene's place in the book, so
+  flashbacks and time jumps are ordered by story time.</li>
+<li><strong>Dialogue lines.</strong> A paragraph is a dialogue line when plain code sees the marks of
+  speech (dash, quotes). For each, the scene step records who speaks and to whom, by
+  entry: in "—You're right —he told her.", that "he" is Kit and "her" is Lena. Plain
+  code stores the paragraph and that it is speech; the speaker, the listener and the
+  people meant by pronouns come from the model, with the paragraph as source.</li>
+<li>The entries present, and new name candidates with their proposed kind.</li>
+<li>For each entry present, one line on its state in this scene ("Lena, wounded, hides
+  that she knows Kit"). Each scene keeps its own line; the lines are not combined into
+  one description that would lose the earlier ones. So the Canon can show how a
+  character changes along the book (1.1, E²RAG).</li>
+<li>The facts the scene states (4.3).</li>
+<li>Open questions the scene raises and answers it gives, as short lines tied to
+  paragraphs. These feed chapter summaries and wish checks.</li>
+</ul></div>
+<div class="note" data-for="s-spec-4-2"><label class="note-head" for="n-s-spec-4-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §4.2</span></label><textarea class="note-ta" data-key="s-spec-4-2" id="n-s-spec-4-2" data-label="§4.2 Scene card (layer 1)" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-4-3" data-ref="SPEC §4.3" data-label="§4.3 Facts" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§4.3</span><span class="sec-title">Facts</span></h4>
+<div class="sec-body"><p>A fact is one thing the text states, in a form that can be compared with others.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>subject</code></td>
+<td>An entry, or a name candidate</td>
+<td>Lena</td>
+</tr>
+<tr>
+<td><code>property</code></td>
+<td>From a short shared list, or free text when none fits</td>
+<td><code>eye_color</code></td>
+</tr>
+<tr>
+<td><code>value</code></td>
+<td>Normalized value, plus the words of the text</td>
+<td><code>green</code> · "sus ojos verdes"</td>
+</tr>
+<tr>
+<td><code>object</code></td>
+<td>Second entry, for relations</td>
+<td>Kit (for <code>sister_of</code>)</td>
+</tr>
+<tr>
+<td><code>when</code></td>
+<td>Story time if stated, otherwise the paragraph's place in the book</td>
+<td>"summer 1987"</td>
+</tr>
+<tr>
+<td><code>until</code></td>
+<td>For a <code>state</code>: where a later fact about the same subject and property replaces it; filled by the join step</td>
+<td>"chapter 9"</td>
+</tr>
+<tr>
+<td><code>kind</code></td>
+<td><code>trait</code> (lasting), <code>state</code> (can change), <code>event</code> (happens once), <code>relation</code></td>
+<td><code>trait</code></td>
+</tr>
+<tr>
+<td><code>knowers</code></td>
+<td>Who in the story knows it, when the text says so</td>
+<td>Gómez</td>
+</tr>
+<tr>
+<td><code>sources</code></td>
+<td>The paragraphs that state it</td>
+<td>¶ 4f2a…</td>
+</tr>
+</tbody>
+</table>
+<p>The shared property list starts small (age, appearance, occupation, family and other
+relations, where someone is, alive or dead, what someone knows, what someone owns) and
+grows by version (IX-9). Free-text properties are kept but take part in contradiction
+checks only after the large model has matched them to a listed property or to each
+other.</p>
+<p>A <code>state</code> that a later fact replaces is closed, not erased (1.1, Graphiti): Lena living
+in Madrid until chapter 9 and in Barcelona after it is a change, not a contradiction.
+<code>until</code> is derived, so it is remade with everything else. States close in story order
+when story time is known. When it is not, book order is used, except for scenes marked
+flashback or with a relative time, whose states close nothing.</p>
+<p><code>knowers</code> exists because mysteries, and Libreto's game modules later, turn on who
+knows what. It is filled only when the text says it; it is never guessed.</p></div>
+<div class="note" data-for="s-spec-4-3"><label class="note-head" for="n-s-spec-4-3"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §4.3</span></label><textarea class="note-ta" data-key="s-spec-4-3" id="n-s-spec-4-3" data-label="§4.3 Facts" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-4-4" data-ref="SPEC §4.4" data-label="§4.4 Summaries and portraits (layer 2)" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§4.4</span><span class="sec-title">Summaries and portraits (layer 2)</span></h4>
+<div class="sec-body"><ul>
+<li><strong>Chapter summary</strong>: made from its scene cards, never from the text. At most 120 words.</li>
+<li><strong>Book card</strong>: about one page. Premise, cast in one line each, chapter list with one
+  line each, count of pending points. It opens every conversation (section 11).</li>
+<li><strong>Portrait</strong>: the Canon page of an entry. A few paragraphs of prose with links to the
+  scenes; every sentence rests on one or more facts or scene cards, and its sources are
+  kept so the writer can jump to them. Made from facts and scene cards, never from the
+  text.</li>
+</ul></div>
+<div class="note" data-for="s-spec-4-4"><label class="note-head" for="n-s-spec-4-4"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §4.4</span></label><textarea class="note-ta" data-key="s-spec-4-4" id="n-s-spec-4-4" data-label="§4.4 Summaries and portraits (layer 2)" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-4-5" data-ref="SPEC §4.5" data-label="§4.5 Findings (layers 0 to 2)" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§4.5</span><span class="sec-title">Findings (layers 0 to 2)</span></h4>
+<div class="sec-body"><table>
+<thead>
+<tr>
+<th>Finding</th>
+<th>Made by</th>
+<th>Shown in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New name?</td>
+<td>Layer 0 candidate, typed by layer 1</td>
+<td>Quietly in the text and the Canon</td>
+</tr>
+<tr>
+<td>Possible contradiction</td>
+<td>Layer 0 narrows, layer 2 judges</td>
+<td>Pending</td>
+</tr>
+<tr>
+<td>Wish state (open, looks done, at risk)</td>
+<td>Layer 2, when its scenes change</td>
+<td>Pending and the note</td>
+</tr>
+<tr>
+<td>Note filing (About, Where)</td>
+<td>Layer 1</td>
+<td>The note, with one line and Undo</td>
+</tr>
+</tbody>
+</table>
+<p>A finding is not a decision. If the writer dismisses it, a decision is written to the
+book (section 10) and the finding stops showing.</p></div>
+<div class="note" data-for="s-spec-4-5"><label class="note-head" for="n-s-spec-4-5"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §4.5</span></label><textarea class="note-ta" data-key="s-spec-4-5" id="n-s-spec-4-5" data-label="§4.5 Findings (layers 0 to 2)" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-4-6" data-ref="SPEC §4.6" data-label="§4.6 Context pack" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§4.6</span><span class="sec-title">Context pack</span></h4>
+<div class="sec-body"><p>Made by plain code in milliseconds, for wherever the writer is (section 11.2).</p></div>
+<div class="note" data-for="s-spec-4-6"><label class="note-head" for="n-s-spec-4-6"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §4.6</span></label><textarea class="note-ta" data-key="s-spec-4-6" id="n-s-spec-4-6" data-label="§4.6 Context pack" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-5" data-ref="SPEC §5" data-label="§5 The three layers" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§5</span><span class="sec-title">The three layers</span></h3>
+<div class="sec-body"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Who does it</th>
+<th>Produces</th>
+<th>When it runs</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Plain code</td>
+<td>Search, candidates, mentions, appearances, counts, hashes, staleness, contradiction candidates, context packs</td>
+<td>One second after typing stops</td>
+<td>None</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Small model: local if available, otherwise the cheapest model of the connected AI</td>
+<td>Scene cards and facts, kinds of new names, note filing</td>
+<td>On leaving a changed scene; when the computer is idle</td>
+<td>None (local) or very small</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Large model of the connected AI</td>
+<td>Chapter summaries, book card, portraits, contradiction verdicts, wish states, answers in the conversation</td>
+<td>On demand; when idle, within the monthly limit</td>
+<td>The real cost</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fallbacks.</strong></p>
+<ul>
+<li>No local model and no AI connected: layer 0 only (IX-5). The Canon shows names as
+  candidates with their appearances; Pending shows nothing from the Index.</li>
+<li>Layer 1 can always be done by the large model of the connected AI if there is no small
+  one, at a higher cost, shown in the estimate.</li>
+<li>Layer 2 jobs are never done by the local model in v1. The technical test measures
+  whether a local model is good enough for chapter summaries; if it is, that moves to
+  layer 1 by version.</li>
+</ul>
+<p><strong>Typing names without a language model.</strong> A small tagging model of the GLiNER kind
+(1.1) can say whether a candidate is a person, a place or an object, on a normal CPU, in
+a few hundred MB and without generating text. If the technical test shows it good
+enough in Spanish, it types names for free even with no AI connected, and layer 1 only
+confirms. The multilingual model (<code>gliner_multi-v2.1</code>, 289 M parameters, Apache 2.0) is
+built on a base trained on about a hundred languages; it runs on the CPU through ONNX,
+which works inside Electron. It is an optional download, off by default.</p>
+<p><strong>Which small model.</strong> The local model is offered as an optional download (3 to 4 GB,
+round 2). The technical test picks it by measured quality on Spanish and English
+(section 15.3), speed on a reference laptop, and licence.</p></div>
+<div class="note" data-for="s-spec-5"><label class="note-head" for="n-s-spec-5"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §5</span></label><textarea class="note-ta" data-key="s-spec-5" id="n-s-spec-5" data-label="§5 The three layers" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2 bare" id="s-spec-6" data-ref="SPEC §6" data-label="§6 How the Index is built and kept fresh" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§6</span><span class="sec-title">How the Index is built and kept fresh</span></h3>
+</article>
+<article class="sec l3" id="s-spec-6-1" data-ref="SPEC §6.1" data-label="§6.1 Two steps" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§6.1</span><span class="sec-title">Two steps</span></h4>
+<div class="sec-body"><p>Everything derived comes from two pure steps.</p>
+<ol>
+<li><strong>Scene step.</strong> <code>scene_step(scene text, hand-over, confirmed names, decisions that
+   touch names, versions) → scene result</code> (mentions, appearances, candidates, scene
+   card, facts). It reads the text of one scene and nothing else.
+   The <strong>hand-over</strong> is a few lines taken from the previous scene's card: point of view,
+   place, story time and who was present at its end. It solves scenes that only say
+   "him". It is an input like any other, inside the fingerprint, so both build modes
+   stay equal. Because it changes rarely, editing one scene seldom reaches the next
+   (early cutoff). What a scene still cannot resolve is recorded as unresolved ("a man,
+   not named") and the join step matches it with the scenes around it.</li>
+<li><strong>Join step.</strong> <code>join(all scene results in book order, confirmed names, decisions,
+   versions) → entries, summaries, book card, portraits, findings</code>. It never reads the
+   text.</li>
+</ol>
+<p>Inside each step, every record is a function of its inputs only: no clock, no random
+choice, no dependence on which scene was processed first. Sets are sorted before use.
+Ids are made from content (section 4).</p></div>
+<div class="note" data-for="s-spec-6-1"><label class="note-head" for="n-s-spec-6-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §6.1</span></label><textarea class="note-ta" data-key="s-spec-6-1" id="n-s-spec-6-1" data-label="§6.1 Two steps" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-6-2" data-ref="SPEC §6.2" data-label="§6.2 Fingerprints decide what is out of date" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§6.2</span><span class="sec-title">Fingerprints decide what is out of date</span></h4>
+<div class="sec-body"><p>Each record stores the fingerprint of its inputs. When anything changes, Libreto
+recomputes fingerprints from the bottom up (paragraph, scene, chapter, book; entry from
+its scene results) using plain code. A record whose stored fingerprint differs from the
+new one is out of date and is remade whole (IX-2). Records whose sources disappear are
+dropped with them; there is nothing to clean afterwards.</p>
+<p>This is the same method build systems and code editors use (1.1, Salsa): work is reused
+only when its inputs are identical, so reuse can never change a result. Two refinements
+from the same source:</p>
+<ul>
+<li><strong>Early cutoff.</strong> When a record is remade and comes out equal to the old one, nothing
+  above it is remade. Fixing a comma changes the paragraph's text, so plain
+  code updates its offsets and search at once; but if the text sent to the model is the
+  same once spaces and typographic quotes are normalized, the stored model answer is
+  reused and no call is made. Punctuation that can change meaning (a comma, a question
+  mark) is part of the model's input. A scene edit whose new scene card equals
+  the old one costs one small call and no chapter, book or portrait call.</li>
+<li><strong>Durability.</strong> Inputs are grouped by how often they change: the text (every
+  keystroke), notes, decisions and confirmed names (a few times a day), settings and
+  versions (rarely). A keystroke only checks what depends on the text.</li>
+</ul>
+<p><strong>Small edits wait.</strong> When the words of a scene changed by less than 2 % and no name
+changed, its new scene step waits for idle or the end of the session instead of running
+on leaving the scene. The scene card is marked "slightly out of date" meanwhile. Once
+the queue is empty the Index is again exactly what a full pass would give (IX-3); in
+between, it is a little behind, never wrong in a different way.</p></div>
+<div class="note" data-for="s-spec-6-2"><label class="note-head" for="n-s-spec-6-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §6.2</span></label><textarea class="note-ta" data-key="s-spec-6-2" id="n-s-spec-6-2" data-label="§6.2 Fingerprints decide what is out of date" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-6-3" data-ref="SPEC §6.3" data-label="§6.3 Model answers are remembered by fingerprint" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§6.3</span><span class="sec-title">Model answers are remembered by fingerprint</span></h4>
+<div class="sec-body"><p>Model answers are not deterministic: asking twice may give different words. So every
+AI result is stored under the fingerprint of what was sent. Asking again with the same
+fingerprint reuses the stored answer instead of calling the model. This is what makes
+IX-3 hold with a real model, and it is also the largest saving of tokens: undoing an
+edit, or editing a scene and putting it back, costs nothing.</p></div>
+<div class="note" data-for="s-spec-6-3"><label class="note-head" for="n-s-spec-6-3"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §6.3</span></label><textarea class="note-ta" data-key="s-spec-6-3" id="n-s-spec-6-3" data-label="§6.3 Model answers are remembered by fingerprint" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-6-4" data-ref="SPEC §6.4" data-label="§6.4 Growing step by step equals a full pass" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§6.4</span><span class="sec-title">Growing step by step equals a full pass</span></h4>
+<div class="sec-body"><p>Given 6.1 to 6.3, the Index built by any sequence of edits equals the Index built in
+one pass over the final text, record for record, ignoring only the <code>made</code> time. Two
+cases differ on purpose, and both are visible to the writer:</p>
+<ul>
+<li><strong>"Rebuild the Index, asking again"</strong> (Tools) forgets stored model answers and asks
+  anew. Results may be worded differently. The cost is shown first.</li>
+<li><strong>A new version</strong> of a producer or of the instructions changes fingerprints, so the
+  affected records are remade (section 14).</li>
+</ul>
+<p>The test that proves IX-3 is in section 15.1.</p></div>
+<div class="note" data-for="s-spec-6-4"><label class="note-head" for="n-s-spec-6-4"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §6.4</span></label><textarea class="note-ta" data-key="s-spec-6-4" id="n-s-spec-6-4" data-label="§6.4 Growing step by step equals a full pass" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-6-5" data-ref="SPEC §6.5" data-label="§6.5 Ordering, idle work and interruptions" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§6.5</span><span class="sec-title">Ordering, idle work and interruptions</span></h4>
+<div class="sec-body"><ul>
+<li>Work is queued by priority: what the writer is looking at, then the scene they just
+  left, then summaries above it, then the rest of the book in reading order.</li>
+<li>Idle means no typing or clicking for two minutes, or the window in the background for
+  two minutes. A quick switch to another window is not idle.</li>
+<li>Every job checks, before saving, that the fingerprint of its inputs is still the
+  current one. If the scene changed while the model was working, the result is stored
+  under its own fingerprint (it may be useful after an Undo) but not shown, and the
+  scene is queued again.</li>
+<li>Each scene result and each join record is saved in its own transaction. A crash
+  loses at most the job that was running; on restart, the queue is rebuilt from the
+  fingerprints.</li>
+<li>Libreto also compares the Index with the text when idle (round 4). A mismatch is
+  logged and fixed by remaking the records involved.</li>
+</ul></div>
+<div class="note" data-for="s-spec-6-5"><label class="note-head" for="n-s-spec-6-5"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §6.5</span></label><textarea class="note-ta" data-key="s-spec-6-5" id="n-s-spec-6-5" data-label="§6.5 Ordering, idle work and interruptions" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-6-6" data-ref="SPEC §6.6" data-label="§6.6 A journal of changes in the book" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§6.6</span><span class="sec-title">A journal of changes in the book</span></h4>
+<div class="sec-body"><p>Each time a scene step replaces a scene's facts, plain code compares the old and new
+facts and writes what was added and removed to a journal, with the date and the History
+snapshot it belongs to. It costs no AI. History itself (the snapshots of the text) is
+Libreto's, part of the writer's data; the Index only reads it and points at it. So the Prompter can answer "Lena was blonde in
+earlier versions; she is brunette since May 5", and Pending can say when a fact that a
+note relies on disappeared. The journal is kept with the stored model answers (12). If
+it is lost, it can be remade from History snapshots, at the AI cost shown first.</p></div>
+<div class="note" data-for="s-spec-6-6"><label class="note-head" for="n-s-spec-6-6"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §6.6</span></label><textarea class="note-ta" data-key="s-spec-6-6" id="n-s-spec-6-6" data-label="§6.6 A journal of changes in the book" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-7" data-ref="SPEC §7" data-label="§7 What is refreshed when" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§7</span><span class="sec-title">What is refreshed when</span></h3>
+<div class="sec-body"><p>The full table. "Changed" means its fingerprint changed.</p>
+<table>
+<thead>
+<tr>
+<th>Thing</th>
+<th>Refreshed when</th>
+<th>Layer</th>
+<th>Typical calls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search index, mentions, counts, candidates</td>
+<td>1 s after typing stops, for the paragraphs touched</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Appearances</td>
+<td>Same, for the scene touched</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Context pack</td>
+<td>On changing scene, and at the moment of asking</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Scene card and facts</td>
+<td>On leaving a changed scene; at idle for any changed scene not yet done</td>
+<td>1</td>
+<td>1 per scene</td>
+</tr>
+<tr>
+<td>Kind of a new name</td>
+<td>With the scene card of the scene where it first appears</td>
+<td>1</td>
+<td>0 extra</td>
+</tr>
+<tr>
+<td>Note filing</td>
+<td>On closing a note that changed</td>
+<td>1</td>
+<td>1 small</td>
+</tr>
+<tr>
+<td>Chapter summary</td>
+<td>When a scene card under it changed</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Book card</td>
+<td>When a chapter summary changed, at most once per session unless asked</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Portrait</td>
+<td>When a fact or scene card it rests on changed, and the entry is listed (not folded); at idle or when the page is opened</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Contradiction candidates</td>
+<td>When a fact is added or changed</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Contradiction verdict</td>
+<td>When a new candidate pair appears</td>
+<td>2</td>
+<td>1 per batch</td>
+</tr>
+<tr>
+<td>Wish state</td>
+<td>When a scene changes that mentions what the wish is about</td>
+<td>2</td>
+<td>1 per batch</td>
+</tr>
+<tr>
+<td>Whole check of Index against text</td>
+<td>At idle, once per session</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>Batches: layer 2 checks of the same kind are sent together, up to a size limit, when
+idle.</p></div>
+<div class="note" data-for="s-spec-7"><label class="note-head" for="n-s-spec-7"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §7</span></label><textarea class="note-ta" data-key="s-spec-7" id="n-s-spec-7" data-label="§7 What is refreshed when" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2 bare" id="s-spec-8" data-ref="SPEC §8" data-label="§8 Names and the Canon" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§8</span><span class="sec-title">Names and the Canon</span></h3>
+</article>
+<article class="sec l3" id="s-spec-8-1" data-ref="SPEC §8.1" data-label="§8.1 Finding candidates (layer 0)" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§8.1</span><span class="sec-title">Finding candidates (layer 0)</span></h4>
+<div class="sec-body"><p>Plain code notices a <strong>candidate</strong>: a capitalized word or group of words that appears
+at least twice and not only at the start of sentences, or any form already in the
+confirmed list. The only language-dependent part is a short list of common words per
+language (articles, weekdays, months) that are never candidates. Plain code does not
+decide what a candidate is (round 4).</p></div>
+<div class="note" data-for="s-spec-8-1"><label class="note-head" for="n-s-spec-8-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §8.1</span></label><textarea class="note-ta" data-key="s-spec-8-1" id="n-s-spec-8-1" data-label="§8.1 Finding candidates (layer 0)" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-8-2" data-ref="SPEC §8.2" data-label="§8.2 Typing them (layer 1)" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§8.2</span><span class="sec-title">Typing them (layer 1)</span></h4>
+<div class="sec-body"><p>The scene step proposes, for each candidate in the scene, a kind (character, place,
+object, group, other, or not a name) and possible links (alias of, same as). It also
+finds names without capitals, such as "the golden cross", when the text treats them
+as names. Until the writer or the rules confirm one, it shows quietly as "new name?".</p>
+<p>Dates are not entries in v1: they are kept as story time (4.2) and found by search.
+"Moments" as Canon entries, with their own page, come with the timeline module.</p></div>
+<div class="note" data-for="s-spec-8-2"><label class="note-head" for="n-s-spec-8-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §8.2</span></label><textarea class="note-ta" data-key="s-spec-8-2" id="n-s-spec-8-2" data-label="§8.2 Typing them (layer 1)" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-8-3" data-ref="SPEC §8.3" data-label="§8.3 Confirming" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§8.3</span><span class="sec-title">Confirming</span></h4>
+<div class="sec-body"><p>A name becomes confirmed when the writer confirms it, or automatically when it is
+proposed with the same kind in three or more scenes and the writer has not said
+otherwise (settled in v1 review), with a quiet line and Undo. Confirmed names, their aliases, kind and picture are the
+writer's data (IX-1).</p></div>
+<div class="note" data-for="s-spec-8-3"><label class="note-head" for="n-s-spec-8-3"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §8.3</span></label><textarea class="note-ta" data-key="s-spec-8-3" id="n-s-spec-8-3" data-label="§8.3 Confirming" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-8-4" data-ref="SPEC §8.4" data-label="§8.4 Merging and separating" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§8.4</span><span class="sec-title">Merging and separating</span></h4>
+<div class="sec-body"><p>"Same as" and "not the same as" are decisions (section 10). Aliases are matched as
+whole words, longest form first. A title ("the inspector") counts as a mention only in
+scenes that also name the entry, or where the writer linked the title to it.</p>
+<p>When the scene step is unsure whether two names are one person ("Jackson" and "the
+inspector"), Libreto asks, as a quiet question in Pending: "Are Jackson and the
+inspector the same person?" Yes / No / Not yet known. The answer is a decision. It asks
+only when unsure, and at most a few at a time.</p></div>
+<div class="note" data-for="s-spec-8-4"><label class="note-head" for="n-s-spec-8-4"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §8.4</span></label><textarea class="note-ta" data-key="s-spec-8-4" id="n-s-spec-8-4" data-label="§8.4 Merging and separating" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-8-5" data-ref="SPEC §8.5" data-label="§8.5 Listed and folded" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§8.5</span><span class="sec-title">Listed and folded</span></h4>
+<div class="sec-body"><p>Each entry gets a weight from plain code: mentions, scenes it appears in, scenes where
+it speaks or is the point of view. The Canon lists entries by weight and folds the rest
+under "Minor (n)". The cut is the smallest of: the top 30, or the entries that together
+hold 90 % of all mentions. The writer can pin a minor entry up or send a listed one down;
+both are decisions. Every entry, listed or folded, is found by search and by clicking it
+in the text.</p></div>
+<div class="note" data-for="s-spec-8-5"><label class="note-head" for="n-s-spec-8-5"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §8.5</span></label><textarea class="note-ta" data-key="s-spec-8-5" id="n-s-spec-8-5" data-label="§8.5 Listed and folded" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-8-6" data-ref="SPEC §8.6" data-label="§8.6 Gone from the book" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§8.6</span><span class="sec-title">Gone from the book</span></h4>
+<div class="sec-body"><p>When no mention of a confirmed name is left, its entry moves to "No longer in the book"
+with its picture and aliases, and comes back intact if the name is written again.</p></div>
+<div class="note" data-for="s-spec-8-6"><label class="note-head" for="n-s-spec-8-6"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §8.6</span></label><textarea class="note-ta" data-key="s-spec-8-6" id="n-s-spec-8-6" data-label="§8.6 Gone from the book" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-8-7" data-ref="SPEC §8.7" data-label="§8.7 Misspelled names" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§8.7</span><span class="sec-title">Misspelled names</span></h4>
+<div class="sec-body"><p>Plain code compares every candidate with the confirmed names. A rare form one or two
+letters away from a frequent confirmed name ("Lnea", "Lean" beside "Lena") becomes a
+point "Possible typo: Lnea → Lena", with one-click fix as a suggestion. Real near-pairs
+(Lena and Elena) are settled with "Not a typo", a decision.</p></div>
+<div class="note" data-for="s-spec-8-7"><label class="note-head" for="n-s-spec-8-7"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §8.7</span></label><textarea class="note-ta" data-key="s-spec-8-7" id="n-s-spec-8-7" data-label="§8.7 Misspelled names" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-8-8" data-ref="SPEC §8.8" data-label="§8.8 A character renamed by hand" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§8.8</span><span class="sec-title">A character renamed by hand</span></h4>
+<div class="sec-body"><p>If the mentions of a confirmed name disappear and a new candidate appears in the same
+paragraphs, at the same places, plain code sees a rename. Libreto offers "Did you
+rename Kit to Kip?"; yes moves the entry, its picture, aliases and decisions to the new
+name. Renaming with Libreto's own command does this directly.</p></div>
+<div class="note" data-for="s-spec-8-8"><label class="note-head" for="n-s-spec-8-8"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §8.8</span></label><textarea class="note-ta" data-key="s-spec-8-8" id="n-s-spec-8-8" data-label="§8.8 A character renamed by hand" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-8-9" data-ref="SPEC §8.9" data-label="§8.9 Two entries with the same name" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§8.9</span><span class="sec-title">Two entries with the same name</span></h4>
+<div class="sec-body"><p>Allowed: two characters can both be "Juan", or both "the policeman". Entries have ids,
+and names are not unique. In the Canon and in answers they are told apart by a label:
+"Policeman 1", "Policeman 2" by default, which the writer can change ("the young
+policeman"). The label is the writer's data; the text is not touched. When the writer says there are two (a "not the same" decision, splitting the
+entry), the scene step tells which one each mention is, from context; unclear mentions
+are left to the writer as a quiet question.</p></div>
+<div class="note" data-for="s-spec-8-9"><label class="note-head" for="n-s-spec-8-9"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §8.9</span></label><textarea class="note-ta" data-key="s-spec-8-9" id="n-s-spec-8-9" data-label="§8.9 Two entries with the same name" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2 bare" id="s-spec-9" data-ref="SPEC §9" data-label="§9 Facts, contradictions and wishes" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§9</span><span class="sec-title">Facts, contradictions and wishes</span></h3>
+</article>
+<article class="sec l3" id="s-spec-9-1" data-ref="SPEC §9.1" data-label="§9.1 Possible contradictions" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§9.1</span><span class="sec-title">Possible contradictions</span></h4>
+<div class="sec-body"><p>Models are still poor at finding contradictions in long texts by themselves. So:</p>
+<ol>
+<li><strong>Narrow with plain code.</strong> A candidate pair is two facts with the same subject and
+   property (and object, for relations), different normalized values, and either kind
+   <code>trait</code>, or kind <code>state</code> with overlapping or unknown story time.</li>
+<li><strong>Judge with the large model.</strong> The pair is sent with its source paragraphs and
+   their scene cards only. The model answers one of: contradiction, change explained by
+   the story, not the same thing, cannot tell. Only "contradiction" becomes a point in
+   Pending, and every point quotes both passages, so the writer judges it in one look.</li>
+<li><strong>Respect decisions.</strong> Before showing it, the point is compared with dismissed
+   points by subject and kind (section 10).</li>
+</ol>
+<p>Contradictions that need reasoning across several facts (someone in two places on the
+same night) are found the same way when the facts use the shared <code>where</code> property with
+story time; reasoning beyond that is out of scope for v1.</p></div>
+<div class="note" data-for="s-spec-9-1"><label class="note-head" for="n-s-spec-9-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §9.1</span></label><textarea class="note-ta" data-key="s-spec-9-1" id="n-s-spec-9-1" data-label="§9.1 Possible contradictions" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-9-2" data-ref="SPEC §9.2" data-label="§9.2 One character, two names" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§9.2</span><span class="sec-title">One character, two names</span></h4>
+<div class="sec-body"><p>Beyond typos (8.7), a character may be called by two different full names in
+different places: the lawyer is "Arturo Gómez" in chapter 2 and "Rogelio Sánchez" in
+chapter 11. Plain code narrows the candidates: two entries that share a role that only
+one person should hold (the same <code>occupation</code> with the same <code>object</code>, as "lawyer of
+Lena", or the same family relation, as "Lena's father"), that never appear in the same
+scene, and whose scenes do not overlap. The large model then reads both with their
+scenes and answers: same character, different characters, or cannot tell. "Same
+character" becomes a point in Pending quoting both places, with "Use one name" as a
+suggestion. The answer is a decision, so a "different characters" never comes back. The
+gold index (15.3) seeds cases of this kind.</p></div>
+<div class="note" data-for="s-spec-9-2"><label class="note-head" for="n-s-spec-9-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §9.2</span></label><textarea class="note-ta" data-key="s-spec-9-2" id="n-s-spec-9-2" data-label="§9.2 One character, two names" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-9-3" data-ref="SPEC §9.3" data-label="§9.3 Wishes" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§9.3</span><span class="sec-title">Wishes</span></h4>
+<div class="sec-body"><p>A wish is a note with a To do about the text ("By chapter 10 the reader must know that
+Lena fears water"). When a scene changes that mentions what the wish is about, the large
+model reads the wish with the relevant scene cards and facts and answers: still open,
+looks done (with the paragraphs), or at risk (with the reason). "Looks done" marks the
+To do done with a one-line notice and Undo (round 2, notes that look after themselves).</p></div>
+<div class="note" data-for="s-spec-9-3"><label class="note-head" for="n-s-spec-9-3"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §9.3</span></label><textarea class="note-ta" data-key="s-spec-9-3" id="n-s-spec-9-3" data-label="§9.3 Wishes" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-10" data-ref="SPEC §10" data-label="§10 The writer's decisions" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§10</span><span class="sec-title">The writer's decisions</span></h3>
+<div class="sec-body"><p>Kept in <code>canon/decisions.yaml</code>, one entry each, with its date:</p>
+<table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>Recorded as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Confirm a name, set its kind</td>
+<td>In <code>canon/names.yaml</code>, with a stable entry id; the name and label are only for display</td>
+</tr>
+<tr>
+<td>Alias of, same as, not the same as</td>
+<td>Pair of entry ids</td>
+</tr>
+<tr>
+<td>Pin up, send down</td>
+<td>Entry id and choice</td>
+</tr>
+<tr>
+<td>Dismiss a point</td>
+<td>Subject (entries involved, property) and kind</td>
+</tr>
+<tr>
+<td>Don't suggest this kind of thing</td>
+<td>Kind, optionally limited to one entry</td>
+</tr>
+<tr>
+<td>Wish done or reopened</td>
+<td>Note id</td>
+</tr>
+</tbody>
+</table>
+<p><strong>How a dismissal is matched.</strong> A new point is hidden if a dismissal exists with the
+same kind and the same subject: the same entries and the same property, whatever the
+values and wording. Dismissed points are visible again only from Pending ▸ Dismissed,
+where a dismissal can be undone.</p>
+<p>Decisions are inputs of the join step (and of the scene step, for those about names),
+so they are applied again after every rebuild (IX-4).</p></div>
+<div class="note" data-for="s-spec-10"><label class="note-head" for="n-s-spec-10"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §10</span></label><textarea class="note-ta" data-key="s-spec-10" id="n-s-spec-10" data-label="§10 The writer's decisions" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2 bare" id="s-spec-11" data-ref="SPEC §11" data-label="§11 Answering the writer" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§11</span><span class="sec-title">Answering the writer</span></h3>
+</article>
+<article class="sec l3" id="s-spec-11-1" data-ref="SPEC §11.1" data-label="§11.1 The package of each question" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§11.1</span><span class="sec-title">The package of each question</span></h4>
+<div class="sec-body"><p>Every question sends a fresh, short package (round 4): the book card; Libreto's own
+summary of the conversation so far; the last few exchanges; the context pack; and the
+question. The provider's session is discarded afterwards. The model can ask for more
+through Libreto's commands. These are tool calls inside the same answer, not a new turn
+of the conversation: the writer sees one answer. Each round trip is one more model call,
+counted in the cost; an answer may make at most three, and the pack is built so that
+most answers need none.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Returns</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>search(words)</code></td>
+<td>Paragraphs and notes, with their place</td>
+</tr>
+<tr>
+<td><code>entry(name or id)</code></td>
+<td>Entry, aliases, appearances, facts, portrait; all of them if the name is shared</td>
+</tr>
+<tr>
+<td><code>scene(id)</code></td>
+<td>Scene card</td>
+</tr>
+<tr>
+<td><code>paragraphs(ids)</code></td>
+<td>The text of those paragraphs</td>
+</tr>
+<tr>
+<td><code>facts(subject, property?)</code></td>
+<td>Facts with sources</td>
+</tr>
+<tr>
+<td><code>notes(about?)</code></td>
+<td>Notes and their To do state</td>
+</tr>
+<tr>
+<td><code>pending(kind?)</code></td>
+<td>Open points</td>
+</tr>
+</tbody>
+</table>
+<p>Every command result has a size limit and says when it was cut.</p></div>
+<div class="note" data-for="s-spec-11-1"><label class="note-head" for="n-s-spec-11-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §11.1</span></label><textarea class="note-ta" data-key="s-spec-11-1" id="n-s-spec-11-1" data-label="§11.1 The package of each question" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-11-2" data-ref="SPEC §11.2" data-label="§11.2 The context pack follows the writer" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§11.2</span><span class="sec-title">The context pack follows the writer</span></h4>
+<div class="sec-body"><p>The pack holds: the current scene's card, the entries it mentions (one line each plus
+their facts in this scene), the notes and pending points about them, and the paragraph
+or selection under the cursor.</p>
+<p>Round 3 asked whether the pack should follow every paragraph. The answer is yes, because it
+costs nothing: the pack is built by plain code from the Index in milliseconds and no
+model is involved until the writer asks. The scene part is prepared on changing scene;
+the paragraph part is added at the moment of asking. Target: pack ready in under 50 ms
+(section 12). The measurement in the technical test confirms or corrects this.</p></div>
+<div class="note" data-for="s-spec-11-2"><label class="note-head" for="n-s-spec-11-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §11.2</span></label><textarea class="note-ta" data-key="s-spec-11-2" id="n-s-spec-11-2" data-label="§11.2 The context pack follows the writer" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-11-3" data-ref="SPEC §11.3" data-label="§11.3 Which model answers" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§11.3</span><span class="sec-title">Which model answers</span></h4>
+<div class="sec-body"><p>The rules look at what a question touches, never at its words (IX-7). As in LightRAG
+(1.1), a question is answered at one of two levels: specific (entries, scenes,
+paragraphs) or broad (chapter summaries, the book card).</p>
+<ul>
+<li><strong>Small model</strong> if the pack and one command round can answer it: one entry, one
+  scene, a lookup.</li>
+<li><strong>Large model</strong> if it touches several chapters or the whole book, asks for a
+  judgement, or the small model hands over (it may answer "I need the large model").</li>
+<li>The writer can always pick the large model for one question.</li>
+</ul>
+<p>Most questions are answered in one call, and the answer is shown as it is written.</p></div>
+<div class="note" data-for="s-spec-11-3"><label class="note-head" for="n-s-spec-11-3"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §11.3</span></label><textarea class="note-ta" data-key="s-spec-11-3" id="n-s-spec-11-3" data-label="§11.3 Which model answers" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-12" data-ref="SPEC §12" data-label="§12 Storage and performance" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§12</span><span class="sec-title">Storage and performance</span></h3>
+<div class="sec-body"><p><strong>Where.</strong> The Index is a single SQLite database with its full-text search, in the
+computer's cache folder, keyed by the book's own id (round 3: the book's identity is
+inside its files), as <code>storage.md</code> §9 decided. Nothing derived is written into the
+book's folder, so cloud backup of the book never copies a database while it changes.</p>
+<p><strong>What is backed up.</strong> The database is not backed up and does not need to be: it is
+remade from the book. The paid part is different. Stored model answers (6.3) and the
+journal (6.6) are kept <strong>inside the book's folder</strong>, in <code>.libreto-ai/</code>, as files that
+are only ever added to, one per scene and kind. Files that only grow are safe for cloud
+backup, so they travel with the book: another computer or a restored backup does not
+pay again. A Book setting, "Keep AI work with the book", is on by default; off, they stay
+only on this computer and out of the one-file copy. Conversations are a separate
+choice: "Include conversations in the copy", off by default.</p>
+<p><strong>Targets</strong> on a reference laptop (to be fixed in the technical test), for a book of
+150,000 words:</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Layer 0 after a paragraph edit</td>
+<td>under 100 ms</td>
+</tr>
+<tr>
+<td>Search results</td>
+<td>under 100 ms</td>
+</tr>
+<tr>
+<td>Context pack ready</td>
+<td>under 50 ms</td>
+</tr>
+<tr>
+<td>Canon page opens (stored portrait)</td>
+<td>under 100 ms</td>
+</tr>
+<tr>
+<td>First layer 0 pass of the whole book</td>
+<td>under 5 s</td>
+</tr>
+<tr>
+<td>Scene step with the local model, 3,000-word scene</td>
+<td>under 60 s, in the background</td>
+</tr>
+<tr>
+<td>Index size on disk</td>
+<td>under 50 MB, model answers included</td>
+</tr>
+</tbody>
+</table></div>
+<div class="note" data-for="s-spec-12"><label class="note-head" for="n-s-spec-12"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §12</span></label><textarea class="note-ta" data-key="s-spec-12" id="n-s-spec-12" data-label="§12 Storage and performance" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2 bare" id="s-spec-13" data-ref="SPEC §13" data-label="§13 Cost, limit and privacy" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§13</span><span class="sec-title">Cost, limit and privacy</span></h3>
+</article>
+<article class="sec l3" id="s-spec-13-1" data-ref="SPEC §13.1" data-label="§13.1 Calls per action" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§13.1</span><span class="sec-title">Calls per action</span></h4>
+<div class="sec-body"><p>Estimates, to be replaced by measurements from the technical test. A Spanish word is
+about 1.5 tokens. Scenes of 2,000 words.</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Model</th>
+<th>Input tokens</th>
+<th>Output tokens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scene step</td>
+<td>small</td>
+<td>~5,000</td>
+<td>~800</td>
+</tr>
+<tr>
+<td>Note filing</td>
+<td>small</td>
+<td>~1,500</td>
+<td>~100</td>
+</tr>
+<tr>
+<td>Chapter summary</td>
+<td>large</td>
+<td>~3,000</td>
+<td>~250</td>
+</tr>
+<tr>
+<td>Book card</td>
+<td>large</td>
+<td>~6,000</td>
+<td>~800</td>
+</tr>
+<tr>
+<td>Portrait</td>
+<td>large</td>
+<td>~3,000</td>
+<td>~500</td>
+</tr>
+<tr>
+<td>Contradiction batch (10 pairs)</td>
+<td>large</td>
+<td>~8,000</td>
+<td>~600</td>
+</tr>
+<tr>
+<td>A question</td>
+<td>small or large</td>
+<td>6,000–12,000</td>
+<td>~500</td>
+</tr>
+</tbody>
+</table>
+<p><strong>First full Index of a 90,000-word book</strong> (45 scenes, 20 chapters, 15 listed entries):
+about 300,000 input and 50,000 output tokens; most of it is the scene steps. With the
+local model, layer 1 costs nothing and only about 100,000 tokens go to the large model.</p>
+<p><strong>A day of writing</strong> (three scenes changed, ten questions): about 120,000 input and
+10,000 output tokens, nearly all from the questions.</p>
+<p><strong>Money, for a rough idea.</strong> At pay-per-use prices of about 1 $ per million input and
+5 $ per million output tokens for a small model, and five times that for a large one:
+first full Index about 1 to 3 $, a day of writing about 0.30 to 0.60 $. On a
+subscription (ChatGPT sign-in, Claude through Claude Code) the same tokens count against
+the plan's usage instead of money.</p></div>
+<div class="note" data-for="s-spec-13-1"><label class="note-head" for="n-s-spec-13-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §13.1</span></label><textarea class="note-ta" data-key="s-spec-13-1" id="n-s-spec-13-1" data-label="§13.1 Calls per action" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-13-2" data-ref="SPEC §13.2" data-label="§13.2 The monthly limit" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§13.2</span><span class="sec-title">The monthly limit</span></h4>
+<div class="sec-body"><ul>
+<li>The writer sets a monthly limit in Book settings, in tokens or, for pay-per-use, in
+  money. Libreto counts every call it makes.</li>
+<li>Any job estimated above 5 % of the limit (or a first full Index) shows its estimate
+  and waits for a yes.</li>
+<li>At 80 % a quiet notice appears. At 100 %, every remote AI call stops, questions
+  included, until the writer raises the limit or the month ends; the notice offers
+  "Raise the limit" in one click. Layer 0, and layer 1 on a local model, go on as always.</li>
+<li>The cost of each answer is visible on hover.</li>
+</ul></div>
+<div class="note" data-for="s-spec-13-2"><label class="note-head" for="n-s-spec-13-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §13.2</span></label><textarea class="note-ta" data-key="s-spec-13-2" id="n-s-spec-13-2" data-label="§13.2 The monthly limit" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-13-3" data-ref="SPEC §13.3" data-label="§13.3 What leaves the computer" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§13.3</span><span class="sec-title">What leaves the computer</span></h4>
+<div class="sec-body"><p>Only the package of a call, sent to the provider the writer chose. With a local model,
+layer 1 sends nothing. The first full Index with a remote model sends the whole book
+scene by scene, so its confirmation says so in plain words.</p></div>
+<div class="note" data-for="s-spec-13-3"><label class="note-head" for="n-s-spec-13-3"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §13.3</span></label><textarea class="note-ta" data-key="s-spec-13-3" id="n-s-spec-13-3" data-label="§13.3 What leaves the computer" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-14" data-ref="SPEC §14" data-label="§14 Versions and upgrades" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§14</span><span class="sec-title">Versions and upgrades</span></h3>
+<div class="sec-body"><ul>
+<li>The database carries a schema version; a Libreto that finds an older one rebuilds
+  the Index from the book, reusing stored model answers whose fingerprint still
+  matches, which is all of them unless instructions changed.</li>
+<li>Each producer (layer 0 code, layer 1 instructions, layer 2 instructions) has a version
+  inside the fingerprint. A new version makes its records out of date.</li>
+<li>Out-of-date records that cost AI are remade little by little, as scenes are visited,
+  or all at once if the writer asks; if that costs AI use, Libreto says how much first
+  (round 4).</li>
+<li>When an upgrade, or a change of AI, leaves more than a tenth of the AI work out of
+  date, a one-line notice says so, with the cost: "Update now", "Little by little" or
+  "Later".</li>
+<li>The book's files are changed by an upgrade only to add (a new folder, a new field),
+  after a backup (IX-9).</li>
+</ul></div>
+<div class="note" data-for="s-spec-14"><label class="note-head" for="n-s-spec-14"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §14</span></label><textarea class="note-ta" data-key="s-spec-14" id="n-s-spec-14" data-label="§14 Versions and upgrades" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2 bare" id="s-spec-15" data-ref="SPEC §15" data-label="§15 Proof" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§15</span><span class="sec-title">Proof</span></h3>
+</article>
+<article class="sec l3" id="s-spec-15-1" data-ref="SPEC §15.1" data-label="§15.1 Tests of the rules (run in CI, no AI needed)" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§15.1</span><span class="sec-title">Tests of the rules (run in CI, no AI needed)</span></h4>
+<div class="sec-body"><p>The model is replaced by a deterministic stand-in whose answer is a function of what it
+receives.</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Proves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Same result</strong>: build the test book by random sequences of edits (type, delete, move scenes, split and merge, undo) and build the final text in one pass; compare every record except <code>made</code></td>
+<td>IX-3</td>
+</tr>
+<tr>
+<td><strong>No leftovers</strong>: delete every mention of an entry, or a whole chapter; nothing derived refers to a missing paragraph</td>
+<td>IX-2</td>
+</tr>
+<tr>
+<td><strong>Decisions survive</strong>: dismiss, confirm, pin; throw the Index away; rebuild; same decisions applied, same points hidden</td>
+<td>IX-4</td>
+</tr>
+<tr>
+<td><strong>Files untouched</strong>: hash the writer's files (text, notes, <code>canon/</code>, reviews, settings) before and after any Index operation; <code>.libreto-ai/</code> may only gain files</td>
+<td>IX-1</td>
+</tr>
+<tr>
+<td><strong>No AI</strong>: with no model, search, candidates, mentions and counts are complete</td>
+<td>IX-5</td>
+</tr>
+<tr>
+<td><strong>Language</strong>: the same routing and staleness on the Spanish and English test books</td>
+<td>IX-7</td>
+</tr>
+<tr>
+<td><strong>Limit</strong>: a simulated month of use never passes the limit; jobs above 5 % wait</td>
+<td>IX-10</td>
+</tr>
+<tr>
+<td><strong>Interrupted</strong>: kill the process during each kind of job; restart; result equals a clean build</td>
+<td>6.5</td>
+</tr>
+</tbody>
+</table>
+<p>The test books are public-domain novels, one Spanish and one English, with their scenes
+marked, plus a short invented book with known names, facts, seeded contradictions and
+wishes.</p></div>
+<div class="note" data-for="s-spec-15-1"><label class="note-head" for="n-s-spec-15-1"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §15.1</span></label><textarea class="note-ta" data-key="s-spec-15-1" id="n-s-spec-15-1" data-label="§15.1 Tests of the rules (run in CI, no AI needed)" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-15-2" data-ref="SPEC §15.2" data-label="§15.2 Speed" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§15.2</span><span class="sec-title">Speed</span></h4>
+<div class="sec-body"><p>The targets of section 12, measured on the reference laptop at each release.</p></div>
+<div class="note" data-for="s-spec-15-2"><label class="note-head" for="n-s-spec-15-2"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §15.2</span></label><textarea class="note-ta" data-key="s-spec-15-2" id="n-s-spec-15-2" data-label="§15.2 Speed" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-15-3" data-ref="SPEC §15.3" data-label="§15.3 Quality (needs a model; run in the technical test and before each release)" data-part="Index Spec">
+<h4 class="sec-h"><span class="chip">§15.3</span><span class="sec-title">Quality (needs a model; run in the technical test and before each release)</span></h4>
+<div class="sec-body"><p><strong>The gold index.</strong> For two public-domain novels (one Spanish, one English) and the
+invented book, a reference Index is made by hand: the large model works slowly, in
+several passes, with the whole book, and a person checks a sample. This is a one-off
+cost of roughly 1 to 2 million tokens per novel. Libreto's own Index is then compared
+with it, record by record; every gap becomes a test or a change in the instructions,
+and new ideas go to the backlog. It is redone when the instructions change a lot.</p>
+<p>Measured against the gold index:</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>First target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Names found (recall) / correct (precision)</td>
+<td>95 % / 90 %</td>
+</tr>
+<tr>
+<td>Kind of name correct</td>
+<td>90 %</td>
+</tr>
+<tr>
+<td>Facts correct, with the right source paragraph</td>
+<td>85 %</td>
+</tr>
+<tr>
+<td>Seeded contradictions found / points that are right / false points per 100 pages</td>
+<td>55 % / 85 % / at most 2</td>
+</tr>
+<tr>
+<td>Wish states correct</td>
+<td>80 %</td>
+</tr>
+<tr>
+<td>Questions from a fixed list answered correctly</td>
+<td>85 %</td>
+</tr>
+</tbody>
+</table>
+<p>The contradiction targets follow the best published result on long stories (1.1,
+ConStory-Bench: 55 % found, 88 % right). Precision comes first: a writer forgives a
+missed point more than a wrong one.</p>
+<p>We also run ConStory-Bench's own method (one model reading the whole text) on our test
+books as the baseline to beat. Our expected advantage is on long books: comparing stored
+facts does not depend on how much text a model can read at once. Our limit is extraction:
+a fact the scene step misses is never compared. Both are measured, not assumed.</p>
+<p>These numbers are also how we choose the local model and the instructions.</p></div>
+<div class="note" data-for="s-spec-15-3"><label class="note-head" for="n-s-spec-15-3"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §15.3</span></label><textarea class="note-ta" data-key="s-spec-15-3" id="n-s-spec-15-3" data-label="§15.3 Quality (needs a model; run in the technical test and before each release)" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-16" data-ref="SPEC §16" data-label="§16 What other parts of Libreto get from it" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§16</span><span class="sec-title">What other parts of Libreto get from it</span></h3>
+<div class="sec-body"><p>The Index is a package of its own (<code>libreto-index</code>), with no dependency on the app's
+interface, its own tests and its own version. It lives in the libreto repository while
+v1 is built and can move to its own repository unchanged when another program needs it.
+It is used by the app, the command line and Connect Claude alike:
+<code>search</code>, <code>entry</code>, <code>scene</code>, <code>paragraphs</code>, <code>facts</code>, <code>notes</code>, <code>pending</code>, <code>pack</code>,
+<code>estimate(job)</code>, <code>rebuild(ask_again?)</code>, <code>status</code> (queue, what is out of date, spending).
+The app shows the Canon, search, Pending and the Prompter from these calls only.</p></div>
+<div class="note" data-for="s-spec-16"><label class="note-head" for="n-s-spec-16"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §16</span></label><textarea class="note-ta" data-key="s-spec-16" id="n-s-spec-16" data-label="§16 What other parts of Libreto get from it" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-17" data-ref="SPEC §17" data-label="§17 Questions for the reviewer" data-part="Index Spec">
+<h3 class="sec-h"><span class="chip">§17</span><span class="sec-title">Questions for the reviewer</span></h3>
+<div class="sec-body"><p>None new. The four questions of v1 were answered in the review and are now part of the
+text (8.3, 12, 4.3, 7).</p></div>
+<div class="note" data-for="s-spec-17"><label class="note-head" for="n-s-spec-17"><span class="note-ico" aria-hidden="true">✎</span><span class="note-label">Your note</span><span class="note-ref">SPEC §17</span></label><textarea class="note-ta" data-key="s-spec-17" id="n-s-spec-17" data-label="§17 Questions for the reviewer" data-part="Index Spec" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+</section>
+</div>
+
+<input type="file" id="file-import" class="hidden-input" accept=".md,.markdown,.json,.zip,text/markdown,application/json,application/zip,image/*" multiple>
+
+<div class="modal" id="modal">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <h3 id="modal-title">Your notes</h3>
+    <p id="modal-p">Downloaded as a Markdown file. You can also copy the text below and paste it back.</p>
+    <textarea id="modal-ta" readonly></textarea>
+    <div class="modal-actions">
+      <button class="btn primary" id="modal-copy">Copy</button>
+      <button class="btn" id="modal-dl">Download again</button>
+      <button class="btn" id="modal-close">Close</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script>var SPEC_SEED_NOTES={};var SPEC_SEED_PICTURES={};</script>
+<script>
+(function(){
+  var NS = 'libreto-index-spec-v2:';
+  // A reviewed copy (--bake) shows only the notes it was built with: nothing from
+  // this browser's storage, nothing editable.
+  var BAKED = false;
+  var tas = Array.prototype.slice.call(document.querySelectorAll('.note-ta'));
+  // Pictures pasted or dropped onto a note, per note key, as data URLs. Kept in
+  // IndexedDB rather than localStorage: a few screenshots fill localStorage's
+  // ~5 MB, which would then refuse the note text as well.
+  var PICS={},picPending={};
+  // Settles once this browser's stored pictures are read (or cannot be): every
+  // change to a note's pictures waits on it.
+  var picsReady=Promise.resolve();
+  var SEED_PICS=(typeof SPEC_SEED_PICTURES!=='undefined')?SPEC_SEED_PICTURES:{};
+  function hasPics(t){var p=PICS[t.dataset.key];return !!(p&&p.length);}
+  function hasNote(t){return t.value.trim()!==''||hasPics(t);}
+
+  function autoGrow(t){t.style.height='auto';t.style.height=(t.scrollHeight)+'px';}
+  function setFilled(t){var box=t.closest('.note');if(box){box.classList.toggle('filled',hasNote(t));}}
+  function updateCount(){
+    var n=0;tas.forEach(function(t){if(hasNote(t))n++;});
+    var el=document.getElementById('count');if(el){el.textContent=n+' / '+tas.length+' notes';}
+    return n;
+  }
+  var lsOK=true,dirty=false;
+  try{localStorage.setItem('__vs__','1');localStorage.removeItem('__vs__');}catch(e){lsOK=false;}
+  var WARN='⚠ Not saving — tap Save / Export';
+  function nowStamp(){var d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds());}
+  function setState(txt,cls){var el=document.getElementById('savestate');if(el){el.textContent=txt;el.className='savestate '+(cls||'');}}
+  // An edit still inside the 350 ms debounce is saved on the way out, so closing
+  // the page right after typing (no blur) no longer loses it (#541).
+  function flushSaves(){Object.keys(pending).forEach(function(k){clearTimeout(saveTimers[k]);save(pending[k]);});pending={};}
+  window.addEventListener('pagehide',flushSaves);
+  // A picture this browser refused to store exists only in the page: leaving
+  // warns, whatever a text-only copy to the clipboard did to `dirty`.
+  var unstored={},storing={};
+  // A picture still being prepared (picPending) or written (storing) is not yet
+  // kept: closing the page then would drop it, whatever "Saved" says.
+  function picsBusy(){return Object.keys(storing).length>0||Object.keys(picPending).some(function(k){return picPending[k]>0;});}
+  window.addEventListener('beforeunload',function(e){flushSaves();
+    if((!lsOK&&dirty)||Object.keys(unstored).length||picsBusy()){e.preventDefault();e.returnValue='';}});
+
+  var saveTimers={},pending={};
+  function save(t){
+    if(!lsOK){dirty=true;setState(WARN,'warn');return;}
+    var k=NS+t.dataset.key;
+    try{
+      // An empty note is stored as "", not removed: a missing key means "never
+      // touched" and the loader falls back to the seed, so removing it brought a
+      // seeded note back after the reviewer had deliberately cleared it (#477).
+      localStorage.setItem(k,t.value.trim()===''?'':t.value);
+      // A block note keeps its quote beside it, so it still says what it was
+      // about after its paragraph changes (export and re-seed read `<key>~q`).
+      if(t.closest('.bnote')){localStorage.setItem(k+'~q',t.dataset.quote||'');}
+      dirty=true;setState('✓ Saved '+nowStamp(),'ok');
+    }catch(e){dirty=true;lsOK=false;document.getElementById('warnbar').style.display='block';setState(WARN,'warn');}
+  }
+  var SEED=(typeof SPEC_SEED_NOTES!=='undefined')?SPEC_SEED_NOTES:{};
+  function wire(t){
+    // Seed first, then let storage override it. With the read inside the same
+    // try as the seed, a throwing localStorage skipped the seed too and the
+    // reader came up empty exactly when it could save nothing (#477).
+    if(Object.prototype.hasOwnProperty.call(SEED,t.dataset.key)){
+      var sv=SEED[t.dataset.key];if(typeof sv==='string'){t.value=sv;}}
+    if(!BAKED){try{var v=localStorage.getItem(NS+t.dataset.key);if(v!=null){t.value=v;}}catch(e){}}
+    var sp=SEED_PICS[t.dataset.key];
+    if(Array.isArray(sp)&&!PICS[t.dataset.key]){PICS[t.dataset.key]=sp.filter(function(s){return typeof s==='string';});}
+    renderPics(t);
+    autoGrow(t);setFilled(t);
+    if(!BAKED){wirePictureInput(t);}
+    t.addEventListener('input',function(){
+      autoGrow(t);setFilled(t);updateCount();dirty=true;
+      var k=t.dataset.key;pending[k]=t;
+      clearTimeout(saveTimers[k]);
+      saveTimers[k]=setTimeout(function(){delete pending[k];save(t);},350);
+    });
+    t.addEventListener('blur',function(){
+      save(t);
+      // An emptied block note folds away again; its ✎ stays to reopen it.
+      var box=t.closest('.bnote');
+      if(box&&!hasNote(t)&&!picPending[t.dataset.key]){closeBlock(box);}
+    });
+  }
+
+  // ---- Pictures in notes. Ctrl+V of a screenshot, or a picture file dropped on
+  // the field, attaches it to that note: a thumbnail under the field (tap to
+  // enlarge, × to remove), kept in IndexedDB, carried by Save / Export.
+  var PIC_EDGE=1600,PIC_KEEP=300*1024;
+  function picFiles(dt){
+    var out=[];if(!dt)return out;
+    if(dt.items&&dt.items.length){Array.prototype.forEach.call(dt.items,function(it){
+      if(it.kind==='file'&&/^image\//.test(it.type)){var f=it.getAsFile();if(f)out.push(f);}});}
+    else if(dt.files){Array.prototype.forEach.call(dt.files,function(f){if(/^image\//.test(f.type))out.push(f);});}
+    return out;
+  }
+  function hasFiles(dt){return !!dt&&Array.prototype.indexOf.call(dt.types||[],'Files')>=0;}
+  function asDataURL(blob){return new Promise(function(res,rej){var r=new FileReader();
+    r.onload=function(){res(String(r.result));};r.onerror=function(){rej(r.error);};r.readAsDataURL(blob);});}
+  // A full-screen screenshot stays legible at 1600 px on its long edge; a small
+  // picture is kept as it came, and a re-encode stays PNG when that is small
+  // (text and UI compress well in it), JPEG otherwise.
+  function shrink(file){
+    return new Promise(function(res,rej){
+      var u=URL.createObjectURL(file),im=new Image();
+      im.onload=function(){
+        URL.revokeObjectURL(u);
+        var w=im.naturalWidth,h=im.naturalHeight,s=Math.min(1,PIC_EDGE/Math.max(w,h,1));
+        if(s===1&&file.size<=PIC_KEEP&&/^image\/(png|jpeg|gif|webp)$/.test(file.type)){asDataURL(file).then(res,rej);return;}
+        var c=document.createElement('canvas');c.width=Math.max(1,Math.round(w*s));c.height=Math.max(1,Math.round(h*s));
+        var g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);
+        var png=c.toDataURL('image/png');
+        res(png.length<=PIC_KEEP*4/3?png:c.toDataURL('image/jpeg',0.85));
+      };
+      im.onerror=function(){URL.revokeObjectURL(u);rej(new Error('unreadable picture'));};
+      im.src=u;
+    });
+  }
+  var picDB=null;
+  function openPicDB(){
+    if(picDB)return picDB;
+    picDB=new Promise(function(res,rej){
+      try{var r=indexedDB.open('arsenal-reader-pictures',1);
+        r.onupgradeneeded=function(){r.result.createObjectStore('pics');};
+        r.onsuccess=function(){res(r.result);};r.onerror=function(){rej(r.error);};}
+      catch(e){rej(e);}
+    });
+    return picDB;
+  }
+  function picTx(mode,fn){return openPicDB().then(function(db){return new Promise(function(res,rej){
+    var tx=db.transaction('pics',mode),out=fn(tx.objectStore('pics'));
+    tx.oncomplete=function(){res(out&&'result' in out?out.result:undefined);};
+    tx.onerror=tx.onabort=function(){rej(tx.error||new Error('picture store failed'));};});});}
+  // A picture that could not be stored stays on the page and in the export; the
+  // reviewer is told, in the note and in the bar, so it is never lost silently.
+  function picSaved(t,ok){
+    var box=t.closest('.note'),w=box&&box.querySelector('.npic-warn');
+    if(ok){delete unstored[t.dataset.key];}else{unstored[t.dataset.key]=1;}
+    if(!box)return;
+    if(ok){if(w)w.remove();return;}
+    dirty=true;
+    if(!w){w=document.createElement('p');w.className='npic-warn';w.setAttribute('role','alert');
+      w.textContent='⚠ This browser could not store the picture. It stays until you close the page — use Save / Export to keep it.';
+      box.appendChild(w);}
+    setState('⚠ Picture not stored — tap Save / Export','warn');
+  }
+  function seededPics(k){var s=SEED_PICS[k];return Array.isArray(s)&&s.length>0;}
+  function storePics(t){
+    var k=t.dataset.key,v=(PICS[k]||[]).slice();
+    // A note left with no pictures loses its entry rather than keeping an empty
+    // one — unless the page was built with pictures for it: then the empty list
+    // is the reviewer's choice, and it must outrank the seed on the next load.
+    var p;try{p=picTx('readwrite',function(st){if(v.length||seededPics(k)){st.put(v,NS+k);}else{st.delete(NS+k);}});}
+    catch(e){p=Promise.reject(e);}
+    storing[k]=(storing[k]||0)+1;
+    function done(ok){if(--storing[k]<=0)delete storing[k];picSaved(t,ok);}
+    return p.then(function(){done(true);},function(){done(false);});
+  }
+  function renderPics(t){
+    var box=t.closest('.note');if(!box)return;
+    var list=PICS[t.dataset.key]||[],wrap=box.querySelector('.npics');
+    if(!list.length){if(wrap)wrap.remove();return;}
+    if(!wrap){wrap=document.createElement('div');wrap.className='npics';t.parentNode.insertBefore(wrap,t.nextSibling);}
+    wrap.textContent='';
+    list.forEach(function(src,i){
+      var fig=document.createElement('figure');fig.className='npic';
+      var view=document.createElement('button');view.type='button';view.className='npic-view';
+      view.setAttribute('aria-expanded','false');view.setAttribute('aria-label','Picture '+(i+1)+' of this note — enlarge');
+      var img=document.createElement('img');img.src=src;img.alt='Picture '+(i+1)+' attached to this note';
+      view.appendChild(img);
+      view.addEventListener('click',function(){var on=fig.classList.toggle('big');
+        view.setAttribute('aria-expanded',on?'true':'false');
+        view.setAttribute('aria-label','Picture '+(i+1)+' of this note — '+(on?'shrink':'enlarge'));});
+      fig.appendChild(view);
+      // A mouse press would focus the button, and focus inside the note grows its
+      // field, moving the button before the release: no click. Keyboard focus is
+      // unaffected.
+      wrap.onmousedown=function(e){if(e.target.closest('button'))e.preventDefault();};
+      if(!BAKED){
+        var del=document.createElement('button');del.type='button';del.className='npic-del';
+        del.textContent='×';del.setAttribute('aria-label','Remove picture '+(i+1));
+        // By the picture the reviewer clicked, not by its position: the stored
+        // pictures may replace the displayed list before this runs, and an index
+        // would then delete one that was never on screen. Gone from the list
+        // by then: nothing to remove.
+        del.addEventListener('click',function(){
+          picsReady.then(function(){
+            var at=(PICS[t.dataset.key]||[]).indexOf(src);if(at<0)return;
+            PICS[t.dataset.key].splice(at,1);renderPics(t);setFilled(t);updateCount();storePics(t);
+            t.focus();toast('Picture removed');});});
+        fig.appendChild(del);
+      }
+      wrap.appendChild(fig);
+    });
+  }
+  function addPics(t,files){
+    var k=t.dataset.key;
+    // Pending, so a blur before the picture lands does not fold an empty block
+    // note away (and out of the export); after the stored pictures are read, so
+    // a new one is added to them rather than replacing them.
+    picPending[k]=(picPending[k]||0)+1;
+    var attached=0;
+    return files.reduce(function(chain,f){return chain.then(function(){
+      return shrink(f).then(function(src){(PICS[k]=PICS[k]||[]).push(src);attached++;},
+                            function(){toast('That picture could not be read');});});},picsReady)
+      .then(function(){
+        picPending[k]--;if(picPending[k]<=0)delete picPending[k];
+        var box=t.closest('.bnote');
+        // Not while another attachment to this note is still being prepared: it
+        // would land on a note that is gone and miss the export.
+        if(box&&!hasNote(t)&&!picPending[k]&&document.activeElement!==t){closeBlock(box);return attached;}
+        renderPics(t);setFilled(t);updateCount();dirty=true;
+        // Text and quote too: a block note holding only a picture still says what it is on.
+        save(t);return storePics(t).then(function(){return attached;});
+      });
+  }
+  // Says how many pictures were attached, not how many were offered: a refused
+  // one has already said so, and that message must not be overwritten.
+  function attachedToast(n){if(n>0)toast(n===1?'Picture attached':n+' pictures attached');}
+  function wirePictureInput(t){
+    var box=t.closest('.note');
+    t.addEventListener('paste',function(e){
+      var fs=picFiles(e.clipboardData);if(!fs.length)return;
+      // A copy that is also text (cells from a spreadsheet, a passage from a
+      // word processor, which put a rendering of it on the clipboard too) is a
+      // text paste: it pastes as usual and attaches nothing.
+      var txt='';try{txt=e.clipboardData.getData('text/plain');}catch(_){}
+      if(txt)return;
+      e.preventDefault();
+      addPics(t,fs).then(attachedToast);
+    });
+    if(!box)return;
+    box.addEventListener('dragover',function(e){if(hasFiles(e.dataTransfer)){e.preventDefault();box.classList.add('dropping');}});
+    box.addEventListener('dragleave',function(){box.classList.remove('dropping');});
+    box.addEventListener('drop',function(e){
+      box.classList.remove('dropping');
+      if(!hasFiles(e.dataTransfer))return;e.preventDefault();
+      var fs=picFiles(e.dataTransfer);
+      if(!fs.length){toast('Only pictures can be attached to a note');return;}
+      addPics(t,fs).then(attachedToast);
+    });
+  }
+  tas.forEach(wire);
+
+  // ---- Block notes: a ✎ beside every paragraph, list item and table. The key is
+  // the section id plus a hash of the block's text, so a note stays with its
+  // paragraph when others are added around it; `<key>~q` carries the quoted text.
+  function hash(s){var h=5381;for(var i=0;i<s.length;i++){h=((h<<5)+h+s.charCodeAt(i))|0;}return (h>>>0).toString(36);}
+  function plain(el){var c=el.cloneNode(true);
+    Array.prototype.forEach.call(c.querySelectorAll('.bn-btn,.bnote,ul,ol'),function(x){x.remove();});
+    return c.textContent.replace(/\s+/g,' ').trim();}
+  function quoteOf(text){return text.length>90?text.slice(0,87)+'…':text;}
+  var hosts={},blockBtn={};
+  function hostsOf(body){
+    var out=[];
+    Array.prototype.forEach.call(body.children,function(el){
+      var tag=el.tagName;
+      if(tag==='UL'||tag==='OL'){Array.prototype.forEach.call(el.querySelectorAll('li'),function(li){out.push(li);});return;}
+      if(tag==='HR')return;
+      if(tag==='TABLE'||tag==='PRE'||tag==='FIGURE'){
+        // These scroll sideways; the ✎ goes on a wrapper so it does not scroll away.
+        var w=document.createElement('div');el.parentNode.insertBefore(w,el);w.appendChild(el);el=w;}
+      out.push(el);
+    });
+    return out;
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('article.sec'),function(art){
+    var body=art.querySelector(':scope > .sec-body');if(!body)return;
+    var seen={};
+    hostsOf(body).forEach(function(el){
+      var text=plain(el);if(text==='')return;
+      var h=hash(text);seen[h]=(seen[h]||0)+1;
+      var key=art.id+'~'+h+(seen[h]>1?'-'+seen[h]:'');
+      el.classList.add('bn-host');el.dataset.bkey=key;el.dataset.quote=quoteOf(text);
+      var b=document.createElement('button');
+      b.type='button';b.className='bn-btn';b.textContent='✎';
+      b.title='Note on this';b.setAttribute('aria-label','Add a note on this point');
+      b.addEventListener('click',function(e){e.preventDefault();openBlock(key,true);});
+      el.appendChild(b);hosts[key]=el;blockBtn[key]=b;
+    });
+  });
+  // A key with no `~` is a section note whose section is gone; it goes to the
+  // unplaced area, never into whatever element happens to share its id (#541).
+  function openBlock(key,focus,quote){
+    var t=null;tas.forEach(function(x){if(x.dataset.key===key)t=x;});
+    if(!t){
+      var host=hosts[key],art=key.indexOf('~')<0?null:document.getElementById(key.split('~')[0]);
+      if(!host&&!art)art=unplaced();
+      var q=host?host.dataset.quote:(quote||'');
+      var box=document.createElement('div');box.className='note bnote';
+      var head=document.createElement('label');head.className='note-head';
+      var ico=document.createElement('span');ico.className='note-ico';ico.textContent='✎';
+      var lab=document.createElement('span');lab.className='note-label';lab.textContent='Your note';
+      var ref=document.createElement('span');ref.className='note-ref';
+      ref.textContent=host?'¶ '+q:(q?'¶ (text changed) '+q:'¶ text changed since this note');
+      head.appendChild(ico);head.appendChild(lab);head.appendChild(ref);
+      t=document.createElement('textarea');t.className='note-ta';t.rows=1;
+      t.placeholder='Note on this point…';t.dataset.key=key;t.dataset.quote=q;
+      if(art){t.dataset.label=art.dataset.label||'';t.dataset.part=art.dataset.part||'';t.dataset.ref=art.dataset.ref||'';}
+      box.appendChild(head);box.appendChild(t);
+      if(host&&host.tagName==='LI'){host.appendChild(box);}
+      else if(host){host.parentNode.insertBefore(box,host.nextSibling);}
+      else{var sn=art.querySelector(':scope > .note');art.insertBefore(box,sn);}
+      tas.push(t);wire(t);
+      if(blockBtn[key])blockBtn[key].classList.add('has');
+      updateCount();
+    }
+    if(focus)t.focus();
+    return t;
+  }
+  // Notes whose section no longer exists (a heading renamed or removed) are never
+  // dropped: they collect here, after the document, and still export.
+  function unplaced(){
+    var u=document.getElementById('bn-unplaced');
+    if(!u){u=document.createElement('article');u.id='bn-unplaced';u.className='sec l2';
+      u.dataset.label='Unplaced notes';u.dataset.ref='unplaced';u.dataset.part='Unplaced notes';
+      var h=document.createElement('h3');h.className='sec-h';h.textContent='Unplaced notes — their section changed';
+      u.appendChild(h);var parts=document.querySelectorAll('section.part');
+      var last=parts[parts.length-1];(last||document.body).appendChild(u);}
+    return u;
+  }
+  function closeBlock(box){
+    var t=box.querySelector('.note-ta');var i=tas.indexOf(t);if(i>=0)tas.splice(i,1);
+    if(blockBtn[t.dataset.key])blockBtn[t.dataset.key].classList.remove('has');
+    box.remove();updateCount();
+  }
+  // Reopen every block note that has text, from the seed or this browser —
+  // including one whose paragraph changed, which lands at the end of its section.
+  (function(){
+    var keys={};
+    Object.keys(SEED).forEach(function(k){keys[k]=1;});
+    Object.keys(SEED_PICS).forEach(function(k){keys[k]=1;});
+    if(!BAKED){try{for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+      if(k&&k.indexOf(NS)===0)keys[k.slice(NS.length)]=1;}}catch(e){}}
+    Object.keys(keys).sort().forEach(function(k){
+      if(/~q$/.test(k))return;
+      var v=null;
+      if(!BAKED){try{v=localStorage.getItem(NS+k);}catch(e){}}
+      if(v==null&&typeof SEED[k]==='string')v=SEED[k];
+      var q=quoteFor(k);
+      var sp=SEED_PICS[k];
+      if((v&&v.trim()!=='')||(Array.isArray(sp)&&sp.length))openBlock(k,false,q||'');
+    });
+  })();
+  function quoteFor(k){
+    var q=null;if(!BAKED){try{q=localStorage.getItem(NS+k+'~q');}catch(e){}}
+    if(q==null&&typeof SEED[k+'~q']==='string')q=SEED[k+'~q'];
+    return q;
+  }
+  // Pictures this browser stored override the seed, as note text does. The read
+  // is asynchronous; picture changes wait on `picsReady`, so none is overwritten.
+  if(!BAKED){
+    try{
+      picsReady=openPicDB().then(function(db){return new Promise(function(res,rej){
+        // Only this document's keys (one store serves every reader on this
+        // origin), and an entry that holds no picture is removed as it is met —
+        // except for a note the page was seeded with pictures for: there the
+        // empty entry records that the reviewer removed them.
+        var tx=db.transaction('pics','readwrite'),out={};
+        var cur=tx.objectStore('pics').openCursor(IDBKeyRange.bound(NS,NS+'￿'));
+        cur.onsuccess=function(){var c=cur.result;if(!c)return;var k=String(c.key);
+          var v=Array.isArray(c.value)?c.value.filter(function(s){return typeof s==='string';}):[];
+          if(v.length||seededPics(k.slice(NS.length))){out[k.slice(NS.length)]=v;}else{c.delete();}
+          c.continue();};
+        tx.oncomplete=function(){res(out);};tx.onerror=tx.onabort=function(){rej(tx.error);};});})
+      .then(function(saved){
+        Object.keys(saved).forEach(function(k){
+          var t=null;tas.forEach(function(x){if(x.dataset.key===k)t=x;});
+          if(!t){if(!saved[k].length)return;t=openBlock(k,false,quoteFor(k)||'');}
+          PICS[k]=saved[k].filter(function(s){return typeof s==='string';});
+          renderPics(t);setFilled(t);
+        });
+        updateCount();
+      }).then(null,function(){});
+    }catch(e){picsReady=Promise.resolve();}
+  }
+  // Reviewed copy: each note becomes its text at full length, and an empty field goes.
+  if(BAKED){
+    document.body.classList.add('baked');
+    tas.forEach(function(t){
+      var box=t.closest('.note');
+      if(!hasNote(t)){box.remove();return;}
+      var d=document.createElement('div');d.className='note-text';d.textContent=t.value;
+      t.replaceWith(d);box.classList.add('filled');
+      var lab=box.querySelector('.note-label');if(lab)lab.textContent='Review note';
+    });
+    return;
+  }
+  updateCount();
+  if(lsOK){setState('✓ Auto-saving','ok');}else{document.getElementById('warnbar').style.display='block';setState(WARN,'warn');}
+
+  function toast(msg){var el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');setTimeout(function(){el.classList.remove('show');},1900);}
+  function pad(n){return n<10?'0'+n:''+n;}
+  function today(){var d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+  function stamp(){var d=new Date();return today()+'-'+pad(d.getHours())+pad(d.getMinutes());}
+  // Named like the reader, <repo>-<doc>-v<N>-<YYYY-MM-DD-HHMM>-notes.md, stamped at export.
+  function exportBase(){return 'libreto-index-spec-v2-'+stamp()+'-notes';}
+
+  // With pictures the export is a .zip holding `<base>.md` and `<base>-img/NN.ext`,
+  // the Markdown linking each picture by that path: a session reads the notes and
+  // opens a picture only when a note needs it, instead of paying for it inline.
+  function buildExport(base){
+    var byPart={},order=[],data={},n=0,files=[],picmap={};
+    // Document order, so a block note sits beside its section's own note.
+    tas.slice().sort(function(a,b){return a.compareDocumentPosition(b)&4?-1:1;}).forEach(function(t){
+      if(!hasNote(t))return;n++;
+      data[t.dataset.key]=t.value.trim()===''?'':t.value;
+      if(t.closest('.bnote')){data[t.dataset.key+'~q']=t.dataset.quote||'';}
+      var refs=(PICS[t.dataset.key]||[]).map(function(src){
+        var m=/^data:image\/([a-z0-9.+-]+)/i.exec(src),ext=m?m[1].toLowerCase().replace('jpeg','jpg').replace('svg+xml','svg'):'png';
+        var name=base+'-img/'+pad2(files.length+1)+'.'+ext;files.push({name:name,src:src});return name;});
+      if(refs.length)picmap[t.dataset.key]=refs;
+      var part=t.dataset.part||'Other';
+      if(!byPart[part]){byPart[part]=[];order.push(part);}
+      byPart[part].push({label:t.dataset.label,ref:t.dataset.ref||keyFromDom(t.dataset.key,t),
+                         quote:t.closest('.bnote')?(t.dataset.quote||''):null,note:t.value,pics:refs});
+    });
+    var lines=['# Specification notes','','_Exported '+today()+' · '+n+' note'+(n===1?'':'s')+'._','',
+      '> Send this file back to continue the review. Notes are embedded as data at the bottom','> so importing this file restores them in the reader.',''];
+    order.forEach(function(part){
+      lines.push('## '+part,'');
+      byPart[part].forEach(function(it){
+        lines.push('**'+it.label+'**  `'+it.ref+'`');
+        if(it.quote!==null){lines.push(it.quote?'> ¶ _“'+it.quote+'”_':'> ¶ _(text changed since this note)_','>');}
+        if(it.note.trim()!==''){it.note.split('\n').forEach(function(ln){lines.push('> '+ln);});}
+        it.pics.forEach(function(p,i){
+          if(i||it.note.trim()!=='')lines.push('>');
+          lines.push('> ![picture '+(i+1)+'](<'+p+'>)');});
+        lines.push('');
+      });
+    });
+    // Which page wrote this, so an import into a different page can say so.
+    lines.push('<!-- SPEC-NOTES-DOC libreto-index-spec-v2 -->');
+    // Which picture files belong to which note. Its own block, so a reader or
+    // seeder from before pictures reads the notes and ignores it.
+    if(files.length){lines.push('<!-- SPEC-NOTES-PICTURES');lines.push(JSON.stringify(picmap));lines.push('-->');}
+    lines.push('<!-- SPEC-NOTES-DATA');
+    lines.push(JSON.stringify(data));
+    lines.push('-->');
+    return{text:lines.join('\n'),n:n,files:files};
+  }
+  function pad2(n){return n<10?'0'+n:''+n;}
+  function dataBytes(src){var i=src.indexOf(','),b=atob(src.slice(i+1)),u=new Uint8Array(b.length);
+    for(var j=0;j<b.length;j++)u[j]=b.charCodeAt(j);return u;}
+  // A stored (uncompressed) zip: pictures are already compressed, and a writer
+  // this small needs no library in an offline page.
+  var CRC=null;
+  function crc32(b){
+    if(!CRC){CRC=[];for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;CRC[n]=c>>>0;}}
+    var x=-1;for(var i=0;i<b.length;i++)x=CRC[(x^b[i])&255]^(x>>>8);return (x^-1)>>>0;
+  }
+  function zipBlob(entries){
+    var out=[],cd=[],off=0,enc=new TextEncoder(),cdLen=0;
+    entries.forEach(function(e){
+      var nm=enc.encode(e.name),crc=crc32(e.bytes),sz=e.bytes.length;
+      var h=new DataView(new ArrayBuffer(30));
+      h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x0800,true);
+      h.setUint16(12,0x21,true);h.setUint32(14,crc,true);h.setUint32(18,sz,true);h.setUint32(22,sz,true);
+      h.setUint16(26,nm.length,true);
+      out.push(new Uint8Array(h.buffer),nm,e.bytes);
+      var c=new DataView(new ArrayBuffer(46));
+      c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x0800,true);
+      c.setUint16(14,0x21,true);c.setUint32(16,crc,true);c.setUint32(20,sz,true);c.setUint32(24,sz,true);
+      c.setUint16(28,nm.length,true);c.setUint32(42,off,true);
+      cd.push(new Uint8Array(c.buffer),nm);cdLen+=46+nm.length;
+      off+=30+nm.length+sz;
+    });
+    var end=new DataView(new ArrayBuffer(22));
+    end.setUint32(0,0x06054b50,true);end.setUint16(8,entries.length,true);end.setUint16(10,entries.length,true);
+    end.setUint32(12,cdLen,true);end.setUint32(16,off,true);
+    return new Blob(out.concat(cd,[new Uint8Array(end.buffer)]),{type:'application/zip'});
+  }
+  // Read a zip: stored entries, and deflated ones where the browser can inflate.
+  function unzip(buf){
+    var v=new DataView(buf),u8=new Uint8Array(buf),dec=new TextDecoder(),i=buf.byteLength-22;
+    while(i>=0&&v.getUint32(i,true)!==0x06054b50)i--;
+    if(i<0)return Promise.reject(new Error('not a zip'));
+    var n=v.getUint16(i+10,true),p=v.getUint32(i+16,true),jobs=[];
+    for(var e=0;e<n;e++){
+      if(v.getUint32(p,true)!==0x02014b50)break;
+      var method=v.getUint16(p+10,true),crc=v.getUint32(p+16,true),csz=v.getUint32(p+20,true),usz=v.getUint32(p+24,true),
+          nl=v.getUint16(p+28,true),
+          xl=v.getUint16(p+30,true),cl=v.getUint16(p+32,true),lo=v.getUint32(p+42,true);
+      var name=dec.decode(u8.subarray(p+46,p+46+nl));
+      var start=lo+30+v.getUint16(lo+26,true)+v.getUint16(lo+28,true),raw=u8.slice(start,start+csz);
+      p+=46+nl+xl+cl;
+      if(/\/$/.test(name))continue;
+      // [name, bytes, damaged]: bytes are null for a member this browser cannot
+      // read; `damaged` is set when they do not match the length and CRC the
+      // archive recorded, and such a member is never used.
+      jobs.push((function(name,method,raw,crc,usz){
+        function check(b){return b.length===usz&&crc32(b)===crc?[name,b,false]:[name,null,true];}
+        if(method===0)return Promise.resolve(check(raw));
+        if(method===8&&typeof DecompressionStream!=='undefined'){
+          return new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate-raw')))
+            .arrayBuffer().then(function(b){return check(new Uint8Array(b));},function(){return[name,null,true];});}
+        return Promise.resolve([name,null,false]);
+      })(name,method,raw,crc,usz));
+    }
+    return Promise.all(jobs);
+  }
+  function keyFromDom(domkey,t){var box=t.closest('.note');var r=box?box.querySelector('.note-ref'):null;return r?r.textContent:domkey;}
+
+  function download(name,text){
+    try{var blob=text instanceof Blob?text:new Blob([text],{type:'text/markdown'});var url=URL.createObjectURL(blob);
+        var a=document.createElement('a');a.href=url;a.download=name;
+        document.body.appendChild(a);a.click();
+        setTimeout(function(){URL.revokeObjectURL(url);a.remove();},1500);return true;}catch(e){return false;}
+  }
+
+  var modal=document.getElementById('modal');
+  var modalTa=document.getElementById('modal-ta');
+  // A real dialog: focus moves in and comes back, and the page behind is inert
+  // so Tab cannot wander off under the overlay (#541).
+  var modalReturn=null;
+  function setInert(on){Array.prototype.forEach.call(document.body.children,function(c){if(c!==modal)c.inert=on;});}
+  function openModal(text){modalTa.value=text;modalReturn=document.activeElement;
+    modal.classList.add('open');setInert(true);document.getElementById('modal-copy').focus();}
+  function closeModal(){if(!modal.classList.contains('open'))return;
+    modal.classList.remove('open');setInert(false);
+    if(modalReturn&&modalReturn.focus)modalReturn.focus();modalReturn=null;}
+
+  var lastExport=null;
+  function exportFile(r,base){
+    if(!r.files.length)return{name:base+'.md',body:r.text};
+    var enc=new TextEncoder(),entries=[{name:base+'.md',bytes:enc.encode(r.text)}];
+    r.files.forEach(function(f){entries.push({name:f.name,bytes:dataBytes(f.src)});});
+    return{name:base+'.zip',body:zipBlob(entries)};
+  }
+  // After the stored pictures are read (or cannot be): on a reload the text is back
+  // at once and the pictures a moment later, and an export in between would
+  // leave them out. `picsReady` always settles, so a failed read never blocks it.
+  document.getElementById('btn-export').addEventListener('click',function(){picsReady.then(doExport);});
+  function doExport(){
+    var base=exportBase(),r=buildExport(base);
+    if(r.n===0){toast('No notes yet — add some first.');return;}
+    lastExport=exportFile(r,base);
+    var mp=document.getElementById('modal-p');
+    if(mp){mp.textContent=r.files.length?
+      'Downloaded as a .zip: the Markdown file and its '+r.files.length+' picture'+(r.files.length===1?'':'s')+
+      '. Send the whole .zip back. Copying the text below keeps the notes but not the pictures.':
+      'Downloaded as a Markdown file. You can also copy the text below and paste it back.';}
+    var saved=download(lastExport.name,lastExport.body);openModal(r.text);
+    // download() returning only means the download was REQUESTED; a browser can
+    // still block or drop it. So `dirty` — what arms the unload warning — is
+    // cleared only on a confirmed copy: the clipboard promise fulfilling.
+    var cp=null;
+    try{if(navigator.clipboard&&navigator.clipboard.writeText){cp=navigator.clipboard.writeText(r.text);}}catch(e){cp=null;}
+    if(cp&&typeof cp.then==='function'){cp.then(function(){dirty=false;setState('✓ Copied to clipboard '+nowStamp(),'ok');},function(){});}
+    if(!saved){setState('⚠ Download blocked — copy the notes from this box','warn');
+               toast('Download blocked — copy the notes before leaving');return;}
+    setState('Download requested '+nowStamp(),'ok');
+    toast('Download requested — '+r.n+' note'+(r.n===1?'':'s'));
+  }
+
+  document.getElementById('modal-copy').addEventListener('click',function(){
+    // Success is reported only once a copy actually happened: the legacy
+    // execCommand returned true, or the clipboard promise fulfilled. Claiming it
+    // before writeText settled told the reviewer a rejected copy had worked (#477).
+    function report(ok){if(ok){dirty=false;setState('✓ Copied to clipboard '+nowStamp(),'ok');}
+                        toast(ok?'Copied to clipboard':'Select the text and copy');}
+    modalTa.select();var legacy=false;try{legacy=document.execCommand('copy')===true;}catch(e){}
+    if(legacy){report(true);return;}
+    var p=null;
+    try{if(navigator.clipboard&&navigator.clipboard.writeText){p=navigator.clipboard.writeText(modalTa.value);}}catch(e){p=null;}
+    if(p&&typeof p.then==='function'){p.then(function(){report(true);},function(){report(false);});}
+    else{report(false);}
+  });
+  document.getElementById('modal-dl').addEventListener('click',function(){
+    if(lastExport)download(lastExport.name,lastExport.body);toast('Download requested');});
+  document.getElementById('modal-close').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  modal.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  // buildExport only ever writes strings, but an import takes whatever the file
+  // holds: an object arrives as "[object Object]", an array joins on commas,
+  // null becomes "null" — each then persisted over notes the reviewer wrote.
+  // The realistic trigger is a hand-edited or truncated export, not an attack;
+  // it just fails in the least useful way, silently and destructively. Skip
+  // anything that is not a string and say how many were skipped.
+  function applyData(obj,pics){
+    var applied=0,skipped=0,unplaced=0,np=0;pics=pics||{};
+    // Every note gets a textarea first — including a section note whose section
+    // is gone, which lands under "Unplaced notes" instead of being dropped (#541).
+    Object.keys(obj).forEach(function(k){
+      if(!/~q$/.test(k)&&typeof obj[k]==='string'&&(obj[k].trim()!==''||(pics[k]&&pics[k].length))){
+        openBlock(k,false,typeof obj[k+'~q']==='string'?obj[k+'~q']:'');}
+    });
+    tas.forEach(function(t){
+      var k=t.dataset.key;
+      if(!Object.prototype.hasOwnProperty.call(obj,k))return;
+      var v=obj[k];
+      if(typeof v!=='string'){skipped++;return;}
+      t.value=v;save(t);
+      if(pics[k]&&pics[k].length){PICS[k]=pics[k].slice();np+=pics[k].length;renderPics(t);storePics(t);}
+      autoGrow(t);setFilled(t);
+      if(hasNote(t)){applied++;if(t.closest('#bn-unplaced'))unplaced++;}
+    });
+    updateCount();return{applied:applied,skipped:skipped,unplaced:unplaced,pics:np};
+  }
+  var MIME={png:'image/png',jpg:'image/jpeg',jpeg:'image/jpeg',gif:'image/gif',webp:'image/webp'};
+  function pictureMime(name){var ext=(/\.([a-z0-9]+)$/i.exec(name)||[])[1]||'';
+    return Object.prototype.hasOwnProperty.call(MIME,ext.toLowerCase())?MIME[ext.toLowerCase()]:null;}
+  function bytesURL(name,bytes){return asDataURL(new Blob([bytes],{type:pictureMime(name)}));}
+  function readAs(f,how){return new Promise(function(res,rej){var r=new FileReader();
+    r.onload=function(){res(r.result);};r.onerror=function(){rej(r.error);};r[how](f);});}
+  function baseName(p){return String(p).split(/[\\/]/).pop();}
+  // An import is a notes .md, a .zip export, or a .md chosen together with the
+  // picture files it names (an unzipped export). Pictures resolve by path in the
+  // zip, else by file name among the files chosen.
+  function gatherImport(files){
+    var zips=files.filter(function(f){return /\.zip$/i.test(f.name);});
+    var bin={};
+    function isPic(f){return /^image\//.test(f.type||'')||/\.(png|jpe?g|gif|webp)$/i.test(f.name||'');}
+    var loose=files.filter(isPic);
+    var texts=files.filter(function(f){return !isPic(f)&&!/\.zip$/i.test(f.name||'');});
+    var looseJobs=loose.map(function(f){return readAs(f,'readAsArrayBuffer').then(function(b){bin[f.name]=new Uint8Array(b);});});
+    // Each archive keeps its own members: two exports of one document in the same
+    // minute both hold `<base>-img/01.png`, and one shared map let the later
+    // archive's picture replace the one the notes were exported with.
+    var zipRes=[];
+    var zipJobs=zips.map(function(z,zi){return readAs(z,'readAsArrayBuffer').then(unzip).then(function(es){
+      zipRes[zi]=es;});});
+    return Promise.all(looseJobs.concat(zipJobs)).then(function(){
+      var all={};
+      zipRes.forEach(function(es){
+        var zbin={},zbad={};
+        es.forEach(function(e){
+          if(/\.(md|markdown|json)$/i.test(e[0]))return;
+          if(e[2])zbad[e[0]]=1;else if(e[1])zbin[e[0]]=e[1];});
+        es.forEach(function(e){
+          if(!/\.(md|markdown|json)$/i.test(e[0]))return;
+          if(e[2])texts.push({zipDamaged:true,name:e[0]});
+          else if(e[1])texts.push({zipText:new TextDecoder().decode(e[1]),name:e[0],zbin:zbin,zbad:zbad});});
+        Object.keys(zbin).forEach(function(n){all[n]=zbin[n];});
+      });
+      var t=texts[0];if(!t)return null;
+      if(t.zipDamaged)return{damaged:t.name};
+      // Notes from an archive resolve pictures in that archive (then the loose
+      // files chosen with it); notes from a loose file, in whatever was chosen.
+      var useBin=t.zipText!=null?Object.assign({},bin,t.zbin):Object.assign({},all,bin);
+      return (t.zipText!=null?Promise.resolve(t.zipText):readAs(t,'readAsText')).then(function(txt){
+        return{text:String(txt||''),bin:useBin,bad:t.zbad||{}};});
+    });
+  }
+  function picturesFrom(txt,bin,bad){
+    var mk=/^[ \t]*<!--[ \t]*SPEC-NOTES-PICTURES[ \t]*$/m.exec(txt),map=null,out={},missing=0,rejected=0,damaged=0,jobs=[];
+    bad=bad||{};
+    if(!mk)return Promise.resolve({pics:out,missing:0,rejected:0,damaged:0});
+    var after=txt.slice(mk.index+mk[0].length),end=after.indexOf('-->');
+    try{map=JSON.parse(after.slice(0,end<0?undefined:end));}catch(e){map=null;}
+    if(!map||typeof map!=='object')return Promise.resolve({pics:out,missing:0,rejected:0,damaged:0});
+    var byBase={},badBase={};Object.keys(bin).forEach(function(n){byBase[baseName(n)]=n;});
+    Object.keys(bad).forEach(function(n){badBase[baseName(n)]=1;});
+    Object.keys(map).forEach(function(k){
+      if(!Array.isArray(map[k]))return;
+      out[k]=[];
+      map[k].forEach(function(p,i){
+        var n=bin[p]?p:(bad[p]?null:byBase[baseName(p)]);
+        // A member that failed its length or CRC check is not in `bin`: it is
+        // reported as damaged, never imported and never counted as restored.
+        if(!n){if(bad[p]||badBase[baseName(p)])damaged++;else missing++;return;}
+        // Raster pictures only: anything else named in the file is not attached.
+        if(!pictureMime(n)){rejected++;return;}
+        jobs.push(bytesURL(n,bin[n]).then(function(u){out[k][i]=u;}));
+      });
+    });
+    return Promise.all(jobs).then(function(){
+      Object.keys(out).forEach(function(k){out[k]=out[k].filter(Boolean);});
+      return{pics:out,missing:missing,rejected:rejected,damaged:damaged};});
+  }
+  document.getElementById('file-import').addEventListener('change',function(e){
+    var files=Array.prototype.slice.call(e.target.files||[]);e.target.value='';
+    if(!files.length)return;
+    gatherImport(files).then(function(got){
+      if(!got){toast('Choose the notes file (.md or .zip) to import');return;}
+      if(got.damaged){toast('The notes in that .zip are damaged — export them again');return;}
+      var txt=got.text;var obj=null;
+      // Last LINE-ANCHORED marker. A plain lastIndexOf lands inside the JSON
+      // string of a note that mentions the marker, and the import then reads as
+      // a corrupt file — the same defect the Python seeder had (#239).
+      var mk=/^[ \t]*<!--[ \t]*SPEC-NOTES-DATA/gm,mm=null,mx;
+      while((mx=mk.exec(txt))!==null){mm=mx;}
+      try{
+        if(mm){var after=txt.slice(mm.index+mm[0].length);var jstart=after.indexOf('{');var jend=after.lastIndexOf('}');
+                  if(jstart>=0&&jend>jstart){obj=JSON.parse(after.slice(jstart,jend+1));}}
+        else{obj=JSON.parse(txt);}
+      }catch(err){obj=null;}
+      if(!obj){toast('Could not read notes from that file');return;}
+      var dm=/^<!-- SPEC-NOTES-DOC (\S+) -->/m.exec(txt);
+      if(dm&&dm[1]!=='libreto-index-spec-v2'&&
+         !confirm('That file holds notes for '+dm[1]+', not for this page (libreto-index-spec-v2). Import anyway?'))return;
+      return Promise.all([picturesFrom(txt,got.bin,got.bad),picsReady]).then(function(all){var pf=all[0];
+        var r=applyData(obj,pf.pics);
+        var msg='Imported '+r.applied+' note'+(r.applied===1?'':'s')+
+          (r.pics?', '+r.pics+' picture'+(r.pics===1?'':'s'):'')+
+          (r.skipped?' ('+r.skipped+' skipped — not text)':'')+
+          (pf.missing?' — '+pf.missing+' picture'+(pf.missing===1?'':'s')+' not found: choose the .zip, or the pictures with the .md':'')+
+          (pf.damaged?' — '+pf.damaged+' picture'+(pf.damaged===1?'':'s')+' damaged in the .zip, not imported':'')+
+          (pf.rejected?' — '+pf.rejected+' file'+(pf.rejected===1?'':'s')+' skipped: not a PNG, JPEG, GIF or WebP picture':'')+
+          (r.unplaced?' — '+r.unplaced+' under “Unplaced notes”: their section is gone':'');
+        setState(msg,(pf.missing||pf.rejected||r.skipped)?'warn':'ok');toast(msg);
+      });
+    }).catch(function(){toast('Could not read notes from that file');});
+  });
+  document.getElementById('btn-import').addEventListener('click',function(){document.getElementById('file-import').click();});
+})();
+
+// ---- Pictures and SVG diagrams zoom in place, never over the page. Tap or click one: it
+// widens to the window (a wide screen shows more of it), grows, and pushes the text below it down, so scrolling on reaches the note field
+// at its normal size. Pinch, Ctrl+wheel or a trackpad pinch on the picture zooms the
+// picture only; one finger (or a mouse drag) pans it. Tap again: back to fit.
+(function(){
+  var FIRST=2.5,MAX=12;
+  Array.prototype.forEach.call(document.querySelectorAll('.sec-body img,.sec-body svg'),function(img){
+    if(img.parentNode.closest('svg,button'))return;
+    var wrap=document.createElement('div');wrap.className='zwrap';
+    var bar=document.createElement('div');bar.className='zbar';
+    bar.innerHTML='<button type="button" data-z="out" aria-label="Zoom out">−</button>'+
+      '<span class="zpct"></span><button type="button" data-z="in" aria-label="Zoom in">+</button>'+
+      '<button type="button" data-z="fit">Fit</button>'+
+      '<span class="zhint">tap the picture to zoom out · pinch or Ctrl+wheel zooms it</span>';
+    var box=document.createElement('div');box.className='zbox';
+    img.parentNode.insertBefore(wrap,img);wrap.appendChild(bar);wrap.appendChild(box);box.appendChild(img);
+    img.tabIndex=0;img.title='Tap to zoom';
+    var s=1;
+    // s is relative to the column; zoomed, the frame spans the window less a 16px gutter.
+    function col(){return wrap.parentNode.clientWidth;}
+    function span(){var W=document.documentElement.clientWidth-32;
+      wrap.style.width=W+'px';wrap.style.marginLeft=(16-wrap.parentNode.getBoundingClientRect().left)+'px';}
+    // Scale to ns, keeping the point under (cx,cy) where it was on screen.
+    function set(ns,cx,cy){
+      ns=Math.max(1,Math.min(MAX,ns));
+      var r=img.getBoundingClientRect(),fx=(cx-r.left)/r.width,fy=(cy-r.top)/r.height;
+      s=ns;wrap.classList.toggle('on',s>1);
+      if(s>1)span();else{wrap.style.width='';wrap.style.marginLeft='';}
+      img.style.width=s>1?(col()*s)+'px':'';
+      var r2=img.getBoundingClientRect();
+      box.scrollLeft+=r2.left+fx*r2.width-cx;
+      window.scrollBy(0,r2.top+fy*r2.height-cy);
+      bar.querySelector('.zpct').textContent=Math.round(s*100)+'%';
+    }
+    function mid(){var r=box.getBoundingClientRect();
+      return[r.left+r.width/2,(Math.max(r.top,0)+Math.min(r.bottom,innerHeight))/2];}
+    // First tap: the window's full width on a wide screen; FIRST on a phone, where the column already is the window.
+    function toggle(cx,cy){var r=(document.documentElement.clientWidth-32)/col();set(s>1?1:(r>1.5?r:FIRST),cx,cy);}
+    var drag=null,moved=false;
+    img.addEventListener('click',function(e){if(moved){moved=false;return;}toggle(e.clientX,e.clientY);});
+    img.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();var m=mid();toggle(m[0],m[1]);}});
+    bar.addEventListener('click',function(e){var z=e.target.dataset&&e.target.dataset.z;if(!z)return;var m=mid();
+      set(z==='in'?s*1.5:z==='out'?s/1.5:1,m[0],m[1]);});
+    box.addEventListener('wheel',function(e){if(!e.ctrlKey)return;e.preventDefault();
+      set(s*Math.exp(-Math.max(-50,Math.min(50,e.deltaY))*0.01),e.clientX,e.clientY);},{passive:false});
+    // Two fingers on the picture zoom the picture; the page's own pinch is off here.
+    var pin=null;
+    function dist(t){return Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);}
+    box.addEventListener('touchstart',function(e){if(e.touches.length===2)pin={d:dist(e.touches),s:s};},{passive:true});
+    box.addEventListener('touchmove',function(e){if(!pin||e.touches.length!==2)return;e.preventDefault();
+      set(pin.s*dist(e.touches)/pin.d,(e.touches[0].clientX+e.touches[1].clientX)/2,(e.touches[0].clientY+e.touches[1].clientY)/2);},{passive:false});
+    box.addEventListener('touchend',function(e){if(e.touches.length<2)pin=null;});
+    // A mouse drag pans a zoomed picture: sideways in its frame, up and down the page.
+    img.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||s===1)return;
+      e.preventDefault();drag=[e.clientX,e.clientY];moved=false;});
+    addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-drag[0],dy=e.clientY-drag[1];
+      if(Math.abs(dx)+Math.abs(dy)>4)moved=true;box.scrollLeft-=dx;window.scrollBy(0,-dy);drag=[e.clientX,e.clientY];});
+    addEventListener('pointerup',function(){drag=null;});
+    addEventListener('resize',function(){if(s>1){wrap.style.marginLeft='';span();img.style.width=(col()*s)+'px';}});
+  });
+})();
+</script>
+</body>
+</html>
