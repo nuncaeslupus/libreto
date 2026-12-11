@@ -1,0 +1,14 @@
+const L = require('../lib');
+const opt = (t, s, tagk, tag, on) => `<div class="card ${on ? 'sel' : ''}" style="flex-direction:row;align-items:center;gap:12px"><span style="width:14px;height:14px;border-radius:50%;border:${on ? '4px solid var(--accent)' : '1.5px solid var(--ink4)'};flex:none"></span><div style="flex:1"><div class="b" style="color:var(--ink)">${t}</div><div class="sm">${s}</div></div>${tag ? L.chip(tag, tagk) : ''}</div>`;
+const d1 = L.dialog('Set up the AI <span class="sp"></span><span class="mut" style="font-weight:400;font-size:12px">Step 1 of 3</span>', `<div>Libreto works without AI. With it you get the Canon’s portraits, checks across the book and the Prompter. Choose how to pay for it:</div>
+${opt('Sign in with ChatGPT', 'Uses your ChatGPT plan. Opens your browser to sign in.', 'g', 'Simplest', 1)}
+${opt('Claude, through Claude Code', 'Uses your Claude plan. Libreto installs Claude Code and you sign in once.', 'w', 'Experimental')}
+${opt('A model on this computer', 'Free and private; slower, and only for the small jobs. Needs 8 GB of free memory: this computer has 14.', '', 'Download 2 GB')}
+${opt('Pay per use', 'OpenRouter or your own key. About 0.30–0.60 $ for a day of writing.', '', '')}
+<div class="sm">Prefer to talk in the Claude app? <span class="lk">Connect Claude instead</span></div>`, L.btn('Not now', 'q') + '<span class="sp"></span>' + L.btn('Continue', 'p'), 520);
+const step = (n, t, b) => `<div class="box" style="flex:1"><div class="lbl">Step ${n}</div><div class="b">${t}</div><div class="g2" style="margin-top:4px">${b}</div></div>`;
+module.exports = { id: 'S06', file: 's06-setup-ai', title: 'Set up the AI', tag: 'NEW', what: 'replaces d8 S37 (Claude Desktop first) · one assistant, no terminal, no embedded browser', leg: false,
+  html: L.stage(L.win({ center: L.page(`<h1 class="ph">Chapter 1</h1>`), nav: L.navBook(''), over: d1, h: 650, pend: 0, index: 'AI not set up', look: 'AI not set up' })) +
+  L.strip2(step(2, 'Sign in, or download', 'One progress line: “Waiting for you to sign in in your browser…” or “Downloading the model, 640 MB of 2 GB”. Cancel is always there. If the sign-in expires later, the Prompter bar says so with one button: Sign in again.') +
+  step(3, 'A monthly limit, and what leaves the computer', '“Libreto will stop at <b>2,000,000 tokens</b> a month; change it whenever you like. Each call sends only a short package, never the whole book, to the provider you chose.” Then: “Read your book now? About 300,000 tokens, 6 minutes.” Yes / Later.') +
+  step('·', 'Where it lives afterwards', 'Settings ▸ AI: change provider, sign out, add a second one (a local model for the small jobs plus a plan for the large ones is the cheapest pair). Book settings ▸ AI: this book’s limit and what the Prompter may do.')) };

@@ -1,0 +1,14 @@
+const L = require('../lib');
+const dlg = L.dialog('Let Libreto read your book?', `<div>To build the Canon and check the book, Libreto reads it once, scene by scene. After that it only reads the scenes you change.</div>
+<table class="t"><tr><td style="width:150px">This book</td><td>61,300 words · 31 scenes</td></tr><tr><td>Estimated</td><td><b>about 210,000 tokens</b> · 5 to 8 minutes · 10 % of your monthly limit</td></tr><tr><td>Leaves the computer</td><td><b>The whole text, one scene at a time</b>, to ChatGPT. Nothing is sent to anyone else.</td></tr><tr><td>You can</td><td>write meanwhile, stop at any moment, and go on later from where it stopped</td></tr></table>`, L.btn('Not now') + L.btn('Read my book', 'p'), 520);
+const state = (dot, t, d) => `<tr><td style="width:250px;white-space:nowrap"><span class="dot ${dot}"></span><b>${t}</b></td><td>${d}</td></tr>`;
+const popover = `<div class="card" style="width:330px"><div class="k">Index · click the sign in the status bar</div><div><span class="dot w"></span><b>Reading: 12 of 31 scenes</b></div><div class="bar"><i style="width:39%"></i></div><div class="g2 sm">Canon so far: 14 names. Portraits come last.</div><table class="t"><tr><td>Used this month</td><td>46 % of your limit</td></tr><tr><td>Last full read</td><td>never</td></tr></table><div class="acts">${L.btn('Pause')}${L.btn('Read everything again…', 'q')}${L.btn('Costs and limit', 'q')}</div></div>`;
+module.exports = { id: 'S30', file: 's30-index', title: 'The Index, as the writer sees it', tag: 'NEW', what: 'the Index has no screen of its own: one confirmation, one sign in the status bar', leg: false,
+  html: L.stage(L.win({ center: L.page(`<h1>7. The ledger</h1><p>${L.P.a}</p>`), over: dlg, h: 560, index: 'Index: not read yet', pend: 0 })) +
+  L.strip2(`<div>${L.lbl('The sign, opened', popover)}</div><div class="box" style="flex:1"><div class="lbl">The sign in the status bar has five states</div><table class="t">
+  ${state('', 'Index up to date', 'Everything the Canon and Comments show matches the text.')}
+  ${state('w', 'Reading: 12 of 31 scenes', 'A first read or a catch-up. What is already read is usable.')}
+  ${state('w', 'Catching up · 2 scenes', 'You changed scenes; they are read when you leave them or after two idle minutes. Canon entries that depend on them say “being updated”.')}
+  ${state('r', 'Paused: monthly limit reached', 'Search, names and counts go on (plain code). The rest waits. One button: Raise the limit.')}
+  ${state('o', '<span class="mut">Index: not read yet · AI not set up</span>', 'Libreto still finds names by itself, as “new name?”, and search and history work. No portraits, no checks.')}</table>
+  <div class="g2 sm" style="margin-top:8px">What the writer never sees: layers, fingerprints, rebuilds. “Read everything again” exists for the day something looks wrong; it changes nothing of yours (notes, confirmed names, decisions, pictures).</div></div>`) };
