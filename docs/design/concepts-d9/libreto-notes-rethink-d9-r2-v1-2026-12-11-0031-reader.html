@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="arsenal-source-sha256" content="419e82659a5a1561e3091287c49a1992acfe5c951068fc12f98df9afc7a970b8">
-<title>Libreto — notes, Notebook and the Prompter: questions after the draft 9 notes (annotatable)</title>
+<meta name="arsenal-source-sha256" content="c8c243170af360aeaf383b479663b2a119fe1c621cb9354857eda85e79308b89">
+<title>Libreto — the Notebook, the right panel and notices: round 2 (annotatable)</title>
 <style>:root{
   --bg:#fbfaf7;--fg:#1d1c1a;--muted:#5f5c56;--line:#e3ded4;
   --card:#ffffff;--accent:#0f766e;--accent2:#9a4a0b;--chip:#e8efed;
@@ -224,18 +224,18 @@ body.baked .bn-btn,body.baked #warnbar{display:none!important}
 <body>
 <div class="topbar">
   <div class="wrap">
-    <div class="brand">Libreto — notes, Notebook and the Prompter: questions after the draft 9 notes<small>annotatable reader · 2026-12-10</small></div>
+    <div class="brand">Libreto — the Notebook, the right panel and notices: round 2<small>annotatable reader · 2026-12-11</small></div>
     <span class="savestate ok" id="savestate">✓ Auto-saving</span>
     <button class="btn" id="btn-import">Import</button>
     <button class="btn primary" id="btn-export">Save / Export</button>
   </div>
 </div>
-<div class="statusbar"><div class="wrap"><span class="count" id="count">0 / 28 notes</span><span class="hint"> · notes save automatically; <strong>Save / Export</strong> keeps a file you can send back</span></div></div>
+<div class="statusbar"><div class="wrap"><span class="count" id="count">0 / 25 notes</span><span class="hint"> · notes save automatically; <strong>Save / Export</strong> keeps a file you can send back</span></div></div>
 <div id="warnbar"><div class="wrap"><strong>Heads up —</strong> this browser isn't storing your notes automatically (private/incognito mode or restricted file view). Tap <strong>Save / Export</strong> regularly.</div></div>
 
 <div class="wrap">
   <div class="hero">
-    <h1>Libreto — notes, Notebook and the Prompter: questions after the draft 9 notes</h1>
+    <h1>Libreto — the Notebook, the right panel and notices: round 2</h1>
     <p>Read at your own pace and leave a note on any point you want to discuss.</p>
   </div>
   <details class="help">
@@ -252,386 +252,419 @@ body.baked .bn-btn,body.baked #warnbar{display:none!important}
   <details class="toc"><summary>Contents</summary>
 <ul class="toc-flat">
 <li><a href="#s-spec-intro">Preamble &amp; scope</a></li>
-<li><a href="#s-spec-part-a-what-went-wrong">Part A. What went wrong</a></li>
-<li><a href="#s-spec-part-b-a-simpler-picture">Part B. A simpler picture</a></li>
-<li class="sub"><a href="#s-spec-b1-one-thing-lives-on-the-text-a">B1. One thing lives on the text: a comment</a></li>
-<li class="sub"><a href="#s-spec-b2-pending-is-the-list-of-open-c">B2. Pending is the list of open comments</a></li>
-<li class="sub"><a href="#s-spec-b3-the-notebook-is-the-other-boo">B3. The Notebook is the other book</a></li>
-<li class="sub"><a href="#s-spec-b4-one-lena">B4. One Lena</a></li>
-<li class="sub"><a href="#s-spec-b5-the-prompter-keeps-reminds-do">B5. The Prompter keeps, reminds, does and teaches</a></li>
-<li class="sub"><a href="#s-spec-b6-a-wish-is-something-you-ask-t">B6. A wish is something you ask the Prompter to watch</a></li>
-<li class="sub"><a href="#s-spec-b7-libreto-speaks-quietly-in-one">B7. Libreto speaks quietly, in one place</a></li>
-<li><a href="#s-spec-part-c-questions">Part C. Questions</a></li>
-<li class="sub"><a href="#s-spec-c1-is-comment-the-one-word-for-e">C1. Is &quot;comment&quot; the one word for everything on the text?</a></li>
-<li class="sub"><a href="#s-spec-c2-is-every-open-comment-of-your">C2. Is every open comment of yours &quot;pending&quot;?</a></li>
-<li class="sub"><a href="#s-spec-c3-where-do-your-notes-about-len">C3. Where do your notes about Lena live?</a></li>
-<li class="sub"><a href="#s-spec-c4-should-the-canon-also-hold-th">C4. Should the Canon also hold the story?</a></li>
-<li class="sub"><a href="#s-spec-c5-what-does-the-right-panel-sho">C5. What does the right panel show when nothing is clicked?</a></li>
-<li class="sub"><a href="#s-spec-c6-one-note-button-or-two">C6. One note button or two?</a></li>
-<li class="sub"><a href="#s-spec-c7-when-does-the-prompter-ask-be">C7. When does the Prompter ask before keeping?</a></li>
-<li class="sub"><a href="#s-spec-c8-may-the-prompter-act-directly">C8. May the Prompter act directly?</a></li>
-<li class="sub"><a href="#s-spec-c9-do-wishes-stay-in-version-1">C9. Do wishes stay in version 1?</a></li>
-<li class="sub"><a href="#s-spec-c10-a-review-in-one-sentence">C10. A review, in one sentence</a></li>
-<li class="sub"><a href="#s-spec-c11-where-does-libreto-s-quiet-v">C11. Where does Libreto's quiet voice live?</a></li>
-<li class="sub"><a href="#s-spec-c12-notices-added-to-notebook-ti">C12. Notices (&quot;Added to Notebook ▸ Tides&quot;)</a></li>
-<li class="sub"><a href="#s-spec-c13-the-page-as-it-will-print">C13. The page as it will print</a></li>
-<li class="sub"><a href="#s-spec-c14-what-deserves-a-why-the-firs">C14. What deserves a &quot;why&quot; the first time?</a></li>
-<li class="sub"><a href="#s-spec-c15-does-two-enters-make-a-scene">C15. Does two Enters make a scene?</a></li>
-<li><a href="#s-spec-part-d-answers-to-direct-questio">Part D. Answers to direct questions</a></li>
-<li><a href="#s-spec-part-e-taken-as-instructions-for">Part E. Taken as instructions for revision 2</a></li>
-<li><a href="#s-spec-part-f-what-left-the-window-in-d">Part F. What left the window in draft 9</a></li>
+<li><a href="#s-spec-part-a-settled-in-round-1">Part A. Settled in round 1</a></li>
+<li><a href="#s-spec-part-b-the-notebook-from-what-a">Part B. The Notebook, from what a writer keeps</a></li>
+<li class="sub"><a href="#s-spec-b1-what-ends-up-in-a-writer-s-no">B1. What ends up in a writer's notes</a></li>
+<li class="sub"><a href="#s-spec-b2-the-model-everyone-already-kn">B2. The model everyone already knows: a notes app</a></li>
+<li class="sub"><a href="#s-spec-b3-libreto-knows-where-each-para">B3. Libreto knows where each paragraph came from, without asking</a></li>
+<li class="sub"><a href="#s-spec-b4-a-link-a-page-a-conversation">B4. A link, a page, a conversation</a></li>
+<li class="sub"><a href="#s-spec-b5-the-link-between-notebook-and">B5. The link between Notebook and Canon: names</a></li>
+<li class="sub"><a href="#s-spec-b6-what-libreto-does-with-the-no">B6. What Libreto does with the notes</a></li>
+<li class="sub"><a href="#s-spec-b7-writing-a-note-while-in-the-b">B7. Writing a note while in the book</a></li>
+<li><a href="#s-spec-part-c-where-i-disagree-with-you">Part C. Where I disagree with your proposals</a></li>
+<li><a href="#s-spec-part-d-the-right-panel-and-the-c">Part D. The right panel and the comments</a></li>
+<li><a href="#s-spec-part-e-the-kinds-of-notice">Part E. The kinds of notice</a></li>
+<li><a href="#s-spec-part-f-smaller-answers">Part F. Smaller answers</a></li>
+<li><a href="#s-spec-part-g-questions">Part G. Questions</a></li>
+<li class="sub"><a href="#s-spec-g1-is-the-notebook-a-notes-app-b">G1. Is the Notebook a notes app (B2)?</a></li>
+<li class="sub"><a href="#s-spec-g2-what-may-a-note-hold-in-versi">G2. What may a note hold in version 1?</a></li>
+<li class="sub"><a href="#s-spec-g3-marking-where-text-came-from">G3. Marking where text came from (B3)</a></li>
+<li class="sub"><a href="#s-spec-g4-links-b4">G4. Links (B4)</a></li>
+<li class="sub"><a href="#s-spec-g5-are-names-enough-as-the-link">G5. Are names enough as the link between Canon and Notebook (B5)?</a></li>
+<li class="sub"><a href="#s-spec-g6-how-vigilant-b6-and-c2">G6. How vigilant (B6 and C2)?</a></li>
+<li class="sub"><a href="#s-spec-g7-do-wishes-disappear">G7. Do wishes disappear?</a></li>
+<li class="sub"><a href="#s-spec-g8-writing-a-note-from-the-book">G8. Writing a note from the book (B7)</a></li>
+<li class="sub"><a href="#s-spec-g9-the-right-panel-part-d">G9. The right panel (Part D)</a></li>
+<li class="sub"><a href="#s-spec-g10-for-later-on-a-comment">G10. &quot;For later&quot; on a comment</a></li>
+<li class="sub"><a href="#s-spec-g11-the-five-kinds-of-notice-par">G11. The five kinds of notice (Part E)</a></li>
+<li class="sub"><a href="#s-spec-g12-lists-bold-and-italics">G12. Lists, bold and italics</a></li>
 </ul>
 </details>
   <section class="part">
-<article class="sec l2" id="s-spec-intro" data-ref="SPEC · intro" data-label="Preamble &amp; scope" data-part="Notes Rethink D9">
+<article class="sec l2" id="s-spec-intro" data-ref="SPEC · intro" data-label="Preamble &amp; scope" data-part="Notes Rethink D9 R2">
 <h3 class="sec-h"><span class="chip">overview</span><span class="sec-title">Preamble &amp; scope</span></h3>
 <div class="sec-body"><p><strong>Status</strong>: draft for discussion<br />
 <strong>Revision</strong>: 1</p>
-<p>This page answers the 18 notes on draft 9 (S01 to S14) and the message that came with
-them. It changes nothing in the screens. Part A says what I think went wrong. Part B
-proposes a simpler picture, to be argued with. Part C has the questions, each with
-options and the one I would pick. Part D answers the direct questions in the notes.
-Part E lists the notes I take as instructions. Part F lists what left the window in
-draft 9, so each piece can be called back.</p>
-<p>Write a note on any paragraph; "yes", "no" or "option b" is enough.</p></div>
-<div class="note" data-for="s-spec-intro"><label class="note-head" for="n-s-spec-intro"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC · intro</span></label><textarea class="note-ta" data-key="s-spec-intro" id="n-s-spec-intro" data-label="Preamble &amp; scope" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
+<p>This page answers the 35 notes on round 1. Part A lists what round 1 settled. Part B
+rethinks the Notebook from the kinds of information a writer keeps. Part C says where I
+disagree with your proposals, and why. Part D redefines the right panel and the
+comments. Part E defines the kinds of notice. Part F answers the smaller notes. Part G
+has the questions. Nothing in the screens changes yet.</p></div>
+<div class="note" data-for="s-spec-intro"><label class="note-head" for="n-s-spec-intro"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC · intro</span></label><textarea class="note-ta" data-key="s-spec-intro" id="n-s-spec-intro" data-label="Preamble &amp; scope" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
 </article>
-<article class="sec l2" id="s-spec-part-a-what-went-wrong" data-ref="SPEC › Part A. What went wrong" data-label="Part A. What went wrong" data-part="Notes Rethink D9">
-<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part A. What went wrong</span></h3>
-<div class="sec-body"><p>Draft 9 gave the writer <strong>seven words for things that look the same</strong>: passage note,
-Jot, note, wish, comment, review point, finding. Each had its own way in, its own home
-and its own life, and two lists (Pending and the Inspector's "This scene") showed
-mixtures of them. A writer cannot answer the only three questions that matter:</p>
-<ol>
-<li>Where did what I just wrote go?</li>
-<li>How do I find it again?</li>
-<li>Is it something I must act on, or just something I keep?</li>
-</ol>
-<p>Two more things made it worse. The Notebook and the Canon both had "Characters ▸ Lena",
-so there were two Lenas. And most of the Prompter's work was hidden: it filed things
-without asking, and it could talk about the app but not operate it.</p></div>
-<div class="note" data-for="s-spec-part-a-what-went-wrong"><label class="note-head" for="n-s-spec-part-a-what-went-wrong"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › Part A. What went wrong</span></label><textarea class="note-ta" data-key="s-spec-part-a-what-went-wrong" id="n-s-spec-part-a-what-went-wrong" data-label="Part A. What went wrong" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
+<article class="sec l2" id="s-spec-part-a-settled-in-round-1" data-ref="SPEC › Part A. Settled in round 1" data-label="Part A. Settled in round 1" data-part="Notes Rethink D9 R2">
+<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part A. Settled in round 1</span></h3>
+<div class="sec-body"><ol>
+<li>On the text there is one thing, the <strong>comment</strong>. Yours, a reader's and Libreto's
+   share one shape; Libreto's says clearly that it is Libreto's.</li>
+<li>The <strong>Canon</strong> is the mirror of the Index and is never edited. The Notebook is a
+   different place. Your notes do not live inside Canon entries.</li>
+<li>The Canon gets a <strong>Story</strong> section: one line per scene, openable.</li>
+<li>The Prompter <strong>offers</strong> to keep things with one discreet button; it never keeps on
+   its own, and the conversation must still look like a chat.</li>
+<li>What you <strong>ask for</strong> is done at once with "Done · Undo", words of the book included
+   ("replace that word in this chapter"). What the Prompter <strong>proposes</strong> waits for
+   Accept / Deny, or for you to type "yes", which removes the buttons. Something very
+   destructive is confirmed first.</li>
+<li>Reminders at a place ("remind me when I reach the storm"), the Prompter doing
+   anything a button does, and <strong>Show me where</strong> with the same blinking used in the
+   tour: yes. Everything in the app is an action the Prompter can call.</li>
+<li>A review is that person's comments and suggested changes, nothing else.</li>
+<li>Two Enters start a scene. A card explains scenes the first time (Part E).</li>
+<li><strong>Preview</strong> is a read-only picture of the page, never a second way to edit.</li>
+<li>A notice shows for some seconds with Undo and then is gone for good.</li>
+<li>The folder line shows <em>Untitled book</em> in italics and Create stays off until there
+    is a real name. Sprint is dropped (it was a timed writing session from draft 8).</li>
+</ol></div>
+<div class="note" data-for="s-spec-part-a-settled-in-round-1"><label class="note-head" for="n-s-spec-part-a-settled-in-round-1"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › Part A. Settled in round 1</span></label><textarea class="note-ta" data-key="s-spec-part-a-settled-in-round-1" id="n-s-spec-part-a-settled-in-round-1" data-label="Part A. Settled in round 1" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
 </article>
-<article class="sec l2" id="s-spec-part-b-a-simpler-picture" data-ref="SPEC › Part B. A simpler picture" data-label="Part B. A simpler picture" data-part="Notes Rethink D9">
-<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part B. A simpler picture</span></h3>
-<div class="sec-body"><p>The writer you describe has <strong>a book</strong> and <strong>the other book</strong> (notes and research), and
-a chat beside both. Everything below follows from taking that literally.</p></div>
-<div class="note" data-for="s-spec-part-b-a-simpler-picture"><label class="note-head" for="n-s-spec-part-b-a-simpler-picture"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › Part B. A simpler picture</span></label><textarea class="note-ta" data-key="s-spec-part-b-a-simpler-picture" id="n-s-spec-part-b-a-simpler-picture" data-label="Part B. A simpler picture" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
+<article class="sec l2 bare" id="s-spec-part-b-the-notebook-from-what-a" data-ref="SPEC › Part B. The Notebook, from what a writer keeps" data-label="Part B. The Notebook, from what a writer keeps" data-part="Notes Rethink D9 R2">
+<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part B. The Notebook, from what a writer keeps</span></h3>
 </article>
-<article class="sec l3" id="s-spec-b1-one-thing-lives-on-the-text-a" data-ref="SPEC › B1. One thing lives on the text: a comment" data-label="B1. One thing lives on the text: a comment" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B1. One thing lives on the text: a comment</span></h4>
-<div class="sec-body"><p>Anything attached to a passage is a <strong>comment</strong>, as in Word. It sits in the margin
-beside its paragraph and is there every time you come back. A comment has an author:
-<strong>you</strong>, <strong>a reader</strong> (Marta) or <strong>Libreto</strong>. All three look the same, with the author's
-name and a color per author. A comment is <strong>open</strong> until someone presses <strong>Resolve</strong>.</p>
-<ul>
-<li>"Passage note" becomes: your comment.</li>
-<li>"Review point" becomes: Marta's comment.</li>
-<li>"Finding" becomes: Libreto's comment.</li>
-</ul></div>
-<div class="note" data-for="s-spec-b1-one-thing-lives-on-the-text-a"><label class="note-head" for="n-s-spec-b1-one-thing-lives-on-the-text-a"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B1. One thing lives on the text: a comment</span></label><textarea class="note-ta" data-key="s-spec-b1-one-thing-lives-on-the-text-a" id="n-s-spec-b1-one-thing-lives-on-the-text-a" data-label="B1. One thing lives on the text: a comment" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-b2-pending-is-the-list-of-open-c" data-ref="SPEC › B2. Pending is the list of open comments" data-label="B2. Pending is the list of open comments" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B2. Pending is the list of open comments</span></h4>
-<div class="sec-body"><p><strong>Pending</strong> stops being a fourth kind of thing. It is simply the list of every open
-comment in the book, in book order, with a filter by author. Resolve a comment and it
-leaves the list. To add something to Pending, you write a comment where it belongs.
-That answers "what is the difference between pending and a note?": a comment is on the
-text and waits for you; a notebook page is apart and waits for nothing.</p></div>
-<div class="note" data-for="s-spec-b2-pending-is-the-list-of-open-c"><label class="note-head" for="n-s-spec-b2-pending-is-the-list-of-open-c"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B2. Pending is the list of open comments</span></label><textarea class="note-ta" data-key="s-spec-b2-pending-is-the-list-of-open-c" id="n-s-spec-b2-pending-is-the-list-of-open-c" data-label="B2. Pending is the list of open comments" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-b3-the-notebook-is-the-other-boo" data-ref="SPEC › B3. The Notebook is the other book" data-label="B3. The Notebook is the other book" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B3. The Notebook is the other book</span></h4>
-<div class="sec-body"><p>The Notebook holds <strong>pages</strong>, written in the same editor as the book: a page for the
-research on tides, a page of loose ideas, a page with the plan. Folders if wanted. No
-cards, no "About", no "Where", no states. What the Prompter finds and you keep (an
-answer, a link, a piece of a conversation) lands on a page, and the conversation shows
-a line: <strong>Added to Notebook ▸ Tides · Open</strong>.</p>
-<p>"Jot" disappears as a word. The button says <strong>Add to notebook</strong>, opens a small box with
-that title, <strong>Save</strong> and <strong>Cancel</strong>, and puts the text on a page called <strong>Loose notes</strong>
-unless you pick another.</p></div>
-<div class="note" data-for="s-spec-b3-the-notebook-is-the-other-boo"><label class="note-head" for="n-s-spec-b3-the-notebook-is-the-other-boo"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B3. The Notebook is the other book</span></label><textarea class="note-ta" data-key="s-spec-b3-the-notebook-is-the-other-boo" id="n-s-spec-b3-the-notebook-is-the-other-boo" data-label="B3. The Notebook is the other book" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-b4-one-lena" data-ref="SPEC › B4. One Lena" data-label="B4. One Lena" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B4. One Lena</span></h4>
-<div class="sec-body"><p>The Canon keeps what <strong>the book says</strong> about Lena, written by Libreto. Under it, on the
-same entry, a section <strong>Your notes</strong> holds what <strong>you say</strong> about her: who she must be,
-what you have not shown yet. People, places and things then exist in one place only,
-and the Notebook keeps what belongs to no entry (research, ideas, plans).</p></div>
-<div class="note" data-for="s-spec-b4-one-lena"><label class="note-head" for="n-s-spec-b4-one-lena"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B4. One Lena</span></label><textarea class="note-ta" data-key="s-spec-b4-one-lena" id="n-s-spec-b4-one-lena" data-label="B4. One Lena" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-b5-the-prompter-keeps-reminds-do" data-ref="SPEC › B5. The Prompter keeps, reminds, does and teaches" data-label="B5. The Prompter keeps, reminds, does and teaches" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B5. The Prompter keeps, reminds, does and teaches</span></h4>
-<div class="sec-body"><ul>
-<li><strong>Keeps, after asking.</strong> When an answer holds something worth keeping (a link, a
-  decision, a fact), it ends with "Keep this in your Notebook?" and two buttons.</li>
-<li><strong>Reminds.</strong> If you say "I will fix that when I reach the storm", it offers "Shall I
-  remind you there?". Yes leaves a comment of yours at that place, so it is in Pending
-  and in the margin when you arrive. No AI is needed afterwards.</li>
-<li><strong>Does.</strong> Anything a button can do, you can ask for: "make this bold", "call this
-  chapter The Harbour", "open Marta's notes".</li>
-<li><strong>Teaches.</strong> Every such answer carries <strong>Do it</strong> and <strong>Show me where</strong>. The second
-  one makes the real button blink.</li>
-</ul></div>
-<div class="note" data-for="s-spec-b5-the-prompter-keeps-reminds-do"><label class="note-head" for="n-s-spec-b5-the-prompter-keeps-reminds-do"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B5. The Prompter keeps, reminds, does and teaches</span></label><textarea class="note-ta" data-key="s-spec-b5-the-prompter-keeps-reminds-do" id="n-s-spec-b5-the-prompter-keeps-reminds-do" data-label="B5. The Prompter keeps, reminds, does and teaches" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-b6-a-wish-is-something-you-ask-t" data-ref="SPEC › B6. A wish is something you ask the Prompter to watch" data-label="B6. A wish is something you ask the Prompter to watch" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B6. A wish is something you ask the Prompter to watch</span></h4>
-<div class="sec-body"><p>No <code>☐</code>, no states. You select a line, or just say it: "Tell me if Lena swims before
-chapter 9". Libreto keeps a short list, <strong>Things I am watching</strong>, and when the book
-breaks one it leaves a comment at the place. That is all the writer sees of a wish.</p></div>
-<div class="note" data-for="s-spec-b6-a-wish-is-something-you-ask-t"><label class="note-head" for="n-s-spec-b6-a-wish-is-something-you-ask-t"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B6. A wish is something you ask the Prompter to watch</span></label><textarea class="note-ta" data-key="s-spec-b6-a-wish-is-something-you-ask-t" id="n-s-spec-b6-a-wish-is-something-you-ask-t" data-label="B6. A wish is something you ask the Prompter to watch" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-b7-libreto-speaks-quietly-in-one" data-ref="SPEC › B7. Libreto speaks quietly, in one place" data-label="B7. Libreto speaks quietly, in one place" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B7. Libreto speaks quietly, in one place</span></h4>
-<div class="sec-body"><p>Hints ("you have written twelve notes and never opened the Notebook; it is here") never
-pop up. The Prompter's sign in the Ask bar glows softly when Libreto has something to
-say; a click shows it, with <strong>Don't tell me this again</strong>. The hints are plain counting,
-no AI. Each place also gets a three-line welcome the first time it is opened, with
-<strong>Later</strong> and <strong>No more tutorials</strong>.</p></div>
-<div class="note" data-for="s-spec-b7-libreto-speaks-quietly-in-one"><label class="note-head" for="n-s-spec-b7-libreto-speaks-quietly-in-one"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B7. Libreto speaks quietly, in one place</span></label><textarea class="note-ta" data-key="s-spec-b7-libreto-speaks-quietly-in-one" id="n-s-spec-b7-libreto-speaks-quietly-in-one" data-label="B7. Libreto speaks quietly, in one place" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l2 bare" id="s-spec-part-c-questions" data-ref="SPEC › Part C. Questions" data-label="Part C. Questions" data-part="Notes Rethink D9">
-<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part C. Questions</span></h3>
-</article>
-<article class="sec l3" id="s-spec-c1-is-comment-the-one-word-for-e" data-ref="SPEC › C1. Is &quot;comment&quot; the one word for everything on the text?" data-label="C1. Is &quot;comment&quot; the one word for everything on the text?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C1. Is "comment" the one word for everything on the text?</span></h4>
-<div class="sec-body"><p>a) Yes: comments by you, by a reader, by Libreto; same shape, color per author. <strong>(my pick)</strong>
-b) Yes for you and readers, but Libreto's remarks keep a separate look and word.
-c) No, keep notes and comments apart (then tell me what separates them for you).</p></div>
-<div class="note" data-for="s-spec-c1-is-comment-the-one-word-for-e"><label class="note-head" for="n-s-spec-c1-is-comment-the-one-word-for-e"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C1. Is &quot;comment&quot; the one word for everything on the text?</span></label><textarea class="note-ta" data-key="s-spec-c1-is-comment-the-one-word-for-e" id="n-s-spec-c1-is-comment-the-one-word-for-e" data-label="C1. Is &quot;comment&quot; the one word for everything on the text?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c2-is-every-open-comment-of-your" data-ref="SPEC › C2. Is every open comment of yours &quot;pending&quot;?" data-label="C2. Is every open comment of yours &quot;pending&quot;?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C2. Is every open comment of yours "pending"?</span></h4>
-<div class="sec-body"><p>a) Yes. A comment waits until you resolve it, like Word. <strong>(my pick)</strong>
-b) No. A comment is pending only if you tick "to do" when writing it.</p>
-<p>With (a) there is nothing to learn; the cost is that a remark you only wanted to keep
-sits in Pending until resolved.</p></div>
-<div class="note" data-for="s-spec-c2-is-every-open-comment-of-your"><label class="note-head" for="n-s-spec-c2-is-every-open-comment-of-your"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C2. Is every open comment of yours &quot;pending&quot;?</span></label><textarea class="note-ta" data-key="s-spec-c2-is-every-open-comment-of-your" id="n-s-spec-c2-is-every-open-comment-of-your" data-label="C2. Is every open comment of yours &quot;pending&quot;?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c3-where-do-your-notes-about-len" data-ref="SPEC › C3. Where do your notes about Lena live?" data-label="C3. Where do your notes about Lena live?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C3. Where do your notes about Lena live?</span></h4>
-<div class="sec-body"><p>a) On Lena's Canon entry, in a section "Your notes" (B4). <strong>(my pick)</strong>
-b) In the Notebook, on a page "Lena"; the Canon entry shows a link to it.
-c) Both trees, as in draft 9.</p></div>
-<div class="note" data-for="s-spec-c3-where-do-your-notes-about-len"><label class="note-head" for="n-s-spec-c3-where-do-your-notes-about-len"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C3. Where do your notes about Lena live?</span></label><textarea class="note-ta" data-key="s-spec-c3-where-do-your-notes-about-len" id="n-s-spec-c3-where-do-your-notes-about-len" data-label="C3. Where do your notes about Lena live?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c4-should-the-canon-also-hold-th" data-ref="SPEC › C4. Should the Canon also hold the story?" data-label="C4. Should the Canon also hold the story?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C4. Should the Canon also hold the story?</span></h4>
-<div class="sec-body"><p>You suggested chapters and scenes in the Canon, since the Index has their summaries.</p>
-<p>a) Yes: a section <strong>Story</strong> with one line per scene, openable; it replaces the
-   Inspector's "This scene". <strong>(my pick)</strong>
-b) No, summaries stay beside the text only.</p></div>
-<div class="note" data-for="s-spec-c4-should-the-canon-also-hold-th"><label class="note-head" for="n-s-spec-c4-should-the-canon-also-hold-th"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C4. Should the Canon also hold the story?</span></label><textarea class="note-ta" data-key="s-spec-c4-should-the-canon-also-hold-th" id="n-s-spec-c4-should-the-canon-also-hold-th" data-label="C4. Should the Canon also hold the story?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c5-what-does-the-right-panel-sho" data-ref="SPEC › C5. What does the right panel show when nothing is clicked?" data-label="C5. What does the right panel show when nothing is clicked?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C5. What does the right panel show when nothing is clicked?</span></h4>
-<div class="sec-body"><p>a) Pending for this chapter, with a switch to the whole book. <strong>(my pick)</strong>
-b) Nothing: it stays closed until you click a name, a comment or Pending.</p>
-<p>In both cases comments are in the margin, and clicking a name still shows its Canon
-preview there.</p></div>
-<div class="note" data-for="s-spec-c5-what-does-the-right-panel-sho"><label class="note-head" for="n-s-spec-c5-what-does-the-right-panel-sho"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C5. What does the right panel show when nothing is clicked?</span></label><textarea class="note-ta" data-key="s-spec-c5-what-does-the-right-panel-sho" id="n-s-spec-c5-what-does-the-right-panel-sho" data-label="C5. What does the right panel show when nothing is clicked?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c6-one-note-button-or-two" data-ref="SPEC › C6. One note button or two?" data-label="C6. One note button or two?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C6. One note button or two?</span></h4>
-<div class="sec-body"><p>a) Two, with different pictures: a balloon = comment here; a notebook with a pencil =
-   add to notebook. Each box has its title on top. <strong>(my pick; it is your idea in S10)</strong>
-b) One button; the box has a switch "On this paragraph / In my notebook".</p>
-<p>For the writer who cannot select text: with nothing selected, the balloon comments on
-the paragraph where the cursor is.</p></div>
-<div class="note" data-for="s-spec-c6-one-note-button-or-two"><label class="note-head" for="n-s-spec-c6-one-note-button-or-two"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C6. One note button or two?</span></label><textarea class="note-ta" data-key="s-spec-c6-one-note-button-or-two" id="n-s-spec-c6-one-note-button-or-two" data-label="C6. One note button or two?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c7-when-does-the-prompter-ask-be" data-ref="SPEC › C7. When does the Prompter ask before keeping?" data-label="C7. When does the Prompter ask before keeping?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C7. When does the Prompter ask before keeping?</span></h4>
-<div class="sec-body"><p>a) Always asks; never keeps on its own. <strong>(my pick)</strong>
-b) Asks the first times, then offers "always keep links without asking".
-c) Keeps on its own and says so (draft 9).</p></div>
-<div class="note" data-for="s-spec-c7-when-does-the-prompter-ask-be"><label class="note-head" for="n-s-spec-c7-when-does-the-prompter-ask-be"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C7. When does the Prompter ask before keeping?</span></label><textarea class="note-ta" data-key="s-spec-c7-when-does-the-prompter-ask-be" id="n-s-spec-c7-when-does-the-prompter-ask-be" data-label="C7. When does the Prompter ask before keeping?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c8-may-the-prompter-act-directly" data-ref="SPEC › C8. May the Prompter act directly?" data-label="C8. May the Prompter act directly?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C8. May the Prompter act directly?</span></h4>
-<div class="sec-body"><p>The agreed rule was "the AI only proposes". I would split it:</p>
-<p>a) Changes to <strong>the words of the book</strong> stay suggestions you accept. Everything else
-   (format, titles, moving a scene, settings, opening things) is done at once, with a
-   line "Done · Undo". <strong>(my pick)</strong>
-b) Everything is proposed first.
-c) Everything is done at once with Undo, words included.</p></div>
-<div class="note" data-for="s-spec-c8-may-the-prompter-act-directly"><label class="note-head" for="n-s-spec-c8-may-the-prompter-act-directly"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C8. May the Prompter act directly?</span></label><textarea class="note-ta" data-key="s-spec-c8-may-the-prompter-act-directly" id="n-s-spec-c8-may-the-prompter-act-directly" data-label="C8. May the Prompter act directly?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c9-do-wishes-stay-in-version-1" data-ref="SPEC › C9. Do wishes stay in version 1?" data-label="C9. Do wishes stay in version 1?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C9. Do wishes stay in version 1?</span></h4>
-<div class="sec-body"><p>a) Yes, as "Things I am watching", asked through the Prompter (B6). <strong>(my pick)</strong>
-b) Yes, with a visible button on any selected line as well.
-c) Leave them for later; version 1 has comments and reminders only.</p></div>
-<div class="note" data-for="s-spec-c9-do-wishes-stay-in-version-1"><label class="note-head" for="n-s-spec-c9-do-wishes-stay-in-version-1"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C9. Do wishes stay in version 1?</span></label><textarea class="note-ta" data-key="s-spec-c9-do-wishes-stay-in-version-1" id="n-s-spec-c9-do-wishes-stay-in-version-1" data-label="C9. Do wishes stay in version 1?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c10-a-review-in-one-sentence" data-ref="SPEC › C10. A review, in one sentence" data-label="C10. A review, in one sentence" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C10. A review, in one sentence</span></h4>
-<div class="sec-body"><p>"Marta's review is Marta's comments plus Marta's suggested changes, nothing else. Open
-it from Book ▸ Reviews or by asking 'I want to go through Marta's notes': the book
-opens at her first comment, the right panel lists hers only, and Next / Previous walk
-them." Is that the experience you expect? You have not read S25 yet; say so if you
-prefer to read it first.</p></div>
-<div class="note" data-for="s-spec-c10-a-review-in-one-sentence"><label class="note-head" for="n-s-spec-c10-a-review-in-one-sentence"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C10. A review, in one sentence</span></label><textarea class="note-ta" data-key="s-spec-c10-a-review-in-one-sentence" id="n-s-spec-c10-a-review-in-one-sentence" data-label="C10. A review, in one sentence" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c11-where-does-libreto-s-quiet-v" data-ref="SPEC › C11. Where does Libreto's quiet voice live?" data-label="C11. Where does Libreto's quiet voice live?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C11. Where does Libreto's quiet voice live?</span></h4>
-<div class="sec-body"><p>a) On the Prompter's sign in the Ask bar: one voice. <strong>(my pick)</strong>
-b) On its own small sign in the status bar, apart from the chat.</p></div>
-<div class="note" data-for="s-spec-c11-where-does-libreto-s-quiet-v"><label class="note-head" for="n-s-spec-c11-where-does-libreto-s-quiet-v"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C11. Where does Libreto's quiet voice live?</span></label><textarea class="note-ta" data-key="s-spec-c11-where-does-libreto-s-quiet-v" id="n-s-spec-c11-where-does-libreto-s-quiet-v" data-label="C11. Where does Libreto's quiet voice live?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c12-notices-added-to-notebook-ti" data-ref="SPEC › C12. Notices (&quot;Added to Notebook ▸ Tides&quot;)" data-label="C12. Notices (&quot;Added to Notebook ▸ Tides&quot;)" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C12. Notices ("Added to Notebook ▸ Tides")</span></h4>
-<div class="sec-body"><p>You dislike timers and stacks. Proposal: one line in the status bar that stays until
-the next notice replaces it, always with the same shape: <strong>what happened · where ·
-Open · Undo</strong>. Earlier ones are under Book ▸ History ▸ Today.</p>
-<p>a) Yes. <strong>(my pick)</strong>  b) Another idea (tell me).</p></div>
-<div class="note" data-for="s-spec-c12-notices-added-to-notebook-ti"><label class="note-head" for="n-s-spec-c12-notices-added-to-notebook-ti"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C12. Notices (&quot;Added to Notebook ▸ Tides&quot;)</span></label><textarea class="note-ta" data-key="s-spec-c12-notices-added-to-notebook-ti" id="n-s-spec-c12-notices-added-to-notebook-ti" data-label="C12. Notices (&quot;Added to Notebook ▸ Tides&quot;)" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c13-the-page-as-it-will-print" data-ref="SPEC › C13. The page as it will print" data-label="C13. The page as it will print" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C13. The page as it will print</span></h4>
-<div class="sec-body"><p>You miss a way to see the real page while writing. Options:</p>
-<p>a) A <strong>Preview</strong> button in the toolbar: opens the page view of this chapter, read-only,
-   Back returns to the text. <strong>(my pick)</strong>
-b) "Pages" returns as a third view beside Text and Board, as in draft 8.</p></div>
-<div class="note" data-for="s-spec-c13-the-page-as-it-will-print"><label class="note-head" for="n-s-spec-c13-the-page-as-it-will-print"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C13. The page as it will print</span></label><textarea class="note-ta" data-key="s-spec-c13-the-page-as-it-will-print" id="n-s-spec-c13-the-page-as-it-will-print" data-label="C13. The page as it will print" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c14-what-deserves-a-why-the-firs" data-ref="SPEC › C14. What deserves a &quot;why&quot; the first time?" data-label="C14. What deserves a &quot;why&quot; the first time?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C14. What deserves a "why" the first time?</span></h4>
-<div class="sec-body"><p>The first time a scene break appears, a three-line card: what a scene is for (move it,
-see it on the Board, ask about it), that it does not have to print as a line, and
-where to change how it prints. Which other ideas need the same? My list: scenes,
-the Canon, comments versus Notebook, suggestions, History. Add or remove.</p></div>
-<div class="note" data-for="s-spec-c14-what-deserves-a-why-the-firs"><label class="note-head" for="n-s-spec-c14-what-deserves-a-why-the-firs"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C14. What deserves a &quot;why&quot; the first time?</span></label><textarea class="note-ta" data-key="s-spec-c14-what-deserves-a-why-the-firs" id="n-s-spec-c14-what-deserves-a-why-the-firs" data-label="C14. What deserves a &quot;why&quot; the first time?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l3" id="s-spec-c15-does-two-enters-make-a-scene" data-ref="SPEC › C15. Does two Enters make a scene?" data-label="C15. Does two Enters make a scene?" data-part="Notes Rethink D9">
-<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">C15. Does two Enters make a scene?</span></h4>
-<div class="sec-body"><p>In draft 9 only <code>***</code> on its own line does. Imported Word files often use blank lines.</p>
-<p>a) Only <code>***</code> or the toolbar button; blank lines stay blank lines. On import Libreto
-   asks once what the blank lines mean. <strong>(my pick)</strong>
-b) Two Enters also start a scene.</p></div>
-<div class="note" data-for="s-spec-c15-does-two-enters-make-a-scene"><label class="note-head" for="n-s-spec-c15-does-two-enters-make-a-scene"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › C15. Does two Enters make a scene?</span></label><textarea class="note-ta" data-key="s-spec-c15-does-two-enters-make-a-scene" id="n-s-spec-c15-does-two-enters-make-a-scene" data-label="C15. Does two Enters make a scene?" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l2" id="s-spec-part-d-answers-to-direct-questio" data-ref="SPEC › Part D. Answers to direct questions" data-label="Part D. Answers to direct questions" data-part="Notes Rethink D9">
-<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part D. Answers to direct questions</span></h3>
-<div class="sec-body"><ul>
-<li><strong>S02, turns sent to the Prompter.</strong> Not specified well. Rule proposed: the last
-  turns are sent whole while the talk is live (under about ten minutes of silence);
-  after a pause only Libreto's summary goes, plus the last turn.</li>
-<li><strong>S02, "Filed under Lena · Undo".</strong> It was the notice for a note filed on its own.
-  With B3 and C7 it disappears.</li>
-<li><strong>S04, Split.</strong> The Prompter gets the passage of the editor that has the cursor and
-  the name of what the other half shows. Back never reopens or closes a split; it moves
-  inside the half that has the cursor. Each half has its own Book · Notebook · Canon
-  choice in its header.</li>
-<li><strong>S05, no title yet.</strong> The Folder line shows "Untitled book" in gray and updates as
-  you type. No warning.</li>
-<li><strong>S06.</strong> The dialog is reached again from Settings ▸ AI and by clicking the Ask bar,
-  which shows a crossed sign and "Set up the AI" while none is connected. A new book is
-  indexed as you write; nothing is asked.</li>
-<li><strong>S08, selection bar.</strong> At the end where the mouse was released, always on screen;
-  for a selection longer than the window it sits at the visible edge.</li>
-<li><strong>S08, "Decide before chapter 9".</strong> Plain words. Libreto does not track "chapter 9".</li>
-<li><strong>S09, Coming back.</strong> At most three lines and three buttons, made by plain rules, no
-  AI: last place, new comments from readers, finished long jobs. Agreed: a dialog with
-  "Don't show again", and Book ▸ Welcome back to see it at will.</li>
-<li><strong>S10, breadcrumbs.</strong> Each part of the trail should open the list of its siblings.</li>
-<li><strong>S12.</strong> Notes can be deleted and merged; a search box sits above the pages; dates
-  go on top. All of this is simpler if notes are pages (B3).</li>
-<li><strong>S13, lists.</strong> Bullets and numbered lists were missing from the toolbar. They come
-  back, for the book and for the Notebook.</li>
-<li><strong>S14.</strong> Agreed: the chat has its own elements (a "kept" line, buttons, links), and
-  the Prompter gets its own screens, narrower and centered.</li>
-</ul></div>
-<div class="note" data-for="s-spec-part-d-answers-to-direct-questio"><label class="note-head" for="n-s-spec-part-d-answers-to-direct-questio"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › Part D. Answers to direct questions</span></label><textarea class="note-ta" data-key="s-spec-part-d-answers-to-direct-questio" id="n-s-spec-part-d-answers-to-direct-questio" data-label="Part D. Answers to direct questions" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l2" id="s-spec-part-e-taken-as-instructions-for" data-ref="SPEC › Part E. Taken as instructions for revision 2" data-label="Part E. Taken as instructions for revision 2" data-part="Notes Rethink D9">
-<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part E. Taken as instructions for revision 2</span></h3>
-<div class="sec-body"><p>Marks back to draft 8 weights (only plain and dotted underline thicker). Balloon for
-notes, small and soft, like a marker; no pencil. Pending dot identical to the dot in
-the text. Book · Notebook · Canon in the middle of the bar; Text · Board as a view
-switch at the right or in the status bar. Symmetric panel buttons. Bigger magnifier.
-Zoom slider. Status bar: style back, statistics sign that opens a summary, goal when
-set, "Saved" in words, one discreet health sign for Index / AI / connection with a
-summary on hover. One icon family. The Ask bar shorter and centered, a familiar send
-button, no "Looking at" chip, the star as sign. Select arrows at the right. Workspace:
-"Back to the book" always visible, no Esc, lighter dim. Setup: explicit "let the AI
-read your book" with the cost, and "what the AI may do" in step three. Tour: in the
-writer's language, guided text to type, blinking targets, shows Notebook and Canon.
-Inspector: Back and Forward; "Open the whole entry" right after the preview; no button
-whose label depends on a name. "Tidy up" on top. A way to record clicks in user tests.</p></div>
-<div class="note" data-for="s-spec-part-e-taken-as-instructions-for"><label class="note-head" for="n-s-spec-part-e-taken-as-instructions-for"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › Part E. Taken as instructions for revision 2</span></label><textarea class="note-ta" data-key="s-spec-part-e-taken-as-instructions-for" id="n-s-spec-part-e-taken-as-instructions-for" data-label="Part E. Taken as instructions for revision 2" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
-</article>
-<article class="sec l2" id="s-spec-part-f-what-left-the-window-in-d" data-ref="SPEC › Part F. What left the window in draft 9" data-label="Part F. What left the window in draft 9" data-part="Notes Rethink D9">
-<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part F. What left the window in draft 9</span></h3>
-<div class="sec-body"><p>Say "back" on any line.</p>
-<table>
+<article class="sec l3" id="s-spec-b1-what-ends-up-in-a-writer-s-no" data-ref="SPEC › B1. What ends up in a writer's notes" data-label="B1. What ends up in a writer's notes" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B1. What ends up in a writer's notes</span></h4>
+<div class="sec-body"><table>
 <thead>
 <tr>
-<th>Piece</th>
-<th>Draft 9</th>
-<th>Note</th>
+<th>Kind</th>
+<th>Example</th>
+<th>Who wrote it</th>
+<th>Size</th>
+<th>What the writer does with it</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Focus mode</td>
-<td>Kept, not redrawn: View ▸ Just the text, F11</td>
-<td>Could get a toolbar button again</td>
+<td>Research</td>
+<td>An article on old trains, a link, a photo of a harbour, an answer from the Prompter</td>
+<td>Somebody else</td>
+<td>Long</td>
+<td>Looks things up while writing; mines it for detail</td>
 </tr>
 <tr>
-<td>Sprint</td>
-<td>Only with a goal set</td>
-<td></td>
+<td>Ideas</td>
+<td>A line of dialogue, a joke, a scene that might exist</td>
+<td>The writer</td>
+<td>One line to a page</td>
+<td>Catches them fast, wants them back at the right moment</td>
 </tr>
 <tr>
-<td>Style of the paragraph in the status bar</td>
-<td>Removed</td>
-<td>You asked it back</td>
+<td>Intentions</td>
+<td>"Lena must be funnier at the start", an outline, who a character must be, rules of the world</td>
+<td>The writer</td>
+<td>Any</td>
+<td>Rereads them; half of them go stale</td>
 </tr>
 <tr>
-<td>Goal ring</td>
-<td>Removed</td>
-<td>Back when a goal is set</td>
+<td>Things to do</td>
+<td>"Check the ferry times before the last draft"</td>
+<td>The writer</td>
+<td>One line</td>
+<td>On the text it is a comment; with no place yet, it is just an idea</td>
 </tr>
 <tr>
-<td>Page number</td>
-<td>Removed</td>
-<td>Returns with Preview (C13)?</td>
-</tr>
-<tr>
-<td>Zoom slider</td>
-<td>Replaced by a number</td>
-<td>Back</td>
-</tr>
-<tr>
-<td><strong>Show</strong> button (what is visible on the page)</td>
-<td>Dropped without saying so</td>
-<td>My mistake; back in the toolbar</td>
-</tr>
-<tr>
-<td>Hold Ctrl to see what is clickable</td>
-<td>Dropped without saying so</td>
-<td>Back</td>
-</tr>
-<tr>
-<td>"Fixed for you" (small automatic fixes)</td>
-<td>Dropped without saying so</td>
-<td>Keep, as a kind of suggestion?</td>
-</tr>
-<tr>
-<td>Pages view</td>
-<td>Moved to Design &amp; export</td>
-<td>See C13</td>
-</tr>
-<tr>
-<td>Brief</td>
-<td>Became the first pinned note</td>
-<td>With B3: a page "Premise"</td>
+<td>Around the book</td>
+<td>Synopsis for a publisher, a letter, names of contacts</td>
+<td>The writer</td>
+<td>Any</td>
+<td>Keeps them near the book</td>
 </tr>
 </tbody>
-</table></div>
-<div class="note" data-for="s-spec-part-f-what-left-the-window-in-d"><label class="note-head" for="n-s-spec-part-f-what-left-the-window-in-d"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › Part F. What left the window in draft 9</span></label><textarea class="note-ta" data-key="s-spec-part-f-what-left-the-window-in-d" id="n-s-spec-part-f-what-left-the-window-in-d" data-label="Part F. What left the window in draft 9" data-part="Notes Rethink D9" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</table>
+<p>You are right that the borders are soft: one note can hold museum security and a scene
+in a museum. So <strong>Libreto must not ask the writer what kind of note this is, and must
+not sort notes into kinds.</strong> The kinds matter only to us, to decide how to treat them.</p></div>
+<div class="note" data-for="s-spec-b1-what-ends-up-in-a-writer-s-no"><label class="note-head" for="n-s-spec-b1-what-ends-up-in-a-writer-s-no"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B1. What ends up in a writer's notes</span></label><textarea class="note-ta" data-key="s-spec-b1-what-ends-up-in-a-writer-s-no" id="n-s-spec-b1-what-ends-up-in-a-writer-s-no" data-label="B1. What ends up in a writer's notes" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-b2-the-model-everyone-already-kn" data-ref="SPEC › B2. The model everyone already knows: a notes app" data-label="B2. The model everyone already knows: a notes app" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B2. The model everyone already knows: a notes app</span></h4>
+<div class="sec-body"><p>Not cards with fields, and not a second manuscript with chapters. The Notebook works
+like the notes app on a phone:</p>
+<ul>
+<li>A <strong>list of notes</strong>, newest on top, with a <strong>search box</strong> above it.</li>
+<li>A note is one line or twenty pages. <strong>Its first line is its title</strong>, so there are no
+  untitled notes and Libreto never has to invent titles.</li>
+<li>A note holds text, lists, links and pictures.</li>
+<li><strong>Pin</strong> keeps a note on top. <strong>Folders</strong>, one level, are optional and do not exist
+  until the writer makes the first one. "All notes" always shows everything.</li>
+<li><strong>Archive</strong> is the tidying tool. A note that was used or went stale is archived: out
+  of the list, out of Libreto's reasoning, still findable, never lost. Delete exists
+  too, with the usual way back.</li>
+</ul>
+<p>That is the whole Notebook: list, search, pin, folders, archive.</p></div>
+<div class="note" data-for="s-spec-b2-the-model-everyone-already-kn"><label class="note-head" for="n-s-spec-b2-the-model-everyone-already-kn"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B2. The model everyone already knows: a notes app</span></label><textarea class="note-ta" data-key="s-spec-b2-the-model-everyone-already-kn" id="n-s-spec-b2-the-model-everyone-already-kn" data-label="B2. The model everyone already knows: a notes app" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-b3-libreto-knows-where-each-para" data-ref="SPEC › B3. Libreto knows where each paragraph came from, without asking" data-label="B3. Libreto knows where each paragraph came from, without asking" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B3. Libreto knows where each paragraph came from, without asking</span></h4>
+<div class="sec-body"><p>Typed text is <strong>yours</strong>. Text kept from the Prompter is <strong>the Prompter's</strong>. Pasted text
+and saved pages are <strong>from outside</strong>. Libreto records this by how the text arrived, per
+paragraph, so a mixed note is not a problem. Text that is not yours gets a thin line at
+its side and nothing else.</p>
+<p>This answers "we will not know what the writer wrote": we will, and it lets Libreto
+treat your words as intentions and outside text as reference, and never touch either.</p></div>
+<div class="note" data-for="s-spec-b3-libreto-knows-where-each-para"><label class="note-head" for="n-s-spec-b3-libreto-knows-where-each-para"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B3. Libreto knows where each paragraph came from, without asking</span></label><textarea class="note-ta" data-key="s-spec-b3-libreto-knows-where-each-para" id="n-s-spec-b3-libreto-knows-where-each-para" data-label="B3. Libreto knows where each paragraph came from, without asking" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-b4-a-link-a-page-a-conversation" data-ref="SPEC › B4. A link, a page, a conversation" data-label="B4. A link, a page, a conversation" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B4. A link, a page, a conversation</span></h4>
+<div class="sec-body"><ul>
+<li><strong>A link</strong> pasted into a note becomes a small line with the page's title and site.
+  No AI, no reading of the page.</li>
+<li><strong>Keep a copy</strong> on that line fetches the readable text of the page into the note, so
+  it can be searched and survives if the page disappears. Still no AI.</li>
+<li>A summary is made only if you ask the Prompter for one.</li>
+<li><strong>A conversation</strong> kept from the Prompter becomes a note: the piece you chose, or a
+  summary if you ask for it.</li>
+</ul></div>
+<div class="note" data-for="s-spec-b4-a-link-a-page-a-conversation"><label class="note-head" for="n-s-spec-b4-a-link-a-page-a-conversation"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B4. A link, a page, a conversation</span></label><textarea class="note-ta" data-key="s-spec-b4-a-link-a-page-a-conversation" id="n-s-spec-b4-a-link-a-page-a-conversation" data-label="B4. A link, a page, a conversation" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-b5-the-link-between-notebook-and" data-ref="SPEC › B5. The link between Notebook and Canon: names" data-label="B5. The link between Notebook and Canon: names" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B5. The link between Notebook and Canon: names</span></h4>
+<div class="sec-body"><p>Libreto already knows Lena's names from the book. It finds them in the notes with plain
+code, at no cost. Two things follow:</p>
+<ul>
+<li>In a note, "Lena" is clickable, as in the book.</li>
+<li>Lena's Canon entry ends with <strong>In your Notebook: 4 notes mention Lena</strong>. The entry
+  does not own those notes; it points to them.</li>
+</ul>
+<p>There are still two sides, the book's Lena and your notes about her, but one click
+joins them and nobody has to file anything under "Lena". If Lena leaves the book, the
+entry goes and the notes stay where they were.</p></div>
+<div class="note" data-for="s-spec-b5-the-link-between-notebook-and"><label class="note-head" for="n-s-spec-b5-the-link-between-notebook-and"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B5. The link between Notebook and Canon: names</span></label><textarea class="note-ta" data-key="s-spec-b5-the-link-between-notebook-and" id="n-s-spec-b5-the-link-between-notebook-and" data-label="B5. The link between Notebook and Canon: names" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-b6-what-libreto-does-with-the-no" data-ref="SPEC › B6. What Libreto does with the notes" data-label="B6. What Libreto does with the notes" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B6. What Libreto does with the notes</span></h4>
+<div class="sec-body"><p>Three levels, from free to costly:</p>
+<ol>
+<li><strong>Always, free:</strong> search, and the name links of B5.</li>
+<li><strong>When you ask the Prompter something:</strong> the package may carry a few short pieces of
+   notes that mention the same people or places as your question, marked as "the
+   writer's notes, possibly out of date". The Prompter can open a whole note if it
+   needs it.</li>
+<li><strong>When you press "Compare my notes with the book":</strong> a long job with its estimate.
+   It comes back as a review by Libreto: comments on the text where book and notes
+   disagree, a list of ideas not used yet, and a list of notes that look done or
+   stale, each with <strong>Archive</strong>. This is where "Lena must be funnier at the start"
+   gets noticed as done.</li>
+</ol>
+<p>Wishes disappear as a thing. What they did is covered by level 3, plus the reminders
+at a place that you already approved.</p></div>
+<div class="note" data-for="s-spec-b6-what-libreto-does-with-the-no"><label class="note-head" for="n-s-spec-b6-what-libreto-does-with-the-no"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B6. What Libreto does with the notes</span></label><textarea class="note-ta" data-key="s-spec-b6-what-libreto-does-with-the-no" id="n-s-spec-b6-what-libreto-does-with-the-no" data-label="B6. What Libreto does with the notes" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-b7-writing-a-note-while-in-the-b" data-ref="SPEC › B7. Writing a note while in the book" data-label="B7. Writing a note while in the book" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">B7. Writing a note while in the book</span></h4>
+<div class="sec-body"><p>It must stay one step away: an idea that costs three clicks is lost. The <strong>Notebook</strong>
+button in the toolbar opens the right panel on its Notebook tab with a new note ready
+and the cursor in it (Part D). You see where it went because you are looking at it. No
+box, no "Jot", no notice.</p>
+<p>Two more ways in, both one step: <strong>Keep</strong> under a Prompter answer, and <strong>Copy to
+notebook</strong> in the selection bar.</p></div>
+<div class="note" data-for="s-spec-b7-writing-a-note-while-in-the-b"><label class="note-head" for="n-s-spec-b7-writing-a-note-while-in-the-b"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › B7. Writing a note while in the book</span></label><textarea class="note-ta" data-key="s-spec-b7-writing-a-note-while-in-the-b" id="n-s-spec-b7-writing-a-note-while-in-the-b" data-label="B7. Writing a note while in the book" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-part-c-where-i-disagree-with-you" data-ref="SPEC › Part C. Where I disagree with your proposals" data-label="Part C. Where I disagree with your proposals" data-part="Notes Rethink D9 R2">
+<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part C. Where I disagree with your proposals</span></h3>
+<div class="sec-body"><ol>
+<li><strong>"A second Index that works exactly like the main one."</strong> The direction is right,
+   the "exactly" is not. The book's Index extracts facts scene by scene because every
+   sentence of the book is true in the story. The notes are not true: they are wishes,
+   leftovers and other people's articles. Running the full Index over a Wikipedia page
+   spends your tokens on trains. B6 gives a lighter one: names for free, a short
+   summary per note of your own text, and the large model only on demand.</li>
+<li><strong>"Libreto always vigilant."</strong> Constant comparison costs tokens and, worse, raises
+   false alarms from stale notes. Each wrong alarm teaches the writer to ignore
+   Libreto. I would keep vigilance to the free level and make the comparison a button.
+   It could run at idle later, once we have measured how often it is right.</li>
+<li><strong>"Maybe notes only by opening the Notebook."</strong> I would not. See B7.</li>
+<li><strong>"Help by adding titles to untitled notes."</strong> Not needed if the first line is the
+   title, and it keeps the rule that Libreto never writes inside your notes.</li>
+<li><strong>"Scrape pages when the user adds a link?"</strong> Only on request (B4). Fetching every
+   link silently is slow, surprising and sometimes fails.</li>
+<li><strong>One level of folders:</strong> agreed. I would add that Archive matters more than
+   folders, because the real mess in a notebook is old notes, not unsorted ones.</li>
+</ol></div>
+<div class="note" data-for="s-spec-part-c-where-i-disagree-with-you"><label class="note-head" for="n-s-spec-part-c-where-i-disagree-with-you"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › Part C. Where I disagree with your proposals</span></label><textarea class="note-ta" data-key="s-spec-part-c-where-i-disagree-with-you" id="n-s-spec-part-c-where-i-disagree-with-you" data-label="Part C. Where I disagree with your proposals" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-part-d-the-right-panel-and-the-c" data-ref="SPEC › Part D. The right panel and the comments" data-label="Part D. The right panel and the comments" data-part="Notes Rethink D9 R2">
+<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part D. The right panel and the comments</span></h3>
+<div class="sec-body"><p>Your questions were: how many things can the panel show, how do you go from one to
+another, and what happens when it is closed. Proposal:</p>
+<ul>
+<li><strong>Comments are in the margin</strong>, in their own strip beside the text, as in Word. They
+  are not in the panel. With the strip hidden (Show ▸ Comments), a small balloon marks
+  each commented paragraph.</li>
+<li><strong>The right panel is for looking things up.</strong> It has three fixed tabs:
+  <strong>Canon · Notebook · Comments</strong>.<ul>
+<li><em>Canon</em>: the entry you clicked; with nothing clicked, the Story line of the scene
+you are in and who is in it. That is also the way from a scene to its summary.</li>
+<li><em>Notebook</em>: the list and one open note, so you can read research or write a note
+beside the text.</li>
+<li><em>Comments</em>: the list of all open comments, which is Pending. Filters: author, and
+review when a person sent more than one ("Marta · March", "Marta · June").</li>
+</ul>
+</li>
+<li><strong>A tab never changes by itself.</strong> It changes only when you click a tab, or click
+  something that belongs to another tab while the panel is open.</li>
+<li><strong>The panel never opens or closes by itself.</strong> With the panel closed, clicking a name
+  shows the small card beside the name, with "Open in the panel".</li>
+<li>Going back from Lena to Pending is one click on the Comments tab.</li>
+</ul>
+<p>On comments with different times (C2): no types. One switch on a comment, <strong>For
+later</strong>, moves it to a second group of the list and out of the Pending count.</p></div>
+<div class="note" data-for="s-spec-part-d-the-right-panel-and-the-c"><label class="note-head" for="n-s-spec-part-d-the-right-panel-and-the-c"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › Part D. The right panel and the comments</span></label><textarea class="note-ta" data-key="s-spec-part-d-the-right-panel-and-the-c" id="n-s-spec-part-d-the-right-panel-and-the-c" data-label="Part D. The right panel and the comments" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-part-e-the-kinds-of-notice" data-ref="SPEC › Part E. The kinds of notice" data-label="Part E. The kinds of notice" data-part="Notes Rethink D9 R2">
+<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part E. The kinds of notice</span></h3>
+<div class="sec-body"><p>Five, each with one look and one place, chosen by what the message is about:</p>
+<table>
+<thead>
+<tr>
+<th>It is about</th>
+<th>Kind</th>
+<th>Where</th>
+<th>How it leaves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The text</td>
+<td><strong>Comment</strong> by Libreto</td>
+<td>Margin</td>
+<td>Resolve</td>
+</tr>
+<tr>
+<td>What you just did</td>
+<td><strong>Notice</strong>, with Undo</td>
+<td>Floating at the bottom left, outside the Ask bar</td>
+<td>By itself after some seconds; gone for good</td>
+</tr>
+<tr>
+<td>How to use Libreto, first time you meet something</td>
+<td><strong>Card</strong></td>
+<td>Beside the thing it explains</td>
+<td>Later · Don't show this again · No tutorials at all</td>
+</tr>
+<tr>
+<td>How to use Libreto, noticed from your habits</td>
+<td><strong>Hint</strong></td>
+<td>The Prompter's sign glows; a click opens it above the Ask bar</td>
+<td>Same three choices</td>
+</tr>
+<tr>
+<td>A decision Libreto cannot take</td>
+<td><strong>Dialog</strong></td>
+<td>Center</td>
+<td>Your answer</td>
+</tr>
+</tbody>
+</table>
+<p>Health (saved, AI, connection, Index) is not a notice: it is the sign in the status bar.</p>
+<p><strong>How Libreto speaks first.</strong> No hidden prompt and no AI. Cards and hints are texts
+written by us, translated, and triggered by plain counting ("twelve notes written, the
+Notebook never opened"; "centered a line with spaces"). They cost nothing. If you
+answer a hint in the Ask bar, the Prompter receives which hint you were shown. The
+Prompter's own "did you know Libreto can do this?" happens inside its answers, because
+its instructions carry the list of what Libreto can do.</p></div>
+<div class="note" data-for="s-spec-part-e-the-kinds-of-notice"><label class="note-head" for="n-s-spec-part-e-the-kinds-of-notice"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › Part E. The kinds of notice</span></label><textarea class="note-ta" data-key="s-spec-part-e-the-kinds-of-notice" id="n-s-spec-part-e-the-kinds-of-notice" data-label="Part E. The kinds of notice" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2" id="s-spec-part-f-smaller-answers" data-ref="SPEC › Part F. Smaller answers" data-label="Part F. Smaller answers" data-part="Notes Rethink D9 R2">
+<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part F. Smaller answers</span></h3>
+<div class="sec-body"><ul>
+<li><strong>History</strong> still exists: Book ▸ History (screens S27 to S29, which you have not
+  reached). Undo of the last thing is always Ctrl+Z.</li>
+<li><strong>Suggestions</strong> were not deleted: S24. S08 failed to draw them among the marks.
+  "Fixed for you" comes back as a suggestion already applied, with Undo.</li>
+<li><strong>Preview</strong> uses the book's current Design &amp; export settings (the default look if
+  never touched) and builds only the chapter you are in.</li>
+<li><strong>Split and the Prompter.</strong> Agreed: with two editors open the package carries both
+  passages and says which has the cursor. The package always states what each part is
+  and that it may be unrelated to the question; the Prompter can ask Libreto for more.
+  This goes to the harness specification.</li>
+<li><strong>Premise.</strong> A pinned note, "What this book is about", made from the New book
+  dialog and always part of the package.</li>
+</ul></div>
+<div class="note" data-for="s-spec-part-f-smaller-answers"><label class="note-head" for="n-s-spec-part-f-smaller-answers"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › Part F. Smaller answers</span></label><textarea class="note-ta" data-key="s-spec-part-f-smaller-answers" id="n-s-spec-part-f-smaller-answers" data-label="Part F. Smaller answers" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l2 bare" id="s-spec-part-g-questions" data-ref="SPEC › Part G. Questions" data-label="Part G. Questions" data-part="Notes Rethink D9 R2">
+<h3 class="sec-h"><span class="chip">▸</span><span class="sec-title">Part G. Questions</span></h3>
+</article>
+<article class="sec l3" id="s-spec-g1-is-the-notebook-a-notes-app-b" data-ref="SPEC › G1. Is the Notebook a notes app (B2)?" data-label="G1. Is the Notebook a notes app (B2)?" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G1. Is the Notebook a notes app (B2)?</span></h4>
+<div class="sec-body"><p>a) Yes: list, search, first line as title, pin, one level of folders, archive. <strong>(my pick)</strong>
+b) Yes, but without folders in version 1.
+c) No (tell me what is missing or wrong).</p></div>
+<div class="note" data-for="s-spec-g1-is-the-notebook-a-notes-app-b"><label class="note-head" for="n-s-spec-g1-is-the-notebook-a-notes-app-b"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G1. Is the Notebook a notes app (B2)?</span></label><textarea class="note-ta" data-key="s-spec-g1-is-the-notebook-a-notes-app-b" id="n-s-spec-g1-is-the-notebook-a-notes-app-b" data-label="G1. Is the Notebook a notes app (B2)?" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g2-what-may-a-note-hold-in-versi" data-ref="SPEC › G2. What may a note hold in version 1?" data-label="G2. What may a note hold in version 1?" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G2. What may a note hold in version 1?</span></h4>
+<div class="sec-body"><p>a) Text, lists, links and pictures. <strong>(my pick)</strong>
+b) Also files such as PDF, opened with the computer's own program.
+c) Text and links only.</p></div>
+<div class="note" data-for="s-spec-g2-what-may-a-note-hold-in-versi"><label class="note-head" for="n-s-spec-g2-what-may-a-note-hold-in-versi"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G2. What may a note hold in version 1?</span></label><textarea class="note-ta" data-key="s-spec-g2-what-may-a-note-hold-in-versi" id="n-s-spec-g2-what-may-a-note-hold-in-versi" data-label="G2. What may a note hold in version 1?" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g3-marking-where-text-came-from" data-ref="SPEC › G3. Marking where text came from (B3)" data-label="G3. Marking where text came from (B3)" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G3. Marking where text came from (B3)</span></h4>
+<div class="sec-body"><p>a) Per paragraph, shown as a thin line beside text that is not yours. <strong>(my pick)</strong>
+b) Recorded but never shown.
+c) Not recorded.</p></div>
+<div class="note" data-for="s-spec-g3-marking-where-text-came-from"><label class="note-head" for="n-s-spec-g3-marking-where-text-came-from"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G3. Marking where text came from (B3)</span></label><textarea class="note-ta" data-key="s-spec-g3-marking-where-text-came-from" id="n-s-spec-g3-marking-where-text-came-from" data-label="G3. Marking where text came from (B3)" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g4-links-b4" data-ref="SPEC › G4. Links (B4)" data-label="G4. Links (B4)" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G4. Links (B4)</span></h4>
+<div class="sec-body"><p>a) Title and site at once; "Keep a copy" on request; summary only by asking. <strong>(my pick)</strong>
+b) Always keep a copy of the page.</p></div>
+<div class="note" data-for="s-spec-g4-links-b4"><label class="note-head" for="n-s-spec-g4-links-b4"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G4. Links (B4)</span></label><textarea class="note-ta" data-key="s-spec-g4-links-b4" id="n-s-spec-g4-links-b4" data-label="G4. Links (B4)" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g5-are-names-enough-as-the-link" data-ref="SPEC › G5. Are names enough as the link between Canon and Notebook (B5)?" data-label="G5. Are names enough as the link between Canon and Notebook (B5)?" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G5. Are names enough as the link between Canon and Notebook (B5)?</span></h4>
+<div class="sec-body"><p>a) Yes. <strong>(my pick)</strong>
+b) Also let the writer attach a note to an entry by hand.</p></div>
+<div class="note" data-for="s-spec-g5-are-names-enough-as-the-link"><label class="note-head" for="n-s-spec-g5-are-names-enough-as-the-link"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G5. Are names enough as the link between Canon and Notebook (B5)?</span></label><textarea class="note-ta" data-key="s-spec-g5-are-names-enough-as-the-link" id="n-s-spec-g5-are-names-enough-as-the-link" data-label="G5. Are names enough as the link between Canon and Notebook (B5)?" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g6-how-vigilant-b6-and-c2" data-ref="SPEC › G6. How vigilant (B6 and C2)?" data-label="G6. How vigilant (B6 and C2)?" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G6. How vigilant (B6 and C2)?</span></h4>
+<div class="sec-body"><p>a) Free links always; comparison only by the button. <strong>(my pick)</strong>
+b) Also at idle, inside the monthly limit, delivering to Comments.
+c) Always, as you proposed.</p></div>
+<div class="note" data-for="s-spec-g6-how-vigilant-b6-and-c2"><label class="note-head" for="n-s-spec-g6-how-vigilant-b6-and-c2"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G6. How vigilant (B6 and C2)?</span></label><textarea class="note-ta" data-key="s-spec-g6-how-vigilant-b6-and-c2" id="n-s-spec-g6-how-vigilant-b6-and-c2" data-label="G6. How vigilant (B6 and C2)?" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g7-do-wishes-disappear" data-ref="SPEC › G7. Do wishes disappear?" data-label="G7. Do wishes disappear?" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G7. Do wishes disappear?</span></h4>
+<div class="sec-body"><p>a) Yes: comparison plus reminders cover them. <strong>(my pick)</strong>
+b) Keep "Tell me if…" through the Prompter as well.</p></div>
+<div class="note" data-for="s-spec-g7-do-wishes-disappear"><label class="note-head" for="n-s-spec-g7-do-wishes-disappear"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G7. Do wishes disappear?</span></label><textarea class="note-ta" data-key="s-spec-g7-do-wishes-disappear" id="n-s-spec-g7-do-wishes-disappear" data-label="G7. Do wishes disappear?" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g8-writing-a-note-from-the-book" data-ref="SPEC › G8. Writing a note from the book (B7)" data-label="G8. Writing a note from the book (B7)" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G8. Writing a note from the book (B7)</span></h4>
+<div class="sec-body"><p>a) The Notebook button opens the panel with a new note. <strong>(my pick)</strong>
+b) A small box over the text, as in round 1.
+c) Only by going to the Notebook.</p></div>
+<div class="note" data-for="s-spec-g8-writing-a-note-from-the-book"><label class="note-head" for="n-s-spec-g8-writing-a-note-from-the-book"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G8. Writing a note from the book (B7)</span></label><textarea class="note-ta" data-key="s-spec-g8-writing-a-note-from-the-book" id="n-s-spec-g8-writing-a-note-from-the-book" data-label="G8. Writing a note from the book (B7)" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g9-the-right-panel-part-d" data-ref="SPEC › G9. The right panel (Part D)" data-label="G9. The right panel (Part D)" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G9. The right panel (Part D)</span></h4>
+<div class="sec-body"><p>a) Three fixed tabs, Canon · Notebook · Comments; nothing moves by itself. <strong>(my pick)</strong>
+b) Two tabs, Canon · Notebook; the list of comments is a separate window.
+c) Another idea.</p></div>
+<div class="note" data-for="s-spec-g9-the-right-panel-part-d"><label class="note-head" for="n-s-spec-g9-the-right-panel-part-d"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G9. The right panel (Part D)</span></label><textarea class="note-ta" data-key="s-spec-g9-the-right-panel-part-d" id="n-s-spec-g9-the-right-panel-part-d" data-label="G9. The right panel (Part D)" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g10-for-later-on-a-comment" data-ref="SPEC › G10. &quot;For later&quot; on a comment" data-label="G10. &quot;For later&quot; on a comment" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G10. "For later" on a comment</span></h4>
+<div class="sec-body"><p>a) Yes, one switch. <strong>(my pick)</strong>
+b) No; filters by author are enough.
+c) A free label instead ("editor", "last draft").</p></div>
+<div class="note" data-for="s-spec-g10-for-later-on-a-comment"><label class="note-head" for="n-s-spec-g10-for-later-on-a-comment"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G10. &quot;For later&quot; on a comment</span></label><textarea class="note-ta" data-key="s-spec-g10-for-later-on-a-comment" id="n-s-spec-g10-for-later-on-a-comment" data-label="G10. &quot;For later&quot; on a comment" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g11-the-five-kinds-of-notice-par" data-ref="SPEC › G11. The five kinds of notice (Part E)" data-label="G11. The five kinds of notice (Part E)" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G11. The five kinds of notice (Part E)</span></h4>
+<div class="sec-body"><p>a) Yes. <strong>(my pick)</strong>  b) Change something (tell me).</p></div>
+<div class="note" data-for="s-spec-g11-the-five-kinds-of-notice-par"><label class="note-head" for="n-s-spec-g11-the-five-kinds-of-notice-par"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G11. The five kinds of notice (Part E)</span></label><textarea class="note-ta" data-key="s-spec-g11-the-five-kinds-of-notice-par" id="n-s-spec-g11-the-five-kinds-of-notice-par" data-label="G11. The five kinds of notice (Part E)" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
+</article>
+<article class="sec l3" id="s-spec-g12-lists-bold-and-italics" data-ref="SPEC › G12. Lists, bold and italics" data-label="G12. Lists, bold and italics" data-part="Notes Rethink D9 R2">
+<h4 class="sec-h"><span class="chip">▸</span><span class="sec-title">G12. Lists, bold and italics</span></h4>
+<div class="sec-body"><p>Bold and italics are in the selection bar. For lists:</p>
+<p>a) In the Notebook, buttons in its toolbar. In the book, two paragraph styles
+   (bulleted, numbered) in the style chooser, since novels rarely need them. <strong>(my pick)</strong>
+b) List buttons in both toolbars.</p></div>
+<div class="note" data-for="s-spec-g12-lists-bold-and-italics"><label class="note-head" for="n-s-spec-g12-lists-bold-and-italics"><span class="note-ico" aria-hidden="true"><svg class="bubble" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4.5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 4v-4H4a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span><span class="note-label">Your note</span><span class="note-ref">SPEC › G12. Lists, bold and italics</span></label><textarea class="note-ta" data-key="s-spec-g12-lists-bold-and-italics" id="n-s-spec-g12-lists-bold-and-italics" data-label="G12. Lists, bold and italics" data-part="Notes Rethink D9 R2" rows="1" placeholder="Add a note on this section…"></textarea></div>
 </article>
 </section>
 </div>
@@ -653,7 +686,7 @@ whose label depends on a name. "Tidy up" on top. A way to record clicks in user 
 <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 <script>var SPEC_SEED_NOTES={};var SPEC_SEED_PICTURES={};</script>
 <script>(function(){
-  var NS = 'libreto-notes-rethink-d9-v1:';
+  var NS = 'libreto-notes-rethink-d9-r2-v1:';
   // A reviewed copy (--bake) shows only the notes it was built with: nothing from
   // this browser's storage, nothing editable.
   var BAKED = false;
@@ -1079,7 +1112,7 @@ whose label depends on a name. "Tidy up" on top. A way to record clicks in user 
   function today(){var d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
   function stamp(){var d=new Date();return today()+'-'+pad(d.getHours())+pad(d.getMinutes());}
   // Named like the reader, <repo>-<doc>-v<N>-<YYYY-MM-DD-HHMM>-notes.md, stamped at export.
-  function exportBase(){return 'libreto-notes-rethink-d9-v1-'+stamp()+'-notes';}
+  function exportBase(){return 'libreto-notes-rethink-d9-r2-v1-'+stamp()+'-notes';}
 
   // With pictures the export is a .zip holding `<base>.md` and `<base>-img/NN.ext`,
   // the Markdown linking each picture by that path: a session reads the notes and
@@ -1127,11 +1160,11 @@ whose label depends on a name. "Tidy up" on top. A way to record clicks in user 
     if(verdicts.length){lines.push('## Verdicts','');
       verdicts.forEach(function(v){lines.push('- **'+v[0]+'** `'+v[1]+'`: '+v[2]);});lines.push('');}
     // Which page wrote this, so an import into a different page can say so.
-    lines.push('<!-- SPEC-NOTES-DOC libreto-notes-rethink-d9-v1 -->');
+    lines.push('<!-- SPEC-NOTES-DOC libreto-notes-rethink-d9-r2-v1 -->');
     // Which picture files belong to which note. Its own block, so a reader or
     // seeder from before pictures reads the notes and ignores it.
     if(files.length){lines.push('<!-- SPEC-NOTES-PICTURES');lines.push(JSON.stringify(picmap));lines.push('-->');}
-    lines.push(reviewNotesBlock({v:1,page:'libreto-notes-rethink-d9-v1',built:'2026-12-10T18:45Z',source:'419e82659a5a1561e3091287c49a1992acfe5c951068fc12f98df9afc7a970b8',items:items}));
+    lines.push(reviewNotesBlock({v:1,page:'libreto-notes-rethink-d9-r2-v1',built:'2026-12-11T00:31Z',source:'c8c243170af360aeaf383b479663b2a119fe1c621cb9354857eda85e79308b89',items:items}));
     lines.push('<!-- SPEC-NOTES-DATA');
     lines.push(JSON.stringify(data));
     lines.push('-->');
@@ -1403,8 +1436,8 @@ whose label depends on a name. "Tidy up" on top. A way to record clicks in user 
       }catch(err){obj=null;}
       if(!obj){toast('Could not read notes from that file');return;}
       var dm=/^<!-- SPEC-NOTES-DOC (\S+) -->/m.exec(txt);
-      if(dm&&dm[1]!=='libreto-notes-rethink-d9-v1'&&
-         !confirm('That file holds notes for '+dm[1]+', not for this page (libreto-notes-rethink-d9-v1). Import anyway?'))return;
+      if(dm&&dm[1]!=='libreto-notes-rethink-d9-r2-v1'&&
+         !confirm('That file holds notes for '+dm[1]+', not for this page (libreto-notes-rethink-d9-r2-v1). Import anyway?'))return;
       return Promise.all([picturesFrom(txt,got.bin,got.bad),picsReady]).then(function(all){var pf=all[0];
         var r=applyData(obj,pf.pics);
         // Verdicts and compare pairs come back from the review-notes block.

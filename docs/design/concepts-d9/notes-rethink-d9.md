@@ -1,6 +1,6 @@
 # Libreto — notes, Notebook and the Prompter: questions after the draft 9 notes
 
-**Status**: draft for discussion
+**Status**: reviewed
 **Revision**: 1
 
 This page answers the 18 notes on draft 9 (S01 to S14) and the message that came with
