@@ -1,6 +1,6 @@
 # Libreto — closing the rethink: what will be drawn, and the last questions
 
-**Status**: draft for discussion
+**Status**: reviewed
 **Revision**: 1
 
 This page answers the 26 notes on round 3 and closes the rethink. Part A answers the
