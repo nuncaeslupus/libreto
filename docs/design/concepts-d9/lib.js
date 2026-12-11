@@ -22,18 +22,22 @@ function navBook(on = 'The ledger') {
   ${ch(8, 'Low tide', '1.2k')}${r('+ New chapter', 'g')}<hr>
   <div class="h">Back</div>${r('Acknowledgements')}<div class="sp"></div><hr>${r('Set aside', 'g', 4)}`;
 }
-function navNotebook(on = '') {
-  const x = (t, n, c = '') => r(t, (t === on ? 'on ' : '') + c, n);
-  return `${fld('⌕ Find in the notebook')}
-  ${x('All notes', 48)}${x('Wishes', 6)}${x('Recent', '')}<hr>
-  <div class="h">Themes</div>${x('▸ Characters', 14)}${x('▾ Plot', 9)}${x('The letters', '', 's')}${x('How it ends', '', 's')}${x('Lena must fear water', '', 's')}
-  ${x('▸ Places', 5)}${x('▸ Barcelona, 1950s', 11)}${x('▸ Ideas', 7)}${x('▸ From conversations', 2)}
-  ${r('+ New theme', 'g')}<div class="sp"></div><hr>${r('Tidy the Notebook…', 'g')}`;
+function navNotebook(on = 'Lena must be funnier at the start') {
+  const n = (t, sub, d, pin) => `<div class="nrow ${t === on ? 'on' : ''}"><b>${pin ? '<i class="pin">●</i> ' : ''}${t}</b><span>${sub}</span><em>${d}</em></div>`;
+  return `${fld('⌕ Search the notes')}<div class="r g" style="padding:6px 8px">＋ New note</div>
+  ${n('What this book is about', 'A woman waits in a bar for a letter that…', 'pinned', 1)}
+  ${n('Lena must be funnier at the start', 'She arrives joking; the fear comes later', 'today')}
+  ${n('Old harbour trains', 'wikipedia.org · picture · copy kept', 'today')}
+  ${n('Bar work in the 1950s', 'From the Prompter · hours, pay, the till', 'yesterday')}
+  ${n('Museum security at night', 'Guards, rounds, and a scene idea', '3 Dec')}
+  ${n('“You count other people’s money…”', 'A line for Kit, somewhere', '1 Dec')}
+  ${n('Tide tables, Barcelona 1953', 'PDF · 4 pages', '28 Nov')}
+  <div class="sp"></div><hr>${r('Archive', 'g', 31)}`;
 }
 function navCanon(on = 'Lena') {
   const x = (t, n, c = '') => r(t, (t === on ? 'on ' : '') + c, n);
   return `${fld('⌕ Find a name')}
-  <div class="row wrap" style="gap:4px;padding:6px 4px">${chip('All', 'a')}${chip('People')}${chip('Places')}${chip('Things')}${chip('Groups')}</div>
+  <div class="row wrap" style="gap:4px;padding:6px 4px">${chip('All', 'a')}${chip('People')}${chip('Places')}${chip('Things')}${chip('Story')}</div>
   ${x('Vega', 212)}${x('Kit', 164)}${x('Lena', 131)}${x('The Blue Lamp', 88)}${x('Inspector Jackson', 57)}${x('Harbor Street', 41)}${x('The green ledger', 39)}${x('Marcel', 22)}${x('The dockers', 17)}
   ${r('▸ Minor', 'g', 23)}${r('▸ No longer in the book', 'g', 2)}<hr>${r('New names?', '', 3)}`;
 }
@@ -43,20 +47,37 @@ const P = {
   c: 'He put two letters down in front of her and left without a word. One of the envelopes was still sealed, and she did not touch it.',
   d: 'Lena stood in the doorway with the sea still in her hair. Nobody at the bar turned round. She had swum the harbor twice that summer, and she said so before anyone asked.',
 };
-// The main window. o: {place, view, crumb, nav, center, insp, prom, sheet, status, over, w, h, off}
+// Small drawings, one family: thin line, round ends.
+const ic = {
+  bal: (c = '#c98a1b', f = '#fdf3dc') => `<svg width="15" height="13" viewBox="0 0 15 13"><path d="M2 1h11a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H6l-3 3V9H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" fill="${f}" stroke="${c}" stroke-width="1.1"/><path d="M4 4h7M4 6.3h5" stroke="${c}" stroke-width="1"/></svg>`,
+  book: `<svg width="13" height="14" viewBox="0 0 13 14"><rect x="2.5" y="1" width="9" height="12" rx="1.2" fill="#fff" stroke="#55585e" stroke-width="1.1"/><path d="M1 3.5h3M1 7h3M1 10.5h3" stroke="#55585e" stroke-width="1.1"/><path d="M6 5h3.5M6 7.5h3.5" stroke="#8a8d93" stroke-width="1"/></svg>`,
+  star: (s = 15) => `<svg width="${s}" height="${s}" viewBox="0 0 16 16"><path d="M8 1c.6 3.9 2.1 5.4 6 6-3.9.6-5.4 2.1-6 6-.6-3.9-2.1-5.4-6-6 3.9-.6 5.4-2.1 6-6z" fill="#3b6ea8"/></svg>`,
+  bulb: `<svg width="13" height="15" viewBox="0 0 13 15"><path d="M6.5 1a4.2 4.2 0 0 0-2.3 7.700V10.500h4.600V8.700A4.2 4.2 0 0 0 6.5 1z" fill="#f3ebfb" stroke="#8a52c7" stroke-width="1.1"/><path d="M4.8 12.3h3.4M5.4 14h2.2" stroke="#8a52c7" stroke-width="1.1"/></svg>`,
+  stat: `<svg width="13" height="12" viewBox="0 0 13 12"><path d="M2 11V7M6.5 11V4M11 11V1" stroke="#55585e" stroke-width="2"/></svg>`,
+};
+// One comment in the Comments column. who: me | reader | lib
+const cm = (who, name, text, o = {}) => `<div class="cm ${who} ${o.sel ? 'sel' : ''}"><div class="k">${who === 'lib' ? ic.star(11) : ''}<b>${name}</b><span>${o.when || ''}</span></div>${o.q ? `<div class="qt">${o.q}</div>` : ''}<div>${text}</div>${o.acts ? `<div class="acts">${o.acts}</div>` : ''}</div>`;
+const com = (items, filter = 'All', n = '') => `<div class="comh"><b>Comments</b>${n !== '' ? `<span class="mut">${n}</span>` : ''}<span class="sp"></span><span class="sel2">${filter} ▾</span></div><div class="comb">${items}</div><i class="scr"></i>`;
+const half = (title, body) => `<div class="ih">${title}<span class="sp"></span><span class="mut">✕</span></div><div class="ib2">${body}</div>`;
+const tip = (text, acts = '', style = '') => `<div class="tip" style="${style}"><div class="k">${ic.star(11)}<b>Libreto</b><span>tip</span></div><div>${text}</div>${acts ? `<div class="acts">${acts}</div>` : ''}</div>`;
+const notice = (text, style = '') => `<div class="notice" style="${style}">${text}<span class="x">✕</span></div>`;
+// The main window. o: {place, view, crumb, nav, center, com, side, sheet, status, over, w, h, tools}
 function win(o = {}) {
   const w = o.w || 1320, h = o.h || 800, place = o.place || 'Book';
+  const side = o.side || o.insp, pend = o.pend === undefined ? 7 : o.pend;
+  const cb = `<span class="ib t ${o.com ? 'on' : ''}">${ic.bal()} Comments ${pend}</span>`;
   const strip = o.strip !== undefined ? o.strip : `<div class="strip">
-    <span class="ib">▤</span>${o.chgPlaces ? chg(seg(['Book', 'Notebook', 'Canon'], place)) : seg(['Book', 'Notebook', 'Canon'], place)}
-    <span class="sep"></span><span class="ib">‹</span><span class="ib off">›</span><span class="sep"></span>
-    ${o.chgUndo ? chg('<span class="ib">↶</span><span class="ib off">↷</span>') : '<span class="ib">↶</span><span class="ib off">↷</span>'}
-    <span class="crumb">${o.crumb || '<b>7. The ledger</b> › The back room'}</span>
-    <span class="sp"></span>${place === 'Book' && o.view !== false ? seg(['Text', 'Board'], o.view || 'Text', 'sm') : ''}<span class="sp"></span>${o.chgJot ? chg('<span class="ib t">✎ Jot</span>') : '<span class="ib t">✎ Jot</span>'}<span class="ib t ${o.split ? 'on' : ''}">◫ Split</span><span class="ib">⌕</span><span class="ib ${o.insp ? 'on' : ''}">▥</span></div>`;
-  const prom = o.prom === false ? '' : `<div class="prom">${mark()}${chip(o.look || 'Looking at: The back room')}<div class="in ${o.ask ? 'typed' : ''}">${o.ask || 'Ask the Prompter, or tell it what you need…'}</div>${o.job ? chip('◔ ' + o.job, 'a') : ''}<span class="ib">▴</span></div>`;
-  const st = o.status !== undefined ? o.status : `<span>${place === 'Notebook' ? '<b>48</b> notes · 6 wishes' : place === 'Canon' ? '<b>32</b> names · 9 listed' : '<b>1,240</b> words in this scene · 61,300 in the book'}</span><span>Saved</span><span class="sp"></span>${o.chgPend ? chg(`<span><span class="dot o"></span><b>Pending ${o.pend || 7}</b></span>`) : `<span><span class="dot o"></span><b>Pending ${o.pend || 7}</b></span>`}<span>${o.index || '<span class="dot"></span>Index up to date'}</span><span>− 100% +</span>`;
+    <span class="ib">▤</span><span class="sep"></span><span class="ib">‹</span><span class="ib off">›</span><span class="sep"></span><span class="ib">↶</span><span class="ib off">↷</span>
+    <span class="mid">${seg(['Book', 'Notebook', 'Canon'], place)}</span><span class="sp"></span>
+    ${o.chgPend ? chg(cb) : cb}<span class="ib t ${o.split || side ? 'on' : ''}">◫ Split</span><span class="ib">⌕</span></div>
+  ${o.tools === false ? '' : `<div class="tools"><span class="crumb">${o.crumb || '<b>7. The ledger</b> › The back room'}</span><span class="sp"></span>
+    ${place === 'Canon' ? '' : `<span class="ib t">Body ▾</span><span class="ib" title="Center">≡</span><span class="ib" title="List">☰</span><span class="ib">＋</span><span class="sep"></span>`}
+    ${place === 'Book' ? `<span class="ib t">${ic.book} Note</span>` : ''}<span class="ib t">Show ▾</span></div>`}`;
+  const ask = o.prom === false ? '' : `<div class="askrow">${o.sheet ? `<div class="sheet">${o.sheet}</div>` : ''}<div class="ask ${o.ask ? 'typed' : ''}">${ic.star()}<span class="in">${o.ask || 'Ask the Prompter…'}</span>${o.job ? chip('◔ ' + o.job, 'a') : ''}<span class="send">↑</span></div></div>`;
+  const st = o.status !== undefined ? o.status : `<span>Saved</span><span>${o.index || '<span class="dot"></span>All working'}</span><span>${ic.stat} ${place === 'Notebook' ? '48 notes' : place === 'Canon' ? '32 names' : '1,240 words'}</span><span class="sp"></span>${place === 'Book' && o.view !== false ? seg(['Text', 'Board'], o.view || 'Text', 'sm') : ''}<span>Preview</span><span class="zoom">−<i></i>+</span>`;
   const main = o.main !== undefined ? o.main : `<div class="body">${o.nav === false ? '' : `<div class="nav">${o.nav || navBook()}</div>`}
-    <div class="center"><div class="scroll">${o.center || ''}</div>${o.sheet ? `<div class="sheet">${o.sheet}</div>` : ''}${prom}</div>
-    ${o.insp ? `<div class="insp">${o.insp}</div>` : ''}</div>`;
+    <div class="center"><div class="scroll">${o.center || ''}</div></div>
+    ${o.com ? `<div class="com">${o.com}</div>` : ''}${side ? `<div class="insp" style="${o.sideW ? `width:${o.sideW}px` : ''}">${side}</div>` : ''}${ask}</div>`;
   return `<div class="win" style="width:${w}px;height:${h}px;${o.zoom ? `zoom:${o.zoom};` : ''}">
   <div class="tb">${o.title || 'The Blue Lamp — Libreto'}<i>–□✕</i></div>
   <div class="mb">${['File', 'Edit', 'View', 'Insert', 'Format', 'Book', 'Tools', 'Help'].map((m) => `<span class="${o.menu === m ? 'open' : ''}">${m}</span>`).join('')}</div>
@@ -67,10 +88,10 @@ const dialog = (title, body, foot, w = 460) => `<div class="dim"><div class="dlg
 // A workspace takes the whole window: its own header with Back, no places switch.
 const workspace = (title, head, body) => ({ strip: '', main: `<div class="ws"><div class="wsh"><span class="btn">‹ Back to the book</span><span class="t">${title}</span>${head || ''}</div><div class="wsb">${body}</div></div>` });
 const insp = (title, body, back) => `<div class="ih">${back ? `<span class="ib" style="height:20px">‹</span>` : ''}${title}<span class="sp"></span><span class="mut">✕</span></div><div class="ib2">${body}</div>`;
-const banner = (s) => `<div class="banner"><b>${s.id} · ${s.title}</b><span class="tag ${s.tag === 'AS IN D8' ? 'same' : ''}">${s.tag}</span><span class="what">${s.what || ''}</span>${s.leg === false ? '' : '<span class="leg">┅ magenta = new or changed since draft 8</span>'}</div>`;
+const banner = (s) => `<div class="banner"><b>${s.id} · ${s.title}</b><span class="tag ${s.tag === 'AS IN D8' ? 'same' : ''}">${s.tag}</span><span class="what">${s.what || ''}</span>${s.leg === false ? '' : '<span class="leg">┅ magenta = new or changed since draft 8 · this is revision 2</span>'}</div>`;
 const stage = (h, style = '') => `<div class="stage" style="${style}">${h}</div>`;
 const lbl = (t, h) => `<div><div class="lbl">${t}</div>${h}</div>`;
 const strip2 = (h) => `<div class="strip2">${h}</div>`;
 const box = (h, style = '') => `<div class="box" style="${style}">${h}</div>`;
 const menu = (rows, style = '') => `<div class="menu" style="${style}">${rows.map((x) => x === '-' ? '<hr>' : Array.isArray(x) ? `<div class="${x[2] || ''}">${x[0]}<i>${x[1] || ''}</i></div>` : `<div class="mh">${x}</div>`).join('')}</div>`;
-module.exports = { legend, mark, seg, btn, chip, chg, co, card, qt, r, fld, navBook, navNotebook, navCanon, P, win, page, dialog, workspace, insp, banner, stage, lbl, strip2, box, menu };
+module.exports = { ic, cm, com, half, tip, notice, legend, mark, seg, btn, chip, chg, co, card, qt, r, fld, navBook, navNotebook, navCanon, P, win, page, dialog, workspace, insp, banner, stage, lbl, strip2, box, menu };

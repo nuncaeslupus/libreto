@@ -6,7 +6,7 @@ const popover = `<div class="card" style="width:330px"><div class="k">Index · c
 module.exports = { id: 'S30', file: 's30-index', title: 'The Index, as the writer sees it', tag: 'NEW', what: 'the Index has no screen of its own: one confirmation, one sign in the status bar', leg: false,
   html: L.stage(L.win({ center: L.page(`<h1>7. The ledger</h1><p>${L.P.a}</p>`), over: dlg, h: 560, index: 'Index: not read yet', pend: 0 })) +
   L.strip2(`<div>${L.lbl('The sign, opened', popover)}</div><div class="box" style="flex:1"><div class="lbl">The sign in the status bar has five states</div><table class="t">
-  ${state('', 'Index up to date', 'Everything the Canon and Pending show matches the text.')}
+  ${state('', 'Index up to date', 'Everything the Canon and Comments show matches the text.')}
   ${state('w', 'Reading: 12 of 31 scenes', 'A first read or a catch-up. What is already read is usable.')}
   ${state('w', 'Catching up · 2 scenes', 'You changed scenes; they are read when you leave them or after two idle minutes. Canon entries that depend on them say “being updated”.')}
   ${state('r', 'Paused: monthly limit reached', 'Search, names and counts go on (plain code). The rest waits. One button: Raise the limit.')}

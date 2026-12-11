@@ -1,13 +1,69 @@
 # Libreto — screens, draft 9
 
 **Status**: for annotation
-**Revision**: 1
+**Revision**: 2
 
-Draft 9 redraws the app on the decisions agreed after the notes on draft 8 (`../core-decisions-d9.md`) and on the Index specification (`../index-spec.md`). It should be one of the last drafts before the final specification. **Read the next section first: it says what changed, so the rest can be skimmed.** In the pictures, a magenta dashed outline marks what is new or changed since draft 8; magenta is not part of the app.
+Draft 9 redraws the app on the decisions agreed after the notes on draft 8 (`../core-decisions-d9.md`) and on the Index specification (`../index-spec.md`). It should be one of the last drafts before the final specification. **Read the next section first: it says what revision 2 changed, so the rest can be skimmed.** Revision 2 applies the notes on revision 1 (S01 to S14) and the four rounds of questions that followed (`notes-rethink-d9.md` to `-r4.md`). In the pictures, a magenta dashed outline marks what is new or changed since draft 8; magenta is not part of the app.
 
 The rule above all others: **easy, predictable, useful, intuitive**, for a writer who is not technical.
 
-## Read this first: what changed since draft 8
+## Read this first: what changed in revision 2
+
+**In one sentence:** revision 1 had an Inspector, a Pending list, Jot, wishes and a Notebook that filed notes for you; revision 2 has **comments** on the text, a **Comments column**, **Split**, a Notebook that is a plain notes app, a memory you can read, and three kinds of message from Libreto.
+
+### The twelve changes
+
+| # | Revision 1 | Revision 2 | Screens |
+|---|---|---|---|
+| 1 | Inspector at the right, showing "This scene", entries and Pending | No Inspector. **Comments** (a column on the paper) and **Split** (a second place beside the book) | S01, S04, S11 |
+| 2 | Passage notes, review points, findings, pending points | One thing on the text: the **comment**, by you, a reader or Libreto | S08, S10, S11, S18 |
+| 3 | Pending: its own list with states and a dismissed tab | Pending is the list of open comments. Resolve, or "Not a problem" | S11, S18 |
+| 4 | Jot, and Libreto filing the note with "Filed under… Undo" | A box "Note for the Notebook" with Save and Cancel; nothing is filed for you | S10 |
+| 5 | Notebook with themes (folders), wishes and kinds | A notes app: a list and one search box; pin and archive | S12 |
+| 6 | Wishes with ☐ and four states; the premise as a pinned note | **What Libreto remembers**, visible and correctable; reminders at a place | S13 |
+| 7 | Notes about Lena shown on her Canon entry, with buttons | The entry says "4 notes mention Lena"; names are the link. The Canon gains Story | S16 |
+| 8 | The Prompter only proposed; "Looking at" chip; wide sheet | Asked is done with Undo; proposed waits for Accept / Deny; it teaches (Show me where); narrow centered chat; no chip | S21, S22 |
+| 9 | Notes from conversations kept by themselves | A Keep sign on each answer; "Compare my notes with the book" is a button | S14 |
+| 10 | Places at the top left; Text · Board in the middle; status bar in words | Places in the middle; Text · Board, Preview and a zoom slider in the status bar; one health sign; Show is back | S01 |
+| 11 | Coming back as a card that fades | A plain dialog | S09 |
+| 12 | Toasts and lines with Undo | Three kinds of message: comment, notice, tip (card, then bulb) | S39 |
+
+Also in every picture: marks are lighter again, the balloon replaces the pencil and the filled bubble, paragraphs are set apart by space, and the Ask bar is one, short and centered.
+
+### Every screen in revision 2
+
+| Screen | In revision 2 |
+|---|---|
+| S01 The window | **Redrawn** |
+| S02 The three places | Updated |
+| S03 Three kinds of surface | Window frame only |
+| S04 Split | **Redrawn** |
+| S05 to S07 Start, AI setup, tour | Window frame only (your notes on them are listed under "Still to apply") |
+| S08 Marks, selection bar, cards | Updated |
+| S09 Coming back | Updated: a dialog |
+| S10 A comment, and a note for the Notebook | **Redrawn** |
+| S11 The Comments column | **Redrawn** (was The Inspector) |
+| S12 The Notebook | **Redrawn** |
+| S13 What Libreto remembers | **New** (was A wish, through its life) |
+| S14 From the Prompter to the Notebook; comparing | **Redrawn** |
+| S15 The Canon | Window frame only |
+| S16 An entry of the Canon | Updated |
+| S17 Names | Wording only |
+| S18 A comment by Libreto, from open to resolved | **Redrawn**; S19 and S20 are merged into it and removed |
+| S21 The Prompter | **Redrawn** |
+| S22 What the Prompter gets and gives back | Updated |
+| S23, S24 Long job, suggestions | Window frame and wording |
+| S25 A review | **Redrawn** |
+| S26 to S38 | Window frame and wording only: **not read by you yet**, go on from here |
+| S39 When Libreto speaks | **New** |
+
+### Still to apply
+
+Notes of yours that these pictures do not show yet, so they are not forgotten: the select arrow style and a taller "What is it about" (S05); the explicit "let the AI read your book" and "what the AI may do" in step three (S06); the guided, blinking tour in the writer's language that also visits Notebook and Canon (S07); the symmetric panel buttons and one icon family drawn properly; Back and Forward as a pair in every list.
+
+## What changed since draft 8 (written for revision 1)
+
+Kept for reference. Where this section says Inspector, Pending list, Jot or wishes, the section above wins.
 
 **In one sentence:** draft 8 had a Navigator with Book · Codex · Research, a side panel that did four jobs, a floating Ask button and a Review toggle; draft 9 has three places (Book · Notebook · Canon), an Inspector, the Prompter's bar and one Pending list, all fed by the Index.
 
@@ -91,18 +147,17 @@ Seventeen of the 38 are new. If time is short, read S02, S12, S13, S16, S18, S19
 
 ## Libreto in one minute
 
-Libreto is a writing app for long texts, novels first. You write in the **Book**. Whatever else you keep (ideas, plans, wishes, research) goes in the **Notebook** as notes, which Libreto files for you. Libreto reads the book as you write and keeps the **Canon**: who and what is in it, as portraits with links. Whatever needs your attention, yours or found by Libreto or by a reader, waits in one list, **Pending**, and most of it closes by itself when the text settles it. The AI is **the Prompter**: one bar under the text; it answers, keeps a note, or suggests a change, and nothing enters your text until you accept it. Everything except the Prompter and the Canon's portraits works without AI.
+Libreto is a writing app for long texts, novels first. You write in the **Book**. Whatever else you keep (ideas, plans, research, links) goes in the **Notebook**, a plain list of notes that Libreto never edits. Libreto reads the book as you write and keeps the **Canon**: who and what is in it, and the story scene by scene. Anything said about a passage, by you, by a reader or by Libreto, is a **comment** beside that passage, and the open comments are the list of what waits for you. The AI is **the Prompter**: one bar under the text. It answers, does what you ask with Undo, proposes changes you accept, and shows you how to do things yourself.
 
 ## S01 · The window
 
-**CHANGED** · replaces draft 8 S00, S14
+**CHANGED · replaces draft 8 S00, S14**
 
-This is the whole app in one picture, and every later screen is a detail of it. Top left, the switch between the three places: Book, Notebook, Canon. Beside it Back and Forward, then Undo and Redo, then where you are. In the middle of the toolbar, Text · Board, which exists only on Book. On the right: Jot, Split, Find and the Inspector toggle. The left column lists the place you are in; the middle is what you work on; at its foot is the Prompter's bar; the right column is the Inspector. The status bar says words, Saved, the Pending count and the state of the Index.
+This is the whole app in one picture, and every later screen is a detail of it. In the middle of the top bar, the three places: Book, Notebook, Canon. At the left, the list toggle, Back and Forward, Undo and Redo. At the right, Comments with its count, Split and Find. Under it a thin row says where you are and holds what shapes a paragraph (style, Center, list, +), the Note button and Show. The left column lists the place you are in; the middle is what you work on; one Ask bar sits at the foot. The status bar says Saved, the health of the rest, and statistics; at its right are the ways of looking at the book.
 
-**Changed from draft 8:** Places switch instead of Navigator sections; Undo and Redo buttons; Pages left the view switch; Jot and Split buttons; the side panel is the Inspector; the Ask button became the Prompter bar; Review toggle, goal ring, style chip and page number left the frame; Pending count and Index sign arrived.
+**Revision 2:** The Inspector is gone; Comments and Split replace it. Places moved to the middle; Text · Board, Preview and the zoom slider moved to the status bar. Jot became Note. The status bar has one health sign in place of the Index line, and no Pending count (it is on the Comments button). The toolbar row is new: tell me if it is still clean enough.
 
 ![The window](s01-window.png)
-
 ## S02 · The three places, and how information moves
 
 **NEW** · replaces draft 8 S06, S07
@@ -110,6 +165,8 @@ This is the whole app in one picture, and every later screen is a detail of it. 
 Not a screen but the model behind all of them. The Book is yours. The Notebook is yours too, and Libreto helps keep it. The Canon is Libreto's reading of the book and cannot be edited. The lower half answers the question raised again and again in the draft 8 notes: how does something written in one place become useful in another without the writer linking anything? Everything is read by the Index when a changed scene is left, and comes back in three quiet forms: a mark in the margin, one line with Undo, or an answer, note or suggestion from the Prompter.
 
 **Changed from draft 8:** Codex is the Canon and is read-only; Research, Inbox, Threads and the Brief are the Notebook; the writer never files, links or assigns.
+
+**Revision 2:** The Notebook column and the flow were updated: no filing, comments by Libreto in place of Pending, a notice only for what you did.
 
 ![The three places, and how information moves](s02-places.png)
 
@@ -123,16 +180,15 @@ Everything Libreto shows is one of three things, and each looks different so nob
 
 ![Three kinds of surface](s03-surfaces.png)
 
-## S04 · Split: two editors
+## S04 · Split: a second place beside the book
 
-**CHANGED** · replaces draft 8 S12
+**CHANGED · replaces draft 8 S12**
 
-Press Split in the toolbar and the center divides into two editors. Use it to write one scene while reading another, to settle a contradiction with both passages in view, or to keep a note or a Canon entry beside the scene. Draft 8 opened a chapter “beside the text” in the side panel, read-only; the notes asked for two real editors, reachable in one step.
+Press Split and choose what to put beside the book: another scene, the Notebook or the Canon. Use it to write one scene while reading another, to keep a note open while you write, or to read an entry. It is how you look things up now that there is no Inspector.
 
-**Changed from draft 8:** Both halves edit; one button; each half scrolls the whole book and has its own “where am I”; “Open in the other half” on every link, search hit and pending point.
+**Revision 2:** The half has only a title and a close mark (no second Book · Notebook · Canon switch, as you asked). It shows the real place, not a small version. The divider drags; double click makes halves. Comments follow the half with the cursor and fold to balloons when there is no room; the split never closes by itself. One Ask bar for both.
 
-![Split: two editors](s04-split.png)
-
+![Split: a second place beside the book](s04-split.png)
 ## S05 · Start and New book
 
 **CHANGED** · replaces draft 8 S01
@@ -157,7 +213,7 @@ Reached from the first start (“Not now” is always there), from Tools ▸ Set
 
 **NEW** · replaces draft 8 S43
 
-Offered at the first start and from Help. It is not a video and not a set of arrows: the writer does six things on a sample chapter, and each step waits until it is done. The six things are the six ideas of the app: type, break a scene, note a passage, jot, open a name, ask and look at Pending.
+Offered at the first start and from Help. It is not a video and not a set of arrows: the writer does six things on a sample chapter, and each step waits until it is done. The six things are the six ideas of the app: type, break a scene, comment on a passage, write a note, open a name, ask and look at Comments.
 
 **Changed from draft 8:** New. Tips are otherwise limited to one per session, shown in the status bar, never over the text.
 
@@ -167,72 +223,68 @@ Offered at the first start and from Help. It is not a video and not a set of arr
 
 **CHANGED** · replaces draft 8 S03, S04, S09, S13
 
-The page while you write. Four marks can appear, each with its own shape: a wavy red line for a word the dictionary does not know, a dotted line under a name Libreto is not yet sure of, an amber tint with a filled bubble for your note, and a hollow circle in the margin where a pending point applies. Selecting anything, with the mouse or the keyboard, raises the small selection bar. Hovering a mark, or Ctrl+. with the cursor on it, opens one card that always has the same shape.
+The page while you write. Four marks can appear, each with its own shape: a wavy red line for a word the dictionary does not know, a dotted line under a name Libreto is not yet sure of, an amber tint with a filled bubble for your note, and a small balloon at the end of a paragraph that has a comment. Selecting anything, with the mouse or the keyboard, raises the small selection bar. Hovering a mark, or Ctrl+. with the cursor on it, opens one card that always has the same shape.
 
-**Changed from draft 8:** The selection bar is fixed at five items; “new name?” and the pending circle are new marks; suggestions are no longer underlines; keys are never printed on buttons (they are in tooltips and in Help ▸ Keys); underlines are 2 px thick.
+**Changed from draft 8:** The selection bar is fixed at five items; “new name?” and the balloon are new marks; suggestions are no longer underlines; keys are never printed on buttons (they are in tooltips and in Help ▸ Keys); underlines are 2 px thick.
+
+**Revision 2:** Marks are back to their draft 8 weight; the balloon replaces the filled bubble and the hollow circle; the selection bar says Comment; the cards for a comment have Resolve.
 
 ![Writing: marks, the selection bar and the cards](s08-writing.png)
 
 ## S09 · Coming back
 
-**CHANGED** · replaces draft 8 S05
+**CHANGED · replaces draft 8 S05**
 
-When you open a book you have worked on, the cursor is where you left it and one card says what waits: what is new in Pending, what closed by itself, and what arrived. Nothing else. It stays until you close it.
+When you open a book you left, a small dialog says what is new: comments by Libreto, long jobs that finished, reviews that arrived. Three lines at most.
 
-**Changed from draft 8:** No “catch up”, no summary of the last session, no goal line, no clippings or inbox; closes only by ✕ or a button, with a fade.
+**Revision 2:** A plain dialog in place of the fading card. Made by plain rules, no AI. “Don’t show this at start”, and Book ▸ Welcome back to see it at will.
 
 ![Coming back](s09-coming-back.png)
+## S10 · A comment on the text, and a note for the Notebook
 
-## S10 · Two ways to write a note
+**CHANGED · replaces draft 8 S16**
 
-**CHANGED** · replaces draft 8 S16
+There are two things a writer may want to write down, and they look different on purpose. A **comment** belongs to a passage and stays beside it. A **note** belongs to the Notebook and leaves the page.
 
-There is one kind of note and two ways to write it. On a passage: select, press Note, type, Enter. For an idea that belongs to no passage: press Jot in the toolbar (or its key), type, Enter, and you are back in your sentence. After saving, one line says what Libreto understood and offers Undo.
+**Revision 2:** Jot, the filing line and the wish are gone. The comment has Save and Cancel and a key (Ctrl+Alt+M). A faint balloon at the end of the paragraph under the mouse lets you comment without selecting. The note box is titled “Note for the Notebook”, and on Save it flies to Notebook in the bar.
 
-**Changed from draft 8:** Jot is new; Enter saves and Shift+Enter makes a new line (reversed from draft 8, as asked); Libreto files the note and says so; a note on a place (no words selected) shows as a small amber bar.
+![A comment on the text, and a note for the Notebook](s10-notes.png)
+## S11 · The Comments column
 
-![Two ways to write a note](s10-notes.png)
+**CHANGED · was “The Inspector”**
 
-## S11 · The Inspector
+Everything that waits for you is a comment, and all open comments are in one column on the paper, at the right of the text, in book order. It has its own scrollbar and is tied to the text both ways.
 
-**CHANGED** · replaces draft 8 S12
+**Revision 2:** Replaces the Inspector and the Pending list. One choice box: All open, Mine, Libreto, each review by sender and full date, Resolved. No “This scene” panel and no tabs.
 
-The right column has a name now and two jobs. It shows what there is about whatever is open (the scene's notes, its pending points, the names in it), or it shows one entry of the Canon beside the text when you click a name. It has its own Back.
-
-**Changed from draft 8:** It no longer holds the conversation, the book layout or a chapter to read; “This scene / Whole book” turns it into Pending.
-
-![The Inspector](s11-inspector.png)
-
+![The Comments column](s11-comments.png)
 ## S12 · The Notebook
 
-**NEW** · replaces draft 8 S07, S26, S27
+**CHANGED · replaces draft 8 S06, S07, S26, S27**
 
-The second place. Everything the writer keeps that is not the manuscript: ideas, plans, wishes, research, pictures, and what was kept from conversations. The left column lists three fixed lists and then themes, which are folders. The center shows the notes of a theme as a page of cards, or one note alone. Under each note, in gray, is what Libreto understood about it; clicking a chip corrects it.
+The second place is a notes app, like the one on a phone: a list of notes at the left, the open note in the middle, one search box. A note can be a line or a long text, with lists, checklists, links, pictures and PDF.
 
-**Changed from draft 8:** Replaces Research, the Inbox, Threads and the Brief. The book's premise (“What is it about?”) is the first note of the Notebook, pinned.
+**Revision 2:** No themes or folders, no kinds, no wishes, no “About” or “Where”. The title is optional: Libreto fills it in later if you leave it empty and never changes one you typed. Search suggests names and topics as you type. Links show as previews. Pin and Archive are the only tidying tools.
 
 ![The Notebook](s12-notebook.png)
+## S13 · What Libreto remembers
 
-## S13 · A wish, through its life
+**NEW in revision 2 · replaces “A wish, through its life”**
 
-**NEW** · replaces draft 8 S25, S27
+So that the Prompter knows your side of the book and not only what is written, Libreto keeps one short page: what this is, what you want, what was decided, what is still open, and how you like to work. You can read it and correct it.
 
-A wish is a note with a To do about the book: something the writer wants to be true of the text. This picture follows one wish from the moment it is jotted to the moment the text fulfils it, and shows the fourth exit: changing your mind. This is the mechanism behind “remember you wanted Lena to be stronger”.
+**Revision 2:** New. It takes the place of wishes and of the premise note. It lives in Book settings. Lines link to their source. It is updated after a quiet spell in a conversation or at the next start, never while you close the book.
 
-**Changed from draft 8:** New. Wishes are checked only when a scene that concerns them changes; they never interrupt.
+![What Libreto remembers](s13-remembers.png)
+## S14 · From the Prompter to the Notebook, and comparing notes with the book
 
-![A wish, through its life](s13-wish.png)
+**CHANGED**
 
-## S14 · How things get into the Notebook
+Two bridges between the conversation, the notes and the book. You keep an answer with one sign. And when you want to know whether the book has caught up with your notes, you press Compare.
 
-**NEW** · replaces draft 8 S26, S27
+**Revision 2:** Nothing is kept or filed by itself any more. “Added to the Notebook” is a line of the chat. Compare is new: all notes, some or one; it returns comments and a short report, and offers to archive notes that look done.
 
-Five ways in, and none of them is a form. The picture shows the fourth: after a conversation in which the writer decided something, Libreto keeps it as notes and says so in one line with Undo. Research is asked of the Prompter and kept with one button; there is no embedded browser in version 1.
-
-**Changed from draft 8:** No Inbox; no “add a fact to the Codex”; notes from conversations carry the lines they came from; a setting chooses between by itself, ask me, never.
-
-![How things get into the Notebook](s14-notebook-in.png)
-
+![From the Prompter to the Notebook, and comparing notes with the book](s14-into-notebook.png)
 ## S15 · The Canon
 
 **NEW** · replaces draft 8 S07
@@ -251,6 +303,8 @@ One entry. At the top the name, its optional picture and the two buttons every e
 
 **Changed from draft 8:** A written portrait instead of lists of facts; sections fold so a long entry stays one page; your notes sit beside the portrait and are never mixed into it; the kind selector is gone from the page (it is in the right-click menu).
 
+**Revision 2:** The two buttons with the name are gone; the entry ends with “In your Notebook: 4 notes mention Lena”; Worth a look lists comments by Libreto.
+
 ![An entry of the Canon](s16-canon-entry.png)
 
 ## S17 · Names: everything Libreto may ask
@@ -263,46 +317,24 @@ Six small situations, and the whole of how entries come to exist, merge, split a
 
 ![Names: everything Libreto may ask](s17-names.png)
 
-## S18 · Pending, the whole list
+## S18 · A comment by Libreto, from open to resolved
 
-**NEW** · replaces draft 8 S17, S18, S19
+**CHANGED · replaces revision 1 S18, S19, S20**
 
-One list of everything that waits: the writer's wishes and tasks, what Libreto found, questions it needs answered, and the open points of each review. It opens in the Inspector from the count in the status bar, so the text stays in the middle; clicking a point takes the text to the passage and opens the point's card there.
+What the Index finds, what a long job returns and what Compare reports all arrive as comments by Libreto on the passage they concern. This screen follows one from open to resolved.
 
-**Changed from draft 8:** Replaces the Review toggle, the Review margin with its filters, Review as a list and Review all. One selector, three tabs.
+**Revision 2:** Three screens became one. Four fixed actions: Show both, Resolve, Not a problem, Ask. No states, no dismissed list. “Not a problem” is your decision and is kept.
 
-![Pending, the whole list](s18-pending.png)
-
-## S19 · A pending point, up close
-
-**NEW** · replaces draft 8 S17–S19
-
-Every point has the same shape whatever made it: its kind, who and when; the evidence quoted; one main action, one “no”, and at most two more. The table is the complete list of kinds for version 1, with who makes each, when it closes itself and what the writer can do.
-
-**Changed from draft 8:** New.
-
-![A pending point, up close](s19-pending-point.png)
-
-## S20 · Points that close themselves, and points you dismissed
-
-**NEW** · replaces draft 8 S08, S27
-
-The other two tabs of Pending. Done recently holds what closed in the last thirty days, by the text or by you, each with its passage and Undo. Dismissed holds every “no” the writer gave; it is kept with the book for good, and a dismissed subject does not come back under other words.
-
-**Changed from draft 8:** New.
-
-![Points that close themselves, and points you dismissed](s20-pending-closed.png)
-
+![A comment by Libreto, from open to resolved](s18-pending.png)
 ## S21 · The Prompter
 
-**CHANGED** · replaces draft 8 S10, S11
+**CHANGED · replaces draft 8 S10, S11**
 
-The AI has a name, the Prompter, a small mark and no face. It lives in one bar at the foot of the center column, the same on Book, Notebook and Canon. Type and press Enter. The conversation rises as a sheet that can be dragged to any height, made small or folded, and there is one continuous conversation per book.
+The AI has one place: the Ask bar. Its conversation rises above the bar as a narrow sheet, centered like the text, and looks like any chat.
 
-**Changed from draft 8:** One bar instead of the floating button and the search-or-ask box; the conversation is a sheet, not the side panel; New subject and Earlier replace the list of chats; the cost of each answer is shown.
+**Revision 2:** Narrow and centered; no “Looking at” chip and no drawing of a prompter’s box. What you ask is done at once with Undo; what it proposes has Accept and Deny, or you just answer. “Show me where” makes the real button blink.
 
 ![The Prompter](s21-prompter.png)
-
 ## S22 · What the Prompter gets, and the three things it gives back
 
 **NEW** · replaces draft 8 S02, S39
@@ -311,13 +343,15 @@ Two halves of one contract. On the left, what goes with a question: a short pack
 
 **Changed from draft 8:** New.
 
+**Revision 2:** The package is no longer opened from a chip; result 2 is “something done, with Undo”; result 3 is a proposal you accept.
+
 ![What the Prompter gets, and the three things it gives back](s22-prompter-results.png)
 
 ## S23 · A long job
 
 **CHANGED** · replaces draft 8 S38, S39, S40
 
-Some requests take minutes: read eight chapters for pace, draft a scene from a note. They run apart. A large one shows its estimate first; while it runs there is a sign beside the bar; when it ends it delivers to Pending, never into the text.
+Some requests take minutes: read eight chapters for pace, draft a scene from a note. They run apart. A large one shows its estimate first; while it runs there is a sign beside the bar; when it ends it delivers to Comments, never into the text.
 
 **Changed from draft 8:** No agent chip, scope form, quota form or “AI activity” page; a job's remarks arrive as one review.
 
@@ -335,14 +369,13 @@ Whoever proposes a change to the text, and however large, it looks the same: old
 
 ## S25 · A review
 
-**CHANGED** · replaces draft 8 S17–S21
+**CHANGED · replaces draft 8 S19 to S23**
 
-A review is one pass by one reader: a person who sent a copy back, the Prompter after a long job, or yourself on a read-through. Its comments are hollow bubbles in the margin, its edits are suggestions, and both are pending points. Book ▸ Reviews lists them and can hide or remove each.
+A review is one reader’s comments and suggested changes. You go through it in the Comments column, filtered to that review, with the text beside it.
 
-**Changed from draft 8:** No Review toggle, rounds or filters; reviews are objects in a list; bringing one in never changes the text.
+**Revision 2:** Shown in the Comments column, not in the Inspector. Named by sender and full date. Three ways in, including asking the Prompter. Suggested changes show while that review is chosen.
 
 ![A review](s25-review.png)
-
 ## S26 · Send a copy, open a copy
 
 **CHANGED** · replaces draft 8 S20, S22
@@ -377,7 +410,7 @@ Inside History, click one change. A small card floats beside it with the old and
 
 **NEW** · replaces draft 8 S13, S40
 
-Right-click a paragraph and choose Story of this paragraph. The Inspector shows how it came to be what it is: each change with its date and its author.
+Right-click a paragraph and choose Story of this paragraph. A split shows how it came to be what it is: each change with its date and its author.
 
 **Changed from draft 8:** New. It also answers which words came from the AI, without tinting the page.
 
@@ -447,7 +480,7 @@ Tools ▸ Tidy up: one dialog with the usual suspects of a manuscript (double sp
 
 **CHANGED** · replaces draft 8 S47
 
-Every menu of the menu bar and the six right-click menus. Tinted rows are new or renamed since draft 8. The Book menu is new: Pending, Reviews, Statistics, Book settings.
+Every menu of the menu bar and the six right-click menus. Tinted rows are new or renamed since draft 8. The Book menu is new: Comments, Reviews, Statistics, Book settings.
 
 **Changed from draft 8:** Book menu; View lists the three places and Split; “Plain (no style)” instead of “Clear style”; “This passage is in…” instead of “Language of this passage”; “Keys” instead of “Keys here”; “Open in the other half” instead of “Open beside the text”.
 
@@ -469,10 +502,19 @@ Nine failures and what the writer sees for each. Every message says what happene
 
 What each place shows before it has anything: one sentence and one action.
 
-**Changed from draft 8:** The AI door on an empty chapter says so when the AI is not set up; the Canon without AI is a plain list of names; Pending 0 keeps its place.
+**Changed from draft 8:** The AI door on an empty chapter says so when the AI is not set up; the Canon without AI is a plain list of names; Comments 0 keeps its place.
 
 ![Empty places](s38-empty.png)
 
+## S39 · When Libreto speaks: comment, notice, tip
+
+**NEW in revision 2**
+
+Libreto has three ways of telling you something, and each has one look and one place. About the text: a comment. About what you just did: a notice with Undo. About how to work with Libreto: a tip beside the thing it concerns.
+
+**Revision 2:** New. Tips are written by us and triggered by plain rules. A tip is a card the first time and a bulb afterwards. Offers to talk are tips. The welcome of each place is a tip.
+
+![When Libreto speaks: comment, notice, tip](s39-tips.png)
 ## Frequent tasks, counted
 
 The rule: a frequent task takes two steps where possible and three at most, starting from a control that is visible. A step is one click, one key, or one menu choice; typing the content itself is not counted.
@@ -482,22 +524,22 @@ The rule: a frequent task takes two steps where possible and three at most, star
 | Write | 0 | The cursor is in the text |
 | New chapter | 1 | “+ New chapter” in the Navigator |
 | Scene break | 1 | Type `***` on its own line |
-| Note on a passage | 2 | Select ▸ Note |
-| Quick note | 1 | Jot |
-| Look up a name while writing | 1 | Click the name: its entry opens in the Inspector |
+| Comment on a passage | 2 | Select ▸ Comment (or the balloon at the end of the paragraph: 1) |
+| Note for the Notebook | 1 | Note (then type, Save) |
+| Look up a name while writing | 1 | Click the name: its card opens |
 | Read a whole entry | 2 | Canon ▸ the name |
 | Ask about what is selected | 2 | Select ▸ Ask |
 | Ask anything | 1 | Click the Prompter bar (then type, Enter) |
-| See what is waiting | 1 | Click “Pending” in the status bar |
-| Settle a pending point | 2 | Click the point ▸ its action |
+| See what is waiting | 1 | Comments |
+| Settle a comment | 1 | Its button in the column |
 | Accept or reject a suggestion | 1 | The button on its bar |
-| Accept a review's small edits together | 3 | Pending ▸ the review ▸ Accept the small edits |
-| See two passages side by side | 1 or 2 | “Show both” on a point; or Split ▸ choose in the other half |
+| Accept a review's small edits together | 3 | Comments ▸ choose the review ▸ Accept the small ones |
+| See two passages side by side | 1 or 2 | “Show both” on a comment; or Split ▸ Another scene |
 | Find a word | 2 | Find ▸ type |
 | Rename a character everywhere | 3 | Right-click the name ▸ Rename everywhere… ▸ Rename |
 | Make a word an entry | 3 | Right-click ▸ Make this a name ▸ its kind |
 | Set a scene aside | 2 | Right-click it ▸ Set aside |
-| Tick a wish | 2 | Pending ▸ Done on the wish |
+| Keep an answer of the Prompter | 1 | Keep, under the answer |
 | Bring back an earlier wording | 3 | Right-click the paragraph ▸ Story of this paragraph ▸ Bring back… |
 | See what changed since a day | 3 | File ▸ History ▸ the day |
 | Send a copy to a reader | 3 | File ▸ Send a copy… ▸ Save the copy |
@@ -514,12 +556,12 @@ Nothing frequent takes more than three. Setting up the AI takes three screens, o
 | Rule | Where draft 9 answers it |
 |---|---|
 | 1. Show what is happening | One line with Undo after every act of Libreto (S10, S13, S14, S17); the Index sign (S30); the job sign (S23) |
-| 2. The writer's words | Book, Notebook, Canon, Pending, the Prompter, Set aside, Tidy up, Take the old / Keep the new. No “index”, “sync”, “agent”, “session”, “revert” on screen |
-| 3. Undo instead of “Are you sure?” | Everywhere except Remove a review and Delete a note with a wish, which cannot be undone after the session |
+| 2. The writer's words | Book, Notebook, Canon, Comments, the Prompter, Set aside, Tidy up, Take the old / Keep the new. No “index”, “sync”, “agent”, “session”, “revert” on screen |
+| 3. Undo instead of “Are you sure?” | Everywhere except Remove a review and Delete a note, which cannot be undone after the session |
 | 4. The same thing looks the same | One card shape (S08, S19), one suggestion (S24), one line-with-Undo, one set of buttons |
 | 5. Mistakes hard to make | A taken book name stops (S05); a copy never replaces a book (S26); a version is saved before every large change (S27, S35) |
 | 6. Show the choices | Selection bar, point actions, the three choices of a restore (S28) |
-| 7. Frequent near, rare in menus | Toolbar: places, Undo, Jot, Split, Find. Menus: everything else (S36) |
+| 7. Frequent near, rare in menus | Toolbar: places, Undo, Note, Comments, Split, Find. Menus: everything else (S36) |
 | 8. Fewer choices at each moment | Sections of an entry fold (S16); Minor folds (S15); two style dialogs (S33) |
 | 9. As other programs do | Menu bar, Ctrl+Z, Ctrl+F, Enter sends, struck and tinted changes as in Word |
 | 10. Nothing that is not needed now | The frame lost the goal ring, style chip, page number and Review toggle (S01) |
@@ -536,7 +578,7 @@ These screens of draft 8 keep their design inside the new frame and were not red
 | S08 Scene breaks and structure edits | Kept | Lists by typing “- ” or “1. ”. A rejected scene-break suggestion is a dismissal: not offered again at that place; a break you type there yourself is simply a break. A proposed scene shows in the Navigator as a dashed row with Accept. Undoing a deleted chapter puts it back between the same neighbors and says where. Notices stay until ✕ and say “set aside”, not “deleted”. “Make them chapters” is never confirmed by itself |
 | S13 Show names and styles | Kept, in View ▸ Show | Notes, Suggestions and Names are independent checkboxes. With Names on, confirmed names are tinted and a plain click opens the entry. Provenance lines are gone: Story of this paragraph answers it (S29) |
 | S15 Focus and the sprint | Kept as View ▸ Just the text | A sprint belongs to Goals and exists only if a goal is set. Its end card stays until closed, with an optional sound |
-| S24 Board | Kept as the second level of Book | One row of cards per chapter; storylines are dropped from version 1. Moving a card moves the scene at once, with Undo. A card's Inspector shows the scene's summary from the Index, its notes and its pending points. A card with no text is a planned scene |
+| S24 Board | Kept as the second level of Book | One row of cards per chapter; storylines are dropped from version 1. Moving a card moves the scene at once, with Undo. A card's split shows the scene's summary from the Index, its notes and its comments. A card with no text is a planned scene |
 | S28 Find, Replace and Rename | Kept | Drawn with the standard controls of the app. Replace all and Rename everywhere save a version first and list anything that looks risky before applying. Search with patterns stays under “Advanced”, with its help |
 | S33 Book details | Now Book settings ▸ General and Language & typography (S34) | Pen name or motto for contests, and an export that leaves the author out everywhere. Typographic rules correct what you type and what you tidy; they never rewrite text that is already right |
 | S34 Export and Print | Dialogs of Design & export (S32) | Export works without opening the workspace. Paper size, double spacing and notes are separate choices. “This chapter” exports the one the cursor is in; a list lets you choose others. A preview is part of the dialog |
@@ -544,7 +586,7 @@ These screens of draft 8 keep their design inside the new frame and were not red
 | S36 Statistics, goals and shape | A workspace | Goals off until set. The Shape tab uses the top listed names of the Canon by default and lets you change them; hovering shows the numbers; typical ranges for a novel show as gray guides |
 | S43 Help, tips and tutorials | Kept | Asking the Prompter “how do I…?” answers from Help with a “Show me” button. At most one tip per session, in the status bar. Help is updated in the same change as any change to the interface |
 | S44 A long book and long names | Kept | Titles are shortened in the Navigator only, never in the text. A series comes later; the files are ready for it |
-| S45 Zoom, interface size and window width | Kept | Ctrl with + and − changes the text size; the size of buttons and lists is in Settings. Under 1100 px the Navigator folds by itself; the Inspector opens over the margin |
+| S45 Zoom, interface size and window width | Kept | Ctrl with + and − changes the text size; the size of buttons and lists is in Settings. Under 1100 px the Navigator folds by itself; a split opens over the margin |
 | S48 Keys | Settings ▸ Keys | Ctrl+click is decided; its warning and checkbox are gone. Next and previous point are two rows |
 | S50 The alternative, four modes | Dropped | |
 
@@ -561,11 +603,8 @@ Section 13 of the core decisions lists four points that were proposed in answer 
 
 ## Questions
 
-1. **Pending lives in the Inspector** (the text stays in the middle), not in a workspace of its own. Right?
-2. **The status bar** lost the style chip, the goal ring and the page number, so nothing in it moves. Is the page number missed while writing?
-3. **Jot**: Libreto decides by itself whether a quick note is a wish and says so with Undo. Or should it ask each time?
-4. **The Canon cannot be edited at all**: what the book does not say yet goes in a note about the entry. Confirm.
-5. **Notes from conversations** are kept by themselves by default (with the line and Undo). Or should the default be “ask me”?
-6. **The Board** without storylines in version 1: one row of cards per chapter. Enough?
-7. **“The book's premise is the first note of the Notebook”**, replacing the Brief. Right home?
-8. Which of the **carried-over screens** do you want redrawn before the final specification?
+1. **The toolbar row** (style, Center, list, +, Note, Show): you liked the toolbar clean. Is this still clean enough, or should Center and list go inside “+”?
+2. **Comments column over Split**: drawn in S04 as balloons when there is no room. Good enough?
+3. **The Board** without storylines in version 1: one row of cards per chapter. Enough?
+4. **“Not a problem”** on a comment by Libreto is remembered for good. Right, or should it be asked again after a big rewrite?
+5. Which of the **carried-over screens** do you want redrawn before the final specification? Focus mode (“Just the text”) is the first candidate, since you missed it.
