@@ -1,6 +1,6 @@
 # Libreto — the right side, what Libreto remembers, and tips: round 3
 
-**Status**: draft for discussion
+**Status**: reviewed
 **Revision**: 1
 
 This page answers the 34 notes on round 2. Part A lists what round 2 settled. Part B

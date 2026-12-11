@@ -1,10 +1,10 @@
 # Libreto — Specification
 
-> Readable copy of the specification: the document and its pictures. Generated 2026-12-11. The annotatable version is [`libreto-notes-rethink-d9-r3-v1-2026-12-11-1607-reader.html`](libreto-notes-rethink-d9-r3-v1-2026-12-11-1607-reader.html).
+> Reviewed copy of the specification: the document as reviewed, with 26 notes under the sections they are about. Generated 2026-12-11. The annotatable version is [`libreto-notes-rethink-d9-r3-v1-2026-12-11-1700-reviewed.html`](libreto-notes-rethink-d9-r3-v1-2026-12-11-1700-reviewed.html).
 
 ## Preamble & scope
 
-**Status**: draft for discussion
+**Status**: reviewed
 **Revision**: 1
 
 This page answers the 34 notes on round 2. Part A lists what round 2 settled. Part B
@@ -44,6 +44,21 @@ questions. The sketches are structure only: gray boxes, no real design.
 12. **The harness** will be built as separate skills, each loaded only when needed and
     not tied to one AI provider. It gets its own specification.
 
+> [!NOTE]
+> **Review note** on _“Preview shows the chapter you are in, with "Whole book" on request.”_
+>
+> But computing the current page doesn't need to compute previous pages?
+
+> [!NOTE]
+> **Review note** on _“Keeping from a conversation: each answer has a small Keep sign beside Copy, always ther…”_
+>
+> Ok, Prompter can ask for it if it considers it's needed (harness again).
+
+> [!NOTE]
+> **Review note** on _“The Notebook is a notes app without folders: list, search, pin, archive. The first line…”_
+>
+> Could a call to a cheap model add a title at the moment (or at idle) in the background if the user just forgot it? That way, we could also skip the title field and let just the user write a note (title could be changed later), just like Claude do with conversations. By the way, how multiple different conversation calls will show on the user Claude, for example? As hundreds of short conversations? Or they can be archived/hidden?
+
 ## Part B. The right side
 
 ### B1. Why it kept failing
@@ -68,26 +83,46 @@ places, shown twice only when you ask. One button opens or closes it: **Beside**
 
 Nothing else lives on the right. There is no Inspector.
 
+> [!NOTE]
+> **Review note** on _“Beside is not a panel. It is the Split we already agreed, made narrow: a second place n…”_
+>
+> I think I like it if we can make it work. I'm thinking about comments with a split window...
+
 ### B3. Four sketches
 
 **1. Just writing.** Both closed. A small balloon marks a commented paragraph.
 
-![Sketch 1: both closed](libreto-notes-rethink-d9-r3-v1-2026-12-11-1607-img/01-b3-four-sketches.jpg)
+![Sketch 1: both closed](libreto-notes-rethink-d9-r3-v1-2026-12-11-1700-reviewed-img/01-b3-four-sketches.jpg)
 
 **2. Comments open.** The column sits on the paper, with its own scrollbar.
 
-![Sketch 2: comments column](libreto-notes-rethink-d9-r3-v1-2026-12-11-1607-img/02-b3-four-sketches.jpg)
+![Sketch 2: comments column](libreto-notes-rethink-d9-r3-v1-2026-12-11-1700-reviewed-img/02-b3-four-sketches.jpg)
 
 **3. Notebook beside the book.** A second place with its own switch and a close mark.
 Comments fold back to balloons while there is no room for both.
 
-![Sketch 3: Notebook beside](libreto-notes-rethink-d9-r3-v1-2026-12-11-1607-img/03-b3-four-sketches.jpg)
+![Sketch 3: Notebook beside](libreto-notes-rethink-d9-r3-v1-2026-12-11-1700-reviewed-img/03-b3-four-sketches.jpg)
 
 **4. A name clicked, and a tip.** With nothing beside, clicking "Lena" shows a small
 card at the name, with "Open beside" and "Open in the Canon". The dashed box is a tip
 from Libreto (Part D).
 
-![Sketch 4: card and tip](libreto-notes-rethink-d9-r3-v1-2026-12-11-1607-img/04-b3-four-sketches.jpg)
+![Sketch 4: card and tip](libreto-notes-rethink-d9-r3-v1-2026-12-11-1700-reviewed-img/04-b3-four-sketches.jpg)
+
+> [!NOTE]
+> **Review note** on _“2. Comments open. The column sits on the paper, with its own scrollbar.”_
+>
+> I like it for now!
+
+> [!NOTE]
+> **Review note** on _“1. Just writing. Both closed. A small balloon marks a commented paragraph.”_
+>
+> Ok, but the balloon next to the paragraph, not at the right.
+
+> [!NOTE]
+> **Review note** on _“3. Notebook beside the book. A second place with its own switch and a close mark. Comme…”_
+>
+> Ok, but it doesn't look like a split window. I guess we could move the separator to make it bigger or smaller. Or maybe remember it for Book, Notebook and Codex, with double click to do exact halves. But then, what we see is the real Notebook and the real Codex or just smaller versions of them? About comments, I think if the user clicks on one, we could even show them by making the main text smaller (given we don't have pages). If there is no room, we can decide to just close the Beside (I don't like the name) and show comments, but when two books are open, that doesn't look right.
 
 ### B4. The rules
 
@@ -141,6 +176,22 @@ to know why the answers went strange.
 It does not replace the Notebook. The Notebook is the writer's own words and research,
 kept as written. The memory is Libreto's short understanding of them.
 
+> [!NOTE]
+> **Review note** on _“One condition I would hold: the writer can open this page and correct it. It opens from…”_
+>
+> Good, but I see it more like Claude's memory. It does the same and it is found in some Settings. MAybe we can put it more accessible, but not so visible on each chat.
+
+> [!NOTE]
+> **Review note** on _“It is updated at the end of each conversation from the summary Libreto already makes, s…”_
+>
+> You keep talking of "the end of a conversation", but this is not easy to define.
+> But I like the idea of "What I remember".
+
+> [!NOTE]
+> **Review note** on _“It does not replace the Notebook. The Notebook is the writer's own words and research, …”_
+>
+> Good! Maybe the memory can have links to notes or to the Index, that should be updated when changed.
+
 ### C3. Speaking first without bothering
 
 "Do you want to talk about how bartenders work?" needs Libreto to notice a moment, not
@@ -155,6 +206,16 @@ Then one line appears beside the paragraph (a tip, Part D), with **Talk about it
 **Not now** and **Don't offer this again**. Only "Talk about it" spends tokens. Rules I
 would set: at most one offer in a writing session unless you accept one; never while
 you are typing; and one switch in Settings to turn offers off.
+
+> [!NOTE]
+> **Review note** on _“Then one line appears beside the paragraph (a tip, Part D), with Talk about it, Not now…”_
+>
+> In Settings and in the note: "Don't bother me with these offers".
+
+> [!NOTE]
+> **Review note** on _“you are in a scene with a person or place that has notes you have not opened in a long …”_
+>
+> Notes from the Notebook? Hmm... Maybe they are not opened because there is no more interest on them. There may be hundreds of notes and most of them become obsolete. Libreto should try to detect that.
 
 ## Part D. Three kinds of message, not five
 
@@ -175,6 +236,16 @@ spaces or Tab; centering with spaces; many notes and the Notebook never opened.
 
 A tip can change a setting ("Indent first lines automatically? · Do it").
 
+> [!NOTE]
+> **Review note** on _“A tip is the Clippy you describe, done politely: a small dashed box with Libreto's sign…”_
+>
+> Can a tip come back in the future, if the user seems to have forgotten it?
+
+> [!NOTE]
+> **Review note** on _“A tip can change a setting ("Indent first lines automatically? · Do it").”_
+>
+> Perfect! We must help the user to prevent them having to go to settings if possible. We could also show them where that setting is ("Show me how"). And show "Setting changed" after "Do it". It should disappear with a timer and with an X.
+
 ## Part E. Center, lists and spaces
 
 - **Buttons the writer knows, styles underneath.** A **Center** button exists. It
@@ -187,6 +258,21 @@ A tip can change a setting ("Indent first lines automatically? · Do it").
   not typed. The first time, a tip says why and offers what you probably wanted
   (indent, centered line). Tab at the start of a paragraph does the same.
 
+> [!NOTE]
+> **Review note** on _“First-line indent belongs to the body style and is on by default for a novel.”_
+>
+> To be shown while writing or for exporting? I think I've seen there are two ways of doing it: First-line indent or adding margin between paragraphs. We'll need to save a session to research good practices and how publishers work, so we can at least offer those options in the export. We can just ignore it in the writing screen given we can show a very nice and understandable typography and styles.
+
+> [!NOTE]
+> **Review note** on _“Buttons the writer knows, styles underneath. A Center button exists. It applies a built…”_
+>
+> What about multi-level lists? I hope we'll be able to manage that. It's just I'm not sure this is a style.
+
+> [!NOTE]
+> **Review note** on _“Several spaces in a row. I agree they should never exist: the second space is not typed…”_
+>
+> Yes, but it may be a habit hard to remove. Maybe we may have two type of tips for that: One with a card and then, for next times, a more discrete one with a "?" or a bulb or similar that opens that same card when clicked. That way, the user doesn't see the same message again and again, but just the bulb can remember them what happened. Since the bulb will disappear soon, they can continue working. But only if they insist. For example, three spaces, or insisting typing spaces when they see they don't appear. For this kind of things, we'll have a list with specific algorithms for each one. We must get a long list of similar behaviors by the user and how to detect and show each of them. It should be a finite list, so having specific solutions for each of them should not be a problem.
+
 ## Part F. Questions
 
 ### F1. The right side (Part B)
@@ -196,10 +282,20 @@ b) Comments column only; Canon and Notebook are reached by going to their place 
    by the small card.
 c) Something else (draw on the sketches if it helps).
 
+> [!NOTE]
+> **Review note** · F1. The right side (Part B)
+>
+> a) with my previous comments. But I like your idea.
+
 ### F2. Hiding by itself
 
 a) Never; **Just the text** hides everything at once. **(my pick)**
 b) Comments and Beside hide after a time without use.
+
+> [!NOTE]
+> **Review note** · F2. Hiding by itself
+>
+> Never. Is "Just the text" the Focus mode or similar? Is it in the Show button?
 
 ### F3. "What I remember" (C2)
 
@@ -207,15 +303,30 @@ a) Yes, visible and correctable, opened from the Prompter. **(my pick)**
 b) Yes, but hidden; the writer only sees its effects.
 c) Not in version 1.
 
+> [!NOTE]
+> **Review note** · F3. "What I remember" (C2)
+>
+> a) with my comments.
+
 ### F4. Offers to talk (C3)
 
 a) Yes, with the three signals, one per session, a switch to turn them off. **(my pick)**
 b) Only at reminders and open threads; no "you seem stuck".
 c) Not in version 1.
 
+> [!NOTE]
+> **Review note** · F4. Offers to talk (C3)
+>
+> a), but one per session can be more flexible, we need to adjust that, given the type of user.
+
 ### F5. Three kinds of message (Part D)
 
 a) Yes. **(my pick)**  b) Change something (tell me).
+
+> [!NOTE]
+> **Review note** · F5. Three kinds of message (Part D)
+>
+> Yes, but also adding the bulb or similar as a short version of tips. By the way, are tutorials offering part of it too?
 
 ### F6. Labels in the Notebook
 
@@ -227,15 +338,30 @@ a) Automatic only: a row of chips above the list with the names found in the not
 b) Also topic labels proposed by the cheap pass that writes the summaries.
 c) Also labels the writer types by hand.
 
+> [!NOTE]
+> **Review note** · F6. Labels in the Notebook
+>
+> I like b), but I don't want a filter with hundreds of labels. What about autocomplete filters when searching, as when you type a person to write an email in Gmail? With an X to delete it. I'm not sure... If the user just writes Lena, it could be understood as label Lena, but labels could be outdated, and text would be more useful there.
+
 ### F7. Center and "+" (Part E)
 
 a) Both, as described. **(my pick)**
 b) "+" only; Center is found in the style chooser.
 
+> [!NOTE]
+> **Review note** · F7. Center and "+" (Part E)
+>
+> Ok. Then "+" should include Bold and Italics? I'm afraid we are adding many exceptions for things the user expects to make it work with our styles system. We must be very careful choosing what to add.
+
 ### F8. Several spaces
 
 a) Never typed, with a tip the first time. **(my pick)**
 b) Allowed, with a tip that offers to clean them.
+
+> [!NOTE]
+> **Review note** · F8. Several spaces
+>
+> a) with my comments.
 
 ### F9. What next
 
@@ -243,3 +369,8 @@ a) I redraw the screens these three rounds touch (window, comments, Notebook,
    Prompter, tips, Canon with Story) as revision 2 of draft 9, changes marked, and
    you go on reading from S15 there. **(my pick)**
 b) You first finish reading revision 1 from S15, then I redraw everything at once.
+
+> [!NOTE]
+> **Review note** · F9. What next
+>
+> a), unless we do a last revision of this first.
