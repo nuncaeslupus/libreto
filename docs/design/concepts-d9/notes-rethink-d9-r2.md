@@ -1,6 +1,6 @@
 # Libreto — the Notebook, the right panel and notices: round 2
 
-**Status**: draft for discussion
+**Status**: reviewed
 **Revision**: 1
 
 This page answers the 35 notes on round 1. Part A lists what round 1 settled. Part B
