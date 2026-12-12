@@ -18,6 +18,38 @@ being a changelog nobody reads.
 
 Format: `## [X.Y.Z] - YYYY-MM-DD`, newest first, plain bullets below.
 
+## [5.50.1] - 2026-12-12
+
+- `showcase`: the badges row now lists OpenSSF Best Practices and Context7; Step 3
+  adds security lint, a fuzz test and a first tagged release (the Best Practices
+  criteria need all three); the owner-only list explains how a session fills the
+  Best Practices form and requests Context7/DeepWiki indexing through the owner's
+  browser.
+
+## [5.50.0] - 2026-12-12
+
+- **Added**: `extension-release` skill in a new opt-in `extension` section (off by default;
+  enable it with `/init --sections extension` or the `[skills]` table). It publishes a browser
+  extension version to the Chrome Web Store (API v2 upload + publish) and Firefox Add-ons
+  (`web-ext sign --channel listed` with source upload), lists the credentials each store needs,
+  and records the store-review rejections and browser-automation dead ends seen in practice.
+
+## [5.49.1] - 2026-12-12
+
+- **Fixed**: the issue-board scripts no longer crash on an issue whose `labels` field is
+  missing, not a list, or holds a label object without a `name`; such labels are ignored.
+  Suppression comments and `usedforsecurity=False` on non-security hashes only, from enabling
+  ruff's bandit rules in this repo.
+ - 2026-12-12
+
+- **Added**: `claude-arsenal/references/secure-development.md`, generic secure-development
+  guidance: the Saltzer and Schroeder design principles, a checklist of common error classes
+  (injection, path traversal, deserialisation, SSRF, access control, secrets, randomness, TLS,
+  dependencies) with the check for each, tooling (security linters, fuzzing, secret scanning,
+  Scorecard) and a map to the OpenSSF Best Practices security criteria. `pre-pr-review.md`,
+  the `review` skill's security step and `showcase` now point to it; `AGENTS.md` gains one
+  table row.
+
 ## [5.49.0] - 2026-12-12
 
 - **Every returned notes export now has to be baked.** `reader_check.py reviewed` exits 1 when a notes export (`<repo>-<doc>-v<N>-<stamp>-notes.md|zip`, at any path, not only spec/plan folders) has no `<repo>-<doc>-v<N>-*-reviewed.md` beside it, and prints the `create_reader.py --notes … --bake` command. `reader_check.py branch` runs the same check, so a `host-gate` or `ship` that already calls it gets it for free. `--index <file>` also fails on a `-reviewed.md` your page of review rounds does not link. The session-start board names each unbaked export. Until now the bake was a rule in `annotatable-reader.md` that nothing checked, and a review whose document moved on without one could only be rebuilt from history.
