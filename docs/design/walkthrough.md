@@ -2,7 +2,7 @@
 
 Status: **for annotation.** One document, in the order a writer who has never seen Libreto would meet things. Before each screen, a short paragraph says how you get there, what it is for and what it lets you do; then the picture. Not a guide and not a specification. The pictures are in `concepts-d4/`; the review page puts a note field under each one.
 
-Draft 7 answers the 80 notes on draft 6 (`concepts/review-notes-d6-2026-11-15.md`). The note that weighs most is the general one: **the screens were getting crowded**. So this draft takes things away before it adds any: the ☰ button (the menu bar is back), the "to review" item in the status bar, "Make a Codex entry" on red words, the "Receive a copy" dialog and the Compare sheet (readers' notes now arrive in Review), the kinds of text as a row of six, the stacked underlines, the "+ New chapter" button. What changed, and why, is at the end, with the open questions and what moves to the specification.
+Draft 7 answers the 80 notes on draft 6 (`reviews/06-walkthrough-d6/review-notes-d6-2026-11-15.md`). The note that weighs most is the general one: **the screens were getting crowded**. So this draft takes things away before it adds any: the ☰ button (the menu bar is back), the "to review" item in the status bar, "Make a Codex entry" on red words, the "Receive a copy" dialog and the Compare sheet (readers' notes now arrive in Review), the kinds of text as a row of six, the stacked underlines, the "+ New chapter" button. What changed, and why, is at the end, with the open questions and what moves to the specification.
 
 ## Libreto in one minute
 

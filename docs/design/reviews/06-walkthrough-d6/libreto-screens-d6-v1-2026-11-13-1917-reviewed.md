@@ -8,7 +8,7 @@
 
 Status: **for annotation.** One document, in the order a writer who has never seen Libreto would meet things. Before each screen, a short paragraph says how you get there, what it is for and what it lets you do; then the picture. Not a guide and not a specification. The pictures are in `concepts-d4/`; the review page puts a note field under each one.
 
-Draft 6 answers the 73 notes on draft 5, which covered every screen (`concepts/review-notes-d5-2026-11-13.md`). The two questions that ran through them, **Write against Review** and **Codex against Research**, got one answer each, and most other changes follow from those two. What changed, and why, is at the end, with the open questions and a list of what moves to the specification.
+Draft 6 answers the 73 notes on draft 5, which covered every screen (`reviews/05-walkthrough-d5/review-notes-d5-2026-11-13.md`). The two questions that ran through them, **Write against Review** and **Codex against Research**, got one answer each, and most other changes follow from those two. What changed, and why, is at the end, with the open questions and a list of what moves to the specification.
 
 ## Libreto in one minute
 
