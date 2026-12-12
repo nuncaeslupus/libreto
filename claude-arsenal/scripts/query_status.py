@@ -261,6 +261,18 @@ def main(argv: list[str] | None = None) -> int:
             print(f"query_status: {line}", file=sys.stderr)
     except Exception:
         pass
+    # Exports the repo holds but never baked: a review nobody can read at a link,
+    # and once the document moves on, only rebuildable from history.
+    try:
+        from reader_check import _changed_files, bake_command, unbaked_exports
+
+        here = Path.cwd()
+        for rel in unbaked_exports(here, _changed_files(here, None, True)):
+            print(
+                f"query_status: {rel} has no reviewed copy — {bake_command(rel)}", file=sys.stderr
+            )
+    except Exception:
+        pass
 
     # Resolved once, for the whole board. Both sites below used to rescan
     # every issue per task.
@@ -440,6 +452,17 @@ def main(argv: list[str] | None = None) -> int:
         ideas = summary_line(Path.cwd() / "status" / "ideas.md")
         if ideas:
             print(ideas)
+    except Exception:
+        pass
+
+    # Open items waiting for an answer (arsenal/evidence/open.jsonl), as one line;
+    # nothing when there are none.
+    try:
+        from open_items import summary_line as open_items_line
+
+        line = open_items_line()
+        if line:
+            print(line)
     except Exception:
         pass
 
