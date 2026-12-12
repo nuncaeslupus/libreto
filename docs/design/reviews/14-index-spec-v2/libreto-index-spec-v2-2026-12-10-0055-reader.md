@@ -4,7 +4,7 @@
 
 ## Preamble & scope
 
-**Status**: approved (2026-12-10, revision 2) without annotations on revision 2; revision 1 notes in `libreto-index-spec-v1-2026-12-10-0129-notes.md`
+**Status**: approved (2026-12-10, revision 2) without annotations on revision 2; revision 1 notes in `../13-index-spec-v1/libreto-index-spec-v1-2026-12-10-0129-notes.md`
 **Revision**: 2
 
 The Index is Libreto's local, continuously updated knowledge of one book and its
@@ -20,7 +20,7 @@ Rules are numbered `IX-n` so tests, code and later documents can point at them.
 
 ### What changed in v2
 
-v1 got 22 notes (reviewed copy: `libreto-index-spec-v1-2026-12-10-0029-reviewed.md`).
+v1 got 22 notes (reviewed copy: `../13-index-spec-v1/libreto-index-spec-v1-2026-12-10-0029-reviewed.md`).
 Each answer below points to the section that now carries it.
 
 | Note | Answer | Where |

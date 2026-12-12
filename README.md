@@ -10,6 +10,8 @@ Born while writing a graphic adventure, but meant to be useful for any writer of
 
 **Status:** requirements gathering. No code yet.
 
+**Design record:** every design round, with the owner's notes on each screen, is in [docs/design/reviews](docs/design/reviews/README.md).
+
 ## Goals (draft)
 
 - Puzzle dependency graphs and timelines linked to the scenes that tell them.
