@@ -4,7 +4,7 @@
 # upgrade adds a key, every session start prints one `NEW SETTING` line for it
 # (its default and what it does) until you set that key here or raise this
 # value to its version. /init seeds it with the version that created the file.
-config-acknowledged = "5.15.0"
+config-acknowledged = "5.40.0"
 
 # How far must a task PR get before an agent may merge it?
 #
@@ -43,7 +43,7 @@ merge-policy = "after-ci-and-review"
 # not named here is enforced by nobody. `"none"` records that this repo has no
 # gate; empty means nobody has decided yet, and `/init` says so until someone does.
 #   host-gate = "make lint test evidence"
-host-gate = "none"
+host-gate = "python3 claude-arsenal/scripts/reader_check.py branch --index docs/design/reviews/README.md"
 
 # The fast, change-scoped slice of the gate above: lint/typecheck the changed
 # files, run the tests the change selects. `open_task_pr.sh <task> --preflight`
@@ -187,5 +187,6 @@ preset = ""
 [skills]
 android = false
 extract = false
+publish = false
 python = false
 workflow = true

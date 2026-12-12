@@ -13,7 +13,7 @@ the sections they are about**, the notes as exported, and the reader itself. 16 
 
 | Round | Reviewed | Document with the notes | Notes | Annotatable reader |
 |---|---|---|---|---|
-| Specification v1 | 2026-11-04 | [libreto-spec-v2 (reviewed)](../../../status/libreto-spec-v2-2026-11-04-2150-reviewed.md) | 8 | [HTML](../../../status/libreto-spec-v2-2026-11-04-2150-reader.html) |
+| Specification v1 | 2026-11-04 | [libreto-spec-v2 (reviewed)](../../../status/libreto-spec-v1-2026-11-04-2150-reviewed.md) | 8 | [HTML](../../../status/libreto-spec-v2-2026-11-04-2150-reader.html) |
 | Concept 1 | 2026-11-06 | [libreto-screens-c1 (reviewed)](01-concept-c1/libreto-screens-c1-v1-2026-11-11-0004-reviewed.md) | 13 | [HTML](01-concept-c1/libreto-screens-c1-v1-2026-11-11-0004-reviewed.html) |
 | Concept 2 | 2026-11-07 | [libreto-screens-c2 (reviewed)](02-concept-c2/libreto-screens-c2-v1-2026-11-11-0004-reviewed.md) | 20 | [HTML](02-concept-c2/libreto-screens-c2-v1-2026-11-11-0004-reviewed.html) |
 | Walkthrough, draft 3 | 2026-11-08 | [libreto-screens-d3 (reviewed)](03-walkthrough-d3/libreto-screens-d3-v1-2026-11-11-0005-reviewed.md) | 32 | [HTML](03-walkthrough-d3/libreto-screens-d3-v1-2026-11-11-0005-reviewed.html) |
@@ -52,3 +52,7 @@ Markdown copy with the pictures beside it, which GitHub renders.
    This writes `<stem>-reviewed.html` and `<stem>-reviewed.md`, with the notes under their sections.
 3. Move the export, both reviewed files and their pictures into a new `reviews/NN-name/` with a
    README like the others, add the row above, and commit it all in one commit.
+
+The gate checks it: `reader_check.py branch --index docs/design/reviews/README.md` (the
+`host-gate` in `arsenal/config.toml`) fails on a notes export with no reviewed copy beside it, or a
+reviewed copy this page does not link, and the session-start board names any unbaked export.
