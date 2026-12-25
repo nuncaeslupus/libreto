@@ -5,7 +5,32 @@
 This page gathers what was agreed in the four rounds of questions that followed the
 notes on the draft 8 screens (`core-rethink-d9.md` and its rounds 2 to 4, each with its
 reviewed copy). It is the base for the Index specification, the harness specification
-and the draft 9 screens. Where it differs from an earlier page, this one holds.
+and the draft 9 screens. Where it differs from an earlier page, this one holds, **except where the table below says a later round replaced it.**
+
+## 0. Replaced since this page was written
+
+After the notes on revision 1 of the draft 9 screens, four more rounds
+(`concepts-d9/notes-rethink-d9.md` to `-r4.md`) changed several points below. The
+sections are left as they were agreed, so the record stays; this table says what holds
+now. The full account is at the top of `concepts-d9/screens-d9.md`.
+
+| Section | Was | Now | Agreed in |
+|---|---|---|---|
+| 1 | The switch at the top left; Text · Board in the toolbar | The switch in the middle of the top bar; Text · Board, Preview and zoom in the status bar | notes rethink r4, B1 |
+| 2 | Themes as folders; Libreto files notes and looks after them; Jot; notes kept from conversations by Libreto | A plain notes app: list, search, pin, archive. Libreto never edits or files a note. "Note for the Notebook" box. Keep on each answer | r4, B4 |
+| 2, 3 | Wishes: notes with a To do that Libreto watches | **What Libreto remembers**, and reminders as comments. **Compare my notes with the book** when asked | r4, B5 |
+| 3 | Pending: one list with states, "Done recently" and Dismissed | One thing on the text, the **comment**; the open comments are what is pending. Resolve, or Not a problem | r4, B2 |
+| 4 | Two buttons on every entry; "From your notebook" on the entry | No buttons; "4 notes mention Lena"; the Canon gains Story | r4, B5 |
+| 6 | A label shows what it is looking at; the result is an answer, a note or a suggestion; it may open one thing in the Inspector | No label. What you ask is done with Undo; what it proposes waits; it teaches. It opens nothing by itself | r4, B7 |
+| 7 | Pending has one selector | The Comments column has it | r4, B2 |
+| 8 | The right panel is the Inspector; Split is two editors | No Inspector. **Comments** column and **Split**, which shows a second place (a scene, the Notebook or the Canon) | r4, B1 to B3 |
+| 12.5 | A message leaves when its ✕ is pressed | Three kinds of message: comment, notice (leaves by itself, with Undo), tip | r4, B6 |
+
+**Proposed in revision 3 of the screens and not reviewed yet** (each is a question at the
+end of `concepts-d9/screens-d9.md`): how far "done at once" goes; text that is read is
+never a request; what a copy for a reader carries; link previews on request; the limit
+at 100 %; "This is not right" on a portrait; an entry page without AI; when a comment
+closes by itself; the technical test before the final specification.
 
 The rule above all others: **easy, predictable, useful, intuitive**, for a writer who
 is not technical.

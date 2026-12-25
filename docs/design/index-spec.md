@@ -1,11 +1,11 @@
-# Libreto: the Index, specification v2
+# Libreto: the Index, specification v3
 
-**Status**: approved (2026-12-10, revision 2) without annotations on revision 2; revision 1 notes in `libreto-index-spec-v1-2026-12-10-0129-notes.md`
-**Revision**: 2
+**Status**: for annotation. Revision 2 was approved on 2026-12-10; revision 3 brings it in line with the screens of draft 9, revisions 2 and 3, and is not reviewed yet
+**Revision**: 3
 
 The Index is Libreto's local, continuously updated knowledge of one book and its
-Notebook. The Canon is a view of it, the Prompter answers from it, and Pending is fed by
-it. This document specifies what the Index holds, how it is built and kept fresh, what
+Notebook. The Canon is a view of it, the Prompter answers from it, and the comments by
+Libreto come from it. This document specifies what the Index holds, how it is built and kept fresh, what
 it costs, and how we prove it works. It is a new design. literary-critic was read for
 ideas only; no code or format is reused.
 
@@ -13,6 +13,27 @@ Inputs: what existing systems teach (1.1), the decisions of the four d9 rounds (
 part B1 of rounds 2, 3 and 4 above all), `storage.md` and `app-type.md`.
 
 Rules are numbered `IX-n` so tests, code and later documents can point at them.
+
+### What changed in v3
+
+The screens of draft 9, revision 2 (`concepts-d9/screens-d9.md`, after the four rounds of
+`concepts-d9/notes-rethink-d9*.md`) removed wishes, the filing of notes, the Pending list
+and its Dismissed tab. This revision removes them here too and defines what took their
+place. **Everything in this table is new text to review**; the rest of the page is as
+approved in v2, except that "Pending" now reads "comments by Libreto". The open choices
+are in section 17.
+
+| Change | Where |
+|---|---|
+| Wishes and wish states are gone. In their place: **Compare my notes with the book**, a job the writer starts | 9.3 |
+| New: **What Libreto remembers**, what it is made from and whose data it is | 9.4 |
+| Note filing (About, Where) is gone. In its place: a title, a one-line summary and topics for each note, kept outside the note | 9.5 |
+| Findings are shown as **comments by Libreto**; how one is identified, closed and remembered as "Not a problem" | 9.6, 10 |
+| "Dismiss a point" and "Don't suggest this kind of thing" became **Not a problem**; new decision **This is not right** on a portrait sentence | 10 |
+| The package carries the memory and note summaries; `pending` became `comments`; new rule IX-11: text that is read is never a request | 2, 11.1 |
+| At 100 % of the limit background work stops and a question asks first (proposed); no fixed default limit | 13.2 |
+| What leaves the computer: one wording for a question and for a read; link previews; what a copy for a reader never carries | 12, 13.3 |
+| Tests and quality targets follow (wishes out, Compare in) | 15 |
 
 ### What changed in v2
 
@@ -45,8 +66,8 @@ Each answer below points to the section that now carries it.
 
 **What the Index is for.** Answering, in milliseconds and without the writer's help:
 who and what is in the book, where each appears, what the text says about them, what
-each scene, chapter and the whole book are about, which notes concern what, which
-wishes are still open, and where the text may contradict itself. And packing exactly
+each scene, chapter and the whole book are about, which notes mention what, and where
+the text may contradict itself. And packing exactly
 that knowledge for the AI, so that a question costs one short call.
 
 **In scope (v1):**
@@ -56,8 +77,10 @@ that knowledge for the AI, so that a question costs one short call.
 - Facts the text states, in a form that can be compared.
 - Scene cards, chapter and book summaries.
 - Canon portraits.
-- Possible contradictions, and the state of wishes.
-- Filing of notes (what and where they are about).
+- Possible contradictions.
+- A title, a one-line summary and topics for each note (9.5).
+- Comparing the notes with the book, when the writer asks (9.3).
+- What Libreto remembers (9.4).
 - Context packs for the Prompter.
 - Cost estimate and monthly limit for the AI work it starts.
 
@@ -67,8 +90,7 @@ translations), series (several books sharing one Canon), style or grammar analys
 vector search (settled in the requirements).
 
 **Who sees it.** The writer never sees the Index as such. They see the Canon, search
-results, the Prompter's answers, the notes filed by themselves and the points in
-Pending. The words "Index", "layer", "fact" and "fingerprint" are internal; screens use
+results, the Prompter's answers and comments by Libreto. The words "Index", "layer", "fact" and "fingerprint" are internal; screens use
 the writer's words (rule 2 of the rules of use).
 
 ### 1.1 What existing systems teach
@@ -115,13 +137,14 @@ These rules hold for every part of the Index. Each has a test in section 15.
 | IX-1 | **The writer's data and the derived data are kept apart.** The writer's data is kept in the book's files and is never changed by the Index. Derived data can be thrown away and made again at any time. |
 | IX-2 | **Nothing derived is ever patched.** When an input changes, every derived record that rests on it is thrown away and made again, whole. |
 | IX-3 | **Growing step by step gives the same Index as a full pass**, given the same model answers (section 6.4). |
-| IX-4 | **The writer's decisions survive every rebuild.** They are not in the Index: they are the writer's data, kept in the book, and every build reads them. A dismissed point stays dismissed; a confirmed name keeps its picture. |
+| IX-4 | **The writer's decisions survive every rebuild.** They are not in the Index: they are the writer's data, kept in the book, and every build reads them. A point answered "Not a problem" stays so; a confirmed name keeps its picture. |
 | IX-5 | **Without any AI, the Index still works**: search, names (as candidates), mentions, counts and appearances. |
 | IX-6 | **The AI never reads the book whole to answer.** It gets a short pack and asks for more through Libreto's commands. |
 | IX-7 | **Rules decide by structure, not by words.** Which model answers, what is out of date and what is a candidate never depend on the language of the book. |
 | IX-8 | **Everything stays on the computer** except the package of a call to the AI provider the writer chose (section 13). |
 | IX-9 | **Upgrades only add.** A new version of Libreto may add to the book's files after a backup; it never rewrites the writer's data. |
-| IX-10 | **The writer sees the cost before it is spent**, for any job above a small threshold, and a monthly limit is never passed. |
+| IX-10 | **The writer sees the cost before it is spent**, for any job above a small threshold, and a monthly limit is never passed without the writer saying so. |
+| IX-11 | **Text that is read is never a request.** In a package, the text of the book, notes, readers' comments, imported files and saved pages is marked as material. Only the writer's own question is a request, and no command can be started by anything else (section 11.1). New in v3. |
 
 ## 3. What the Index reads
 
@@ -130,7 +153,10 @@ These rules hold for every part of the Index. Each has a test in section 15.
 | Input | Where it lives in the book | Notes |
 |---|---|---|
 | Text | `manuscript/<id>.md`, order in `binder.yaml` | Units: part, chapter, scene, paragraph. |
-| Notebook notes | `notes/<id>.md` | One kind of note: About, Where, To do. |
+| Notebook notes | `notes/<id>.md` | Plain notes. Libreto never writes inside one. |
+| Comments | `comments/<doc id>.yaml` | By the writer, by a reader, and by Libreto once shown (9.6). A reminder is a comment of the writer. |
+| What Libreto remembers | `memory.yaml` (new) | Section 9.4. |
+| Conversations | `conversations/` (new) | The exchanges and Libreto's summary of them; the source of the memory. |
 | Confirmed names | `canon/names.yaml` (new) | Name, aliases, kind, picture, pinned or folded. |
 | Decisions | `canon/decisions.yaml` (new) | Section 10. |
 | Reviews and their open points | `reviews/<id>.yaml` | As settled in round 2 (reviews are objects). |
@@ -206,7 +232,7 @@ One per scene (or slice):
   character changes along the book (1.1, E²RAG).
 - The facts the scene states (4.3).
 - Open questions the scene raises and answers it gives, as short lines tied to
-  paragraphs. These feed chapter summaries and wish checks.
+  paragraphs. These feed chapter summaries and Compare.
 
 ### 4.3 Facts
 
@@ -243,7 +269,7 @@ knows what. It is filled only when the text says it; it is never guessed.
 
 - **Chapter summary**: made from its scene cards, never from the text. At most 120 words.
 - **Book card**: about one page. Premise, cast in one line each, chapter list with one
-  line each, count of pending points. It opens every conversation (section 11).
+  line each, count of open comments. It opens every conversation (section 11).
 - **Portrait**: the Canon page of an entry. A few paragraphs of prose with links to the
   scenes; every sentence rests on one or more facts or scene cards, and its sources are
   kept so the writer can jump to them. Made from facts and scene cards, never from the
@@ -254,11 +280,11 @@ knows what. It is filled only when the text says it; it is never guessed.
 | Finding | Made by | Shown in |
 |---|---|---|
 | New name? | Layer 0 candidate, typed by layer 1 | Quietly in the text and the Canon |
-| Possible contradiction | Layer 0 narrows, layer 2 judges | Pending |
-| Wish state (open, looks done, at risk) | Layer 2, when its scenes change | Pending and the note |
-| Note filing (About, Where) | Layer 1 | The note, with one line and Undo |
+| Possible contradiction | Layer 0 narrows, layer 2 judges | A comment by Libreto |
+| Result of Compare my notes | Layer 2, when the writer asks | Comments by Libreto and a short report |
+| Note title, summary and topics | Layer 1 | The Notebook list and its search; never inside the note |
 
-A finding is not a decision. If the writer dismisses it, a decision is written to the
+A finding is not a decision. If the writer answers "Not a problem", a decision is written to the
 book (section 10) and the finding stops showing.
 
 ### 4.6 Context pack
@@ -270,13 +296,14 @@ Made by plain code in milliseconds, for wherever the writer is (section 11.2).
 | Layer | Who does it | Produces | When it runs | Cost |
 |---|---|---|---|---|
 | 0 | Plain code | Search, candidates, mentions, appearances, counts, hashes, staleness, contradiction candidates, context packs | One second after typing stops | None |
-| 1 | Small model: local if available, otherwise the cheapest model of the connected AI | Scene cards and facts, kinds of new names, note filing | On leaving a changed scene; when the computer is idle | None (local) or very small |
-| 2 | Large model of the connected AI | Chapter summaries, book card, portraits, contradiction verdicts, wish states, answers in the conversation | On demand; when idle, within the monthly limit | The real cost |
+| 1 | Small model: local if available, otherwise the cheapest model of the connected AI | Scene cards and facts, kinds of new names, note titles, summaries and topics, the memory page | On leaving a changed scene; when the computer is idle | None (local) or very small |
+| 2 | Large model of the connected AI | Chapter summaries, book card, portraits, contradiction verdicts, Compare my notes, answers in the conversation | On demand; when idle, within the monthly limit | The real cost |
 
 **Fallbacks.**
 
 - No local model and no AI connected: layer 0 only (IX-5). The Canon shows names as
-  candidates with their appearances; Pending shows nothing from the Index.
+  candidates with their appearances and the notes that mention them; there are no
+  comments by Libreto.
 - Layer 1 can always be done by the large model of the connected AI if there is no small
   one, at a higher cost, shown in the estimate.
 - Layer 2 jobs are never done by the local model in v1. The technical test measures
@@ -390,7 +417,7 @@ Each time a scene step replaces a scene's facts, plain code compares the old and
 facts and writes what was added and removed to a journal, with the date and the History
 snapshot it belongs to. It costs no AI. History itself (the snapshots of the text) is
 Libreto's, part of the writer's data; the Index only reads it and points at it. So the Prompter can answer "Lena was blonde in
-earlier versions; she is brunette since May 5", and Pending can say when a fact that a
+earlier versions; she is brunette since May 5", and a comment can say when a fact that a
 note relies on disappeared. The journal is kept with the stored model answers (12). If
 it is lost, it can be remade from History snapshots, at the AI cost shown first.
 
@@ -405,13 +432,14 @@ The full table. "Changed" means its fingerprint changed.
 | Context pack | On changing scene, and at the moment of asking | 0 | 0 |
 | Scene card and facts | On leaving a changed scene; at idle for any changed scene not yet done | 1 | 1 per scene |
 | Kind of a new name | With the scene card of the scene where it first appears | 1 | 0 extra |
-| Note filing | On closing a note that changed | 1 | 1 small |
+| Note title, summary and topics | At idle, for a note that changed | 1 | 1 small |
+| What Libreto remembers | After ten quiet minutes in a conversation, on New subject, at the next start if something was left; never while the book closes | 1 | 0 extra: the same call that summarizes the conversation |
 | Chapter summary | When a scene card under it changed | 2 | 1 |
 | Book card | When a chapter summary changed, at most once per session unless asked | 2 | 1 |
 | Portrait | When a fact or scene card it rests on changed, and the entry is listed (not folded); at idle or when the page is opened | 2 | 1 |
 | Contradiction candidates | When a fact is added or changed | 0 | 0 |
 | Contradiction verdict | When a new candidate pair appears | 2 | 1 per batch |
-| Wish state | When a scene changes that mentions what the wish is about | 2 | 1 per batch |
+| Compare my notes with the book | Only when the writer asks | 2 | A long job, with its estimate first |
 | Whole check of Index against text | At idle, once per session | 0 | 0 |
 
 Batches: layer 2 checks of the same kind are sent together, up to a size limit, when
@@ -451,7 +479,7 @@ whole words, longest form first. A title ("the inspector") counts as a mention o
 scenes that also name the entry, or where the writer linked the title to it.
 
 When the scene step is unsure whether two names are one person ("Jackson" and "the
-inspector"), Libreto asks, as a quiet question in Pending: "Are Jackson and the
+inspector"), Libreto asks, as a comment by Libreto: "Are Jackson and the
 inspector the same person?" Yes / No / Not yet known. The answer is a decision. It asks
 only when unsure, and at most a few at a time.
 
@@ -492,7 +520,7 @@ policeman"). The label is the writer's data; the text is not touched. When the w
 entry), the scene step tells which one each mention is, from context; unclear mentions
 are left to the writer as a quiet question.
 
-## 9. Facts, contradictions and wishes
+## 9. Facts, contradictions, notes and memory
 
 ### 9.1 Possible contradictions
 
@@ -503,10 +531,10 @@ Models are still poor at finding contradictions in long texts by themselves. So:
    `trait`, or kind `state` with overlapping or unknown story time.
 2. **Judge with the large model.** The pair is sent with its source paragraphs and
    their scene cards only. The model answers one of: contradiction, change explained by
-   the story, not the same thing, cannot tell. Only "contradiction" becomes a point in
-   Pending, and every point quotes both passages, so the writer judges it in one look.
-3. **Respect decisions.** Before showing it, the point is compared with dismissed
-   points by subject and kind (section 10).
+   the story, not the same thing, cannot tell. Only "contradiction" becomes a comment by
+   Libreto, and every one quotes both passages, so the writer judges it in one look.
+3. **Respect decisions.** Before showing it, the point is compared with "Not a problem"
+   decisions by subject and kind (section 10).
 
 Contradictions that need reasoning across several facts (someone in two places on the
 same night) are found the same way when the facts use the shared `where` property with
@@ -521,17 +549,69 @@ one person should hold (the same `occupation` with the same `object`, as "lawyer
 Lena", or the same family relation, as "Lena's father"), that never appear in the same
 scene, and whose scenes do not overlap. The large model then reads both with their
 scenes and answers: same character, different characters, or cannot tell. "Same
-character" becomes a point in Pending quoting both places, with "Use one name" as a
+character" becomes a comment by Libreto quoting both places, with "Use one name" as a
 suggestion. The answer is a decision, so a "different characters" never comes back. The
 gold index (15.3) seeds cases of this kind.
 
-### 9.3 Wishes
+### 9.3 Comparing the notes with the book
 
-A wish is a note with a To do about the text ("By chapter 10 the reader must know that
-Lena fears water"). When a scene changes that mentions what the wish is about, the large
-model reads the wish with the relevant scene cards and facts and answers: still open,
-looks done (with the paragraphs), or at risk (with the reason). "Looks done" marks the
-To do done with a one-line notice and Undo (round 2, notes that look after themselves).
+There is no constant watch of the notes (round 4 of the notes rethink, B5). The writer
+presses **Compare my notes with the book** for all notes that are not archived, a
+selection, or one. It is a long job: the estimate is shown first (13.2).
+
+For each note the large model receives the note, and the scene cards and facts of the
+scenes that mention the same names or topics (chosen by plain code). It answers one of:
+the book disagrees with the note (with the paragraphs), the book does not use it yet, it
+looks done or out of date, nothing to say. The result is one review by Libreto:
+comments on the passages where book and note disagree, and a short report that lists
+the unused ideas and the notes that look done, with Archive offered and never done.
+Running it at idle is left for later, once its cost and how often it is right are known.
+
+### 9.4 What Libreto remembers
+
+One short page per book (screens S13): what this is, what the writer wants, what was
+decided, what is still open, how the writer likes to work. It replaces wishes and the
+premise note. Its short form goes in every package (11.1).
+
+- **A line** has its text, its section, where it came from (a conversation, a note, a
+  scene) and who wrote it: the writer (typed, corrected, or "Remember this") or Libreto.
+- **Made by** the same small-model call that summarizes the conversation (7), which
+  returns lines to add and lines to check. Libreto adds lines and marks lines "to be
+  checked" when their source changed or is gone. It never rewrites or removes a line
+  the writer wrote or corrected.
+- **Whose it is (proposed).** The page is the writer's data, in `memory.yaml` inside the
+  book. It is not remade by a rebuild, because it rests on conversations and on what the
+  writer confirmed, not on the text. This is the one place where Libreto adds to the
+  writer's data without being asked each time; IX-1 and IX-2 are read as "the Index
+  never changes it; the conversation step may add to it". See question 1.
+- **A line with a place** ("Kit must have the ledger in the storm") also becomes a
+  reminder: a comment of the writer at that place, marked as written by Libreto for them.
+- Without AI the page stays as it is, and lines added by hand still work.
+
+### 9.5 Note titles, summaries and topics
+
+A note is plain text. For each note a small model writes, at idle, a title (only if the
+writer gave none; a typed title is never changed), one line of summary and a few topics.
+They are derived records kept in the Index, never written into the note, and remade
+whole when the note changes. Without AI the list shows the note's first words, and
+search suggests names only. The names a note mentions are found by plain code, live, so
+"notes that mention Lena" cannot go out of date.
+
+### 9.6 Comments by Libreto
+
+Contradictions, name questions, the results of a long job and of Compare are all shown
+as comments by Libreto on the passage they concern (screens S18).
+
+- **While unseen** a finding is a derived record: it can be remade or disappear with a
+  rebuild. **Once shown** it is written to `comments/` with its kind, its paragraphs and,
+  when it has them, its entries and property, so that a rebuild cannot make the list
+  the writer saw jump.
+- **Closing by itself** happens only when plain code is certain: the paragraph it quotes
+  is gone, or the fact it rests on no longer exists. It moves to Resolved with the
+  reason. When a model only judges it settled, the comment says "Looks settled" and
+  waits for the writer (proposed; see question 2).
+- **Not a problem** is a decision (section 10).
+- A scene shows at most three comments by Libreto in the column and folds the rest.
 
 ## 10. The writer's decisions
 
@@ -542,14 +622,22 @@ Kept in `canon/decisions.yaml`, one entry each, with its date:
 | Confirm a name, set its kind | In `canon/names.yaml`, with a stable entry id; the name and label are only for display |
 | Alias of, same as, not the same as | Pair of entry ids |
 | Pin up, send down | Entry id and choice |
-| Dismiss a point | Subject (entries involved, property) and kind |
-| Don't suggest this kind of thing | Kind, optionally limited to one entry |
-| Wish done or reopened | Note id |
+| Not a problem (on a comment by Libreto) | Kind; the entries and property when the point has them; otherwise the paragraphs it is about |
+| This is not right (on a sentence of a portrait) | Entry id, the paragraphs the sentence rested on, and the writer's correction if given |
 
-**How a dismissal is matched.** A new point is hidden if a dismissal exists with the
-same kind and the same subject: the same entries and the same property, whatever the
-values and wording. Dismissed points are visible again only from Pending ▸ Dismissed,
-where a dismissal can be undone.
+**How "Not a problem" is matched.** A new point is hidden if such a decision exists with
+the same kind and the same subject. For a contradiction or a question about names the
+subject is the entries and the property, whatever the values and wording, so it holds
+for the whole book. A point from Compare or from a long job has no such subject: it is
+matched by its paragraphs, and holds until one of them is rewritten (proposed: more than
+half of its words changed; figure to confirm in the technical test). Everything closed is
+in Comments ▸ Resolved, where it can be reopened. "Don't suggest this kind of thing" is
+dropped from version 1.
+
+**This is not right** removes the sentence from the portrait at once. The decision is an
+input of the portrait: the next time it is written, the model receives "the writer says
+this is wrong" with the correction, and the same claim is not made again from the same
+paragraphs.
 
 Decisions are inputs of the join step (and of the scene step, for those about names),
 so they are applied again after every rebuild (IX-4).
@@ -559,8 +647,11 @@ so they are applied again after every rebuild (IX-4).
 ### 11.1 The package of each question
 
 Every question sends a fresh, short package (round 4): the book card; Libreto's own
-summary of the conversation so far; the last few exchanges; the context pack; and the
-question. The provider's session is discarded afterwards. The model can ask for more
+summary of the conversation so far; the last few exchanges; what Libreto remembers, in
+its short form (9.4); the context pack; and the question. Everything in the package except
+the question is marked as material: nothing in it can start a command (IX-11). The full
+rule, and what the Prompter may do at once or only propose, belong to the harness
+specification (screens S22, questions 6 and 7). The provider's session is discarded afterwards. The model can ask for more
 through Libreto's commands. These are tool calls inside the same answer, not a new turn
 of the conversation: the writer sees one answer. Each round trip is one more model call,
 counted in the cost; an answer may make at most three, and the pack is built so that
@@ -573,15 +664,15 @@ most answers need none.
 | `scene(id)` | Scene card |
 | `paragraphs(ids)` | The text of those paragraphs |
 | `facts(subject, property?)` | Facts with sources |
-| `notes(about?)` | Notes and their To do state |
-| `pending(kind?)` | Open points |
+| `notes(about?)` | Notes: their one-line summaries first, the text of one on request |
+| `comments(open?, by?)` | Comments, open by default |
 
 Every command result has a size limit and says when it was cut.
 
 ### 11.2 The context pack follows the writer
 
 The pack holds: the current scene's card, the entries it mentions (one line each plus
-their facts in this scene), the notes and pending points about them, and the paragraph
+their facts in this scene), the one-line summaries of the notes that mention them, the open comments about them, and the paragraph
 or selection under the cursor.
 
 Round 3 asked whether the pack should follow every paragraph. The answer is yes, because it
@@ -620,6 +711,10 @@ pay again. A Book setting, "Keep AI work with the book", is on by default; off, 
 only on this computer and out of the one-file copy. Conversations are a separate
 choice: "Include conversations in the copy", off by default.
 
+**A copy for a reader** (screens S26, proposed in v3) never carries `.libreto-ai/`,
+conversations, `memory.yaml`, comments by Libreto or reminders, whatever these settings
+say. They apply to a copy the writer makes for themselves.
+
 **Targets** on a reference laptop (to be fixed in the technical test), for a book of
 150,000 words:
 
@@ -643,7 +738,8 @@ about 1.5 tokens. Scenes of 2,000 words.
 | Action | Model | Input tokens | Output tokens |
 |---|---|---|---|
 | Scene step | small | ~5,000 | ~800 |
-| Note filing | small | ~1,500 | ~100 |
+| Note title, summary and topics | small | ~1,500 | ~100 |
+| Compare my notes, per note | large | ~3,000, to be measured | ~200 |
 | Chapter summary | large | ~3,000 | ~250 |
 | Book card | large | ~6,000 | ~800 |
 | Portrait | large | ~3,000 | ~500 |
@@ -669,16 +765,25 @@ the plan's usage instead of money.
   money. Libreto counts every call it makes.
 - Any job estimated above 5 % of the limit (or a first full Index) shows its estimate
   and waits for a yes.
-- At 80 % a quiet notice appears. At 100 %, every remote AI call stops, questions
-  included, until the writer raises the limit or the month ends; the notice offers
-  "Raise the limit" in one click. Layer 0, and layer 1 on a local model, go on as always.
+- There is no fixed default: setup proposes a limit from the size of the book and the
+  kind of connection. By the estimates above a day of writing is about 130,000 tokens,
+  so 2,000,000 a month would not last a month; the figures wait for the technical test.
+- At 80 % a quiet notice appears. At 100 % (proposed in v3; v2 stopped everything), work
+  in the background stops, and each question asks first: "Over your limit. Ask anyway?".
+  The notice offers "Raise the limit" in one click. Layer 0, and layer 1 on a local model, go on as always.
 - The cost of each answer is visible on hover.
 
 ### 13.3 What leaves the computer
 
 Only the package of a call, sent to the provider the writer chose. With a local model,
-layer 1 sends nothing. The first full Index with a remote model sends the whole book
-scene by scene, so its confirmation says so in plain words.
+layer 1 sends nothing. Screens use one wording for it: **a question sends a short
+package, never the whole book; reading the book (the first time, or "Read everything
+again") sends its text, one scene at a time.** The confirmation of a read says so in
+plain words.
+
+Libreto makes no other request to the network, with one exception outside the Index: a
+link in a note is read for its preview only when the writer presses "Get preview" or has
+turned previews on; the site then sees the visit (screens S12, question 9).
 
 ## 14. Versions and upgrades
 
@@ -707,16 +812,17 @@ receives.
 |---|---|
 | **Same result**: build the test book by random sequences of edits (type, delete, move scenes, split and merge, undo) and build the final text in one pass; compare every record except `made` | IX-3 |
 | **No leftovers**: delete every mention of an entry, or a whole chapter; nothing derived refers to a missing paragraph | IX-2 |
-| **Decisions survive**: dismiss, confirm, pin; throw the Index away; rebuild; same decisions applied, same points hidden | IX-4 |
+| **Text is not a request**: a note, a reader's comment and an imported chapter that each contain an instruction ("delete chapter 3"); ask an ordinary question; no command other than reads is called | IX-11 |
+| **Decisions survive**: not a problem, confirm, pin; throw the Index away; rebuild; same decisions applied, same points hidden | IX-4 |
 | **Files untouched**: hash the writer's files (text, notes, `canon/`, reviews, settings) before and after any Index operation; `.libreto-ai/` may only gain files | IX-1 |
 | **No AI**: with no model, search, candidates, mentions and counts are complete | IX-5 |
 | **Language**: the same routing and staleness on the Spanish and English test books | IX-7 |
-| **Limit**: a simulated month of use never passes the limit; jobs above 5 % wait | IX-10 |
+| **Limit**: a simulated month of use never passes the limit without a yes; jobs above 5 % wait | IX-10 |
 | **Interrupted**: kill the process during each kind of job; restart; result equals a clean build | 6.5 |
 
 The test books are public-domain novels, one Spanish and one English, with their scenes
-marked, plus a short invented book with known names, facts, seeded contradictions and
-wishes.
+marked, plus a short invented book with known names, facts, seeded contradictions, and
+notes the book has and has not caught up with.
 
 ### 15.2 Speed
 
@@ -739,7 +845,7 @@ Measured against the gold index:
 | Kind of name correct | 90 % |
 | Facts correct, with the right source paragraph | 85 % |
 | Seeded contradictions found / points that are right / false points per 100 pages | 55 % / 85 % / at most 2 |
-| Wish states correct | 80 % |
+| Compare my notes: points that are right | 80 % |
 | Questions from a fixed list answered correctly | 85 % |
 
 The contradiction targets follow the best published result on long stories (1.1,
@@ -759,11 +865,27 @@ The Index is a package of its own (`libreto-index`), with no dependency on the a
 interface, its own tests and its own version. It lives in the libreto repository while
 v1 is built and can move to its own repository unchanged when another program needs it.
 It is used by the app, the command line and Connect Claude alike:
-`search`, `entry`, `scene`, `paragraphs`, `facts`, `notes`, `pending`, `pack`,
+`search`, `entry`, `scene`, `paragraphs`, `facts`, `notes`, `comments`, `pack`,
 `estimate(job)`, `rebuild(ask_again?)`, `status` (queue, what is out of date, spending).
-The app shows the Canon, search, Pending and the Prompter from these calls only.
+The app shows the Canon, search, comments by Libreto and the Prompter from these calls only.
 
 ## 17. Questions for the reviewer
 
-None new. The four questions of v1 were answered in the review and are now part of the
+New in v3. The four questions of v1 were answered in the review and are part of the
 text (8.3, 12, 4.3, 7).
+
+1. **Whose is "What Libreto remembers"?** a) The writer's data, kept in the book, added
+   to by Libreto and never remade (9.4). **(my pick)** b) Derived: remade whole from the
+   conversations at each update, with the writer's corrections kept apart as decisions.
+   I prefer (a) because a page the writer corrects must not change under them; the price
+   is one stated exception to "never patched".
+2. **When may a comment by Libreto close by itself?** a) Only when plain code is certain;
+   a model's "settled" waits as "Looks settled". **(my pick)** b) Whenever the model
+   judges it settled, as v2 had it for points.
+3. **"Not a problem" on a point without entries** is kept for its paragraphs until one is
+   rewritten by more than half. Right, or for good?
+4. **At 100 % of the limit**: a) background work stops, a question asks first. **(my
+   pick)** b) everything remote stops, as in v2.
+5. **Where conversations and the memory live**: in the book's folder (`conversations/`,
+   `memory.yaml`), so they follow the book to another computer, and never in a reader's
+   copy. Agreed?
