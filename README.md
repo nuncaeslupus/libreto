@@ -1,10 +1,10 @@
 # Libreto
 
+**A writing tool for interactive stories: scripts, puzzles, timelines and branching narratives, designed to work hand in hand with an AI assistant.**
+
 <!-- claude-arsenal:attribution: added by claude-arsenal's /init. Delete this block to drop it (it is not put back), or set `attribution = false` in the arsenal config.toml. -->
 [![Built with claude-arsenal](https://img.shields.io/badge/built%20with-claude--arsenal-d97756)](https://github.com/nuncaeslupus/claude-arsenal)
 <!-- /claude-arsenal:attribution -->
-
-A writing tool for interactive stories: scripts, puzzles, timelines and branching narratives, designed to work hand in hand with an AI assistant.
 
 Born while writing a graphic adventure, but meant to be useful for any writer of games, novels or screenplays.
 
