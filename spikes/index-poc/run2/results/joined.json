@@ -1,0 +1,1369 @@
+{
+ "entities": {
+  "saleta": [
+   "saleta",
+   "sr saleta"
+  ],
+  "baltasar reinoso": [
+   "baltasar reinoso",
+   "d baltasar reinoso"
+  ],
+  "rechila": [
+   "rechila",
+   "renchila"
+  ],
+  "crist\u00f3bal mateo": [
+   "crist\u00f3bal mateo",
+   "d crist\u00f3bal",
+   "mateo"
+  ],
+  "granate": [
+   "d santos",
+   "federico",
+   "granate",
+   "romeo",
+   "santos"
+  ],
+  "paco g\u00f3mez": [
+   "paco",
+   "paco g\u00f3mez"
+  ],
+  "mar\u00eda gayoso condesa viuda de on\u00eds": [
+   "d \u00aa mar\u00eda gayoso",
+   "mar\u00eda gayoso condesa viuda de on\u00eds"
+  ],
+  "d juan estrada rosa": [
+   "d juan",
+   "d juan estrada rosa",
+   "juan estrada rosa"
+  ],
+  "carmelita": [
+   "carmela",
+   "carmelita",
+   "d \u00aa carmen"
+  ],
+  "nuncita": [
+   "d \u00aa anunciaci\u00f3n",
+   "nuncita"
+  ],
+  "teniente paniagua": [
+   "paniagua",
+   "teniente paniagua"
+  ],
+  "don m\u00e1ximo": [
+   "d m\u00e1ximo",
+   "don m\u00e1ximo"
+  ],
+  "salvador cuadrito": [
+   "salvador cuadrito",
+   "san juan"
+  ],
+  "pintor de madrid": [
+   "gonz\u00e1lez",
+   "murillo",
+   "pintor de madrid",
+   "vel\u00e1zquez"
+  ],
+  "fernanda estrada rosa": [
+   "fernanda",
+   "fernanda estrada rosa",
+   "fernandita",
+   "julieta"
+  ],
+  "marica de sierra": [
+   "marica de sierra",
+   "sierra"
+  ],
+  "calle de altavilla": [
+   "altavilla",
+   "calle de altavilla"
+  ],
+  "bar\u00f3n de los oscos": [
+   "bar\u00f3n de los oscos",
+   "d francisco"
+  ],
+  "concha": [
+   "concha",
+   "zapaquilda"
+  ],
+  "luis conde de on\u00eds": [
+   "luis",
+   "luis conde de on\u00eds",
+   "luisito"
+  ],
+  "emilita mateo": [
+   "emilita",
+   "emilita mateo"
+  ],
+  "d pedro qui\u00f1ones de le\u00f3n": [
+   "d pedro qui\u00f1ones",
+   "d pedro qui\u00f1ones de le\u00f3n"
+  ],
+  "mar\u00eda josefa hevia": [
+   "mar\u00eda josefa",
+   "mar\u00eda josefa hevia"
+  ],
+  "jovita mateo": [
+   "jovita",
+   "jovita mateo"
+  ],
+  "palacio de qui\u00f1ones de le\u00f3n": [
+   "palacio de qui\u00f1ones",
+   "palacio de qui\u00f1ones de le\u00f3n"
+  ],
+  "fray diego de areces": [
+   "fray diego",
+   "fray diego de areces"
+  ],
+  "pepe la mota": [
+   "pepe",
+   "pepe la mota"
+  ],
+  "conde de on\u00eds y de qui\u00f1ones": [
+   "conde de on\u00eds",
+   "conde de on\u00eds y de qui\u00f1ones"
+  ],
+  "emilia mateo": [
+   "emilia",
+   "emilia mateo"
+  ],
+  "la ni\u00f1a exp\u00f3sita": [
+   "la ni\u00f1a",
+   "la ni\u00f1a exp\u00f3sita"
+  ]
+ },
+ "candidates": [
+  {
+   "entity": "amalia",
+   "property": "age",
+   "a": {
+    "value": "28 a 30 a\u00f1os",
+    "quote": "Era una mujer de veintiocho a treinta a\u00f1os",
+    "para": "c01p014",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "casi 24 a\u00f1os antes de su segundo matrimonio",
+    "quote": "Cuando ya iba cerca de los veinticuatro abriles",
+    "para": "c04p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "age",
+   "a": {
+    "value": "28 a 30 a\u00f1os",
+    "quote": "Era una mujer de veintiocho a treinta a\u00f1os",
+    "para": "c01p014",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "35 a\u00f1os",
+    "quote": "treinta y cinco a\u00f1os nada m\u00e1s",
+    "para": "c13p019",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "age",
+   "a": {
+    "value": "casi 24 a\u00f1os antes de su segundo matrimonio",
+    "quote": "Cuando ya iba cerca de los veinticuatro abriles",
+    "para": "c04p006",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "35 a\u00f1os",
+    "quote": "treinta y cinco a\u00f1os nada m\u00e1s",
+    "para": "c13p019",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "appearance",
+   "a": {
+    "value": "menuda, rostro p\u00e1lido, ojos y cabello muy negros",
+    "quote": "menuda de cuerpo, el rostro p\u00e1lido y expresivo",
+    "para": "c01p014",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "p\u00e1lida; sus mejillas se colorean al ser sorprendida",
+    "quote": "Sus p\u00e1lidas mejillas se colorearon",
+    "para": "c02p072",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "appearance",
+   "a": {
+    "value": "menuda, rostro p\u00e1lido, ojos y cabello muy negros",
+    "quote": "menuda de cuerpo, el rostro p\u00e1lido y expresivo",
+    "para": "c01p014",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "de figura delicada, p\u00e1lida, con grandes ojos negros expresivos",
+    "quote": "grandes ojos negros expresivos",
+    "para": "c04p004",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "appearance",
+   "a": {
+    "value": "menuda, rostro p\u00e1lido, ojos y cabello muy negros",
+    "quote": "menuda de cuerpo, el rostro p\u00e1lido y expresivo",
+    "para": "c01p014",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "envejecida, con canas, tez p\u00e1lida y descuidada en el vestir",
+    "quote": "Aqu\u00e9lla hab\u00eda envejecido de modo ostensible.",
+    "para": "c10p030",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "appearance",
+   "a": {
+    "value": "menuda, rostro p\u00e1lido, ojos y cabello muy negros",
+    "quote": "menuda de cuerpo, el rostro p\u00e1lido y expresivo",
+    "para": "c01p014",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "cuerpo de piel tersa como alabastro; rostro que envejece",
+    "quote": "conservaban la misma tersura de alabastro",
+    "para": "c13p062",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "appearance",
+   "a": {
+    "value": "p\u00e1lida; sus mejillas se colorean al ser sorprendida",
+    "quote": "Sus p\u00e1lidas mejillas se colorearon",
+    "para": "c02p072",
+    "kind": "state"
+   },
+   "b": {
+    "value": "de figura delicada, p\u00e1lida, con grandes ojos negros expresivos",
+    "quote": "grandes ojos negros expresivos",
+    "para": "c04p004",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "appearance",
+   "a": {
+    "value": "p\u00e1lida; sus mejillas se colorean al ser sorprendida",
+    "quote": "Sus p\u00e1lidas mejillas se colorearon",
+    "para": "c02p072",
+    "kind": "state"
+   },
+   "b": {
+    "value": "envejecida, con canas, tez p\u00e1lida y descuidada en el vestir",
+    "quote": "Aqu\u00e9lla hab\u00eda envejecido de modo ostensible.",
+    "para": "c10p030",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "appearance",
+   "a": {
+    "value": "p\u00e1lida; sus mejillas se colorean al ser sorprendida",
+    "quote": "Sus p\u00e1lidas mejillas se colorearon",
+    "para": "c02p072",
+    "kind": "state"
+   },
+   "b": {
+    "value": "cuerpo de piel tersa como alabastro; rostro que envejece",
+    "quote": "conservaban la misma tersura de alabastro",
+    "para": "c13p062",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "appearance",
+   "a": {
+    "value": "de figura delicada, p\u00e1lida, con grandes ojos negros expresivos",
+    "quote": "grandes ojos negros expresivos",
+    "para": "c04p004",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "envejecida, con canas, tez p\u00e1lida y descuidada en el vestir",
+    "quote": "Aqu\u00e9lla hab\u00eda envejecido de modo ostensible.",
+    "para": "c10p030",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "appearance",
+   "a": {
+    "value": "de figura delicada, p\u00e1lida, con grandes ojos negros expresivos",
+    "quote": "grandes ojos negros expresivos",
+    "para": "c04p004",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "cuerpo de piel tersa como alabastro; rostro que envejece",
+    "quote": "conservaban la misma tersura de alabastro",
+    "para": "c13p062",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "appearance",
+   "a": {
+    "value": "envejecida, con canas, tez p\u00e1lida y descuidada en el vestir",
+    "quote": "Aqu\u00e9lla hab\u00eda envejecido de modo ostensible.",
+    "para": "c10p030",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "cuerpo de piel tersa como alabastro; rostro que envejece",
+    "quote": "conservaban la misma tersura de alabastro",
+    "para": "c13p062",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "family",
+   "a": {
+    "value": "dama valenciana, algo emparentada con Pedro",
+    "quote": "dama valenciana algo emparentada con \u00e9l",
+    "para": "c01p039",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "hija de D. Antonio Sanchiz; la \u00faltima de cinco hermanos",
+    "quote": "Amalia era la \u00faltima de los cinco hermanos",
+    "para": "c04p004",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "conde de on\u00eds y de qui\u00f1ones",
+   "property": "appearance",
+   "a": {
+    "value": "alto, corpulento, barba rubia y sedosa, pelo corto",
+    "quote": "la barba luenga, rubia y sedosa",
+    "para": "c01p011",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "barba rubia con algunos mechones plateados",
+    "quote": "crey\u00f3 ver en su luenga barba rubia algunos mechones plateados",
+    "para": "c10p013",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "jaime moro",
+   "property": "appearance",
+   "a": {
+    "value": "guapo joven de barba negra recortada",
+    "quote": "guapo joven de barba negra recortada",
+    "para": "c01p087",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "cuerpo rechoncho y menudo",
+    "quote": "Su cuerpo rechoncho y menudo no le permit\u00eda correr m\u00e1s.",
+    "para": "c09p055",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "jaime moro",
+   "property": "family",
+   "a": {
+    "value": "su padre muri\u00f3 el a\u00f1o anterior",
+    "quote": "se muri\u00f3 el a\u00f1o anterior, dej\u00e1ndole una regular hacienda",
+    "para": "c01p087",
+    "kind": "event"
+   },
+   "b": {
+    "value": "su padre fue antiguo capit\u00e1n de nav\u00edo",
+    "quote": "antiguo capit\u00e1n de nav\u00edo",
+    "para": "c15p015",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "man\u00edn",
+   "property": "occupation",
+   "a": {
+    "value": "criado o mayordomo de D. Pedro",
+    "quote": "un su criado o mayordomo, hombre zafio",
+    "para": "c01p032",
+    "kind": "state"
+   },
+   "b": {
+    "value": "mayordomo de Qui\u00f1ones",
+    "quote": "el mayordomo de Qui\u00f1ones",
+    "para": "c06p032",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "man\u00edn",
+   "property": "occupation",
+   "a": {
+    "value": "criado o mayordomo de D. Pedro",
+    "quote": "un su criado o mayordomo, hombre zafio",
+    "para": "c01p032",
+    "kind": "state"
+   },
+   "b": {
+    "value": "mayordomo",
+    "quote": "pero el mayordomo sab\u00eda recabar de ella",
+    "para": "c14p018",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "man\u00edn",
+   "property": "occupation",
+   "a": {
+    "value": "mayordomo de Qui\u00f1ones",
+    "quote": "el mayordomo de Qui\u00f1ones",
+    "para": "c06p032",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "mayordomo",
+    "quote": "pero el mayordomo sab\u00eda recabar de ella",
+    "para": "c14p018",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "saleta",
+   "property": "occupation",
+   "a": {
+    "value": "magistrado de la audiencia",
+    "quote": "era magistrado de la audiencia y tertulio asiduo",
+    "para": "c01p041",
+    "kind": "state"
+   },
+   "b": {
+    "value": "pharmacist (boticario)",
+    "quote": "en sus muchos a\u00f1os de boticario Saleta",
+    "para": "c07p044",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "mar\u00eda josefa hevia",
+   "property": "age",
+   "a": {
+    "value": "por lo menos cuarenta a\u00f1os",
+    "quote": "ten\u00eda ya por lo menos cuarenta a\u00f1os",
+    "para": "c01p025",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "under twenty-five",
+    "quote": "no hab\u00eda cumplido todav\u00eda los veinticinco a\u00f1os",
+    "para": "c07p011",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "crist\u00f3bal mateo",
+   "property": "appearance",
+   "a": {
+    "value": "bigotes blancos, ojos saltones, cejas espesas",
+    "quote": "sus bigotazos blancos, ojos saltones, cejas espesas",
+    "para": "c02p002",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "enormes bigotes blancos y figura militar",
+    "quote": "con sus enormes bigotes blancos y arrogante figura militar",
+    "para": "c05p014",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "crist\u00f3bal mateo",
+   "property": "occupation",
+   "a": {
+    "value": "jubilado; hizo carrera en las oficinas de Hacienda",
+    "quote": "Hab\u00eda hecho su carrera en las oficinas de Hacienda",
+    "para": "c02p002",
+    "kind": "state"
+   },
+   "b": {
+    "value": "retired civil official",
+    "quote": "respetable y antiguo funcionario",
+    "para": "c07p003",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "fernanda estrada rosa",
+   "property": "appearance",
+   "a": {
+    "value": "alta, metida en carnes, morena oscura, ojos negr\u00edsimos",
+    "quote": "Alta, metida en carnes, morena oscura",
+    "para": "c02p022",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "beautiful African-like eyes",
+    "quote": "aquellos hermosos ojos africanos",
+    "para": "c08p002",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "fernanda estrada rosa",
+   "property": "appearance",
+   "a": {
+    "value": "alta, metida en carnes, morena oscura, ojos negr\u00edsimos",
+    "quote": "Alta, metida en carnes, morena oscura",
+    "para": "c02p022",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "ojos de un azul muy claro",
+    "quote": "Aquellos ojos, de un azul muy claro, parecen de vidrio.",
+    "para": "c09p067",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "fernanda estrada rosa",
+   "property": "appearance",
+   "a": {
+    "value": "alta, metida en carnes, morena oscura, ojos negr\u00edsimos",
+    "quote": "Alta, metida en carnes, morena oscura",
+    "para": "c02p022",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "grandes ojos africanos; traje negro de seda",
+    "quote": "por el brillo de sus grandes ojos africanos",
+    "para": "c10p027",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "fernanda estrada rosa",
+   "property": "appearance",
+   "a": {
+    "value": "beautiful African-like eyes",
+    "quote": "aquellos hermosos ojos africanos",
+    "para": "c08p002",
+    "kind": "state"
+   },
+   "b": {
+    "value": "ojos de un azul muy claro",
+    "quote": "Aquellos ojos, de un azul muy claro, parecen de vidrio.",
+    "para": "c09p067",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "fernanda estrada rosa",
+   "property": "appearance",
+   "a": {
+    "value": "beautiful African-like eyes",
+    "quote": "aquellos hermosos ojos africanos",
+    "para": "c08p002",
+    "kind": "state"
+   },
+   "b": {
+    "value": "grandes ojos africanos; traje negro de seda",
+    "quote": "por el brillo de sus grandes ojos africanos",
+    "para": "c10p027",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "fernanda estrada rosa",
+   "property": "appearance",
+   "a": {
+    "value": "ojos de un azul muy claro",
+    "quote": "Aquellos ojos, de un azul muy claro, parecen de vidrio.",
+    "para": "c09p067",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "grandes ojos africanos; traje negro de seda",
+    "quote": "por el brillo de sus grandes ojos africanos",
+    "para": "c10p027",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "manuel antonio",
+   "property": "appearance",
+   "a": {
+    "value": "peluca, dientes postizos, bigote blanco, carm\u00edn y patchoul\u00ed",
+    "quote": "Una peluca bastante rudimentaria, algunos dientes postizos",
+    "para": "c02p061",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "semblante radioso, bello",
+    "quote": "bello siempre como el primer rayo de la ma\u00f1ana",
+    "para": "c10p083",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "granate",
+   "property": "appearance",
+   "a": {
+    "value": "corto, ancho, faz mofletuda y viol\u00e1cea",
+    "quote": "faz mofletuda y viol\u00e1cea",
+    "para": "c02p081",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "frac negro y medalla de concejal colgada",
+    "quote": "vistiese frac negro y llevase colgada la medalla de concejal",
+    "para": "c05p057",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "granate",
+   "property": "appearance",
+   "a": {
+    "value": "corto, ancho, faz mofletuda y viol\u00e1cea",
+    "quote": "faz mofletuda y viol\u00e1cea",
+    "para": "c02p081",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "brazos cortos y membrudos, como de oso",
+    "quote": "aquellos brazos cortos y membrudos de oso",
+    "para": "c09p070",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "granate",
+   "property": "appearance",
+   "a": {
+    "value": "frac negro y medalla de concejal colgada",
+    "quote": "vistiese frac negro y llevase colgada la medalla de concejal",
+    "para": "c05p057",
+    "kind": "state"
+   },
+   "b": {
+    "value": "brazos cortos y membrudos, como de oso",
+    "quote": "aquellos brazos cortos y membrudos de oso",
+    "para": "c09p070",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "luis conde de on\u00eds",
+   "property": "appearance",
+   "a": {
+    "value": "figura robusta y gallarda",
+    "quote": "Apesar de su figura robusta y gallarda",
+    "para": "c03p002",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "de ni\u00f1o, rubio y hermoso",
+    "quote": "rubio y hermoso como un querub\u00edn",
+    "para": "c03p005",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "luis conde de on\u00eds",
+   "property": "appearance",
+   "a": {
+    "value": "figura robusta y gallarda",
+    "quote": "Apesar de su figura robusta y gallarda",
+    "para": "c03p002",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "t\u00edmido, sensible y melanc\u00f3lico; timidez agravada por su educaci\u00f3n",
+    "quote": "agravose la nativa timidez de su car\u00e1cter",
+    "para": "c03p027",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "luis conde de on\u00eds",
+   "property": "appearance",
+   "a": {
+    "value": "figura robusta y gallarda",
+    "quote": "Apesar de su figura robusta y gallarda",
+    "para": "c03p002",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "barba con canas en varios sitios",
+    "quote": "Mi barba ya blanquea por varios sitios",
+    "para": "c14p095",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "luis conde de on\u00eds",
+   "property": "appearance",
+   "a": {
+    "value": "de ni\u00f1o, rubio y hermoso",
+    "quote": "rubio y hermoso como un querub\u00edn",
+    "para": "c03p005",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "t\u00edmido, sensible y melanc\u00f3lico; timidez agravada por su educaci\u00f3n",
+    "quote": "agravose la nativa timidez de su car\u00e1cter",
+    "para": "c03p027",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "luis conde de on\u00eds",
+   "property": "appearance",
+   "a": {
+    "value": "de ni\u00f1o, rubio y hermoso",
+    "quote": "rubio y hermoso como un querub\u00edn",
+    "para": "c03p005",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "barba con canas en varios sitios",
+    "quote": "Mi barba ya blanquea por varios sitios",
+    "para": "c14p095",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "luis conde de on\u00eds",
+   "property": "appearance",
+   "a": {
+    "value": "t\u00edmido, sensible y melanc\u00f3lico; timidez agravada por su educaci\u00f3n",
+    "quote": "agravose la nativa timidez de su car\u00e1cter",
+    "para": "c03p027",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "barba con canas en varios sitios",
+    "quote": "Mi barba ya blanquea por varios sitios",
+    "para": "c14p095",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "lives_at",
+   "a": {
+    "value": "casa de Qui\u00f1ones, en su gabinete",
+    "quote": "con el abandono que reinaba en el resto de la casa",
+    "para": "c03p037",
+    "kind": "state"
+   },
+   "b": {
+    "value": "palacio de Qui\u00f1ones, en la calle de Santa Luc\u00eda",
+    "quote": "sin salir apenas del churrigueresco palacio de la calle de Santa Luc\u00eda",
+    "para": "c04p009",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "la ni\u00f1a exp\u00f3sita",
+   "property": "age",
+   "a": {
+    "value": "lactante; tiene nodriza",
+    "quote": "\u00a1Qu\u00e9 lindamente comenz\u00f3 a chupar el \u00e1ngel m\u00edo!",
+    "para": "c03p044",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "reci\u00e9n nacida",
+    "quote": "Jacoba sac\u00f3 la criatura con el l\u00edo de la ropa",
+    "para": "c04p089",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "la ni\u00f1a exp\u00f3sita",
+   "property": "age",
+   "a": {
+    "value": "lactante; tiene nodriza",
+    "quote": "\u00a1Qu\u00e9 lindamente comenz\u00f3 a chupar el \u00e1ngel m\u00edo!",
+    "para": "c03p044",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "dos meses y medio; bautizada en febrero",
+    "quote": "Dos meses y medio",
+    "para": "c06p105",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "la ni\u00f1a exp\u00f3sita",
+   "property": "age",
+   "a": {
+    "value": "reci\u00e9n nacida",
+    "quote": "Jacoba sac\u00f3 la criatura con el l\u00edo de la ropa",
+    "para": "c04p089",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "dos meses y medio; bautizada en febrero",
+    "quote": "Dos meses y medio",
+    "para": "c06p105",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "la ni\u00f1a exp\u00f3sita",
+   "property": "lives_at",
+   "a": {
+    "value": "con Amalia, en casa de Qui\u00f1ones",
+    "quote": "viviendo conmigo",
+    "para": "c03p085",
+    "kind": "state"
+   },
+   "b": {
+    "value": "recogida por los de Qui\u00f1ones",
+    "quote": "la ni\u00f1a recogida por los de Qui\u00f1ones",
+    "para": "c06p109",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "bar\u00f3n de los oscos",
+   "property": "appearance",
+   "a": {
+    "value": "rostro desfigurado por una profunda cicatriz en la cara",
+    "quote": "le qued\u00f3 una profunda cicatriz",
+    "para": "c03p021",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "bloody scar across the face; fearsome, ugly face",
+    "quote": "Aquella cicatriz sangrienta que le surca el rostro",
+    "para": "c12p003",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "bar\u00f3n de los oscos",
+   "property": "appearance",
+   "a": {
+    "value": "rostro desfigurado por una profunda cicatriz en la cara",
+    "quote": "le qued\u00f3 una profunda cicatriz",
+    "para": "c03p021",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "moustache and sideburns mostly white",
+    "quote": "son ya m\u00e1s blancos que negros",
+    "para": "c12p003",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "bar\u00f3n de los oscos",
+   "property": "appearance",
+   "a": {
+    "value": "rostro desfigurado por una profunda cicatriz en la cara",
+    "quote": "le qued\u00f3 una profunda cicatriz",
+    "para": "c03p021",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "wears black sheepskin jacket and large red beret",
+    "quote": "Viste zamarra negra y cubre su cabeza una gran boina roja",
+    "para": "c12p003",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "bar\u00f3n de los oscos",
+   "property": "family",
+   "a": {
+    "value": "c\u00e9libe, vive solo",
+    "quote": "Viv\u00eda c\u00e9libe y solo",
+    "para": "c03p022",
+    "kind": "state"
+   },
+   "b": {
+    "value": "only son, no brothers or sisters",
+    "quote": "Hijo \u00fanico, sin hermanos que cuidasen de \u00e9l",
+    "para": "c12p108",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "bar\u00f3n de los oscos",
+   "property": "weapon",
+   "a": {
+    "value": "un par de pistolas; el estoque de su bast\u00f3n",
+    "quote": "Iba constantemente armado de un par de pistolas",
+    "para": "c03p022",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "took two cavalry sabres from the armoury",
+    "quote": "sac\u00f3 dos grandes sables de caballer\u00eda",
+    "para": "c12p070",
+    "kind": "event"
+   }
+  },
+  {
+   "entity": "la granja",
+   "property": "appearance",
+   "a": {
+    "value": "casa vieja y deteriorada: rejas rotas, cristales sucios, muebles antiguos",
+    "quote": "Todo en ella estaba podrido o deteriorado",
+    "para": "c04p058",
+    "kind": "state"
+   },
+   "b": {
+    "value": "bosque de robles a\u00f1osos, sin sol, con c\u00e9sped",
+    "quote": "Era una masa de robles a\u00f1osos",
+    "para": "c04p054",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "fernanda estrada rosa",
+   "property": "family",
+   "a": {
+    "value": "hija de Juan Estrada-Rosa",
+    "quote": "Si es hija de D. Juan Estrada-Rosa",
+    "para": "c05p024",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "hija de D. Juan",
+    "quote": "Su hija de usted ha tomado una cantidad extraordinaria de l\u00e1udano.",
+    "para": "c09p032",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "fernanda estrada rosa",
+   "property": "family",
+   "a": {
+    "value": "hija de Juan Estrada-Rosa",
+    "quote": "Si es hija de D. Juan Estrada-Rosa",
+    "para": "c05p024",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "hija de Estrada-Rosa",
+    "quote": "la hija de Estrada-Rosa",
+    "para": "c13p018",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "fernanda estrada rosa",
+   "property": "family",
+   "a": {
+    "value": "hija de D. Juan",
+    "quote": "Su hija de usted ha tomado una cantidad extraordinaria de l\u00e1udano.",
+    "para": "c09p032",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "hija de Estrada-Rosa",
+    "quote": "la hija de Estrada-Rosa",
+    "para": "c13p018",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "micaela",
+   "property": "family",
+   "a": {
+    "value": "hermana mayor de Emilia",
+    "quote": "hermanas leg\u00edtimas de la afortunada doncella",
+    "para": "c06p003",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "hija del Jubilado, una de cuatro hermanas",
+    "quote": "la m\u00e1s nerviosa y violenta de las cuatro ondinas del Jubilado",
+    "para": "c13p080",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "la ni\u00f1a exp\u00f3sita",
+   "property": "family",
+   "a": {
+    "value": "madre atribuida por el rumor: Amalia",
+    "quote": "\u00bfQui\u00e9n ha de ser? Amalia",
+    "para": "c06p114",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "padre atribuido por el rumor: Luis, el conde",
+    "quote": "dicen que el padre de la criatura es Luis",
+    "para": "c06p129",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "fray diego de areces",
+   "property": "occupation",
+   "a": {
+    "value": "priest who blessed the wedding",
+    "quote": "Bend\u00edjola fray Diego",
+    "para": "c07p005",
+    "kind": "event"
+   },
+   "b": {
+    "value": "freelance chaplain in Lancia, former friar",
+    "quote": "viv\u00eda en Lancia como capell\u00e1n suelto",
+    "para": "c12p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "granate",
+   "property": "occupation",
+   "a": {
+    "value": "returned indiano from America",
+    "quote": "all\u00e1 en Am\u00e9rica",
+    "para": "c08p097",
+    "kind": "state"
+   },
+   "b": {
+    "value": "indiano, treinta a\u00f1os en Filipinas",
+    "quote": "Treinta a\u00f1os en Filipinas le hab\u00edan ense\u00f1ado",
+    "para": "c09p040",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "age",
+   "a": {
+    "value": "seis a\u00f1os",
+    "quote": "Josefina ten\u00eda seis a\u00f1os",
+    "para": "c10p080",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "6 a\u00f1os",
+    "quote": "una ni\u00f1a de seis a\u00f1os",
+    "para": "c13p066",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "age",
+   "a": {
+    "value": "seis a\u00f1os",
+    "quote": "Josefina ten\u00eda seis a\u00f1os",
+    "para": "c10p080",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "seis a\u00f1os (seg\u00fan la carta an\u00f3nima)",
+    "quote": "La ni\u00f1a que usted ha recogido hace seis a\u00f1os",
+    "para": "c14p065",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "age",
+   "a": {
+    "value": "6 a\u00f1os",
+    "quote": "una ni\u00f1a de seis a\u00f1os",
+    "para": "c13p066",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "seis a\u00f1os (seg\u00fan la carta an\u00f3nima)",
+    "quote": "La ni\u00f1a que usted ha recogido hace seis a\u00f1os",
+    "para": "c14p065",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "eye_color",
+   "a": {
+    "value": "azules",
+    "quote": "de una dulzura infinita, azules y melanc\u00f3licos",
+    "para": "c10p080",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "blue",
+    "quote": "sus ojos azules",
+    "para": "c11p149",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "eye_color",
+   "a": {
+    "value": "blue",
+    "quote": "sus ojos azules",
+    "para": "c11p149",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "azules",
+    "quote": "aquellos hermosos ojos azules",
+    "para": "c13p061",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "hair",
+   "a": {
+    "value": "cut to the scalp on Amalia's order",
+    "quote": "C\u00f3rtelo usted al rape",
+    "para": "c11p020",
+    "kind": "event"
+   },
+   "b": {
+    "value": "blonde",
+    "quote": "la cabecita rubia mondada como un melocot\u00f3n",
+    "para": "c11p022",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "hair",
+   "a": {
+    "value": "cut to the scalp on Amalia's order",
+    "quote": "C\u00f3rtelo usted al rape",
+    "para": "c11p020",
+    "kind": "event"
+   },
+   "b": {
+    "value": "pelo que le ha crecido en rizos sobre las orejas",
+    "quote": "le hab\u00eda crecido ya en rizos sobre las orejas",
+    "para": "c15p013",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "hair",
+   "a": {
+    "value": "blonde",
+    "quote": "la cabecita rubia mondada como un melocot\u00f3n",
+    "para": "c11p022",
+    "kind": "state"
+   },
+   "b": {
+    "value": "pelo que le ha crecido en rizos sobre las orejas",
+    "quote": "le hab\u00eda crecido ya en rizos sobre las orejas",
+    "para": "c15p013",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "appearance",
+   "a": {
+    "value": "face mirrors Luis's",
+    "quote": "tan fielmente reflejaba el de Luis",
+    "para": "c11p149",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "retrato en miniatura de Luis",
+    "quote": "Josefina era un retrato en miniatura de Luis",
+    "para": "c13p061",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "appearance",
+   "a": {
+    "value": "face mirrors Luis's",
+    "quote": "tan fielmente reflejaba el de Luis",
+    "para": "c11p149",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "palidez de cera; ojos de mirar suave y apacible",
+    "quote": "Sus mejillas ten\u00edan la palidez de la cera",
+    "para": "c14p002",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "appearance",
+   "a": {
+    "value": "face mirrors Luis's",
+    "quote": "tan fielmente reflejaba el de Luis",
+    "para": "c11p149",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "rostro p\u00e1lido, transparente como el n\u00e1car",
+    "quote": "Su rostro p\u00e1lido se trasparentaba como el n\u00e1car",
+    "para": "c15p014",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "appearance",
+   "a": {
+    "value": "retrato en miniatura de Luis",
+    "quote": "Josefina era un retrato en miniatura de Luis",
+    "para": "c13p061",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "palidez de cera; ojos de mirar suave y apacible",
+    "quote": "Sus mejillas ten\u00edan la palidez de la cera",
+    "para": "c14p002",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "appearance",
+   "a": {
+    "value": "retrato en miniatura de Luis",
+    "quote": "Josefina era un retrato en miniatura de Luis",
+    "para": "c13p061",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "rostro p\u00e1lido, transparente como el n\u00e1car",
+    "quote": "Su rostro p\u00e1lido se trasparentaba como el n\u00e1car",
+    "para": "c15p014",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "appearance",
+   "a": {
+    "value": "palidez de cera; ojos de mirar suave y apacible",
+    "quote": "Sus mejillas ten\u00edan la palidez de la cera",
+    "para": "c14p002",
+    "kind": "state"
+   },
+   "b": {
+    "value": "rostro p\u00e1lido, transparente como el n\u00e1car",
+    "quote": "Su rostro p\u00e1lido se trasparentaba como el n\u00e1car",
+    "para": "c15p014",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "family",
+   "a": {
+    "value": "says she has no parents",
+    "quote": "No, se\u00f1or.",
+    "para": "c12p087",
+    "kind": "state"
+   },
+   "b": {
+    "value": "exp\u00f3sita, acogida en casa de Amalia",
+    "quote": "la casa donde se la hab\u00eda dado albergue",
+    "para": "c13p007",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "family",
+   "a": {
+    "value": "says she has no parents",
+    "quote": "No, se\u00f1or.",
+    "para": "c12p087",
+    "kind": "state"
+   },
+   "b": {
+    "value": "hija de Amalia y de un caballero (seg\u00fan la carta an\u00f3nima)",
+    "quote": "es hija de su esposa y de un caballero",
+    "para": "c14p065",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "family",
+   "a": {
+    "value": "exp\u00f3sita, acogida en casa de Amalia",
+    "quote": "la casa donde se la hab\u00eda dado albergue",
+    "para": "c13p007",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "hija de Amalia y de un caballero (seg\u00fan la carta an\u00f3nima)",
+    "quote": "es hija de su esposa y de un caballero",
+    "para": "c14p065",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "josefina",
+   "property": "lives_at",
+   "a": {
+    "value": "lives in Lancia (answers yes)",
+    "quote": "\u00bfVives en Lancia?",
+    "para": "c12p088",
+    "kind": "state"
+   },
+   "b": {
+    "value": "casa de Qui\u00f1ones, donde vaga sola",
+    "quote": "vagaba sola por el palacio de Qui\u00f1ones",
+    "para": "c15p014",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "amalia",
+   "property": "hair",
+   "a": {
+    "value": "cabellos que encanecen",
+    "quote": "produc\u00eda con horrible feracidad cabellos blancos",
+    "para": "c13p062",
+    "kind": "state"
+   },
+   "b": {
+    "value": "casi grises",
+    "quote": "no eran ya aquellos negr\u00edsimos de otro tiempo, sino casi grises",
+    "para": "c14p082",
+    "kind": "state"
+   }
+  }
+ ]
+}

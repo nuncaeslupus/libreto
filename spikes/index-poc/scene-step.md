@@ -1,7 +1,7 @@
 # Scene step (layer 1)
 
 You receive ONE chapter of a novel. Paragraphs start with an id like `[c03p012]`.
-Read only that chapter. Do not use anything you may know about this book from elsewhere:
+Read only that chapter. Write every value, summary and line in the language of the book. Do not use anything you may know about this book from elsewhere:
 record only what THIS chapter's text says. If the text says something odd, record it as it is.
 
 Write one JSON object, nothing else:

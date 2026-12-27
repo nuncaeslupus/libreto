@@ -23,17 +23,22 @@ def main(work):
         return x
     def union(a, b): parent[find(a)] = find(b)
     names = defaultdict(int)
+    primary = {norm(e["name"]) for c in cards for e in c["entries"]}
     for c in cards:
         for e in c["entries"]:
             forms = [norm(e["name"])] + [norm(a) for a in e.get("aliases", []) if a[:1].isupper()]
             forms = [f for f in forms if len(f) > 2]
             names[norms := forms[0]] += 1
             for f in forms[1:]:
-                union(f, forms[0])
+                if f not in primary:  # another entry's own name is not an alias (run 2)
+                    union(f, forms[0])
             # 'henry jekyll' ~ 'jekyll': join a multiword name with its last word
-            if e.get("kind") == "person":
-                for f in forms:
-                    if " " in f: union(f.split()[-1], f)
+            # no merging on a shared last word: in Spanish families share surnames (run 2)
+    # a shorter name that begins exactly one longer name is that person ("maría josefa")
+    for p in primary:
+        longer = [q for q in primary if q.startswith(p + " ")]
+        if len(longer) == 1:
+            union(p, longer[0])
     def ent(subject):
         n = norm(subject)
         if n in parent or n.split()[-1:] and n.split()[-1] in parent:

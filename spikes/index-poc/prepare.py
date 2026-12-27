@@ -1,8 +1,11 @@
 """Make the test book: plant known contradictions, split into chapters, number paragraphs.
 
-usage: python3 prepare.py <text.txt> <outdir>
+usage: python3 prepare.py <text.txt> <outdir> [seeds.json]
+  With seeds.json (a list of {"id", "anchor", "add", "conflicts_with"}), the book is the
+  given text with those sentences planted, chapters split on lines that are a bare roman
+  numeral; without it, the Jekyll and Hyde run below.
 """
-import json, sys
+import json, re, sys
 from pathlib import Path
 
 CHAPTERS = ["STORY OF THE DOOR", "SEARCH FOR MR. HYDE", "DR. JEKYLL WAS QUITE AT EASE",
@@ -32,8 +35,15 @@ SEEDS = [
      "ch4: Carew was clubbed and trampled with a heavy cane, the broken stick was found"),
 ]
 
-def main(src, out):
+ROMAN = re.compile(r"^[IVXL]+\.?$")
+
+def main(src, out, seeds_file=None):
+    global SEEDS, CHAPTERS
     paras = [p.strip() for p in Path(src).read_text(encoding="utf-8").split("\n\n") if p.strip()]
+    if seeds_file:
+        SEEDS = [(s["id"], s["anchor"], s["add"], s["conflicts_with"])
+                 for s in json.loads(Path(seeds_file).read_text(encoding="utf-8"))]
+        CHAPTERS = [p for p in paras if ROMAN.match(p)]
     for sid, anchor, add, _ in SEEDS:
         hits = [i for i, p in enumerate(paras) if anchor in p.replace("\n", " ")]
         assert len(hits) == 1, (sid, hits)
@@ -45,7 +55,6 @@ def main(src, out):
         if ch is None or p == "HASTIE LANYON":
             continue
         ch["paras"].append(" ".join(p.split()))
-    assert len(book) == 10
     out = Path(out); (out / "book").mkdir(parents=True, exist_ok=True)
     seeds_at = {}
     for c in book:

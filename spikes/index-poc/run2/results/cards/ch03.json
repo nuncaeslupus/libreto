@@ -1,0 +1,570 @@
+{
+ "scene": "c03",
+ "summary": "Luis, conde de Onís, sigue la cita secreta con Amalia en casa de Quiñones, donde ella le trae a la niña que tienen en común. Mientras tanto se recuerda la historia del coronel Campo, su padre, deshonrado por una acusación y rehabilitado poco antes de morir, y de la excéntrica familia materna.",
+ "mode": "real",
+ "pov": "narrator",
+ "place": "casa de Quiñones (gabinete de Amalia), en Lancia",
+ "story_time": "unknown for the present scene; flashback to about 1829 (the coronel's last years)",
+ "entries": [
+  {
+   "name": "Luis, conde de Onís",
+   "kind": "person",
+   "aliases": [
+    "el conde",
+    "el conde de Onís",
+    "Luis"
+   ],
+   "state": "Sujeto a su madre; en secreto con Amalia, nervioso antes de la cita; conoce a la niña en casa de Quiñones."
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "aliases": [
+    "la dama",
+    "la señora de Quiñones"
+   ],
+   "state": "Amante de Luis, madre de la niña, recién parida y convaleciente; alegre y osada."
+  },
+  {
+   "name": "D. Pedro Quiñones",
+   "kind": "person",
+   "aliases": [
+    "Quiñones",
+    "D. Pedro"
+   ],
+   "state": "Enamorado de la niña según Amalia; ha tenido a la nodriza en su cuarto toda la mañana."
+  },
+  {
+   "name": "María Gayoso, condesa viuda de Onís",
+   "kind": "person",
+   "aliases": [
+    "la condesa",
+    "la condesa viuda",
+    "D.ª María Gayoso"
+   ],
+   "state": "Viuda, recluida en su palacio, devota y excéntrica; madre de Luis. No aparece en la escena."
+  },
+  {
+   "name": "coronel Campo",
+   "kind": "person",
+   "aliases": [
+    "el coronel",
+    "el ex-coronel Campo",
+    "su padre"
+   ],
+   "state": "Muerto; fue deshonrado por una acusación de traición y murió tras levantarse vestido de uniforme."
+  },
+  {
+   "name": "barón de los Oscos",
+   "kind": "person",
+   "aliases": [
+    "el barón"
+   ],
+   "state": "Célibe, de rostro desfigurado por una cicatriz, armado y temido por los niños. No aparece en la escena."
+  },
+  {
+   "name": "Fray Diego",
+   "kind": "person",
+   "aliases": [
+    "el fraile exclaustrado"
+   ],
+   "state": "Camarada del barón de los Oscos. No aparece en la escena."
+  },
+  {
+   "name": "Jacoba",
+   "kind": "person",
+   "aliases": [
+    "la medianera",
+    "la obesa medianera"
+   ],
+   "state": "Confidente de los amores; guarda la puerta y entrega a la niña dormida."
+  },
+  {
+   "name": "deán de la catedral",
+   "kind": "person",
+   "aliases": [
+    "el deán",
+    "su amigo y confesor"
+   ],
+   "state": "Obtuvo del rey la rehabilitación del coronel Campo; le dio la Comunión. No aparece en la escena."
+  },
+  {
+   "name": "la niña",
+   "kind": "person",
+   "aliases": [
+    "la criatura",
+    "el ángel mío",
+    "la chiquilla",
+    "esta niña"
+   ],
+   "state": "Hija de Amalia y Luis; dormida en brazos de Amalia y Luis, con nodriza."
+  },
+  {
+   "name": "palacio de Onís",
+   "kind": "place",
+   "aliases": [
+    "el palacio",
+    "la casa",
+    "el palacio de Onís"
+   ],
+   "state": "Antiguo caserón de la familia, con fachada a la calle de la Misericordia; casa de la condesa."
+  },
+  {
+   "name": "casa de Quiñones",
+   "kind": "place",
+   "aliases": [
+    "casa Quiñones"
+   ],
+   "state": "Casa de Amalia y D. Pedro; el gabinete de Amalia es lujoso y se llega por una escalera excusada."
+  },
+  {
+   "name": "La Granja",
+   "kind": "place",
+   "aliases": [
+    "la finca"
+   ],
+   "state": "Finca de labor y recreo de Luis, a poco más de dos kilómetros de Lancia."
+  },
+  {
+   "name": "iglesia de San Rafael",
+   "kind": "place",
+   "aliases": [
+    "la iglesia"
+   ],
+   "state": "Templo donde Luis entra para la cita, con la tribuna de los Quiñones."
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "aliases": [
+    "la ciudad",
+    "el pueblo"
+   ],
+   "state": "Ciudad donde se desarrolla la historia."
+  }
+ ],
+ "facts": [
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "appearance",
+   "value": "figura robusta y gallarda",
+   "quote": "Apesar de su figura robusta y gallarda",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p002"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "age",
+   "value": "28 años cuando empezó a frecuentar la casa de Quiñones",
+   "quote": "hasta los veintiocho años",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p029"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "occupation",
+   "value": "sin oficio; estudió jurisprudencia y vive de holganza",
+   "quote": "Prosiguió, pues, su vida de holganza",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p028"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "appearance",
+   "value": "de niño, rubio y hermoso",
+   "quote": "rubio y hermoso como un querubín",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p005"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "lives_at",
+   "value": "palacio de Onís, bajo la autoridad de su madre",
+   "quote": "Jamás salía de casa sin pedirle permiso",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c03p027"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "relation",
+   "value": "hijo, sujeto a la autoridad de su madre",
+   "quote": "le tuvo sujeto a su autoridad",
+   "object": "María Gayoso, condesa viuda de Onís",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c03p027"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "relation",
+   "value": "hijo del coronel Campo",
+   "quote": "el haber nacido hijo de un padre deshonrado",
+   "object": "coronel Campo",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c03p005"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "relation",
+   "value": "amante de Amalia, relaciones de cerca de dos años",
+   "quote": "hacía ya cerca de dos años que duraban sus relaciones",
+   "object": "Amalia",
+   "kind": "relation",
+   "knowers": [
+    "Jacoba"
+   ],
+   "para": "c03p030"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "relation",
+   "value": "padre de la niña",
+   "quote": "Porque eres su padre, sí, su padre",
+   "object": "la niña",
+   "kind": "relation",
+   "knowers": [
+    "Amalia",
+    "Luis"
+   ],
+   "para": "c03p059"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "owns",
+   "value": "finca La Granja, de labor y recreo",
+   "quote": "una finca de labor y recreo que poseía",
+   "object": "La Granja",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c03p029"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "hobby",
+   "value": "ebanista y relojero, aficionado",
+   "quote": "Se hizo hábil ebanista",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p029"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "appearance",
+   "value": "tímido, sensible y melancólico; timidez agravada por su educación",
+   "quote": "agravose la nativa timidez de su carácter",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p027"
+  },
+  {
+   "subject": "Amalia",
+   "property": "relation",
+   "value": "madre de la niña",
+   "quote": "Mi hija, la hija de mis amores",
+   "object": "la niña",
+   "kind": "relation",
+   "knowers": [
+    "Amalia",
+    "Luis"
+   ],
+   "para": "c03p042"
+  },
+  {
+   "subject": "Amalia",
+   "property": "relation",
+   "value": "esposa de D. Pedro Quiñones",
+   "quote": "ganar el corazón de su joven esposa",
+   "object": "D. Pedro Quiñones",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c03p037"
+  },
+  {
+   "subject": "Amalia",
+   "property": "lives_at",
+   "value": "casa de Quiñones, en su gabinete",
+   "quote": "con el abandono que reinaba en el resto de la casa",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c03p037"
+  },
+  {
+   "subject": "D. Pedro Quiñones",
+   "property": "relation",
+   "value": "enamorado de la niña",
+   "quote": "Está enamorado, loco por la chiquilla",
+   "object": "la niña",
+   "kind": "relation",
+   "knowers": [
+    "Amalia"
+   ],
+   "para": "c03p057"
+  },
+  {
+   "subject": "la niña",
+   "property": "age",
+   "value": "lactante; tiene nodriza",
+   "quote": "¡Qué lindamente comenzó a chupar el ángel mío!",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p044"
+  },
+  {
+   "subject": "la niña",
+   "property": "lives_at",
+   "value": "con Amalia, en casa de Quiñones",
+   "quote": "viviendo conmigo",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c03p085"
+  },
+  {
+   "subject": "la niña",
+   "property": "alive",
+   "value": "sí, respira mientras duerme",
+   "quote": "el levísimo soplo que hinchaba y deshinchaba",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c03p062"
+  },
+  {
+   "subject": "la niña",
+   "property": "appearance",
+   "value": "se parece a Luis, sobre todo en el entrecejo",
+   "quote": "sobre todo esta parte de aquí arriba, del entrecejo",
+   "object": "Luis, conde de Onís",
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p085"
+  },
+  {
+   "subject": "Jacoba",
+   "property": "age",
+   "value": "más de cincuenta años",
+   "quote": "una mujer de más de cincuenta años",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p033"
+  },
+  {
+   "subject": "Jacoba",
+   "property": "appearance",
+   "value": "obesa, con un vientre colosal",
+   "quote": "obesa, con un vientre colosal",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p033"
+  },
+  {
+   "subject": "Jacoba",
+   "property": "occupation",
+   "value": "lleva géneros de las tiendas a las casas, por una pequeña comisión",
+   "quote": "Dedicábase a correr los géneros de las tiendas",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p033"
+  },
+  {
+   "subject": "Jacoba",
+   "property": "knows",
+   "value": "los amores de Luis y Amalia",
+   "quote": "nadie en el mundo más que ella estaba enterada de sus amores",
+   "object": null,
+   "kind": "state",
+   "knowers": [
+    "Jacoba"
+   ],
+   "para": "c03p033"
+  },
+  {
+   "subject": "coronel Campo",
+   "property": "age",
+   "value": "58 años, aparentaba 70",
+   "quote": "A los cincuenta y ocho años de edad",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p005"
+  },
+  {
+   "subject": "coronel Campo",
+   "property": "cause_of_death",
+   "value": "consunción lenta, con melancolía profunda",
+   "quote": "en lenta y pavorosa consunción",
+   "object": null,
+   "kind": "event",
+   "knowers": [],
+   "para": "c03p006"
+  },
+  {
+   "subject": "coronel Campo",
+   "property": "alive",
+   "value": "no; murió por la noche",
+   "quote": "Por la noche entregó el alma a Dios",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c03p019"
+  },
+  {
+   "subject": "coronel Campo",
+   "property": "weapon",
+   "value": "pistola, que sus compañeros le arrancaron al intentar quitarse la vida",
+   "quote": "le arrancaron la pistola en el momento de atentar a su vida",
+   "object": null,
+   "kind": "event",
+   "knowers": [],
+   "para": "c03p003"
+  },
+  {
+   "subject": "coronel Campo",
+   "property": "relation",
+   "value": "esposa de la condesa María Gayoso",
+   "quote": "le esperaba su esposa y su hijo de corta edad",
+   "object": "María Gayoso, condesa viuda de Onís",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c03p003"
+  },
+  {
+   "subject": "deán de la catedral",
+   "property": "relation",
+   "value": "amigo de la infancia y confesor del coronel",
+   "quote": "rehabilitación de su amigo de la infancia",
+   "object": "coronel Campo",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c03p013"
+  },
+  {
+   "subject": "deán de la catedral",
+   "property": "event",
+   "value": "obtuvo en Madrid un real despacho de rehabilitación del coronel",
+   "quote": "recabar de S. M. un real despacho",
+   "object": "coronel Campo",
+   "kind": "event",
+   "knowers": [],
+   "para": "c03p013"
+  },
+  {
+   "subject": "María Gayoso, condesa viuda de Onís",
+   "property": "appearance",
+   "value": "bajita, rechoncha, cara redonda y pálida, ojos negros y muertos",
+   "quote": "Bajita, rechoncha, cara redonda y pálida con ojos negros y muertos",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p024"
+  },
+  {
+   "subject": "María Gayoso, condesa viuda de Onís",
+   "property": "lives_at",
+   "value": "palacio de Onís, recluida",
+   "quote": "Vivía recluida en su palacio como una monja en el convento",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c03p024"
+  },
+  {
+   "subject": "María Gayoso, condesa viuda de Onís",
+   "property": "relation",
+   "value": "hermana del barón de los Oscos",
+   "quote": "No tenía más que un hermano, el actual barón de los Oscos",
+   "object": "barón de los Oscos",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c03p021"
+  },
+  {
+   "subject": "barón de los Oscos",
+   "property": "age",
+   "value": "menos de cincuenta años",
+   "quote": "No llegaba aún a los cincuenta años",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p022"
+  },
+  {
+   "subject": "barón de los Oscos",
+   "property": "appearance",
+   "value": "rostro desfigurado por una profunda cicatriz en la cara",
+   "quote": "le quedó una profunda cicatriz",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p021"
+  },
+  {
+   "subject": "barón de los Oscos",
+   "property": "family",
+   "value": "célibe, vive solo",
+   "quote": "Vivía célibe y solo",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c03p022"
+  },
+  {
+   "subject": "barón de los Oscos",
+   "property": "weapon",
+   "value": "un par de pistolas; el estoque de su bastón",
+   "quote": "Iba constantemente armado de un par de pistolas",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p022"
+  },
+  {
+   "subject": "barón de los Oscos",
+   "property": "owns",
+   "value": "caballo de ojo ardiente y genio furioso",
+   "quote": "un caballo de ojo ardiente y feroz",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c03p023"
+  },
+  {
+   "subject": "palacio de Onís",
+   "property": "location",
+   "value": "fachada a la calle de la Misericordia; el edificio más antiguo de la ciudad",
+   "quote": "el más antiguo de la ciudad",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c03p004"
+  }
+ ],
+ "questions_raised": [
+  "¿Quiñones y D. Pedro son la misma persona? Se infiere, no se dice expresamente",
+  "La condesa es hija del barón de los Oscos, pero su hermano es el actual barón: ¿cómo se explica el título?",
+  "¿Qué pasará si se descubren los amores de Luis y Amalia?"
+ ],
+ "answers_given": [
+  "Amalia es madre de la niña y Luis es su padre, según la propia Amalia",
+  "El coronel Campo fue rehabilitado por el rey antes de morir, gracias al deán",
+  "Los amores se mantienen en secreto gracias a Jacoba"
+ ]
+}

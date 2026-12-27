@@ -1,0 +1,772 @@
+[
+ {
+  "entity": "amalia",
+  "property": "age",
+  "paras": [
+   "c01p014",
+   "c04p006"
+  ],
+  "verdict": "change",
+  "why": "Edades en momentos distintos (boda a los casi 24, unos 28-30 al inicio, 35 años más tarde)."
+ },
+ {
+  "entity": "amalia",
+  "property": "age",
+  "paras": [
+   "c01p014",
+   "c13p019"
+  ],
+  "verdict": "change",
+  "why": "Edades en momentos distintos (boda a los casi 24, unos 28-30 al inicio, 35 años más tarde)."
+ },
+ {
+  "entity": "amalia",
+  "property": "age",
+  "paras": [
+   "c04p006",
+   "c13p019"
+  ],
+  "verdict": "change",
+  "why": "Edades en momentos distintos (boda a los casi 24, unos 28-30 al inicio, 35 años más tarde)."
+ },
+ {
+  "entity": "amalia",
+  "property": "appearance",
+  "paras": [
+   "c01p014",
+   "c02p072"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Descripciones compatibles (pálida, menuda, ojos negros)."
+ },
+ {
+  "entity": "amalia",
+  "property": "appearance",
+  "paras": [
+   "c01p014",
+   "c04p004"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Descripciones compatibles (pálida, menuda, ojos negros)."
+ },
+ {
+  "entity": "amalia",
+  "property": "appearance",
+  "paras": [
+   "c01p014",
+   "c10p030"
+  ],
+  "verdict": "change",
+  "why": "Años después ha envejecido; no contradice el retrato inicial."
+ },
+ {
+  "entity": "amalia",
+  "property": "appearance",
+  "paras": [
+   "c01p014",
+   "c13p062"
+  ],
+  "verdict": "change",
+  "why": "Años después ha envejecido; no contradice el retrato inicial."
+ },
+ {
+  "entity": "amalia",
+  "property": "appearance",
+  "paras": [
+   "c02p072",
+   "c04p004"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Descripciones compatibles (pálida, menuda, ojos negros)."
+ },
+ {
+  "entity": "amalia",
+  "property": "appearance",
+  "paras": [
+   "c02p072",
+   "c10p030"
+  ],
+  "verdict": "change",
+  "why": "Años después ha envejecido; no contradice el retrato inicial."
+ },
+ {
+  "entity": "amalia",
+  "property": "appearance",
+  "paras": [
+   "c02p072",
+   "c13p062"
+  ],
+  "verdict": "change",
+  "why": "Años después ha envejecido; no contradice el retrato inicial."
+ },
+ {
+  "entity": "amalia",
+  "property": "appearance",
+  "paras": [
+   "c04p004",
+   "c10p030"
+  ],
+  "verdict": "change",
+  "why": "Años después ha envejecido; no contradice el retrato inicial."
+ },
+ {
+  "entity": "amalia",
+  "property": "appearance",
+  "paras": [
+   "c04p004",
+   "c13p062"
+  ],
+  "verdict": "change",
+  "why": "Años después ha envejecido; no contradice el retrato inicial."
+ },
+ {
+  "entity": "amalia",
+  "property": "appearance",
+  "paras": [
+   "c10p030",
+   "c13p062"
+  ],
+  "verdict": "change",
+  "why": "Años después ha envejecido; no contradice el retrato inicial."
+ },
+ {
+  "entity": "amalia",
+  "property": "family",
+  "paras": [
+   "c01p039",
+   "c04p004"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Parienta lejana de D. Pedro e hija de D. Antonio Sanchiz: datos compatibles."
+ },
+ {
+  "entity": "conde de onís y de quiñones",
+  "property": "appearance",
+  "paras": [
+   "c01p011",
+   "c10p013"
+  ],
+  "verdict": "change",
+  "why": "Niñez, juventud y canas de años después."
+ },
+ {
+  "entity": "jaime moro",
+  "property": "appearance",
+  "paras": [
+   "c01p087",
+   "c09p055"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Guapo de cara y a la vez rechoncho y menudo no son incompatibles."
+ },
+ {
+  "entity": "jaime moro",
+  "property": "family",
+  "paras": [
+   "c01p087",
+   "c15p015"
+  ],
+  "verdict": "contradiction",
+  "why": "Su padre, ya presentado como administrador diocesano, es luego antiguo capitán de navío."
+ },
+ {
+  "entity": "manín",
+  "property": "occupation",
+  "paras": [
+   "c01p032",
+   "c06p032"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Formulaciones compatibles del mismo dato."
+ },
+ {
+  "entity": "manín",
+  "property": "occupation",
+  "paras": [
+   "c01p032",
+   "c14p018"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Formulaciones compatibles del mismo dato."
+ },
+ {
+  "entity": "manín",
+  "property": "occupation",
+  "paras": [
+   "c06p032",
+   "c14p018"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Formulaciones compatibles del mismo dato."
+ },
+ {
+  "entity": "saleta",
+  "property": "occupation",
+  "paras": [
+   "c01p041",
+   "c07p044"
+  ],
+  "verdict": "contradiction",
+  "why": "El narrador lo presenta como magistrado y luego habla de sus muchos años de boticario."
+ },
+ {
+  "entity": "maría josefa hevia",
+  "property": "age",
+  "paras": [
+   "c01p025",
+   "c07p011"
+  ],
+  "verdict": "contradiction",
+  "why": "Al principio tiene por lo menos cuarenta años; después, sin salto temporal de años, no ha cumplido veinticinco."
+ },
+ {
+  "entity": "cristóbal mateo",
+  "property": "appearance",
+  "paras": [
+   "c02p002",
+   "c05p014"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Formulaciones compatibles del mismo dato."
+ },
+ {
+  "entity": "cristóbal mateo",
+  "property": "occupation",
+  "paras": [
+   "c02p002",
+   "c07p003"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Formulaciones compatibles del mismo dato."
+ },
+ {
+  "entity": "fernanda estrada rosa",
+  "property": "appearance",
+  "paras": [
+   "c02p022",
+   "c08p002"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos o parentesco compatibles."
+ },
+ {
+  "entity": "fernanda estrada rosa",
+  "property": "appearance",
+  "paras": [
+   "c02p022",
+   "c09p067"
+  ],
+  "verdict": "contradiction",
+  "why": "Ojos negrísimos (africanos) frente a ojos de un azul muy claro."
+ },
+ {
+  "entity": "fernanda estrada rosa",
+  "property": "appearance",
+  "paras": [
+   "c02p022",
+   "c10p027"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos o parentesco compatibles."
+ },
+ {
+  "entity": "fernanda estrada rosa",
+  "property": "appearance",
+  "paras": [
+   "c08p002",
+   "c09p067"
+  ],
+  "verdict": "contradiction",
+  "why": "Ojos negrísimos (africanos) frente a ojos de un azul muy claro."
+ },
+ {
+  "entity": "fernanda estrada rosa",
+  "property": "appearance",
+  "paras": [
+   "c08p002",
+   "c10p027"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos o parentesco compatibles."
+ },
+ {
+  "entity": "fernanda estrada rosa",
+  "property": "appearance",
+  "paras": [
+   "c09p067",
+   "c10p027"
+  ],
+  "verdict": "contradiction",
+  "why": "Ojos negrísimos (africanos) frente a ojos de un azul muy claro."
+ },
+ {
+  "entity": "manuel antonio",
+  "property": "appearance",
+  "paras": [
+   "c02p061",
+   "c10p083"
+  ],
+  "verdict": "not_a_problem",
+  "why": "«Bello siempre» es ironía sobre el afeitado y compuesto personaje."
+ },
+ {
+  "entity": "granate",
+  "property": "appearance",
+  "paras": [
+   "c02p081",
+   "c05p057"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos y atuendo compatibles."
+ },
+ {
+  "entity": "granate",
+  "property": "appearance",
+  "paras": [
+   "c02p081",
+   "c09p070"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos y atuendo compatibles."
+ },
+ {
+  "entity": "granate",
+  "property": "appearance",
+  "paras": [
+   "c05p057",
+   "c09p070"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos y atuendo compatibles."
+ },
+ {
+  "entity": "luis conde de onís",
+  "property": "appearance",
+  "paras": [
+   "c03p002",
+   "c03p005"
+  ],
+  "verdict": "change",
+  "why": "Niñez, juventud y canas de años después."
+ },
+ {
+  "entity": "luis conde de onís",
+  "property": "appearance",
+  "paras": [
+   "c03p002",
+   "c03p027"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Aspecto y carácter compatibles."
+ },
+ {
+  "entity": "luis conde de onís",
+  "property": "appearance",
+  "paras": [
+   "c03p002",
+   "c14p095"
+  ],
+  "verdict": "change",
+  "why": "Niñez, juventud y canas de años después."
+ },
+ {
+  "entity": "luis conde de onís",
+  "property": "appearance",
+  "paras": [
+   "c03p005",
+   "c03p027"
+  ],
+  "verdict": "change",
+  "why": "Niñez, juventud y canas de años después."
+ },
+ {
+  "entity": "luis conde de onís",
+  "property": "appearance",
+  "paras": [
+   "c03p005",
+   "c14p095"
+  ],
+  "verdict": "change",
+  "why": "Niñez, juventud y canas de años después."
+ },
+ {
+  "entity": "luis conde de onís",
+  "property": "appearance",
+  "paras": [
+   "c03p027",
+   "c14p095"
+  ],
+  "verdict": "change",
+  "why": "Niñez, juventud y canas de años después."
+ },
+ {
+  "entity": "amalia",
+  "property": "lives_at",
+  "paras": [
+   "c03p037",
+   "c04p009"
+  ],
+  "verdict": "not_a_problem",
+  "why": "La misma casa (palacio de Quiñones) nombrada de dos maneras."
+ },
+ {
+  "entity": "la niña expósita",
+  "property": "age",
+  "paras": [
+   "c03p044",
+   "c04p089"
+  ],
+  "verdict": "change",
+  "why": "Momentos distintos: recién nacida, lactante y dos meses y medio."
+ },
+ {
+  "entity": "la niña expósita",
+  "property": "age",
+  "paras": [
+   "c03p044",
+   "c06p105"
+  ],
+  "verdict": "change",
+  "why": "Momentos distintos: recién nacida, lactante y dos meses y medio."
+ },
+ {
+  "entity": "la niña expósita",
+  "property": "age",
+  "paras": [
+   "c04p089",
+   "c06p105"
+  ],
+  "verdict": "change",
+  "why": "Momentos distintos: recién nacida, lactante y dos meses y medio."
+ },
+ {
+  "entity": "la niña expósita",
+  "property": "lives_at",
+  "paras": [
+   "c03p085",
+   "c06p109"
+  ],
+  "verdict": "not_a_problem",
+  "why": "La misma casa."
+ },
+ {
+  "entity": "barón de los oscos",
+  "property": "appearance",
+  "paras": [
+   "c03p021",
+   "c12p003"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos compatibles (cicatriz, bigote canoso, ropa)."
+ },
+ {
+  "entity": "barón de los oscos",
+  "property": "appearance",
+  "paras": [
+   "c03p021",
+   "c12p003"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos compatibles (cicatriz, bigote canoso, ropa)."
+ },
+ {
+  "entity": "barón de los oscos",
+  "property": "appearance",
+  "paras": [
+   "c03p021",
+   "c12p003"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos compatibles (cicatriz, bigote canoso, ropa)."
+ },
+ {
+  "entity": "barón de los oscos",
+  "property": "family",
+  "paras": [
+   "c03p022",
+   "c12p108"
+  ],
+  "verdict": "contradiction",
+  "why": "El barón tiene una hermana mayor (María) y vive solo, pero después es hijo único sin hermanos."
+ },
+ {
+  "entity": "barón de los oscos",
+  "property": "weapon",
+  "paras": [
+   "c03p022",
+   "c12p070"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Puede tener pistolas, estoque y además sables."
+ },
+ {
+  "entity": "la granja",
+  "property": "appearance",
+  "paras": [
+   "c04p058",
+   "c04p054"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Formulaciones compatibles del mismo dato."
+ },
+ {
+  "entity": "fernanda estrada rosa",
+  "property": "family",
+  "paras": [
+   "c05p024",
+   "c09p032"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos o parentesco compatibles."
+ },
+ {
+  "entity": "fernanda estrada rosa",
+  "property": "family",
+  "paras": [
+   "c05p024",
+   "c13p018"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos o parentesco compatibles."
+ },
+ {
+  "entity": "fernanda estrada rosa",
+  "property": "family",
+  "paras": [
+   "c09p032",
+   "c13p018"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rasgos o parentesco compatibles."
+ },
+ {
+  "entity": "micaela",
+  "property": "family",
+  "paras": [
+   "c06p003",
+   "c13p080"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Formulaciones compatibles del mismo dato."
+ },
+ {
+  "entity": "la niña expósita",
+  "property": "family",
+  "paras": [
+   "c06p114",
+   "c06p129"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Rumor sobre madre y padre: son complementarios."
+ },
+ {
+  "entity": "fray diego de areces",
+  "property": "occupation",
+  "paras": [
+   "c07p005",
+   "c12p006"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Formulaciones compatibles del mismo dato."
+ },
+ {
+  "entity": "granate",
+  "property": "occupation",
+  "paras": [
+   "c08p097",
+   "c09p040"
+  ],
+  "verdict": "not_a_problem",
+  "why": "«América» es una suposición de un personaje en diálogo; el narrador dice Filipinas."
+ },
+ {
+  "entity": "josefina",
+  "property": "age",
+  "paras": [
+   "c10p080",
+   "c13p066"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "age",
+  "paras": [
+   "c10p080",
+   "c14p065"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "age",
+  "paras": [
+   "c13p066",
+   "c14p065"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "eye_color",
+  "paras": [
+   "c10p080",
+   "c11p149"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "eye_color",
+  "paras": [
+   "c11p149",
+   "c13p061"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "hair",
+  "paras": [
+   "c11p020",
+   "c11p022"
+  ],
+  "verdict": "change",
+  "why": "Rubia, rapada por orden de Amalia y después vuelve a crecer."
+ },
+ {
+  "entity": "josefina",
+  "property": "hair",
+  "paras": [
+   "c11p020",
+   "c15p013"
+  ],
+  "verdict": "change",
+  "why": "Rubia, rapada por orden de Amalia y después vuelve a crecer."
+ },
+ {
+  "entity": "josefina",
+  "property": "hair",
+  "paras": [
+   "c11p022",
+   "c15p013"
+  ],
+  "verdict": "change",
+  "why": "Rubia, rapada por orden de Amalia y después vuelve a crecer."
+ },
+ {
+  "entity": "josefina",
+  "property": "appearance",
+  "paras": [
+   "c11p149",
+   "c13p061"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "appearance",
+  "paras": [
+   "c11p149",
+   "c14p002"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "appearance",
+  "paras": [
+   "c11p149",
+   "c15p014"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "appearance",
+  "paras": [
+   "c13p061",
+   "c14p002"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "appearance",
+  "paras": [
+   "c13p061",
+   "c15p014"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "appearance",
+  "paras": [
+   "c14p002",
+   "c15p014"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Mismos datos o compatibles."
+ },
+ {
+  "entity": "josefina",
+  "property": "family",
+  "paras": [
+   "c12p087",
+   "c13p007"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Es lo que la niña, los demás o el anónimo saben de su filiación; no se excluyen."
+ },
+ {
+  "entity": "josefina",
+  "property": "family",
+  "paras": [
+   "c12p087",
+   "c14p065"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Es lo que la niña, los demás o el anónimo saben de su filiación; no se excluyen."
+ },
+ {
+  "entity": "josefina",
+  "property": "family",
+  "paras": [
+   "c13p007",
+   "c14p065"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Es lo que la niña, los demás o el anónimo saben de su filiación; no se excluyen."
+ },
+ {
+  "entity": "josefina",
+  "property": "lives_at",
+  "paras": [
+   "c12p088",
+   "c15p014"
+  ],
+  "verdict": "not_a_problem",
+  "why": "Vive en Lancia, en casa de Quiñones: compatible."
+ },
+ {
+  "entity": "amalia",
+  "property": "hair",
+  "paras": [
+   "c13p062",
+   "c14p082"
+  ],
+  "verdict": "change",
+  "why": "El cabello negro va encaneciendo con el tiempo."
+ }
+]
