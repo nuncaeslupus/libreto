@@ -41,3 +41,22 @@ card may have seen the chapter before it.
 
 `prueba-a-ciegas-maestrante.html` shows each question with the two answers (Index and
 whole book) as A and B in random order. The key is `results/blind-key.json`.
+
+### Owner's verdict (2026-12-27)
+
+The owner, who does not know the novel, picked the better answer of each pair without
+knowing which was which:
+
+| | Index better | Whole book better | Same |
+|---|---|---|---|
+| All 40 | 17 | 19 | 4 |
+| Fact (12) | 5 | 6 | 1 |
+| Across chapters (12) | 4 | 7 | 1 |
+| Who knows what (8) | 2 | 4 | 2 |
+| Whole book (8) | 6 | 2 | 0 |
+
+17 against 19 is no real difference: a writer cannot tell the two apart. In his words,
+in many cases both were practically equivalent, and he chose the one that sounded better
+reasoned or better backed by quotes. One Index answer (question 38) spoke about "the
+index" instead of the book: the Prompter must talk about the book only, never about how
+it found the answer.
