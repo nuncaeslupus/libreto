@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "que venían acompañadas de María Josefa y de Paco Gómez",
+  "add": "María Josefa, que no había cumplido todavía los veinticinco años, caminaba la primera.",
+  "conflicts_with": "María Josefa Hevia tenía ya por lo menos cuarenta años (c01p025)",
+  "kind": "age"
+ },
+ {
+  "id": "S02",
+  "anchor": "Ellas fueron también las que impidieron con ruido atronador",
+  "add": "No le arredró esto, que en sus muchos años de boticario Saleta había hablado por encima de ruidos peores.",
+  "conflicts_with": "Saleta es magistrado de la Audiencia, no boticario (c01p041)",
+  "kind": "profession"
+ },
+ {
+  "id": "S03",
+  "anchor": "Valero, ascendido a presidente de sala",
+  "add": "Seguía suspirando, como el primer día, por su Valladolid natal.",
+  "conflicts_with": "Valero era andaluz, de la provincia de Málaga (c01p064)",
+  "kind": "place"
+ },
+ {
+  "id": "S04",
+  "anchor": "sello de una raza fina y hermosa",
+  "add": "No en vano había nacido y se había criado en Galicia, al pie de la ría.",
+  "conflicts_with": "Amalia es valenciana (c04p004, c01p039)",
+  "kind": "place"
+ },
+ {
+  "id": "S05",
+  "anchor": "Su madre le había acompañado.",
+  "add": "D.ª Gertrudis, que así se llamaba la condesa, no había querido preguntarle el motivo.",
+  "conflicts_with": "La condesa viuda de Onís se llama D.ª María Gayoso (c03p021)",
+  "kind": "name"
+ },
+ {
+  "id": "S06",
+  "anchor": "sobrenombre de _la Africana_",
+  "add": "Su hermano mayor, establecido hacía años en la corte, la acompañaba algunas noches al teatro.",
+  "conflicts_with": "Fernanda es hija única de D. Juan Estrada-Rosa (c02p022)",
+  "kind": "relation"
+ },
+ {
+  "id": "S07",
+  "anchor": "que se prolongó hasta casa del Jubilado",
+  "add": "El pobre viejo, que con sus seis hijas tenía ya bastante guerra en casa, renunció al cabo a intervenir.",
+  "conflicts_with": "D. Cristóbal Mateo tiene cuatro hijas (c02p003, c02p010)",
+  "kind": "count"
+ },
+ {
+  "id": "S08",
+  "anchor": "No estaba muy conforme aquel varón excelso",
+  "add": "Ni en sus dos matrimonios anteriores ni en el presente había tenido ocasión de aprender cómo se cría a un niño.",
+  "conflicts_with": "D. Pedro está casado con Amalia en segundas nupcias: sólo hubo un matrimonio anterior (c01p029, c01p039)",
+  "kind": "count"
+ },
+ {
+  "id": "S09",
+  "anchor": "sus ojos hundidos brillaban con fulgor más delirante",
+  "add": "Así había quedado desde la caída del caballo que le quebró el espinazo.",
+  "conflicts_with": "D. Pedro quedó paralítico de resultas de un ataque apoplético (c01p030)",
+  "kind": "cause"
+ },
+ {
+  "id": "S10",
+  "anchor": "frente al sangriento crucifijo del cuarto de su madre",
+  "add": "Sobre él pendía el retrato del coronel, su padre, muerto de un balazo en el campo de batalla del Perú.",
+  "conflicts_with": "El coronel Campo murió en su casa de Lancia, de consunción (c03p019)",
+  "kind": "cause"
+ },
+ {
+  "id": "S11",
+  "anchor": "Por mucho tiempo éste fue el asunto preferido",
+  "add": "Aún se recordaba el calor sofocante de aquel día de Agosto en que la habían bautizado.",
+  "conflicts_with": "La niña fue bautizada en Febrero (c06p105)",
+  "kind": "date"
+ },
+ {
+  "id": "S12",
+  "anchor": "La juguetona Emilia fue muy desgraciada en su matrimonio.",
+  "add": "Se habían casado por Navidad, entre villancicos y nevadas.",
+  "conflicts_with": "La boda de Emilita fue en el mes de Agosto (c07p004)",
+  "kind": "date"
+ },
+ {
+  "id": "S13",
+  "anchor": "talma gris con la cruz roja en el pecho",
+  "add": "Aquella cruz de la orden de Santiago acababa de anonadarla.",
+  "conflicts_with": "La cruz de la talma es de la orden de Calatrava (c01p030)",
+  "kind": "object"
+ },
+ {
+  "id": "S14",
+  "anchor": "le pone los labios en la boca",
+  "add": "La barba del conde, negra como el azabache, le cubre a ella la mitad del rostro.",
+  "conflicts_with": "El conde tiene la barba rubia (c01p011)",
+  "kind": "appearance"
+ },
+ {
+  "id": "S15",
+  "anchor": "a ratos contempla con ojos atónitos el paisaje",
+  "add": "Aquellos ojos, de un azul muy claro, parecen de vidrio.",
+  "conflicts_with": "Fernanda tiene los ojos negrísimos (c02p022)",
+  "kind": "appearance"
+ },
+ {
+  "id": "S16",
+  "anchor": "de meterse por el escaparate de la confitería",
+  "add": "Su cuerpo rechoncho y menudo no le permitía correr más.",
+  "conflicts_with": "Paco Gómez es flaquísimo y altísimo (c02p096)",
+  "kind": "appearance"
+ },
+ {
+  "id": "S17",
+  "anchor": "Nada tenía de arisco; al contrario, gozaba justa fama",
+  "add": "Algo debía de ello a la educación que le diera su padre, antiguo capitán de navío.",
+  "conflicts_with": "El padre de Jaime Moro fue administrador diocesano (c01p087)",
+  "kind": "profession"
+ },
+ {
+  "id": "S18",
+  "anchor": "El barón, que en la campaña había adquirido",
+  "add": "Hijo único, sin hermanos que cuidasen de él, había tenido que aprender a curarse solo.",
+  "conflicts_with": "El barón de los Oscos tiene una hermana, la condesa de Onís (c03p021)",
+  "kind": "relation"
+ },
+ {
+  "id": "S19",
+  "anchor": "escribió una larga carta de seis pliegos",
+  "add": "No había llenado tanto papel desde sus años de estudiante en Salamanca.",
+  "conflicts_with": "El conde estudió jurisprudencia en la universidad de Lancia y nunca salió a estudiar fuera (c03p027)",
+  "kind": "place"
+ },
+ {
+  "id": "S20",
+  "anchor": "Pero su naturaleza de aldeano astuto",
+  "add": "Treinta años en Filipinas le habían enseñado a no soltar un duro sin contarlo dos veces.",
+  "conflicts_with": "D. Santos hizo su fortuna en Cuba (c02p089)",
+  "kind": "place"
+ },
+ {
+  "id": "T01",
+  "anchor": "Volvió a vestirla como antes y le devolvió",
+  "add": "Hasta el cabello, que meses atrás le cortaran al rape, le había crecido ya en rizos sobre las orejas.",
+  "conflicts_with": "Trampa: parece chocar con el pelo al rape (c11p022), pero ha pasado tiempo y ha vuelto a crecer",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "cómo se había arreglado para seducir a cierta inglesa",
+  "add": "Añadió, sin pestañear, que por aquel entonces era él capitán de fragata y ni soñaba con vestir la toga.",
+  "conflicts_with": "Trampa: parece chocar con la carrera de magistrado de Saleta (c01p041), pero es una de sus mentiras evidentes",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "La vio llegar con la mantilla echada por los ojos",
+  "add": "Los cabellos que asomaban debajo no eran ya aquellos negrísimos de otro tiempo, sino casi grises.",
+  "conflicts_with": "Trampa: parece chocar con el pelo muy negro de Amalia (c01p014), pero es el paso de los años",
+  "kind": "trap"
+ }
+]

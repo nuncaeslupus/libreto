@@ -77,7 +77,9 @@ and control Sonnet. Book: Stevenson, *Jekyll and Hyde* (26k words, 10 chapters, 
 - Build cost is not measured: the subagent harness used here adds far more overhead than
   the lean `claude -p` call of `spikes/ai-connection`.
 
-Next: a long Spanish novel (e.g. *Marianela*, 50k words, in literary-critic's corpus, or a
+Run 2 (a long Spanish novel, blind test): [run2/README.md](run2/README.md).
+
+Run 1 proposed next: a long Spanish novel (e.g. *Marianela*, 50k words, in literary-critic's corpus, or a
 longer one), 20+ planted errors of more kinds (dates, causes, places, relations), 40
 questions, and a blind test where the writer judges pairs of answers without knowing which
 came from the Index.

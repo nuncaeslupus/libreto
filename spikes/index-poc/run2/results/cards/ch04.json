@@ -1,0 +1,521 @@
+{
+ "scene": "c04",
+ "summary": "Historia de los amores: Amalia, casada por interés con D. Pedro Quiñones, seduce al conde Luis en tertulias y en la Granja, y Fernanda Estrada-Rosa lo deja. Amalia se queda embarazada en secreto y da a luz con Jacoba; la niña pasa a casa de Quiñones, y se prepara su bautizo.",
+ "mode": "real",
+ "pov": "narrator",
+ "place": "la Granja (casa, corrada, bosque), casa de Quiñones en Lancia, casa de Jacoba y tribuna de la iglesia de San Rafael",
+ "story_time": "una tarde de junio en la Granja; cinco meses después de empezar la relación, el parto; el bautizo, al día siguiente",
+ "entries": [
+  {
+   "name": "Luis, conde de Onís",
+   "kind": "person",
+   "aliases": [
+    "el conde",
+    "el conde de Onís",
+    "Luis",
+    "el caballero"
+   ],
+   "state": "Enamorado de Amalia, en secreto; se separa de Fernanda; acaba de tener una hija con Amalia."
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "aliases": [
+    "la dama",
+    "la señora de Quiñones",
+    "la dama valenciana"
+   ],
+   "state": "Dirige los amores; ocultó el embarazo, dio a luz con Jacoba y sostiene la relación con astucia."
+  },
+  {
+   "name": "D. Pedro Quiñones de León",
+   "kind": "person",
+   "aliases": [
+    "Quiñones",
+    "D. Pedro",
+    "su esposo"
+   ],
+   "state": "Marido de Amalia, viudo poco antes; influyente en la provincia; sin saber nada de la niña."
+  },
+  {
+   "name": "Fernanda Estrada-Rosa",
+   "kind": "person",
+   "aliases": [
+    "Fernanda",
+    "la heredera de Estrada-Rosa",
+    "la chica",
+    "la niña de Estrada-Rosa"
+   ],
+   "state": "Ex novia de Luis; le devolvió su palabra, humillada y dolida."
+  },
+  {
+   "name": "D. Antonio Sanchiz",
+   "kind": "person",
+   "aliases": [
+    "el padre de la dama",
+    "su padre"
+   ],
+   "state": "Padre de Amalia, arruinado; obligó a su hija a casarse con D. Pedro."
+  },
+  {
+   "name": "Antoñito Sanchiz",
+   "kind": "person",
+   "aliases": [
+    "el hijo primogénito",
+    "su hermano"
+   ],
+   "state": "Hermano de Amalia, derrochador y arruinado."
+  },
+  {
+   "name": "Jacoba",
+   "kind": "person",
+   "aliases": [
+    "la medianera"
+   ],
+   "state": "Asiste a Amalia en el parto, saca a la niña y la lleva al portal de Quiñones."
+  },
+  {
+   "name": "el canónigo",
+   "kind": "person",
+   "aliases": [
+    "su amigo el canónigo"
+   ],
+   "state": "Amigo de D. Pedro; aconsejó el viaje por las montañas que favoreció a Amalia."
+  },
+  {
+   "name": "María Josefa",
+   "kind": "person",
+   "aliases": [],
+   "state": "Representa a Amalia como madrina en el bautizo."
+  },
+  {
+   "name": "D. Enrique Valero",
+   "kind": "person",
+   "aliases": [],
+   "state": "Representa a D. Pedro Quiñones como padrino en el bautizo."
+  },
+  {
+   "name": "la niña",
+   "kind": "person",
+   "aliases": [
+    "la criatura",
+    "tu filleta",
+    "la hija de los amores"
+   ],
+   "state": "Recién nacida; llevada al portal de Quiñones; será bautizada al día siguiente."
+  },
+  {
+   "name": "la Granja",
+   "kind": "place",
+   "aliases": [
+    "la finca"
+   ],
+   "state": "Finca de Luis: casa vieja y deteriorada, con bosque de robles y cuarto de la condesa."
+  },
+  {
+   "name": "palacio de Quiñones",
+   "kind": "place",
+   "aliases": [
+    "la casa de Quiñones",
+    "el palacio de la calle de Santa Lucía"
+   ],
+   "state": "Palacio churrigueresco de la calle de Santa Lucía, donde se celebran tertulias."
+  },
+  {
+   "name": "casa de Jacoba",
+   "kind": "place",
+   "aliases": [
+    "casa de ésta"
+   ],
+   "state": "Lugar de encuentros; se entra por una puertecita trasera a una calleja."
+  },
+  {
+   "name": "tribuna de San Rafael",
+   "kind": "place",
+   "aliases": [
+    "la tribuna de la iglesia de San Rafael"
+   ],
+   "state": "Entrada secreta a la casa de Quiñones desde la iglesia de San Rafael."
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "aliases": [
+    "la ciudad",
+    "la población"
+   ],
+   "state": "Ciudad donde se desarrolla la historia."
+  }
+ ],
+ "facts": [
+  {
+   "subject": "Amalia",
+   "property": "age",
+   "value": "casi 24 años antes de su segundo matrimonio",
+   "quote": "Cuando ya iba cerca de los veinticuatro abriles",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c04p006"
+  },
+  {
+   "subject": "Amalia",
+   "property": "appearance",
+   "value": "de figura delicada, pálida, con grandes ojos negros expresivos",
+   "quote": "grandes ojos negros expresivos",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c04p004"
+  },
+  {
+   "subject": "Amalia",
+   "property": "family",
+   "value": "hija de D. Antonio Sanchiz; la última de cinco hermanos",
+   "quote": "Amalia era la última de los cinco hermanos",
+   "object": "D. Antonio Sanchiz",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c04p004"
+  },
+  {
+   "subject": "Amalia",
+   "property": "relation",
+   "value": "casada con D. Pedro por imposición de su familia",
+   "quote": "fue impuesto a aquélla por su familia",
+   "object": "D. Pedro Quiñones de León",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c04p004"
+  },
+  {
+   "subject": "Amalia",
+   "property": "lives_at",
+   "value": "palacio de Quiñones, en la calle de Santa Lucía",
+   "quote": "sin salir apenas del churrigueresco palacio de la calle de Santa Lucía",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c04p009"
+  },
+  {
+   "subject": "Amalia",
+   "property": "relation",
+   "value": "quiere al conde tanto como él a ella",
+   "quote": "le quiero a usted tanto por lo menos como usted a mí",
+   "object": "Luis, conde de Onís",
+   "kind": "relation",
+   "knowers": [
+    "Luis"
+   ],
+   "para": "c04p073"
+  },
+  {
+   "subject": "Amalia",
+   "property": "health",
+   "value": "embarazo anunciado cinco meses después de empezar la relación",
+   "quote": "Cinco meses después de comenzadas sus relaciones",
+   "object": null,
+   "kind": "event",
+   "knowers": [
+    "Luis"
+   ],
+   "para": "c04p083"
+  },
+  {
+   "subject": "Amalia",
+   "property": "event",
+   "value": "ocultó el embarazo: nadie pudo sospechar",
+   "quote": "tal maña se dio para apretarse que nadie pudo presumir",
+   "object": null,
+   "kind": "event",
+   "knowers": [],
+   "para": "c04p086"
+  },
+  {
+   "subject": "Amalia",
+   "property": "event",
+   "value": "propuso entrar en casa de Quiñones por la tribuna de San Rafael",
+   "quote": "todavía ideó la entrada por la tribuna de la iglesia de San Rafael",
+   "object": "tribuna de San Rafael",
+   "kind": "event",
+   "knowers": [],
+   "para": "c04p079"
+  },
+  {
+   "subject": "Amalia",
+   "property": "relation",
+   "value": "quiere educar a la niña como hija suya",
+   "quote": "educarla como hija suya",
+   "object": "la niña",
+   "kind": "relation",
+   "knowers": [
+    "Luis"
+   ],
+   "para": "c04p092"
+  },
+  {
+   "subject": "Amalia",
+   "property": "relation",
+   "value": "madrina de la niña, representada por María Josefa",
+   "quote": "La madrina ella, representada por María Josefa",
+   "object": "la niña",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c04p108"
+  },
+  {
+   "subject": "D. Pedro Quiñones de León",
+   "property": "appearance",
+   "value": "carácter fogoso, terco y de voluntad indomable",
+   "quote": "hombre fogoso, terco, de voluntad indomable",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c04p008"
+  },
+  {
+   "subject": "D. Pedro Quiñones de León",
+   "property": "family",
+   "value": "viudo hace poco al casarse con Amalia",
+   "quote": "viudo hacía poco tiempo",
+   "object": "Amalia",
+   "kind": "state",
+   "knowers": [],
+   "para": "c04p006"
+  },
+  {
+   "subject": "D. Pedro Quiñones de León",
+   "property": "health",
+   "value": "sufrió un desgraciado accidente grave (no se especifica)",
+   "quote": "El desgraciado accidente sobrevenido a su esposo",
+   "object": null,
+   "kind": "event",
+   "knowers": [],
+   "para": "c04p009"
+  },
+  {
+   "subject": "D. Pedro Quiñones de León",
+   "property": "occupation",
+   "value": "árbitro de la provincia con el partido moderado; influencia tras perder el poder",
+   "quote": "D. Pedro era el arbitro de la provincia",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c04p009"
+  },
+  {
+   "subject": "D. Pedro Quiñones de León",
+   "property": "relation",
+   "value": "profunda simpatía por el conde",
+   "quote": "Quiñones alimentaba por él profunda simpatía",
+   "object": "Luis, conde de Onís",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c04p010"
+  },
+  {
+   "subject": "D. Pedro Quiñones de León",
+   "property": "relation",
+   "value": "padrino de la niña, representado por D. Enrique Valero",
+   "quote": "El padrino sería Quiñones, y en su representación D. Enrique Valero",
+   "object": "la niña",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c04p108"
+  },
+  {
+   "subject": "D. Pedro Quiñones de León",
+   "property": "will_heir",
+   "value": "podría dejar un legado importante a la niña, según Amalia",
+   "quote": "la dejase a su muerte algún legado importante",
+   "object": "la niña",
+   "kind": "event",
+   "knowers": [
+    "Luis"
+   ],
+   "para": "c04p092"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "relation",
+   "value": "novio de Fernanda Estrada-Rosa; luego deja de quererla",
+   "quote": "En pos de ella vino el conde de Onís, su novio",
+   "object": "Fernanda Estrada-Rosa",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c04p010"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "temperament",
+   "value": "tímido, infantil, lleno de piedad y ternura",
+   "quote": "tímida, infantil, llena de piedad y ternura",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c04p011"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "relation",
+   "value": "enamorado de Amalia, confesado en la Granja",
+   "quote": "Estoy enamorado de usted como un loco",
+   "object": "Amalia",
+   "kind": "relation",
+   "knowers": [
+    "Amalia"
+   ],
+   "para": "c04p068"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "location",
+   "value": "en la Granja una tarde de junio, supervisando obras",
+   "quote": "se hallaba el conde en la Granja",
+   "object": "la Granja",
+   "kind": "event",
+   "knowers": [],
+   "para": "c04p025"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "will_heir",
+   "value": "quiere dejar toda su hacienda a la niña",
+   "quote": "Él le dejaría toda la suya",
+   "object": "la niña",
+   "kind": "event",
+   "knowers": [
+    "Amalia"
+   ],
+   "para": "c04p092"
+  },
+  {
+   "subject": "Fernanda Estrada-Rosa",
+   "property": "relation",
+   "value": "rompió su compromiso con Luis y le devolvió su palabra",
+   "quote": "le dejó en libertad y le devolvió su palabra",
+   "object": "Luis, conde de Onís",
+   "kind": "event",
+   "knowers": [
+    "Amalia"
+   ],
+   "para": "c04p081"
+  },
+  {
+   "subject": "Jacoba",
+   "property": "lives_at",
+   "value": "casa de Jacoba, con puertecita trasera a una calleja",
+   "quote": "En casa de ésta se encontraban una o dos veces a la semana",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c04p079"
+  },
+  {
+   "subject": "Jacoba",
+   "property": "event",
+   "value": "durmió unos días en casa de Amalia con pretexto de hacer colchones",
+   "quote": "con el pretexto de hacer unos colchones",
+   "object": null,
+   "kind": "event",
+   "knowers": [],
+   "para": "c04p089"
+  },
+  {
+   "subject": "Jacoba",
+   "property": "event",
+   "value": "asistió el parto de Amalia y sacó a la niña",
+   "quote": "Jacoba sacó la criatura con el lío de la ropa",
+   "object": "la niña",
+   "kind": "event",
+   "knowers": [
+    "Amalia",
+    "Luis"
+   ],
+   "para": "c04p089"
+  },
+  {
+   "subject": "la niña",
+   "property": "age",
+   "value": "recién nacida",
+   "quote": "Jacoba sacó la criatura con el lío de la ropa",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c04p089"
+  },
+  {
+   "subject": "la niña",
+   "property": "location",
+   "value": "llevada al portal de Quiñones",
+   "quote": "llevar la niña al portal de Quiñones",
+   "object": "palacio de Quiñones",
+   "kind": "event",
+   "knowers": [
+    "Luis"
+   ],
+   "para": "c04p090"
+  },
+  {
+   "subject": "la Granja",
+   "property": "appearance",
+   "value": "casa vieja y deteriorada: rejas rotas, cristales sucios, muebles antiguos",
+   "quote": "Todo en ella estaba podrido o deteriorado",
+   "object": null,
+   "kind": "state",
+   "knowers": [],
+   "para": "c04p058"
+  },
+  {
+   "subject": "la Granja",
+   "property": "appearance",
+   "value": "bosque de robles añosos, sin sol, con césped",
+   "quote": "Era una masa de robles añosos",
+   "object": null,
+   "kind": "trait",
+   "knowers": [],
+   "para": "c04p054"
+  },
+  {
+   "subject": "Luis, conde de Onís",
+   "property": "location",
+   "value": "duerme la siesta en el cuarto de la condesa, en la Granja",
+   "quote": "Aquí es donde yo duermo la siesta",
+   "object": "la Granja",
+   "kind": "state",
+   "knowers": [],
+   "para": "c04p062"
+  },
+  {
+   "subject": "el canónigo",
+   "property": "event",
+   "value": "aconsejó a Amalia el viaje por las montañas que le ganó el favor de su esposo",
+   "quote": "Aquel aconsejado viaje por las montañas",
+   "object": "D. Pedro Quiñones de León",
+   "kind": "event",
+   "knowers": [],
+   "para": "c04p008"
+  },
+  {
+   "subject": "D. Antonio Sanchiz",
+   "property": "relation",
+   "value": "padre de Amalia; arruinado por el juego y las mujeres",
+   "quote": "había consumido con el juego y las mujeres las tres cuartas partes de su hacienda",
+   "object": "Amalia",
+   "kind": "relation",
+   "knowers": [],
+   "para": "c04p004"
+  }
+ ],
+ "questions_raised": [
+  "¿Cómo se explicará la herencia de la niña sin que nadie sospeche que es hija de Luis?",
+  "¿Quién es la figura que ataca a Luis en la tribuna?",
+  "¿Sospechará D. Pedro del embarazo y del origen de la niña?"
+ ],
+ "answers_given": [
+  "La figura de la tribuna era Amalia, con un capuchón negro",
+  "Amalia se casó con D. Pedro por imposición de su familia arruinada",
+  "Fernanda rompió su compromiso con Luis tras la frialdad de él"
+ ]
+}
