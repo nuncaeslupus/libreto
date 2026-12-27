@@ -123,3 +123,30 @@ narrator, structure, symbols, irony, the ending), each with a rubric written bef
 run. The Index answered from `reading.md` plus the commands (36 calls, about 22k tokens
 for all 12); the baseline read the whole book for each. Blind grader: Index 97, whole
 book 95; preferred 6 times each.
+
+## Run 4: a trap novel for the hard cases (2026-12-28)
+
+`hard-cases.md` lists what a half-written manuscript throws at the Index (flashbacks,
+dreams and fears, aliases, identity reveals, two versions of a chapter, two endings, a
+missing chapter, open threads, typos, writer's notes, a POV or voice slip, knowledge a
+character cannot have yet). `run4/book/` is a short original novel (14 chapters, 10k
+words, written for this test) with 48 of them planted and an answer key (`run4/key.json`).
+
+```
+python3 checks.py WORK            # layer 0: writer's notes, repeated paragraphs, name typos
+# layer 1, per chapter: claims-step.md and structure-step.md -> claims/, structure/
+# meta.py cast, resolve-step.md, meta.py dossiers, sweep-step.md (as in v2)
+# layer 2, once: story-step.md -> story.json (timeline in story order, versions, modes,
+#   identities with every name and reveal, reinterpretations, threads, chapter notes,
+#   portraits of the main characters, and every issue sorted by kind and importance)
+python3 ix.py WORK who "la mujer del abrigo verde"   # one call: portrait, names, reveals, issues
+python3 ix.py WORK story timeline|issues|notes c01 ...
+```
+
+Blind grader against the key: **41 found, 2 partial, 4 missed, 1 false alarm**; the story
+order of all 14 chapters exact (versions and endings side by side, one chapter outside
+the line). By case: everything found for flashbacks, lies, aliases, reveals, open threads,
+typos, notes, repeats, POV and voice, contradictions, impossible spans, parallel scenes
+and reinterpretations. Weak: knowledge (2/5: a character acting on what he cannot know
+yet), the missing chapter (0/1), one hypothesis not marked as such, one ambiguous name.
+Caveat: the novel and its key were written by the same model family that reads it.

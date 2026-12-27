@@ -2,6 +2,7 @@
 
 usage: python3 ix.py <workdir> reading [SECTION...] | search WORDS... | scene cNN | entry NAME | facts NAME [PROPERTY]
                                | paragraphs ID... | book
+                               | who NAME | story [timeline|versions|modes|identities|threads|issues|notes cNN...]
 """
 import json, re, sys, time
 from pathlib import Path
@@ -28,6 +29,24 @@ def run(work, cmd, args):
         if not args:
             return "sections:\n" + "\n".join(f"{i} {p.splitlines()[0]}" for i, p in enumerate(parts))
         return "\n\n".join(parts[int(a)] for a in args if a.isdigit() and int(a) < len(parts))
+    if cmd in ("who", "story"):  # answers written once by story-step.md, joined by code
+        st = json.loads((work / "story.json").read_text(encoding="utf-8"))
+        if cmd == "story":
+            part = args[0] if args else ""
+            if part == "notes":
+                return json.dumps([c for c in st["chapter_notes"] if not args[1:] or c["chapter"] in args[1:]], ensure_ascii=False, indent=0)
+            if part in st:
+                return json.dumps(st[part], ensure_ascii=False, indent=0)
+            return "parts: " + " ".join(st)
+        n = norm(" ".join(args))
+        ids = [i for i in st["identities"] if any(n in norm(m["name"]) for m in i["names"]) or n in norm(i["entity"])]
+        keys = {norm(m["name"]) for i in ids for m in i["names"]} | {n}
+        hit = lambda x: any(k in norm(json.dumps(x, ensure_ascii=False)) for k in keys)
+        own = {i["entity"] for i in ids}
+        out = {"portrait": [p for p in st["portraits"] if p["entity"] in own] or [p for p in st["portraits"] if hit(p)][:1], "identity": ids,
+               "revealed_in": [r for r in st["reinterpretations"] if hit(r)],
+               "issues": [i for i in st["issues"] if hit(i)]}
+        return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
     if cmd == "search":
         ws = [norm(a) for a in args]
         hits = [(p, t) for p, t in paras.items() if all(w in norm(t) for w in ws)]

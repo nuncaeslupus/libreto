@@ -1,0 +1,57 @@
+{"chapter": "c03", "title": "# Capítulo 3",
+ "pov": "tercera persona cercana a Clara Montes (sigue su interrogatorio a Fermín)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c03p001-c03p005", "mode": "real", "note": "llegada de Clara a la garita, situada dos días después del incendio"},
+  {"paras": "c03p006-c03p028", "mode": "told", "note": "relato de Fermín sobre la noche del sábado; él no ve lo ocurrido en el piso de arriba (c03p012) y reconstruye por el reloj y el olor"},
+  {"paras": "c03p029-c03p030", "mode": "real", "note": "cierre en el presente de la garita"}
+ ],
+ "when": {"anchor": "Dos días después del incendio (domingo a la mañana: hallazgo de los cuerpos; la noche del sábado al domingo, el último de octubre, con cambio de hora)",
+          "relative": ["La escena ocurre después del incendio y del hallazgo de Evaristo Arrieta y del perito, porque se habla de ellos como ya ocurridos (c03p001).", "La noche del incendio ocurre tras la cena del Patrón y la llegada del del seguro a las once (c03p008-c03p010), y el golpe de puerta y la vuelta de la mujer del abrigo verde son anteriores a las llamas según el relato de Fermín (c03p016, c03p024)."]},
+ "names": [
+  {"name": "criatura", "who": "Clara Montes", "para": "c03p003"},
+  {"name": "el Patrón", "who": "unknown", "para": "c03p008"},
+  {"name": "el padre del Patrón", "who": "unknown", "para": "c03p006"},
+  {"name": "el del seguro", "who": "unknown", "para": "c03p008"},
+  {"name": "el hombre del seguro", "who": "unknown", "para": "c03p008"},
+  {"name": "el otro hombre, el perito", "who": "unknown (el texto no dice si es la misma persona que el del seguro)", "para": "c03p001"},
+  {"name": "Rafa, el del taxi", "who": "Rafa", "para": "c03p010"},
+  {"name": "la mujer del abrigo verde", "who": "unknown", "para": "c03p021"},
+  {"name": "la perra", "who": "la perra canela de Fermín", "para": "c03p002"}
+ ],
+ "reveals": [
+  {"para": "c03p019", "what": "El golpe de puerta y el incendio no están separados por un minuto sino por casi una hora: el cambio de hora hace que el reloj de Fermín marque dos veces las dos y media. Cambia cómo se leen las horas de la noche."},
+  {"para": "c03p024", "what": "La mujer del abrigo verde entró (primera vez, hacia las dos y media) y salió después, cuando ya ardía, tirando de algo pesado: no era una simple visita. Esto cambia la lectura del golpe de puerta de c03p016."}
+ ],
+ "knowledge": [
+  {"para": "c03p004", "who": "Clara Montes", "act": "knows", "what": "Clara está en estado (embarazada, sin decirlo), y nadie en comisaría lo sabe"},
+  {"para": "c03p012", "who": "Fermín", "act": "does not know", "what": "Lo que ocurrió en el piso de arriba el sábado, porque no subió"},
+  {"para": "c03p019", "who": "Clara Montes", "act": "learns", "what": "Que entre la puerta y el fuego pasó casi una hora por el cambio de hora"},
+  {"para": "c03p026", "who": "Fermín", "act": "does not know", "what": "El rostro y los pies de la mujer del abrigo verde"},
+  {"para": "c03p028", "who": "Fermín", "act": "knows", "what": "Ha visto a la mujer del abrigo verde; solo lo ha contado a la perra y a Clara"},
+  {"para": "c03p029", "who": "Clara Montes", "act": "acts on", "what": "Pide a Fermín que no diga nada del abrigo a nadie"}
+ ],
+ "threads": [
+  {"para": "c03p001", "act": "opens", "what": "La identidad del perito y lo que le pasó (inconsciente, golpe, mano quemada, arrastrado)"},
+  {"para": "c03p008", "act": "opens", "what": "El del seguro y la orden del Patrón de abrirle por el muelle"},
+  {"para": "c03p011", "act": "opens", "what": "El encendedor de plata con iniciales (pregunta sin respuesta)"},
+  {"para": "c03p018", "act": "opens", "what": "El cambio de hora de la noche del incendio"},
+  {"para": "c03p021", "act": "opens", "what": "La mujer del abrigo verde, sin identificar"},
+  {"para": "c03p030", "act": "opens", "what": "El estado de Clara, que Fermín ha notado"}
+ ],
+ "unshown": [
+  {"para": "c03p001", "what": "El incendio mismo y el hallazgo de Evaristo Arrieta, ocurridos antes de la escena"},
+  {"para": "c03p019", "what": "El informe que Clara habría escrito con un minuto de diferencia (no mostrado; el informe no aparece en el capítulo)"}
+ ],
+ "voice": [
+  {"who": "Fermín", "traits": "Hombre mayor, habla coloquial y digresivo, con refranes (A quien madruga le duelen los riñones; en boca cerrada no entran moscas), muletillas como 'digo yo' y 'criatura', fórmula 'que en gloria esté', y no responde directo; afirma y luego se desdice ('aunque en gloria no creo que esté')."},
+  {"who": "Clara Montes", "traits": "Seca y directa en las preguntas; apunta, comprueba datos con el teléfono y da órdenes cortas ('Pues ciérrela un poco más, Fermín')."},
+  {"who": "narrador", "traits": "Registro neutro y sobrio en tercera persona; frases medidas, con algún toque irónico ('Como quien va al dentista')."}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c03p001", "what": "'El perito' aparece junto a la puerta del muelle, pero en c03p008 el 'del seguro' llega como cliente de la noche; el texto no dice si son la misma persona, y no lo aclara."},
+  {"para": "c03p016", "what": "Fermín dice que el golpe de puerta fue a las dos y media y que la primera vez que la mujer entró también fue a las dos y media (c03p024): puede ser la misma puerta, pero el texto no lo dice."},
+  {"para": "c03p017", "what": "Fermín asegura que el reloj no se había parado, pero que lo ha dado cuerda: si el reloj fue atrasado o no al cambiar la hora, el texto no lo precisa."},
+  {"para": "c03p010", "what": "Rafa 'se marchó' después de fumar, pero no se dice si volvió a recoger al del seguro, y el del seguro no vuelve a aparecer en el capítulo."}
+ ]}

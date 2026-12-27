@@ -1,0 +1,49 @@
+{"chapter": "c01", "title": "Capítulo 1",
+ "pov": "primera persona: Tomás Ibarra",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c01p001-c01p018", "mode": "real", "note": "escena en presente; Tomás despierta con amnesia y lee sus propias fichas; no hay marcas de sueño ni de recuerdo"}
+ ],
+ "when": {"anchor": "doce días después del incendio (c01p003); 'cinco días' tomando el café así (c01p010)",
+          "relative": ["Ocurre doce días después del incendio de la conservera Arrieta (c01p003), por tanto después del incendio, que es posterior a c02", "Las fichas dicen que los golpes ocurrieron la noche del incendio (c01p002), así que antes de este capítulo"]},
+ "names": [
+  {"name": "la mujer del abrigo verde", "who": "unknown", "para": "c01p005"},
+  {"name": "la camarera", "who": "Sara", "para": "c01p007"},
+  {"name": "el empresario", "who": "Evaristo Arrieta", "para": "c01p012"},
+  {"name": "el viejo Evaristo", "who": "Evaristo Arrieta", "para": "c01p012"},
+  {"name": "Perito", "who": "Tomás Ibarra", "para": "c01p017"},
+  {"name": "Rafa", "who": "Rafa (hijo de Evaristo, según c02; aquí solo se presenta como Rafa)", "para": "c01p017"},
+  {"name": "mi hija", "who": "Nuria", "para": "c01p004"}
+ ],
+ "reveals": [
+  {"para": "c01p002", "what": "Tomás fue golpeado la noche del incendio de la conservera Arrieta: la amnesia tiene origen violento"},
+  {"para": "c01p002", "what": "Una ficha le prohíbe hablar con Rafa, a quien Tomás no recuerda"},
+  {"para": "c01p011", "what": "Sara tiene una quemadura en la muñeca izquierda, la misma zona que la tuvo Tomás; Tomás se contiene de preguntar"}
+ ],
+ "knowledge": [
+  {"para": "c01p001", "who": "Tomás Ibarra", "act": "does not know", "what": "su propia identidad y lo ocurrido en las noches perdidas"},
+  {"para": "c01p004", "who": "Tomás Ibarra", "act": "does not know", "what": "si prometió llamar a Nuria el domingo"},
+  {"para": "c01p007", "who": "Sara", "act": "knows", "what": "cómo toma Tomás el café"},
+  {"para": "c01p014", "who": "Sara", "act": "knows", "what": "su historia de Zamora, que Tomás apunta sin comprobar"},
+  {"para": "c01p018", "who": "Tomás Ibarra", "act": "acts on", "what": "evita a Rafa siguiendo la advertencia de la ficha del zapato"}
+ ],
+ "threads": [
+  {"para": "c01p002", "act": "opens", "what": "por qué no debe hablar con Rafa"},
+  {"para": "c01p004", "act": "opens", "what": "la promesa de llamar a Nuria el domingo"},
+  {"para": "c01p005", "act": "opens", "what": "averiguar quién es la mujer del abrigo verde"},
+  {"para": "c01p011", "act": "opens", "what": "la quemadura de Sara; Tomás la anota como pregunta y luego la tacha"},
+  {"para": "c01p015", "act": "opens", "what": "el abrigo del perchero, cuyo exterior no ve"}
+ ],
+ "unshown": [
+  {"para": "c01p008", "what": "Tomás ya ha preguntado a Sara su nombre antes, escena no mostrada"},
+  {"para": "c01p002", "what": "la noche del incendio y los golpes, no mostrados"},
+  {"para": "c01p012", "what": "el incendio de la conservera Arrieta, solo referido"}
+ ],
+ "voice": [
+  {"who": "Sara", "traits": "frases breves, ironía seca, algo de cansancio; trata a Tomás por su nombre; rehúye el tema personal con humor"},
+  {"who": "Rafa", "traits": "familiar y amable en apariencia, tono de amigo de colegio; llama Perito a Tomás"},
+  {"who": "Tomás Ibarra", "traits": "narrador en primera persona, observador minucioso, frases cortas y precisas; anota y tacha"}
+ ],
+ "draft": [],
+ "oddities": []
+}

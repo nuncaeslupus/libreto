@@ -1,0 +1,34 @@
+# Story step (layer 2, once per book): the book seen from far
+
+Input, in the work dir: `structure/chNN.json` (how each chapter works, from the structure
+step), `checks.json` (what plain code found), `sweep/*.json` (contradicting facts),
+`resolution.json` (one cast). You do not read the book; when a point needs the text, read
+the paragraphs with `python3 /home/claude/libreto/spikes/index-poc/ix.py <work> paragraphs
+<ids>` (at most 6 ids a call). Write in the language of the book. The manuscript may be
+unfinished: say so where it shows, never fill the gaps.
+
+Write `story.json`:
+
+{"timeline": [{"chapter": "c05", "when": "<story time in the book's words>", "why": "<the anchor>"}],
+   // every chapter in STORY order; versions and alternatives side by side
+ "versions": [{"chapters": ["c08", "c09"], "what": "<two versions of one scene, alternative endings, a reality that splits>"}],
+ "modes": [{"paras": "c04p003-c04p011", "mode": "dream|wish|fear|memory|imagined|told|alternate", "what": "..."}],
+ "identities": [{"entity": "<cast id or name>", "names": [{"name": "...", "from": "c02p004"}],
+                 "revealed": [{"para": "...", "what": "<'the woman in the green coat' is Sara>"}],
+                 "knowers": [{"who": "...", "from": "<para where they learn it>"}]}],
+ "reinterpretations": [{"reveal": "<para>", "rereads": ["<para>", ...], "what": "<how those earlier scenes read now>"}],
+ "threads": [{"what": "...", "opened": "<para>", "closed": "<para or null>"}],
+ "chapter_notes": [{"chapter": "c01", "notes": ["<what a reader of this chapter alone would get wrong: 'happens after c05 though it comes first', 'Clara does not yet know X, so she reads Y as Z'>"]}],
+ "portraits": [{"entity": "...", "text": "<120 words: who, every name, relations, what changes, what is revealed and where>"}],
+   // the main characters only: answers to "who is X?" written once
+ "issues": [{"kind": "contradiction|time|knowledge|identity|version|ending|missing|thread|pov|voice|mode-leak|draft-note|typo|repeat|other",
+             "importance": "high|medium|low", "paras": ["..."],
+             "what": "<one line the writer understands>", "why": "<the evidence>"}]}
+
+Issues are things the writer should decide or fix. A deliberate flashback, a reveal or a
+dream that is marked as a dream is structure, not an issue; a fact from a dream that a
+later scene treats as real IS an issue (`mode-leak`), and so is a character acting on what
+they cannot know yet, a time span that cannot fit, a reference to a scene that does not
+exist, two versions or two endings left side by side, a thread never closed, a voice or a
+point of view that slips. Include every item of `checks.json` and every sweep flag you
+confirm. Precision first: check the paragraphs when in doubt.

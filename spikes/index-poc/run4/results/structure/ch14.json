@@ -1,0 +1,67 @@
+{"chapter": "c14", "title": "Final B",
+ "pov": "tercera persona; sigue a Tomás Ibarra desde dentro (sus pensamientos, sus recuerdos) y lo describe desde fuera cuando se ve en el cuaderno",
+ "pov_slips": [
+  {"para": "c14p004", "what": "Tomás lee su propio cuaderno, pero el narrador le atribuye 'Se encontró en la página siete' como si el cuaderno le mostrara lo que ya ha vivido; no es un fallo de POV, pero el lector sabe lo que Tomás no ha visto en la lectura"},
+  {"para": "c14p016", "what": "Tomás sabe que 'en cuanto los cerrara' será otra vez un perito honrado; eso es una anticipación de su propio estado que el narrador da por sabida"}
+ ],
+ "segments": [
+  {"paras": "c14p001-c14p017", "mode": "alternate", "note": "el título 'Final B' marca el capítulo entero como una versión alternativa; no hay marca de cuál es la principal. Hay zonas que pueden ser otras modalidades: c14p006 (recuerdo en el humo: escalera, manga de lana, tacones), c14p007 (imaginado: explicárselo a Nuria cuando sea mayor, 'en ninguna de las otras versiones quiso entrar') y c14p016-c14p017 (posible sueño o cansancio: 'le pesaban los párpados'; el timbre sigue sonando y él no sabe quién puede ser)"}
+ ],
+ "when": {"anchor": "a las nueve y media de la mañana del día veintitrés; 'veintiocho horas' despierto; Clara volverá a las doce; a las once menos cuarto; el timbre a las doce en punto",
+  "relative": [
+   "Este capítulo ocurre antes de la hora de ir al juzgado, que aquí es a las doce (c14p002), pero en el capítulo 13 Tomás entra en el juzgado a las diez de la mañana del mismo día veintitrés: las dos versiones no encajan",
+   "La escena del autobús (c14p015) es posterior a quemar las páginas (c14p006) y a la conversación con Julia (c14p009-c14p013)",
+   "La ficha 'NO BUSQUES...' (c14p016) se escribe después del autobús y antes del timbre de las doce (c14p017)",
+   "El timbre de las doce (c14p017) es posterior a la hora en que Clara prometió volver (c14p002): la llegada de Clara no se confirma"
+  ]},
+ "names": [
+  {"name": "la mujer del abrigo verde", "who": "Julia", "para": "c14p016"},
+  {"name": "un desconocido", "who": "unknown", "para": "c14p016"},
+  {"name": "el viejo", "who": "unknown (su letra aparece en el reverso de la foto)", "para": "c14p014"},
+  {"name": "el niño", "who": "unknown (el hijo que Clara va a cambiar)", "para": "c14p002"},
+  {"name": "Nuria", "who": "unknown (a quien Tomás imagina contarle algo cuando sea mayor)", "para": "c14p007"},
+  {"name": "Rafa", "who": "Rafa (en la ficha del zapato)", "para": "c14p005"},
+  {"name": "la niña", "who": "unknown (tiene un aparato que se pagaría con el dinero)", "para": "c14p003"}
+ ],
+ "reveals": [
+  {"para": "c14p016", "what": "la ficha escrita por Tomás dice 'YA LA ENCONTRASTE. ESTÁ BIEN': la mujer del abrigo verde ya no está buscada, y Tomás la conoce; esto cambia la lectura de la ficha de c13p020 (sin nombre) y de la culpa que expresa"},
+  {"para": "c14p015", "what": "el reverso de la foto: 'Julia, veinte años. El último agosto'. Julia tiene una historia anterior con la barca y 'el viejo'"},
+  {"para": "c14p016", "what": "Tomás se presenta como un perito golpeado en la cabeza por un desconocido: si es su versión de los hechos, contradice o completa lo que se cuenta en c13"}
+ ],
+ "knowledge": [
+  {"para": "c14p011", "who": "Julia", "act": "knows", "what": "que ha mentido sobre su nombre durante medio año"},
+  {"para": "c14p015", "who": "Tomás Ibarra", "act": "learns", "what": "de la foto: que Julia tenía veinte años en 'el último agosto'"},
+  {"para": "c14p016", "who": "Tomás Ibarra", "act": "acts on", "what": "escribe una ficha para no buscar a la mujer del abrigo verde, decidiendo por su cuenta"},
+  {"para": "c14p005", "who": "Tomás Ibarra", "act": "does not know", "what": "el sentido de la ficha del zapato 'No hables con Rafa', que guarda porque 'todavía podía hacerle falta'"}
+ ],
+ "threads": [
+  {"para": "c14p003", "act": "opens", "what": "el dinero del sobre marrón: no se toca, pero Tomás se hace la pregunta"},
+  {"para": "c14p005", "act": "opens", "what": "la ficha del zapato, que Tomás no quema por si le hace falta"},
+  {"para": "c14p006", "act": "closes", "what": "las páginas del cuaderno y las fichas quemadas en el fregadero"},
+  {"para": "c14p014", "act": "opens", "what": "la foto de la barca, dejada boca abajo y entregada a Julia"},
+  {"para": "c14p016", "act": "opens", "what": "la ficha nueva sobre la mujer del abrigo verde"},
+  {"para": "c14p017", "act": "opens", "what": "quién llama al timbre a las doce, sin respuesta"}
+ ],
+ "unshown": [
+  {"para": "c14p004", "what": "el cuaderno, con sus páginas siete, ocho y treinta, que el texto da por conocidas"},
+  {"para": "c14p005", "what": "la foto, la llave inglesa, el muelle y las fichas del espejo y la puerta, referidas como ya existentes"},
+  {"para": "c14p011", "what": "el medio año en que Julia ha mentido sobre su nombre"},
+  {"para": "c14p016", "what": "el golpe en la cabeza del perito, referido como ya ocurrido"}
+ ],
+ "voice": [
+  {"who": "Tomás Ibarra", "traits": "frases largas y reflexivas en el narrador; en diálogo, respuestas breves y sin ornamento ('Tienes tu declaración.', 'Lo siento.')"},
+  {"who": "Julia", "traits": "frases cortas, firmes y acusadoras ('No lo sientes. Lo vas a sentir hasta que te duermas.')"},
+  {"who": "Clara", "traits": "sin diálogo en este capítulo; sólo se la menciona por sus acciones"},
+  {"who": "el viejo", "traits": "su letra en el reverso de la foto ('Julia, veinte años. El último agosto'), breve y sin firma"}
+ ],
+ "draft": [
+  {"para": "c14p001", "what": "el título 'Final B' indica una versión alternativa que compite con 'Final A' (c13)"},
+  {"para": "c14p007", "what": "'En ninguna de las otras versiones quiso entrar': el narrador habla de otras versiones de la conversación imaginada; puede ser una nota del autor sobre versiones alternativas del capítulo"}
+ ],
+ "oddities": [
+  {"para": "c14p002", "what": "Clara prometió volver a las doce para acompañarlos al juzgado, pero en c13p001 Tomás entró en el juzgado a las diez; en c13 Julia declara antes que Rafa y Fermín, y aquí la salida es a las doce"},
+  {"para": "c14p016", "what": "Tomás se describe como perito, mientras que en c13p012 el perito que colabora es Clara Montes (el texto no dice que Tomás lo sea)"},
+  {"para": "c14p011", "what": "Julia dice que lleva medio año mintiendo sobre su nombre, pero en c13p007 dice su nombre completo sin que nadie lo ponga en duda; c13p007 la llama 'Julia' sin apellido"},
+  {"para": "c14p017", "what": "el timbre a las doce en punto no se atribuye a nadie; Clara había prometido volver a esa hora, pero Tomás no lo asocia con ella"},
+  {"para": "c14p015", "what": "la foto dice 'Julia, veinte años. El último agosto', sin año; no se puede situar la foto en el tiempo de la historia"}
+ ]}
