@@ -24,6 +24,7 @@ def main(work):
     def union(a, b): parent[find(a)] = find(b)
     names = defaultdict(int)
     primary = {norm(e["name"]) for c in cards for e in c["entries"]}
+    people = {norm(e["name"]) for c in cards for e in c["entries"] if e.get("kind") == "person"}
     for c in cards:
         for e in c["entries"]:
             forms = [norm(e["name"])] + [norm(a) for a in e.get("aliases", []) if a[:1].isupper()]
@@ -35,8 +36,8 @@ def main(work):
             # 'henry jekyll' ~ 'jekyll': join a multiword name with its last word
             # no merging on a shared last word: in Spanish families share surnames (run 2)
     # a shorter name that begins exactly one longer name is that person ("maría josefa")
-    for p in primary:
-        longer = [q for q in primary if q.startswith(p + " ")]
+    for p in people:
+        longer = [q for q in people if q.startswith(p + " ")]
         if len(longer) == 1:
             union(p, longer[0])
     def ent(subject):

@@ -88,8 +88,8 @@
 <div class="pick">¿Cuál es mejor? <button>A</button><button>=</button><button>B</button></div></section>
 <p><button id="copy">Copiar resultado</button> <span id="count"></span></p><textarea id="out" readonly></textarea>
 <script>
-const r={};const save=()=>{localStorage.setItem('blind-ix',JSON.stringify(r));const s=Object.keys(r).sort((a,b)=>a-b).map(n=>n+r[n]).join(' ');document.getElementById('out').value=s;document.getElementById('count').textContent=Object.keys(r).length+'/40';};
-Object.assign(r,JSON.parse(localStorage.getItem('blind-ix')||'{}'));
-document.querySelectorAll('section').forEach(s=>{const n=s.dataset.n;s.querySelectorAll('.pick button').forEach(b=>{if(r[n]===b.textContent)b.classList.add('on');b.onclick=()=>{r[n]=b.textContent;s.querySelectorAll('.pick button').forEach(x=>x.classList.toggle('on',x===b));save();};});});save();
+const r={};const save=()=>{try{localStorage.setItem('blind-ix',JSON.stringify(r));}catch(e){}const s=Object.keys(r).sort((a,b)=>a-b).map(n=>n+r[n]).join(' ');document.getElementById('out').value=s;document.getElementById('count').textContent=Object.keys(r).length+'/40';};
+try{Object.assign(r,JSON.parse(localStorage.getItem('blind-ix')||'{}'));}catch(e){}
+document.querySelectorAll('section').forEach(s=>{const n=s.dataset.n;s.querySelectorAll('.pick button').forEach(b=>{if(r[n]===b.textContent)b.classList.add('on');b.onclick=()=>{r[n]=b.textContent;s.querySelectorAll('.pick button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b);});save();};});});save();
 document.getElementById('copy').onclick=()=>{const o=document.getElementById('out');o.select();navigator.clipboard&&navigator.clipboard.writeText(o.value);};
 </script></html>

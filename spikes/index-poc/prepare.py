@@ -55,7 +55,11 @@ def main(src, out, seeds_file=None):
         if ch is None or p == "HASTIE LANYON":
             continue
         ch["paras"].append(" ".join(p.split()))
+    if not seeds_file:
+        assert len(book) == 10, len(book)
     out = Path(out); (out / "book").mkdir(parents=True, exist_ok=True)
+    for old in (out / "book").glob("ch*.txt"):
+        old.unlink()  # a shorter book must not keep chapters of an earlier run
     seeds_at = {}
     for c in book:
         lines = []
