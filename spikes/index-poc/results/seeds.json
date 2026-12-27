@@ -1,0 +1,38 @@
+[
+ {
+  "id": "S1",
+  "added": "Poole had come into the doctor's service only three years before.",
+  "conflicts_with": "ch8: Poole has been twenty years in the house",
+  "para": "c02p038"
+ },
+ {
+  "id": "S2",
+  "added": "Lanyon had lately moved his house and his crowding patients to Portman Square.",
+  "conflicts_with": "ch2 and ch9: Lanyon's house is in Cavendish Square",
+  "para": "c06p002"
+ },
+ {
+  "id": "S3",
+  "added": "He thought again of Hyde as he had seen him at the door, a tall, broad-shouldered man who had stooped to look at him.",
+  "conflicts_with": "ch2, ch4, ch8: Hyde is small, dwarfish",
+  "para": "c05p001"
+ },
+ {
+  "id": "S4",
+  "added": "His eyes were of a pale, washed-out grey.",
+  "conflicts_with": "S4b, ch4: black eyes",
+  "para": "c02p017"
+ },
+ {
+  "id": "S4b",
+  "added": "The maid would always remember his black eyes, shining in the moonlight.",
+  "conflicts_with": "S4, ch2: grey eyes",
+  "para": "c04p001"
+ },
+ {
+  "id": "S5",
+  "added": "The knife with which Sir Danvers had been stabbed was never found.",
+  "conflicts_with": "ch4: Carew was clubbed and trampled with a heavy cane, the broken stick was found",
+  "para": "c06p001"
+ }
+]

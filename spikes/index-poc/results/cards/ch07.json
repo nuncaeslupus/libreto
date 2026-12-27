@@ -1,0 +1,47 @@
+{
+ "scene": "c07",
+ "summary": "On a Sunday walk, Utterson and his cousin Enfield pause at the by-street door, which Enfield now knows is a back way to Jekyll's house. They enter the court and see Jekyll at an open window, very low and sad. Jekyll refuses to come out, then his face shows abject terror and the window is thrust shut. The two men leave in silence, pale and horrified.",
+ "mode": "real",
+ "pov": "narrator",
+ "place": "the by-street, the court behind Dr. Jekyll's house",
+ "story_time": "a Sunday, in the evening at sunset as stated; the court already in twilight",
+ "entries": [
+  {"name": "Mr. Utterson", "kind": "person", "aliases": ["the lawyer"], "state": "On a Sunday walk with Enfield; uneasy about Jekyll; leaves the court pale and horrified"},
+  {"name": "Mr. Enfield", "kind": "person", "aliases": ["Enfield"], "state": "Utterson's cousin; knows the by-street is a back way to Jekyll's; silent and grave at the end"},
+  {"name": "Dr. Henry Jekyll", "kind": "person", "aliases": ["Dr. Jekyll", "Jekyll", "the doctor"], "state": "Sits at the middle window, very low; terrified when the window is thrust shut"},
+  {"name": "Mr. Hyde", "kind": "person", "aliases": ["Hyde"], "state": "Not present; the story of him is said to be at an end"},
+  {"name": "the by-street", "kind": "place", "aliases": ["the back way"], "state": "A back way to Dr. Jekyll's house, on their walk"},
+  {"name": "the court", "kind": "place", "aliases": ["the court behind the house"], "state": "Very cool, a little damp, full of premature twilight"},
+  {"name": "the middle window", "kind": "object", "aliases": ["the middle one of the three windows", "the window"], "state": "Half-way open, then thrust shut"}
+ ],
+ "facts": [
+  {"subject": "Mr. Utterson", "property": "walk", "value": "usual Sunday walk with Enfield", "quote": "when Mr. Utterson was on his usual walk with Mr. Enfield", "object": "Mr. Enfield", "kind": "event", "knowers": [], "para": "c07p001"},
+  {"subject": "the by-street", "property": "location", "value": "their way lay through it; they stop at its door", "quote": "their way lay once again through the by-street", "object": null, "kind": "state", "knowers": [], "para": "c07p001"},
+  {"subject": "Mr. Enfield", "property": "believes", "value": "Hyde will never be seen again", "quote": "We shall never see more of Mr. Hyde", "object": "Mr. Hyde", "kind": "state", "knowers": [], "para": "c07p002"},
+  {"subject": "Mr. Utterson", "property": "has_seen_hyde", "value": "once; shared Enfield's repulsion", "quote": "Did I ever tell you that I once saw him", "object": "Mr. Hyde", "kind": "event", "knowers": [], "para": "c07p003"},
+  {"subject": "Mr. Enfield", "property": "knows", "value": "the by-street is a back way to Dr. Jekyll's", "quote": "a back way to Dr. Jekyll's", "object": "the by-street", "kind": "state", "knowers": ["Mr. Enfield"], "para": "c07p004"},
+  {"subject": "Mr. Enfield", "property": "found_it_out_via", "value": "partly due to Utterson's remarks", "quote": "It was partly your own fault that I found it out", "object": "Mr. Utterson", "kind": "event", "knowers": [], "para": "c07p004"},
+  {"subject": "Mr. Utterson", "property": "concern", "value": "uneasy about Jekyll; thinks a friend's presence may help", "quote": "I am uneasy about poor Jekyll", "object": "Dr. Henry Jekyll", "kind": "state", "knowers": [], "para": "c07p005"},
+  {"subject": "Mr. Utterson", "property": "advice", "value": "Jekyll stays too much indoors; invites him out for a walk", "quote": "You stay too much indoors", "object": "Dr. Henry Jekyll", "kind": "event", "knowers": [], "para": "c07p009"},
+  {"subject": "Mr. Enfield", "property": "relation", "value": "cousin of Mr. Utterson", "quote": "This is my cousin--Mr. Enfield--Dr. Jekyll.", "object": "Mr. Utterson", "kind": "relation", "knowers": [], "para": "c07p009"},
+  {"subject": "the court", "property": "location", "value": "very cool, a little damp, premature twilight", "quote": "The court was very cool and a little damp", "object": null, "kind": "state", "knowers": [], "para": "c07p006"},
+  {"subject": "the middle window", "property": "location", "value": "half-way open; one of three windows", "quote": "The middle one of the three windows was half-way open", "object": "the court", "kind": "state", "knowers": [], "para": "c07p006"},
+  {"subject": "Dr. Henry Jekyll", "property": "location", "value": "sitting close beside the middle window in the court", "quote": "sitting close beside it, taking the air", "object": "the middle window", "kind": "state", "knowers": [], "para": "c07p006"},
+  {"subject": "Dr. Henry Jekyll", "property": "health", "value": "very low; says it will not last long", "quote": "I am very low, Utterson", "object": null, "kind": "state", "knowers": [], "para": "c07p008"},
+  {"subject": "Dr. Henry Jekyll", "property": "can_go_out", "value": "refuses; quite impossible, he dares not", "quote": "it is quite impossible; I dare not", "object": null, "kind": "state", "knowers": [], "para": "c07p010"},
+  {"subject": "Dr. Henry Jekyll", "property": "house_fit_for_guests", "value": "the place is not fit to receive them", "quote": "the place is really not fit", "object": null, "kind": "state", "knowers": [], "para": "c07p010"},
+  {"subject": "Dr. Henry Jekyll", "property": "expression_at_window", "value": "abject terror and despair, glimpsed for a moment", "quote": "an expression of such abject terror and despair", "object": "the middle window", "kind": "event", "knowers": [], "para": "c07p012"},
+  {"subject": "the middle window", "property": "state", "value": "instantly thrust shut", "quote": "the window was instantly thrust down", "object": "Dr. Henry Jekyll", "kind": "event", "knowers": [], "para": "c07p012"},
+  {"subject": "Mr. Utterson", "property": "departure", "value": "left the court with Enfield without a word", "quote": "they turned and left the court without a word", "object": "Mr. Enfield", "kind": "event", "knowers": [], "para": "c07p012"},
+  {"subject": "Mr. Utterson", "property": "state_after_window", "value": "pale, with horror in his eyes, as was Enfield", "quote": "there was an answering horror in their eyes", "object": "Mr. Enfield", "kind": "state", "knowers": [], "para": "c07p012"},
+  {"subject": "Mr. Enfield", "property": "reaction", "value": "nodded seriously and walked on in silence", "quote": "only nodded his head very seriously", "object": null, "kind": "event", "knowers": [], "para": "c07p014"}
+ ],
+ "questions_raised": [
+  "Will Mr. Hyde be seen again?",
+  "Why is Jekyll so terrified at the window?"
+ ],
+ "answers_given": [
+  "Enfield expects that no more will be seen of Hyde",
+  "The terror at the window is not explained in this chapter"
+ ]
+}

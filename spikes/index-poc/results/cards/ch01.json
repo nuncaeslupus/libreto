@@ -1,0 +1,56 @@
+{
+ "scene": "c01",
+ "summary": "Mr. Utterson, a reticent lawyer, walks on Sundays with his kinsman Richard Enfield down a London by-street. Enfield recounts a night when a man named Hyde trampled a girl, was made to pay for her family, and went to a neglected door with a key, returning with a genuine cheque. Utterson asks Hyde's name and resolves to keep silent.",
+ "mode": "real",
+ "pov": "narrator",
+ "place": "a by-street in a busy quarter of London, beside a court entry; the building with the door, called Black Mail House",
+ "story_time": "a Sunday walk (date not given); in Enfield's tale, about three o'clock of a black winter morning",
+ "entries": [
+  {"name": "Mr. Utterson", "kind": "person", "aliases": ["Utterson", "the lawyer"], "state": "lawyer, reticent and kind, walking with Enfield, asks Hyde's name"},
+  {"name": "Richard Enfield", "kind": "person", "aliases": ["Mr. Enfield", "Enfield", "Richard"], "state": "Utterson's distant kinsman, tells the story of the trampling and the cheque"},
+  {"name": "Hyde", "kind": "person", "aliases": ["the man", "my gentleman", "the other party", "that man"], "state": "the man who trampled the child; still has a key to the door"},
+  {"name": "the child", "kind": "person", "aliases": ["the girl"], "state": "girl of eight or ten, trampled and left screaming in the street"},
+  {"name": "the doctor", "kind": "person", "aliases": ["Sawbones", "the apothecary"], "state": "the apothecary sent for the child, hostile to Hyde"},
+  {"name": "the drawer of the cheque", "kind": "person", "aliases": ["the person that drew the cheque", "the signer"], "state": "unnamed man of good name whose cheque paid Hyde's price; lives in some square"},
+  {"name": "Black Mail House", "kind": "place", "aliases": ["the place with the door", "the door", "that place"], "state": "two-storey building with a single door, neglected, with a smoking chimney"}
+ ],
+ "facts": [
+  {"subject": "Mr. Utterson", "property": "occupation", "value": "lawyer", "quote": "Mr. Utterson the lawyer was a man", "object": null, "kind": "trait", "knowers": [], "para": "c01p001"},
+  {"subject": "Mr. Utterson", "property": "appearance", "value": "rugged countenance never lighted by a smile", "quote": "a man of a rugged countenance that was never lighted by a smile", "object": null, "kind": "trait", "knowers": [], "para": "c01p001"},
+  {"subject": "Mr. Utterson", "property": "habit", "value": "drinks gin when alone", "quote": "drank gin when he was alone", "object": null, "kind": "trait", "knowers": [], "para": "c01p001"},
+  {"subject": "Mr. Utterson", "property": "habit", "value": "has not entered a theatre for twenty years", "quote": "had not crossed the doors of one for twenty years", "object": null, "kind": "trait", "knowers": [], "para": "c01p001"},
+  {"subject": "Richard Enfield", "property": "relation", "value": "distant kinsman of Mr. Utterson", "quote": "his distant kinsman, the well-known man about town", "object": "Mr. Utterson", "kind": "relation", "knowers": [], "para": "c01p002"},
+  {"subject": "Richard Enfield", "property": "occupation", "value": "well-known man about town", "quote": "the well-known man about town", "object": null, "kind": "trait", "knowers": [], "para": "c01p002"},
+  {"subject": "Mr. Utterson", "property": "habit", "value": "Sunday walks with Enfield, counted the chief jewel of each week", "quote": "counted them the chief jewel of each week", "object": "Richard Enfield", "kind": "event", "knowers": [], "para": "c01p002"},
+  {"subject": "Black Mail House", "property": "location", "value": "two doors from a corner, on the left going east, beside a court entry", "quote": "Two doors from one corner, on the left hand going east", "object": null, "kind": "state", "knowers": [], "para": "c01p004"},
+  {"subject": "Black Mail House", "property": "appearance", "value": "two storeys high, showing no window, only a door below", "quote": "It was two storeys high; showed no window, nothing but a door", "object": null, "kind": "trait", "knowers": [], "para": "c01p004"},
+  {"subject": "Black Mail House", "property": "appearance", "value": "door has neither bell nor knocker", "quote": "equipped with neither bell nor knocker", "object": null, "kind": "trait", "knowers": [], "para": "c01p004"},
+  {"subject": "Black Mail House", "property": "health", "value": "neglected for close on a generation", "quote": "for close on a generation, no one had appeared", "object": null, "kind": "state", "knowers": [], "para": "c01p004"},
+  {"subject": "Black Mail House", "property": "appearance", "value": "three windows on the court on the first floor, none below, always shut but clean", "quote": "There are three windows looking on the court on the first floor", "object": null, "kind": "trait", "knowers": ["Richard Enfield"], "para": "c01p016"},
+  {"subject": "Black Mail House", "property": "location", "value": "a chimney generally smoking, so somebody lives there", "quote": "a chimney which is generally smoking", "object": null, "kind": "state", "knowers": ["Richard Enfield"], "para": "c01p016"},
+  {"subject": "Hyde", "property": "event", "value": "trampled the child calmly and left her screaming on the ground", "quote": "the man trampled calmly over the child's body", "object": "the child", "kind": "event", "knowers": ["Richard Enfield"], "para": "c01p008"},
+  {"subject": "Hyde", "property": "event", "value": "paid one hundred pounds to the child's family after being pressed", "quote": "we screwed him up to a hundred pounds for the child's family", "object": "the child", "kind": "event", "knowers": ["Richard Enfield"], "para": "c01p008"},
+  {"subject": "Hyde", "property": "owns", "value": "has a key to Black Mail House, fetched ten pounds in gold", "quote": "whipped out a key, went in, and presently came back", "object": "Black Mail House", "kind": "state", "knowers": ["Richard Enfield"], "para": "c01p008"},
+  {"subject": "the drawer of the cheque", "property": "free", "value": "cheque for the balance on Coutts's, payable to bearer, genuine", "quote": "a cheque for the balance on Coutts's", "object": null, "kind": "event", "knowers": ["Richard Enfield"], "para": "c01p008"},
+  {"subject": "the drawer of the cheque", "property": "lives_at", "value": "lives in some square (address not named)", "quote": "he lives in some square or other", "object": null, "kind": "state", "knowers": ["Richard Enfield"], "para": "c01p012"},
+  {"subject": "the drawer of the cheque", "property": "free", "value": "very pink of the proprieties, a do-good man", "quote": "the very pink of the proprieties", "object": null, "kind": "trait", "knowers": ["Richard Enfield"], "para": "c01p010"},
+  {"subject": "the doctor", "property": "free", "value": "strong Edinburgh accent, unemotional apothecary", "quote": "a strong Edinburgh accent", "object": null, "kind": "trait", "knowers": ["Richard Enfield"], "para": "c01p008"},
+  {"subject": "Richard Enfield", "property": "event", "value": "story set about three o'clock of a black winter morning", "quote": "about three o'clock of a black winter morning", "object": null, "kind": "event", "knowers": [], "para": "c01p008"},
+  {"subject": "Hyde", "property": "appearance", "value": "displeasing, detestable, deformed somewhere, unspecified", "quote": "He must be deformed somewhere", "object": null, "kind": "trait", "knowers": ["Richard Enfield"], "para": "c01p022"},
+  {"subject": "Hyde", "property": "owns", "value": "still has the key, used it not a week ago", "quote": "he has it still. I saw him use it not a week ago", "object": "Black Mail House", "kind": "state", "knowers": ["Richard Enfield"], "para": "c01p026"},
+  {"subject": "Mr. Utterson", "property": "knows", "value": "already knows the name Hyde", "quote": "it is because I know it already", "object": null, "kind": "state", "knowers": ["Mr. Utterson"], "para": "c01p025"},
+  {"subject": "Richard Enfield", "property": "free", "value": "agreed with Utterson never to refer to the matter again", "quote": "Let us make a bargain never to refer to this again", "object": "Mr. Utterson", "kind": "event", "knowers": [], "para": "c01p027"}
+ ],
+ "questions_raised": [
+  "What is Hyde's name and nature?",
+  "Who drew the cheque, and why would he pay Hyde?",
+  "Why does Hyde have a key to the door?",
+  "Does the drawer of the cheque live at the door?"
+ ],
+ "answers_given": [
+  "Enfield says the man is named Hyde.",
+  "Enfield says the cheque was genuine.",
+  "Enfield says Hyde still has the key and used it recently.",
+  "Enfield says he will not ask questions on principle."
+ ]
+}

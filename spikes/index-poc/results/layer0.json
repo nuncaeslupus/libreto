@@ -1,0 +1,51 @@
+{
+ "candidates": {
+  "Utterson": 128,
+  "Sunday": 5,
+  "London": 12,
+  "Enfield": 18,
+  "Juggernaut": 2,
+  "Sawbones": 2,
+  "Satan": 3,
+  "Hyde": 72,
+  "Richard": 2,
+  "Jekyll": 65,
+  "Will": 4,
+  "Henry Jekyll": 27,
+  "Edward Hyde": 25,
+  "Cavendish Square": 3,
+  "Lanyon": 29,
+  "Soho": 7,
+  "Poole": 60,
+  "Is": 5,
+  "Harry": 3,
+  "Have": 8,
+  "Carew": 2,
+  "Guest": 9,
+  "Sir Danvers": 5,
+  "Messrs": 2,
+  "Maw": 2,
+  "Bradshaw": 2,
+  "January": 2
+ },
+ "score": {
+  "candidates": 27,
+  "gold": 12,
+  "gold_found": 12,
+  "recall": 1.0,
+  "candidate_precision": 0.63,
+  "missed": [],
+  "not_in_gold": [
+   "have",
+   "is",
+   "january",
+   "juggernaut",
+   "maw",
+   "messrs",
+   "satan",
+   "sawbones",
+   "sunday",
+   "will"
+  ]
+ }
+}

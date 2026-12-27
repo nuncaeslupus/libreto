@@ -1,0 +1,83 @@
+# Index proof of concept (2026-12-27)
+
+Throwaway test of the idea in `docs/design/index-spec.md`: can an index built chapter by
+chapter, without any model ever reading the whole book, answer questions about the book
+and catch its contradictions as well as a model that reads the whole book? Not product code.
+
+## How we prove it works
+
+1. **Planted errors.** We change a public-domain novel in a few places so it contradicts
+   itself (`prepare.py`, `SEEDS`). We know where every error is, so we can count what the
+   Index finds and how many false alarms it raises. No model can know these from memory.
+2. **An exam written before the run.** 15 questions with an answer key and its paragraphs
+   (`answer-key.json`), answered three ways: from the Index only (`ix.py` commands, never
+   the text), by a model that reads the whole book (baseline), and from memory with no
+   book (control). The control shows which questions really test the Index: a famous book
+   is answered from memory.
+3. **Cost.** Text sent to the model per question, Index against whole book.
+
+## Run
+
+```bash
+python3 prepare.py <literary-critic>/corpus/jekyll-hyde/text.txt WORK   # book + seeds
+python3 layer0.py WORK <literary-critic>/tests/fixtures/gold/jekyll-hyde.json
+# layer 1: one small-model call per chapter with scene-step.md -> WORK/cards/chNN.json
+python3 join.py WORK                                                    # entities, candidates
+# layer 2: one large-model call with judge-step.md -> verdicts.json, bookcard.md
+python3 ix.py WORK book                # the book card
+python3 ix.py WORK search WORDS...
+python3 ix.py WORK scene cNN
+python3 ix.py WORK entry NAME
+python3 ix.py WORK facts NAME [PROPERTY]
+python3 ix.py WORK paragraphs ID...      # at most 6
+```
+
+Models: layer 1 Haiku (one isolated call per chapter or two), layer 2, Prompter, baseline
+and control Sonnet. Book: Stevenson, *Jekyll and Hyde* (26k words, 10 chapters, English).
+
+## Results
+
+| Measure | Index | Whole book | Memory only |
+|---|---|---|---|
+| Exam, all 15 questions | 14.5/15 | 15/15 | 10/15 |
+| Exam, 5 questions about planted errors | 5/5 | 5/5 | 0/5 |
+| Planted contradictions found by the check (4 clear ones) | 3 | 4 | — |
+| False contradictions | 0 | 0 | — |
+| Real contradiction of the original found (letter dated 10 December, read 9 January) | no | yes | — |
+| Text sent to the model per question | ~1k tokens (57k chars of command results for 15 questions, book card included) | ~35k tokens (the whole book) | — |
+
+- **Counting.** Six planted sentences make four clear contradictions (S4 and S4b are the two
+  halves of one) plus S2, which is not counted (below). Q7 counts half: the Index answer
+  says the cheque was "signed with another, well-known name" without naming Jekyll.
+  `results/ix-log.jsonl` also holds the judge step's 7 `paragraphs` reads (25k chars),
+  which are not part of the exam.
+- **Names (layer 0, no AI):** all 12 characters of the gold list found; 63 % of candidates
+  are real names (layer 1 cleans the rest).
+- **Facts (layer 1):** 257 facts; all 6 planted sentences were extracted as facts.
+- **The miss:** "stabbed with a knife" (`cause_of_death`) against "clubbed with a cane"
+  (`weapon`) was never compared, because plain code only pairs facts with the same
+  property. The Prompter still answered it, and the book card listed it. Fix: related
+  properties (weapon, cause of death) or event facts must be compared too.
+- **Seed S2** (Lanyon "had lately moved" to Portman Square) was a badly planted error: it
+  reads as a move, and every model called it a change. Not counted.
+- **Dates are not compared**, so the Index missed a real slip in the original that the
+  whole-book reading caught.
+- **Extraction errors exist.** The chapter 10 card says the new salt was impure; its own
+  quoted fact (and the text) says the first supply was. The answer was still right because
+  the Prompter read the fact with its quote.
+- **Entity merging** by shared names is fragile: Lanyon and Jekyll merged until pronouns
+  like "I" were excluded; two different squares merged into one place. After the run, last-word merging was
+  limited to people (review of PR #56); the candidate list stays at 51.
+
+## What this does not prove yet
+
+- One short, famous, English book. The Index's expected gain is on long books, where a
+  whole-book reading no longer fits or costs too much; on 26k words both work.
+- The answer key and the grading were done by the same AI that ran the test.
+- Build cost is not measured: the subagent harness used here adds far more overhead than
+  the lean `claude -p` call of `spikes/ai-connection`.
+
+Next: a long Spanish novel (e.g. *Marianela*, 50k words, in literary-critic's corpus, or a
+longer one), 20+ planted errors of more kinds (dates, causes, places, relations), 40
+questions, and a blind test where the writer judges pairs of answers without knowing which
+came from the Index.

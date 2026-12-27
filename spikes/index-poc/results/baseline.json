@@ -1,0 +1,101 @@
+{
+ "answers": [
+  {
+   "n": 1,
+   "answer": "The text is inconsistent: c02p038 says Poole had come into the doctor's service only three years before, while Poole says he has been twenty years in the house (c08p031, repeated in c08p043)."
+  },
+  {
+   "n": 2,
+   "answer": "Lanyon's house is in Cavendish Square (c02p003, c09p004, c09p010). Later, c06p002 says he had lately moved his house and patients to Portman Square."
+  },
+  {
+   "n": 3,
+   "answer": "Incompatible: his eyes are a pale, washed-out grey (c02p017), but the maid remembers his black eyes (c04p001)."
+  },
+  {
+   "n": 4,
+   "answer": "He is repeatedly described as small or dwarfish (c02p017, c02p037, c04p008, c08p043, c10p006). However, c05p001 recalls him at the door as a tall, broad-shouldered man, which contradicts this."
+  },
+  {
+   "n": 5,
+   "answer": "Hyde clubbed him down with a heavy cane, trampled him and rained blows on him; the stick broke (c04p001, c04p002, c04p006). Yet c06p001 says he was stabbed with a knife that was never found."
+  },
+  {
+   "n": 6,
+   "answer": "A maid servant saw it from her upstairs window, sitting on her box under it, by the light of the full moon; she then fainted (c04p001)."
+  },
+  {
+   "n": 7,
+   "answer": "He agreed to a hundred pounds: about ten pounds in gold and a cheque on Coutts's, payable to bearer, for the balance, fetched from behind the door (c01p008). The cheque was drawn in Jekyll's name (c10p012) and proved genuine."
+  },
+  {
+   "n": 8,
+   "answer": "Edward Hyde, Jekyll's 'friend and benefactor', who inherits on Jekyll's death or on an unexplained absence of more than three months (c02p001)."
+  },
+  {
+   "n": 9,
+   "answer": "Hyde's letter and Jekyll's dinner invitation were in a remarkably similar hand, identical in many points and only differently sloped (c05p033); Utterson concluded Jekyll had forged for a murderer (c05p038)."
+  },
+  {
+   "n": 10,
+   "answer": "He declined rapidly, pale, wasted and terrified, saying he was doomed (c06p003, c06p004); he took to his bed a week later and was dead in under a fortnight (c06p012)."
+  },
+  {
+   "n": 11,
+   "answer": "Chapter 9, 'Dr. Lanyon's Narrative': Hyde drinks the mixture and turns into Henry Jekyll (c09p031, c09p032)."
+  },
+  {
+   "n": 12,
+   "answer": "Poole used an axe from the theatre to break down the red baize door; Utterson armed himself with the kitchen poker (c08p049, c08p061, c08p070)."
+  },
+  {
+   "n": 13,
+   "answer": "He lay contorted and still twitching, in clothes of the doctor's size, and was dead: he had killed himself with poison from a crushed phial, smelling of kernels (c08p072). A new will naming Utterson and a note from Jekyll lay on the desk, undestroyed (c08p087-c08p089)."
+  },
+  {
+   "n": 14,
+   "answer": "His original stock of the salt ran low and fresh supplies did not work; he concluded the first batch had contained an unknown impurity that gave the draught its power (c10p027)."
+  },
+  {
+   "n": 15,
+   "answer": "Dr. Lanyon, who watched Hyde turn into Jekyll and heard his confession (c09p032, c09p033), although he was dead by then. Apart from Jekyll himself, the text shows no one else who knew."
+  }
+ ],
+ "contradictions": [
+  {
+   "what": "How long Poole had served Dr. Jekyll: only three years before vs twenty years",
+   "paras": [
+    "c02p038",
+    "c08p031"
+   ]
+  },
+  {
+   "what": "Hyde's eye colour: pale washed-out grey vs black",
+   "paras": [
+    "c02p017",
+    "c04p001"
+   ]
+  },
+  {
+   "what": "Hyde's size: small (dwarfish) vs tall and broad-shouldered",
+   "paras": [
+    "c02p017",
+    "c05p001"
+   ]
+  },
+  {
+   "what": "Carew's death: clubbed and trampled with a stick vs stabbed with a knife",
+   "paras": [
+    "c04p001",
+    "c06p001"
+   ]
+  },
+  {
+   "what": "Date of Jekyll's letter to Lanyon: dated 10th December, but received 9 January and written the same day as Jekyll's January transformation",
+   "paras": [
+    "c09p002",
+    "c09p001"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "scene": "c03",
+ "summary": "A fortnight later, after one of Dr. Jekyll's dinners, Utterson stays behind. Jekyll grows pale at the mention of Hyde, refuses to discuss him, and asks Utterson to promise to look after Hyde's interests once Jekyll is gone. Utterson promises.",
+ "mode": "real",
+ "pov": "narrator",
+ "place": "Dr. Jekyll's house, the room by the fire after the dinner",
+ "story_time": "A fortnight later",
+ "entries": [
+  {"name": "Mr. Utterson", "kind": "person", "aliases": ["the lawyer", "the dry lawyer", "the latter"], "state": "Stays behind after the dinner, raises the will and Hyde, and gives his promise to Jekyll."},
+  {"name": "Dr. Jekyll", "kind": "person", "aliases": ["the doctor", "Jekyll", "Henry Jekyll"], "state": "Host of the dinner; uneasy and defensive about Hyde, asks Utterson to protect Hyde."},
+  {"name": "Lanyon", "kind": "person", "aliases": ["that hide-bound pedant"], "state": "Mentioned only: Jekyll calls him a pedant and disappointing."},
+  {"name": "Hyde", "kind": "person", "aliases": ["young Hyde", "Mr. Hyde", "that young man"], "state": "Mentioned only: Utterson has heard about him; Jekyll says Hyde was rude to Utterson."}
+ ],
+ "facts": [
+  {"subject": "Dr. Jekyll", "property": "appearance", "value": "large, well-made, smooth-faced man of fifty", "quote": "a large, well-made, smooth-faced man of fifty", "object": null, "kind": "trait", "knowers": [], "para": "c03p001"},
+  {"subject": "Dr. Jekyll", "property": "age", "value": "fifty", "quote": "a large, well-made, smooth-faced man of fifty", "object": null, "kind": "trait", "knowers": [], "para": "c03p001"},
+  {"subject": "Mr. Utterson", "property": "occupation", "value": "lawyer", "quote": "the dry lawyer", "object": null, "kind": "trait", "knowers": [], "para": "c03p001"},
+  {"subject": "Dr. Jekyll", "property": "relation", "value": "sincere and warm affection for Utterson", "quote": "a sincere and warm affection", "object": "Mr. Utterson", "kind": "relation", "knowers": [], "para": "c03p001"},
+  {"subject": "Dr. Jekyll", "property": "event", "value": "gave a dinner for five or six old cronies", "quote": "the doctor gave one of his pleasant dinners", "object": null, "kind": "event", "knowers": [], "para": "c03p001"},
+  {"subject": "Mr. Utterson", "property": "event", "value": "a fortnight after the earlier talk, stays behind after the dinner", "quote": "a fortnight later, by excellent good fortune", "object": null, "kind": "event", "knowers": [], "para": "c03p001"},
+  {"subject": "Dr. Jekyll", "property": "will_heir", "value": "a will that Utterson disapproves of", "quote": "You know that will of yours?", "object": "Mr. Utterson", "kind": "event", "knowers": [], "para": "c03p002"},
+  {"subject": "Dr. Jekyll", "property": "free text", "value": "calls Lanyon a hide-bound pedant and disappointment", "quote": "that hide-bound pedant, Lanyon", "object": "Lanyon", "kind": "trait", "knowers": [], "para": "c03p003"},
+  {"subject": "Mr. Utterson", "property": "knows", "value": "has been learning about Hyde", "quote": "I have been learning something of young Hyde", "object": "Hyde", "kind": "event", "knowers": [], "para": "c03p006"},
+  {"subject": "Dr. Jekyll", "property": "health", "value": "face pale to the lips, a blackness about the eyes at the mention of Hyde", "quote": "grew pale to the very lips, and there came a blackness about his eyes", "object": null, "kind": "state", "knowers": [], "para": "c03p007"},
+  {"subject": "Mr. Utterson", "property": "free text", "value": "says what he heard about Hyde was abominable", "quote": "What I heard was abominable", "object": "Hyde", "kind": "event", "knowers": [], "para": "c03p008"},
+  {"subject": "Dr. Jekyll", "property": "relation", "value": "claims he can be rid of Hyde whenever he chooses", "quote": "the moment I choose, I can be rid of Mr. Hyde", "object": "Hyde", "kind": "relation", "knowers": [], "para": "c03p011"},
+  {"subject": "Dr. Jekyll", "property": "free text", "value": "asks Utterson to let the private matter sleep", "quote": "this is a private matter, and I beg of you to let it sleep", "object": null, "kind": "event", "knowers": [], "para": "c03p011"},
+  {"subject": "Hyde", "property": "free text", "value": "was rude to Utterson when they met", "quote": "I know you have seen him; he told me so; and I fear he was rude", "object": "Mr. Utterson", "kind": "event", "knowers": ["Dr. Jekyll"], "para": "c03p014"},
+  {"subject": "Hyde", "property": "age", "value": "young", "quote": "that young man", "object": null, "kind": "trait", "knowers": [], "para": "c03p014"},
+  {"subject": "Dr. Jekyll", "property": "relation", "value": "takes a great interest in Hyde; wants Utterson to get Hyde his rights", "quote": "I have really a very great interest in poor Hyde", "object": "Hyde", "kind": "relation", "knowers": [], "para": "c03p014"},
+  {"subject": "Mr. Utterson", "property": "relation", "value": "does not expect ever to like Hyde", "quote": "I can't pretend that I shall ever like him", "object": "Hyde", "kind": "state", "knowers": [], "para": "c03p015"},
+  {"subject": "Mr. Utterson", "property": "event", "value": "promises Jekyll to help Hyde after Jekyll is gone", "quote": "Well, I promise", "object": "Dr. Jekyll", "kind": "event", "knowers": ["Dr. Jekyll"], "para": "c03p017"}
+ ],
+ "questions_raised": ["What is in Jekyll's will, and why does it distress him?", "Why does Jekyll care so much about Hyde?", "What did Utterson hear about Hyde?"],
+ "answers_given": ["Jekyll says he can be rid of Hyde whenever he chooses.", "Utterson promises to look after Hyde's rights after Jekyll is gone."]
+}
