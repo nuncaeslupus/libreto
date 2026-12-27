@@ -24,7 +24,12 @@ python3 layer0.py WORK <literary-critic>/tests/fixtures/gold/jekyll-hyde.json
 # layer 1: one small-model call per chapter with scene-step.md -> WORK/cards/chNN.json
 python3 join.py WORK                                                    # entities, candidates
 # layer 2: one large-model call with judge-step.md -> verdicts.json, bookcard.md
-python3 ix.py WORK book | search WORDS | scene cNN | entry NAME | facts NAME [PROP] | paragraphs IDS
+python3 ix.py WORK book                # the book card
+python3 ix.py WORK search WORDS...
+python3 ix.py WORK scene cNN
+python3 ix.py WORK entry NAME
+python3 ix.py WORK facts NAME [PROPERTY]
+python3 ix.py WORK paragraphs ID...      # at most 6
 ```
 
 Models: layer 1 Haiku (one isolated call per chapter or two), layer 2, Prompter, baseline
@@ -34,13 +39,18 @@ and control Sonnet. Book: Stevenson, *Jekyll and Hyde* (26k words, 10 chapters, 
 
 | Measure | Index | Whole book | Memory only |
 |---|---|---|---|
-| Exam, all 15 questions | 15/15 | 15/15 | 10/15 |
+| Exam, all 15 questions | 14.5/15 | 15/15 | 10/15 |
 | Exam, 5 questions about planted errors | 5/5 | 5/5 | 0/5 |
-| Planted contradictions found by the check (5 clear ones) | 4 | 4 | — |
+| Planted contradictions found by the check (4 clear ones) | 3 | 4 | — |
 | False contradictions | 0 | 0 | — |
 | Real contradiction of the original found (letter dated 10 December, read 9 January) | no | yes | — |
-| Text sent to the model per question | ~1.4k tokens (82k chars / 15 questions + book card) | ~35k tokens (the whole book) | — |
+| Text sent to the model per question | ~1k tokens (57k chars of command results for 15 questions, book card included) | ~35k tokens (the whole book) | — |
 
+- **Counting.** Six planted sentences make four clear contradictions (S4 and S4b are the two
+  halves of one) plus S2, which is not counted (below). Q7 counts half: the Index answer
+  says the cheque was "signed with another, well-known name" without naming Jekyll.
+  `results/ix-log.jsonl` also holds the judge step's 7 `paragraphs` reads (25k chars),
+  which are not part of the exam.
 - **Names (layer 0, no AI):** all 12 characters of the gold list found; 63 % of candidates
   are real names (layer 1 cleans the rest).
 - **Facts (layer 1):** 257 facts; all 6 planted sentences were extracted as facts.
@@ -52,8 +62,12 @@ and control Sonnet. Book: Stevenson, *Jekyll and Hyde* (26k words, 10 chapters, 
   reads as a move, and every model called it a change. Not counted.
 - **Dates are not compared**, so the Index missed a real slip in the original that the
   whole-book reading caught.
+- **Extraction errors exist.** The chapter 10 card says the new salt was impure; its own
+  quoted fact (and the text) says the first supply was. The answer was still right because
+  the Prompter read the fact with its quote.
 - **Entity merging** by shared names is fragile: Lanyon and Jekyll merged until pronouns
-  like "I" were excluded; two different squares merged into one place.
+  like "I" were excluded; two different squares merged into one place. After the run, last-word merging was
+  limited to people (review of PR #56); the candidate list stays at 51.
 
 ## What this does not prove yet
 

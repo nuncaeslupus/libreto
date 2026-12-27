@@ -33,7 +33,7 @@ SEEDS = [
 ]
 
 def main(src, out):
-    paras = [p.strip() for p in Path(src).read_text().split("\n\n") if p.strip()]
+    paras = [p.strip() for p in Path(src).read_text(encoding="utf-8").split("\n\n") if p.strip()]
     for sid, anchor, add, _ in SEEDS:
         hits = [i for i, p in enumerate(paras) if anchor in p.replace("\n", " ")]
         assert len(hits) == 1, (sid, hits)
@@ -55,9 +55,9 @@ def main(src, out):
             lines.append(f"[{pid}] {p}")
             for sid, _, add, _ in SEEDS:
                 if add in p: seeds_at[sid] = pid
-        (out / "book" / f"ch{c['n']:02d}.txt").write_text(f"# {c['title']}\n\n" + "\n\n".join(lines) + "\n")
+        (out / "book" / f"ch{c['n']:02d}.txt").write_text(f"# {c['title']}\n\n" + "\n\n".join(lines) + "\n", encoding="utf-8")
     truth = [{"id": s, "added": a, "conflicts_with": w, "para": seeds_at[s]} for s, _, a, w in SEEDS]
-    (out / "seeds.json").write_text(json.dumps(truth, indent=1))
+    (out / "seeds.json").write_text(json.dumps(truth, indent=1), encoding="utf-8")
     print("chapters", len(book), "paras", sum(len(c["paras"]) for c in book), "seeds", seeds_at)
 
 main(*sys.argv[1:])

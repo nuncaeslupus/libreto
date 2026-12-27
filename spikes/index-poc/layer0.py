@@ -18,7 +18,7 @@ def norm(s):
 
 def paragraphs(work):
     for f in sorted((Path(work) / "book").glob("ch*.txt")):
-        for m in re.finditer(r"^\[(c\d+p\d+)\] (.*)$", f.read_text(), re.M):
+        for m in re.finditer(r"^\[(c\d+p\d+)\] (.*)$", f.read_text(encoding="utf-8"), re.M):
             yield m.group(1), m.group(2)
 
 def candidates(work):
@@ -38,7 +38,7 @@ def candidates(work):
 
 def main(work, gold):
     cand = candidates(work)
-    gold = json.load(open(gold))["entities"]
+    gold = json.loads(Path(gold).read_text(encoding="utf-8"))["entities"]
     gforms = {e["name"]: {norm(a) for a in e["aliases"] + [e["name"]] if a[0].isupper()} for e in gold}
     cnorm = {norm(c) for c in cand}
     found = [n for n, fs in gforms.items() if fs & cnorm]
@@ -48,7 +48,7 @@ def main(work, gold):
            "candidate_precision": round(len(hit_forms) / len(cnorm), 3),
            "missed": sorted(set(gforms) - set(found)),
            "not_in_gold": sorted(cnorm - hit_forms)}
-    (Path(work) / "layer0.json").write_text(json.dumps({"candidates": cand, "score": res}, indent=1))
+    (Path(work) / "layer0.json").write_text(json.dumps({"candidates": cand, "score": res}, indent=1), encoding="utf-8")
     print(json.dumps(res))
 
 main(*sys.argv[1:])

@@ -11,18 +11,17 @@ LIMIT = 4000  # characters per result, as the spec's "every result has a size li
 def load(work):
     paras = {}
     for f in sorted((work / "book").glob("ch*.txt")):
-        for m in re.finditer(r"^\[(c\d+p\d+)\] (.*)$", f.read_text(), re.M):
+        for m in re.finditer(r"^\[(c\d+p\d+)\] (.*)$", f.read_text(encoding="utf-8"), re.M):
             paras[m.group(1)] = m.group(2)
-    cards = {json.loads(f.read_text())["scene"][:3]: json.loads(f.read_text()) for f in sorted((work / "cards").glob("ch*.json"))}
-    return paras, cards, json.loads((work / "joined.json").read_text())
+    cards = {json.loads(f.read_text(encoding="utf-8"))["scene"][:3]: json.loads(f.read_text(encoding="utf-8")) for f in sorted((work / "cards").glob("ch*.json"))}
+    return paras, cards, json.loads((work / "joined.json").read_text(encoding="utf-8"))
 
-def norm(s):
-    return " ".join(w for w in re.findall(r"\w+", s.lower()) if w not in {"mr", "dr", "sir", "the", "mrs", "miss"})
+from join import norm  # one normalization for join and lookup
 
 def run(work, cmd, args):
     paras, cards, joined = load(work)
     if cmd == "book":
-        return (work / "bookcard.md").read_text()
+        return (work / "bookcard.md").read_text(encoding="utf-8")
     if cmd == "search":
         ws = [norm(a) for a in args]
         hits = [(p, t) for p, t in paras.items() if all(w in norm(t) for w in ws)]
@@ -45,12 +44,13 @@ def run(work, cmd, args):
         head = f"entry {key}; forms {sorted(forms)}; appears in {apps}\n" + ("\n".join(states) + "\n" if cmd == "entry" else "")
         return head + "\n".join(out)
     if cmd == "paragraphs":
-        return "\n\n".join(f"[{p}] {paras.get(p, '(no such paragraph)')}" for p in args[:6])
+        more = f"\n[cut: only the first 6 of {len(args)} paragraphs]" if len(args) > 6 else ""
+        return "\n\n".join(f"[{p}] {paras.get(p, '(no such paragraph)')}" for p in args[:6]) + more
     return "unknown command"
 
 if __name__ == "__main__":
     work = Path(sys.argv[1]); res = run(work, sys.argv[2], sys.argv[3:])
     cut = len(res) > LIMIT
     print(res[:LIMIT] + ("\n[cut: result over the size limit]" if cut else ""))
-    with open(work / "ix-log.jsonl", "a") as log:
+    with open(work / "ix-log.jsonl", "a", encoding="utf-8") as log:
         log.write(json.dumps({"t": time.time(), "cmd": sys.argv[2:], "chars": min(len(res), LIMIT)}) + "\n")

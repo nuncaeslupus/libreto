@@ -15,7 +15,7 @@ def norm(s):
 
 def main(work):
     work = Path(work)
-    cards = [json.loads(f.read_text()) for f in sorted((work / "cards").glob("ch*.json"))]
+    cards = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((work / "cards").glob("ch*.json"))]
     parent = {}
     def find(x):
         parent.setdefault(x, x)
@@ -31,8 +31,9 @@ def main(work):
             for f in forms[1:]:
                 union(f, forms[0])
             # 'henry jekyll' ~ 'jekyll': join a multiword name with its last word
-            for f in forms:
-                if " " in f: union(f.split()[-1], f)
+            if e.get("kind") == "person":
+                for f in forms:
+                    if " " in f: union(f.split()[-1], f)
     def ent(subject):
         n = norm(subject)
         if n in parent or n.split()[-1:] and n.split()[-1] in parent:
@@ -56,8 +57,9 @@ def main(work):
     ents = defaultdict(set)
     for x in list(parent): ents[find(x)].add(x)
     out = {"entities": {k: sorted(v) for k, v in ents.items()}, "candidates": cand}
-    (work / "joined.json").write_text(json.dumps(out, indent=1))
+    (work / "joined.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("entities", len(ents), "fact groups", len(groups), "candidates", len(cand))
     for k, v in sorted(ents.items(), key=lambda kv: -len(kv[1]))[:6]: print(" ", k, sorted(v)[:8])
 
-main(*sys.argv[1:])
+if __name__ == "__main__":
+    main(*sys.argv[1:])
