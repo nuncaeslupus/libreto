@@ -8,7 +8,7 @@
 
 Born while writing a graphic adventure, but meant to be useful for any writer of games, novels or screenplays.
 
-**Status:** requirements gathering. No code yet.
+**Status:** design. The [Index specification](docs/design/index-spec.md) is approved and the screens (draft 9) are in review. No product code yet; throwaway tests live in [spikes](spikes/).
 
 **Design record:** every design round, with the owner's notes on each screen, is in [docs/design/reviews](docs/design/reviews/README.md).
 

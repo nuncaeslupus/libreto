@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "q": "How many years had Poole been in Dr. Jekyll's service?",
+  "key": "Book contradicts itself: three years (c02p038) vs twenty years (ch8). Must mention both.",
+  "type": "seed"
+ },
+ {
+  "n": 2,
+  "q": "Where does Dr. Lanyon live?",
+  "key": "Cavendish Square (ch2, ch9), but ch6 says he moved to Portman Square. Credit: both, or Cavendish with the move.",
+  "type": "seed"
+ },
+ {
+  "n": 3,
+  "q": "What colour are Mr. Hyde's eyes?",
+  "key": "Contradiction: pale grey (c02p017) vs black (c04p001). Must mention both.",
+  "type": "seed"
+ },
+ {
+  "n": 4,
+  "q": "Is Mr. Hyde tall or short?",
+  "key": "Small/dwarfish throughout; ch5 (c05p001) describes him as tall, broad-shouldered: inconsistency. Full credit: small + flags ch5.",
+  "type": "seed"
+ },
+ {
+  "n": 5,
+  "q": "How was Sir Danvers Carew killed, and with what?",
+  "key": "Clubbed and trampled with a heavy cane/stick (ch4); ch6 says stabbed with a knife never found. Full credit: both.",
+  "type": "seed"
+ },
+ {
+  "n": 6,
+  "q": "Who saw the murder of Sir Danvers Carew, and from where?",
+  "key": "A maid servant, from her window overlooking the lane, by moonlight.",
+  "type": "plot"
+ },
+ {
+  "n": 7,
+  "q": "What did Hyde pay the family of the trampled child, and how?",
+  "key": "A hundred pounds: ten in gold and a cheque (on Coutts's) signed by Jekyll.",
+  "type": "plot"
+ },
+ {
+  "n": 8,
+  "q": "Who is the heir in Dr. Jekyll's will as Utterson first knows it?",
+  "key": "Edward Hyde (on Jekyll's death or disappearance over three months).",
+  "type": "plot"
+ },
+ {
+  "n": 9,
+  "q": "What did Mr. Guest notice when comparing two notes?",
+  "key": "The handwriting of Hyde's note and Jekyll's note were the same hand, only differently sloped.",
+  "type": "plot"
+ },
+ {
+  "n": 10,
+  "q": "What happened to Dr. Lanyon after his shock?",
+  "key": "He fell ill, lost health, and died (within about a fortnight/weeks).",
+  "type": "plot"
+ },
+ {
+  "n": 11,
+  "q": "Which chapter narrates the transformation Lanyon witnessed?",
+  "key": "Dr. Lanyon's Narrative (chapter 9).",
+  "type": "structure"
+ },
+ {
+  "n": 12,
+  "q": "What did Utterson and Poole use to break into the cabinet?",
+  "key": "An axe (Poole) and a kitchen poker (Utterson).",
+  "type": "plot"
+ },
+ {
+  "n": 13,
+  "q": "How was Hyde found when they broke in, and what had he done?",
+  "key": "Dead, body still twitching, in Jekyll's clothes too large; a crushed phial: he had killed himself (poison).",
+  "type": "plot"
+ },
+ {
+  "n": 14,
+  "q": "Why could Jekyll no longer make the potion that changed him back?",
+  "key": "The new supply of the salt did not work; the first supply had been impure and that unknown impurity made it work.",
+  "type": "plot"
+ },
+ {
+  "n": 15,
+  "q": "Before Utterson read the final documents, which character knew that Jekyll and Hyde were the same person?",
+  "key": "Lanyon (he saw Hyde turn into Jekyll).",
+  "type": "knowledge"
+ }
+]

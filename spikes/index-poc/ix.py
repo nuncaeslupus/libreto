@@ -1,0 +1,56 @@
+"""The Index commands of spec 11.1, over a built test index. Every call is logged with its size.
+
+usage: python3 ix.py <workdir> search WORDS... | scene cNN | entry NAME | facts NAME [PROPERTY]
+                               | paragraphs ID... | book
+"""
+import json, re, sys, time
+from pathlib import Path
+
+LIMIT = 4000  # characters per result, as the spec's "every result has a size limit"
+
+def load(work):
+    paras = {}
+    for f in sorted((work / "book").glob("ch*.txt")):
+        for m in re.finditer(r"^\[(c\d+p\d+)\] (.*)$", f.read_text(), re.M):
+            paras[m.group(1)] = m.group(2)
+    cards = {json.loads(f.read_text())["scene"][:3]: json.loads(f.read_text()) for f in sorted((work / "cards").glob("ch*.json"))}
+    return paras, cards, json.loads((work / "joined.json").read_text())
+
+def norm(s):
+    return " ".join(w for w in re.findall(r"\w+", s.lower()) if w not in {"mr", "dr", "sir", "the", "mrs", "miss"})
+
+def run(work, cmd, args):
+    paras, cards, joined = load(work)
+    if cmd == "book":
+        return (work / "bookcard.md").read_text()
+    if cmd == "search":
+        ws = [norm(a) for a in args]
+        hits = [(p, t) for p, t in paras.items() if all(w in norm(t) for w in ws)]
+        return f"{len(hits)} paragraphs\n" + "\n".join(f"[{p}] {t[:240]}" for p, t in hits[:12])
+    if cmd == "scene":
+        c = dict(cards[args[0][:3]]); c.pop("facts", None)
+        return json.dumps(c, ensure_ascii=False)
+    if cmd in ("entry", "facts"):
+        n = norm(args[0]); key = next((k for k, v in joined["entities"].items() if n in v or n.split()[-1] in v), n)
+        forms = set(joined["entities"].get(key, [n]))
+        prop = args[1] if cmd == "facts" and len(args) > 1 else None
+        out = []
+        for c in cards.values():
+            for f in c["facts"]:
+                if norm(f["subject"]) in forms or norm(f["subject"]).split()[-1:] and norm(f["subject"]).split()[-1] in forms:
+                    if prop is None or f["property"] == prop:
+                        out.append(f"{f['para']} {f['property']}: {f['value']} — \"{f['quote']}\"")
+        apps = [k for k, c in cards.items() if any(norm(e["name"]) in forms for e in c["entries"])]
+        states = [f"{k}: {e['state']}" for k, c in cards.items() for e in c["entries"] if norm(e["name"]) in forms]
+        head = f"entry {key}; forms {sorted(forms)}; appears in {apps}\n" + ("\n".join(states) + "\n" if cmd == "entry" else "")
+        return head + "\n".join(out)
+    if cmd == "paragraphs":
+        return "\n\n".join(f"[{p}] {paras.get(p, '(no such paragraph)')}" for p in args[:6])
+    return "unknown command"
+
+if __name__ == "__main__":
+    work = Path(sys.argv[1]); res = run(work, sys.argv[2], sys.argv[3:])
+    cut = len(res) > LIMIT
+    print(res[:LIMIT] + ("\n[cut: result over the size limit]" if cut else ""))
+    with open(work / "ix-log.jsonl", "a") as log:
+        log.write(json.dumps({"t": time.time(), "cmd": sys.argv[2:], "chars": min(len(res), LIMIT)}) + "\n")

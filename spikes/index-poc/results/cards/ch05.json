@@ -1,0 +1,42 @@
+{
+ "scene": "c05",
+ "summary": "In the late afternoon, Utterson visits Jekyll in his laboratory. Jekyll looks deathly sick and swears he will never see Hyde again. He shows Utterson a letter signed Edward Hyde. Utterson later compares its hand with Jekyll's note through his clerk Guest, who finds the two hands nearly identical, and locks the letter in his safe.",
+ "mode": "real",
+ "pov": "narrator",
+ "place": "Dr. Jekyll's laboratory and cabinet at the back of the house; then Utterson's own hearth",
+ "story_time": "Late afternoon of the day the murder news spread; the evening of the same day",
+ "entries": [
+  {"name": "Mr. Utterson", "kind": "person", "aliases": ["the lawyer", "the visitor"], "state": "Presses Jekyll about Hyde, reads the letter, and privately compares its hand with Jekyll's note."},
+  {"name": "Dr. Jekyll", "kind": "person", "aliases": ["the doctor", "Jekyll", "Henry Jekyll"], "state": "Sick and feverish; swears he is done with Hyde and gives Utterson the letter."},
+  {"name": "Hyde", "kind": "person", "aliases": ["Edward Hyde", "he", "the writer"], "state": "Not present; the letter is signed by him, and Utterson recalls him at the door."},
+  {"name": "Poole", "kind": "person", "aliases": ["the butler", "the servant"], "state": "Jekyll's servant; says no letter came except by post."},
+  {"name": "Mr. Guest", "kind": "person", "aliases": ["Guest", "the clerk", "his head clerk"], "state": "Utterson's head clerk, a student of handwriting who compares the letter with Jekyll's note."},
+  {"name": "Sir Danvers Carew", "kind": "person", "aliases": ["Carew"], "state": "Dead; Utterson's client; his murder is in the newspapers as the murder of an M.P."},
+  {"name": "the letter", "kind": "object", "aliases": ["the note", "the document"], "state": "Signed Edward Hyde; kept by Utterson in his safe from that night."},
+  {"name": "the laboratory", "kind": "place", "aliases": ["the cabinet", "the dissecting rooms", "the building at the bottom of the garden"], "state": "Former theatre at the end of the garden; Jekyll's cabinet lies behind a red baize door."}
+ ],
+ "facts": [
+  {"subject": "Dr. Jekyll", "property": "health", "value": "looking deathly sick, voice changed", "quote": "looking deathly sick", "object": null, "kind": "state", "knowers": [], "para": "c05p001"},
+  {"subject": "Dr. Jekyll", "property": "owns", "value": "the house, bought from the heirs of a celebrated surgeon", "quote": "The doctor had bought the house from the heirs of a celebrated surgeon", "object": null, "kind": "event", "knowers": [], "para": "c05p001"},
+  {"subject": "the laboratory", "property": "appearance", "value": "dingy and windowless", "quote": "the dingy, windowless structure", "object": null, "kind": "trait", "knowers": [], "para": "c05p001"},
+  {"subject": "the laboratory", "property": "appearance", "value": "cabinet looks onto the court by three dusty windows barred with iron", "quote": "three dusty windows barred with iron", "object": null, "kind": "trait", "knowers": [], "para": "c05p001"},
+  {"subject": "Hyde", "property": "height", "value": "tall, broad-shouldered (as Utterson recalls him at the door)", "quote": "a tall, broad-shouldered man who had stooped to look at him", "object": null, "kind": "trait", "knowers": [], "para": "c05p001"},
+  {"subject": "Dr. Jekyll", "property": "relation", "value": "vows he will never set eyes on Hyde again", "quote": "I will never set eyes on him again", "object": "Hyde", "kind": "event", "knowers": [], "para": "c05p005"},
+  {"subject": "Dr. Jekyll", "property": "knows", "value": "claims certainty about Hyde's fate that he cannot share", "quote": "I have grounds for certainty that I cannot share with any one", "object": "Hyde", "kind": "state", "knowers": [], "para": "c05p007"},
+  {"subject": "the letter", "property": "handwriting", "value": "odd, upright hand, signed Edward Hyde", "quote": "written in an odd, upright hand and signed 'Edward Hyde'", "object": "Hyde", "kind": "trait", "knowers": [], "para": "c05p011"},
+  {"subject": "the letter", "property": "free text", "value": "says Jekyll need not fear for his safety; Hyde has means of escape", "quote": "need labour under no alarm for his safety", "object": "Dr. Jekyll", "kind": "event", "knowers": [], "para": "c05p011"},
+  {"subject": "the letter", "property": "free text", "value": "envelope burned; no postmark; note was handed in", "quote": "But it bore no postmark. The note was handed in.", "object": null, "kind": "event", "knowers": [], "para": "c05p013"},
+  {"subject": "Mr. Hyde", "property": "free text", "value": "dictated the will's terms about Jekyll's disappearance", "quote": "it was Hyde who dictated the terms in your will about that disappearance", "object": "Dr. Jekyll", "kind": "relation", "knowers": [], "para": "c05p016"},
+  {"subject": "Poole", "property": "occupation", "value": "Jekyll's servant who admits visitors", "quote": "where he was at once admitted by Poole", "object": "Dr. Jekyll", "kind": "trait", "knowers": [], "para": "c05p001"},
+  {"subject": "the letter", "property": "event", "value": "nothing came in except by post; Poole says the only other items were circulars", "quote": "and only circulars by that", "object": null, "kind": "event", "knowers": ["Poole"], "para": "c05p020"},
+  {"subject": "Mr. Guest", "property": "occupation", "value": "Utterson's head clerk", "quote": "Mr. Guest, his head clerk", "object": "Mr. Utterson", "kind": "trait", "knowers": [], "para": "c05p022"},
+  {"subject": "Mr. Guest", "property": "free text", "value": "a great student and critic of handwriting", "quote": "a great student and critic of handwriting", "object": null, "kind": "trait", "knowers": [], "para": "c05p022"},
+  {"subject": "the letter", "property": "handwriting", "value": "same hand as Jekyll's note in many points, only differently sloped", "quote": "the two hands are in many points identical: only differently sloped", "object": "Dr. Jekyll", "kind": "event", "knowers": ["Mr. Guest"], "para": "c05p033"},
+  {"subject": "Sir Danvers Carew", "property": "relation", "value": "Utterson's client", "quote": "Carew was my client, but so are you", "object": "Mr. Utterson", "kind": "relation", "knowers": [], "para": "c05p004"},
+  {"subject": "Sir Danvers Carew", "property": "occupation", "value": "M.P.", "quote": "Shocking murder of an M.P.", "object": null, "kind": "trait", "knowers": [], "para": "c05p021"},
+  {"subject": "the letter", "property": "owns", "value": "locked by Utterson in his safe that night", "quote": "he locked the note into his safe", "object": "Mr. Utterson", "kind": "event", "knowers": [], "para": "c05p038"},
+  {"subject": "Mr. Utterson", "property": "free text", "value": "calls Jekyll's supposed handwriting link to a murderer 'forging for a murderer'", "quote": "Henry Jekyll forge for a murderer!", "object": "Dr. Jekyll", "kind": "event", "knowers": [], "para": "c05p038"}
+ ],
+ "questions_raised": ["Did the letter come through the laboratory door?", "Is the letter in Jekyll's own hand?", "Where is Hyde, and what is his hold over Jekyll?"],
+ "answers_given": ["Jekyll says he is done with Hyde and that Hyde will never be heard of again.", "Guest finds the letter's hand closely resembles Jekyll's."]
+}

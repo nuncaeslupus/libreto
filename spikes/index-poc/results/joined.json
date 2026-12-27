@@ -1,0 +1,947 @@
+{
+ "entities": {
+  "utterson": [
+   "utterson"
+  ],
+  "richard enfield": [
+   "enfield",
+   "richard",
+   "richard enfield"
+  ],
+  "doctor": [
+   "doctor",
+   "sawbones"
+  ],
+  "drawer cheque": [
+   "cheque",
+   "drawer cheque"
+  ],
+  "house in square": [
+   "black mail house",
+   "cavendish square",
+   "house",
+   "house in square",
+   "jekyll s house",
+   "lanyon s house",
+   "portman square",
+   "square"
+  ],
+  "lanyon": [
+   "lanyon"
+  ],
+  "henry jekyll": [
+   "harry",
+   "henry jekyll",
+   "jekyll"
+  ],
+  "edward hyde": [
+   "edward hyde",
+   "hyde"
+  ],
+  "jekyll s will": [
+   "jekyll s will",
+   "will"
+  ],
+  "danvers carew": [
+   "carew",
+   "danvers carew"
+  ],
+  "inspector newcomen": [
+   "inspector newcomen",
+   "newcomen"
+  ],
+  "old woman": [
+   "housekeeper",
+   "hyde s housekeeper",
+   "old woman",
+   "woman"
+  ],
+  "cheque book": [
+   "book",
+   "cheque book"
+  ],
+  "house in soho": [
+   "house in soho",
+   "hyde s house in soho",
+   "soho"
+  ],
+  "guest": [
+   "guest"
+  ],
+  "danvers": [
+   "danvers"
+  ],
+  "poole": [
+   "poole"
+  ],
+  "cabinet over laboratory": [
+   "cabinet over laboratory",
+   "laboratory"
+  ],
+  "sealed packet": [
+   "packet",
+   "sealed packet"
+  ],
+  "hotel in portland street": [
+   "by street",
+   "hotel in portland street",
+   "street"
+  ],
+  "middle window": [
+   "middle window",
+   "window"
+  ],
+  "messrs maw": [
+   "maw",
+   "maw s",
+   "messrs maw",
+   "s"
+  ],
+  "by street door": [
+   "by street door",
+   "door"
+  ],
+  "locksmith and carpenter": [
+   "carpenter",
+   "locksmith and carpenter"
+  ],
+  "laboratory cabinet": [
+   "cabinet",
+   "jekyll s cabinet",
+   "laboratory cabinet"
+  ],
+  "press marked e": [
+   "e",
+   "press marked e"
+  ],
+  "bradshaw": [
+   "bradshaw"
+  ],
+  "passer by": [
+   "by",
+   "passer by"
+  ],
+  "regent s park": [
+   "park",
+   "regent s park"
+  ]
+ },
+ "candidates": [
+  {
+   "entity": "house in square",
+   "property": "appearance",
+   "a": {
+    "value": "two storeys high, showing no window, only a door below",
+    "quote": "It was two storeys high; showed no window, nothing but a door",
+    "para": "c01p004",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "three windows on the court on the first floor, none below, always shut but clean",
+    "quote": "There are three windows looking on the court on the first floor",
+    "para": "c01p016",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "house in square",
+   "property": "appearance",
+   "a": {
+    "value": "door has neither bell nor knocker",
+    "quote": "equipped with neither bell nor knocker",
+    "para": "c01p004",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "three windows on the court on the first floor, none below, always shut but clean",
+    "quote": "There are three windows looking on the court on the first floor",
+    "para": "c01p016",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "displeasing, detestable, deformed somewhere, unspecified",
+    "quote": "He must be deformed somewhere",
+    "para": "c01p022",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "small and very plainly dressed",
+    "quote": "He was small and very plainly dressed",
+    "para": "c02p017",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "displeasing, detestable, deformed somewhere, unspecified",
+    "quote": "He must be deformed somewhere",
+    "para": "c01p022",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "pale and dwarfish",
+    "quote": "Mr. Hyde was pale and dwarfish",
+    "para": "c02p037",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "displeasing, detestable, deformed somewhere, unspecified",
+    "quote": "He must be deformed somewhere",
+    "para": "c01p022",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "clothes far too large, of the doctor's bigness",
+    "quote": "clothes far too large for him",
+    "para": "c08p072",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "displeasing, detestable, deformed somewhere, unspecified",
+    "quote": "He must be deformed somewhere",
+    "para": "c01p022",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "clothes enormously too large for him",
+    "quote": "enormously too large for him in every measurement",
+    "para": "c09p016",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "displeasing, detestable, deformed somewhere, unspecified",
+    "quote": "He must be deformed somewhere",
+    "para": "c01p022",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "lean, corded, knuckly, dusky pallor, hairy hand",
+    "quote": "lean, corder, knuckly, of a dusky pallor",
+    "para": "c10p013",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "displeasing, detestable, deformed somewhere, unspecified",
+    "quote": "He must be deformed somewhere",
+    "para": "c01p022",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "face shows evil, deformity and decay",
+    "quote": "an imprint of deformity and decay",
+    "para": "c10p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "small and very plainly dressed",
+    "quote": "He was small and very plainly dressed",
+    "para": "c02p017",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "pale and dwarfish",
+    "quote": "Mr. Hyde was pale and dwarfish",
+    "para": "c02p037",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "small and very plainly dressed",
+    "quote": "He was small and very plainly dressed",
+    "para": "c02p017",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "clothes far too large, of the doctor's bigness",
+    "quote": "clothes far too large for him",
+    "para": "c08p072",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "small and very plainly dressed",
+    "quote": "He was small and very plainly dressed",
+    "para": "c02p017",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "clothes enormously too large for him",
+    "quote": "enormously too large for him in every measurement",
+    "para": "c09p016",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "small and very plainly dressed",
+    "quote": "He was small and very plainly dressed",
+    "para": "c02p017",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "lean, corded, knuckly, dusky pallor, hairy hand",
+    "quote": "lean, corder, knuckly, of a dusky pallor",
+    "para": "c10p013",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "small and very plainly dressed",
+    "quote": "He was small and very plainly dressed",
+    "para": "c02p017",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "face shows evil, deformity and decay",
+    "quote": "an imprint of deformity and decay",
+    "para": "c10p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "pale and dwarfish",
+    "quote": "Mr. Hyde was pale and dwarfish",
+    "para": "c02p037",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "clothes far too large, of the doctor's bigness",
+    "quote": "clothes far too large for him",
+    "para": "c08p072",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "pale and dwarfish",
+    "quote": "Mr. Hyde was pale and dwarfish",
+    "para": "c02p037",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "clothes enormously too large for him",
+    "quote": "enormously too large for him in every measurement",
+    "para": "c09p016",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "pale and dwarfish",
+    "quote": "Mr. Hyde was pale and dwarfish",
+    "para": "c02p037",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "lean, corded, knuckly, dusky pallor, hairy hand",
+    "quote": "lean, corder, knuckly, of a dusky pallor",
+    "para": "c10p013",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "pale and dwarfish",
+    "quote": "Mr. Hyde was pale and dwarfish",
+    "para": "c02p037",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "face shows evil, deformity and decay",
+    "quote": "an imprint of deformity and decay",
+    "para": "c10p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "clothes far too large, of the doctor's bigness",
+    "quote": "clothes far too large for him",
+    "para": "c08p072",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "clothes enormously too large for him",
+    "quote": "enormously too large for him in every measurement",
+    "para": "c09p016",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "clothes far too large, of the doctor's bigness",
+    "quote": "clothes far too large for him",
+    "para": "c08p072",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "lean, corded, knuckly, dusky pallor, hairy hand",
+    "quote": "lean, corder, knuckly, of a dusky pallor",
+    "para": "c10p013",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "clothes far too large, of the doctor's bigness",
+    "quote": "clothes far too large for him",
+    "para": "c08p072",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "face shows evil, deformity and decay",
+    "quote": "an imprint of deformity and decay",
+    "para": "c10p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "clothes enormously too large for him",
+    "quote": "enormously too large for him in every measurement",
+    "para": "c09p016",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "lean, corded, knuckly, dusky pallor, hairy hand",
+    "quote": "lean, corder, knuckly, of a dusky pallor",
+    "para": "c10p013",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "clothes enormously too large for him",
+    "quote": "enormously too large for him in every measurement",
+    "para": "c09p016",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "face shows evil, deformity and decay",
+    "quote": "an imprint of deformity and decay",
+    "para": "c10p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "appearance",
+   "a": {
+    "value": "lean, corded, knuckly, dusky pallor, hairy hand",
+    "quote": "lean, corder, knuckly, of a dusky pallor",
+    "para": "c10p013",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "face shows evil, deformity and decay",
+    "quote": "an imprint of deformity and decay",
+    "para": "c10p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "will_heir",
+   "a": {
+    "value": "heir to Jekyll's possessions on his death",
+    "quote": "friend and benefactor Edward Hyde",
+    "para": "c02p001",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "heir to a quarter of a million sterling",
+    "quote": "a man who was heir to a quarter of a million sterling",
+    "para": "c04p011",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "will_heir",
+   "a": {
+    "value": "steps into Jekyll's shoes if Jekyll absent three months",
+    "quote": "exceeding three calendar months",
+    "para": "c02p001",
+    "kind": "event"
+   },
+   "b": {
+    "value": "heir to a quarter of a million sterling",
+    "quote": "a man who was heir to a quarter of a million sterling",
+    "para": "c04p011",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "lanyon",
+   "property": "lives_at",
+   "a": {
+    "value": "Cavendish Square",
+    "quote": "where his friend, the great Dr. Lanyon, had his house",
+    "para": "c02p003",
+    "kind": "state"
+   },
+   "b": {
+    "value": "Portman Square",
+    "quote": "Lanyon had lately moved his house and his crowding patients to Portman Square",
+    "para": "c06p002",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "eye_color",
+   "a": {
+    "value": "pale, washed-out grey",
+    "quote": "His eyes were of a pale, washed-out grey.",
+    "para": "c02p017",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "black",
+    "quote": "The maid would always remember his black eyes",
+    "para": "c04p001",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "lives_at",
+   "a": {
+    "value": "a street in Soho (number given, not recorded in the text)",
+    "quote": "a number of a street in Soho",
+    "para": "c02p026",
+    "kind": "state"
+   },
+   "b": {
+    "value": "a dingy Soho house, the home of Jekyll's favourite",
+    "quote": "This was the home of Henry Jekyll's favourite",
+    "para": "c04p011",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "lives_at",
+   "a": {
+    "value": "a street in Soho (number given, not recorded in the text)",
+    "quote": "a number of a street in Soho",
+    "para": "c02p026",
+    "kind": "state"
+   },
+   "b": {
+    "value": "a little room in Soho",
+    "quote": "the little room in Soho where I was accustomed to sleep",
+    "para": "c10p013",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "lives_at",
+   "a": {
+    "value": "a dingy Soho house, the home of Jekyll's favourite",
+    "quote": "This was the home of Henry Jekyll's favourite",
+    "para": "c04p011",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "a little room in Soho",
+    "quote": "the little room in Soho where I was accustomed to sleep",
+    "para": "c10p013",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "poole",
+   "property": "years_of_service",
+   "a": {
+    "value": "three years in Jekyll's service",
+    "quote": "Poole had come into the doctor's service only three years before",
+    "para": "c02p038",
+    "kind": "state"
+   },
+   "b": {
+    "value": "twenty years in Jekyll's house",
+    "quote": "Have I been twenty years in this man's house",
+    "para": "c08p031",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "henry jekyll",
+   "property": "lives_at",
+   "a": {
+    "value": "a house second from the corner of an old square",
+    "quote": "One house, however, second from the corner",
+    "para": "c02p038",
+    "kind": "state"
+   },
+   "b": {
+    "value": "a house, address not given",
+    "quote": "drove straight to Jekyll's house",
+    "para": "c09p010",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "henry jekyll",
+   "property": "appearance",
+   "a": {
+    "value": "large, well-made, smooth-faced man of fifty",
+    "quote": "a large, well-made, smooth-faced man of fifty",
+    "para": "c03p001",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "tall, fine build of a man",
+    "quote": "is a tall, fine build of a man",
+    "para": "c08p043",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "henry jekyll",
+   "property": "appearance",
+   "a": {
+    "value": "large, well-made, smooth-faced man of fifty",
+    "quote": "a large, well-made, smooth-faced man of fifty",
+    "para": "c03p001",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "hand large, firm, white and comely",
+    "quote": "it was large, firm, white and comely",
+    "para": "c10p013",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "henry jekyll",
+   "property": "appearance",
+   "a": {
+    "value": "tall, fine build of a man",
+    "quote": "is a tall, fine build of a man",
+    "para": "c08p043",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "hand large, firm, white and comely",
+    "quote": "it was large, firm, white and comely",
+    "para": "c10p013",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "henry jekyll",
+   "property": "age",
+   "a": {
+    "value": "fifty",
+    "quote": "a large, well-made, smooth-faced man of fifty",
+    "para": "c03p001",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "growing towards elderly",
+    "quote": "growing towards the elderly man",
+    "para": "c10p009",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "henry jekyll",
+   "property": "will_heir",
+   "a": {
+    "value": "a will that Utterson disapproves of",
+    "quote": "You know that will of yours?",
+    "para": "c03p002",
+    "kind": "event"
+   },
+   "b": {
+    "value": "Gabriel John Utterson",
+    "quote": "the name of Gabriel John Utterson",
+    "para": "c08p087",
+    "kind": "relation"
+   }
+  },
+  {
+   "entity": "henry jekyll",
+   "property": "will_heir",
+   "a": {
+    "value": "a will that Utterson disapproves of",
+    "quote": "You know that will of yours?",
+    "para": "c03p002",
+    "kind": "event"
+   },
+   "b": {
+    "value": "earlier will named Edward Hyde",
+    "quote": "in place of the name of Edward Hyde",
+    "para": "c08p087",
+    "kind": "state"
+   }
+  },
+  {
+   "entity": "henry jekyll",
+   "property": "will_heir",
+   "a": {
+    "value": "a will that Utterson disapproves of",
+    "quote": "You know that will of yours?",
+    "para": "c03p002",
+    "kind": "event"
+   },
+   "b": {
+    "value": "will lets Hyde take Jekyll's estate without pecuniary loss",
+    "quote": "I next drew up that will to which you so much objected",
+    "para": "c10p009",
+    "kind": "event"
+   }
+  },
+  {
+   "entity": "henry jekyll",
+   "property": "will_heir",
+   "a": {
+    "value": "Gabriel John Utterson",
+    "quote": "the name of Gabriel John Utterson",
+    "para": "c08p087",
+    "kind": "relation"
+   },
+   "b": {
+    "value": "will lets Hyde take Jekyll's estate without pecuniary loss",
+    "quote": "I next drew up that will to which you so much objected",
+    "para": "c10p009",
+    "kind": "event"
+   }
+  },
+  {
+   "entity": "henry jekyll",
+   "property": "will_heir",
+   "a": {
+    "value": "earlier will named Edward Hyde",
+    "quote": "in place of the name of Edward Hyde",
+    "para": "c08p087",
+    "kind": "state"
+   },
+   "b": {
+    "value": "will lets Hyde take Jekyll's estate without pecuniary loss",
+    "quote": "I next drew up that will to which you so much objected",
+    "para": "c10p009",
+    "kind": "event"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "height",
+   "a": {
+    "value": "particularly small",
+    "quote": "Particularly small and particularly wicked-looking",
+    "para": "c04p008",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "tall, broad-shouldered (as Utterson recalls him at the door)",
+    "quote": "a tall, broad-shouldered man who had stooped to look at him",
+    "para": "c05p001",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "height",
+   "a": {
+    "value": "particularly small",
+    "quote": "Particularly small and particularly wicked-looking",
+    "para": "c04p008",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "small",
+    "quote": "He was small, as I have said",
+    "para": "c09p015",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "height",
+   "a": {
+    "value": "particularly small",
+    "quote": "Particularly small and particularly wicked-looking",
+    "para": "c04p008",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "smaller, slighter and younger than Jekyll",
+    "quote": "Edward Hyde was so much smaller, slighter and younger",
+    "para": "c10p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "height",
+   "a": {
+    "value": "tall, broad-shouldered (as Utterson recalls him at the door)",
+    "quote": "a tall, broad-shouldered man who had stooped to look at him",
+    "para": "c05p001",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "small",
+    "quote": "He was small, as I have said",
+    "para": "c09p015",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "height",
+   "a": {
+    "value": "tall, broad-shouldered (as Utterson recalls him at the door)",
+    "quote": "a tall, broad-shouldered man who had stooped to look at him",
+    "para": "c05p001",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "smaller, slighter and younger than Jekyll",
+    "quote": "Edward Hyde was so much smaller, slighter and younger",
+    "para": "c10p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "edward hyde",
+   "property": "height",
+   "a": {
+    "value": "small",
+    "quote": "He was small, as I have said",
+    "para": "c09p015",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "smaller, slighter and younger than Jekyll",
+    "quote": "Edward Hyde was so much smaller, slighter and younger",
+    "para": "c10p006",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "letter",
+   "property": "handwriting",
+   "a": {
+    "value": "odd, upright hand, signed Edward Hyde",
+    "quote": "written in an odd, upright hand and signed 'Edward Hyde'",
+    "para": "c05p011",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "same hand as Jekyll's note in many points, only differently sloped",
+    "quote": "the two hands are in many points identical: only differently sloped",
+    "para": "c05p033",
+    "kind": "event"
+   }
+  },
+  {
+   "entity": "poole",
+   "property": "occupation",
+   "a": {
+    "value": "Jekyll's servant who admits visitors",
+    "quote": "where he was at once admitted by Poole",
+    "para": "c05p001",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "butler",
+    "quote": "said the butler",
+    "para": "c08p031",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "poole",
+   "property": "occupation",
+   "a": {
+    "value": "Jekyll's servant who admits visitors",
+    "quote": "where he was at once admitted by Poole",
+    "para": "c05p001",
+    "kind": "trait"
+   },
+   "b": {
+    "value": "butler",
+    "quote": "Poole, my butler, has his orders",
+    "para": "c09p004",
+    "kind": "trait"
+   }
+  },
+  {
+   "entity": "lanyon",
+   "property": "alive",
+   "a": {
+    "value": "expects to die; a question of weeks",
+    "quote": "It is a question of weeks.",
+    "para": "c06p004",
+    "kind": "state"
+   },
+   "b": {
+    "value": "false; dead less than a fortnight after taking to bed",
+    "quote": "in something less than a fortnight he was dead",
+    "para": "c06p012",
+    "kind": "event"
+   }
+  }
+ ]
+}

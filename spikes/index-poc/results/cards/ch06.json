@@ -1,0 +1,60 @@
+{
+ "scene": "c06",
+ "summary": "Hyde vanishes after Sir Danvers' murder and Jekyll re-emerges cheerful. Lanyon, who looks doomed, bars any talk of Jekyll and dies within a fortnight. Utterson receives Lanyon's sealed packet, to be opened only on Jekyll's death or disappearance, and locks it in his safe. Jekyll refuses visits; Poole reports he sits in his cabinet, low in spirits.",
+ "mode": "real",
+ "pov": "narrator",
+ "place": "Dr. Lanyon's house in Portman Square; Utterson's business room; Jekyll's house, known by report",
+ "story_time": "January (8th, 12th, 14th and 15th named); later weeks, Lanyon dead within a fortnight of taking to bed",
+ "entries": [
+  {"name": "G. J. Utterson", "kind": "person", "aliases": ["Mr. Utterson", "Utterson", "the lawyer", "the trustee"], "state": "Trustee holding Lanyon's sealed packet; refused at Jekyll's door; visits have fallen off"},
+  {"name": "Dr. Henry Jekyll", "kind": "person", "aliases": ["Dr. Jekyll", "Jekyll", "the doctor"], "state": "Secluded in the cabinet over the laboratory, low in spirits; at peace for two months before withdrawing"},
+  {"name": "Dr. Lanyon", "kind": "person", "aliases": ["Lanyon"], "state": "Believes himself a doomed man; takes to bed and dies within a fortnight"},
+  {"name": "Mr. Hyde", "kind": "person", "aliases": ["the man Hyde", "Hyde"], "state": "Disappeared after the murder; no word of his whereabouts"},
+  {"name": "Sir Danvers", "kind": "person", "aliases": ["Sir Danvers"], "state": "Dead, stabbed; his death counted as a public injury"},
+  {"name": "Poole", "kind": "person", "aliases": ["Poole"], "state": "Servant at Jekyll's door; reports the doctor is confined and sees no one"},
+  {"name": "Guest", "kind": "person", "aliases": [], "state": "Named only as the guest Utterson dined with on the fifth night"},
+  {"name": "Portman Square", "kind": "place", "aliases": ["Lanyon's house"], "state": "Where Dr. Lanyon moved his house and crowding patients"},
+  {"name": "house in Soho", "kind": "place", "aliases": ["the house in Soho"], "state": "The house Hyde left on the morning of the murder"},
+  {"name": "cabinet over the laboratory", "kind": "place", "aliases": ["the cabinet"], "state": "Where Jekyll now confines himself and sometimes sleeps"},
+  {"name": "knife", "kind": "object", "aliases": ["the knife"], "state": "Used to stab Sir Danvers; never found"},
+  {"name": "sealed packet", "kind": "object", "aliases": ["envelope", "the packet", "enclosure"], "state": "Lanyon's sealed packet; kept in the inmost corner of Utterson's private safe"}
+ ],
+ "facts": [
+  {"subject": "Mr. Hyde", "property": "location", "value": "no word of his whereabouts since the murder", "quote": "of his present whereabouts, not a whisper", "object": null, "kind": "state", "knowers": [], "para": "c06p001"},
+  {"subject": "Mr. Hyde", "property": "location", "value": "left the house in Soho on the morning of the murder", "quote": "he had left the house in Soho on the morning of the murder", "object": "house in Soho", "kind": "event", "knowers": [], "para": "c06p001"},
+  {"subject": "Mr. Hyde", "property": "reputation", "value": "cruel, callous, violent; disreputable past", "quote": "tales came out of the man's cruelty, at once so callous and violent", "object": null, "kind": "trait", "knowers": [], "para": "c06p001"},
+  {"subject": "Mr. Hyde", "property": "reward", "value": "thousands of pounds offered for his capture", "quote": "thousands of pounds were offered in reward", "object": null, "kind": "event", "knowers": [], "para": "c06p001"},
+  {"subject": "Sir Danvers", "property": "cause_of_death", "value": "stabbed", "quote": "The knife with which Sir Danvers had been stabbed", "object": "knife", "kind": "event", "knowers": [], "para": "c06p001"},
+  {"subject": "knife", "property": "location", "value": "never found", "quote": "The knife with which Sir Danvers had been stabbed was never found.", "object": null, "kind": "state", "knowers": [], "para": "c06p001"},
+  {"subject": "Dr. Henry Jekyll", "property": "health", "value": "at peace for more than two months after Hyde's withdrawal", "quote": "for more than two months, the doctor was at peace", "object": null, "kind": "state", "knowers": [], "para": "c06p001"},
+  {"subject": "Dr. Henry Jekyll", "property": "known_for", "value": "charities and religion", "quote": "he was now no less distinguished for religion", "object": null, "kind": "trait", "knowers": [], "para": "c06p001"},
+  {"subject": "G. J. Utterson", "property": "dinner_at_jekyll", "value": "8 January, small party including Lanyon", "quote": "On the 8th of January Utterson had dined at the doctor's", "object": "Dr. Henry Jekyll", "kind": "event", "knowers": [], "para": "c06p002"},
+  {"subject": "Dr. Henry Jekyll", "property": "admits_visitors", "value": "confined to the house; sees no one (12th and 14th January)", "quote": "The doctor was confined to the house", "object": null, "kind": "state", "knowers": ["Poole"], "para": "c06p002"},
+  {"subject": "G. J. Utterson", "property": "dinner_guest", "value": "Guest, on the fifth night", "quote": "The fifth night he had in Guest to dine with him", "object": "Guest", "kind": "event", "knowers": [], "para": "c06p002"},
+  {"subject": "Dr. Lanyon", "property": "lives_at", "value": "Portman Square", "quote": "Lanyon had lately moved his house and his crowding patients to Portman Square", "object": null, "kind": "state", "knowers": [], "para": "c06p002"},
+  {"subject": "G. J. Utterson", "property": "spirits", "value": "weighed down by the return of solitude", "quote": "found this return of solitude to weigh upon his spirits", "object": null, "kind": "state", "knowers": [], "para": "c06p002"},
+  {"subject": "Dr. Lanyon", "property": "health", "value": "pale, wasted, visibly balder and older", "quote": "The rosy man had grown pale; his flesh had fallen away", "object": null, "kind": "state", "knowers": [], "para": "c06p003"},
+  {"subject": "Dr. Lanyon", "property": "health", "value": "shocked; says he will never recover", "quote": "I have had a shock and I shall never recover", "object": null, "kind": "state", "knowers": [], "para": "c06p004"},
+  {"subject": "Dr. Lanyon", "property": "alive", "value": "expects to die; a question of weeks", "quote": "It is a question of weeks.", "object": null, "kind": "state", "knowers": [], "para": "c06p004"},
+  {"subject": "Dr. Lanyon", "property": "view_of_jekyll", "value": "regards Jekyll as dead; refuses to hear of him", "quote": "one whom I regard as dead", "object": "Dr. Henry Jekyll", "kind": "state", "knowers": [], "para": "c06p006"},
+  {"subject": "Dr. Henry Jekyll", "property": "seclusion", "value": "door often shut, even to Utterson", "quote": "my door is often shut even to you", "object": "G. J. Utterson", "kind": "state", "knowers": [], "para": "c06p011"},
+  {"subject": "Dr. Henry Jekyll", "property": "self_inflicted_danger", "value": "brought on himself a punishment and a danger he cannot name", "quote": "I have brought on myself a punishment and a danger", "object": null, "kind": "event", "knowers": [], "para": "c06p011"},
+  {"subject": "Dr. Lanyon", "property": "alive", "value": "false; dead less than a fortnight after taking to bed", "quote": "in something less than a fortnight he was dead", "object": null, "kind": "event", "knowers": [], "para": "c06p012"},
+  {"subject": "sealed packet", "property": "addressed_to", "value": "G. J. Utterson alone; to be destroyed unread if he predeceases", "quote": "for the hands of G. J. Utterson ALONE", "object": "G. J. Utterson", "kind": "event", "knowers": [], "para": "c06p012"},
+  {"subject": "sealed packet", "property": "inner_enclosure", "value": "not to be opened till the death or disappearance of Jekyll", "quote": "not to be opened till the death or disappearance of Dr. Henry Jekyll", "object": "Dr. Henry Jekyll", "kind": "event", "knowers": [], "para": "c06p012"},
+  {"subject": "G. J. Utterson", "property": "packet_kept_in", "value": "inmost corner of his private safe", "quote": "the packet slept in the inmost corner of his private safe", "object": "sealed packet", "kind": "state", "knowers": [], "para": "c06p012"},
+  {"subject": "G. J. Utterson", "property": "earlier_will", "value": "a mad will long ago restored to its author, mentioning a disappearance of Jekyll", "quote": "in the mad will which he had long ago restored to its author", "object": "Dr. Henry Jekyll", "kind": "event", "knowers": [], "para": "c06p012"},
+  {"subject": "Dr. Henry Jekyll", "property": "location", "value": "confined to the cabinet over the laboratory; sometimes sleeps there", "quote": "confined himself to the cabinet over the laboratory", "object": "cabinet over the laboratory", "kind": "state", "knowers": ["Poole"], "para": "c06p013"},
+  {"subject": "Dr. Henry Jekyll", "property": "health", "value": "out of spirits, very silent, does not read", "quote": "he was out of spirits, he had grown very silent", "object": null, "kind": "state", "knowers": ["Poole"], "para": "c06p013"},
+  {"subject": "G. J. Utterson", "property": "visit_frequency", "value": "fell off little by little", "quote": "he fell off little by little in the frequency of his visits", "object": null, "kind": "event", "knowers": [], "para": "c06p013"}
+ ],
+ "questions_raised": [
+  "Why does Lanyon fear Jekyll so much?",
+  "What is in the sealed packet, and why does it name Jekyll's disappearance?",
+  "Why did Jekyll's change come so suddenly?"
+ ],
+ "answers_given": [
+  "Lanyon says Utterson may learn the right and wrong of it after his death",
+  "Utterson thinks the sudden change points to madness, but suspects a deeper ground"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "scene": "c02",
+ "summary": "Utterson, unable to sleep after Enfield's tale, asks Dr. Lanyon about Edward Hyde; Lanyon has never heard of him. Utterson waits nightly by the door and finally meets Hyde, who gives a Soho address and says Jekyll is away. Poole confirms Hyde has a key and comes and goes by the laboratory.",
+ "mode": "real",
+ "pov": "narrator",
+ "place": "Utterson's bachelor house; Cavendish Square (Dr. Lanyon's house); the by-street of shops; Jekyll's house in a square off it",
+ "story_time": "a Sunday evening, the same day as Enfield's walk (date not given); the following nights are not dated",
+ "entries": [
+  {"name": "Mr. Utterson", "kind": "person", "aliases": ["Utterson", "the lawyer"], "state": "troubled, reads Jekyll's will, watches the door at night, meets Hyde"},
+  {"name": "Dr. Lanyon", "kind": "person", "aliases": ["Lanyon", "the great Dr. Lanyon"], "state": "old friend of Jekyll, red-faced physician, has never heard of Hyde"},
+  {"name": "Henry Jekyll", "kind": "person", "aliases": ["Dr. Jekyll", "Jekyll", "Harry"], "state": "absent from home; his will names Hyde as heir"},
+  {"name": "Edward Hyde", "kind": "person", "aliases": ["Mr. Hyde", "Hyde", "Master Hyde", "the young man", "your new friend"], "state": "small, pale, grey-eyed, has a key to Jekyll's house, gives a Soho address"},
+  {"name": "Poole", "kind": "person", "aliases": ["the butler", "the servant"], "state": "elderly servant of Jekyll for three years, says all staff must obey Hyde"},
+  {"name": "Richard Enfield", "kind": "person", "aliases": ["Mr. Enfield", "Enfield"], "state": "mentioned only; his tale of Hyde is recalled by Utterson"},
+  {"name": "Dr. Jekyll's will", "kind": "object", "aliases": ["the will", "the document"], "state": "holograph, in Utterson's safe, leaves all Jekyll's possessions to Hyde"},
+  {"name": "Cavendish Square", "kind": "place", "aliases": ["that citadel of medicine"], "state": "Dr. Lanyon's house, where patients crowd"},
+  {"name": "Jekyll's house", "kind": "place", "aliases": ["the doctor's house", "the house"], "state": "second from the corner of a square; has a laboratory and an old dissecting room"}
+ ],
+ "facts": [
+  {"subject": "Mr. Utterson", "property": "lives_at", "value": "bachelor house", "quote": "came home to his bachelor house", "object": null, "kind": "state", "knowers": [], "para": "c02p001"},
+  {"subject": "Dr. Jekyll's will", "property": "free", "value": "held by Utterson in his safe, holograph", "quote": "took from the most private part of it a document", "object": "Mr. Utterson", "kind": "state", "knowers": ["Mr. Utterson"], "para": "c02p001"},
+  {"subject": "Mr. Utterson", "property": "free", "value": "refused to help make the will", "quote": "had refused to lend the least assistance in the making of it", "object": "Dr. Jekyll's will", "kind": "event", "knowers": [], "para": "c02p001"},
+  {"subject": "Edward Hyde", "property": "will_heir", "value": "heir to Jekyll's possessions on his death", "quote": "friend and benefactor Edward Hyde", "object": "Henry Jekyll", "kind": "relation", "knowers": ["Mr. Utterson"], "para": "c02p001"},
+  {"subject": "Edward Hyde", "property": "will_heir", "value": "steps into Jekyll's shoes if Jekyll absent three months", "quote": "exceeding three calendar months", "object": "Henry Jekyll", "kind": "event", "knowers": ["Mr. Utterson"], "para": "c02p001"},
+  {"subject": "Dr. Lanyon", "property": "lives_at", "value": "Cavendish Square", "quote": "where his friend, the great Dr. Lanyon, had his house", "object": null, "kind": "state", "knowers": [], "para": "c02p003"},
+  {"subject": "Dr. Lanyon", "property": "appearance", "value": "hearty, healthy, dapper, red-faced", "quote": "a hearty, healthy, dapper, red-faced gentleman", "object": null, "kind": "trait", "knowers": [], "para": "c02p004"},
+  {"subject": "Dr. Lanyon", "property": "hair", "value": "shock of hair prematurely white", "quote": "a shock of hair prematurely white", "object": null, "kind": "trait", "knowers": [], "para": "c02p004"},
+  {"subject": "Dr. Lanyon", "property": "relation", "value": "old friend of Jekyll since school and college", "quote": "old mates both at school and college", "object": "Henry Jekyll", "kind": "relation", "knowers": [], "para": "c02p004"},
+  {"subject": "Mr. Utterson", "property": "relation", "value": "one of the two oldest friends of Henry Jekyll", "quote": "the two oldest friends that Henry Jekyll has", "object": "Henry Jekyll", "kind": "relation", "knowers": [], "para": "c02p006"},
+  {"subject": "Dr. Lanyon", "property": "relation", "value": "sees little of Jekyll now", "quote": "I see little of him now", "object": "Henry Jekyll", "kind": "state", "knowers": [], "para": "c02p007"},
+  {"subject": "Henry Jekyll", "property": "free", "value": "became too fanciful for Lanyon more than ten years ago", "quote": "more than ten years since Henry Jekyll became too fanciful", "object": "Dr. Lanyon", "kind": "event", "knowers": ["Dr. Lanyon"], "para": "c02p009"},
+  {"subject": "Edward Hyde", "property": "relation", "value": "a protege of Jekyll's, per Utterson's question", "quote": "a protege of his--one Hyde", "object": "Henry Jekyll", "kind": "relation", "knowers": [], "para": "c02p010"},
+  {"subject": "Dr. Lanyon", "property": "knows", "value": "has never heard of Hyde", "quote": "Never heard of him. Since my time.", "object": "Edward Hyde", "kind": "state", "knowers": ["Dr. Lanyon"], "para": "c02p011"},
+  {"subject": "Edward Hyde", "property": "appearance", "value": "small and very plainly dressed", "quote": "He was small and very plainly dressed", "object": null, "kind": "trait", "knowers": ["Mr. Utterson"], "para": "c02p017"},
+  {"subject": "Edward Hyde", "property": "eye_color", "value": "pale, washed-out grey", "quote": "His eyes were of a pale, washed-out grey.", "object": null, "kind": "trait", "knowers": ["Mr. Utterson"], "para": "c02p017"},
+  {"subject": "Edward Hyde", "property": "owns", "value": "a key, drawn from his pocket at the door", "quote": "drew a key from his pocket", "object": "Jekyll's house", "kind": "state", "knowers": ["Mr. Utterson"], "para": "c02p017"},
+  {"subject": "Edward Hyde", "property": "appearance", "value": "pale and dwarfish", "quote": "Mr. Hyde was pale and dwarfish", "object": null, "kind": "trait", "knowers": ["Mr. Utterson"], "para": "c02p037"},
+  {"subject": "Edward Hyde", "property": "free", "value": "husky, whispering and somewhat broken voice", "quote": "a husky, whispering and somewhat broken voice", "object": null, "kind": "trait", "knowers": ["Mr. Utterson"], "para": "c02p037"},
+  {"subject": "Edward Hyde", "property": "lives_at", "value": "a street in Soho (number given, not recorded in the text)", "quote": "a number of a street in Soho", "object": null, "kind": "state", "knowers": ["Mr. Utterson"], "para": "c02p026"},
+  {"subject": "Henry Jekyll", "property": "location", "value": "from home, away from the house", "quote": "he is from home", "object": null, "kind": "state", "knowers": ["Mr. Utterson"], "para": "c02p021"},
+  {"subject": "Edward Hyde", "property": "owns", "value": "has a key to Jekyll's house", "quote": "Mr. Hyde has a key.", "object": "Jekyll's house", "kind": "state", "knowers": ["Poole", "Mr. Utterson"], "para": "c02p043"},
+  {"subject": "Edward Hyde", "property": "free", "value": "went in by the old dissecting room", "quote": "I saw Mr. Hyde go in by the old dissecting room", "object": "Jekyll's house", "kind": "event", "knowers": ["Mr. Utterson"], "para": "c02p042"},
+  {"subject": "Edward Hyde", "property": "free", "value": "never dines at the house; comes and goes by the laboratory", "quote": "he mostly comes and goes by the laboratory", "object": "Jekyll's house", "kind": "state", "knowers": ["Poole"], "para": "c02p047"},
+  {"subject": "Poole", "property": "years_of_service", "value": "three years in Jekyll's service", "quote": "Poole had come into the doctor's service only three years before", "object": "Henry Jekyll", "kind": "state", "knowers": [], "para": "c02p038"},
+  {"subject": "Poole", "property": "appearance", "value": "well-dressed, elderly servant", "quote": "A well-dressed, elderly servant opened the door", "object": null, "kind": "trait", "knowers": [], "para": "c02p038"},
+  {"subject": "Poole", "property": "free", "value": "all household have orders to obey Hyde", "quote": "We have all orders to obey him", "object": "Edward Hyde", "kind": "state", "knowers": ["Poole"], "para": "c02p045"},
+  {"subject": "Henry Jekyll", "property": "lives_at", "value": "a house second from the corner of an old square", "quote": "One house, however, second from the corner", "object": null, "kind": "state", "knowers": [], "para": "c02p038"},
+  {"subject": "Mr. Utterson", "property": "location", "value": "Gaunt Street", "quote": "Mr. Utterson of Gaunt Street", "object": null, "kind": "state", "knowers": ["Edward Hyde"], "para": "c02p020"},
+  {"subject": "Henry Jekyll", "property": "free", "value": "was wild when young (Utterson's thought, long ago)", "quote": "He was wild when he was young", "object": null, "kind": "state", "knowers": ["Mr. Utterson"], "para": "c02p050"}
+ ],
+ "questions_raised": [
+  "Who is Hyde, and what is his hold on Jekyll?",
+  "Why does Hyde have a key to Jekyll's house?",
+  "Why has Lanyon never heard of Hyde?",
+  "What is the disgrace Utterson fears for Jekyll?"
+ ],
+ "answers_given": [
+  "Hyde says he is from a Soho street and that Jekyll is from home.",
+  "Poole says Hyde has a key and that the staff must obey him.",
+  "Lanyon and Jekyll quarrelled over Jekyll's unscientific fancies.",
+  "Hyde comes and goes by the laboratory and never dines there."
+ ]
+}
