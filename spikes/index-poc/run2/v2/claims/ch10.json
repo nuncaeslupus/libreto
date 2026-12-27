@@ -1,0 +1,1245 @@
+{
+ "scene": "c10",
+ "cast": [
+  {
+   "name": "Fernanda",
+   "kind": "person",
+   "forms": [
+    "la hija de Estrada-Rosa",
+    "la viuda del indiano",
+    "la ofendida heredera de Estrada-Rosa",
+    "la joven"
+   ]
+  },
+  {
+   "name": "el conde de Onís",
+   "kind": "person",
+   "forms": [
+    "Luis",
+    "el conde"
+   ]
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": [
+    "la señora de Quiñones",
+    "la valenciana",
+    "la noble esposa del maestrante"
+   ]
+  },
+  {
+   "name": "D. Pedro de Quiñones",
+   "kind": "person",
+   "forms": [
+    "D. Pedro",
+    "el señor de Quiñones",
+    "el noble maestrante"
+   ]
+  },
+  {
+   "name": "Josefina",
+   "kind": "person",
+   "forms": [
+    "la niña"
+   ]
+  },
+  {
+   "name": "Emilita Mateo",
+   "kind": "person",
+   "forms": [
+    "Emilia",
+    "la juguetona Emilia",
+    "la esposa de Núñez"
+   ]
+  },
+  {
+   "name": "Granate",
+   "kind": "person",
+   "forms": [
+    "Santos",
+    "el oso colorado"
+   ]
+  },
+  {
+   "name": "Núñez",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Manuel Antonio",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Valero",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Saleta",
+   "kind": "person",
+   "forms": [
+    "el magistrado Saleta",
+    "el gran Saleta"
+   ]
+  },
+  {
+   "name": "Moro",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Manín",
+   "kind": "person",
+   "forms": [
+    "el glorioso Manín"
+   ]
+  },
+  {
+   "name": "María Josefa",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Paula",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Estrada-Rosa",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": [
+    "la noble ciudad de Lancia",
+    "la ínclita ciudad"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "para": "c10p002",
+   "subject": "Fernanda",
+   "text": "Fernanda lleva cinco años fuera de Lancia",
+   "quote": "Trascurrieron cinco años",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p002",
+   "subject": "Lancia",
+   "text": "Lancia ha cambiado poco en su exterior",
+   "quote": "ha cambiado poco en su exterior",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p002",
+   "subject": "Lancia",
+   "text": "Lancia tiene tres faroles más en la plaza de la Constitución",
+   "quote": "tres faroles más en la plaza de la Constitución",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p002",
+   "subject": "Lancia",
+   "text": "Lancia tiene un guardia municipal suplementario",
+   "quote": "un guardia municipal suplementario",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p002",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio es el más seductor de los hijos de Lancia",
+   "quote": "el más seductor de los hijos de la ínclita ciudad",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p002",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio tiene el semblante radioso como el arco iris",
+   "quote": "el semblante radioso como el arco iris de Manuel Antonio",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p004",
+   "subject": "Lancia",
+   "text": "La narración sitúa a Lancia en noviembre",
+   "quote": "Estamos en Noviembre",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p004",
+   "subject": "el conde de Onís",
+   "text": "El conde acostumbra a pasear a caballo en días claros y oscuros",
+   "quote": "acostumbra a pasear a caballo lo mismo en los días claros",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p004",
+   "subject": "el conde de Onís",
+   "text": "El conde busca cada vez menos la compañía de los hombres",
+   "quote": "Cada vez menos le place la compañía de los hombres",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p004",
+   "subject": "el conde de Onís",
+   "text": "El pecado aniquiló la alegría del conde",
+   "quote": "El pecado aniquiló los débiles gérmenes de alegría",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p004",
+   "subject": "el conde de Onís",
+   "text": "El conde tiene el temperamento fanático de los Gayoso",
+   "quote": "temperamento sombrío, extravagante, fanático de los Gayoso",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p005",
+   "subject": "el conde de Onís",
+   "text": "Al conde le molestan los hombres",
+   "quote": "Le molestan los hombres",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p005",
+   "subject": "el conde de Onís",
+   "text": "El conde no osa entrar en los templos",
+   "quote": "No osa entrar en los templos",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p005",
+   "subject": "el conde de Onís",
+   "text": "El conde se estremece y huye si oye hablar del infierno",
+   "quote": "Si oye hablar del infierno se estremece y huye",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p005",
+   "subject": "el conde de Onís",
+   "text": "El conde envía cuantiosas limosnas a las iglesias",
+   "quote": "Envía cuantiosas limosnas a las iglesias",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p005",
+   "subject": "el conde de Onís",
+   "text": "En el cuarto de la madre del conde hay un sangriento crucifijo",
+   "quote": "sangriento crucifijo del cuarto de su madre",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p005",
+   "subject": "el conde de Onís",
+   "text": "El conde se despierta gritando que hay que morir",
+   "quote": "¡Hay que morir! ¡hay que morir!",
+   "kind": "state",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c10p005",
+   "subject": "el conde de Onís",
+   "text": "El padre del conde, coronel, murió de un balazo en el Perú",
+   "quote": "muerto de un balazo en el campo de batalla del Perú",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p006",
+   "subject": "el conde de Onís",
+   "text": "El conde vivió casi retirado durante mucho tiempo",
+   "quote": "vivió casi en absoluto retirado",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p007",
+   "subject": "Lancia",
+   "text": "La tarde de la salida del conde era fría y oscura",
+   "quote": "Era un tarde fría y oscura",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p007",
+   "subject": "el conde de Onís",
+   "text": "El conde sale de Lancia por la carretera de Castilla",
+   "quote": "sale de Lancia por la carretera de Castilla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p008",
+   "subject": "el conde de Onís",
+   "text": "Desde la colina el conde ve el bosque de robles de la Granja",
+   "quote": "el bosque de robles de la Granja",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p008",
+   "subject": "el conde de Onís",
+   "text": "La casa solariega del conde tiene torrecillas anaranjadas",
+   "quote": "las torrecillas anaranjadas de su casa solariega",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p008",
+   "subject": "Lancia",
+   "text": "Lancia es una ciudad de techos rojos",
+   "quote": "Lancia era un montón, no grande, de techos rojos",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p008",
+   "subject": "Lancia",
+   "text": "Lancia tiene una catedral con flecha oscura",
+   "quote": "la flecha oscura de la catedral",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p010",
+   "subject": "Fernanda",
+   "text": "Fernanda llega a Lancia en la silla de posta al anochecer",
+   "quote": "la silla de posta que llega al anochecer a Lancia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p011",
+   "subject": "Fernanda",
+   "text": "Fernanda quedó viuda unos meses antes",
+   "quote": "Sabía que se quedara viuda hacía unos meses",
+   "kind": "event",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c10p011",
+   "subject": "Granate",
+   "text": "Granate murió de apoplejía",
+   "quote": "bajo el golpe de la apoplejía",
+   "kind": "cause",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c10p011",
+   "subject": "Granate",
+   "text": "Granate era un indiano",
+   "quote": "la viuda del indiano",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p011",
+   "subject": "Fernanda",
+   "text": "Fernanda aborrece de muerte a Lancia",
+   "quote": "aborrecía de muerte a Lancia",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p011",
+   "subject": "Estrada-Rosa",
+   "text": "El padre de Fernanda murió el año anterior",
+   "quote": "la muerte de su padre, acaecida el año anterior",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p012",
+   "subject": "el conde de Onís",
+   "text": "El conde se siente ligero y alegre al llegar a Lancia",
+   "quote": "el corazón ligero y alegre sin saber por qué",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p013",
+   "subject": "el conde de Onís",
+   "text": "El conde tiene la barba rubia con algunos mechones plateados",
+   "quote": "en su luenga barba rubia algunos mechones plateados",
+   "kind": "trait",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c10p013",
+   "subject": "el conde de Onís",
+   "text": "Fernanda cree que el conde parece más viejo",
+   "quote": "Le pareció más viejo",
+   "kind": "state",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c10p013",
+   "subject": "Fernanda",
+   "text": "Fernanda sufrió la traición del conde",
+   "quote": "Ni la traición, ni el desdén",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p013",
+   "subject": "Fernanda",
+   "text": "Fernanda vivió en París",
+   "quote": "la vida frívola y bulliciosa de París",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p013",
+   "subject": "Fernanda",
+   "text": "Fernanda guarda en el pecho el recuerdo de su antiguo novio",
+   "quote": "El recuerdo de su antiguo novio había vivido siempre",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p014",
+   "subject": "Granate",
+   "text": "Granate dejó testamento a favor de Fernanda",
+   "quote": "Su marido tenía hecho testamento a su favor",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p014",
+   "subject": "Granate",
+   "text": "Granate tenía hermanos",
+   "quote": "Los hermanos de aquél lo impugnaban",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p014",
+   "subject": "Fernanda",
+   "text": "Fernanda ganó en primera instancia el pleito por la herencia",
+   "quote": "que ganó en primera instancia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p014",
+   "subject": "Fernanda",
+   "text": "Fernanda viaja con una antigua sirvienta de su padre, ahora dama de compañía",
+   "quote": "una antigua sirviente de su padre, trasformada en dama de compañía",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p014",
+   "subject": "Fernanda",
+   "text": "Fernanda viaja con un mayordomo",
+   "quote": "y de un mayordomo",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p014",
+   "subject": "Fernanda",
+   "text": "Fernanda telegrafió a una prima desde Madrid",
+   "quote": "Desde Madrid había telegrafiado a una prima",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p014",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio esperaba a Fernanda en la plazoleta del Correo",
+   "quote": "la esperaban en la mal empedrada plazoleta del Correo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p014",
+   "subject": "Fernanda",
+   "text": "Fernanda es heredera de Estrada-Rosa",
+   "quote": "La ofendida heredera de Estrada-Rosa",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p015",
+   "subject": "Emilita Mateo",
+   "text": "Emilita Mateo es amiga de Fernanda",
+   "quote": "Emilita Mateo, a quien Fernanda hizo una seña para que se quedase",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p015",
+   "subject": "Fernanda",
+   "text": "Fernanda cuenta que su matrimonio fue un antagonismo",
+   "quote": "Vivió con él en una suerte de antagonismo de ideas",
+   "kind": "relation",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c10p015",
+   "subject": "Fernanda",
+   "text": "Fernanda dice que no fue feliz ni desgraciada en su matrimonio",
+   "quote": "Ni fue feliz ni desgraciada",
+   "kind": "state",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c10p015",
+   "subject": "Fernanda",
+   "text": "Fernanda estuvo casada cinco años",
+   "quote": "Fueron cinco años de aturdimiento",
+   "kind": "time",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c10p015",
+   "subject": "Fernanda",
+   "text": "Fernanda tuvo una hija que murió a los cuatro meses",
+   "quote": "una niña, que se murió a los cuatro meses",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p016",
+   "subject": "Emilita Mateo",
+   "text": "Emilita Mateo fue muy desgraciada en su matrimonio",
+   "quote": "fue muy desgraciada en su matrimonio",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p016",
+   "subject": "Núñez",
+   "text": "Núñez ha salido un perdido",
+   "quote": "Núñez había salido un _perdis_",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p016",
+   "subject": "Núñez",
+   "text": "Núñez se dio primero al juego y después a la bebida",
+   "quote": "Le dio por el juego primero, después por la bebida",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p016",
+   "subject": "Núñez",
+   "text": "Núñez empeñó pendientes y cubiertos de Emilia",
+   "quote": "que le empeñase los pendientes, los cubiertos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p016",
+   "subject": "Núñez",
+   "text": "Núñez visitaba la casa de una mujer en la calle de Cerrajerías",
+   "quote": "casa de una perdida que vivía en la calle de Cerrajerías",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p016",
+   "subject": "Emilita Mateo",
+   "text": "Emilia y Núñez se casaron en Navidad",
+   "quote": "Se habían casado por Navidad",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p018",
+   "subject": "Emilita Mateo",
+   "text": "Emilia sigue muy enamorada de Núñez",
+   "quote": "Cada vez estoy más ciega por él",
+   "kind": "state",
+   "said_by": "Emilita Mateo"
+  },
+  {
+   "para": "c10p020",
+   "subject": "Núñez",
+   "text": "Núñez tiene una antigua manía contra el ejército",
+   "quote": "su manía antigua contra el ejército",
+   "kind": "trait",
+   "said_by": "Emilita Mateo"
+  },
+  {
+   "para": "c10p020",
+   "subject": "Núñez",
+   "text": "Las hermanas de Emilia apoyan a Núñez",
+   "quote": "Mis hermanas le apoyan",
+   "kind": "relation",
+   "said_by": "Emilita Mateo"
+  },
+  {
+   "para": "c10p020",
+   "subject": "Núñez",
+   "text": "Núñez quiere reducir el contingente del ejército",
+   "quote": "se debe reducir el contingente",
+   "kind": "state",
+   "said_by": "Emilita Mateo"
+  },
+  {
+   "para": "c10p024",
+   "subject": "Fernanda",
+   "text": "Fernanda se presenta sin previo anuncio en la tertulia de Quiñones",
+   "quote": "sin previo anuncio en la tertulia de Quiñones",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p025",
+   "subject": "Fernanda",
+   "text": "Fernanda sube a casa de los Quiñones a las diez de la noche",
+   "quote": "Eran las diez de la noche",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p027",
+   "subject": "Fernanda",
+   "text": "Fernanda lleva un traje elegantísimo",
+   "quote": "lucía un traje elegantísimo",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p027",
+   "subject": "Fernanda",
+   "text": "Fernanda tiene grandes ojos africanos",
+   "quote": "el brillo de sus grandes ojos africanos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p027",
+   "subject": "Fernanda",
+   "text": "Fernanda lleva un traje negro de seda que deja descubiertos pecho y espalda",
+   "quote": "Su traje negro de seda dejaba descubiertos pecho y espalda",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p027",
+   "subject": "Fernanda",
+   "text": "Fernanda lleva perlas entrelazadas en el pelo",
+   "quote": "Algunas carreras de perlas tejidas entre los cabellos",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p029",
+   "subject": "Amalia",
+   "text": "Amalia sabía que Fernanda había llegado",
+   "quote": "Ya sabía que usted había llegado",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c10p030",
+   "subject": "Amalia",
+   "text": "Amalia fue la dama más elegante de la población cinco años atrás",
+   "quote": "la dama más elegante y distinguida de la población",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p030",
+   "subject": "Amalia",
+   "text": "Amalia ha envejecido de modo ostensible",
+   "quote": "había envejecido de modo ostensible",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p030",
+   "subject": "Amalia",
+   "text": "Amalia tiene bastantes hebras plateadas en el pelo",
+   "quote": "bastantes hebras plateadas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p030",
+   "subject": "Amalia",
+   "text": "Amalia tiene la tez siempre pálida",
+   "quote": "su tez, siempre pálida",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p031",
+   "subject": "Fernanda",
+   "text": "Fernanda sufrió una desgracia unos meses antes",
+   "quote": "la desgracia que la joven había experimentado algunos meses atrás",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p031",
+   "subject": "Granate",
+   "text": "Granate está enterrado en un cementerio de París",
+   "quote": "dormía su sueño eterno en un cementerio de París",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p035",
+   "subject": "Fernanda",
+   "text": "Fernanda siente vergüenza por no sentir la pérdida de Granate",
+   "quote": "no sentir la pérdida de _Granate_",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p036",
+   "subject": "el conde de Onís",
+   "text": "El conde salió del gabinete y saludó a Fernanda",
+   "quote": "salió del gabinete y vino a saludarla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p037",
+   "subject": "D. Pedro de Quiñones",
+   "text": "D. Pedro de Quiñones está sentado en su sillón con los naipes",
+   "quote": "yacía en su sillón con los naipes en la mano",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p037",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro de Quiñones tiene el pelo y la barba blancos",
+   "quote": "Sus cabellos y su barba estaban más blancos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p037",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro de Quiñones tiene las piernas inertes",
+   "quote": "unas extremidades enteramente inertes",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p037",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro de Quiñones quedó así tras una caída de caballo",
+   "quote": "la caída del caballo que le quebró el espinazo",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p037",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro se llama Quiñones de León",
+   "quote": "por llamarse Quiñones de León",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p040",
+   "subject": "Granate",
+   "text": "Granate era un buen sujeto y un vecino excelente",
+   "quote": "Era un buen sujeto, un vecino excelente",
+   "kind": "trait",
+   "said_by": "D. Pedro de Quiñones"
+  },
+  {
+   "para": "c10p040",
+   "subject": "Granate",
+   "text": "Granate tenía la modestia como cualidad",
+   "quote": "Tenía una cualidad que se encuentra muy difícilmente: la modestia",
+   "kind": "trait",
+   "said_by": "D. Pedro de Quiñones"
+  },
+  {
+   "para": "c10p040",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro no escribe cartas desde hace años",
+   "quote": "yo no escribo cartas hace años",
+   "kind": "state",
+   "said_by": "D. Pedro de Quiñones"
+  },
+  {
+   "para": "c10p042",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro aborrece todo lo extranjero",
+   "quote": "Aborrecía todo lo extranjero",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p042",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro cree que los Quiñones de León no tienen influencia en París",
+   "quote": "los Quiñones de León no tenían influencia muy decisiva",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Saleta",
+   "text": "Saleta tiene mentiras suaves y almibaradas",
+   "quote": "cuyas mentiras siguen fluyendo de su boca suaves y almibaradas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Saleta",
+   "text": "Saleta estuvo jubilado tres años",
+   "quote": "Jubilado hacía tres años",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Saleta",
+   "text": "Saleta vivió en Galicia un solo año",
+   "quote": "fue a establecerse a su país, donde permaneció uno solamente",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Saleta",
+   "text": "Saleta es de la patria gallega",
+   "quote": "dejar la patria gallega",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Saleta",
+   "text": "Saleta volvió a vivir en Lancia",
+   "quote": "venir de nuevo a habitar entre los lacienses",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Valero",
+   "text": "Valero fue ascendido a presidente de sala",
+   "quote": "ascendido a presidente de sala",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Valero",
+   "text": "Valero es jaranero y ceceoso",
+   "quote": "más jaranero y ceceoso",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Moro",
+   "text": "Moro es ideal inaccesible de las niñas casaderas",
+   "quote": "ideal inaccesible de todas las niñas casaderas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Moro",
+   "text": "Moro soporta doce horas de tresillo sin mareo",
+   "quote": "soporta fácilmente doce horas de tresillo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Manín",
+   "text": "Manín tiene el pelo gris, casi blanco",
+   "quote": "Tiene el pelo gris, casi blanco",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Manín",
+   "text": "Manín lleva chaqueta de bayeta verde",
+   "quote": "chaqueta de bayeta verde",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Manín",
+   "text": "El pueblo ya no ve a Manín como un cazador feroz",
+   "quote": "ya como un cazador feroz",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Manín",
+   "text": "Manín no era más que un zampatortas",
+   "quote": "Manín no era más que un zampatortas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p043",
+   "subject": "Manín",
+   "text": "Manín suspira por su Valladolid natal",
+   "quote": "por su Valladolid natal",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p044",
+   "subject": "Fernanda",
+   "text": "Fernanda está triste",
+   "quote": "Estaba triste",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p044",
+   "subject": "Fernanda",
+   "text": "Fernanda oculta que su motivo es Luis",
+   "quote": "que se avergonzaba de confesar a sí misma",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p044",
+   "subject": "el conde de Onís",
+   "text": "Luis fue novio de Fernanda",
+   "quote": "su antiguo novio",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p050",
+   "subject": "el conde de Onís",
+   "text": "El conde tiene algunas canas en la barba",
+   "quote": "algunas canas en la barba",
+   "kind": "trait",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c10p053",
+   "subject": "el conde de Onís",
+   "text": "El conde se siente muy fatigado",
+   "quote": "La fatiga me sale por los poros",
+   "kind": "state",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c10p055",
+   "subject": "el conde de Onís",
+   "text": "El conde vio a Fernanda antes de llegar a Lancia",
+   "quote": "Ya te había visto antes de venir aquí",
+   "kind": "event",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c10p057",
+   "subject": "el conde de Onís",
+   "text": "El conde se cruzó con la silla de posta",
+   "quote": "me crucé con la silla de posta",
+   "kind": "event",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c10p058",
+   "subject": "Fernanda",
+   "text": "Fernanda dice no haber visto al conde en la carretera",
+   "quote": "Pues yo no te he visto",
+   "kind": "knowledge",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c10p045",
+   "subject": "Fernanda",
+   "text": "Fernanda está muy hermosa",
+   "quote": "¡Qué hermosa te has puesto, Fernanda!",
+   "kind": "trait",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c10p059",
+   "subject": "Amalia",
+   "text": "Amalia es valenciana",
+   "quote": "la valenciana",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p072",
+   "subject": "el conde de Onís",
+   "text": "Los Gayoso vivieron bajo la influencia del infierno",
+   "quote": "Todos los Gayoso habían vivido bajo la influencia de esta idea funesta",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p072",
+   "subject": "el conde de Onís",
+   "text": "El conde tiene terror al infierno, como sus abuelos",
+   "quote": "el terror de sus abuelos",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p072",
+   "subject": "Amalia",
+   "text": "Amalia tiene labios pálidos",
+   "quote": "sus labios pálidos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p073",
+   "subject": "Josefina",
+   "text": "Josefina tiene ojos azules y cabellera dorada",
+   "quote": "de ojos azules y flotante cabellera dorada",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p073",
+   "subject": "Paula",
+   "text": "Paula es doméstica",
+   "quote": "conducida por una doméstica",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p074",
+   "subject": "Amalia",
+   "text": "Amalia es la señora de Quiñones",
+   "quote": "la señora de Quiñones",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p078",
+   "subject": "Amalia",
+   "text": "Amalia es la madrina de Josefina",
+   "quote": "tu madrina",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p080",
+   "subject": "Josefina",
+   "text": "Josefina tiene seis años",
+   "quote": "Josefina tenía seis años",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p080",
+   "subject": "Josefina",
+   "text": "Josefina tiene la tez nacarada y ojos azules y melancólicos",
+   "quote": "la tez nacarada, los ojos de una dulzura infinita, azules y melancólicos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p080",
+   "subject": "Josefina",
+   "text": "Josefina parece algo triste y enfermiza",
+   "quote": "algo de triste y enfermizo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p080",
+   "subject": "Josefina",
+   "text": "Josefina se parece al conde",
+   "quote": "El parecido con el conde saltaba a la vista",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p082",
+   "subject": "Josefina",
+   "text": "Josefina es criada como hija adoptiva por los Quiñones",
+   "quote": "como hija adoptiva",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p082",
+   "subject": "Josefina",
+   "text": "Josefina fue bautizada en agosto",
+   "quote": "aquel día de Agosto en que la habían bautizado",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p083",
+   "subject": "María Josefa",
+   "text": "María Josefa es la doncella de la lengua devastadora",
+   "quote": "la doncella de la lengua devastadora",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p083",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio es bello",
+   "quote": "bello siempre como el primer rayo de la mañana",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p085",
+   "subject": "Josefina",
+   "text": "Josefina quiere más a su madrina que a su padrino",
+   "quote": "A madrina",
+   "kind": "relation",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c10p089",
+   "subject": "el conde de Onís",
+   "text": "El conde lleva a Josefina en coche a La Granja",
+   "quote": "no te lleva en coche a la Granja",
+   "kind": "event",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c10p089",
+   "subject": "el conde de Onís",
+   "text": "El conde compró a Josefina un trajecito de charra",
+   "quote": "te ha comprado el trajecito de charra",
+   "kind": "object",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c10p090",
+   "subject": "el conde de Onís",
+   "text": "El conde no es padrino de Josefina",
+   "quote": "pero no es mi padrino",
+   "kind": "relation",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c10p091",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro no era hombre para inspirar afecto a nadie",
+   "quote": "no era hombre para inspirar afecto muy vivo a nadie",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p093",
+   "subject": "Josefina",
+   "text": "Josefina tiene un solo padrino",
+   "quote": "yo no tengo más que un padrino",
+   "kind": "relation",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c10p096",
+   "subject": "Amalia",
+   "text": "Amalia es madrina de Josefina",
+   "quote": "Madrina, la bendición",
+   "kind": "relation",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c10p098",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro es padrino de Josefina",
+   "quote": "Ve a pedir la bendición a tu padrino",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c10p100",
+   "subject": "Josefina",
+   "text": "Josefina teme a D. Pedro",
+   "quote": "le infundía siempre miedo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p100",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro es paralítico",
+   "quote": "Aquel gran señor paralítico",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p104",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Pedro ha tenido dos matrimonios anteriores",
+   "quote": "Ni en sus dos matrimonios anteriores",
+   "kind": "count",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c10p104",
+   "subject": "Josefina",
+   "text": "Josefina es una expósita",
+   "quote": "una expósita",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c10p105",
+   "subject": "Josefina",
+   "text": "Amalia no quiere criar a Josefina para doméstica",
+   "quote": "Criarla para doméstica lo haría cualquiera en Lancia",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c10p107",
+   "subject": "Josefina",
+   "text": "Fernanda cree que Josefina es hija de Luis",
+   "quote": "era hija de _él_, su sangre, su misma imagen",
+   "kind": "relation",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c10p111",
+   "subject": "Josefina",
+   "text": "Amalia llama arrapiezo a Josefina",
+   "quote": "arrapiezo",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c10p112",
+   "subject": "Amalia",
+   "text": "Amalia agarra con violencia a Josefina del brazo",
+   "quote": "cogió a la niña con violencia por el brazo",
+   "kind": "event",
+   "said_by": "narrator"
+  }
+ ]
+}

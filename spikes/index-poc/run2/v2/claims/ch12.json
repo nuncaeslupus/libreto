@@ -1,0 +1,672 @@
+{
+ "scene": "c12",
+ "cast": [
+  {
+   "name": "barón de los Oscos",
+   "kind": "person",
+   "forms": [
+    "el barón",
+    "D. Francisco",
+    "Francisco",
+    "tío Francisco",
+    "el caballero",
+    "el noble"
+   ]
+  },
+  {
+   "name": "Fray Diego de Areces",
+   "kind": "person",
+   "forms": [
+    "Fray Diego",
+    "tío Diego",
+    "el capellán",
+    "el clérigo",
+    "el fraile",
+    "el ex-fraile",
+    "coracero",
+    "pater"
+   ]
+  },
+  {
+   "name": "Josefina",
+   "kind": "person",
+   "forms": [
+    "la niña",
+    "la criatura"
+   ]
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": [
+    "la madrina",
+    "la dama",
+    "la señora"
+   ]
+  },
+  {
+   "name": "Pedro Quiñones",
+   "kind": "person",
+   "forms": [
+    "D. Pedro",
+    "don Pedro",
+    "el maestrante",
+    "Quiñones"
+   ]
+  },
+  {
+   "name": "Paula",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Pepe",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "condestable de Borbón",
+   "kind": "person",
+   "forms": [
+    "el condestable"
+   ]
+  },
+  {
+   "name": "tío cura de Areces",
+   "kind": "person",
+   "forms": [
+    "el cura de Areces",
+    "su tío"
+   ]
+  },
+  {
+   "name": "casa solariega de los Oscos",
+   "kind": "place",
+   "forms": [
+    "la casa solariega",
+    "la casa de los Oscos"
+   ]
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": [
+    "la ciudad"
+   ]
+  },
+  {
+   "name": "carretera de Sarrió",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "los sables",
+   "kind": "object",
+   "forms": [
+    "sables",
+    "sable"
+   ]
+  },
+  {
+   "name": "los pastores",
+   "kind": "object",
+   "forms": [
+    "pastores"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "para": "c12p002",
+   "subject": "barón de los Oscos",
+   "text": "El barón es dueño de la casa solariega de los Oscos",
+   "quote": "Uno es el propio barón, dueño de la casa",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p002",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego es amigo del barón",
+   "quote": "su amigo Fray Diego",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p002",
+   "subject": "casa solariega de los Oscos",
+   "text": "La sala de la casa está tapizada con dos dedos de polvo",
+   "quote": "tapizada con dos dedos de polvo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p003",
+   "subject": "barón de los Oscos",
+   "text": "El barón tiene una cicatriz sangrienta que le surca el rostro",
+   "quote": "Aquella cicatriz sangrienta que le surca el rostro",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p003",
+   "subject": "barón de los Oscos",
+   "text": "Los bigotes del barón son ya más blancos que negros",
+   "quote": "son ya más blancos que negros",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p003",
+   "subject": "barón de los Oscos",
+   "text": "El barón viste zamarra negra",
+   "quote": "Viste zamarra negra",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p003",
+   "subject": "barón de los Oscos",
+   "text": "El barón lleva una gran boina roja",
+   "quote": "una gran boina roja",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p005",
+   "subject": "Lancia",
+   "text": "En Lancia hay apuestas sobre cuál de los dos morirá primero de apoplejía",
+   "quote": "cuál de los dos moriría primero de apoplejía",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p005",
+   "subject": "barón de los Oscos",
+   "text": "El barón se reúne con Fray Diego casi todas las tardes del año",
+   "quote": "casi todas las tardes del año",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p006",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego sirvió en las filas del Pretendiente",
+   "quote": "había servido también en las filas del Pretendiente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p006",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego se ordenó y se hizo fraile",
+   "quote": "Luego se había ordenado, se hizo fraile",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p006",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego estuvo en Filipinas",
+   "quote": "estuvo en Filipinas",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p006",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego vive en Lancia como capellán suelto",
+   "quote": "vivía en Lancia como capellán suelto",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p006",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego y el barón no se conocían durante la guerra",
+   "quote": "Mientras la guerra no se habían conocido",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p006",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego se encontró con el barón en Lancia",
+   "quote": "Cuando se encontraron en Lancia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p014",
+   "subject": "barón de los Oscos",
+   "text": "El barón se declara católico, apostólico, romano",
+   "quote": "Yo soy católico, apostólico, romano",
+   "kind": "trait",
+   "said_by": "barón de los Oscos"
+  },
+  {
+   "para": "c12p018",
+   "subject": "condestable de Borbón",
+   "text": "El condestable murió hace tres siglos",
+   "quote": "el condestable ha muerto hace tres siglos",
+   "kind": "event",
+   "said_by": "barón de los Oscos"
+  },
+  {
+   "para": "c12p019",
+   "subject": "condestable de Borbón",
+   "text": "El condestable arde en los infiernos",
+   "quote": "Tres siglos hace que arde en los infiernos",
+   "kind": "state",
+   "said_by": "Fray Diego de Areces"
+  },
+  {
+   "para": "c12p023",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego se llama Diego de Areces",
+   "quote": "Fray Diego de Areces",
+   "kind": "trait",
+   "said_by": "Fray Diego de Areces"
+  },
+  {
+   "para": "c12p026",
+   "subject": "barón de los Oscos",
+   "text": "El barón se vuelve alegre y conciliador con la ginebra",
+   "quote": "Hacíase, mientras duraba la benéfica influencia del alcohol, alegre, comunicativo, conciliador",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p026",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego se vuelve disputador con la ginebra",
+   "quote": "tornábase un diablo disputador y quisquilloso",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p026",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego es en estado normal jovial y chancero",
+   "quote": "en estado normal era un bendito, siempre jovial y chancero",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p033",
+   "subject": "barón de los Oscos",
+   "text": "El barón se llama Francisco",
+   "quote": "el tío Francisco, que soy yo",
+   "kind": "trait",
+   "said_by": "barón de los Oscos"
+  },
+  {
+   "para": "c12p043",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego llora recordando la traición de Vergara",
+   "quote": "lloraba en aquel momento lágrimas como avellanas",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p048",
+   "subject": "tío cura de Areces",
+   "text": "El tío cura de Areces molía a palos a Fray Diego de niño",
+   "quote": "su tío el cura de Areces le molía a palos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p048",
+   "subject": "Fray Diego de Areces",
+   "text": "De joven, Fray Diego saltaba de noche por la ventana para cortejar a las mozas de los pueblos vecinos",
+   "quote": "saltaba de noche por la ventana",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p062",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego combatió en las acciones de Orduña y Unzá",
+   "quote": "la acción de Orduña y en la de Unzá",
+   "kind": "event",
+   "said_by": "Fray Diego de Areces"
+  },
+  {
+   "para": "c12p062",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego tiene seis cruces en su casa",
+   "quote": "por algo tengo en mi casa seis cruces",
+   "kind": "count",
+   "said_by": "Fray Diego de Areces"
+  },
+  {
+   "para": "c12p063",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego sólo sirvió para hacer el rancho del escuadrón",
+   "quote": "nunca has servido más que para hacer el rancho al escuadrón",
+   "kind": "event",
+   "said_by": "barón de los Oscos"
+  },
+  {
+   "para": "c12p070",
+   "subject": "barón de los Oscos",
+   "text": "El barón sacó dos sables de caballería del armero",
+   "quote": "sacó dos grandes sables de caballería",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p080",
+   "subject": "barón de los Oscos",
+   "text": "El barón y Fray Diego tomaron la carretera de Sarrió",
+   "quote": "llegar a la carretera de Sarrió tomaron por ella",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p080",
+   "subject": "Josefina",
+   "text": "Josefina estaba sentada en el pretil de la carretera de Sarrió",
+   "quote": "vieron sentada una niña",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p082",
+   "subject": "Josefina",
+   "text": "Josefina ya había sido golpeada muchas veces",
+   "quote": "Ya me pegaron mucho",
+   "kind": "cause",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c12p085",
+   "subject": "Amalia",
+   "text": "Amalia ha pegado mucho a Josefina",
+   "quote": "Me ha pegado mucho mi madrina",
+   "kind": "event",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c12p085",
+   "subject": "Josefina",
+   "text": "Josefina se escapó de casa",
+   "quote": "me escapé de casa",
+   "kind": "event",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c12p086",
+   "subject": "Josefina",
+   "text": "Josefina no tiene padres",
+   "quote": "No, señor.",
+   "kind": "relation",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c12p088",
+   "subject": "Josefina",
+   "text": "Josefina vive en Lancia",
+   "quote": "¿Vives en Lancia?",
+   "kind": "place",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c12p093",
+   "subject": "Amalia",
+   "text": "Amalia es la madrina de Josefina",
+   "quote": "Amalia.",
+   "kind": "relation",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c12p094",
+   "subject": "Josefina",
+   "text": "Josefina es la niña recogida por Pedro Quiñones",
+   "quote": "Es la niña recogida por D. Pedro Quiñones",
+   "kind": "relation",
+   "said_by": "Fray Diego de Areces"
+  },
+  {
+   "para": "c12p096",
+   "subject": "Pedro Quiñones",
+   "text": "Pedro Quiñones es el marido de Amalia",
+   "quote": "el marido de tu madrina",
+   "kind": "relation",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c12p102",
+   "subject": "Josefina",
+   "text": "Josefina estaba jugando con los pastores cuando la golpearon",
+   "quote": "Porque estaba jugando con los pastores.",
+   "kind": "cause",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c12p104",
+   "subject": "los pastores",
+   "text": "Los pastores duermen en la caja de cartón",
+   "quote": "duermen en la caja de cartón",
+   "kind": "object",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c12p106",
+   "subject": "los pastores",
+   "text": "Los pastores eran de barro",
+   "quote": "los pastores eran de barro",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p100",
+   "subject": "los sables",
+   "text": "Los dos héroes dejaron los sables sobre el pretil",
+   "quote": "depositado los sables sobre el pretil",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p107",
+   "subject": "Josefina",
+   "text": "Josefina tenía el rostro bañado de sangre por profundos arañazos",
+   "quote": "Tenía todo el rostro bañado de sangre",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p107",
+   "subject": "Josefina",
+   "text": "Josefina tenía las manos cubiertas de cardenales",
+   "quote": "las manos cubiertas de cardenales",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p107",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego cogió a Josefina en brazos",
+   "quote": "Fray Diego la cogió en brazos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p107",
+   "subject": "Josefina",
+   "text": "Josefina fue llevada a la casa solariega de los Oscos",
+   "quote": "emprendieron la marcha hacia la casa solariega de los Oscos",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p108",
+   "subject": "barón de los Oscos",
+   "text": "El barón había adquirido algunos conocimientos de cirugía en la campaña",
+   "quote": "había adquirido algunos conocimientos de cirugía",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p108",
+   "subject": "barón de los Oscos",
+   "text": "El barón curó las heridas de Josefina",
+   "quote": "le lavó cuidadosamente las heridas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p108",
+   "subject": "barón de los Oscos",
+   "text": "El barón es hijo único",
+   "quote": "Hijo único, sin hermanos que cuidasen de él",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p109",
+   "subject": "Josefina",
+   "text": "Josefina bebió una copita de Jerez",
+   "quote": "una copita de Jerez",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p110",
+   "subject": "barón de los Oscos",
+   "text": "El barón se encarga de entregar a Josefina en casa de Quiñones",
+   "quote": "El barón se encargaba de entregarla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p112",
+   "subject": "Fray Diego de Areces",
+   "text": "Fray Diego se despidió en la puerta del palacio",
+   "quote": "se despidió al llegar a la puerta del palacio",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p112",
+   "subject": "Amalia",
+   "text": "Amalia es la esposa del maestrante",
+   "quote": "la esposa del maestrante",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p112",
+   "subject": "Pedro Quiñones",
+   "text": "Pedro Quiñones es maestrante",
+   "quote": "la esposa del maestrante",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p114",
+   "subject": "Amalia",
+   "text": "Amalia mira con rencor a Josefina",
+   "quote": "una penetrante mirada de rencor a la niña",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p116",
+   "subject": "barón de los Oscos",
+   "text": "El barón recogió a Josefina en la calle",
+   "quote": "esta niña que he recogido en la calle",
+   "kind": "event",
+   "said_by": "barón de los Oscos"
+  },
+  {
+   "para": "c12p120",
+   "subject": "Amalia",
+   "text": "Amalia dice no tener el honor de conocer al barón",
+   "quote": "No tengo ese honor.",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c12p121",
+   "subject": "barón de los Oscos",
+   "text": "El barón se presenta como barón de los Oscos",
+   "quote": "Soy el barón de los Oscos.",
+   "kind": "trait",
+   "said_by": "barón de los Oscos"
+  },
+  {
+   "para": "c12p123",
+   "subject": "Paula",
+   "text": "Paula se lleva a Josefina",
+   "quote": "llévate esa chica",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c12p125",
+   "subject": "barón de los Oscos",
+   "text": "El barón halló a Josefina en la carretera de Sarrió",
+   "quote": "he hallado a esa niña en la carretera de Sarrió",
+   "kind": "event",
+   "said_by": "barón de los Oscos"
+  },
+  {
+   "para": "c12p125",
+   "subject": "Josefina",
+   "text": "Josefina dijo al barón que su madrina la había puesto así",
+   "quote": "me respondió que su madrina",
+   "kind": "event",
+   "said_by": "barón de los Oscos"
+  },
+  {
+   "para": "c12p126",
+   "subject": "Amalia",
+   "text": "Amalia admite haber castigado a Josefina",
+   "quote": "Puede usted creerlo, porque es exacto",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c12p133",
+   "subject": "Josefina",
+   "text": "Josefina es una criatura expósita",
+   "quote": "criatura expósita",
+   "kind": "relation",
+   "said_by": "barón de los Oscos"
+  },
+  {
+   "para": "c12p137",
+   "subject": "Amalia",
+   "text": "Amalia ofrece a Josefina la casa de los Oscos",
+   "quote": "tiene usted aquí su casa",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c12p139",
+   "subject": "Pepe",
+   "text": "Pepe acompaña al barón a la salida",
+   "quote": "Pepe, acompañe usted al señor barón.",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c12p141",
+   "subject": "barón de los Oscos",
+   "text": "El barón tiene un corazón indomable y cruel",
+   "quote": "corazón indomable y crudelísimo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c12p141",
+   "subject": "barón de los Oscos",
+   "text": "El barón tiene una traza bárbara de la época visigótica",
+   "quote": "a la cual pertenecía por su bárbara traza",
+   "kind": "trait",
+   "said_by": "narrator"
+  }
+ ]
+}

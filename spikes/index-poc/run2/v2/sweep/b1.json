@@ -1,0 +1,57 @@
+[
+ {
+  "entity": "amalia",
+  "paras": [
+   "c01p039",
+   "c13p062"
+  ],
+  "what": "Amalia es valenciana, pero luego se dice que nació y se crió en Galicia, al pie de la ría.",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c06p105",
+   "c10p082"
+  ],
+  "what": "La niña fue bautizada en febrero, pero luego se recuerda el día de agosto en que la bautizaron.",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c02p003",
+   "c07p004",
+   "c11p107"
+  ],
+  "what": "El Jubilado tiene cuatro hijas, pero más adelante se habla de sus seis hijas.",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c02p089",
+   "c09p040"
+  ],
+  "what": "Granate se enriqueció en Cuba, pero luego se dice que pasó treinta años en Filipinas.",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c01p039",
+   "c10p104"
+  ],
+  "what": "D. Pedro solo se casó una vez antes de Amalia, pero se habla de «sus dos matrimonios anteriores» además del presente.",
+  "confidence": "high"
+ },
+ {
+  "entity": "fernanda-estrada-rosa",
+  "paras": [
+   "c02p022",
+   "c09p067"
+  ],
+  "what": "Fernanda tiene los ojos negrísimos, pero en el viaje de boda son de un azul muy claro.",
+  "confidence": "high"
+ }
+]

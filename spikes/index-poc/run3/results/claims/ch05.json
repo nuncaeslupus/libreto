@@ -1,0 +1,34 @@
+{"scene": "c05",
+ "cast": [
+  {"name": "la narradora", "kind": "person", "forms": ["yo"]},
+  {"name": "el abuelo", "kind": "person", "forms": ["mi abuelo"]},
+  {"name": "el hermano", "kind": "person", "forms": ["mi hermano"]},
+  {"name": "la marquesa", "kind": "person", "forms": ["mi madre"]},
+  {"name": "el marqués", "kind": "person", "forms": ["mi padre"]},
+  {"name": "Leticia", "kind": "person", "forms": []},
+  {"name": "Sagrario", "kind": "person", "forms": []},
+  {"name": "la Orden", "kind": "group", "forms": ["los estatutos de la Orden"]}
+ ],
+ "claims": [
+  {"para": "c05p001", "subject": "la narradora", "text": "La narradora tiene una noche de exhibición solemne, muy esperada", "quote": "la tan esperada noche de mi exhibición solemne", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p002", "subject": "la narradora", "text": "El vestido de la narradora no tiene mangas y casi no tiene cuerpo", "quote": "El vestido, sin mangas y casi sin cuerpo", "kind": "object", "said_by": "narrator"},
+  {"para": "c05p002", "subject": "la narradora", "text": "La madre, la doncella y la modista vistieron a la narradora", "quote": "allí mi madre, allí la doncella, allí la modista", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p002", "subject": "la Orden", "text": "Los estatutos de la Orden piden un atuendo simple para una doncella", "quote": "como pedían y piden los estatutos de la Orden", "kind": "knowledge", "said_by": "narrator"},
+  {"para": "c05p003", "subject": "la narradora", "text": "Tres espectadoras miraban a la narradora mientras se vestía", "quote": "las caras de las tres espectadoras", "kind": "count", "said_by": "narrator"},
+  {"para": "c05p004", "subject": "el abuelo", "text": "Esa noche el abuelo hizo la calaverada de ir a verla vestida de pecadora", "quote": "había hecho aquella noche «la calaverada»", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p004", "subject": "el abuelo", "text": "Al ver a la narradora, el abuelo se quedó asombrado", "quote": "se quedó como asombrado", "kind": "state", "said_by": "narrator"},
+  {"para": "c05p005", "subject": "el hermano", "text": "El hermano quería ver a la narradora", "quote": "mi hermano deseaba verme", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p006", "subject": "el hermano", "text": "El hermano estaba en la cama, descoyuntado entre mantas y almohadones", "quote": "Estaba en la cama, descoyuntado entre mantas y almohadones", "kind": "state", "said_by": "narrator"},
+  {"para": "c05p006", "subject": "el hermano", "text": "El hermano llenó de improperios a la narradora", "quote": "me llenó de improperios", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p006", "subject": "el hermano", "text": "El hermano arrojó una palmatoria que se estrelló contra un espejo", "quote": "me arrojó la palmatoria", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p007", "subject": "la marquesa", "text": "La marquesa oculta sus achaques y los estragos de la edad", "quote": "ocultando la cruz de sus achaques y los estragos de la edad", "kind": "state", "said_by": "narrator"},
+  {"para": "c05p008", "subject": "el marqués", "text": "Esa noche el marqués estaba empeñado en sus caballerías senatoriales", "quote": "Mi padre andaba aquella noche ciegamente empeñado", "kind": "state", "said_by": "narrator"},
+  {"para": "c05p008", "subject": "el marqués", "text": "El marqués no aplaudió a la narradora en su primera salida", "quote": "no recibí los alientos de su aplauso", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p009", "subject": "la narradora", "text": "La narradora pisó por primera vez la alfombra del salón de la fiesta", "quote": "al hollar por primera vez", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p010", "subject": "Leticia", "text": "Leticia ayudó a la narradora con su auxilio discreto y oportuno", "quote": "del auxilio discreto y oportuno de Leticia y de Sagrario", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p010", "subject": "Sagrario", "text": "Sagrario ayudó a la narradora con su auxilio discreto y oportuno", "quote": "del auxilio discreto y oportuno de Leticia y de Sagrario", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p013", "subject": "la narradora", "text": "La narradora fue educada en Francia", "quote": "sólo porque sabían que yo me había educado en Francia", "kind": "place", "said_by": "narrator"},
+  {"para": "c05p013", "subject": "la narradora", "text": "Esta fiesta fue la primera de la vida mundana de la narradora", "quote": "la primera entre las de mi vida mundana", "kind": "event", "said_by": "narrator"},
+  {"para": "c05p013", "subject": "Sagrario", "text": "La narradora cree que esa noche nadie le puso tantos defectos como Sagrario", "quote": "nadie me había puesto aquella noche tantos defectos", "kind": "knowledge", "said_by": "narrator"}
+ ]
+}

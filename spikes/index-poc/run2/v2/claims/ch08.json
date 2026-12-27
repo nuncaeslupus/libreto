@@ -1,0 +1,1163 @@
+{
+ "scene": "c08",
+ "cast": [
+  {
+   "name": "Fernanda",
+   "kind": "person",
+   "forms": [
+    "Fernandita",
+    "la heredera de Estrada-Rosa",
+    "la gentil heredera",
+    "Julieta"
+   ]
+  },
+  {
+   "name": "Luis",
+   "kind": "person",
+   "forms": [
+    "el conde"
+   ]
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": [
+    "la penetrante valenciana"
+   ]
+  },
+  {
+   "name": "D. Pedro Quiñones",
+   "kind": "person",
+   "forms": [
+    "D. Pedro",
+    "Quiñones"
+   ]
+  },
+  {
+   "name": "D. Santos",
+   "kind": "person",
+   "forms": [
+    "Granate",
+    "el indiano",
+    "Romeo"
+   ]
+  },
+  {
+   "name": "D. Juan Estrada-Rosa",
+   "kind": "person",
+   "forms": [
+    "D. Juan",
+    "don Juan"
+   ]
+  },
+  {
+   "name": "Manín",
+   "kind": "person",
+   "forms": [
+    "el mayordomo de Quiñones"
+   ]
+  },
+  {
+   "name": "Emilita",
+   "kind": "person",
+   "forms": [
+    "la novia"
+   ]
+  },
+  {
+   "name": "Cristóbal Mateo",
+   "kind": "person",
+   "forms": [
+    "D. Cristóbal",
+    "el Jubilado",
+    "padre de la novia"
+   ]
+  },
+  {
+   "name": "Fray Diego",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Jaime Moro",
+   "kind": "person",
+   "forms": [
+    "Moro"
+   ]
+  },
+  {
+   "name": "Federico",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "teniente Rubio",
+   "kind": "person",
+   "forms": [
+    "Rubio"
+   ]
+  },
+  {
+   "name": "Manuel Antonio",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Saleta",
+   "kind": "person",
+   "forms": [
+    "el señor Saleta"
+   ]
+  },
+  {
+   "name": "Núñez",
+   "kind": "person",
+   "forms": [
+    "capitán Núñez"
+   ]
+  },
+  {
+   "name": "Consuelo",
+   "kind": "person",
+   "forms": [
+    "la simpática Consuelo"
+   ]
+  },
+  {
+   "name": "Marañón",
+   "kind": "person",
+   "forms": [
+    "el dueño del café de Altavilla"
+   ]
+  },
+  {
+   "name": "D. Enrique Valero",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Paco Gómez",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "María Josefa",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "las de Meré",
+   "kind": "group",
+   "forms": [
+    "las señoritas de Meré"
+   ]
+  },
+  {
+   "name": "los oficiales",
+   "kind": "group",
+   "forms": []
+  },
+  {
+   "name": "las cuatro muchachas",
+   "kind": "group",
+   "forms": []
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": [
+    "la noble ciudad de Lancia"
+   ]
+  },
+  {
+   "name": "la finca",
+   "kind": "place",
+   "forms": [
+    "la casa",
+    "el caserón"
+   ]
+  },
+  {
+   "name": "el Casino",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "el cuarto de la condesa",
+   "kind": "place",
+   "forms": [
+    "cuarto de la condesa"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "para": "c08p002",
+   "subject": "Fernanda",
+   "text": "Fernanda estuvo a primera hora en el bosque",
+   "quote": "Estuvo a primera hora en el bosque",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p002",
+   "subject": "Fernanda",
+   "text": "Fernanda se apartó de sus compañeras y anduvo por lugares solitarios",
+   "quote": "comenzó a discurrir por los lugares más solitarios",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p002",
+   "subject": "Fernanda",
+   "text": "Fernanda tiene hermosos ojos africanos",
+   "quote": "aquellos hermosos ojos africanos",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p002",
+   "subject": "Lancia",
+   "text": "Lancia es una noble ciudad",
+   "quote": "la noble ciudad de Lancia",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p002",
+   "subject": "Fernanda",
+   "text": "Fernanda tiene la cabeza siempre erguida",
+   "quote": "Su cabeza, tan erguida siempre",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p002",
+   "subject": "Fernanda",
+   "text": "Fernanda tiene una arruga profunda en la frente",
+   "quote": "por su frente pálida cruzaba una arruga bien profunda",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p002",
+   "subject": "Fernanda",
+   "text": "Fernanda sufre desde hacía dos meses",
+   "quote": "desde hacía dos meses",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p002",
+   "subject": "Luis",
+   "text": "Luis engañó a Fernanda durante mucho tiempo",
+   "quote": "Luis la había estado engañando mucho tiempo",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p002",
+   "subject": "Luis",
+   "text": "Luis fingió cariño a Fernanda cuando ya amaba a otra",
+   "quote": "le había fingido cariño cuando amaba ya a otra",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p002",
+   "subject": "Amalia",
+   "text": "Amalia traicionó a Fernanda",
+   "quote": "La miserable traición de Amalia",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p003",
+   "subject": "Fernanda",
+   "text": "Fernanda mantiene con Amalia las mismas relaciones amistosas",
+   "quote": "mantuvo con ella en apariencia las mismas relaciones amistosas",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p003",
+   "subject": "Amalia",
+   "text": "Amalia nota el dejo amargo de Fernanda",
+   "quote": "no pasó inadvertido para la penetrante valenciana",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p003",
+   "subject": "Luis",
+   "text": "Luis es el ex-novio de Fernanda",
+   "quote": "Con su ex-novio se mostró circunspecta",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p003",
+   "subject": "Fernanda",
+   "text": "Fernanda tiene naturaleza ardiente y orgullosa",
+   "quote": "Su naturaleza ardiente, orgullosa",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p003",
+   "subject": "Fernanda",
+   "text": "Fernanda es halagada por su padre, que llegaría al crimen por darle gusto",
+   "quote": "un padre que llegaría hasta el crimen por darle gusto",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p003",
+   "subject": "Fernanda",
+   "text": "Fernanda tiene un enjambre de adoradores",
+   "quote": "un enjambre de adoradores postrados a sus pies",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p003",
+   "subject": "Fernanda",
+   "text": "Fernanda encontró en su vida su primer obstáculo",
+   "quote": "el primero con que había tropezado en su vida",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p004",
+   "subject": "Fernanda",
+   "text": "Fernanda escribió varios anónimos a D. Pedro",
+   "quote": "Escribió varios anónimos a D. Pedro",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p004",
+   "subject": "Fernanda",
+   "text": "Ninguno de los anónimos de Fernanda llegó a su destino",
+   "quote": "ninguno llegó a su destino",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p004",
+   "subject": "Fernanda",
+   "text": "Fernanda rompía los anónimos antes de echarlos al correo",
+   "quote": "Antes de echarlos al correo los rompía",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p004",
+   "subject": "D. Pedro Quiñones",
+   "text": "Las cartas a Quiñones pasan por las manos de su esposa",
+   "quote": "sin pasar por las manos de su esposa",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p004",
+   "subject": "Fernanda",
+   "text": "Fernanda se confiesa el amor que siente por Luis",
+   "quote": "se confesaba sin rubor",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p004",
+   "subject": "Fernanda",
+   "text": "Fernanda perdona a Luis de todo corazón",
+   "quote": "perdonaba a Luis de todo corazón",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p004",
+   "subject": "Fernanda",
+   "text": "Fernanda se promete no ser de ningún otro hombre",
+   "quote": "no ser jamás de ningún otro hombre",
+   "kind": "state",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c08p005",
+   "subject": "Fernanda",
+   "text": "Fernanda busca a Luis por la finca",
+   "quote": "Fernanda buscaba a su ex-novio por la finca",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p005",
+   "subject": "Fernanda",
+   "text": "Fernanda lleva una sombrilla",
+   "quote": "arrastrando la sombrilla",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p005",
+   "subject": "la finca",
+   "text": "La casa está roída por la humedad y los ratones",
+   "quote": "roído por la humedad y los ratones",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p005",
+   "subject": "Luis",
+   "text": "Luis se marchó del lugar donde trabajaban los obreros de la zanja",
+   "quote": "se había marchado",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p006",
+   "subject": "Fernanda",
+   "text": "Fernanda conoce las relaciones adúlteras de Luis",
+   "quote": "conocía perfectamente sus relaciones adúlteras",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p006",
+   "subject": "Fernanda",
+   "text": "Fernanda cree que Luis y Amalia están juntos y solos",
+   "quote": "estaba enteramente persuadida que los adúlteros se hallaban juntos y solos",
+   "kind": "knowledge",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c08p006",
+   "subject": "Amalia",
+   "text": "Amalia no está en la casa",
+   "quote": "no hallar a Amalia por ningún sitio",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p006",
+   "subject": "Fernanda",
+   "text": "Fernanda se dirige al jardín",
+   "quote": "se dirigió al jardín",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p006",
+   "subject": "Fernanda",
+   "text": "Fernanda oye voces cerca",
+   "quote": "Antes de llegar creyó sentir leve rumor de voces",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p007",
+   "subject": "Luis",
+   "text": "Luis pasea con Amalia por una calle del jardín",
+   "quote": "Se paseaban por una calle más ancha",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p007",
+   "subject": "Amalia",
+   "text": "Amalia se cuelga del brazo del conde",
+   "quote": "Amalia se colgaba del brazo del conde",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p007",
+   "subject": "Luis",
+   "text": "Luis se inclina hacia Amalia, risueño y sumiso",
+   "quote": "se inclinaba hacia ella risueño, sumiso",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p007",
+   "subject": "Fernanda",
+   "text": "La emoción deja a Fernanda clavada al suelo",
+   "quote": "La emoción la dejó clavada al suelo",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p008",
+   "subject": "Amalia",
+   "text": "Amalia es, según Fernanda, una gata disecada",
+   "quote": "¡Si es una gata disecada!",
+   "kind": "trait",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c08p011",
+   "subject": "Fernanda",
+   "text": "Fernanda se acerca al seto para escuchar",
+   "quote": "fuese acercando poco a poco al seto",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p019",
+   "subject": "Luis",
+   "text": "Luis dice que estuvo en el Casino",
+   "quote": "Te aseguro que estuve en el Casino",
+   "kind": "event",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c08p019",
+   "subject": "Luis",
+   "text": "Luis dice que la junta del Casino se separó a las doce",
+   "quote": "hasta las doce no nos separamos",
+   "kind": "time",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c08p019",
+   "subject": "las de Meré",
+   "text": "Luis no visita a las de Meré desde hace un siglo",
+   "quote": "A casa de las de Meré hace un siglo que no voy",
+   "kind": "time",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c08p020",
+   "subject": "Fernanda",
+   "text": "Fernanda duda si D. Juan es su padre",
+   "quote": "¿Aquel D. Juan sería su padre?",
+   "kind": "knowledge",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c08p021",
+   "subject": "Luis",
+   "text": "Luis dice que muchas veces quiso dejar de ver a Amalia",
+   "quote": "Muchas veces me he propuesto dejar de verte",
+   "kind": "state",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c08p021",
+   "subject": "Luis",
+   "text": "Luis tiene remordimientos de noche",
+   "quote": "me entran terribles remordimientos",
+   "kind": "state",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c08p021",
+   "subject": "Luis",
+   "text": "Luis va a casa de Amalia",
+   "quote": "voy a tu casa",
+   "kind": "event",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c08p024",
+   "subject": "Amalia",
+   "text": "Para Amalia siempre hay un punto negro",
+   "quote": "para mí siempre hay un punto negro",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c08p025",
+   "subject": "Luis",
+   "text": "Luis dice que no amará a otra mujer más que a Amalia",
+   "quote": "Yo no amaré a otra mujer más que a ti",
+   "kind": "state",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c08p026",
+   "subject": "Amalia",
+   "text": "Amalia tiene celos del pasado de Luis",
+   "quote": "No sabes los celos que tengo del pasado",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c08p030",
+   "subject": "Amalia",
+   "text": "Amalia besa a Luis en el jardín",
+   "quote": "Amalia echa los brazos al cuello a su amante",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p030",
+   "subject": "Luis",
+   "text": "Luis y Amalia se alejan cogidos de la mano",
+   "quote": "se alejan cogidos de la mano",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p030",
+   "subject": "Luis",
+   "text": "La barba de Luis es negra como el azabache",
+   "quote": "La barba del conde, negra como el azabache",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p035",
+   "subject": "el cuarto de la condesa",
+   "text": "El cuarto de la condesa es un gabinete cerrado",
+   "quote": "gabinete cerrado",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p036",
+   "subject": "Fernanda",
+   "text": "Fernanda se sienta al pie de un árbol",
+   "quote": "se sienta al pie de un árbol",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p037",
+   "subject": "Emilita",
+   "text": "Emilita se encarga de sentar a los invitados",
+   "quote": "el encargo de designar sitio a cada cual",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p037",
+   "subject": "Emilita",
+   "text": "Emilita tiene carácter festivo y revoltoso",
+   "quote": "La festiva y revoltosa Emilita",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p037",
+   "subject": "Emilita",
+   "text": "Emilita se transforma en severa matrona",
+   "quote": "trasformada súbito en severísima matrona",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p037",
+   "subject": "Emilita",
+   "text": "Emilita coloca al teniente Rubio entre las dos señoritas de Meré",
+   "quote": "colocó al teniente Rubio entre las dos señoritas de Meré",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p037",
+   "subject": "teniente Rubio",
+   "text": "Rubio es teniente",
+   "quote": "al teniente Rubio",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p037",
+   "subject": "Fray Diego",
+   "text": "Fray Diego representa al clero",
+   "quote": "representado dignamente por Fray Diego",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p037",
+   "subject": "la finca",
+   "text": "En el gran salón de la planta baja hay dos mesas paralelas",
+   "quote": "dos mesas paralelas",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p037",
+   "subject": "Manín",
+   "text": "Manín tiene voz ruda",
+   "quote": "la ruda voz de Manín",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p037",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio tiene voz argentina",
+   "quote": "la argentina de Manuel Antonio",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p040",
+   "subject": "Jaime Moro",
+   "text": "Moro se sienta al lado de Luis",
+   "quote": "Moro se sentó al lado del conde",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p040",
+   "subject": "Jaime Moro",
+   "text": "Moro dice que la mejor mesa de billar es la de Tutau",
+   "quote": "la mejor sin disputa era la de Tutau, de Barcelona",
+   "kind": "object",
+   "said_by": "Jaime Moro"
+  },
+  {
+   "para": "c08p040",
+   "subject": "Luis",
+   "text": "Luis está hastiado y apenado por no sentarse junto a Amalia",
+   "quote": "el hastío y el pesar",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p041",
+   "subject": "Manín",
+   "text": "Manín se comió once calabacines rellenos",
+   "quote": "se comió once calabacines rellenos",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p041",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez se peleaba con María Josefa",
+   "quote": "Paco Gómez se peleaba con María Josefa",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p041",
+   "subject": "Saleta",
+   "text": "Saleta tiene como censor a D. Enrique Valero",
+   "quote": "su compañero y censor D. Enrique Valero",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p041",
+   "subject": "Saleta",
+   "text": "Saleta fue desterrado a Filipinas",
+   "quote": "yendo desterrado a Filipinas",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p041",
+   "subject": "Saleta",
+   "text": "Saleta dice que sedujo a una inglesa en un puerto",
+   "quote": "cómo se había arreglado para seducir a cierta inglesa",
+   "kind": "event",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c08p041",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio dice que entonces era capitán de fragata",
+   "quote": "era él capitán de fragata y ni soñaba con vestir la toga",
+   "kind": "relation",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c08p041",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio siente simpatía por un alférez rubio",
+   "quote": "atacado súbitamente de viva simpatía por un alférez rubio",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p044",
+   "subject": "Federico",
+   "text": "Federico llegó a Lancia hace seis meses",
+   "quote": "Cuando vino usted hace seis meses",
+   "kind": "time",
+   "said_by": "una señora anónima"
+  },
+  {
+   "para": "c08p044",
+   "subject": "Federico",
+   "text": "Federico era delgado y pálido al llegar a Lancia",
+   "quote": "era usted delgadito y pálido",
+   "kind": "state",
+   "said_by": "una señora anónima"
+  },
+  {
+   "para": "c08p044",
+   "subject": "Federico",
+   "text": "Federico llevaba una gabardina color de ala de mosca",
+   "quote": "traía una gabardina de color de ala de mosca",
+   "kind": "object",
+   "said_by": "una señora anónima"
+  },
+  {
+   "para": "c08p044",
+   "subject": "Federico",
+   "text": "Federico tiene bigotes a la borgoñona",
+   "quote": "con esos bigotes a la borgoñona",
+   "kind": "trait",
+   "said_by": "una señora anónima"
+  },
+  {
+   "para": "c08p044",
+   "subject": "Federico",
+   "text": "Federico llevaba mala vida en Barcelona",
+   "quote": "llevaba usted mala vida allá en Barcelona",
+   "kind": "event",
+   "said_by": "una señora anónima"
+  },
+  {
+   "para": "c08p046",
+   "subject": "Cristóbal Mateo",
+   "text": "Cristóbal Mateo es enemigo de la fuerza armada",
+   "quote": "este sañudo enemigo de la fuerza armada",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p046",
+   "subject": "Cristóbal Mateo",
+   "text": "Cristóbal Mateo es el padre de la novia",
+   "quote": "el padre de la novia, D. Cristóbal Mateo",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p046",
+   "subject": "Cristóbal Mateo",
+   "text": "Cristóbal Mateo llora al brindar",
+   "quote": "algunas lágrimas rodaron precipitadamente por sus mejillas",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p047",
+   "subject": "Cristóbal Mateo",
+   "text": "Cristóbal Mateo tiene una hija casada con un militar",
+   "quote": "ver a mi hija casada con un pundonoroso militar",
+   "kind": "relation",
+   "said_by": "Cristóbal Mateo"
+  },
+  {
+   "para": "c08p052",
+   "subject": "D. Santos",
+   "text": "D. Santos es un indiano",
+   "quote": "El indiano se apresuraba",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p050",
+   "subject": "D. Santos",
+   "text": "D. Santos queda colocado cerca de Fernanda en la comida",
+   "quote": "Granate, a quien la amabilidad de Emilita había colocado cerca",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p050",
+   "subject": "Fernanda",
+   "text": "Fernanda no habló durante la comida",
+   "quote": "Fernanda no había despegado los labios durante la comida",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p052",
+   "subject": "Fernanda",
+   "text": "Fernanda bebe el vino de un trago",
+   "quote": "La joven la apuraba de un trago",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p053",
+   "subject": "Fernanda",
+   "text": "Fernanda bebe mucho vino, según D. Santos",
+   "quote": "bebe usted como un sumidero",
+   "kind": "state",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p055",
+   "subject": "los oficiales",
+   "text": "Los oficiales proponen subir a ocho duros mensuales el sueldo de los capitanes",
+   "quote": "ocho duros mensuales a los capitanes",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p055",
+   "subject": "Jaime Moro",
+   "text": "Jaime Moro busca que Fray Diego juegue al tresillo",
+   "quote": "trincar a Fray Diego",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p055",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan Estrada-Rosa había perdido al tresillo",
+   "quote": "D. Juan había perdido",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p056",
+   "subject": "Marañón",
+   "text": "Marañón es dueño del café de Altavilla",
+   "quote": "Marañón, el dueño del café de Altavilla",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p056",
+   "subject": "Manín",
+   "text": "Manín considera perfumerías los platos de la comida",
+   "quote": "aquellos platos eran _perfumerías_",
+   "kind": "trait",
+   "said_by": "Manín"
+  },
+  {
+   "para": "c08p057",
+   "subject": "Manín",
+   "text": "Manín culpa en parte a D. Cristóbal de la comida",
+   "quote": "haciendo responsable en parte a D. Cristóbal",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p058",
+   "subject": "las cuatro muchachas",
+   "text": "Cuatro muchachas irrumpen en el salón",
+   "quote": "penetran en él cuatro muchachas",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p059",
+   "subject": "las cuatro muchachas",
+   "text": "Las muchachas dicen que hay un oso en el bosque",
+   "quote": "¡Manín, un oso! ¡Manín, un oso!",
+   "kind": "event",
+   "said_by": "las cuatro muchachas"
+  },
+  {
+   "para": "c08p066",
+   "subject": "Manín",
+   "text": "Manín ha matado osos",
+   "quote": "los osos que había matado",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p067",
+   "subject": "Consuelo",
+   "text": "Consuelo participa en la diputación",
+   "quote": "que venía en la diputación",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p074",
+   "subject": "Manín",
+   "text": "Manín da una batida al bosque",
+   "quote": "dio una batida al bosque",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p074",
+   "subject": "Luis",
+   "text": "Luis trajo una pareja de cerdos alemanes para encastar",
+   "quote": "la pareja que el conde había traído para encastar",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p078",
+   "subject": "D. Santos",
+   "text": "D. Santos dice estar muy enamorado de Fernanda",
+   "quote": "Dicen que estoy como un burro",
+   "kind": "state",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p082",
+   "subject": "D. Santos",
+   "text": "D. Santos tiene casa propia",
+   "quote": "tengo casa, gracias a Dios",
+   "kind": "state",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p082",
+   "subject": "D. Santos",
+   "text": "D. Santos dice que su casa vale más que la de Fernanda",
+   "quote": "mi casa vale más que la suya",
+   "kind": "state",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p082",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "Don Juan es un poco cascarrabias",
+   "quote": "a don Juan, su padre, aunque sea un poco cascarrabias",
+   "kind": "trait",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p082",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "Don Juan es padre de Fernanda",
+   "quote": "don Juan, su padre",
+   "kind": "relation",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p089",
+   "subject": "la finca",
+   "text": "La casa es muy fea y muy antigua",
+   "quote": "La casa muy fea y muy antigua",
+   "kind": "trait",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p092",
+   "subject": "D. Santos",
+   "text": "Un bribón se llevó más de ocho mil duros de D. Santos",
+   "quote": "me comió un bribón ocho mil y pico de duros",
+   "kind": "event",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p092",
+   "subject": "D. Santos",
+   "text": "La pérdida de D. Santos ocurrió hace un año",
+   "quote": "Tan sólo hace un año",
+   "kind": "time",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p092",
+   "subject": "D. Santos",
+   "text": "D. Santos tiene buen humor",
+   "quote": "Yo siempre de buen humor",
+   "kind": "trait",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p096",
+   "subject": "Fernanda",
+   "text": "Fernanda es la heredera de Estrada-Rosa",
+   "quote": "la heredera de Estrada-Rosa",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p096",
+   "subject": "Fernanda",
+   "text": "Fernanda se echa agua al rostro en el río",
+   "quote": "se echó agua al rostro por largo rato",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p097",
+   "subject": "Fernanda",
+   "text": "A Fernanda le gustan las ciudades, los salones y el lujo",
+   "quote": "A mí me gustan las ciudades, los salones, el lujo",
+   "kind": "state",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c08p097",
+   "subject": "Fernanda",
+   "text": "Fernanda dice que Lancia es aburrida",
+   "quote": "Qué aburrido es Lancia",
+   "kind": "state",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c08p097",
+   "subject": "D. Santos",
+   "text": "D. Santos es la única persona divertida de Lancia, según Fernanda",
+   "quote": "La única persona divertida de Lancia es usted",
+   "kind": "trait",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c08p109",
+   "subject": "D. Santos",
+   "text": "Los cigarros de D. Santos cuestan doscientos pesos el millar",
+   "quote": "Me salen a doscientos pesos el millar",
+   "kind": "count",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c08p118",
+   "subject": "el cuarto de la condesa",
+   "text": "El cuarto de la condesa es el cuarto más pícaro de la casa",
+   "quote": "Éste es el cuarto más hermoso y más pícaro de la casa",
+   "kind": "trait",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c08p129",
+   "subject": "D. Santos",
+   "text": "D. Santos sujeta a Fernanda por la cintura",
+   "quote": "la sujetó brutalmente por la cintura",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p133",
+   "subject": "Fernanda",
+   "text": "La embriaguez de Fernanda ha desaparecido",
+   "quote": "la embriaguez había desaparecido por completo",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p137",
+   "subject": "Fernanda",
+   "text": "Fernanda sufre un síncope",
+   "quote": "cae atacada de un síncope",
+   "kind": "cause",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p138",
+   "subject": "Fernanda",
+   "text": "Fernanda llora toda la tarde",
+   "quote": "no cesó de llorar en toda la tarde",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p139",
+   "subject": "Núñez",
+   "text": "Núñez es capitán",
+   "quote": "el capitán Núñez",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c08p139",
+   "subject": "Fernanda",
+   "text": "Núñez dice que Fernanda tiene un vino muy llorón",
+   "quote": "vino más llorón tiene esta niña de Estrada-Rosa",
+   "kind": "trait",
+   "said_by": "Núñez"
+  }
+ ]
+}

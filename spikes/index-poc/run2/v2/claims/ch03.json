@@ -1,0 +1,1607 @@
+{
+ "scene": "c03",
+ "cast": [
+  {
+   "name": "Luis",
+   "kind": "person",
+   "forms": [
+    "el conde de Onís",
+    "el joven",
+    "el niño"
+   ]
+  },
+  {
+   "name": "coronel Campo",
+   "kind": "person",
+   "forms": [
+    "el coronel",
+    "el ex-coronel Campo",
+    "el pundonoroso militar"
+   ]
+  },
+  {
+   "name": "María Gayoso",
+   "kind": "person",
+   "forms": [
+    "D.ª María Gayoso",
+    "la condesa",
+    "la condesa viuda de Onís",
+    "la condesa de Onís"
+   ]
+  },
+  {
+   "name": "barón de los Oscos",
+   "kind": "person",
+   "forms": [
+    "el barón",
+    "el actual barón de los Oscos"
+   ]
+  },
+  {
+   "name": "Fray Diego",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "el deán de la catedral",
+   "kind": "person",
+   "forms": [
+    "el deán"
+   ]
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": [
+    "la señora de Quiñones",
+    "la dama",
+    "la dama forastera"
+   ]
+  },
+  {
+   "name": "D. Pedro",
+   "kind": "person",
+   "forms": [
+    "Quiñones"
+   ]
+  },
+  {
+   "name": "Jacoba",
+   "kind": "person",
+   "forms": [
+    "la medianera"
+   ]
+  },
+  {
+   "name": "la niña",
+   "kind": "person",
+   "forms": [
+    "la hija de Amalia",
+    "el ángel mío",
+    "la criatura"
+   ]
+  },
+  {
+   "name": "abuelo de María Gayoso",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "padre de María Gayoso",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "el rey",
+   "kind": "person",
+   "forms": [
+    "S. M."
+   ]
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "palacio de Onís",
+   "kind": "place",
+   "forms": [
+    "el palacio de los condes de Onís"
+   ]
+  },
+  {
+   "name": "la Granja",
+   "kind": "place",
+   "forms": [
+    "la finca"
+   ]
+  },
+  {
+   "name": "iglesia de San Rafael",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "casa de Quiñones",
+   "kind": "place",
+   "forms": [
+    "la casa de los Quiñones"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "para": "c03p002",
+   "subject": "Luis",
+   "text": "Luis tiene un sistema nervioso excesivamente impresionable",
+   "quote": "poseía el conde un sistema nervioso excesivamente impresionable",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p002",
+   "subject": "Luis",
+   "text": "La sensibilidad de Luis le viene por herencia y por educación",
+   "quote": "Tal exquisita sensibilidad le venía por herencia y también por educación",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p002",
+   "subject": "Luis",
+   "text": "Luis tiene figura robusta y gallarda",
+   "quote": "su figura robusta y gallarda",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p002",
+   "subject": "Luis",
+   "text": "Luis llevó a cabo con felicidad una empresa",
+   "quote": "La empresa se había llevado a cabo con felicidad",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p002",
+   "subject": "Luis",
+   "text": "Luis lleva tres noches sin apenas dormir",
+   "quote": "la tercera noche en que el conde de Onís",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p002",
+   "subject": "coronel Campo",
+   "text": "El coronel Campo era un hombre concentrado y sensible",
+   "quote": "Su padre, el coronel Campo, había sido un hombre concentrado",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p002",
+   "subject": "Lancia",
+   "text": "En Lancia todos recordaban la historia del coronel",
+   "quote": "Todo el mundo recordaba en Lancia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p003",
+   "subject": "coronel Campo",
+   "text": "El coronel mandaba las fuerzas de defensa de una plaza en el Perú",
+   "quote": "mandaba las fuerzas de defensa de una plaza en el Perú",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p003",
+   "subject": "coronel Campo",
+   "text": "Un malvado denunció al coronel ante el gobierno de Madrid por traición",
+   "quote": "Un malvado denunció al coronel ante el gobierno de Madrid",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p003",
+   "subject": "el rey",
+   "text": "El rey privó al coronel de su empleo en el ejército",
+   "quote": "le privó de su empleo en el ejército",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p003",
+   "subject": "el rey",
+   "text": "El rey privó al coronel de todas sus cruces y condecoraciones",
+   "quote": "de todas las cruces y condecoraciones que poseía",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p003",
+   "subject": "coronel Campo",
+   "text": "Sus compañeros le quitaron la pistola cuando intentaba atentar contra su vida",
+   "quote": "Sus compañeros le arrancaron la pistola",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p003",
+   "subject": "coronel Campo",
+   "text": "El coronel viajó de Madrid a Lancia con su asistente y un primo",
+   "quote": "Acompañado de su fiel asistente y de un primo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p003",
+   "subject": "coronel Campo",
+   "text": "En Lancia le esperaban su esposa y su hijo de corta edad",
+   "quote": "donde le esperaba su esposa y su hijo de corta edad",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p003",
+   "subject": "coronel Campo",
+   "text": "El coronel se retiró a su casa y solo paseaba por la huerta",
+   "quote": "se retrajo a su casa, y solo paseaba por la huerta",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p003",
+   "subject": "coronel Campo",
+   "text": "El coronel no tuvo valor para soportar las miradas de sus convecinos",
+   "quote": "no tuvo valor para soportar las miradas",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p004",
+   "subject": "palacio de Onís",
+   "text": "El palacio de Onís es el edificio más antiguo de la ciudad",
+   "quote": "Era un edificio antiquísimo, el más antiguo de la ciudad",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p004",
+   "subject": "Lancia",
+   "text": "Un incendio en el siglo XIV destruyó la población",
+   "quote": "el horroroso incendio que en el siglo XIV",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p004",
+   "subject": "palacio de Onís",
+   "text": "La fachada del palacio da a la calle de la Misericordia",
+   "quote": "daba a la calle de la Misericordia",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p004",
+   "subject": "palacio de Onís",
+   "text": "Una ventana del palacio enfila la calle de Cerrajerías",
+   "quote": "enfilaba la calle de Cerrajerías",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p004",
+   "subject": "palacio de Onís",
+   "text": "Desde una ventana del palacio se ve la catedral a lo lejos",
+   "quote": "se veía la catedral a lo lejos",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p004",
+   "subject": "palacio de Onís",
+   "text": "El patio es más ancho que la calle",
+   "quote": "El patio ancho, más ancho que la calle",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p004",
+   "subject": "palacio de Onís",
+   "text": "La puerta principal está reforzada con grandes clavos de acero",
+   "quote": "reforzada con grandes clavos de acero",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p005",
+   "subject": "coronel Campo",
+   "text": "El coronel se encerró en el palacio de Onís",
+   "quote": "Aquí se encerró o se sepultó el ex-coronel Campo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p005",
+   "subject": "coronel Campo",
+   "text": "El coronel hizo arreglar la huerta",
+   "quote": "Hizo arreglar la huerta",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p005",
+   "subject": "coronel Campo",
+   "text": "El coronel tenía cincuenta y ocho años",
+   "quote": "A los cincuenta y ocho años de edad",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p005",
+   "subject": "coronel Campo",
+   "text": "El coronel aparentaba setenta años",
+   "quote": "representaba tener setenta",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p005",
+   "subject": "coronel Campo",
+   "text": "Una melancolía profunda minaba la salud del coronel",
+   "quote": "Una melancolía profunda minaba su organismo",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p005",
+   "subject": "coronel Campo",
+   "text": "El coronel caminaba por los corredores como un fantasma",
+   "quote": "Paseaba por los corredores como un fantasma",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p005",
+   "subject": "Luis",
+   "text": "Luis era rubio y hermoso como un querubín",
+   "quote": "rubio y hermoso como un querubín",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p005",
+   "subject": "Luis",
+   "text": "Luis es hijo de un padre deshonrado",
+   "quote": "haber nacido hijo de un padre deshonrado",
+   "kind": "relation",
+   "said_by": "coronel Campo"
+  },
+  {
+   "para": "c03p006",
+   "subject": "coronel Campo",
+   "text": "En 1829 hacía cuatro años que el coronel había llegado de América",
+   "quote": "Hacia el año 1829, cuatro después de haber llegado",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p006",
+   "subject": "coronel Campo",
+   "text": "El coronel murió de una consunción lenta",
+   "quote": "en lenta y pavorosa consunción",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p006",
+   "subject": "María Gayoso",
+   "text": "María Gayoso estaba casada con el coronel Campo",
+   "quote": "Su esposa hizo venir un médico",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p006",
+   "subject": "María Gayoso",
+   "text": "María Gayoso hizo venir varios médicos para su marido",
+   "quote": "Su esposa hizo venir un médico, luego otro y otro",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p006",
+   "subject": "coronel Campo",
+   "text": "Los médicos dijeron que el coronel debía salir y distraerse",
+   "quote": "Era necesario salir, distraerse, cultivar el trato",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p006",
+   "subject": "coronel Campo",
+   "text": "El coronel no tomaba las medicinas",
+   "quote": "las únicas medicinas que el conde estaba resuelto a no tomar",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p006",
+   "subject": "coronel Campo",
+   "text": "El coronel dejó de levantarse de la cama",
+   "quote": "Al cabo dejó de levantarse",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p006",
+   "subject": "coronel Campo",
+   "text": "El coronel perdió el gusto por trabajar en la huerta",
+   "quote": "Perdió el gusto para trabajar en la huerta",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p006",
+   "subject": "Luis",
+   "text": "Luis recuerda perfectamente cómo estaba su padre en esos días",
+   "quote": "Todo esto lo recordaba Luis perfectamente",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p007",
+   "subject": "Luis",
+   "text": "Luis era un niño cuando su padre estaba moribundo",
+   "quote": "Un día el niño percibió mucho ir y venir por casa",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p007",
+   "subject": "coronel Campo",
+   "text": "El coronel pidió confesarse y recibir la Comunión",
+   "quote": "había deseado confesarse y recibir la Comunión",
+   "kind": "event",
+   "said_by": "una criada"
+  },
+  {
+   "para": "c03p007",
+   "subject": "coronel Campo",
+   "text": "El médico ordenó que dispusieran al coronel para morir",
+   "quote": "El médico ordenó que le dispusiesen",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p007",
+   "subject": "coronel Campo",
+   "text": "El coronel se moría",
+   "quote": "el conde de Onís se moría",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p008",
+   "subject": "coronel Campo",
+   "text": "El sacerdote llevó la Sagrada Hostia a casa del coronel a las seis de la tarde",
+   "quote": "A las seis de la tarde, cuando ya había oscurecido",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p008",
+   "subject": "el deán de la catedral",
+   "text": "El deán de la catedral es amigo y confesor del coronel",
+   "quote": "El deán de la catedral, su amigo y confesor",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p008",
+   "subject": "el deán de la catedral",
+   "text": "El deán llevó la Hostia en alto ante el moribundo",
+   "quote": "avanzó con la Hostia levantada",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p009",
+   "subject": "coronel Campo",
+   "text": "El coronel juró que no había sido traidor a su patria",
+   "quote": "que no he sido traidor a mi patria",
+   "kind": "knowledge",
+   "said_by": "coronel Campo"
+  },
+  {
+   "para": "c03p009",
+   "subject": "coronel Campo",
+   "text": "El coronel afirmó que se había portado como militar honrado en la guerra de América",
+   "quote": "en la guerra de América me he portado siempre",
+   "kind": "event",
+   "said_by": "coronel Campo"
+  },
+  {
+   "para": "c03p013",
+   "subject": "el deán de la catedral",
+   "text": "El deán fue a Madrid a gestionar la rehabilitación del coronel",
+   "quote": "tuvo tiempo a ir a Madrid, lograr una audiencia del rey",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p013",
+   "subject": "el deán de la catedral",
+   "text": "El deán era amigo de la infancia del coronel",
+   "quote": "su amigo de la infancia",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p013",
+   "subject": "el rey",
+   "text": "El rey concedió al coronel un real despacho que lo reintegraba en sus honores",
+   "quote": "recabar de S. M. un real despacho reintegrando al conde",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p013",
+   "subject": "coronel Campo",
+   "text": "La enfermedad del coronel se había estacionado",
+   "quote": "la enfermedad se había estacionado",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p013",
+   "subject": "coronel Campo",
+   "text": "El coronel no sabía nada de las gestiones del deán",
+   "quote": "No se le dijo nada de lo que se tramaba",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p013",
+   "subject": "coronel Campo",
+   "text": "El coronel seguía vivo cuando volvió el deán",
+   "quote": "que su amigo no había expirado",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p019",
+   "subject": "María Gayoso",
+   "text": "La condesa trajo el uniforme del coronel del armario",
+   "quote": "La condesa fue al armario y lo trajo al fin",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p019",
+   "subject": "coronel Campo",
+   "text": "El coronel se puso la banda de Carlos III y todas sus cruces",
+   "quote": "se puso sobre el pecho la banda de Carlos III",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p019",
+   "subject": "coronel Campo",
+   "text": "El coronel llevaba tantas cruces que algunas fueron al costado derecho",
+   "quote": "tenían que ir algunas al derecho",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p019",
+   "subject": "coronel Campo",
+   "text": "El coronel se levantó y se puso en la ventana tres domingos seguidos",
+   "quote": "Durante tres domingos consecutivos el coronel tuvo fuerzas",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p019",
+   "subject": "coronel Campo",
+   "text": "El coronel murió la noche del cuarto domingo",
+   "quote": "Por la noche entregó el alma a Dios",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p020",
+   "subject": "Luis",
+   "text": "Luis no puede recordar la escena de su padre sin llorar",
+   "quote": "no podía recordar aquella escena",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p020",
+   "subject": "Luis",
+   "text": "Luis heredó de su padre la exquisita delicadeza en el sentir",
+   "quote": "De él había heredado la exquisita delicadeza en el sentir",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p020",
+   "subject": "Luis",
+   "text": "Luis no heredó la serenidad ni la firmeza de su padre",
+   "quote": "no la serenidad, la iniciativa, la firmeza inquebrantable",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p020",
+   "subject": "Luis",
+   "text": "Luis tiene un carácter débil, fantástico y sombrío, de la familia de su madre",
+   "quote": "un carácter débil, fantástico, sombrío, el cual le venía",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p020",
+   "subject": "Luis",
+   "text": "Luis tiene un temperamento excesivamente sensible y tierno",
+   "quote": "temperamento excesivamente sensible y tierno",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "María Gayoso",
+   "text": "María Gayoso es condesa viuda de Onís",
+   "quote": "D.ª María Gayoso, condesa viuda de Onís",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "María Gayoso",
+   "text": "María Gayoso es hija del barón de los Oscos",
+   "quote": "hija del barón de los Oscos",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "abuelo de María Gayoso",
+   "text": "El abuelo de María Gayoso era un ateo partidario de Voltaire",
+   "quote": "un empedernido ateo partidario de Voltaire",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "abuelo de María Gayoso",
+   "text": "El abuelo de María Gayoso murió de combustión espontánea",
+   "quote": "En realidad murió de combustión espontánea",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "abuelo de María Gayoso",
+   "text": "Según el pueblo, el abuelo fue llevado al infierno por los demonios",
+   "quote": "fue arrastrado un día por los demonios al infierno",
+   "kind": "event",
+   "said_by": "la conseja del pueblo"
+  },
+  {
+   "para": "c03p021",
+   "subject": "padre de María Gayoso",
+   "text": "El padre de María Gayoso era un mentecato",
+   "quote": "Su padre fue un mentecato",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "barón de los Oscos",
+   "text": "El barón de los Oscos es hermano de María Gayoso",
+   "quote": "No tenía más que un hermano, el actual barón de los Oscos",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "barón de los Oscos",
+   "text": "El barón tiene una cicatriz profunda en la cara",
+   "quote": "le quedó una profunda cicatriz",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "barón de los Oscos",
+   "text": "El barón fue herido varias veces en la guerra civil",
+   "quote": "Fue herido varias veces",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "barón de los Oscos",
+   "text": "Al empezar la guerra civil el barón se pasó al bando del Pretendiente",
+   "quote": "Al comenzar la guerra civil se pasó al bando del Pretendiente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "barón de los Oscos",
+   "text": "El barón sirvió como soldado raso en la guerra",
+   "quote": "servir como soldado raso",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p021",
+   "subject": "barón de los Oscos",
+   "text": "El barón no aceptó el despacho de oficial que le ofrecían",
+   "quote": "obligarle a aceptar el despacho de oficial",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p022",
+   "subject": "barón de los Oscos",
+   "text": "El barón no llegaba a los cincuenta años",
+   "quote": "No llegaba aún a los cincuenta años",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p022",
+   "subject": "barón de los Oscos",
+   "text": "El barón es más joven que su hermana María",
+   "quote": "Era más joven que su hermana María",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p022",
+   "subject": "barón de los Oscos",
+   "text": "El barón vive célibe y solo",
+   "quote": "Vivía célibe y solo en la casa solariega",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p022",
+   "subject": "barón de los Oscos",
+   "text": "La casa solariega de los Oscos está en la calle del Pozo",
+   "quote": "la casa solariega que los Oscos tenían en la calle del Pozo",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p022",
+   "subject": "Fray Diego",
+   "text": "Fray Diego es el amigo más íntimo del barón",
+   "quote": "Fray Diego era su perpetuo camarada",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p022",
+   "subject": "Fray Diego",
+   "text": "Fray Diego es un fraile exclaustrado",
+   "quote": "un fraile exclaustrado",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p022",
+   "subject": "Fray Diego",
+   "text": "Fray Diego sirvió como oficial en el ejército antes de ordenarse",
+   "quote": "antes de ordenarse había servido en las filas del ejército como oficial",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p022",
+   "subject": "barón de los Oscos",
+   "text": "El barón es de carácter sombrío",
+   "quote": "por su carácter sombrío",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p022",
+   "subject": "barón de los Oscos",
+   "text": "El barón lleva siempre dos pistolas",
+   "quote": "Iba constantemente armado de un par de pistolas",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p022",
+   "subject": "barón de los Oscos",
+   "text": "El barón disparó sobre un criado por abrir una carta",
+   "quote": "Se decía que había disparado sobre un criado",
+   "kind": "event",
+   "said_by": "rumor"
+  },
+  {
+   "para": "c03p022",
+   "subject": "barón de los Oscos",
+   "text": "El barón azotaba a los niños que le hacían muecas",
+   "quote": "los azotaba cruelmente con las correas del freno",
+   "kind": "event",
+   "said_by": "rumor"
+  },
+  {
+   "para": "c03p023",
+   "subject": "barón de los Oscos",
+   "text": "El barón monta un caballo de ojo ardiente y feroz",
+   "quote": "un caballo de ojo ardiente y feroz",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p023",
+   "subject": "Fray Diego",
+   "text": "Fray Diego había servido en caballería",
+   "quote": "que había servido en caballería",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p024",
+   "subject": "María Gayoso",
+   "text": "María Gayoso es bajita y rechoncha",
+   "quote": "Bajita, rechoncha, cara redonda y pálida",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p024",
+   "subject": "María Gayoso",
+   "text": "María Gayoso tiene ojos negros y muertos",
+   "quote": "con ojos negros y muertos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p024",
+   "subject": "María Gayoso",
+   "text": "María Gayoso viste el hábito morado del Nazareno",
+   "quote": "vestida constantemente con el hábito morado del Nazareno",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p024",
+   "subject": "María Gayoso",
+   "text": "María Gayoso vive recluida en su palacio",
+   "quote": "Vivía recluida en su palacio como una monja",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p024",
+   "subject": "María Gayoso",
+   "text": "Hubo sucesos cómicos en la primera noche de novios de María Gayoso",
+   "quote": "Sobre todo lo que acaeció en la primera noche de novios",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p025",
+   "subject": "María Gayoso",
+   "text": "Durante el matrimonio María Gayoso se moderó en su castidad",
+   "quote": "Durante el matrimonio esta virtud de la castidad templose un poco",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p025",
+   "subject": "María Gayoso",
+   "text": "Al quedar viuda, María Gayoso volvió a exacerbar su castidad",
+   "quote": "Mas luego que quedó viuda volvió a exacerbarse",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p025",
+   "subject": "María Gayoso",
+   "text": "María Gayoso rezaba el rosario dos veces al día",
+   "quote": "el rosario, que era dos veces al día",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p025",
+   "subject": "María Gayoso",
+   "text": "María Gayoso mandó vender una yegua",
+   "quote": "mandó inmediatamente venderla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p025",
+   "subject": "María Gayoso",
+   "text": "María Gayoso enfermó de disgusto al sorprender a un mozo besando a la cocinera",
+   "quote": "se puso enferma del disgusto",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p026",
+   "subject": "María Gayoso",
+   "text": "María Gayoso recibe tertulia solo de clérigos",
+   "quote": "tener tertulia a primera hora de la noche, pero de clérigos solamente",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p026",
+   "subject": "María Gayoso",
+   "text": "María Gayoso se dormía en la tertulia hasta las nueve",
+   "quote": "la condesa se dormía profundamente",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p026",
+   "subject": "casa de Quiñones",
+   "text": "La casa tiene capilla",
+   "quote": "Como la casa tenía capilla",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p026",
+   "subject": "María Gayoso",
+   "text": "María Gayoso guarda todo su oro en lugares ocultos del desván o de la huerta",
+   "quote": "Guardaba todo el oro, que llegaba a sus manos",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p026",
+   "subject": "María Gayoso",
+   "text": "María Gayoso es muy golosa",
+   "quote": "Era además golosa, muy golosa",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p026",
+   "subject": "María Gayoso",
+   "text": "María Gayoso odia todo lo que huele a convento",
+   "quote": "odiaba todo lo que olía a convento",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p026",
+   "subject": "Luis",
+   "text": "Luis tuvo que pedir dinero prestado, con permiso de su madre",
+   "quote": "consintió en que su hijo pidiera a préstamo algunas cantidades",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p027",
+   "subject": "Luis",
+   "text": "Luis fue educado por su madre",
+   "quote": "fue educado el actual conde de Onís",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p027",
+   "subject": "Luis",
+   "text": "Luis estudió jurisprudencia en la universidad del pueblo",
+   "quote": "Estudió, pues, en la universidad del pueblo la carrera de jurisprudencia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p027",
+   "subject": "María Gayoso",
+   "text": "María Gayoso impidió que Luis siguiera una carrera fuera de Lancia",
+   "quote": "no siguiese carrera que le apartase de Lancia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p027",
+   "subject": "Luis",
+   "text": "Luis no fumaba delante de su madre",
+   "quote": "no fumaba en su presencia",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p027",
+   "subject": "Luis",
+   "text": "Luis tiene clara inteligencia",
+   "quote": "estaba dotado de clara inteligencia",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p027",
+   "subject": "Luis",
+   "text": "Luis carece de ilustración y de experiencia",
+   "quote": "Carecía de ilustración y de experiencia",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p027",
+   "subject": "Luis",
+   "text": "Luis tiene trato cortés y caballeroso",
+   "quote": "de trato cortés y caballeroso",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p027",
+   "subject": "Luis",
+   "text": "Luis tiene corazón sensible",
+   "quote": "de corazón sensible",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p027",
+   "subject": "Luis",
+   "text": "Luis se confesaba cuando su madre lo ordenaba",
+   "quote": "confesábase cuando ella lo ordenaba",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p028",
+   "subject": "Luis",
+   "text": "Luis quiso ir a la corte y viajar",
+   "quote": "de ir a la corte, de viajar durante algún tiempo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p028",
+   "subject": "María Gayoso",
+   "text": "María Gayoso se negó a que Luis saliera de Lancia",
+   "quote": "la negativa de la condesa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p029",
+   "subject": "Luis",
+   "text": "Luis se hizo ebanista, aunque menos hábil que su padre",
+   "quote": "Se hizo hábil ebanista, no tanto como su padre",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p029",
+   "subject": "Luis",
+   "text": "Luis aprendió relojería",
+   "quote": "luego le dio por la relojería",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p029",
+   "subject": "la Granja",
+   "text": "La Granja está a poco más de dos kilómetros de Lancia",
+   "quote": "distaba poco más de dos kilómetros de Lancia",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p029",
+   "subject": "la Granja",
+   "text": "La Granja tiene una casa grande, vieja y destartalada",
+   "quote": "tenía una casa grande y vieja y destartalada",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p029",
+   "subject": "la Granja",
+   "text": "La Granja tiene un bosque de robles a sus espaldas",
+   "quote": "un hermoso bosque de robles",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p029",
+   "subject": "Luis",
+   "text": "Luis crió ganado vacuno y algunos caballos en la Granja",
+   "quote": "crió ganado vacuno y también algunos caballos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p029",
+   "subject": "Luis",
+   "text": "Luis dejó de sufrir accesos de humor negro",
+   "quote": "desaparecieron por completo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p029",
+   "subject": "Luis",
+   "text": "Luis tenía veintiocho años cuando empezó a frecuentar la casa de Quiñones",
+   "quote": "De esta suerte llegó hasta los veintiocho años",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p030",
+   "subject": "Luis",
+   "text": "Luis recibió una carta de Amalia a las nueve de la mañana",
+   "quote": "Eran las nueve de la mañana cuando el criado",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p030",
+   "subject": "Luis",
+   "text": "Luis y Amalia llevaban casi dos años de relaciones",
+   "quote": "hacía ya cerca de dos años que duraban sus relaciones",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p030",
+   "subject": "Amalia",
+   "text": "Amalia y Luis se escribían muy pocas veces",
+   "quote": "se escribían poquísimas veces",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p031",
+   "subject": "Amalia",
+   "text": "Amalia cita a Luis esta tarde a las tres, por la tribuna",
+   "quote": "Esta tarde a las tres. Por la tribuna",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p031",
+   "subject": "Luis",
+   "text": "Luis había pedido a Amalia que suprimiese las citas",
+   "quote": "Había rogado a Amalia que las suprimiese",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p032",
+   "subject": "iglesia de San Rafael",
+   "text": "La iglesia de San Rafael está en la esquina de la calle de Santa Lucía",
+   "quote": "en la esquina de la calle de Santa Lucía",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p032",
+   "subject": "iglesia de San Rafael",
+   "text": "La iglesia de San Rafael tiene su entrada principal por la calle de Cerrajerías",
+   "quote": "que tiene su entrada principal por aquélla",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p032",
+   "subject": "Luis",
+   "text": "Luis era un creyente sincero",
+   "quote": "Era un creyente sincero",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p032",
+   "subject": "Luis",
+   "text": "Luis tenía un miedo espantoso al infierno",
+   "quote": "tenía un miedo espantoso al infierno",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p032",
+   "subject": "Amalia",
+   "text": "Amalia pertenece a varias cofradías",
+   "quote": "pertenecía a varias cofradías",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p032",
+   "subject": "Amalia",
+   "text": "Amalia es protectora de algunos asilos",
+   "quote": "era protectora de algunos asilos",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p032",
+   "subject": "Amalia",
+   "text": "Amalia es vista acompañada de clérigos",
+   "quote": "se la veía acompañada de clérigos",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p032",
+   "subject": "Amalia",
+   "text": "Amalia hace frecuentes regalos a las imágenes",
+   "quote": "hacía frecuentes regalos a las imágenes",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p033",
+   "subject": "Jacoba",
+   "text": "Jacoba tiene más de cincuenta años",
+   "quote": "Era ésta una mujer de más de cincuenta años",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p033",
+   "subject": "Jacoba",
+   "text": "Jacoba es obesa",
+   "quote": "obesa, con un vientre colosal",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p033",
+   "subject": "Jacoba",
+   "text": "Jacoba habla siempre en voz de falsete",
+   "quote": "hablando siempre en voz de falsete",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p033",
+   "subject": "Jacoba",
+   "text": "Jacoba no es sirvienta de la casa de Quiñones, sino protegida de la señora",
+   "quote": "No era sirviente de la casa, sino protegida de la señora",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p033",
+   "subject": "Jacoba",
+   "text": "Jacoba vive con una sobrina",
+   "quote": "era ella sola y una sobrina",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p033",
+   "subject": "Jacoba",
+   "text": "Jacoba corre los géneros de las tiendas",
+   "quote": "Dedicábase a correr los géneros de las tiendas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p033",
+   "subject": "Jacoba",
+   "text": "Jacoba conoce los amores de Luis y Amalia",
+   "quote": "nadie en el mundo más que ella estaba enterada de sus amores",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p033",
+   "subject": "Amalia",
+   "text": "Amalia paga con largueza los servicios de Jacoba",
+   "quote": "Amalia pagaba con largueza sus servicios",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p034",
+   "subject": "Luis",
+   "text": "Luis había entrado otras veces en casa de Quiñones a escondidas",
+   "quote": "Aunque ya había penetrado otras veces en casa de Quiñones",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p034",
+   "subject": "casa de Quiñones",
+   "text": "Se sube al segundo piso de la casa de Quiñones por una escalerita desde la biblioteca",
+   "quote": "una escalerita excusada que allí había para subir al segundo",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p037",
+   "subject": "casa de Quiñones",
+   "text": "El gabinete de Amalia tiene tapices soberbios",
+   "quote": "Las paredes cubiertas de tapices soberbios",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p037",
+   "subject": "casa de Quiñones",
+   "text": "Los muebles del gabinete son de estilo Luis XV y vienen de Madrid",
+   "quote": "los muebles flamantes, estilo Luis XV, traídos de Madrid",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p037",
+   "subject": "Amalia",
+   "text": "Amalia tiene una cama de ébano incrustada de marfil",
+   "quote": "la magnífica cama de ébano incrustada de marfil",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p037",
+   "subject": "D. Pedro",
+   "text": "D. Pedro se esforzó en vano por ganar el corazón de su joven esposa",
+   "quote": "D. Pedro se esforzaba inútilmente en ganar el corazón",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p037",
+   "subject": "Amalia",
+   "text": "Amalia es forastera",
+   "quote": "la dama forastera",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p037",
+   "subject": "D. Pedro",
+   "text": "D. Pedro es el marido de Amalia",
+   "quote": "de su joven esposa",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p042",
+   "subject": "la niña",
+   "text": "La niña es hija de Amalia y de Luis",
+   "quote": "Mi hija, la hija de mis amores, viviendo conmigo",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p042",
+   "subject": "la niña",
+   "text": "La niña es hermosa",
+   "quote": "¡Qué hermosa es!",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p042",
+   "subject": "la niña",
+   "text": "La niña se parece a Luis en el entrecejo",
+   "quote": "sobre todo esta parte de aquí arriba, del entrecejo",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p042",
+   "subject": "la niña",
+   "text": "La boca de la niña es de Amalia, según Jacoba",
+   "quote": "Jacoba dice que la boca es mía",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p044",
+   "subject": "Amalia",
+   "text": "Amalia tuvo que buscar nodriza para la niña",
+   "quote": "tú no sabes las vueltas que hemos tenido que dar",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p044",
+   "subject": "Amalia",
+   "text": "Amalia recibió tres nodrizas antes de elegir una",
+   "quote": "Me han traído tres",
+   "kind": "count",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p044",
+   "subject": "Amalia",
+   "text": "Amalia eligió a la cuarta nodriza",
+   "quote": "Al fin la cuarta se quedó",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p044",
+   "subject": "la niña",
+   "text": "La niña comenzó a mamar bien de la nodriza",
+   "quote": "comenzó a chupar el ángel mío",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p045",
+   "subject": "Luis",
+   "text": "Luis fue a buscar a la niña a casa de Jacoba a las nueve",
+   "quote": "A las nueve fui a buscarla a casa de Jacoba",
+   "kind": "time",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c03p045",
+   "subject": "Luis",
+   "text": "Luis estuvo cerca de dos horas en casa de Jacoba",
+   "quote": "Me pasé allí cerca de dos horas",
+   "kind": "count",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c03p045",
+   "subject": "la niña",
+   "text": "La niña lloraba sin cesar en casa de Jacoba",
+   "quote": "la criatura chillaba sin cesar",
+   "kind": "event",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c03p047",
+   "subject": "Luis",
+   "text": "Luis dejó el paraguas a Jacoba",
+   "quote": "le dejé el paraguas a Jacoba",
+   "kind": "event",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c03p047",
+   "subject": "Luis",
+   "text": "Luis se remangó los pantalones casi hasta la rodilla",
+   "quote": "Me remangué los pantalones casi hasta la rodilla",
+   "kind": "event",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c03p047",
+   "subject": "Luis",
+   "text": "Luis estuvo tentado de volver a casa y dejarlo para otro día",
+   "quote": "estuve tentado a dar la vuelta",
+   "kind": "state",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c03p054",
+   "subject": "Amalia",
+   "text": "Amalia padeció dolores muy fuertes en el parto",
+   "quote": "Padecer esos tremendos dolores sin exhalar ni una queja",
+   "kind": "cause",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c03p056",
+   "subject": "Amalia",
+   "text": "Amalia estuvo cuatro días en cama tras el parto",
+   "quote": "Luego cuatro días solamente en la cama",
+   "kind": "time",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c03p056",
+   "subject": "Amalia",
+   "text": "Amalia bajó al salón al quinto día",
+   "quote": "al quinto bajar al salón",
+   "kind": "time",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c03p057",
+   "subject": "Amalia",
+   "text": "Amalia bajó al salón el día anterior",
+   "quote": "si no llego a bajar ayer",
+   "kind": "time",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p057",
+   "subject": "D. Pedro",
+   "text": "D. Pedro está enamorado de la niña",
+   "quote": "Está enamorado, loco por la chiquilla",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p057",
+   "subject": "D. Pedro",
+   "text": "D. Pedro tuvo a la nodriza en su cuarto toda la mañana",
+   "quote": "Toda la mañana ha tenido a la nodriza en su cuarto",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p057",
+   "subject": "D. Pedro",
+   "text": "D. Pedro quería que Amalia subiera desde el segundo día",
+   "quote": "Ya desde el segundo día estaba empeñado en que subiese",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p057",
+   "subject": "D. Pedro",
+   "text": "D. Pedro dice que la niña es un regalo de Dios",
+   "quote": "esta niña nos la envía Dios",
+   "kind": "knowledge",
+   "said_by": "D. Pedro"
+  },
+  {
+   "para": "c03p057",
+   "subject": "Amalia",
+   "text": "Amalia y D. Pedro no tienen familia",
+   "quote": "consolarnos de no tener familia",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p059",
+   "subject": "Luis",
+   "text": "Luis es el padre de la niña",
+   "quote": "Porque eres su padre, sí, su padre",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p059",
+   "subject": "Amalia",
+   "text": "Amalia va a traer a la niña",
+   "quote": "Voy a traértela",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p061",
+   "subject": "la niña",
+   "text": "La niña ya camina",
+   "quote": "Verás qué bien camina ya",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c03p062",
+   "subject": "Jacoba",
+   "text": "Jacoba trajo a la niña dormida",
+   "quote": "les entregó la niña dormida",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c03p063",
+   "subject": "la niña",
+   "text": "La niña se parece a Amalia",
+   "quote": "Se parece a tí",
+   "kind": "trait",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c03p064",
+   "subject": "la niña",
+   "text": "La niña se parece más a Luis",
+   "quote": "Aún más a tí",
+   "kind": "trait",
+   "said_by": "Amalia"
+  }
+ ]
+}

@@ -1,0 +1,1650 @@
+{
+ "scene": "c07",
+ "cast": [
+  {
+   "name": "Emilita",
+   "kind": "person",
+   "forms": [
+    "la novia"
+   ]
+  },
+  {
+   "name": "D. Cristóbal Mateo",
+   "kind": "person",
+   "forms": [
+    "D. Cristóbal",
+    "Mateo",
+    "el Jubilado"
+   ]
+  },
+  {
+   "name": "Núñez",
+   "kind": "person",
+   "forms": [
+    "el capitán Núñez",
+    "el novio"
+   ]
+  },
+  {
+   "name": "Micaela",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Carmelita",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Nuncita",
+   "kind": "person",
+   "forms": [
+    "la Niña",
+    "Nuncia"
+   ]
+  },
+  {
+   "name": "las señoritas de Meré",
+   "kind": "group",
+   "forms": [
+    "las benditas de Meré"
+   ]
+  },
+  {
+   "name": "María Josefa",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Paco Gómez",
+   "kind": "person",
+   "forms": [
+    "Paco"
+   ]
+  },
+  {
+   "name": "Rubio",
+   "kind": "person",
+   "forms": [
+    "el teniente Rubio",
+    "el teniente de la tercera"
+   ]
+  },
+  {
+   "name": "Consuelo",
+   "kind": "person",
+   "forms": [
+    "la intrépida joven",
+    "la ninfa"
+   ]
+  },
+  {
+   "name": "Socorro",
+   "kind": "person",
+   "forms": [
+    "la compañera maligna",
+    "la tercera sirena del Jubilado"
+   ]
+  },
+  {
+   "name": "Cuervo",
+   "kind": "person",
+   "forms": [
+    "el alférez",
+    "el alférez atlético",
+    "el hercúleo alférez de la primera"
+   ]
+  },
+  {
+   "name": "capitán sueco",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Jovita",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "fray Diego",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Jaime Moro",
+   "kind": "person",
+   "forms": [
+    "Moro"
+   ]
+  },
+  {
+   "name": "D. Juan Estrada-Rosa",
+   "kind": "person",
+   "forms": [
+    "don Juan",
+    "D. Juan"
+   ]
+  },
+  {
+   "name": "el conde",
+   "kind": "person",
+   "forms": [
+    "el conde de Onís y de Quiñones"
+   ]
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Saleta",
+   "kind": "person",
+   "forms": [
+    "Zaleta",
+    "D. Ramón"
+   ]
+  },
+  {
+   "name": "D. Enrique Valero",
+   "kind": "person",
+   "forms": [
+    "Valero"
+   ]
+  },
+  {
+   "name": "Granate",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Manín",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "la Granja",
+   "kind": "place",
+   "forms": [
+    "la quinta",
+    "la casa de la Granja"
+   ]
+  },
+  {
+   "name": "río Lora",
+   "kind": "place",
+   "forms": [
+    "el Lora",
+    "el río"
+   ]
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": [
+    "la ciudad"
+   ]
+  },
+  {
+   "name": "batallón de Pontevedra",
+   "kind": "group",
+   "forms": []
+  },
+  {
+   "name": "café de Marañón",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "iglesia de San Rafael",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Yumurí",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "molino",
+   "kind": "object",
+   "forms": [
+    "el molino de nuevo sistema"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "para": "c07p002",
+   "subject": "Núñez",
+   "text": "Núñez pidió a D. Cristóbal la mano de Emilita vestido de uniforme",
+   "quote": "Núñez fue de uniforme a pedir a D. Cristóbal la mano",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal es el padre de Emilita",
+   "quote": "la mano de su hija",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal tiene opiniones antibélicas",
+   "quote": "las opiniones antibélicas de su padre",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal Mateo es un benemérito patricio",
+   "quote": "el benemérito patricio D. Cristóbal Mateo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal recibió a Núñez con un abrazo memorable",
+   "quote": "aquel abrazo memorable con que éste le recibió",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal fue víctima de una injusticia social",
+   "quote": "fue víctima de una injusticia social",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal sufrió la persecución de sus conciudadanos",
+   "quote": "la persecución de sus conciudadanos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p003",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal es un respetable y antiguo funcionario",
+   "quote": "respetable y antiguo funcionario",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p003",
+   "subject": "Emilita",
+   "text": "El matrimonio de Emilita se llama «el aumento del contingente»",
+   "quote": "el aumento del contingente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p003",
+   "subject": "Núñez",
+   "text": "Algunos dijeron «el aumento del contingente» delante del futuro yerno",
+   "quote": "delante de su futuro yerno",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p003",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Todo el mundo en Lancia opinaba sobre el matrimonio de D. Cristóbal",
+   "quote": "todo el mundo en Lancia se creía autorizado",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p003",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal sostuvo opiniones contrarias al desarrollo de las fuerzas de tierra",
+   "quote": "contrarias al desenvolvimiento de las fuerzas de tierra",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p004",
+   "subject": "Emilita",
+   "text": "La boda estaba fijada para el mes de agosto",
+   "quote": "El plazo fijado para realizarlo fue el mes de Agosto",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p004",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal tiene cuatro hijas",
+   "quote": "sus cuatro hijas",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p004",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Las relaciones de D. Cristóbal son numerosísimas",
+   "quote": "Las relaciones del Jubilado y sus cuatro hijas eran numerosísimas",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p004",
+   "subject": "Emilita",
+   "text": "Se decidió celebrar la boda en el campo",
+   "quote": "se pensó en celebrar la boda en el campo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p004",
+   "subject": "la Granja",
+   "text": "La Granja está cerca de la población",
+   "quote": "por su proximidad a la población",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p004",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal pidió la Granja al conde",
+   "quote": "D. Cristóbal se la pidió al conde",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p004",
+   "subject": "el conde",
+   "text": "El conde puso la Granja a disposición de D. Cristóbal",
+   "quote": "éste se apresuró a ponerla a su disposición",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p004",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal tiene extremada confianza con el conde",
+   "quote": "con quien tenía extremada confianza",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p004",
+   "subject": "Núñez",
+   "text": "Varios oficiales del batallón de Pontevedra son amigos de Núñez",
+   "quote": "oficiales del batallón de Pontevedra amigos del futuro",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "Emilita",
+   "text": "La boda se celebró de madrugada en la iglesia de San Rafael",
+   "quote": "En la iglesia de San Rafael se consumó de madrugada",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "fray Diego",
+   "text": "Fray Diego bendijo la boda",
+   "quote": "Bendíjola fray Diego",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "fray Diego",
+   "text": "Fray Diego es el sacerdote más bizarro de la capital",
+   "quote": "el sacerdote más bizarro",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "fray Diego",
+   "text": "Fray Diego es el bebedor de anisado más firme de la capital",
+   "quote": "el más firme bebedor de anisado",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "Emilita",
+   "text": "Más de veinte damas asistieron a la boda",
+   "quote": "Asistieron al acto más de veinte damas",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "Emilita",
+   "text": "Casi otros tantos caballeros asistieron a la boda",
+   "quote": "casi otros tantos caballeros",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "Emilita",
+   "text": "Los invitados se trasladaron a la Granja tras la boda",
+   "quote": "se trasladaron todos a la Granja para pasar allí el día",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "el conde",
+   "text": "Los carruajes del conde de Onís y de Quiñones transportaron a los novios",
+   "quote": "fueron los del conde de Onís y de Quiñones",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "las señoritas de Meré",
+   "text": "Las dos señoritas de Meré son personas de edad avanzada",
+   "quote": "personas de edad avanzada, como las dos señoritas de Meré",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "Emilita",
+   "text": "Casi toda la tertulia del maestrante estaba entre los invitados",
+   "quote": "casi toda la tertulia del maestrante",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p005",
+   "subject": "Emilita",
+   "text": "Había un número crecido de oficiales entre los invitados",
+   "quote": "un número crecido de oficiales",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "el conde",
+   "text": "El conde hizo asear la casa",
+   "quote": "El conde había hecho asear, hasta donde era posible, el vetusto caserón",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "la Granja",
+   "text": "La casa es un vetusto caserón",
+   "quote": "el vetusto caserón",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "la Granja",
+   "text": "La finca tiene un hermoso bosque",
+   "quote": "el hermoso bosque que tenía",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "la Granja",
+   "text": "La Granja es el sitio obligado de las giras campestres",
+   "quote": "Era el sitio obligado de las giras campestres",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "el conde",
+   "text": "Los condes nunca negaron el permiso para usar la finca",
+   "quote": "Los condes jamás habían negado el permiso",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "Emilita",
+   "text": "Los invitados tomaron chocolate al llegar a la Granja",
+   "quote": "gustaron el chocolate, que les esperaba en el vasto salón",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "la Granja",
+   "text": "El salón de la planta baja tiene pavimento de ladrillo",
+   "quote": "vasto salón con pavimento de ladrillo",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "Amalia",
+   "text": "Amalia fue la madrina de Emilita",
+   "quote": "Amalia, que había sido su madrina",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "Emilita",
+   "text": "Emilita tiene los ojos brillantes",
+   "quote": "Tenía los ojos brillantes",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "Emilita",
+   "text": "Emilita tiene las mejillas coloradas",
+   "quote": "las mejillas coloradas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "Emilita",
+   "text": "Las mujeres que acompañan a Emilita están casadas",
+   "quote": "Las que la acompañaban, casadas todas",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p006",
+   "subject": "Emilita",
+   "text": "Emilita es una novia bisoña en el matrimonio",
+   "quote": "las bisoñas",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p007",
+   "subject": "Emilita",
+   "text": "Emilita cambió de carácter en un cuarto de hora",
+   "quote": "Emilita había cambiado de carácter en un cuarto de hora",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p007",
+   "subject": "Emilita",
+   "text": "Emilita tiene cabellos de oro",
+   "quote": "sus cabellos de oro",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p007",
+   "subject": "Emilita",
+   "text": "Emilita habló con las matronas de la despensa",
+   "quote": "acerca de la instalación de la despensa",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p007",
+   "subject": "Emilita",
+   "text": "El servicio doméstico está en espantosa decadencia",
+   "quote": "en espantosa decadencia",
+   "kind": "knowledge",
+   "said_by": "las matronas, sus compañeras"
+  },
+  {
+   "para": "c07p008",
+   "subject": "Emilita",
+   "text": "Tres hermanas de Emilita se fueron al bosque",
+   "quote": "lanzáronse al bosque las tres",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p008",
+   "subject": "Emilita",
+   "text": "Emilita es la menor de sus hermanas",
+   "quote": "la menor tomara la investidura",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p008",
+   "subject": "Emilita",
+   "text": "Sus hermanas se quitan las mantillas y dejan suelto el cabello",
+   "quote": "se quitan las mantillas y dejan suelto el cabello",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p008",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Las hermanas de Emilita entregan a su papá el reloj, pulseras y sortijas",
+   "quote": "que entregan a su papá",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p008",
+   "subject": "Emilita",
+   "text": "Sus hermanas se recogen las enaguas con alfileres",
+   "quote": "se recogen las enaguas con alfileres",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p009",
+   "subject": "Jovita",
+   "text": "Jovita es la primera en saltar a la cuerda",
+   "quote": "Jovita es la primera",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p009",
+   "subject": "Consuelo",
+   "text": "Consuelo es una animosa joven",
+   "quote": "la animosa joven, que se llama Consuelo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p009",
+   "subject": "Consuelo",
+   "text": "Consuelo empieza a subir a un roble",
+   "quote": "poner sus piececitos en las rugosidades del roble",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p009",
+   "subject": "Socorro",
+   "text": "Socorro sostiene a Consuelo en el roble",
+   "quote": "La compañera maligna, que no es otra que Socorro",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p009",
+   "subject": "Socorro",
+   "text": "Socorro es la tercera sirena del Jubilado",
+   "quote": "la tercera sirena del Jubilado",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p009",
+   "subject": "Consuelo",
+   "text": "Consuelo se encarama en la cruz de dos ramas",
+   "quote": "Encarámase al fin la primera en la cruz de dos ramas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Rubio",
+   "text": "Rubio es el teniente de la tercera",
+   "quote": "Rubio, el teniente de la tercera",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Rubio",
+   "text": "Rubio es un hombre audaz entre sus compañeros de arma",
+   "quote": "hombre acreditado de audaz entre sus compañeros de arma",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Rubio",
+   "text": "Rubio tiene un genio devastador para las mujeres",
+   "quote": "de un genio devastador para el sexo femenino",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Rubio",
+   "text": "Rubio aparece de improviso tras unas matas",
+   "quote": "se presenta de improviso asomando su cabeza temeraria",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Consuelo",
+   "text": "Consuelo reprende a Rubio desde el árbol",
+   "quote": "Consuelo, desde lo alto del árbol, le apostrofa con violencia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Rubio",
+   "text": "Rubio llama a sus compañeros de armas",
+   "quote": "llama con voz ronca a sus hermanos de armas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Rubio",
+   "text": "Los oficiales persiguen a las muchachas",
+   "quote": "las persiguen con saña",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Consuelo",
+   "text": "Consuelo se niega a bajar del árbol mientras no se alejen",
+   "quote": "se niega terminantemente a bajar mientras no se alejen",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Consuelo",
+   "text": "Consuelo se resigna a bajar del árbol",
+   "quote": "Por fin se resigna a descender",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Consuelo",
+   "text": "Los sátiros ven un pie y parte de la pierna de Consuelo",
+   "quote": "un pie deliciosamente calzado y un nacimiento de pierna",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Rubio",
+   "text": "Rubio arrastra a Socorro fuera de la espesura",
+   "quote": "arrastrando consigo a Socorro",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Socorro",
+   "text": "Socorro es una de las ondinas de D. Cristóbal",
+   "quote": "las ondinas de D. Cristóbal",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Rubio",
+   "text": "Rubio dice que besó a Socorro veinticinco o treinta veces",
+   "quote": "calculando lo menos en veinticinco o treinta los besos",
+   "kind": "count",
+   "said_by": "Rubio"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Rubio",
+   "text": "Rubio narró la historia sentado en el café de Marañón",
+   "quote": "sentado a una mesa del café de Marañón",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p010",
+   "subject": "Rubio",
+   "text": "Rubio narró la historia rodeado de ocho o diez colegas",
+   "quote": "rodeado de ocho o diez de sus colegas",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p011",
+   "subject": "las señoritas de Meré",
+   "text": "Las señoritas de Meré llegan acompañadas de María Josefa y de Paco Gómez",
+   "quote": "venían acompañadas de María Josefa y de Paco Gómez",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p011",
+   "subject": "Carmelita",
+   "text": "Carmelita llevaba un vestido de alepín de seda negra",
+   "quote": "un vestido de alepín de seda negra",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p011",
+   "subject": "Nuncita",
+   "text": "Nuncita llevaba un traje claro con flores bordadas",
+   "quote": "un traje claro con flores bordadas",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p011",
+   "subject": "las señoritas de Meré",
+   "text": "Carmelita y Nuncita caminaban apoyadas en muletas",
+   "quote": "caminaban apoyándose en sendas muletas",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p011",
+   "subject": "María Josefa",
+   "text": "María Josefa no había cumplido los veinticinco años",
+   "quote": "no había cumplido todavía los veinticinco años",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p011",
+   "subject": "Nuncita",
+   "text": "Nuncita tiene menos años que Carmelita",
+   "quote": "por contar menos años y respetabilidad",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p011",
+   "subject": "las señoritas de Meré",
+   "text": "Las señoritas de Meré se irritaban una con otra",
+   "quote": "irritarse una con otra",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p011",
+   "subject": "las señoritas de Meré",
+   "text": "Las señoritas de Meré nunca se enfadaron con sus amigos",
+   "quote": "Jamás se dio el caso de verlas enfadadas con sus amigos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p011",
+   "subject": "las señoritas de Meré",
+   "text": "Las señoritas de Meré sacaron el fondo del cofre",
+   "quote": "habían sacado el fondo del cofre",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p011",
+   "subject": "María Josefa",
+   "text": "María Josefa caminaba la primera",
+   "quote": "caminaba la primera",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p012",
+   "subject": "Rubio",
+   "text": "Rubio tuvo la idea de construir un columpio",
+   "quote": "engendró una idea felicísima",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p012",
+   "subject": "Rubio",
+   "text": "Para el columpio se sierra una tabla",
+   "quote": "se sierra una tabla",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p012",
+   "subject": "Rubio",
+   "text": "El columpio quedó terminado en menos de un cuarto de hora",
+   "quote": "en menos de un cuarto de hora queda todo terminado",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p012",
+   "subject": "Nuncita",
+   "text": "Las jóvenes proponen que estrene el columpio Nuncita",
+   "quote": "que lo estrene Nuncita",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p012",
+   "subject": "Cuervo",
+   "text": "Cuervo es el hercúleo alférez de la primera",
+   "quote": "Cuervo, el hercúleo alférez de la primera",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p012",
+   "subject": "Cuervo",
+   "text": "Cuervo sienta a Nuncita en la tabla del columpio",
+   "quote": "levanta en brazos a la Niña y la sienta en la tabla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p012",
+   "subject": "Carmelita",
+   "text": "Carmelita ni concede el permiso ni lo niega",
+   "quote": "ni concede el permiso ni lo niega",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p013",
+   "subject": "Cuervo",
+   "text": "Cuervo y otros amigos empiezan a mecer a Nuncita",
+   "quote": "empiezan a mecerla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p013",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez pide a Nuncita que se agarre bien",
+   "quote": "¡Agárrate bien, Nuncia!",
+   "kind": "event",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c07p014",
+   "subject": "Carmelita",
+   "text": "Carmelita pide que el columpio vaya suave",
+   "quote": "¡Suave, suave!",
+   "kind": "event",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c07p015",
+   "subject": "Nuncita",
+   "text": "El aire levanta las enaguas de Nuncita",
+   "quote": "las enaguas de la antigua doncella",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p015",
+   "subject": "Cuervo",
+   "text": "Los oficiales empujan el columpio para que se vea más",
+   "quote": "empujan el columpio para que se vea más",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p016",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez pide que empujen fuerte el columpio",
+   "quote": "¡Fuerte, fuerte, que algo se pesca!",
+   "kind": "event",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c07p019",
+   "subject": "Nuncita",
+   "text": "Las ropas de Nuncita suben cada vez más",
+   "quote": "Las ropas de la Niña van subiendo, subiendo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p022",
+   "subject": "Nuncita",
+   "text": "Nuncita está muy asustada",
+   "quote": "Nuncita está tan asustada",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p023",
+   "subject": "Carmelita",
+   "text": "Carmelita tiene la mandíbula inferior desdentada",
+   "quote": "la mandíbula inferior, desdentada",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p023",
+   "subject": "Carmelita",
+   "text": "Carmelita tiene la mandíbula superior desdentada",
+   "quote": "la superior, desdentada también",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p023",
+   "subject": "Carmelita",
+   "text": "Carmelita pide a los oficiales que paren",
+   "quote": "¡Señor capitán, téngase por Dios!",
+   "kind": "event",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c07p025",
+   "subject": "capitán sueco",
+   "text": "El capitán es sueco",
+   "quote": "el capitán es sueco",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p025",
+   "subject": "Carmelita",
+   "text": "Carmelita es hermana de Nuncita",
+   "quote": "Su hermana, en vez de enojarse con los culpables",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p025",
+   "subject": "Carmelita",
+   "text": "Carmelita la emprende con Nuncita",
+   "quote": "la emprende con ella llena de furor",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p026",
+   "subject": "Nuncita",
+   "text": "Nuncita ha recibido una educación de sus padres",
+   "quote": "la educación que has aprendido de tus padres",
+   "kind": "relation",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c07p026",
+   "subject": "Nuncita",
+   "text": "Nuncita tiene un confesor",
+   "quote": "lo que te aconseja el confesor",
+   "kind": "relation",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c07p026",
+   "subject": "Nuncita",
+   "text": "Nuncita es escandalosa",
+   "quote": "¡Escandalosa!",
+   "kind": "trait",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c07p027",
+   "subject": "Cuervo",
+   "text": "El capitán y el alférez echan sobre sí toda la culpa",
+   "quote": "El capitán y el alférez echan sobre sí toda la culpa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p027",
+   "subject": "Nuncita",
+   "text": "Nuncita llora sentada en el suelo",
+   "quote": "sentada en el suelo, sollozando",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p028",
+   "subject": "Rubio",
+   "text": "Rubio es el alma de las intrigas libidinosas",
+   "quote": "como el alma de todas aquellas intrigas libidinosas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p028",
+   "subject": "Rubio",
+   "text": "Rubio inspira terror pánico a las señoritas de Meré",
+   "quote": "el teniente Rubio les inspira un terror pánico",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p029",
+   "subject": "Consuelo",
+   "text": "Consuelo es una niña aturdida y resuelta",
+   "quote": "aquella niña aturdida y resuelta",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p029",
+   "subject": "Consuelo",
+   "text": "Consuelo se había encaramado en un árbol",
+   "quote": "se había encaramado en un árbol",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p030",
+   "subject": "Consuelo",
+   "text": "Consuelo se ofrece a subir al columpio",
+   "quote": "Yo me subo. Ayúdenme ustedes.",
+   "kind": "event",
+   "said_by": "Consuelo"
+  },
+  {
+   "para": "c07p031",
+   "subject": "Cuervo",
+   "text": "Cuervo pone una rodilla en tierra para ayudar a Consuelo",
+   "quote": "pone una rodilla en tierra",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p031",
+   "subject": "Consuelo",
+   "text": "Consuelo se sienta en la tabla del columpio",
+   "quote": "sentándose de un salto en la tabla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p031",
+   "subject": "Consuelo",
+   "text": "Consuelo hace seña a su compañera",
+   "quote": "Consuelo hace seña a su compañera",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p031",
+   "subject": "Socorro",
+   "text": "Socorro sujeta con alfileres las enaguas de Consuelo",
+   "quote": "le prende las enaguas por debajo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p033",
+   "subject": "Consuelo",
+   "text": "No hubo niña que se subiera al columpio sin coserse la ropa",
+   "quote": "no hubo niña que se subiese al aparato",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p034",
+   "subject": "Jaime Moro",
+   "text": "Jaime Moro se aburría en la iglesia y en el bosque",
+   "quote": "Se aburría en la iglesia, se aburría en el bosque",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p034",
+   "subject": "Jaime Moro",
+   "text": "Jaime Moro logró que fray Diego y D. Juan Estrada-Rosa jugaran al tresillo",
+   "quote": "había logrado catequizar a Fray Diego y a D. Juan Estrada-Rosa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p034",
+   "subject": "la Granja",
+   "text": "No había naipes en la casa",
+   "quote": "No había naipes en la casa",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p034",
+   "subject": "Jaime Moro",
+   "text": "Jaime Moro envió a un criado a la ciudad por barajas",
+   "quote": "traiga un par de barajitas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p034",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan Estrada-Rosa tenía tendencias a desertar",
+   "quote": "manifestaba tendencias muy señaladas a desertar",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p034",
+   "subject": "Jaime Moro",
+   "text": "Jaime Moro hizo traer mesa, bujías, cerveza y cigarros",
+   "quote": "bujías, cerveza, cigarros",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p035",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal se fue a recorrer la posesión y el molino",
+   "quote": "se había ido, con el Jubilado a la cabeza",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p035",
+   "subject": "el conde",
+   "text": "El conde montó un molino de nuevo sistema",
+   "quote": "el molino de nuevo sistema que el conde había montado",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p035",
+   "subject": "Núñez",
+   "text": "Núñez formaba parte de la comitiva del molino",
+   "quote": "Formaban la comitiva, entre otros, el novio",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p035",
+   "subject": "Saleta",
+   "text": "Saleta formaba parte de la comitiva del molino",
+   "quote": "Saleta, Manín y otros pocos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p035",
+   "subject": "el conde",
+   "text": "El conde no fue hallado cuando lo buscaron",
+   "quote": "Al conde no se le pudo arrastrar porque no se le halló",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p035",
+   "subject": "el conde",
+   "text": "El conde estaba, según se dijo, dando órdenes a los criados",
+   "quote": "estaba dando órdenes a los criados",
+   "kind": "knowledge",
+   "said_by": "rumor (se dijo)"
+  },
+  {
+   "para": "c07p036",
+   "subject": "la Granja",
+   "text": "La finca está en la colina donde está asentada Lancia",
+   "quote": "donde está asentada Lancia",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p036",
+   "subject": "la Granja",
+   "text": "El bosque protege la finca de los vientos del Norte y del Oeste",
+   "quote": "protege contra los vientos del Norte y del Oeste",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p036",
+   "subject": "la Granja",
+   "text": "La carretera general va por detrás del bosque",
+   "quote": "La carretera general va por detrás del bosque",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p036",
+   "subject": "la Granja",
+   "text": "La finca es mitad de recreo, mitad de labor",
+   "quote": "Es una finca mitad de recreo, mitad de labor",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p036",
+   "subject": "la Granja",
+   "text": "La finca no tiene parque a la inglesa ni jardines",
+   "quote": "ningún parque a la inglesa o a la francesa",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p036",
+   "subject": "la Granja",
+   "text": "Las praderas de la finca llegan hasta el río",
+   "quote": "llegan hasta el río y aun lo salvan",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p036",
+   "subject": "la Granja",
+   "text": "Se ve pastar al ganado en las praderas",
+   "quote": "se ve pastando el ganado",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p037",
+   "subject": "el conde",
+   "text": "El conde tiene afición a la ganadería",
+   "quote": "el conde tenía afición a la ganadería",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p037",
+   "subject": "Saleta",
+   "text": "Saleta dice haber visto en Holanda cuadras mucho mejores",
+   "quote": "las había visto en Holanda mucho mejores",
+   "kind": "knowledge",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c07p038",
+   "subject": "Saleta",
+   "text": "En Holanda atan el rabo de las vacas con una cuerda",
+   "quote": "a las vacas les atan el rabo con una cuerda",
+   "kind": "knowledge",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c07p039",
+   "subject": "Saleta",
+   "text": "La noticia de Saleta sobre Holanda es rigorosamente exacta",
+   "quote": "rigorosamente exacta",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p040",
+   "subject": "Saleta",
+   "text": "Saleta tiene fama de embustero",
+   "quote": "maldita reputación de embustero",
+   "kind": "trait",
+   "said_by": "los demás presentes"
+  },
+  {
+   "para": "c07p041",
+   "subject": "D. Enrique Valero",
+   "text": "Valero dice que en Málaga sientan a las vacas en un inodoro",
+   "quote": "ze le zienta en un inodoro",
+   "kind": "event",
+   "said_by": "D. Enrique Valero"
+  },
+  {
+   "para": "c07p041",
+   "subject": "D. Enrique Valero",
+   "text": "Valero dice que en Málaga limpian a las vacas con papel higiénico",
+   "quote": "con papel higiénico",
+   "kind": "event",
+   "said_by": "D. Enrique Valero"
+  },
+  {
+   "para": "c07p043",
+   "subject": "río Lora",
+   "text": "El río Lora es uno de los ríos menos caudalosos de España",
+   "quote": "uno de los menos caudalosos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p043",
+   "subject": "río Lora",
+   "text": "El río Lora da la vuelta antes de llegar al mar",
+   "quote": "al cuarto de legua se arrepiente, da la vuelta",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p043",
+   "subject": "río Lora",
+   "text": "El río Lora tiene alisos, álamos y mimbreras en sus orillas",
+   "quote": "de alisos, álamos y mimbreras",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p043",
+   "subject": "río Lora",
+   "text": "El río Lora alberga un enjambre de ranas",
+   "quote": "un enjambre de ranas",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p043",
+   "subject": "río Lora",
+   "text": "El río Lora se pierde de vista y vuelve a aparecer",
+   "quote": "esta vez se pierde de vista",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p044",
+   "subject": "Saleta",
+   "text": "Saleta afirma que mató de una pedrada un cocodrilo en el Yumurí",
+   "quote": "había tenido la suerte de matar de una pedrada un cocodrilo",
+   "kind": "event",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c07p044",
+   "subject": "Saleta",
+   "text": "El cocodrilo del Yumurí era cachorro",
+   "quote": "el cocodrilo era todavía cachorro",
+   "kind": "knowledge",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c07p044",
+   "subject": "Saleta",
+   "text": "Saleta llevaba muchos años de boticario",
+   "quote": "en sus muchos años de boticario Saleta",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p045",
+   "subject": "Núñez",
+   "text": "Núñez es un eminente saltarín",
+   "quote": "Núñez es un eminente saltarín",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p045",
+   "subject": "Núñez",
+   "text": "Núñez es reconocido como saltarín en todo el ejército",
+   "quote": "Así estaba de antiguo reconocido en todo el ejército",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p045",
+   "subject": "Núñez",
+   "text": "Núñez dice que puede saltar la acequia de espaldas",
+   "quote": "que él es capaz de saltar la acequia volviéndose de espalda",
+   "kind": "knowledge",
+   "said_by": "Núñez"
+  },
+  {
+   "para": "c07p045",
+   "subject": "Núñez",
+   "text": "Núñez cae de espaldas en la acequia",
+   "quote": "cae de espaldas tan largo como era enmedio del arroyo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p045",
+   "subject": "Núñez",
+   "text": "Núñez se quita la levita",
+   "quote": "se despoja de la levita",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p045",
+   "subject": "el conde",
+   "text": "El conde desvió el Lora con una acequia para su molino",
+   "quote": "por medio de una acequia, para dar movimiento a su molino",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p045",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal es el suegro de Núñez",
+   "quote": "su padre político no lo consiente",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p046",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal exige que Núñez se mude",
+   "quote": "¡Es necesario mudarse!",
+   "kind": "event",
+   "said_by": "D. Cristóbal Mateo"
+  },
+  {
+   "para": "c07p046",
+   "subject": "Núñez",
+   "text": "D. Cristóbal teme una pulmonía para Núñez",
+   "quote": "¡Una pulmonía!",
+   "kind": "cause",
+   "said_by": "D. Cristóbal Mateo"
+  },
+  {
+   "para": "c07p046",
+   "subject": "Núñez",
+   "text": "D. Cristóbal teme una fiebre reumática para Núñez",
+   "quote": "¡Una fiebre reumática!",
+   "kind": "cause",
+   "said_by": "D. Cristóbal Mateo"
+  },
+  {
+   "para": "c07p048",
+   "subject": "Núñez",
+   "text": "Núñez cede a las instancias de su suegro",
+   "quote": "Núñez, aunque guerrero, cede a sus instancias",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p048",
+   "subject": "Núñez",
+   "text": "Núñez manda a Lancia a por una muda",
+   "quote": "mientras se manda propio a Lancia por una muda",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p048",
+   "subject": "Núñez",
+   "text": "Núñez quiere meterse en la cama",
+   "quote": "meterse en la cama",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p048",
+   "subject": "Emilita",
+   "text": "Emilita está en el balcón",
+   "quote": "Emilita, que está al balcón",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p049",
+   "subject": "Emilita",
+   "text": "Emilita pregunta qué es eso",
+   "quote": "¿Qué es eso?",
+   "kind": "event",
+   "said_by": "Emilita"
+  },
+  {
+   "para": "c07p050",
+   "subject": "Núñez",
+   "text": "Núñez se ha caído a la acequia",
+   "quote": "que Núñez se ha caído a la acequia",
+   "kind": "event",
+   "said_by": "D. Cristóbal Mateo"
+  },
+  {
+   "para": "c07p051",
+   "subject": "Emilita",
+   "text": "Emilita se desmaya",
+   "quote": "cae desmayada en brazos de varias damas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p051",
+   "subject": "Micaela",
+   "text": "Micaela es hermana de Emilita",
+   "quote": "su hermana Micaela",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p051",
+   "subject": "Núñez",
+   "text": "Núñez corre a socorrer a Emilita",
+   "quote": "corre a socorrerla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p051",
+   "subject": "Micaela",
+   "text": "Micaela increpa a su padre",
+   "quote": "increpa violentamente a su papá",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p051",
+   "subject": "Emilita",
+   "text": "Dos o tres frascos de antiespasmódico se usan con Emilita",
+   "quote": "dos o tres frascos de antiespasmódico",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c07p052",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Micaela acusa a D. Cristóbal de barbarie",
+   "quote": "Esto ha sido una verdadera barbarie",
+   "kind": "event",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c07p052",
+   "subject": "Emilita",
+   "text": "Emilita no tiene corazón de bronce",
+   "quote": "tiene el corazón de bronce",
+   "kind": "trait",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c07p053",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal dice que no había razón para tanto susto",
+   "quote": "viendo a Núñez vivo a su lado",
+   "kind": "knowledge",
+   "said_by": "D. Cristóbal Mateo"
+  },
+  {
+   "para": "c07p053",
+   "subject": "D. Cristóbal Mateo",
+   "text": "D. Cristóbal está en el último grado del abatimiento",
+   "quote": "se encuentra en el último grado del abatimiento",
+   "kind": "state",
+   "said_by": "narrator"
+  }
+ ]
+}

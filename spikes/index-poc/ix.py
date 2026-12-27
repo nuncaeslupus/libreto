@@ -1,6 +1,6 @@
 """The Index commands of spec 11.1, over a built test index. Every call is logged with its size.
 
-usage: python3 ix.py <workdir> search WORDS... | scene cNN | entry NAME | facts NAME [PROPERTY]
+usage: python3 ix.py <workdir> reading [SECTION...] | search WORDS... | scene cNN | entry NAME | facts NAME [PROPERTY]
                                | paragraphs ID... | book
 """
 import json, re, sys, time
@@ -14,7 +14,8 @@ def load(work):
         for m in re.finditer(r"^\[(c\d+p\d+)\] (.*)$", f.read_text(encoding="utf-8"), re.M):
             paras[m.group(1)] = m.group(2)
     cards = {json.loads(f.read_text(encoding="utf-8"))["scene"][:3]: json.loads(f.read_text(encoding="utf-8")) for f in sorted((work / "cards").glob("ch*.json"))}
-    return paras, cards, json.loads((work / "joined.json").read_text(encoding="utf-8"))
+    j = work / "joined.json"  # missing when only the meta-index was built
+    return paras, cards, json.loads(j.read_text(encoding="utf-8")) if j.exists() else {"entities": {}}
 
 from join import norm  # one normalization for join and lookup
 
@@ -22,6 +23,11 @@ def run(work, cmd, args):
     paras, cards, joined = load(work)
     if cmd == "book":
         return (work / "bookcard.md").read_text(encoding="utf-8")
+    if cmd == "reading":  # interpretive notes (reading-step.md), by section
+        parts = re.split(r"\n(?=#{1,3} )", (work / "reading.md").read_text(encoding="utf-8"))
+        if not args:
+            return "sections:\n" + "\n".join(f"{i} {p.splitlines()[0]}" for i, p in enumerate(parts))
+        return "\n\n".join(parts[int(a)] for a in args if a.isdigit() and int(a) < len(parts))
     if cmd == "search":
         ws = [norm(a) for a in args]
         hits = [(p, t) for p, t in paras.items() if all(w in norm(t) for w in ws)]

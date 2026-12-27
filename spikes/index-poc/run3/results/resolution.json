@@ -1,0 +1,2096 @@
+{
+ "entities": [
+  {
+   "id": "veronica",
+   "name": "Verónica (Nica) Montálvez, marquesa de Montálvez",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Verónica"
+    ],
+    [
+     "c02",
+     "Verónica"
+    ],
+    [
+     "c03",
+     "Verónica"
+    ],
+    [
+     "c04",
+     "Verónica"
+    ],
+    [
+     "c05",
+     "la narradora"
+    ],
+    [
+     "c06",
+     "Verónica"
+    ],
+    [
+     "c07",
+     "Verónica"
+    ],
+    [
+     "c07",
+     "la hija"
+    ],
+    [
+     "c08",
+     "Nica Montálvez"
+    ],
+    [
+     "c09",
+     "Verónica"
+    ],
+    [
+     "c10",
+     "Verónica"
+    ],
+    [
+     "c12",
+     "Verónica"
+    ],
+    [
+     "c13",
+     "Verónica"
+    ],
+    [
+     "c14",
+     "Verónica"
+    ],
+    [
+     "c15",
+     "la narradora"
+    ],
+    [
+     "c16",
+     "la narradora"
+    ],
+    [
+     "c17",
+     "la narradora"
+    ],
+    [
+     "c18",
+     "Nica Montálvez"
+    ],
+    [
+     "c19",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c20",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c21",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c22",
+     "la marquesa"
+    ],
+    [
+     "c23",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c24",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c25",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c26",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c27",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c28",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c29",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c30",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c31",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c32",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c33",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c34",
+     "la marquesa de Montálvez"
+    ]
+   ]
+  },
+  {
+   "id": "marquesa-madre",
+   "name": "La marquesa de Montálvez (madre de Verónica)",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la marquesa"
+    ],
+    [
+     "c03",
+     "la marquesa"
+    ],
+    [
+     "c05",
+     "la marquesa"
+    ],
+    [
+     "c06",
+     "la marquesa"
+    ],
+    [
+     "c07",
+     "la marquesa de Montálvez"
+    ],
+    [
+     "c08",
+     "la marquesa"
+    ],
+    [
+     "c11",
+     "la marquesa"
+    ],
+    [
+     "c12",
+     "la marquesa"
+    ],
+    [
+     "c13",
+     "la marquesa"
+    ],
+    [
+     "c14",
+     "la marquesa"
+    ],
+    [
+     "c15",
+     "mi madre"
+    ],
+    [
+     "c16",
+     "la madre"
+    ],
+    [
+     "c17",
+     "la madre"
+    ],
+    [
+     "c18",
+     "la difunta marquesa"
+    ],
+    [
+     "c20",
+     "la madre de la marquesa"
+    ]
+   ]
+  },
+  {
+   "id": "marques",
+   "name": "El marqués de Montálvez",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el marqués"
+    ],
+    [
+     "c03",
+     "el marqués"
+    ],
+    [
+     "c05",
+     "el marqués"
+    ],
+    [
+     "c06",
+     "el marqués"
+    ],
+    [
+     "c07",
+     "el marqués de Montálvez"
+    ],
+    [
+     "c08",
+     "el marqués"
+    ],
+    [
+     "c10",
+     "marqués de Montálvez"
+    ],
+    [
+     "c11",
+     "marqués de Montálvez"
+    ],
+    [
+     "c12",
+     "el marqués"
+    ],
+    [
+     "c13",
+     "el marqués"
+    ],
+    [
+     "c14",
+     "el marqués"
+    ],
+    [
+     "c15",
+     "mi padre"
+    ],
+    [
+     "c17",
+     "el padre"
+    ],
+    [
+     "c18",
+     "el marqués de Montálvez"
+    ],
+    [
+     "c20",
+     "el difunto marqués"
+    ],
+    [
+     "c25",
+     "el abuelo materno de Luz"
+    ]
+   ]
+  },
+  {
+   "id": "abuelo",
+   "name": "El abuelo de Verónica, ex contratista",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el abuelo"
+    ],
+    [
+     "c03",
+     "el abuelo"
+    ],
+    [
+     "c05",
+     "el abuelo"
+    ],
+    [
+     "c06",
+     "el abuelo"
+    ],
+    [
+     "c07",
+     "el inolvidable anciano"
+    ]
+   ]
+  },
+  {
+   "id": "hermano",
+   "name": "El hermano de Verónica, heredero",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el heredero"
+    ],
+    [
+     "c03",
+     "el hermano"
+    ],
+    [
+     "c05",
+     "el hermano"
+    ],
+    [
+     "c06",
+     "el hermano"
+    ]
+   ]
+  },
+  {
+   "id": "nodriza",
+   "name": "La nodriza",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la nodriza"
+    ]
+   ]
+  },
+  {
+   "id": "marido-nodriza",
+   "name": "El marido de la nodriza",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el marido de la nodriza"
+    ]
+   ]
+  },
+  {
+   "id": "ninera",
+   "name": "La niñera guipuzcoana",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la niñera"
+    ],
+    [
+     "c01",
+     "la sirvienta"
+    ]
+   ]
+  },
+  {
+   "id": "doctor-parto",
+   "name": "El doctor del nacimiento",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el doctor"
+    ]
+   ]
+  },
+  {
+   "id": "baron",
+   "name": "El barón de Castañares",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el barón de Castañares"
+    ]
+   ]
+  },
+  {
+   "id": "picos-pardos",
+   "name": "La condesa viuda de Picos Pardos",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la condesa viuda de Picos Pardos"
+    ],
+    [
+     "c15",
+     "la condesa viuda de Picos Pardos"
+    ]
+   ]
+  },
+  {
+   "id": "maestro",
+   "name": "El maestro italiano",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el maestro italiano"
+    ]
+   ]
+  },
+  {
+   "id": "cura-parroquia",
+   "name": "El cura de la parroquia",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el cura de la parroquia"
+    ]
+   ]
+  },
+  {
+   "id": "leticia",
+   "name": "Leticia Espinosa, marquesa de Espinosa",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Leticia Espinosa"
+    ],
+    [
+     "c04",
+     "Leticia"
+    ],
+    [
+     "c05",
+     "Leticia"
+    ],
+    [
+     "c08",
+     "Leticia"
+    ],
+    [
+     "c09",
+     "Leticia"
+    ],
+    [
+     "c10",
+     "Leticia"
+    ],
+    [
+     "c12",
+     "Leticia"
+    ],
+    [
+     "c14",
+     "Leticia"
+    ],
+    [
+     "c15",
+     "Leticia"
+    ],
+    [
+     "c16",
+     "Leticia"
+    ],
+    [
+     "c17",
+     "Leticia"
+    ],
+    [
+     "c18",
+     "Leticia"
+    ],
+    [
+     "c19",
+     "Leticia"
+    ],
+    [
+     "c23",
+     "Leticia"
+    ],
+    [
+     "c24",
+     "Leticia"
+    ],
+    [
+     "c28",
+     "Leticia"
+    ],
+    [
+     "c30",
+     "Leticia"
+    ],
+    [
+     "c31",
+     "Leticia"
+    ],
+    [
+     "c33",
+     "Leticia"
+    ],
+    [
+     "c34",
+     "Leticia"
+    ]
+   ]
+  },
+  {
+   "id": "sagrario",
+   "name": "Sagrario Miralta, condesa viuda de Camposeco",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Sagrario Miralta"
+    ],
+    [
+     "c04",
+     "Sagrario"
+    ],
+    [
+     "c05",
+     "Sagrario"
+    ],
+    [
+     "c08",
+     "Sagrario"
+    ],
+    [
+     "c09",
+     "Sagrario"
+    ],
+    [
+     "c10",
+     "Sagrario"
+    ],
+    [
+     "c12",
+     "Sagrario"
+    ],
+    [
+     "c14",
+     "Sagrario"
+    ],
+    [
+     "c15",
+     "Sagrario"
+    ],
+    [
+     "c16",
+     "Sagrario"
+    ],
+    [
+     "c17",
+     "Sagrario"
+    ],
+    [
+     "c18",
+     "Sagrario Miralta"
+    ],
+    [
+     "c19",
+     "Sagrario"
+    ],
+    [
+     "c23",
+     "Sagrario"
+    ],
+    [
+     "c24",
+     "Sagrario"
+    ],
+    [
+     "c28",
+     "Sagrario"
+    ],
+    [
+     "c34",
+     "Sagrario"
+    ]
+   ]
+  },
+  {
+   "id": "gonzalo",
+   "name": "Gonzalo Quiroga",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "Gonzalo Quiroga"
+    ],
+    [
+     "c09",
+     "Gonzalo"
+    ],
+    [
+     "c12",
+     "Gonzalo Quiroga"
+    ],
+    [
+     "c14",
+     "Gonzalo Quiroga"
+    ],
+    [
+     "c14",
+     "el marido de Sagrario"
+    ],
+    [
+     "c18",
+     "Gonzalo"
+    ]
+   ]
+  },
+  {
+   "id": "mauricio",
+   "name": "Don Mauricio Ibáñez, el Solemne",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "don Mauricio Ibáñez"
+    ],
+    [
+     "c09",
+     "don Mauricio el Solemne"
+    ],
+    [
+     "c10",
+     "don Mauricio el Solemne"
+    ],
+    [
+     "c11",
+     "don Mauricio Ibáñez"
+    ],
+    [
+     "c12",
+     "don Mauricio el Solemne"
+    ],
+    [
+     "c13",
+     "don Mauricio Ibáñez"
+    ],
+    [
+     "c14",
+     "don Mauricio Ibáñez"
+    ],
+    [
+     "c15",
+     "don Mauricio Ibáñez"
+    ],
+    [
+     "c16",
+     "don Mauricio"
+    ],
+    [
+     "c17",
+     "don Mauricio"
+    ],
+    [
+     "c18",
+     "don Mauricio Ibáñez"
+    ],
+    [
+     "c25",
+     "Mauricio Ibáñez"
+    ],
+    [
+     "c29",
+     "el banquero"
+    ],
+    [
+     "c30",
+     "don Mauricio Ibáñez"
+    ],
+    [
+     "c31",
+     "el marido de la marquesa"
+    ]
+   ]
+  },
+  {
+   "id": "guzman",
+   "name": "Don José Celestino (Pepe) Guzmán",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "Pepe Guzmán"
+    ],
+    [
+     "c10",
+     "Pepe Guzmán"
+    ],
+    [
+     "c12",
+     "Pepe Guzmán"
+    ],
+    [
+     "c13",
+     "Pepe Guzmán"
+    ],
+    [
+     "c14",
+     "Pepe Guzmán"
+    ],
+    [
+     "c15",
+     "Pepe Guzmán"
+    ],
+    [
+     "c16",
+     "Pepe Guzmán"
+    ],
+    [
+     "c17",
+     "Pepe Guzmán"
+    ],
+    [
+     "c18",
+     "Pepe Guzmán"
+    ],
+    [
+     "c19",
+     "Pepe Guzmán"
+    ],
+    [
+     "c20",
+     "Pepe Guzmán"
+    ],
+    [
+     "c22",
+     "don José Celestino Guzmán"
+    ],
+    [
+     "c23",
+     "Pepe Guzmán"
+    ],
+    [
+     "c24",
+     "Guzmán"
+    ],
+    [
+     "c25",
+     "Guzmán"
+    ],
+    [
+     "c28",
+     "José Celestino de Guzmán"
+    ],
+    [
+     "c29",
+     "el señor de Guzmán"
+    ],
+    [
+     "c30",
+     "Guzmán"
+    ],
+    [
+     "c31",
+     "Guzmán"
+    ],
+    [
+     "c32",
+     "Guzmán"
+    ],
+    [
+     "c33",
+     "Guzmán"
+    ],
+    [
+     "c34",
+     "Guzmán"
+    ]
+   ]
+  },
+  {
+   "id": "ponce",
+   "name": "General Ponce de Lerma, conde de Peñas Pardas",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "el general Ponce de Lerma"
+    ],
+    [
+     "c10",
+     "general Ponce de Lerma"
+    ],
+    [
+     "c12",
+     "general Ponce"
+    ],
+    [
+     "c13",
+     "general Ponce de Lerma"
+    ],
+    [
+     "c14",
+     "general Ponce de Lerma"
+    ],
+    [
+     "c18",
+     "el marido de Leticia"
+    ]
+   ]
+  },
+  {
+   "id": "aljofar",
+   "name": "Aljófar",
+   "kind": "person",
+   "members": [
+    [
+     "c10",
+     "Aljófar"
+    ],
+    [
+     "c14",
+     "Aljófar"
+    ],
+    [
+     "c15",
+     "Aljófar"
+    ],
+    [
+     "c17",
+     "Aljófar"
+    ],
+    [
+     "c25",
+     "Aljófar"
+    ]
+   ]
+  },
+  {
+   "id": "subsecretario",
+   "name": "El subsecretario de Gobernación",
+   "kind": "person",
+   "members": [
+    [
+     "c10",
+     "subsecretario de Gobernación"
+    ],
+    [
+     "c12",
+     "subsecretario de Gobernación"
+    ],
+    [
+     "c14",
+     "el subsecretario"
+    ]
+   ]
+  },
+  {
+   "id": "principe-ruso",
+   "name": "El príncipe ruso",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "príncipe ruso"
+    ],
+    [
+     "c14",
+     "el príncipe ruso"
+    ]
+   ]
+  },
+  {
+   "id": "simon",
+   "name": "Simón, mayordomo y administrador",
+   "kind": "person",
+   "members": [
+    [
+     "c11",
+     "Simón"
+    ],
+    [
+     "c15",
+     "Simón"
+    ],
+    [
+     "c18",
+     "Simón"
+    ],
+    [
+     "c19",
+     "Simón"
+    ],
+    [
+     "c20",
+     "Simón"
+    ],
+    [
+     "c29",
+     "el mayordomo"
+    ]
+   ]
+  },
+  {
+   "id": "medico-cabecera",
+   "name": "El médico de cabecera",
+   "kind": "person",
+   "members": [
+    [
+     "c11",
+     "médico de cabecera"
+    ]
+   ]
+  },
+  {
+   "id": "banquero-interlacken",
+   "name": "El banquero de Interlacken",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "el banquero de Interlacken"
+    ]
+   ]
+  },
+  {
+   "id": "capitan-general",
+   "name": "El Capitán general",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "el Capitán general"
+    ]
+   ]
+  },
+  {
+   "id": "ministro-gobernacion",
+   "name": "El ministro de la Gobernación",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "el ministro de la Gobernación"
+    ]
+   ]
+  },
+  {
+   "id": "ministro-guerra",
+   "name": "El ministro de la Guerra",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "el ministro de la Guerra"
+    ]
+   ]
+  },
+  {
+   "id": "presidente-consejo",
+   "name": "El presidente del Consejo de ministros",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "el presidente del Consejo de ministros"
+    ]
+   ]
+  },
+  {
+   "id": "arquitecto",
+   "name": "El arquitecto",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "el arquitecto"
+    ]
+   ]
+  },
+  {
+   "id": "primas",
+   "name": "Las dos primas solteronas",
+   "kind": "group",
+   "members": [
+    [
+     "c15",
+     "las dos primas"
+    ]
+   ]
+  },
+  {
+   "id": "luzan",
+   "name": "Luzán de los Airones",
+   "kind": "person",
+   "members": [
+    [
+     "c15",
+     "Luzán de los Airones"
+    ]
+   ]
+  },
+  {
+   "id": "turco",
+   "name": "El turco de la Legación",
+   "kind": "person",
+   "members": [
+    [
+     "c15",
+     "el turco"
+    ]
+   ]
+  },
+  {
+   "id": "tia",
+   "name": "La tía, prima de la madre",
+   "kind": "person",
+   "members": [
+    [
+     "c16",
+     "la tía"
+    ]
+   ]
+  },
+  {
+   "id": "doncella",
+   "name": "La doncella",
+   "kind": "person",
+   "members": [
+    [
+     "c17",
+     "la doncella"
+    ]
+   ]
+  },
+  {
+   "id": "sirvienta-vieja",
+   "name": "La sirvienta vieja",
+   "kind": "person",
+   "members": [
+    [
+     "c17",
+     "la sirvienta vieja"
+    ]
+   ]
+  },
+  {
+   "id": "hombre",
+   "name": "El hombre escondido",
+   "kind": "person",
+   "members": [
+    [
+     "c17",
+     "un hombre"
+    ]
+   ]
+  },
+  {
+   "id": "casa-vieja",
+   "name": "Manolo Casa-Vieja",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "Manolo Casa-Vieja"
+    ],
+    [
+     "c19",
+     "Manolo Casa-Vieja"
+    ]
+   ]
+  },
+  {
+   "id": "ballesteros",
+   "name": "Paco Ballesteros",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "Paco Ballesteros"
+    ],
+    [
+     "c19",
+     "Paco Ballesteros"
+    ]
+   ]
+  },
+  {
+   "id": "ramiro",
+   "name": "Ramiro Ballesteros",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "Ramiro"
+    ]
+   ]
+  },
+  {
+   "id": "monteoscuro",
+   "name": "El duque de Monteoscuro",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "Monteoscuro"
+    ]
+   ]
+  },
+  {
+   "id": "duquesa-monteoscuro",
+   "name": "La duquesa de Monteoscuro",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "la mujer de Monteoscuro"
+    ]
+   ]
+  },
+  {
+   "id": "sierra-calva",
+   "name": "Sierra-Calva",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "Sierra-Calva"
+    ]
+   ]
+  },
+  {
+   "id": "mujer-sierra-calva",
+   "name": "La mujer de Sierra-Calva",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "la mujer de Sierra-Calva"
+    ]
+   ]
+  },
+  {
+   "id": "hijo-sierra-calva",
+   "name": "El hijo de Sierra-Calva",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "hijo de Sierra-Calva"
+    ]
+   ]
+  },
+  {
+   "id": "don-amadeo",
+   "name": "Don Amadeo",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "don Amadeo"
+    ]
+   ]
+  },
+  {
+   "id": "mujer-casa-vieja",
+   "name": "La mujer de Casa-Vieja",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "la mujer de Casa-Vieja"
+    ]
+   ]
+  },
+  {
+   "id": "hijos-casa-vieja",
+   "name": "Los hijos de Casa-Vieja",
+   "kind": "group",
+   "members": [
+    [
+     "c18",
+     "hijos de Casa-Vieja"
+    ]
+   ]
+  },
+  {
+   "id": "luz",
+   "name": "Luz",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "la niña de Nica"
+    ],
+    [
+     "c19",
+     "Luz"
+    ],
+    [
+     "c23",
+     "Luz"
+    ],
+    [
+     "c24",
+     "Luz"
+    ],
+    [
+     "c25",
+     "Luz"
+    ],
+    [
+     "c26",
+     "Luz"
+    ],
+    [
+     "c27",
+     "Luz"
+    ],
+    [
+     "c28",
+     "Luz"
+    ],
+    [
+     "c29",
+     "Luz"
+    ],
+    [
+     "c30",
+     "Luz"
+    ],
+    [
+     "c31",
+     "Luz"
+    ],
+    [
+     "c32",
+     "Luz"
+    ],
+    [
+     "c33",
+     "Luz"
+    ],
+    [
+     "c34",
+     "Luz"
+    ]
+   ]
+  },
+  {
+   "id": "santiago",
+   "name": "Don Santiago Núñez",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "don Santiago Núñez"
+    ],
+    [
+     "c20",
+     "don Santiago Núñez"
+    ],
+    [
+     "c21",
+     "don Santiago Núñez"
+    ],
+    [
+     "c22",
+     "don Santiago Núñez"
+    ],
+    [
+     "c27",
+     "Santiago Núñez"
+    ],
+    [
+     "c28",
+     "don Santiago Núñez"
+    ],
+    [
+     "c29",
+     "don Santiago"
+    ],
+    [
+     "c30",
+     "don Santiago"
+    ],
+    [
+     "c33",
+     "don Santiago Núñez"
+    ]
+   ]
+  },
+  {
+   "id": "ramona",
+   "name": "Doña Ramona Pacheco, la Esfinge",
+   "kind": "person",
+   "members": [
+    [
+     "c21",
+     "doña Ramona Pacheco"
+    ],
+    [
+     "c22",
+     "doña Ramona"
+    ],
+    [
+     "c23",
+     "el espectro"
+    ],
+    [
+     "c27",
+     "la madre de Ángel"
+    ],
+    [
+     "c28",
+     "la madre de Ángel"
+    ],
+    [
+     "c29",
+     "doña Ramona"
+    ],
+    [
+     "c30",
+     "la madre de Ángel"
+    ],
+    [
+     "c33",
+     "la mujer de don Santiago Núñez"
+    ]
+   ]
+  },
+  {
+   "id": "angel",
+   "name": "Ángel Núñez",
+   "kind": "person",
+   "members": [
+    [
+     "c21",
+     "el hijo de Santiago y Ramona"
+    ],
+    [
+     "c22",
+     "el hijo de don Santiago"
+    ],
+    [
+     "c25",
+     "el mancebo"
+    ],
+    [
+     "c26",
+     "Ángel"
+    ],
+    [
+     "c27",
+     "Ángel"
+    ],
+    [
+     "c28",
+     "Ángel"
+    ],
+    [
+     "c29",
+     "Ángel"
+    ],
+    [
+     "c30",
+     "Ángel Núñez"
+    ],
+    [
+     "c31",
+     "Ángel"
+    ],
+    [
+     "c32",
+     "Ángel"
+    ],
+    [
+     "c33",
+     "Ángel"
+    ],
+    [
+     "c34",
+     "Ángel"
+    ]
+   ]
+  },
+  {
+   "id": "tio-ramona",
+   "name": "El tío de doña Ramona, viejo droguero",
+   "kind": "person",
+   "members": [
+    [
+     "c21",
+     "el tío de Ramona"
+    ],
+    [
+     "c22",
+     "el tío de doña Ramona"
+    ]
+   ]
+  },
+  {
+   "id": "padre-santiago",
+   "name": "El padre de Santiago",
+   "kind": "person",
+   "members": [
+    [
+     "c21",
+     "el padre de Santiago"
+    ]
+   ]
+  },
+  {
+   "id": "senora-magistrado",
+   "name": "La señora de buen aire, mujer del magistrado",
+   "kind": "person",
+   "members": [
+    [
+     "c26",
+     "la señora de buen aire"
+    ]
+   ]
+  },
+  {
+   "id": "magistrado",
+   "name": "El magistrado cesante",
+   "kind": "person",
+   "members": [
+    [
+     "c26",
+     "el magistrado cesante"
+    ]
+   ]
+  },
+  {
+   "id": "hija-mayor-magistrado",
+   "name": "La hija mayor del magistrado cesante",
+   "kind": "person",
+   "members": [
+    [
+     "c26",
+     "la hija mayor del magistrado cesante"
+    ]
+   ]
+  },
+  {
+   "id": "hija-segunda-magistrado",
+   "name": "La segunda hija del magistrado cesante",
+   "kind": "person",
+   "members": [
+    [
+     "c26",
+     "la segunda hija del magistrado cesante"
+    ]
+   ]
+  },
+  {
+   "id": "doctor-barba-rubia",
+   "name": "El doctor de barba rubia",
+   "kind": "person",
+   "members": [
+    [
+     "c26",
+     "el doctor de barba rubia"
+    ],
+    [
+     "c27",
+     "el doctor de barba rubia"
+    ]
+   ]
+  },
+  {
+   "id": "medico-luz",
+   "name": "El médico de Luz",
+   "kind": "person",
+   "members": [
+    [
+     "c34",
+     "el médico"
+    ]
+   ]
+  },
+  {
+   "id": "cura-confesor",
+   "name": "El cura confesor",
+   "kind": "person",
+   "members": [
+    [
+     "c34",
+     "el cura"
+    ]
+   ]
+  },
+  {
+   "id": "padres-angel",
+   "name": "Los padres de Ángel",
+   "kind": "group",
+   "members": [
+    [
+     "c31",
+     "los padres de Ángel"
+    ],
+    [
+     "c32",
+     "los padres de Ángel"
+    ],
+    [
+     "c33",
+     "los padres de Ángel"
+    ]
+   ]
+  },
+  {
+   "id": "zangolotinas",
+   "name": "Las zangolotinas",
+   "kind": "group",
+   "members": [
+    [
+     "c02",
+     "las zangolotinas"
+    ]
+   ]
+  },
+  {
+   "id": "la-orden",
+   "name": "La Orden",
+   "kind": "group",
+   "members": [
+    [
+     "c05",
+     "la Orden"
+    ]
+   ]
+  },
+  {
+   "id": "familia",
+   "name": "La familia Montálvez",
+   "kind": "group",
+   "members": [
+    [
+     "c06",
+     "la familia"
+    ]
+   ]
+  },
+  {
+   "id": "madres-ejemplares",
+   "name": "Las Madres ejemplares",
+   "kind": "group",
+   "members": [
+    [
+     "c07",
+     "las Madres ejemplares"
+    ]
+   ]
+  },
+  {
+   "id": "doncellas-humildes",
+   "name": "Las Doncellas humildes y temerosas de Dios",
+   "kind": "group",
+   "members": [
+    [
+     "c07",
+     "las Doncellas humildes y temerosas de Dios"
+    ]
+   ]
+  },
+  {
+   "id": "valdejones",
+   "name": "Los Valdejones",
+   "kind": "group",
+   "members": [
+    [
+     "c08",
+     "los Valdejones"
+    ]
+   ]
+  },
+  {
+   "id": "casa-miralta",
+   "name": "La casa Miralta",
+   "kind": "group",
+   "members": [
+    [
+     "c09",
+     "la casa Miralta"
+    ]
+   ]
+  },
+  {
+   "id": "casa-camposeco",
+   "name": "La casa de Camposeco",
+   "kind": "group",
+   "members": [
+    [
+     "c09",
+     "la casa de Camposeco"
+    ]
+   ]
+  },
+  {
+   "id": "mundo-elegante",
+   "name": "El mundo elegante",
+   "kind": "group",
+   "members": [
+    [
+     "c11",
+     "el mundo elegante"
+    ]
+   ]
+  },
+  {
+   "id": "camaras",
+   "name": "Los presidentes de ambas Cámaras",
+   "kind": "group",
+   "members": [
+    [
+     "c13",
+     "presidentes de ambas Cámaras"
+    ]
+   ]
+  },
+  {
+   "id": "sport-club",
+   "name": "Sport-Club",
+   "kind": "group",
+   "members": [
+    [
+     "c18",
+     "Sport-Club"
+    ]
+   ]
+  },
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "Madrid"
+    ],
+    [
+     "c25",
+     "Madrid"
+    ],
+    [
+     "c26",
+     "Madrid"
+    ],
+    [
+     "c27",
+     "Madrid"
+    ],
+    [
+     "c28",
+     "Madrid"
+    ],
+    [
+     "c30",
+     "Madrid"
+    ]
+   ]
+  },
+  {
+   "id": "alcarria",
+   "name": "La Alcarria",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "la Alcarria"
+    ]
+   ]
+  },
+  {
+   "id": "retiro",
+   "name": "El Retiro",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "el Retiro"
+    ]
+   ]
+  },
+  {
+   "id": "paris",
+   "name": "París",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "París"
+    ]
+   ]
+  },
+  {
+   "id": "colegio-frances",
+   "name": "El colegio francés",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "el colegio francés"
+    ]
+   ]
+  },
+  {
+   "id": "salon-conferencias",
+   "name": "El salón de Conferencias",
+   "kind": "place",
+   "members": [
+    [
+     "c03",
+     "el salón de Conferencias"
+    ]
+   ]
+  },
+  {
+   "id": "calle-alcala",
+   "name": "Calle de Alcalá",
+   "kind": "place",
+   "members": [
+    [
+     "c06",
+     "calle de Alcalá"
+    ],
+    [
+     "c19",
+     "calle de Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "casa-hortaleza",
+   "name": "La casa de la calle de Hortaleza",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "la casa de la calle de Hortaleza"
+    ]
+   ]
+  },
+  {
+   "id": "casa-nueva",
+   "name": "La nueva casa de los marqueses",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "la nueva casa de los marqueses"
+    ]
+   ]
+  },
+  {
+   "id": "ciudad-real",
+   "name": "Ciudad Real",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "Ciudad Real"
+    ]
+   ]
+  },
+  {
+   "id": "congreso",
+   "name": "El Congreso",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "el Congreso"
+    ]
+   ]
+  },
+  {
+   "id": "teatro-real",
+   "name": "El Real",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "el Real"
+    ],
+    [
+     "c11",
+     "el Real"
+    ]
+   ]
+  },
+  {
+   "id": "teatro-espanol",
+   "name": "El Español",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "el Español"
+    ]
+   ]
+  },
+  {
+   "id": "calatravas",
+   "name": "Las Calatravas",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "las Calatravas"
+    ],
+    [
+     "c27",
+     "las Calatravas"
+    ],
+    [
+     "c29",
+     "la puerta de las Calatravas"
+    ]
+   ]
+  },
+  {
+   "id": "caceres",
+   "name": "Cáceres",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "Cáceres"
+    ],
+    [
+     "c25",
+     "Cáceres"
+    ]
+   ]
+  },
+  {
+   "id": "despacho-marques",
+   "name": "El despacho del marqués",
+   "kind": "place",
+   "members": [
+    [
+     "c11",
+     "despacho del marqués"
+    ]
+   ]
+  },
+  {
+   "id": "barquillo",
+   "name": "Calle del Barquillo",
+   "kind": "place",
+   "members": [
+    [
+     "c19",
+     "calle del Barquillo"
+    ]
+   ]
+  },
+  {
+   "id": "calle-imperial",
+   "name": "Calle Imperial, 15",
+   "kind": "place",
+   "members": [
+    [
+     "c19",
+     "calle Imperial"
+    ],
+    [
+     "c21",
+     "calle Imperial"
+    ],
+    [
+     "c27",
+     "calle Imperial"
+    ],
+    [
+     "c32",
+     "Imperial, 15"
+    ]
+   ]
+  },
+  {
+   "id": "san-isidro",
+   "name": "Colegio de San Isidro",
+   "kind": "place",
+   "members": [
+    [
+     "c21",
+     "San Isidro"
+    ]
+   ]
+  },
+  {
+   "id": "rioja",
+   "name": "La Rioja",
+   "kind": "place",
+   "members": [
+    [
+     "c21",
+     "la Rioja"
+    ]
+   ]
+  },
+  {
+   "id": "burgos",
+   "name": "Provincia de Burgos",
+   "kind": "place",
+   "members": [
+    [
+     "c21",
+     "provincia de Burgos"
+    ]
+   ]
+  },
+  {
+   "id": "francia",
+   "name": "Francia",
+   "kind": "place",
+   "members": [
+    [
+     "c25",
+     "Francia"
+    ]
+   ]
+  },
+  {
+   "id": "londres",
+   "name": "Londres",
+   "kind": "place",
+   "members": [
+    [
+     "c25",
+     "Londres"
+    ]
+   ]
+  },
+  {
+   "id": "playa",
+   "name": "La playa",
+   "kind": "place",
+   "members": [
+    [
+     "c26",
+     "la playa"
+    ],
+    [
+     "c27",
+     "la playa"
+    ]
+   ]
+  },
+  {
+   "id": "europa",
+   "name": "Europa",
+   "kind": "place",
+   "members": [
+    [
+     "c26",
+     "Europa"
+    ]
+   ]
+  },
+  {
+   "id": "calle-cruz",
+   "name": "Calle de la Cruz",
+   "kind": "place",
+   "members": [
+    [
+     "c27",
+     "calle de la Cruz"
+    ]
+   ]
+  },
+  {
+   "id": "salon-leticia",
+   "name": "El salón de Leticia",
+   "kind": "place",
+   "members": [
+    [
+     "c31",
+     "el salón de Leticia"
+    ]
+   ]
+  },
+  {
+   "id": "casa-santiago",
+   "name": "La casa de don Santiago Núñez",
+   "kind": "place",
+   "members": [
+    [
+     "c33",
+     "la casa de don Santiago Núñez"
+    ]
+   ]
+  },
+  {
+   "id": "carrera-san-jeronimo",
+   "name": "Carrera de San Jerónimo",
+   "kind": "place",
+   "members": [
+    [
+     "c30",
+     "Carrera de San Jerónimo"
+    ]
+   ]
+  },
+  {
+   "id": "apuntes",
+   "name": "Los Apuntes",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "los Apuntes"
+    ],
+    [
+     "c02",
+     "los Apuntes"
+    ]
+   ]
+  },
+  {
+   "id": "banquete",
+   "name": "El banquete político",
+   "kind": "object",
+   "members": [
+    [
+     "c13",
+     "el banquete"
+    ]
+   ]
+  },
+  {
+   "id": "carta-guzman",
+   "name": "La carta de Guzmán",
+   "kind": "object",
+   "members": [
+    [
+     "c17",
+     "la carta"
+    ]
+   ]
+  },
+  {
+   "id": "retrato-luz",
+   "name": "El retrato de Luz",
+   "kind": "object",
+   "members": [
+    [
+     "c28",
+     "el retrato de Luz"
+    ],
+    [
+     "c29",
+     "el retrato de Luz"
+    ]
+   ]
+  },
+  {
+   "id": "busto-luz",
+   "name": "El busto de Luz",
+   "kind": "object",
+   "members": [
+    [
+     "c30",
+     "el busto de Luz"
+    ]
+   ]
+  },
+  {
+   "id": "anonimo",
+   "name": "El anónimo",
+   "kind": "object",
+   "members": [
+    [
+     "c32",
+     "el anónimo"
+    ],
+    [
+     "c33",
+     "el anónimo"
+    ],
+    [
+     "c34",
+     "el papel anónimo"
+    ]
+   ]
+  }
+ ]
+}

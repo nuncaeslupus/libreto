@@ -1,0 +1,1251 @@
+{
+ "scene": "c11",
+ "cast": [
+  {
+   "name": "Josefina",
+   "kind": "person",
+   "forms": [
+    "la niña",
+    "la criatura",
+    "la recogida",
+    "la hospiciana",
+    "la chiquita"
+   ]
+  },
+  {
+   "name": "Paula",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": [
+    "la dama",
+    "la señora",
+    "madrina",
+    "la señora de Quiñones",
+    "la esposa del maestrante"
+   ]
+  },
+  {
+   "name": "Concha",
+   "kind": "person",
+   "forms": [
+    "la costurera",
+    "la microscópica doncella"
+   ]
+  },
+  {
+   "name": "María",
+   "kind": "person",
+   "forms": [
+    "la planchadora"
+   ]
+  },
+  {
+   "name": "Luis",
+   "kind": "person",
+   "forms": [
+    "el conde",
+    "el caballero"
+   ]
+  },
+  {
+   "name": "Fernanda",
+   "kind": "person",
+   "forms": [
+    "la hermosa viuda",
+    "la viuda"
+   ]
+  },
+  {
+   "name": "Quiñones",
+   "kind": "person",
+   "forms": [
+    "el maestrante",
+    "el alto y poderoso maestrante"
+   ]
+  },
+  {
+   "name": "Manuel Antonio",
+   "kind": "person",
+   "forms": [
+    "el marica"
+   ]
+  },
+  {
+   "name": "Laura",
+   "kind": "person",
+   "forms": [
+    "la criada"
+   ]
+  },
+  {
+   "name": "Nuncia",
+   "kind": "person",
+   "forms": [
+    "la Niña",
+    "la pobre Niña",
+    "la pobre octogenaria"
+   ]
+  },
+  {
+   "name": "Carmelita",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Paco Gómez",
+   "kind": "person",
+   "forms": [
+    "Paco"
+   ]
+  },
+  {
+   "name": "María Josefa",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Jovita",
+   "kind": "person",
+   "forms": [
+    "la hija del Jubilado"
+   ]
+  },
+  {
+   "name": "el Jubilado",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Fray Diego",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "la señora condesa",
+   "kind": "person",
+   "forms": [
+    "la condesa"
+   ]
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "casa de la calle del Carpio",
+   "kind": "place",
+   "forms": []
+  }
+ ],
+ "claims": [
+  {
+   "para": "c11p002",
+   "subject": "Paula",
+   "text": "Paula lleva a Josefina al cuarto de la plancha por orden de Amalia",
+   "quote": "llevó a la niña al cuarto de la plancha",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p002",
+   "subject": "Paula",
+   "text": "Paula sirve a Amalia",
+   "quote": "por orden de su señora",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p011",
+   "subject": "Paula",
+   "text": "Paula corta un bucle del pelo de Josefina con tijeras",
+   "quote": "lo separó de un tijeretazo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p011",
+   "subject": "Josefina",
+   "text": "Josefina tiene el pelo rubio y con bucles",
+   "quote": "uno de los preciosos bucles de la cabellera",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p014",
+   "subject": "Concha",
+   "text": "Concha sujeta a Josefina a la silla mientras Paula le corta el pelo",
+   "quote": "mientras ésta la tenía sujeta a la silla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p014",
+   "subject": "Paula",
+   "text": "Paula quita a Josefina todos sus bucles uno a uno",
+   "quote": "la fue despojando uno a uno de todos sus bucles",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p018",
+   "subject": "Josefina",
+   "text": "Josefina dice que Paula y Concha le han cortado el pelo",
+   "quote": "Paula y Concha me han cortado el pelo",
+   "kind": "event",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c11p020",
+   "subject": "Amalia",
+   "text": "Amalia ordena cortar el pelo de Josefina al rape",
+   "quote": "Córtelo usted al rape",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c11p022",
+   "subject": "Josefina",
+   "text": "Josefina queda con la cabeza rapada",
+   "quote": "la cabecita rubia mondada como un melocotón",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p025",
+   "subject": "Concha",
+   "text": "Concha tiene veinticinco años o más",
+   "quote": "de veinticinco años o más",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p025",
+   "subject": "Concha",
+   "text": "Concha es extremadamente pequeña, casi tan pequeña como Josefina",
+   "quote": "extremadamente pequeña, casi tan pequeña como Josefina",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p025",
+   "subject": "Concha",
+   "text": "Concha tiene ojos hundidos y ariscos",
+   "quote": "de ojos hundidos y ariscos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p025",
+   "subject": "Concha",
+   "text": "Los criados de la casa temen a Concha",
+   "quote": "a quien todos los criados de la casa temían",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p029",
+   "subject": "Josefina",
+   "text": "Josefina es criada como una princesita (según Concha)",
+   "quote": "los que te crían como una princesita",
+   "kind": "state",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c11p032",
+   "subject": "Josefina",
+   "text": "Amalia ordenó cortar el pelo a Josefina porque la niña empezaba a presumir",
+   "quote": "la niña empezaba a presumir",
+   "kind": "cause",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c11p034",
+   "subject": "Fernanda",
+   "text": "Fernanda vivió en París",
+   "quote": "su vida de París",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p034",
+   "subject": "Luis",
+   "text": "Luis fue novio de Fernanda antes",
+   "quote": "hacia su ex-novio",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p037",
+   "subject": "Fernanda",
+   "text": "Fernanda dice que elogió mucho a Josefina y la besó el día anterior",
+   "quote": "Ayer lo elogié yo mucho y me permití besarlo",
+   "kind": "event",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c11p038",
+   "subject": "Fernanda",
+   "text": "Fernanda conoce el secreto de Luis",
+   "quote": "se daba por enterada de su secreto",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p039",
+   "subject": "Luis",
+   "text": "Luis da repetidos paseos por la calle de Altavilla",
+   "quote": "dar repetidos paseos por la calle de Altavilla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p039",
+   "subject": "Luis",
+   "text": "Más de trescientos pares de ojos vigilan a Luis",
+   "quote": "más de trescientos pares de ojos le espiaron",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p039",
+   "subject": "Luis",
+   "text": "Luis deja de ir todos los días a casa de Quiñones",
+   "quote": "Dejó de ir todos los días a casa de Quiñones",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p039",
+   "subject": "Luis",
+   "text": "Luis asiste de vez en cuando a la tertulia de las de Meré",
+   "quote": "asistió una que otra vez a la tertulia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p039",
+   "subject": "Carmelita",
+   "text": "Carmelita murió hace al menos tres años",
+   "quote": "Carmelita había muerto hacía lo menos tres años",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p039",
+   "subject": "Nuncia",
+   "text": "Nuncia es la hermana menor",
+   "quote": "Nuncia, la menor",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p039",
+   "subject": "Nuncia",
+   "text": "Nuncia está casi totalmente paralítica",
+   "quote": "ésa casi totalmente paralítica",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p039",
+   "subject": "Nuncia",
+   "text": "Nuncia solo se mueve del sillón a la cama y de la cama al sillón",
+   "quote": "Del sillón a la cama y de la cama al sillón",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p039",
+   "subject": "Nuncia",
+   "text": "Desde la muerte de Carmelita, Nuncia no tiene quien la proteja",
+   "quote": "no tenía ya quien la sujetase",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p039",
+   "subject": "Lancia",
+   "text": "La sociedad de Lancia se sintió conmovida por el paseo de Luis",
+   "quote": "La sociedad laciense se sintió conmovida",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p036",
+   "subject": "Luis",
+   "text": "Luis es conde",
+   "quote": "El conde la miró sin contestar",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p040",
+   "subject": "Nuncia",
+   "text": "Nuncia vive en la casa de la calle del Carpio",
+   "quote": "La pequeña casa de la calle del Carpio",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p040",
+   "subject": "Nuncia",
+   "text": "Nuncia protege todos los noviazgos de Lancia",
+   "quote": "Era la protectora decidida de todos los noviazgos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p041",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez es el visitante más asiduo de la tertulia de Nuncia",
+   "quote": "El que acudía con más constancia era Paco Gómez",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p041",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez fue echado de casa de Quiñones",
+   "quote": "le habían arrojado de casa de Quiñones",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p041",
+   "subject": "Quiñones",
+   "text": "Quiñones ordenó que no se recibiera a Paco Gómez",
+   "quote": "dio orden de que no se le recibiese",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p041",
+   "subject": "Quiñones",
+   "text": "Quiñones está paralítico (según la pregunta de un forastero)",
+   "quote": "cómo había quedado paralítico el maestrante",
+   "kind": "state",
+   "said_by": "un forastero"
+  },
+  {
+   "para": "c11p041",
+   "subject": "Quiñones",
+   "text": "Quiñones no tiene lesión alguna",
+   "quote": "no tiene lesión alguna",
+   "kind": "state",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c11p043",
+   "subject": "Nuncia",
+   "text": "Paco Gómez dice que vio las pantorrillas de Nuncia",
+   "quote": "te he visto las pantorrillas",
+   "kind": "event",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c11p044",
+   "subject": "Nuncia",
+   "text": "Nuncia es octogenaria",
+   "quote": "La pobre octogenaria",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p045",
+   "subject": "Luis",
+   "text": "Luis y Fernanda se ven en casa de Nuncia una o dos veces por semana",
+   "quote": "comenzaron a verse aquí una o dos veces por semana",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p045",
+   "subject": "Luis",
+   "text": "Luis sigue yendo a casa de Quiñones y ve a Amalia en secreto",
+   "quote": "veía a Amalia en secreto cuando se lo exigía",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p046",
+   "subject": "Luis",
+   "text": "Luis pasa largos ratos en casa de las de Meré hablando con Fernanda (según Amalia)",
+   "quote": "te entretienes largos ratos en casa de las de Meré",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c11p047",
+   "subject": "Luis",
+   "text": "Luis niega ante Amalia que hable con Fernanda",
+   "quote": "Lo negó cobardemente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p048",
+   "subject": "Amalia",
+   "text": "Amalia tiene ojos siniestros",
+   "quote": "clavando en él sus ojos siniestros",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p049",
+   "subject": "Luis",
+   "text": "Amalia no es la esposa de Luis (según Luis)",
+   "quote": "¿Es mi esposa?",
+   "kind": "relation",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c11p049",
+   "subject": "Luis",
+   "text": "Luis y Amalia cometen un pecado grave (según Luis)",
+   "quote": "Lo que estamos haciendo es un pecado grave",
+   "kind": "relation",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c11p050",
+   "subject": "Luis",
+   "text": "Luis es el padre de Josefina",
+   "quote": "no sentirla gorjear el tierno nombre de padre",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p050",
+   "subject": "Luis",
+   "text": "Luis lleva a Josefina a la Granja muy de tarde en tarde",
+   "quote": "le consentían llevarla a la Granja",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p050",
+   "subject": "Luis",
+   "text": "Si no fuera por Josefina, Luis se habría ido de Lancia",
+   "quote": "Si no fuese por ella, se hubiera marchado de Lancia",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p053",
+   "subject": "Luis",
+   "text": "Luis quiere a Josefina más que a los otros y lo disimula",
+   "quote": "el conde la quería más que los otros y que disimulaba",
+   "kind": "knowledge",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c11p053",
+   "subject": "Josefina",
+   "text": "Josefina ama tiernamente a Luis",
+   "quote": "Amaba a Luis tiernamente",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p054",
+   "subject": "Amalia",
+   "text": "Desde el corte de pelo, Amalia trata a Josefina con frialdad",
+   "quote": "a usar con ella un tono frío y displicente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p054",
+   "subject": "Josefina",
+   "text": "A Josefina le niegan los juguetes y las golosinas",
+   "quote": "le negaban los juguetes o las golosinas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p055",
+   "subject": "Amalia",
+   "text": "Amalia dejó de llevar a Josefina por la mañana a su cama",
+   "quote": "no se la llevasen por la mañana a la cama",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p056",
+   "subject": "Amalia",
+   "text": "Amalia amenaza con encerrar a Josefina en la cueva de los ratones",
+   "quote": "te encierro en la cueva de los ratones",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c11p057",
+   "subject": "Amalia",
+   "text": "Amalia deja casi siempre las lecciones de Josefina a las doncellas",
+   "quote": "abandonaba casi siempre esta tarea a las doncellas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p070",
+   "subject": "Josefina",
+   "text": "Amalia empujó a Josefina y ella se golpeó la cabeza con el pie de una silla",
+   "quote": "dando con la cabeza en el pie de una silla",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p071",
+   "subject": "Josefina",
+   "text": "Josefina no lloró al caer",
+   "quote": "pero no lloró",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p077",
+   "subject": "Josefina",
+   "text": "Amalia recogió a Josefina",
+   "quote": "de donde te he recogido",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c11p077",
+   "subject": "Josefina",
+   "text": "Josefina está en la casa por misericordia (según Amalia)",
+   "quote": "¿Que estás aquí por misericordia?",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c11p078",
+   "subject": "Josefina",
+   "text": "Los criados consideran a Josefina hija postiza, luego advenediza",
+   "quote": "en adelante se la consideró como una hija postiza",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p078",
+   "subject": "Concha",
+   "text": "Concha tiene carácter maligno y rencoroso",
+   "quote": "propia de su carácter maligno y rencoroso",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p079",
+   "subject": "Concha",
+   "text": "Concha es primera doncella y costurera de la casa",
+   "quote": "Concha, aunque primera doncella y costurera de la casa",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p079",
+   "subject": "Concha",
+   "text": "Concha duerme en un cuartucho lóbrego con ventana al patio",
+   "quote": "un cuartucho lóbrego",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p079",
+   "subject": "María",
+   "text": "María comparte cuartucho con Concha",
+   "quote": "que compartía con María",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p079",
+   "subject": "Concha",
+   "text": "Concha se instala en el gabinete de Josefina",
+   "quote": "Instalose cómodamente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p079",
+   "subject": "Concha",
+   "text": "Concha manda a Josefina a dormir con María en el antiguo cuarto de Concha",
+   "quote": "la mandó a dormir con María en su antiguo cuarto",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p079",
+   "subject": "Paula",
+   "text": "Paula tiene el sueño pesado (según Concha)",
+   "quote": "tenía el sueño pesado",
+   "kind": "state",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c11p080",
+   "subject": "Josefina",
+   "text": "Josefina comía a la mesa con los señores",
+   "quote": "Josefina comía a la mesa con los señores",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p080",
+   "subject": "Quiñones",
+   "text": "Quiñones no consintió al principio que Josefina comiera con ellos",
+   "quote": "no había consentido en ello al principio",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p080",
+   "subject": "Josefina",
+   "text": "Josefina pasa a comer en una silla pequeña en el cuarto de la plancha",
+   "quote": "se le puso en el cuarto de la plancha",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p080",
+   "subject": "Amalia",
+   "text": "Amalia ordena que Josefina coma en la cocina con los criados",
+   "quote": "se la llevasen a la cocina a comer con los criados",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c11p080",
+   "subject": "Quiñones",
+   "text": "Quiñones es el alto y poderoso maestrante",
+   "quote": "El alto y poderoso maestrante",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p081",
+   "subject": "Concha",
+   "text": "Concha da a Josefina un plato de barro y una cuchara de madera",
+   "quote": "un plato de barro y una cuchara de madera",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p084",
+   "subject": "Josefina",
+   "text": "Josefina llegó a la casa metida en un cesto entre trapos sucios (según Concha)",
+   "quote": "Las señoritas no vienen metidas en un cesto entre trapos sucios",
+   "kind": "cause",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c11p084",
+   "subject": "Josefina",
+   "text": "Josefina lleva sombrerito y camisa de batista",
+   "quote": "el sombrerito y la camisa de batista",
+   "kind": "object",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c11p087",
+   "subject": "Josefina",
+   "text": "Concha llama hospiciana a Josefina",
+   "quote": "la ropa de la hospiciana",
+   "kind": "state",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c11p091",
+   "subject": "Josefina",
+   "text": "Desde entonces la servidumbre la llama hospiciana",
+   "quote": "Desde entonces no se le dio otro nombre entre la servidumbre",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p092",
+   "subject": "Amalia",
+   "text": "Amalia prohíbe que Josefina vaya por la noche al salón",
+   "quote": "prohibió que la llevasen por la noche al salón",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p092",
+   "subject": "Amalia",
+   "text": "Josefina debe levantarse temprano para estudiar sus lecciones (según Amalia)",
+   "quote": "debiendo levantarse temprano para estudiar sus lecciones",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c11p092",
+   "subject": "Luis",
+   "text": "Luis solo ve a su hija, Josefina, en ese momento de la noche",
+   "quote": "que ya no veía a su hija",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p093",
+   "subject": "Amalia",
+   "text": "Amalia ordena dar a Josefina el vestido más pobre y viejo del guardarropa",
+   "quote": "se le pusiese el más pobre y más viejo del guardarropa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p093",
+   "subject": "Josefina",
+   "text": "Josefina recibe delantales como las demás criadas",
+   "quote": "que se le hiciesen delantales como a las demás criadas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p093",
+   "subject": "Josefina",
+   "text": "Josefina trabaja en los menesteres de la cocina",
+   "quote": "se la emplease en los menesteres de la cocina",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p093",
+   "subject": "Josefina",
+   "text": "Se guardan los sombreros y vestidos de Josefina",
+   "quote": "se le guardasen todos los sombreros y vestidos",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p094",
+   "subject": "Luis",
+   "text": "Luis y Amalia mantienen relaciones desde hace siete años",
+   "quote": "en siete años de relaciones",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p094",
+   "subject": "Luis",
+   "text": "Luis está enamorado de Fernanda",
+   "quote": "Luis estaba enamorado de su antigua novia",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p094",
+   "subject": "Amalia",
+   "text": "Amalia es valenciana",
+   "quote": "la celosa valenciana",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p097",
+   "subject": "Josefina",
+   "text": "Josefina lleva un mandilito de tela burda",
+   "quote": "un mandilito de tela burda",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p097",
+   "subject": "Josefina",
+   "text": "Josefina lleva calzados toscos zapatos",
+   "quote": "calzados los pies con toscos zapatos",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p099",
+   "subject": "Quiñones",
+   "text": "Quiñones se opone a que Josefina sea educada con tanto mimo",
+   "quote": "que se oponía a que fuese educada con tanto mimo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p100",
+   "subject": "Josefina",
+   "text": "Josefina no tiene dinero (según Amalia)",
+   "quote": "una muchacha con necesidades y sin dinero",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c11p102",
+   "subject": "Luis",
+   "text": "Luis se casará con Fernanda (según Manuel Antonio)",
+   "quote": "El matrimonio con Fernanda",
+   "kind": "event",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c11p104",
+   "subject": "María Josefa",
+   "text": "María Josefa es la madre de Manuel Antonio",
+   "quote": "¿Eres tonta, mujer?",
+   "kind": "relation",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c11p105",
+   "subject": "Jovita",
+   "text": "Jovita es soltera",
+   "quote": "en su calidad de soltera",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p105",
+   "subject": "Jovita",
+   "text": "Jovita tiene treinta y dos años",
+   "quote": "aunque hubiese cumplido los treinta y dos",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p107",
+   "subject": "el Jubilado",
+   "text": "El Jubilado tiene seis hijas",
+   "quote": "con sus seis hijas",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p107",
+   "subject": "Jovita",
+   "text": "Jovita es la hija del Jubilado",
+   "quote": "La hija del Jubilado",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p109",
+   "subject": "Luis",
+   "text": "Luis está profundamente enamorado de Fernanda",
+   "quote": "Estaba profundamente enamorado",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p112",
+   "subject": "Fernanda",
+   "text": "Fernanda es la hermosa viuda",
+   "quote": "la hermosa viuda se resolvió",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p113",
+   "subject": "Fernanda",
+   "text": "Fernanda no volverá a casarse en segundas nupcias",
+   "quote": "Yo no volveré a casarme segunda vez",
+   "kind": "event",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c11p115",
+   "subject": "Fernanda",
+   "text": "Fernanda se casaría solo con Luis",
+   "quote": "a no ser contigo",
+   "kind": "event",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c11p121",
+   "subject": "Luis",
+   "text": "Luis escribe a Fernanda una carta de seis pliegos",
+   "quote": "le escribió una larga carta de seis pliegos",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p121",
+   "subject": "Luis",
+   "text": "Luis estudió en Salamanca",
+   "quote": "sus años de estudiante en Salamanca",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p122",
+   "subject": "Luis",
+   "text": "La boda se concierta para cuando termine el año de luto",
+   "quote": "para cuando terminase el año de luto",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p122",
+   "subject": "Fernanda",
+   "text": "Faltan dos meses para la boda",
+   "quote": "Faltaban dos meses",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p122",
+   "subject": "Luis",
+   "text": "La boda se celebrará en Madrid, no en Lancia",
+   "quote": "en la corte quedarían unidos para siempre",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p122",
+   "subject": "Fernanda",
+   "text": "Fernanda saldrá para Madrid antes que Luis",
+   "quote": "saldría ella para Madrid",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p122",
+   "subject": "Luis",
+   "text": "Luis y Fernanda guardan en secreto su matrimonio",
+   "quote": "Decidieron guardar el secreto",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p127",
+   "subject": "Laura",
+   "text": "Laura es criada de Luis",
+   "quote": "¿Cómo sigue tu amo?",
+   "kind": "relation",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c11p124",
+   "subject": "Laura",
+   "text": "Laura sale de casa de Luis con una caja de cartón",
+   "quote": "con una caja de cartón en las manos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p130",
+   "subject": "Luis",
+   "text": "Las camisetas de la caja son para Luis",
+   "quote": "Son camisetas para el señor conde",
+   "kind": "object",
+   "said_by": "Laura"
+  },
+  {
+   "para": "c11p134",
+   "subject": "Luis",
+   "text": "Luis quiere camisetas de seda",
+   "quote": "Quiere a toda costa que sean de seda",
+   "kind": "object",
+   "said_by": "Laura"
+  },
+  {
+   "para": "c11p140",
+   "subject": "Luis",
+   "text": "Luis se casa pronto (según Laura)",
+   "quote": "creo que se casa y pronto",
+   "kind": "event",
+   "said_by": "Laura"
+  },
+  {
+   "para": "c11p142",
+   "subject": "la señora condesa",
+   "text": "La condesa irá a pasar una temporada a la Granja",
+   "quote": "iría a pasar una temporada a la Granja",
+   "kind": "event",
+   "said_by": "la señora condesa"
+  },
+  {
+   "para": "c11p142",
+   "subject": "la señora condesa",
+   "text": "La condesa llora (según Laura)",
+   "quote": "la vi llorar",
+   "kind": "event",
+   "said_by": "Laura"
+  },
+  {
+   "para": "c11p142",
+   "subject": "Fray Diego",
+   "text": "Fray Diego estuvo en casa de Luis dos días antes",
+   "quote": "Fray Diego estuvo anteayer en casa",
+   "kind": "event",
+   "said_by": "Laura"
+  },
+  {
+   "para": "c11p144",
+   "subject": "Fray Diego",
+   "text": "Fray Diego dice que es mucho mejor que lo hagan en Madrid",
+   "quote": "es mucho mejor que lo hagan en Madrid",
+   "kind": "event",
+   "said_by": "Fray Diego"
+  },
+  {
+   "para": "c11p144",
+   "subject": "Lancia",
+   "text": "Lancia es un pueblo muy envidioso (según Fray Diego)",
+   "quote": "Éste es un pueblo muy envidioso",
+   "kind": "state",
+   "said_by": "Fray Diego"
+  },
+  {
+   "para": "c11p145",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio sabe que Luis y Fernanda se casan",
+   "quote": "sin género de duda que se casaban",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p146",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio cuenta a Amalia la boda",
+   "quote": "¡zas! la bomba",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p146",
+   "subject": "Amalia",
+   "text": "Amalia está sentada en su gabinete, sin luz",
+   "quote": "sentada en su gabinete, sin luz",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p148",
+   "subject": "Amalia",
+   "text": "Amalia destroza la cortina de crespón",
+   "quote": "la destrozó",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p148",
+   "subject": "Amalia",
+   "text": "Amalia estropea la cerradura de su escritorio",
+   "quote": "estropeó la cerradura",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p149",
+   "subject": "Josefina",
+   "text": "Josefina tiene ojos azules",
+   "quote": "La mirada de sus ojos azules",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p149",
+   "subject": "Josefina",
+   "text": "Josefina tiene la cabeza monda y dorada",
+   "quote": "cabecita monda y dorada como una naranja",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p149",
+   "subject": "Josefina",
+   "text": "Josefina se parece a Luis en el semblante",
+   "quote": "tan fielmente reflejaba el de Luis",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p149",
+   "subject": "Amalia",
+   "text": "La esposa de Quiñones, Amalia, golpea y muerde a Josefina",
+   "quote": "Golpeó, mordió, desgarró.",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p149",
+   "subject": "Josefina",
+   "text": "Josefina tiene la cara arañada, con surcos morados",
+   "quote": "Sus uñas dejaron al instante surcos morados",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p151",
+   "subject": "Josefina",
+   "text": "Amalia le estruja las orejas hasta arrancarlas",
+   "quote": "las estrujaba hasta arrancarlas",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p151",
+   "subject": "Josefina",
+   "text": "Josefina tiene las manos cubiertas de cardenales",
+   "quote": "dejándolas cubiertas de cardenales",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p152",
+   "subject": "Josefina",
+   "text": "Josefina huye por la puerta de la calle, que el cochero había dejado abierta",
+   "quote": "El cochero, al llevar los caballos al agua, la había dejado así",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p152",
+   "subject": "Josefina",
+   "text": "Josefina sale a la carretera de Sarrió",
+   "quote": "salió por la puerta de San Joaquín a la carretera de Sarrió",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p153",
+   "subject": "Josefina",
+   "text": "Es de noche cuando Josefina llega a la carretera",
+   "quote": "Había cerrado ya la noche",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p153",
+   "subject": "Josefina",
+   "text": "El pretil de la carretera estaba bajo, y Josefina se sienta en él",
+   "quote": "El pretil de la carretera estaba bajo en aquel sitio",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p154",
+   "subject": "Josefina",
+   "text": "Josefina se limpia la cara con la falda",
+   "quote": "Levantó la falda de su vestidito y se secó",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c11p156",
+   "subject": "Josefina",
+   "text": "Josefina siente dolor en las manos",
+   "quote": "¡Ay mis manos!",
+   "kind": "state",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c11p157",
+   "subject": "Josefina",
+   "text": "Dos figuras se acercan a Josefina en la carretera y una la sujeta por un brazo",
+   "quote": "Una de ellas se abalanzó y la cogió por un brazo",
+   "kind": "event",
+   "said_by": "narrator"
+  }
+ ]
+}

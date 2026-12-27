@@ -1,0 +1,974 @@
+{
+ "scene": "c05",
+ "cast": [
+  {
+   "name": "Granate",
+   "kind": "person",
+   "forms": [
+    "D. Santos",
+    "Santos",
+    "el indiano"
+   ]
+  },
+  {
+   "name": "Paco Gómez",
+   "kind": "person",
+   "forms": [
+    "Paco",
+    "el gracioso de Lancia",
+    "el terrible humorista de Lancia"
+   ]
+  },
+  {
+   "name": "Manuel Antonio",
+   "kind": "person",
+   "forms": [
+    "el marica"
+   ]
+  },
+  {
+   "name": "D. Cristóbal",
+   "kind": "person",
+   "forms": [
+    "Mateo",
+    "Sr. Mateo",
+    "el Jubilado"
+   ]
+  },
+  {
+   "name": "Fernanda Estrada-Rosa",
+   "kind": "person",
+   "forms": [
+    "Fernanda",
+    "la chica",
+    "la muchacha"
+   ]
+  },
+  {
+   "name": "D. Juan Estrada-Rosa",
+   "kind": "person",
+   "forms": [
+    "D. Juan",
+    "el banquero"
+   ]
+  },
+  {
+   "name": "conde de Onís",
+   "kind": "person",
+   "forms": [
+    "el conde"
+   ]
+  },
+  {
+   "name": "Luis",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Emilia",
+   "kind": "person",
+   "forms": [
+    "Emilita"
+   ]
+  },
+  {
+   "name": "capitán Núñez",
+   "kind": "person",
+   "forms": [
+    "Núñez"
+   ]
+  },
+  {
+   "name": "batallón de Pontevedra",
+   "kind": "group",
+   "forms": [
+    "oficiales",
+    "militares"
+   ]
+  },
+  {
+   "name": "jóvenes de Lancia",
+   "kind": "group",
+   "forms": [
+    "mancebos",
+    "juventud laciense"
+   ]
+  },
+  {
+   "name": "ministerios de Guerra y Marina",
+   "kind": "group",
+   "forms": []
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Bombé",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "bosque de San Francisco",
+   "kind": "place",
+   "forms": [
+    "el bosque"
+   ]
+  },
+  {
+   "name": "Casino de Lancia",
+   "kind": "place",
+   "forms": [
+    "el Casino"
+   ]
+  },
+  {
+   "name": "calle de Mauregato",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "café de Marañón",
+   "kind": "place",
+   "forms": [
+    "el café"
+   ]
+  },
+  {
+   "name": "café Británico",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Francia",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "carta de Fernanda",
+   "kind": "object",
+   "forms": [
+    "la carta"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "para": "c05p002",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez tiene un carácter jocoso",
+   "quote": "Su carácter jocoso",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p002",
+   "subject": "Paco Gómez",
+   "text": "A Paco Gómez se le atribuyen terribles bromazos",
+   "quote": "los terribles bromazos que se le atribuían",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p002",
+   "subject": "Granate",
+   "text": "Granate tiene ojos encarnizados",
+   "quote": "ojazos encarnizados de jabalí",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p002",
+   "subject": "Granate",
+   "text": "Granate pidió ayuda a Manuel Antonio",
+   "quote": "pidió auxilio a Manuel Antonio",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p002",
+   "subject": "Granate",
+   "text": "Granate no creía que Paco Gómez actuara de buena fe",
+   "quote": "no acababa de persuadirse a que Paco Gómez",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p003",
+   "subject": "Granate",
+   "text": "Granate ha pasado más de la mitad de su vida detrás de un mostrador",
+   "quote": "más de la mitad de la vida detrás de un mostrador",
+   "kind": "time",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p003",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda Estrada-Rosa comenzó rechazando a Granate",
+   "quote": "Fernanda comenzó rechazándote",
+   "kind": "event",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p003",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda va camino de interesarse por Granate",
+   "quote": "anda en camino de ello",
+   "kind": "knowledge",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p005",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda es una chica muy orgullosa",
+   "quote": "Es una chica muy orgullosa",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p005",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda sólo se casará con el conde de Onís o con Granate",
+   "quote": "no se casará más que con el conde de Onís o contigo",
+   "kind": "relation",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p005",
+   "subject": "Luis",
+   "text": "Luis es un hombre muy raro",
+   "quote": "Luis es un hombre muy raro",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p005",
+   "subject": "Luis",
+   "text": "Luis es incapaz de casarse",
+   "quote": "yo lo creo incapaz de casarse",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p005",
+   "subject": "conde de Onís",
+   "text": "El conde de Onís es un partido por su nobleza",
+   "quote": "el conde por la nobleza",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p005",
+   "subject": "Granate",
+   "text": "Granate es un partido por su dinero",
+   "quote": "tú por el dinero",
+   "kind": "relation",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p005",
+   "subject": "Granate",
+   "text": "Granate es un roble",
+   "quote": "tú eres un roble, chico",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p007",
+   "subject": "Granate",
+   "text": "Granate tiene una musculatura notable",
+   "quote": "¡Qué musculatura, chico!",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p008",
+   "subject": "Granate",
+   "text": "Granate ha ganado muchos miles de pesos",
+   "quote": "se han ganado muchos miles de pesos",
+   "kind": "count",
+   "said_by": "Granate"
+  },
+  {
+   "para": "c05p010",
+   "subject": "Granate",
+   "text": "Granate dice que movía cajas de azúcar como vagones",
+   "quote": "Cajas de azúcar como vagones",
+   "kind": "event",
+   "said_by": "Granate"
+  },
+  {
+   "para": "c05p011",
+   "subject": "Bombé",
+   "text": "El Bombé fue construido recientemente",
+   "quote": "recién construido en lo alto del famoso bosque de San Francisco",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p011",
+   "subject": "bosque de San Francisco",
+   "text": "El bosque llega hasta las primeras casas de la ciudad",
+   "quote": "hasta cuyas primeras casas llegaba",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p011",
+   "subject": "bosque de San Francisco",
+   "text": "En el bosque hay robles de la selva primitiva",
+   "quote": "algunos de los cuales pertenecían a la selva primitiva",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p011",
+   "subject": "Lancia",
+   "text": "Se fundó el monasterio que dio origen a Lancia en la selva primitiva",
+   "quote": "el monasterio que dio origen a Lancia",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p011",
+   "subject": "bosque de San Francisco",
+   "text": "La última corporación municipal reformó el bosque",
+   "quote": "la última corporación municipal había llevado a cabo en él magnas reformas",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p011",
+   "subject": "calle de Mauregato",
+   "text": "La calle de Mauregato fue abierta recientemente",
+   "quote": "la calle de Mauregato, recién abierta",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p011",
+   "subject": "Bombé",
+   "text": "La banda municipal tocaba fantasías sobre Ernani y Nabucco en el paseo",
+   "quote": "fantasías sobre motivos de _Ernani_ o _Nabuco_",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p011",
+   "subject": "Lancia",
+   "text": "En Lancia ninguna dama iba al Bombé los domingos antes que otras",
+   "quote": "Ninguna dama de Lancia cometía la bajeza",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p012",
+   "subject": "Casino de Lancia",
+   "text": "El Casino de Lancia daba bailes de confianza cada quince días en invierno",
+   "quote": "cada quince días durante el invierno",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p012",
+   "subject": "Casino de Lancia",
+   "text": "El baile del Casino comenzaba poco después de las diez",
+   "quote": "Poco después de sonar las diez",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p012",
+   "subject": "Casino de Lancia",
+   "text": "El presidente del Casino daba la orden de apagar las luces",
+   "quote": "el presidente daba la orden de apagar",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p013",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez viene con D. Cristóbal",
+   "quote": "Allí viene Paco con el Jubilado",
+   "kind": "event",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p014",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez tiene la cabeza muy pequeña",
+   "quote": "la inverosímil pequeñez de la cabeza",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p014",
+   "subject": "D. Cristóbal",
+   "text": "D. Cristóbal camina junto a Paco Gómez",
+   "quote": "A su lado caminaba el Sr. Mateo",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p014",
+   "subject": "D. Cristóbal",
+   "text": "D. Cristóbal tiene enormes bigotes blancos",
+   "quote": "con sus enormes bigotes blancos",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p014",
+   "subject": "D. Cristóbal",
+   "text": "D. Cristóbal tiene figura militar",
+   "quote": "arrogante figura militar",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p014",
+   "subject": "D. Cristóbal",
+   "text": "D. Cristóbal es el hombre más civil que ha producido Lancia en siglos",
+   "quote": "el hombre más civil que hubiese producido Lancia",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p015",
+   "subject": "D. Cristóbal",
+   "text": "D. Cristóbal no tiene ni un cupón del tres por ciento",
+   "quote": "ni un mal cupón del tres por ciento",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p017",
+   "subject": "D. Cristóbal",
+   "text": "D. Cristóbal es padre de cuatro niñas casaderas",
+   "quote": "padre de cuatro niñas casaderas",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p017",
+   "subject": "Granate",
+   "text": "Granate tiene cinco o seis millones de reales, según D. Cristóbal",
+   "quote": "cinco o seis millones de reales",
+   "kind": "count",
+   "said_by": "D. Cristóbal"
+  },
+  {
+   "para": "c05p020",
+   "subject": "Granate",
+   "text": "Granate tiene quinientos mil pesos",
+   "quote": "Tengo quinientos mil pesos",
+   "kind": "count",
+   "said_by": "Granate"
+  },
+  {
+   "para": "c05p023",
+   "subject": "Granate",
+   "text": "Granate regresó de América hace algunos años",
+   "quote": "hacía ya algunos años que había regresado de América",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p023",
+   "subject": "Granate",
+   "text": "Granate deforma las palabras",
+   "quote": "Granate era el hombre de los disparates lingüísticos",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p024",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda gasta algunos remilgos",
+   "quote": "Fernanda Estrada-Rosa gasta algunos remilgos",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p024",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda es hija de D. Juan Estrada-Rosa",
+   "quote": "Si es hija de D. Juan Estrada-Rosa",
+   "kind": "relation",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p025",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda es muy rica",
+   "quote": "Es una chica muy rica",
+   "kind": "trait",
+   "said_by": "D. Cristóbal"
+  },
+  {
+   "para": "c05p026",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda es muy orgullosa",
+   "quote": "Fernanda era muy orgullosa",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p026",
+   "subject": "conde de Onís",
+   "text": "El conde de Onís ya está descartado como rival de Granate",
+   "quote": "pero éste ya estaba descartado",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p026",
+   "subject": "conde de Onís",
+   "text": "El conde de Onís tiene carácter excéntrico y misticismo",
+   "quote": "Su carácter excéntrico, su misticismo",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p026",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda se aburrió del conde de Onís",
+   "quote": "habían concluido por aburrir a la muchacha",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p027",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez posee un dato secreto sobre Fernanda",
+   "quote": "cierto dato que él poseía",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p028",
+   "subject": "carta de Fernanda",
+   "text": "La carta es de Fernanda a una amiga de Nieva",
+   "quote": "Era de Fernanda a una amiga de Nieva",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p028",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda no ha vuelto a tener relaciones con Luis",
+   "quote": "No he vuelto ni volveré a reanudar mis relaciones con él",
+   "kind": "relation",
+   "said_by": "Fernanda Estrada-Rosa"
+  },
+  {
+   "para": "c05p028",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda dice que lo que se cuenta de Luis no tiene fundamento",
+   "quote": "Lo que me dices de Luis no tiene fundamento",
+   "kind": "knowledge",
+   "said_by": "Fernanda Estrada-Rosa"
+  },
+  {
+   "para": "c05p028",
+   "subject": "Granate",
+   "text": "Granate es viejo para Fernanda",
+   "quote": "Es viejo para mí",
+   "kind": "trait",
+   "said_by": "Fernanda Estrada-Rosa"
+  },
+  {
+   "para": "c05p028",
+   "subject": "Granate",
+   "text": "Granate es formal y cariñoso según Fernanda",
+   "quote": "me parece muy formal y cariñoso",
+   "kind": "trait",
+   "said_by": "Fernanda Estrada-Rosa"
+  },
+  {
+   "para": "c05p030",
+   "subject": "carta de Fernanda",
+   "text": "Granate dice que la carta es apócrifa",
+   "quote": "Esa carta es _ipócrifa_",
+   "kind": "knowledge",
+   "said_by": "Granate"
+  },
+  {
+   "para": "c05p032",
+   "subject": "D. Cristóbal",
+   "text": "D. Cristóbal conoce la letra de Fernanda",
+   "quote": "Pues yo sí y aquí D. Cristóbal también",
+   "kind": "knowledge",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p032",
+   "subject": "Emilia",
+   "text": "Emilia recibe cartas de Fernanda",
+   "quote": "Emilita recibe a cada momento cartas de ella",
+   "kind": "relation",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p032",
+   "subject": "Granate",
+   "text": "Granate tiene cierta gracia",
+   "quote": "tienes cierta gracia",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p036",
+   "subject": "D. Cristóbal",
+   "text": "Vienen hacia D. Cristóbal sus amigos militares",
+   "quote": "Ahí vienen sus amigos",
+   "kind": "event",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p037",
+   "subject": "batallón de Pontevedra",
+   "text": "Los oficiales del batallón de Pontevedra llegaron recientemente a la ciudad",
+   "quote": "había llegado recientemente de guarnición a la ciudad",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p037",
+   "subject": "batallón de Pontevedra",
+   "text": "Ocho o diez militares se acercan a D. Cristóbal",
+   "quote": "ocho o diez militares",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p039",
+   "subject": "D. Cristóbal",
+   "text": "D. Cristóbal tiene manía a los militares",
+   "quote": "Les tiene usted mucha manía",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p045",
+   "subject": "Francia",
+   "text": "Francia es la única nación que puede atacar a España por tierra",
+   "quote": "la única nación que puede atacarnos por tierra es Francia",
+   "kind": "knowledge",
+   "said_by": "D. Cristóbal"
+  },
+  {
+   "para": "c05p048",
+   "subject": "ministerios de Guerra y Marina",
+   "text": "Los ministerios de Guerra y Marina consumen más de la mitad del presupuesto",
+   "quote": "consumen más de la mitad del presupuesto",
+   "kind": "count",
+   "said_by": "D. Cristóbal"
+  },
+  {
+   "para": "c05p049",
+   "subject": "D. Cristóbal",
+   "text": "D. Cristóbal no contestó el saludo de los oficiales",
+   "quote": "Todos contestaron menos D. Cristóbal",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p050",
+   "subject": "capitán Núñez",
+   "text": "Núñez es capitán",
+   "quote": "del capitán Núñez",
+   "kind": "relation",
+   "said_by": "uno de los amigos (no identificado)"
+  },
+  {
+   "para": "c05p050",
+   "subject": "capitán Núñez",
+   "text": "Núñez es todo un buen mozo y una persona atenta y fina",
+   "quote": "todo un buen mozo y una persona atenta y fina",
+   "kind": "trait",
+   "said_by": "uno de los amigos (no identificado)"
+  },
+  {
+   "para": "c05p052",
+   "subject": "Emilia",
+   "text": "Emilia es hija de D. Cristóbal",
+   "quote": "novio de su hija Emilia",
+   "kind": "relation",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p052",
+   "subject": "capitán Núñez",
+   "text": "Núñez es novio de Emilia, según cuentan",
+   "quote": "es novio de su hija Emilia",
+   "kind": "relation",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c05p056",
+   "subject": "Paco Gómez",
+   "text": "Paco machacó el plan durante varios días",
+   "quote": "Después de varios días de machacar",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p056",
+   "subject": "Granate",
+   "text": "El plan es que Granate pida a D. Juan la mano de Fernanda",
+   "quote": "fuese a pedir con toda ceremonia a D. Juan",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p056",
+   "subject": "Granate",
+   "text": "Granate aportaría diez millones a la casa de D. Juan, según Paco",
+   "quote": "le entraban diez millones por la casa",
+   "kind": "count",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c05p056",
+   "subject": "Granate",
+   "text": "Paco llama ilustrado a Granate, con ironía",
+   "quote": "tan _ilustrado_",
+   "kind": "trait",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c05p057",
+   "subject": "Paco Gómez",
+   "text": "Paco atacó duramente al conde de Onís en el Casino, y Granate lo oyó",
+   "quote": "desde una habitación contigua atacar duramente al conde de Onís",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p057",
+   "subject": "Granate",
+   "text": "La petición se haría a las doce del día",
+   "quote": "fuese a las doce del día",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p057",
+   "subject": "Granate",
+   "text": "Granate debía vestir frac negro y llevar la medalla de concejal",
+   "quote": "vistiese frac negro y llevase colgada la medalla de concejal",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p057",
+   "subject": "Granate",
+   "text": "La petición de Granate cayó en lunes",
+   "quote": "resultó un lunes",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p058",
+   "subject": "Paco Gómez",
+   "text": "Paco deslizó ante D. Juan la especie sobre Granate",
+   "quote": "el traidor había deslizado en la conversación",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p058",
+   "subject": "Granate",
+   "text": "Granate se jactaba de que D. Juan lo quería por yerno",
+   "quote": "Granate se jactaba de ser deseado y requerido por él para yerno",
+   "kind": "knowledge",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c05p058",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan es rico",
+   "quote": "D. Juan, que era también rico",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p058",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan adora a su hija",
+   "quote": "sobre todo adoraba a su hija",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p058",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan preferiría que Fernanda se quedara soltera antes que casarse con Granate",
+   "quote": "preferiría que se quedase soltera",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p058",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan cree que un duque de Madrid pedirá la mano de Fernanda",
+   "quote": "un duque de Madrid a pedírsela",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p061",
+   "subject": "Paco Gómez",
+   "text": "Tres o cuatro amigos ayudaron a Paco a persuadir a Granate",
+   "quote": "Fuera de los tres o cuatro amigos que le ayudaron",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p061",
+   "subject": "Paco Gómez",
+   "text": "Paco y Manuel Antonio pregonaron la broma el domingo por la tarde",
+   "quote": "lo fueron pregonando por todos los grupos",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p061",
+   "subject": "café de Marañón",
+   "text": "La broma se cita para el día siguiente en el café de Marañón",
+   "quote": "citándose para el día siguiente en el café de Marañón",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p061",
+   "subject": "jóvenes de Lancia",
+   "text": "Más de cincuenta jóvenes se presentaron en el café de Marañón",
+   "quote": "se presentaron en el café de Marañón más de cincuenta mancebos",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p061",
+   "subject": "jóvenes de Lancia",
+   "text": "La juventud de Lancia acogió la broma con entusiasmo",
+   "quote": "fue acogida con vivo entusiasmo por la juventud laciense",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p062",
+   "subject": "café de Marañón",
+   "text": "El café de Marañón está en un piso principal",
+   "quote": "estaba situado en un piso principal",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p062",
+   "subject": "café de Marañón",
+   "text": "El café de Marañón está casi enfrente de la casa de D. Juan",
+   "quote": "casi enfrente de la casa de D. Juan Estrada-Rosa",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p062",
+   "subject": "café de Marañón",
+   "text": "El café de Marañón es viejo y de ruin apariencia",
+   "quote": "La del café, vieja y de ruin apariencia",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p062",
+   "subject": "café de Marañón",
+   "text": "El café de Marañón tiene una sala con mesa de billar y dos gabinetes",
+   "quote": "una sala donde estaba la mesa del billar y dos gabinetes",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p062",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "La casa de D. Juan es grande y suntuosa",
+   "quote": "Ésta era grande y suntuosa",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p062",
+   "subject": "Granate",
+   "text": "Granate ha construido una casa más grande que la de D. Juan",
+   "quote": "la que recientemente había construido don Santos",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p062",
+   "subject": "café Británico",
+   "text": "El café Británico aún no se ha establecido en la calle de Altavilla",
+   "quote": "en uno de los bajos de aquella misma calle",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p063",
+   "subject": "Granate",
+   "text": "Granate tiene un torso colosal",
+   "quote": "su torso colosal",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p063",
+   "subject": "Granate",
+   "text": "Granate entró en casa de D. Juan Estrada-Rosa",
+   "quote": "Le vieron entrar en casa de Estrada-Rosa",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p063",
+   "subject": "jóvenes de Lancia",
+   "text": "Los jóvenes esperaron cerca de un cuarto de hora",
+   "quote": "cerca de un cuarto de hora",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p063",
+   "subject": "Granate",
+   "text": "Granate iba correctamente vestido",
+   "quote": "correctamente vestido",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p064",
+   "subject": "Granate",
+   "text": "El rostro de Granate estaba violáceo",
+   "quote": "la fisonomía violácea de Granate",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p064",
+   "subject": "Granate",
+   "text": "Las orejas de Granate tenían color de sangre",
+   "quote": "Las orejas tenían el color de la sangre",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c05p064",
+   "subject": "Granate",
+   "text": "Granate entendió que era víctima de un bromazo",
+   "quote": "era víctima de un bromazo",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  }
+ ]
+}

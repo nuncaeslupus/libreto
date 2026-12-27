@@ -1,0 +1,1785 @@
+{
+ "scene": "c13",
+ "cast": [
+  {
+   "name": "Josefina",
+   "kind": "person",
+   "forms": [
+    "la niña",
+    "la criatura",
+    "la expósita",
+    "la niña expósita",
+    "la niña recogida",
+    "la chica",
+    "la chiquilla",
+    "la chicuela",
+    "la delincuente"
+   ]
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": [
+    "la esposa del maestrante",
+    "la esposa de D. Pedro",
+    "la esposa de Quiñones",
+    "la valenciana",
+    "la dama",
+    "madrina",
+    "la señora",
+    "su ex-querida"
+   ]
+  },
+  {
+   "name": "Concha",
+   "kind": "person",
+   "forms": [
+    "la costurera",
+    "la doncella",
+    "la microscópica costurera",
+    "la microscópica doncella",
+    "el verdugo"
+   ]
+  },
+  {
+   "name": "el conde de Onís",
+   "kind": "person",
+   "forms": [
+    "Luis",
+    "el conde"
+   ]
+  },
+  {
+   "name": "Fernanda",
+   "kind": "person",
+   "forms": [
+    "la hija de Estrada-Rosa",
+    "la buena Fernanda",
+    "su prometida"
+   ]
+  },
+  {
+   "name": "María la planchadora",
+   "kind": "person",
+   "forms": [
+    "la planchadora",
+    "la doméstica"
+   ]
+  },
+  {
+   "name": "María Josefa Hevia",
+   "kind": "person",
+   "forms": [
+    "María Josefa",
+    "la sagaz jamona"
+   ]
+  },
+  {
+   "name": "Micaela",
+   "kind": "person",
+   "forms": [
+    "la nerviosísima hija del Jubilado",
+    "la nerviosa joven",
+    "la joven"
+   ]
+  },
+  {
+   "name": "el Jubilado",
+   "kind": "person",
+   "forms": [
+    "Mateo"
+   ]
+  },
+  {
+   "name": "D. Pedro",
+   "kind": "person",
+   "forms": [
+    "el maestrante",
+    "el viejo paralítico"
+   ]
+  },
+  {
+   "name": "los Quiñones",
+   "kind": "group",
+   "forms": []
+  },
+  {
+   "name": "el barón",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "el cochero",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "D.ª Gertrudis",
+   "kind": "person",
+   "forms": [
+    "la condesa"
+   ]
+  },
+  {
+   "name": "Paula",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Estrada-Rosa",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "la Granja",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Sarrió",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Galicia",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Madrid",
+   "kind": "place",
+   "forms": []
+  }
+ ],
+ "claims": [
+  {
+   "para": "c13p002",
+   "subject": "el barón",
+   "text": "El barón salió de la casa de Amalia",
+   "quote": "Apenas se había cerrado la puerta tras el barón",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p002",
+   "subject": "Amalia",
+   "text": "Amalia mandó traer a la niña a su presencia",
+   "quote": "Amalia hizo traer la niña a su presencia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p003",
+   "subject": "Amalia",
+   "text": "Amalia hacía tiempo que no veía a Josefina",
+   "quote": "¡Cuánto tiempo ya que no nos hemos visto!",
+   "kind": "time",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p003",
+   "subject": "el barón",
+   "text": "El barón es muy galante con las damas",
+   "quote": "El barón es muy galante con las damas",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p004",
+   "subject": "Josefina",
+   "text": "Josefina lanzó un grito penetrante",
+   "quote": "La niña lanzó un grito penetrante",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p005",
+   "subject": "Josefina",
+   "text": "Josefina tiene dolor en la oreja",
+   "quote": "¡Ay mi oreja!",
+   "kind": "state",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c13p006",
+   "subject": "Amalia",
+   "text": "Amalia dice que ha hecho cosas por Josefina",
+   "quote": "lo que he hecho por ti",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p007",
+   "subject": "Paula",
+   "text": "Paula trajo a Josefina junto con Concha",
+   "quote": "que habían traído a la delincuente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p007",
+   "subject": "Josefina",
+   "text": "Josefina huyó de la casa de Amalia",
+   "quote": "que huía de la casa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p007",
+   "subject": "Josefina",
+   "text": "Josefina fue a caer acurrucada en un rincón del gabinete",
+   "quote": "Josefina fue a caer acurrucada en un rincón del gabinete",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p007",
+   "subject": "Josefina",
+   "text": "Josefina vivía en casa de Amalia, que le dio albergue",
+   "quote": "donde se la había dado albergue",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p007",
+   "subject": "el cochero",
+   "text": "Amalia culpa al cochero de la fuga",
+   "quote": "La culpa era del cochero",
+   "kind": "cause",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p007",
+   "subject": "el cochero",
+   "text": "El cochero es un borracho",
+   "quote": "el cochero, que era un borracho",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p007",
+   "subject": "el barón",
+   "text": "El barón tuvo un encuentro en la carretera de Sarrió",
+   "quote": "el encuentro del barón",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p007",
+   "subject": "el barón",
+   "text": "El barón iba acompañado de un cura",
+   "quote": "el cura que le acompañaba",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p007",
+   "subject": "Josefina",
+   "text": "Amalia considera ingrata y malvada a Josefina",
+   "quote": "la ingratitud y maldad de aquella niña",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p007",
+   "subject": "Josefina",
+   "text": "Las domésticas creen que Josefina merece castigo ejemplar",
+   "quote": "merecía un castigo ejemplar",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p008",
+   "subject": "Amalia",
+   "text": "Amalia despidió a Concha y a Paula",
+   "quote": "Despidiolas al cabo la dama",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p008",
+   "subject": "Amalia",
+   "text": "Amalia leyó un libro a la luz de un quinqué",
+   "quote": "se puso a leer tranquilamente a la luz de un quinqué",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p008",
+   "subject": "Josefina",
+   "text": "Josefina estuvo de rodillas una hora y media",
+   "quote": "Trascurrió una hora, hora y media",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p008",
+   "subject": "Josefina",
+   "text": "Josefina sollozaba en el rincón oscuro",
+   "quote": "sollozaba apagadamente",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p009",
+   "subject": "Josefina",
+   "text": "Josefina dormirá vestida en el suelo",
+   "quote": "Ahí dormirás vestida",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p010",
+   "subject": "Amalia",
+   "text": "Amalia se desnudó para acostarse",
+   "quote": "Cuando terminó de desnudarse",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p011",
+   "subject": "Josefina",
+   "text": "Josefina llama madrina a Amalia",
+   "quote": "Perdóname, madrina",
+   "kind": "relation",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c13p011",
+   "subject": "Josefina",
+   "text": "Josefina promete no volver a hacerlo",
+   "quote": "no volveré a hacerlo",
+   "kind": "event",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c13p012",
+   "subject": "Amalia",
+   "text": "Amalia se acostó y apagó la luz",
+   "quote": "Se metió en la cama y apagó la luz",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p012",
+   "subject": "el conde de Onís",
+   "text": "Luis va a casarse y Amalia lo considera una traición",
+   "quote": "El matrimonio de Luis era una abominable traición",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p012",
+   "subject": "Amalia",
+   "text": "Amalia tuvo siete años de relación con Luis",
+   "quote": "En los últimos siete años vivió bajo el imperio",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p012",
+   "subject": "Amalia",
+   "text": "Amalia reunía en su casa a la juventud de Lancia",
+   "quote": "reunir en su casa a la juventud laciense",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p012",
+   "subject": "el conde de Onís",
+   "text": "Luis se sentía cada vez más desligado de Amalia",
+   "quote": "se sentía cada vez más desligado de esta mujer",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p012",
+   "subject": "Amalia",
+   "text": "Amalia inspiraba miedo a Luis",
+   "quote": "Llegaba a inspirarle miedo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p013",
+   "subject": "Amalia",
+   "text": "Amalia hizo a Luis una revelación sonriendo",
+   "quote": "desde cierta revelación que, sonriendo, le hizo Amalia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p014",
+   "subject": "D. Pedro",
+   "text": "D. Pedro toma gotas de arsénico que Quiñones le mandó",
+   "quote": "Quiñones me mandó ponerle las gotas de arsénico que toma",
+   "kind": "cause",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p014",
+   "subject": "Amalia",
+   "text": "Amalia vertió en un vaso la mitad del frasco de gotas",
+   "quote": "vertí en el vaso la mitad del contenido",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p014",
+   "subject": "Amalia",
+   "text": "Amalia dejó caer el vaso al suelo en el pasillo",
+   "quote": "dejé caer el vaso al suelo",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p015",
+   "subject": "el conde de Onís",
+   "text": "Luis considera crimen lo que Amalia iba a cometer",
+   "quote": "era un crimen horrible el que ibas a cometer",
+   "kind": "knowledge",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c13p016",
+   "subject": "Amalia",
+   "text": "Los síntomas habrían mostrado un envenenamiento",
+   "quote": "se trataba de un envenenamiento",
+   "kind": "cause",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p017",
+   "subject": "el conde de Onís",
+   "text": "Luis siente repugnancia al acercarse a Amalia",
+   "quote": "Desde entonces no podía acercarse a ella",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p018",
+   "subject": "Amalia",
+   "text": "Amalia no tenía rivales en Lancia",
+   "quote": "No teniendo rivales en Lancia",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p018",
+   "subject": "Amalia",
+   "text": "La juventud de Amalia pasó",
+   "quote": "Su juventud pasó",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p018",
+   "subject": "Amalia",
+   "text": "Amalia no cuidó su aspecto hasta la llegada de Fernanda",
+   "quote": "Hasta la llegada de Fernanda, Amalia no había pensado en ello",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p018",
+   "subject": "Fernanda",
+   "text": "Fernanda es hija de Estrada-Rosa",
+   "quote": "la hija de Estrada-Rosa",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p018",
+   "subject": "Fernanda",
+   "text": "Fernanda tiene una espléndida hermosura",
+   "quote": "la espléndida hermosura",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p018",
+   "subject": "Amalia",
+   "text": "Amalia envió a Madrid por vestidos",
+   "quote": "envió por vestidos a Madrid",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p018",
+   "subject": "Amalia",
+   "text": "Amalia está marchita por los años y la anemia",
+   "quote": "marchito por los años y la anemia",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p019",
+   "subject": "Amalia",
+   "text": "Amalia sacrificó su juventud y su honor por Luis",
+   "quote": "le había sacrificado su juventud, su honor",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p019",
+   "subject": "Amalia",
+   "text": "Amalia tiene treinta y cinco años",
+   "quote": "treinta y cinco años nada más",
+   "kind": "count",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p019",
+   "subject": "Amalia",
+   "text": "Amalia y Luis tuvieron siete años de amor",
+   "quote": "los siete años de amor",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p019",
+   "subject": "Amalia",
+   "text": "Amalia no tiene arrugas todavía",
+   "quote": "Pero ella no tenía arrugas todavía",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p020",
+   "subject": "Josefina",
+   "text": "Josefina no dormía",
+   "quote": "La niña no dormía",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p020",
+   "subject": "Amalia",
+   "text": "Amalia es la esposa de D. Pedro",
+   "quote": "la esposa de D. Pedro",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p021",
+   "subject": "Josefina",
+   "text": "Josefina fue enviada descalza abajo con una nota",
+   "quote": "Josefina fue enviada descalza abajo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p021",
+   "subject": "Amalia",
+   "text": "Amalia escribió la nota a lápiz",
+   "quote": "escrita en lápiz para Concha",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p021",
+   "subject": "Amalia",
+   "text": "Amalia mandó a Concha castigar a Josefina",
+   "quote": "Castígala como mejor te parezca",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p021",
+   "subject": "Josefina",
+   "text": "El suplicio de Josefina empezó al amanecer",
+   "quote": "Con la luz de Dios comenzó el bárbaro suplicio",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p022",
+   "subject": "Concha",
+   "text": "Concha es la doncella de Amalia",
+   "quote": "en su doncella",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p022",
+   "subject": "Concha",
+   "text": "Amalia veía en Concha al verdugo",
+   "quote": "Amalia había adivinado, en su doncella, al verdugo",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p022",
+   "subject": "Concha",
+   "text": "Concha se alegró al recibir la nota",
+   "quote": "experimentó satisfacción",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p024",
+   "subject": "Josefina",
+   "text": "Josefina lee todavía mal",
+   "quote": "Leía todavía mal el manuscrito",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p024",
+   "subject": "Amalia",
+   "text": "Amalia escribe con descuido",
+   "quote": "escribiendo tan descuidadamente como lo había hecho la señora",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p024",
+   "subject": "Concha",
+   "text": "Concha hizo deletrear a Josefina la nota",
+   "quote": "La costurera le obligó a deletrear",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p025",
+   "subject": "Josefina",
+   "text": "Josefina hizo algo el día anterior que motivó el castigo",
+   "quote": "por lo que has hecho ayer",
+   "kind": "event",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c13p026",
+   "subject": "Concha",
+   "text": "Concha sonreía dulcemente",
+   "quote": "sonreía dulcemente",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p027",
+   "subject": "Amalia",
+   "text": "Amalia hizo dormir a Josefina en el suelo",
+   "quote": "me ha hecho dormir en el suelo",
+   "kind": "event",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c13p028",
+   "subject": "Josefina",
+   "text": "Josefina nunca ha recibido azotes",
+   "quote": "porque nunca has recibido este castigo",
+   "kind": "event",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c13p028",
+   "subject": "Concha",
+   "text": "Concha se crió a la intemperie y a los golpes",
+   "quote": "estamos acostumbradas desde muy chiquitinas a la intemperie",
+   "kind": "state",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c13p029",
+   "subject": "Concha",
+   "text": "Concha sacó una ballena del corsé",
+   "quote": "sacó del corsé una de las formidables ballenas",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p032",
+   "subject": "Amalia",
+   "text": "Amalia pegó mucho a Josefina el día anterior",
+   "quote": "me ha pegado mucho madrina ayer",
+   "kind": "event",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c13p032",
+   "subject": "Josefina",
+   "text": "Josefina tiene dolor de cabeza",
+   "quote": "Me duele también la cabeza",
+   "kind": "state",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c13p032",
+   "subject": "Josefina",
+   "text": "Josefina nunca acusó a Amalia",
+   "quote": "no te he acusado nunca a madrina",
+   "kind": "event",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c13p033",
+   "subject": "Concha",
+   "text": "Concha obedece lo que manda la señora",
+   "quote": "La señora lo manda",
+   "kind": "relation",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c13p034",
+   "subject": "Josefina",
+   "text": "Josefina ofrece a Concha su caja de muñecas",
+   "quote": "te he de dar mi caja de muñecas",
+   "kind": "object",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c13p034",
+   "subject": "Josefina",
+   "text": "Josefina quiere a Amalia",
+   "quote": "y a madrina también",
+   "kind": "state",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c13p037",
+   "subject": "Josefina",
+   "text": "Josefina tiene un estuche de costura",
+   "quote": "el estuche de costura",
+   "kind": "object",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c13p039",
+   "subject": "Josefina",
+   "text": "Josefina tiene un armarito de espejo",
+   "quote": "el armarito de espejo",
+   "kind": "object",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c13p043",
+   "subject": "Josefina",
+   "text": "Josefina promete ser buena siempre",
+   "quote": "le prometía ser buena siempre",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p044",
+   "subject": "Josefina",
+   "text": "Josefina promete no volver a escaparse",
+   "quote": "Nunca",
+   "kind": "event",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c13p046",
+   "subject": "Concha",
+   "text": "Concha pide a Josefina no contarlo a la señorita",
+   "quote": "y no se lo dices a la señorita",
+   "kind": "event",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c13p047",
+   "subject": "Concha",
+   "text": "Concha azotó despiadadamente a Josefina",
+   "quote": "comenzó a azotarla despiadadamente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p047",
+   "subject": "Concha",
+   "text": "Concha reía del engaño",
+   "quote": "riendo como una loca del engaño",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p048",
+   "subject": "Amalia",
+   "text": "Amalia estaba en el piso segundo",
+   "quote": "La esposa del maestrante estaba frente al espejo",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p048",
+   "subject": "Amalia",
+   "text": "Amalia sintió un estremecimiento de placer al oír los gritos",
+   "quote": "Un estremecimiento singular corrió por su carne",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p049",
+   "subject": "Josefina",
+   "text": "Josefina sufrió castigos crueles desde entonces",
+   "quote": "Fue el comienzo de los martirios de la niña",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p049",
+   "subject": "Amalia",
+   "text": "Amalia pellizcaba y mordía a Josefina",
+   "quote": "la pellizcaba y la mordía",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p049",
+   "subject": "Josefina",
+   "text": "Josefina tenía que salir descalza al jardín",
+   "quote": "Obligábala a salir descalza por el jardín",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p049",
+   "subject": "Josefina",
+   "text": "Josefina dormía en el suelo junto a la cama",
+   "quote": "Hacíala dormir en el suelo al lado de su cama",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p049",
+   "subject": "Josefina",
+   "text": "Josefina tenía que comer lo que no le gustaba",
+   "quote": "Reducíala a comer los manjares que sabía no le gustaban",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p050",
+   "subject": "Amalia",
+   "text": "Amalia pinchaba a Josefina las manos con un alfiler",
+   "quote": "fue pincharla las manos con un alfiler",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p050",
+   "subject": "Josefina",
+   "text": "Josefina tenía las manos llenas de picaduras",
+   "quote": "las tuvo llenas de picaduras",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p050",
+   "subject": "Concha",
+   "text": "Concha pinchaba las manos de Josefina por orden de Amalia",
+   "quote": "su verdugo de órdenes, Concha",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p050",
+   "subject": "Josefina",
+   "text": "Josefina tuvo que estudiar de memoria trozos del catecismo",
+   "quote": "estudiar de memoria largos trozos del catecismo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p051",
+   "subject": "Amalia",
+   "text": "Amalia mandaba a Josefina pedir un beso a Concha",
+   "quote": "Ve a pedir un beso a Concha",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p052",
+   "subject": "Amalia",
+   "text": "La frase de pedir un beso a Concha era la clave del castigo del alfiler",
+   "quote": "Ésta era la frase que por irrisión había inventado",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p053",
+   "subject": "Amalia",
+   "text": "Amalia no permitía a Josefina mudarse la ropa interior",
+   "quote": "No la consentía mudarse la ropa interior",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p053",
+   "subject": "Josefina",
+   "text": "Josefina tenía la piel irritada",
+   "quote": "la miseria comenzó a roer la piel delicada de la niña",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p053",
+   "subject": "Concha",
+   "text": "Concha llamaba sucia y piojosa a Josefina",
+   "quote": "la apellidaba sucia, piojosa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p053",
+   "subject": "Josefina",
+   "text": "Josefina llevaba zapatos viejos que le estaban chicos",
+   "quote": "zapatos antiguos que le estaban chicos",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p053",
+   "subject": "Josefina",
+   "text": "Los zapatos le producían llagas a Josefina",
+   "quote": "le producían llagas y vivos dolores",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p054",
+   "subject": "Amalia",
+   "text": "Amalia se encaprichaba en que Josefina no llorase",
+   "quote": "se encaprichaba en que no llorase",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p059",
+   "subject": "Amalia",
+   "text": "Amalia amenazó con matar a Josefina si no callaba",
+   "quote": "¡Calla o te mato!",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p060",
+   "subject": "Josefina",
+   "text": "Josefina a veces perdía el sentido",
+   "quote": "algunas veces caía privada de sentido",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p061",
+   "subject": "Josefina",
+   "text": "Josefina es fruto de los amores de Amalia y Luis",
+   "quote": "el fruto de sus amores",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p061",
+   "subject": "Josefina",
+   "text": "Josefina se parece a Luis",
+   "quote": "Josefina era un retrato en miniatura de Luis",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p061",
+   "subject": "Josefina",
+   "text": "Josefina tiene una melancolía profunda en la mirada",
+   "quote": "una melancolía profunda",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p061",
+   "subject": "el conde de Onís",
+   "text": "El semblante de Luis se caracteriza por la fatiga",
+   "quote": "caracterizaban principalmente el semblante del conde",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p061",
+   "subject": "Josefina",
+   "text": "Josefina tiene ojos azules",
+   "quote": "aquellos hermosos ojos azules",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p062",
+   "subject": "Amalia",
+   "text": "Amalia tiene cabellos blancos",
+   "quote": "aquella cabeza que producía con horrible feracidad cabellos blancos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p062",
+   "subject": "Amalia",
+   "text": "Amalia tiene la piel tersa como alabastro",
+   "quote": "conservaban la misma tersura de alabastro",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p062",
+   "subject": "Amalia",
+   "text": "Amalia nació y se crió en Galicia",
+   "quote": "había nacido y se había criado en Galicia",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p063",
+   "subject": "Amalia",
+   "text": "Amalia cree que su historia con Luis ha terminado",
+   "quote": "había llegado al último capítulo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p063",
+   "subject": "Amalia",
+   "text": "Amalia se considera vieja",
+   "quote": "¡Era una vieja!",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p064",
+   "subject": "Josefina",
+   "text": "Amalia enviaba a Josefina de noche a las habitaciones extremas",
+   "quote": "la enviaba a las habitaciones extremas de la casa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p065",
+   "subject": "Josefina",
+   "text": "Josefina es medrosa",
+   "quote": "la señorita es tan medrosa",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p066",
+   "subject": "Josefina",
+   "text": "Josefina tiene terrores nocturnos",
+   "quote": "los terrores nocturnos que avergonzado le había confesado Luis",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p066",
+   "subject": "Amalia",
+   "text": "Amalia tomó un cuchillo y amenazó con degollar a Josefina",
+   "quote": "tomaba un cuchillo y le decía que iba a morir",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p066",
+   "subject": "Josefina",
+   "text": "Josefina deseaba la muerte",
+   "quote": "apetecía la muerte",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p066",
+   "subject": "Amalia",
+   "text": "Amalia y Concha inventaron una farsa para asustar a Josefina",
+   "quote": "entre Concha y ella inventaron una siniestra farsa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p066",
+   "subject": "Concha",
+   "text": "Concha se disfrazó con una careta de calavera",
+   "quote": "pusiéronse unas caretas de calavera",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p066",
+   "subject": "Josefina",
+   "text": "Josefina tiene seis años",
+   "quote": "una niña de seis años",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p066",
+   "subject": "Josefina",
+   "text": "Josefina sufrió espantosas convulsiones tras el susto",
+   "quote": "presa de espantosas convulsiones",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p067",
+   "subject": "Josefina",
+   "text": "Josefina tiene desde entonces síncopes",
+   "quote": "le quedó desde entonces una propensión fatal a los síncopes",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p067",
+   "subject": "Josefina",
+   "text": "Josefina pierde el conocimiento en sus terrores",
+   "quote": "En tales momentos perdía por completo la conciencia",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p068",
+   "subject": "María la planchadora",
+   "text": "María la planchadora riñó con Concha por los castigos",
+   "quote": "Entre Concha y María la planchadora habían estallado",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p068",
+   "subject": "María la planchadora",
+   "text": "María es de natural compasivo",
+   "quote": "María era de natural compasivo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p068",
+   "subject": "Amalia",
+   "text": "Amalia ocultaba sus castigos a los criados, salvo Concha",
+   "quote": "Amalia procuraba guardarse de los criados, exceptuando Concha",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p069",
+   "subject": "María la planchadora",
+   "text": "María compara los castigos con la Inquisición",
+   "quote": "esto es peor que la Inquisición",
+   "kind": "event",
+   "said_by": "María la planchadora"
+  },
+  {
+   "para": "c13p069",
+   "subject": "Josefina",
+   "text": "Josefina era muy mimada antes",
+   "quote": "Antes, tanto mimo que corrompía",
+   "kind": "state",
+   "said_by": "María la planchadora"
+  },
+  {
+   "para": "c13p071",
+   "subject": "Josefina",
+   "text": "Josefina ha cambiado desde hace un mes",
+   "quote": "De un mes a esta parte la niña está desconocida",
+   "kind": "time",
+   "said_by": "María la planchadora"
+  },
+  {
+   "para": "c13p073",
+   "subject": "María la planchadora",
+   "text": "María pidió la cuenta a Amalia",
+   "quote": "pidió la cuenta",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p073",
+   "subject": "Amalia",
+   "text": "Amalia sabía de las murmuraciones de María",
+   "quote": "tenía conocimiento de sus murmuraciones",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p074",
+   "subject": "María la planchadora",
+   "text": "María tiene poca salud",
+   "quote": "Tú no gozas de mucha salud",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p074",
+   "subject": "Amalia",
+   "text": "Amalia tiene el sistema nervioso alterado",
+   "quote": "Tengo el sistema nervioso alterado",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p074",
+   "subject": "D. Pedro",
+   "text": "D. Pedro está enfermo",
+   "quote": "Pelear toda la vida con un enfermo",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p074",
+   "subject": "Josefina",
+   "text": "Amalia tenía puestas esperanzas en Josefina",
+   "quote": "en quien tenía fundadas mis esperanzas",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p077",
+   "subject": "Amalia",
+   "text": "Amalia pagó la cuenta a María y la despidió",
+   "quote": "pagándole su cuenta y despidiéndola con afabilidad",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p078",
+   "subject": "María la planchadora",
+   "text": "María fue a servir a otra casa",
+   "quote": "en cierta casa donde fue a servir",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p078",
+   "subject": "Josefina",
+   "text": "Muchas personas supieron de los castigos a la niña",
+   "quote": "fueron bastantes las personas que tenían conocimiento",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p079",
+   "subject": "el conde de Onís",
+   "text": "Luis se trasladó a La Granja hace cerca de un mes",
+   "quote": "hacía ya cerca de un mes a la Granja",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p079",
+   "subject": "D.ª Gertrudis",
+   "text": "Gertrudis es la madre de Luis",
+   "quote": "Su madre le había acompañado",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p079",
+   "subject": "el conde de Onís",
+   "text": "Luis no había escrito a Amalia",
+   "quote": "No había escrito a su ex-querida",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p079",
+   "subject": "el conde de Onís",
+   "text": "Luis temía a Amalia",
+   "quote": "Tanto era el temor que la valenciana había llegado a inspirarle",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p079",
+   "subject": "el conde de Onís",
+   "text": "Luis no sabía de los martirios de Josefina",
+   "quote": "Nada sabía de los martirios de su hija",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p079",
+   "subject": "Fernanda",
+   "text": "Fernanda inspiró a Luis un amor frenético",
+   "quote": "El amor frenético que consiguió inspirarle Fernanda",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p079",
+   "subject": "el conde de Onís",
+   "text": "Luis se casa con Fernanda",
+   "quote": "aun casado con Fernanda",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p079",
+   "subject": "D.ª Gertrudis",
+   "text": "Gertrudis es la condesa",
+   "quote": "que así se llamaba la condesa",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p080",
+   "subject": "Micaela",
+   "text": "Micaela fue por la mañana a casa de Quiñones",
+   "quote": "fue por la mañana a casa de Quiñones",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p080",
+   "subject": "Amalia",
+   "text": "Amalia tiene treinta y pico años",
+   "quote": "Apesar de sus treinta y pico",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p081",
+   "subject": "Micaela",
+   "text": "Micaela es hija de Mateo, el Jubilado",
+   "quote": "los juveniles vástagos de Mateo",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p081",
+   "subject": "Amalia",
+   "text": "Amalia suele estar sola a esa hora",
+   "quote": "es la hora en que se la puede a usted pillar sola",
+   "kind": "state",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c13p082",
+   "subject": "Amalia",
+   "text": "Amalia recibió a Micaela con sorpresa e inquietud",
+   "quote": "mostrando cierta sorpresa e inquietud",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p082",
+   "subject": "Amalia",
+   "text": "Amalia llevó a Micaela al balcón",
+   "quote": "Amalia llevó a su amiguita hacia el balcón",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p082",
+   "subject": "Josefina",
+   "text": "Josefina estaba de rodillas, atada al tocador",
+   "quote": "de rodillas y amarrada codo con codo al tocador",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p084",
+   "subject": "Josefina",
+   "text": "Josefina mordió un dedo a la costurera",
+   "quote": "Ayer ha mordido un dedo a la costurera",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p084",
+   "subject": "Josefina",
+   "text": "Josefina acaba de romper un espejo",
+   "quote": "acaba de romper un espejo",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p085",
+   "subject": "Micaela",
+   "text": "Micaela sentía repugnancia por el castigo",
+   "quote": "a quien aquel castigo repugnaba",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p091",
+   "subject": "Amalia",
+   "text": "Amalia desató a Josefina",
+   "quote": "Fue allá y la desató",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p091",
+   "subject": "Josefina",
+   "text": "Josefina tenía los músculos anquilosados",
+   "quote": "los músculos, se habían anquilosado",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p093",
+   "subject": "Micaela",
+   "text": "Micaela sentía ira",
+   "quote": "relámpagos de ira cruzaban por sus ojos",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p095",
+   "subject": "Micaela",
+   "text": "Micaela estaba cada vez más sombría",
+   "quote": "cada vez más fosca",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p096",
+   "subject": "Amalia",
+   "text": "Amalia manda a Josefina pedir un beso a Concha",
+   "quote": "pídele un beso a Concha",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c13p097",
+   "subject": "Josefina",
+   "text": "Josefina tenía los ojos llenos de lágrimas",
+   "quote": "llevaba los ojos cubiertos de lágrimas",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p098",
+   "subject": "Josefina",
+   "text": "Los gritos de Josefina llegaron al gabinete",
+   "quote": "llegaron al gabinete, lejanos y apagados, los gritos de la niña",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p098",
+   "subject": "Micaela",
+   "text": "Micaela sentía un gran desasosiego",
+   "quote": "Un gran desasosiego se apoderó de ella",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p098",
+   "subject": "Amalia",
+   "text": "Amalia tiene carácter rencoroso",
+   "quote": "el carácter rencoroso de la valenciana",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p098",
+   "subject": "Micaela",
+   "text": "Micaela tiene temperamento violento",
+   "quote": "apesar de su temperamento violento",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p098",
+   "subject": "Micaela",
+   "text": "Micaela tiene un corazón compasivo",
+   "quote": "tenía un corazón compasivo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p098",
+   "subject": "el conde de Onís",
+   "text": "Micaela sabía del matrimonio de Luis",
+   "quote": "la noticia del matrimonio de Luis",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p099",
+   "subject": "María Josefa Hevia",
+   "text": "María Josefa vive cerca de la casa de Quiñones",
+   "quote": "que vivía allí cerca",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p099",
+   "subject": "María Josefa Hevia",
+   "text": "María Josefa tiene tierno cariño por Josefina",
+   "quote": "profesaba a la niña expósita tierno cariño",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p100",
+   "subject": "Amalia",
+   "text": "Micaela llama perversa y tísica a Amalia",
+   "quote": "Es muy perversa esa tísica",
+   "kind": "trait",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c13p100",
+   "subject": "Amalia",
+   "text": "Micaela dice que Amalia tiene corazón de hiena",
+   "quote": "Tiene el corazón de una hiena",
+   "kind": "trait",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c13p100",
+   "subject": "Micaela",
+   "text": "Micaela tiene hermanas",
+   "quote": "las tontas de mis hermanas",
+   "kind": "relation",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c13p101",
+   "subject": "María Josefa Hevia",
+   "text": "María Josefa es sagaz",
+   "quote": "la sagaz jamona",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p102",
+   "subject": "Josefina",
+   "text": "Micaela oyó gritos de Josefina como de tormento",
+   "quote": "los gritos que había escuchado como si la estuvieran dando tormento",
+   "kind": "event",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c13p102",
+   "subject": "María la planchadora",
+   "text": "María la planchadora había salido de casa de Quiñones unos días antes",
+   "quote": "que hacía algunos días había salido de casa de Quiñones",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p102",
+   "subject": "los Quiñones",
+   "text": "Los Quiñones eran la gente más poderosa de la población",
+   "quote": "Los Quiñones eran la gente más poderosa de la población",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p102",
+   "subject": "D. Pedro",
+   "text": "D. Pedro es jefe del partido gobernante en la provincia",
+   "quote": "jefe del partido gobernante, en la provincia",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p102",
+   "subject": "D. Pedro",
+   "text": "Las autoridades están sometidas a D. Pedro",
+   "quote": "hechura suya o sometidas a su influencia",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p102",
+   "subject": "el conde de Onís",
+   "text": "Luis está en La Granja",
+   "quote": "éste se hallaba a la sazón en la Granja",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p102",
+   "subject": "María Josefa Hevia",
+   "text": "María Josefa firmó la carta sola",
+   "quote": "firmada solamente por María Josefa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p102",
+   "subject": "Josefina",
+   "text": "Josefina fue recogida por los señores de Quiñones",
+   "quote": "la niña recogida por nuestros amigos los señores de Quiñones",
+   "kind": "relation",
+   "said_by": "María Josefa Hevia"
+  },
+  {
+   "para": "c13p102",
+   "subject": "Josefina",
+   "text": "Josefina sufre crueles tratamientos en casa de Quiñones",
+   "quote": "es objeto en aquella casa de crueles tratamientos",
+   "kind": "state",
+   "said_by": "María Josefa Hevia"
+  },
+  {
+   "para": "c13p102",
+   "subject": "María la planchadora",
+   "text": "María dejó de servir en casa de D. Pedro",
+   "quote": "que hace algunos días dejó de servir en casa de D. Pedro",
+   "kind": "event",
+   "said_by": "María Josefa Hevia"
+  },
+  {
+   "para": "c13p102",
+   "subject": "María Josefa Hevia",
+   "text": "María Josefa se apellida Hevia",
+   "quote": "María Josefa Hevia",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p103",
+   "subject": "el conde de Onís",
+   "text": "Luis arrugó la carta",
+   "quote": "arrugó la carta entre sus manos crispadas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p103",
+   "subject": "el conde de Onís",
+   "text": "Luis tomó la carretera de Lancia",
+   "quote": "tomó la carretera de Lancia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p103",
+   "subject": "el conde de Onís",
+   "text": "En casa de Luis solo hay una criada vieja",
+   "quote": "Sólo había en ella una criada vieja",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p103",
+   "subject": "el conde de Onís",
+   "text": "Luis se arañó la cara",
+   "quote": "a arañarse la cara",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p103",
+   "subject": "Amalia",
+   "text": "Amalia se vengaba ferozmente",
+   "quote": "Amalia se vengaba ferozmente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p103",
+   "subject": "el conde de Onís",
+   "text": "Luis entendió que la carta lo acusaba como padre de Josefina",
+   "quote": "se dirigían a él como padre de Josefina",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p103",
+   "subject": "María la planchadora",
+   "text": "María pidió que no usaran su nombre",
+   "quote": "hacerle prometer que no haría uso de su nombre",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p104",
+   "subject": "el conde de Onís",
+   "text": "Luis se confesó con Fernanda por primera vez",
+   "quote": "se confesó con ella por vez primera",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p104",
+   "subject": "Fernanda",
+   "text": "Fernanda es la prometida de Luis",
+   "quote": "casa de su prometida",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p104",
+   "subject": "Fernanda",
+   "text": "Fernanda convenció a Luis de usar medios suaves",
+   "quote": "Fernanda logró, al fin, persuadirle a que apelara a medios suaves",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p104",
+   "subject": "el conde de Onís",
+   "text": "Luis no tenía derecho sobre Josefina",
+   "quote": "tenía derecho alguno sobre la niña",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p104",
+   "subject": "el conde de Onís",
+   "text": "Luis decidió escribir a Amalia",
+   "quote": "se decidió a escribir una carta a su antigua amante",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p104",
+   "subject": "Amalia",
+   "text": "Amalia fue la antigua amante de Luis",
+   "quote": "su antigua amante",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c13p105",
+   "subject": "Josefina",
+   "text": "Luis ha sabido que Josefina sufre martirios a manos de Amalia",
+   "quote": "está padeciendo martirios increíbles de tu mano",
+   "kind": "knowledge",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c13p105",
+   "subject": "el conde de Onís",
+   "text": "Luis cree que la acusación es una calumnia",
+   "quote": "Creo que es una vil calumnia",
+   "kind": "knowledge",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c13p105",
+   "subject": "Amalia",
+   "text": "Luis considera a Amalia de genio vivo y fogoso",
+   "quote": "Conozco tu genio, que es vivo y fogoso, pero noble",
+   "kind": "trait",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c13p105",
+   "subject": "Josefina",
+   "text": "Josefina es el encanto de la vida de Amalia",
+   "quote": "esta angelical criatura sigue siendo el encanto de tu vida",
+   "kind": "state",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c13p105",
+   "subject": "el conde de Onís",
+   "text": "Luis va a dar un paso: casarse",
+   "quote": "Te supongo enterada del paso que voy a dar",
+   "kind": "event",
+   "said_by": "el conde de Onís"
+  },
+  {
+   "para": "c13p105",
+   "subject": "el conde de Onís",
+   "text": "Luis amó a Amalia durante años",
+   "quote": "los años que te he amado",
+   "kind": "time",
+   "said_by": "el conde de Onís"
+  }
+ ]
+}

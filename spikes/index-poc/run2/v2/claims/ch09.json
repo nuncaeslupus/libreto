@@ -1,0 +1,1662 @@
+{
+ "scene": "c09",
+ "cast": [
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": [
+    "la ciudad"
+   ]
+  },
+  {
+   "name": "Madrid",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "León",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Filipinas",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Altavilla",
+   "kind": "place",
+   "forms": [
+    "la calle de Altavilla"
+   ]
+  },
+  {
+   "name": "la Granja",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "capilla de San Fructuoso",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "casa del Jubilado",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Satanás",
+   "kind": "person",
+   "forms": [
+    "el ministro de Averno"
+   ]
+  },
+  {
+   "name": "Jaime Moro",
+   "kind": "person",
+   "forms": [
+    "Moro"
+   ]
+  },
+  {
+   "name": "D. Nicanor",
+   "kind": "person",
+   "forms": [
+    "don Nicanor"
+   ]
+  },
+  {
+   "name": "láudano",
+   "kind": "object",
+   "forms": []
+  },
+  {
+   "name": "serpentón",
+   "kind": "object",
+   "forms": [
+    "el artefacto musical"
+   ]
+  },
+  {
+   "name": "Paco Gómez",
+   "kind": "person",
+   "forms": [
+    "Paco",
+    "el implacable bromista"
+   ]
+  },
+  {
+   "name": "D.ª Romana",
+   "kind": "person",
+   "forms": [
+    "Romana"
+   ]
+  },
+  {
+   "name": "Fernanda Estrada-Rosa",
+   "kind": "person",
+   "forms": [
+    "Fernanda",
+    "la niña",
+    "la joven",
+    "la novia",
+    "la Africana"
+   ]
+  },
+  {
+   "name": "D. Juan Estrada-Rosa",
+   "kind": "person",
+   "forms": [
+    "D. Juan",
+    "el padre",
+    "el anciano banquero",
+    "el desgraciado padre"
+   ]
+  },
+  {
+   "name": "Granate",
+   "kind": "person",
+   "forms": [
+    "D. Santos",
+    "Santos",
+    "el indiano"
+   ]
+  },
+  {
+   "name": "el penitenciario",
+   "kind": "person",
+   "forms": [
+    "el canónigo",
+    "el confesor"
+   ]
+  },
+  {
+   "name": "Manuel Antonio",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Jovita Mateo",
+   "kind": "person",
+   "forms": [
+    "Jovita"
+   ]
+  },
+  {
+   "name": "hermano mayor de Fernanda",
+   "kind": "person",
+   "forms": [
+    "Su hermano mayor"
+   ]
+  },
+  {
+   "name": "Sierra",
+   "kind": "person",
+   "forms": [
+    "el marica de Sierra"
+   ]
+  },
+  {
+   "name": "Ñola",
+   "kind": "person",
+   "forms": [
+    "cabo de municipales"
+   ]
+  },
+  {
+   "name": "Lucas el Florón",
+   "kind": "person",
+   "forms": [
+    "el Florón"
+   ]
+  },
+  {
+   "name": "Pepe la Mota",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Rubio",
+   "kind": "person",
+   "forms": [
+    "el teniente Rubio"
+   ]
+  },
+  {
+   "name": "teniente de la guardia civil",
+   "kind": "person",
+   "forms": [
+    "el indomable teniente",
+    "el teniente"
+   ]
+  },
+  {
+   "name": "jefe político de la provincia",
+   "kind": "person",
+   "forms": [
+    "el gobernador"
+   ]
+  },
+  {
+   "name": "don Matías",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "el médico",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "jóvenes de Lancia",
+   "kind": "group",
+   "forms": [
+    "los lacienses",
+    "la juventud laciense"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "para": "c09p002",
+   "subject": "Satanás",
+   "text": "Satanás envió a un demonio a despertar a Lancia",
+   "quote": "envió a Lancia al más travieso y juguetón de los demonios",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p002",
+   "subject": "Satanás",
+   "text": "Satanás amaneció de buen humor",
+   "quote": "amaneció de humor campechano",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p002",
+   "subject": "Satanás",
+   "text": "Satanás es el ministro del Averno",
+   "quote": "el ministro de Averno",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p002",
+   "subject": "Satanás",
+   "text": "Satanás tiene alas negras",
+   "quote": "sus negras alas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p002",
+   "subject": "Lancia",
+   "text": "Los habitantes de Lancia despertaron con ganas de reír y alborotar",
+   "quote": "Despertaron con unas ganas atroces de reír",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p003",
+   "subject": "Jaime Moro",
+   "text": "Jaime Moro, quizá el primero en levantarse, llamó al criado",
+   "quote": "imaginamos que haya sido Jaime Moro",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p003",
+   "subject": "Jaime Moro",
+   "text": "Moro preguntó al criado si D. Nicanor le había prestado su figle",
+   "quote": "le había prestado al fin su figle",
+   "kind": "event",
+   "said_by": "Jaime Moro"
+  },
+  {
+   "para": "c09p003",
+   "subject": "D. Nicanor",
+   "text": "D. Nicanor es el bajo de la catedral",
+   "quote": "D. Nicanor, el bajo de la catedral",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p003",
+   "subject": "serpentón",
+   "text": "El serpentón era descomunal",
+   "quote": "descomunal serpentón",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p003",
+   "subject": "Jaime Moro",
+   "text": "Jaime Moro estaba en calzoncillos al levantarse",
+   "quote": "en calzoncillos como estaba",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p003",
+   "subject": "Jaime Moro",
+   "text": "Jaime Moro salió a la calle liado en su capa",
+   "quote": "se salió a la calle liado en su capa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p008",
+   "subject": "Lancia",
+   "text": "Hacía un frío terrible en Lancia",
+   "quote": "hacía un frío de dos mil diablos",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p009",
+   "subject": "Jaime Moro",
+   "text": "Moro se dirigió a casa de Paco Gómez, no a la confitería de D.ª Romana",
+   "quote": "no hacia la confitería de D.ª Romana",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p009",
+   "subject": "Jaime Moro",
+   "text": "Moro aplaudió el instrumento de un vecino",
+   "quote": "Moro aplaudía, alababa el instrumento",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p010",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez vivía en el palacio de un marqués",
+   "quote": "Paco Gómez habitaba el palacio de un marqués",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p010",
+   "subject": "Paco Gómez",
+   "text": "El padre de Paco Gómez era mayordomo del marqués",
+   "quote": "del cual su padre era mayordomo",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p010",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez presidía los trabajos de sus compañeros",
+   "quote": "presidía vigilante y solícito los trabajos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p010",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez era generalmente displicente",
+   "quote": "Generalmente era displicente",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p010",
+   "subject": "Lancia",
+   "text": "Lancia fue fundada por monjes de San Vicente",
+   "quote": "los monjes de San Vicente habían venido a fundarla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p010",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda Estrada-Rosa iba a casarse con Granate",
+   "quote": "se casaba con Granate",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p011",
+   "subject": "la Granja",
+   "text": "En la Granja ocurrió una escena memorable para Fernanda",
+   "quote": "la memorable escena de la Granja",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p011",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Tras la escena de la Granja, Fernanda vivió en estupor doloroso",
+   "quote": "vivió en estupor doloroso",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p011",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "El médico halló en Fernanda un desequilibrio nervioso",
+   "quote": "no halló más que un desequilibrio nervioso",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p011",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda se negó a curarse con viajes y distracciones",
+   "quote": "se negó en absoluto a curarse",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p011",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda no tenía fuerzas para subir al piso segundo",
+   "quote": "No tenía fuerzas para subir al piso segundo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p011",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda permanecía largo rato inmóvil con los ojos extáticos",
+   "quote": "permanecía larguísimo rato inmóvil",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p011",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda no atendía a los transeúntes ni a los saludos",
+   "quote": "ni advertir siquiera la curiosidad de que era blanco",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p012",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda pidió de repente marcharse a Madrid",
+   "quote": "se le antoja marcharse a Madrid",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p012",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda y su padre salieron para Madrid en diligencia por la noche",
+   "quote": "Por la noche montaban padre e hija en la diligencia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p012",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda vivió dos meses en Madrid",
+   "quote": "Vivió dos meses en la embriaguez",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p012",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda era una joven forastera, rica y hermosa",
+   "quote": "a una joven forastera, rica y hermosa",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p012",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "En la corte se conocía a Fernanda como _la Africana_",
+   "quote": "empezó a conocérsela por el sobrenombre de _la Africana_",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p012",
+   "subject": "hermano mayor de Fernanda",
+   "text": "Fernanda tiene un hermano mayor",
+   "quote": "Su hermano mayor, establecido hacía años en la corte",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p012",
+   "subject": "hermano mayor de Fernanda",
+   "text": "El hermano mayor de Fernanda vivía desde hacía años en Madrid",
+   "quote": "establecido hacía años en la corte",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p012",
+   "subject": "hermano mayor de Fernanda",
+   "text": "El hermano mayor acompañaba algunas noches a Fernanda al teatro",
+   "quote": "la acompañaba algunas noches al teatro",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p013",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda comía en cafés y restaurantes",
+   "quote": "comer por los _cafés_ y _restaurants_",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p013",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan era mayor y de hábitos ordenados",
+   "quote": "tan contraria a sus hábitos y edad",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p014",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda estalló en sollozos al volver del paseo del Prado",
+   "quote": "estalló repentinamente en sollozos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p014",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda se había burlado de un mancebito que seguía su coche",
+   "quote": "burlándose de cierto mancebito que seguía pertinazmente su coche",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p014",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan quedó estupefacto y aterrado",
+   "quote": "D. Juan quedó estupefacto, aterrado",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p018",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan ordenó al cochero partir a casa",
+   "quote": "ordenó al cochero partir a escape a casa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p019",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda quiere marcharse a Lancia",
+   "quote": "quiero marcharme a Lancia",
+   "kind": "event",
+   "said_by": "Fernanda Estrada-Rosa"
+  },
+  {
+   "para": "c09p020",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan dijo que se irían al día siguiente",
+   "quote": "nos iremos mañana",
+   "kind": "event",
+   "said_by": "D. Juan Estrada-Rosa"
+  },
+  {
+   "para": "c09p022",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "Faltaba una hora para que saliera el tren",
+   "quote": "no falta más que una hora para salir el tren",
+   "kind": "time",
+   "said_by": "D. Juan Estrada-Rosa"
+  },
+  {
+   "para": "c09p024",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "Padre e hija salieron a la estación para tomar el tren",
+   "quote": "salir disparados a la estación",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p025",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda no fue a dar los buenos días a su padre al día siguiente de llegar",
+   "quote": "no fue a dar los buenos días a su padre",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p027",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda estaba lívida por las violentas náuseas",
+   "quote": "lívida, por los esfuerzos que unas violentísimas náuseas",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p028",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan pidió que fueran a buscar al médico",
+   "quote": "¡Pronto! ¡A buscar el médico!",
+   "kind": "event",
+   "said_by": "D. Juan Estrada-Rosa"
+  },
+  {
+   "para": "c09p030",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda pidió que llamaran al penitenciario",
+   "quote": "que llamen al penitenciario",
+   "kind": "event",
+   "said_by": "Fernanda Estrada-Rosa"
+  },
+  {
+   "para": "c09p032",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda había tomado una cantidad extraordinaria de láudano",
+   "quote": "ha tomado una cantidad extraordinaria de láudano",
+   "kind": "cause",
+   "said_by": "el médico"
+  },
+  {
+   "para": "c09p032",
+   "subject": "láudano",
+   "text": "Fernanda tomó láudano en cantidad extraordinaria",
+   "quote": "cantidad extraordinaria de láudano",
+   "kind": "object",
+   "said_by": "el médico"
+  },
+  {
+   "para": "c09p034",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Según el médico, Fernanda tomó el láudano para envenenarse",
+   "quote": "para envenenarse",
+   "kind": "cause",
+   "said_by": "el médico"
+  },
+  {
+   "para": "c09p035",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "D. Juan es el padre de Fernanda",
+   "quote": "¡Hija de mi alma! ¿qué has hecho?",
+   "kind": "relation",
+   "said_by": "D. Juan Estrada-Rosa"
+  },
+  {
+   "para": "c09p036",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda no corre peligro alguno",
+   "quote": "No corre peligro alguno",
+   "kind": "state",
+   "said_by": "el médico"
+  },
+  {
+   "para": "c09p036",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda devolvió todo el veneno",
+   "quote": "Ha devuelto todo el veneno",
+   "kind": "event",
+   "said_by": "el médico"
+  },
+  {
+   "para": "c09p036",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "El medicamento dejará a Fernanda completamente tranquila",
+   "quote": "quedará completamente tranquila",
+   "kind": "state",
+   "said_by": "el médico"
+  },
+  {
+   "para": "c09p038",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda se obstinó en que viniera su confesor",
+   "quote": "se obstinaba en que viniese su confesor",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p038",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan fue en persona a llamar al penitenciario",
+   "quote": "fue por sí mismo a llamarlo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p039",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan es un anciano banquero",
+   "quote": "el anciano banquero",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p039",
+   "subject": "el penitenciario",
+   "text": "El penitenciario es canónigo",
+   "quote": "Despidió al canónigo en la escalera",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p039",
+   "subject": "el penitenciario",
+   "text": "El penitenciario llevó a D. Juan a su habitación, donde se encerraron",
+   "quote": "hasta su propia habitación, donde se encerraron",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p039",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan tenía las mejillas inflamadas y señales de llanto",
+   "quote": "tenía las mejillas inflamadas",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p039",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan permaneció encerrado todo el día y toda la noche",
+   "quote": "Allí permaneció todo el día y toda la noche",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p040",
+   "subject": "el penitenciario",
+   "text": "El penitenciario se ofreció a hablar con Granate",
+   "quote": "se ofreció a hablar con Granate",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p040",
+   "subject": "Granate",
+   "text": "Granate era un indiano",
+   "quote": "El indiano relinchó de gozo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p040",
+   "subject": "Granate",
+   "text": "Granate tenía naturaleza de aldeano astuto",
+   "quote": "su naturaleza de aldeano astuto",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p040",
+   "subject": "Granate",
+   "text": "Granate pasó treinta años en Filipinas",
+   "quote": "Treinta años en Filipinas le habían enseñado",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p040",
+   "subject": "Granate",
+   "text": "Granate pidió una dote",
+   "quote": "pedía una dote",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p040",
+   "subject": "el penitenciario",
+   "text": "El penitenciario era hombre justificado y de genio vivo",
+   "quote": "era hombre justificado y de genio vivo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p041",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan habló de dar un tiro a su hija",
+   "quote": "hablaba de dar un tiro a su hija",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p041",
+   "subject": "el penitenciario",
+   "text": "El penitenciario informó a D. Juan de lo que ocurría",
+   "quote": "enteró a D. Juan de lo que ocurría",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p041",
+   "subject": "Granate",
+   "text": "Granate consintió en casarse con Fernanda",
+   "quote": "Granate consintió en dar su mano de sapo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p041",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda era la niña más preciosa que Lancia guardaba",
+   "quote": "la niña más preciosa que Lancia guardaba",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p042",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda cayó en un fuerte desmayo al saber la boda",
+   "quote": "cayó presa de fuerte desmayo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p042",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda declaró que no se casaría aunque la desollaran viva",
+   "quote": "no lo haría aunque la desollaran viva",
+   "kind": "event",
+   "said_by": "Fernanda Estrada-Rosa"
+  },
+  {
+   "para": "c09p042",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan se llevó el cañón de un revólver a la sien",
+   "quote": "llevarse el cañón de un revólver a la sien",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p042",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda cedió para detener a su padre",
+   "quote": "se arrojó a detenerlo prometiendo hacer cuanto le mandase",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p044",
+   "subject": "jóvenes de Lancia",
+   "text": "La juventud de Lancia dispuso una soberana farsa",
+   "quote": "la juventud laciense dispuso una soberana farsa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p044",
+   "subject": "Lancia",
+   "text": "Un hijo de Lancia escribió una comedia elogiada en Madrid",
+   "quote": "cierta comedia escrita por un hijo de la población",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p045",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "La boda se celebraría en los primeros días de febrero",
+   "quote": "en los primeros días de Febrero",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p045",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan tenía una posesión a media legua de Lancia",
+   "quote": "la posesión que Estrada-Rosa poseía a media legua de Lancia",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p045",
+   "subject": "Lancia",
+   "text": "El Carnaval coincidió con los preparativos de la mascarada",
+   "quote": "coincidió con estos preparativos el Carnaval",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p045",
+   "subject": "Paco Gómez",
+   "text": "La mascarada salió el domingo a las doce de casa de Paco Gómez",
+   "quote": "salió el domingo a las doce de casa de Paco Gómez",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p045",
+   "subject": "jóvenes de Lancia",
+   "text": "La carroza iba tirada por cuatro bueyes vestidos con percalina roja",
+   "quote": "tirada por cuatro bueyes vestidos con percalina roja",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p045",
+   "subject": "jóvenes de Lancia",
+   "text": "Tres máscaras representaban a Fernanda, a su padre y a Granate",
+   "quote": "venían tres máscaras",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p045",
+   "subject": "Granate",
+   "text": "Granate llevaba un sombrero de cuernos",
+   "quote": "Este último traía un sombrero de cuernos",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p045",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda besaba a Granate en la carroza",
+   "quote": "besaba con trasportes de entusiasmo a Granate",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "La casa de D. Juan está en la calle de Altavilla",
+   "quote": "delante de la misma casa de Estrada-Rosa",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan dio parte al gobernador",
+   "quote": "dio parte al gobernador, grande amigo suyo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "jefe político de la provincia",
+   "text": "El gobernador es gran amigo de D. Juan",
+   "quote": "grande amigo suyo",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan resolvió partir al día siguiente con Fernanda",
+   "quote": "resolvió partir al día siguiente con Fernanda",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "jóvenes de Lancia",
+   "text": "Más de trescientos muchachos se congregaron en Altavilla",
+   "quote": "se congregaron más de trescientos muchachos en Altavilla",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "Rubio",
+   "text": "El teniente Rubio trepó por las cornisas de la capilla de San Fructuoso",
+   "quote": "trepó por las cornisas de la capilla de San Fructuoso",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "Rubio",
+   "text": "Rubio comenzó a repicar la campana",
+   "quote": "comenzó a repicar la campana",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "capilla de San Fructuoso",
+   "text": "La capilla de San Fructuoso estaba casi enfrente de la casa de Estrada-Rosa",
+   "quote": "situada casi enfrente de la casa de Estrada-Rosa",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez apuntaba coplas dañinas para que se repitieran a voz en grito",
+   "quote": "apuntando las coplitas más dañinas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "Jaime Moro",
+   "text": "Moro hacía sonar su famoso serpentón",
+   "quote": "hacía sonar su famoso serpentón",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "Sierra",
+   "text": "Sierra fue uno de los promotores más activos de la cencerrada",
+   "quote": "uno de los más activos promovedores de la cencerrada",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p046",
+   "subject": "Sierra",
+   "text": "Sierra entró en casa de D. Juan para espiar",
+   "quote": "se metía traidoramente en casa de D. Juan",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p047",
+   "subject": "jefe político de la provincia",
+   "text": "El jefe político envió a Altavilla a Ñola con dos números",
+   "quote": "envió a Altavilla a Ñola, cabo de los guardias municipales",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p047",
+   "subject": "Ñola",
+   "text": "Ñola era cabo de los guardias municipales",
+   "quote": "cabo de los guardias municipales",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p047",
+   "subject": "Lucas el Florón",
+   "text": "Lucas el Florón era uno de los dos guardias enviados",
+   "quote": "acompañado de dos números, que resultaron ser Lucas el Florón",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p047",
+   "subject": "Pepe la Mota",
+   "text": "Pepe la Mota era uno de los dos guardias enviados",
+   "quote": "resultaron ser Lucas el Florón y Pepe la Mota",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p047",
+   "subject": "Ñola",
+   "text": "Ñola tenía una nariz del tamaño de un botón de timbre eléctrico",
+   "quote": "del tamaño de un botón de timbre eléctrico",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p047",
+   "subject": "Lucas el Florón",
+   "text": "Lucas el Florón tenía la voz aguardentosa",
+   "quote": "la voz aguardentosa de Lucas el Florón",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p047",
+   "subject": "Pepe la Mota",
+   "text": "Pepe la Mota tenía las piernas monstruosamente arqueadas",
+   "quote": "las piernas monstruosamente arqueadas de Pepe la Mota",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p048",
+   "subject": "Ñola",
+   "text": "Ñola salió de Altavilla sin bastón, sin sable y sin kepis",
+   "quote": "sin bastón, sin sable, sin kepis",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p049",
+   "subject": "jefe político de la provincia",
+   "text": "El jefe político envió ocho números contra los guardias",
+   "quote": "le envió a vengar con ocho números",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p049",
+   "subject": "teniente de la guardia civil",
+   "text": "El jefe político hizo llamar al teniente de la guardia civil",
+   "quote": "hizo llamar inmediatamente al teniente de la guardia civil",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p050",
+   "subject": "teniente de la guardia civil",
+   "text": "El teniente mandó desenvainar los sables",
+   "quote": "mandó desenvainar los sables",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p050",
+   "subject": "teniente de la guardia civil",
+   "text": "El teniente sonreía ferozmente",
+   "quote": "sonriendo ferozmente",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p052",
+   "subject": "jóvenes de Lancia",
+   "text": "Los jóvenes gritaron ¡Muera el patatero!",
+   "quote": "¡Muera el patatero!",
+   "kind": "event",
+   "said_by": "jóvenes de Lancia"
+  },
+  {
+   "para": "c09p054",
+   "subject": "teniente de la guardia civil",
+   "text": "El tricornio del teniente cayó al suelo por un golpe de piedra",
+   "quote": "El tricornio del teniente cayó vergonzosamente al suelo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p054",
+   "subject": "teniente de la guardia civil",
+   "text": "El teniente recogió su tricornio",
+   "quote": "Lo recoge.",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p054",
+   "subject": "jóvenes de Lancia",
+   "text": "Los jóvenes usaron instrumentos de bronce como proyectiles",
+   "quote": "Los trompones, los bombardinos, los cornetines de pistón",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p055",
+   "subject": "jóvenes de Lancia",
+   "text": "La retirada de los jóvenes se convirtió en huida",
+   "quote": "La retirada se convirtió en huida muy pronto",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p055",
+   "subject": "jóvenes de Lancia",
+   "text": "Los civiles golpeaban a los jóvenes con los sables de plano",
+   "quote": "Los sables de los civiles comenzaron a sonar de plano",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p055",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez se metió por el escaparate de la confitería para escapar a un cintarazo",
+   "quote": "para escapar a un cintarazo, de meterse por el escaparate",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p055",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez cayó sobre una fuente de huevos moles",
+   "quote": "cayendo de bruces sobre una fuente de huevos moles",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p055",
+   "subject": "D.ª Romana",
+   "text": "La confitería de D.ª Romana tenía un escaparate, que Paco Gómez rompió",
+   "quote": "el escaparate de la confitería de D.ª Romana",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p055",
+   "subject": "D.ª Romana",
+   "text": "Paco Gómez destruyó una tarta de borraja de la confitería",
+   "quote": "destruyendo por completo una magnífica tarta de borraja",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p055",
+   "subject": "Jaime Moro",
+   "text": "Moro perdió el serpentón de D. Nicanor en la refriega",
+   "quote": "perder en la refriega el serpentón de don Nicanor",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p055",
+   "subject": "Jaime Moro",
+   "text": "Moro evitó un sablazo al bajar la cabeza",
+   "quote": "Sólo por haber tomado la precaución de bajar la cabeza",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p055",
+   "subject": "Jaime Moro",
+   "text": "Moro tenía un cuerpo rechoncho y menudo",
+   "quote": "Su cuerpo rechoncho y menudo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p055",
+   "subject": "Jaime Moro",
+   "text": "Meses después Moro enseñaba como trofeo un trozo de pared descascarillada",
+   "quote": "Meses después, Moro enseñaba el trozo descascarillado como un trofeo",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p056",
+   "subject": "Ñola",
+   "text": "Ñola perdió el kepis y el sable en la primera escaramuza",
+   "quote": "había perdido en la primera escaramuza el kepis, el sable",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p056",
+   "subject": "Ñola",
+   "text": "Ñola era enteramente impopular en Lancia",
+   "quote": "enteramente impopular en Lancia",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p056",
+   "subject": "Ñola",
+   "text": "Ñola tenía la nariz excesivamente redonda",
+   "quote": "la redondez excesiva de su nariz",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p056",
+   "subject": "Lucas el Florón",
+   "text": "Lucas el Florón se retiró al soportal de las Consistoriales",
+   "quote": "retirarse prudentemente al soportal de las Consistoriales",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p056",
+   "subject": "Pepe la Mota",
+   "text": "Pepe la Mota se retiró al soportal de las Consistoriales",
+   "quote": "retirarse prudentemente al soportal de las Consistoriales",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p056",
+   "subject": "Ñola",
+   "text": "Ñola se quedó en medio de la calle mirando la batalla",
+   "quote": "quedose enmedio de la calle contemplando con ansiedad la batalla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p057",
+   "subject": "Ñola",
+   "text": "Ñola gritó a los guardias que atacaran",
+   "quote": "¡Bien por los guardias! ¡Duro en ellos!",
+   "kind": "event",
+   "said_by": "Ñola"
+  },
+  {
+   "para": "c09p058",
+   "subject": "Ñola",
+   "text": "Un trozo de cal hidráulica golpeó la nariz de Ñola",
+   "quote": "vino a estrellarse contra el botón de su nariz",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p058",
+   "subject": "Ñola",
+   "text": "Ñola perdió el conocimiento",
+   "quote": "vino al suelo privado de conocimiento",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p059",
+   "subject": "Ñola",
+   "text": "Ñola se quejó de que esos sinvergüenzas lo habían herido",
+   "quote": "me han escuaernao esos sinvergüenzas",
+   "kind": "event",
+   "said_by": "Ñola"
+  },
+  {
+   "para": "c09p060",
+   "subject": "Ñola",
+   "text": "Ñola fue llevado a la botica de don Matías",
+   "quote": "lo metieron en la botica de don Matías",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p060",
+   "subject": "Ñola",
+   "text": "Ñola fue llevado al hospital",
+   "quote": "lo condujeron poco después al hospital",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p060",
+   "subject": "don Matías",
+   "text": "La botica de don Matías estaba próxima",
+   "quote": "la botica de don Matías, que estaba próxima",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p061",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan se paseaba agitadamente por su gabinete",
+   "quote": "se paseaba agitadamente por su gabinete mesándose los cabellos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p061",
+   "subject": "Sierra",
+   "text": "Los consuelos de Sierra eran hipócritas",
+   "quote": "Los consuelos hipócritas del marica de Sierra",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p062",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan se preguntaba qué habría hecho la muchedumbre a su hija",
+   "quote": "¡Qué les habrá hecho mi pobre hija!",
+   "kind": "event",
+   "said_by": "D. Juan Estrada-Rosa"
+  },
+  {
+   "para": "c09p063",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda se había retirado temprano a su habitación",
+   "quote": "Fernanda se había retirado a su habitación temprano",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda tenía los ojos secos y brillantes",
+   "quote": "con los ojos secos y brillantes",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan mandó encender todas las luces de la casa",
+   "quote": "tuviesen encendidas todas las luces de la casa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan salió con Fernanda por la puerta de la cochera",
+   "quote": "salió con ella por la puerta de la cochera",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio acompañó a D. Juan y a Fernanda",
+   "quote": "Los acompañaba únicamente Manuel Antonio",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan fue con Fernanda a casa del Jubilado",
+   "quote": "a casa del Jubilado",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "casa del Jubilado",
+   "text": "Casa del Jubilado fue el punto de encuentro de la fuga",
+   "quote": "Dirigiéronse por las calles más extraviadas a casa del Jubilado",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "Granate",
+   "text": "Se mandó un recado a don Santos para que se presentase",
+   "quote": "se pasó un recado a don Santos para que se presentase inmediatamente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "el penitenciario",
+   "text": "Se mandó un recado al penitenciario",
+   "quote": "otro al penitenciario",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "Jovita Mateo",
+   "text": "Jovita Mateo salió de Lancia de forma oculta",
+   "quote": "y Jovita Mateo salieron ocultamente de Lancia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio fue echado al pescante del carruaje",
+   "quote": "echando a Manuel Antonio al pescante",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "Media hora después llegaron a la posesión del banquero",
+   "quote": "Media hora después estaban en la posesión del banquero",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p063",
+   "subject": "el penitenciario",
+   "text": "El penitenciario bendijo la unión antes del amanecer",
+   "quote": "antes de que amaneciese, el penitenciario bendijo la unión de los prometidos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p064",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda no habló durante el camino",
+   "quote": "Fernanda no había despegado los labios durante el camino",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p064",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda pronunció el sí ante el altar",
+   "quote": "pronunciar el sí ante el altar",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p064",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda estaba en un estado de indiferencia absoluta",
+   "quote": "en un estado de indiferencia absoluta",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p064",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio temía volcar el coche",
+   "quote": "el miedo de Manuel Antonio a volcar",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p066",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda se retiró para cambiar de traje",
+   "quote": "La novia se retiró para cambiar de traje",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p066",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "D. Juan planeó tomar la silla de posta en un pueblo cercano",
+   "quote": "tomar en un pueblo próximo la silla de posta",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p066",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda besó a su padre y entró en el coche",
+   "quote": "Fernanda besó a su padre y entró en el coche",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p066",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda tenía un semblante impasible",
+   "quote": "con el mismo semblante impasible",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p067",
+   "subject": "Granate",
+   "text": "Granate y Fernanda llegaron a Meres en menos de una hora",
+   "quote": "Antes de una hora llegan a Meres",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p067",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Las atenciones de Granate no le arrancaban una sonrisa a Fernanda",
+   "quote": "no le arrancan ni una sonrisa ni una palabra de gracias",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p067",
+   "subject": "Granate",
+   "text": "Granate tenía ademanes grotescos",
+   "quote": "sus ademanes grotescos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p067",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda tenía ojos de un azul muy claro",
+   "quote": "Aquellos ojos, de un azul muy claro",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p067",
+   "subject": "León",
+   "text": "Llegaron a las inmediaciones de León ya de noche",
+   "quote": "Cuando llegaron a las inmediaciones de León era ya noche",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p068",
+   "subject": "León",
+   "text": "En la plazoleta de León donde cambia el tiro la diligencia había gran gentío",
+   "quote": "Al llegar a la plazoleta donde cambia el tiro la diligencia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p068",
+   "subject": "León",
+   "text": "En León sonaban cencerros y se alzaban trasparentes pintados",
+   "quote": "tañido de cencerros",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p069",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez había escrito a amigos de León para preparar una cencerrada",
+   "quote": "había escrito a algunos amigos de León tiempo atrás",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p069",
+   "subject": "León",
+   "text": "Hay una numerosa colonia de lacienses en León",
+   "quote": "La colonia de Lancia, que es numerosa en León",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p069",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio avisó en secreto a Paco Gómez de lo que pasaba",
+   "quote": "notició secretamente a Paco lo que pasaba",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p069",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio traicionó a Granate y a Fernanda",
+   "quote": "la traición de Manuel Antonio",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p069",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez usó el telégrafo recién instalado para avisar a sus secuaces",
+   "quote": "Éste aprovechó el telégrafo, recién instalado",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p070",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda comprendió que la algazara iba contra ella",
+   "quote": "aquella algazara iba contra ella",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p070",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda se precipitó a la ventanilla para arrojarse fuera",
+   "quote": "precipitose a la ventanilla para arrojarse fuera",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p070",
+   "subject": "Granate",
+   "text": "Granate sujetó a Fernanda por la cintura",
+   "quote": "sujetándola por la cintura",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p070",
+   "subject": "Granate",
+   "text": "Granate tenía brazos cortos y membrudos",
+   "quote": "aquellos brazos cortos y membrudos de oso",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p070",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda rompió a sollozar",
+   "quote": "rompió a sollozar",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c09p071",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Fernanda dijo que su pecado era grande pero el castigo terrible",
+   "quote": "¡Dios mío, ha sido grande el pecado, pero qué castigo tan terrible!",
+   "kind": "event",
+   "said_by": "Fernanda Estrada-Rosa"
+  }
+ ]
+}

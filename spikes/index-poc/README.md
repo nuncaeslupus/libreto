@@ -83,3 +83,43 @@ Run 1 proposed next: a long Spanish novel (e.g. *Marianela*, 50k words, in liter
 longer one), 20+ planted errors of more kinds (dates, causes, places, relations), 40
 questions, and a blind test where the writer judges pairs of answers without knowing which
 came from the Index.
+
+## Pipeline v2: find every contradiction (2026-12-28)
+
+The owner asked for contradictions to be found by asking for all of them, not by
+targeted questions, with a meta-index if needed. v2 does that:
+
+```
+# layer 1: one small-model call per chapter with claims-step.md -> WORK/claims/chNN.json
+python3 meta.py WORK cast          # -> cast-input.json
+# layer 2: one large-model call with resolve-step.md -> resolution.json (one cast for the book)
+python3 meta.py WORK dossiers      # -> dossiers/*.md (one per entity + tiempo-y-cifras), sweep-batches.json
+# layer 2: one large-model call per batch with sweep-step.md -> sweep/bN.json
+python3 score_contra.py WORK WORK/sweep/*.json
+# layer 2, once: reading-step.md -> reading.md (interpretive notes), served by `ix.py WORK reading`
+```
+
+Each dossier opens with "Same topic in different chapters": groups of paragraphs whose
+claims share a rare word, found by code, so the model compares those first.
+
+| Run | Book | Planted found | Traps flagged | Other flags |
+|-----|------|---------------|---------------|-------------|
+| v1 (join + judge) | El maestrante | 5/20 | 0/3 | 0 |
+| v2, 60k batches | El maestrante | 17/20 | 0/3 | 1 (possible real slip, unchecked) |
+| v2, 60k batches, held out | La Montálvez (Pereda, 109k words, new examiner) | 7/20 | 0/3 | 0 |
+| v2 + topic groups, 30k batches | La Montálvez | 12/20 | 0/3 | 0 |
+| whole book in one call (run 2) | El maestrante | 19/20 | 0/3 | 0 |
+
+The La Montálvez misses (`run3/`): 3 planted sentences were never extracted (claims were
+made three chapters per call, a lighter density than run 2), 2 sit under a different
+entity than the fact they break (the title "la marquesa" names two women), and 3 were in
+a dossier but the sweep let them pass (gold against white spectacles, a portrait's size).
+Lessons: one chapter per call; a title held by several people must be resolved per
+scene; the sweep is the cost (about 10 large-model calls of 30k characters for a
+110k-word novel).
+
+**Interpretive questions** (`run2/v2/`): 12 questions of a "comentario de texto" (themes,
+narrator, structure, symbols, irony, the ending), each with a rubric written before the
+run. The Index answered from `reading.md` plus the commands (36 calls, about 22k tokens
+for all 12); the baseline read the whole book for each. Blind grader: Index 97, whole
+book 95; preferred 6 times each.
