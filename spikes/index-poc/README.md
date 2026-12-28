@@ -349,3 +349,23 @@ Launch prompts used for runs 11 and 12 (placeholders `__W__` work dir, `__N__` c
 `launch/sweep-call.txt` (large model, one batch). Order: `prepare.py` → chapter calls →
 `meta.py WORK cast` → resolve-step → `meta.py WORK dossiers` and `checks.py` → sweep calls
 → `meta.py WORK pairs` → story-step.
+
+## Chain update: redo only what an edit touches (`update.py`)
+
+Each layer is built from the one below, and `index-state.json` records the hashes each
+product was built from. After an edit: `update.py WORK plan` lists the stale chapter calls;
+redo them; `attach` joins new cast names to the one entity that already holds that name
+(the rest go to the resolve step); `meta.py WORK dossiers` rebuilds dossiers (code);
+`delta` writes, per changed entity, the new claims, the old claims that share a word with
+them, and those pairs as "same topic" groups, and drops old flags on the changed chapters;
+the sweep runs on `WORK/delta`; `merge` adds its new flags; `commit` records the hashes.
+
+Test on trap novel 5, one chapter edited (a sentence added): 1 chapter call; 3 of 14 new
+names attached by code; sweep on 36k characters in 2 calls instead of 295k in 11 (8 times
+less). The planted error the edit removed and re-added on that chapter was found again.
+Two fixes came from this test: the delta first matched only words of 5+ letters and lost a
+pair on a 4-letter word; without explicit "same topic" groups the sweep missed a pair it
+had in the rows. Not yet: a delta resolve call for new names (they stay unresolved), a
+delta story pass (it reruns whole, one call), and chapters whose paragraphs were renumbered.
+The added sentence itself was not found: the chapter call gave it to the wrong character,
+the known extraction weakness, not a chain-update loss.

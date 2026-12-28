@@ -166,7 +166,10 @@ def dossiers(work):
             batches.append(cur); cur, n = [], 0
         cur.append(eid); n += sizes[eid]
     if cur: batches.append(cur)
-    (work / "sweep-batches.json").write_text(json.dumps(batches, indent=0), encoding="utf-8")
+    if (work / "index-state.json").exists():
+        print("index-state.json found: keeping sweep-batches.json; run update.py <work> batches")
+    else:
+        (work / "sweep-batches.json").write_text(json.dumps(batches, indent=0), encoding="utf-8")
     print("dossiers", len(lines), "unresolved claims", unresolved, "batches", len(batches), "chars", sum(sizes.values()))
 
 def pairs(work, most=4):
