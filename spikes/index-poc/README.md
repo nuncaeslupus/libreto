@@ -503,3 +503,61 @@ Reading: storage was a real gap (seven tenths of the facts were not kept), but f
 moves the bottleneck to comparison and to the cast. Dense is not the default yet; next is
 to keep dense claims and make comparison cheaper (code groups same subject + same kind +
 shared attribute word) and to catch one role with two names in code.
+
+## Round 8: cheaper comparison, a Dutch held-out book, slots
+
+**Cheaper sweep on dense claims (German, run 16 dense).** Two tries, both dropped:
+- *Code-only grouping* (claims of one subject sharing a rare word, any chapter): both sides of
+  9 of 20 planted errors land in one group (sparse claims: 5). Not enough alone.
+- *Small model for the sweep* (same 58 batches, Haiku instead of Sonnet,
+  `run16/dense/sweep-haiku-flags.json`): **11/20, 1 trap, 28 unplanted flags**, against
+  13/20, 0 traps, 1 unplanted with Sonnet. The sweep needs the larger model.
+
+**Run 17: Dutch, held out.** *Bogoriana* (Annie Foore, about 1890; 41 chapters, 2,835
+paragraphs, 106k words), picked after a self-quiz (1 of 5 right). An independent
+examiner planted 20 errors and 3 traps. The pipeline was the merged default (sparse claims
+and structure, resolve, sweep, knowledge, story), with no prompt changed.
+
+| Step | Result |
+|------|--------|
+| Sweep (34 calls) | 13/20, 2 traps, 4 unplanted |
+| + knowledge (7 calls) | 14/20 |
+| Full path, `final.json`, blind grader (`run17/story-score.json`) | **15/20, 0 traps**, extras 9 real / 3 arguable / 2 false |
+
+The story step dropped both traps. Missed: one knowledge (who was told a conversation),
+two objects (who owned a pet, what a portrait was made of), one minor relative's name, and
+one count of years and months. These are the same kinds of miss as on the earlier books.
+
+The answer key was in the work folder: `prepare.py` writes `seeds.json` next to the book.
+The first story-step agent opened it and said so, and its run was thrown away and re-run.
+Earlier runs had the key in the same place. Their agents were told which files to read, and
+none reported opening it, but this cannot be proved. Keys now live outside the work folder,
+and `score_contra.py` needs them copied in only while it scores.
+
+**Slots: subject · attribute · value** (`slot-step.md`, `slots.py`, `slot-judge-step.md`).
+The writer asked whether comparison should go by person, by "eyes" or by colour. The answer
+tried here is by person plus attribute.
+1. A small model turns each chapter's claims into slots: ("portrait of X", material,
+   "pencil"), (Y, spouse_name, "Z"). It uses a fixed list of English attribute keys, and
+   the thing a fact is about becomes the subject.
+2. Code resolves subjects through `resolution.json` and groups slots by entity and
+   attribute family. It keeps only the groups whose values differ across chapters.
+3. A large model judges only those groups.
+
+Results on run 17:
+- **Code:** 3,821 claims became about 4,000 slots in 10 small-model calls. Grouped by
+  exact attribute, both sides of 9 errors fall in one group; by attribute family, 10. The
+  candidate groups hold 300k chars, a third of the dossiers.
+- **Judge (11 calls):** **8/20, 0 traps, 0 unplanted flags**, the most precise pass so
+  far. Together with sweep and knowledge it makes 15/20 before the story step; one seed (a
+  husband's name) is found only by slots.
+
+Why it misses:
+- The two sides get different attributes (engaged_to against duration).
+- A date ends up under the place where the event happened instead of under the event.
+- A claim on one side never stored the value at all.
+- The judge passed over 3 groups that held both sides.
+
+So the sweep cannot be replaced by slots yet; for now they are a cheap, precise extra pass.
+Next: name events as subjects, merge attribute families further, and give the judge the
+paragraphs of each group, not only the claims.

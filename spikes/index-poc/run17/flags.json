@@ -1,0 +1,326 @@
+{
+ "sweep": [
+  {
+   "entity": "tiempo-y-cifras--time-counts",
+   "paras": [
+    "c13p007",
+    "c15p016",
+    "c26p016"
+   ],
+   "what": "Gertrude Hagen wordt twintig in c13, maar is in c26, hooguit enkele jaren later, al in haar zes-en-twintigste jaar.",
+   "confidence": "medium"
+  },
+  {
+   "entity": "tiempo-y-cifras--time-counts",
+   "paras": [
+    "c03p035",
+    "c34p019"
+   ],
+   "what": "In het begin is Van Waliënhove al drie jaar geleden tot gouverneur benoemd, maar ruim later (c34) spreekt hij van drie en een half jaar.",
+   "confidence": "medium"
+  },
+  {
+   "entity": "agnita--events",
+   "paras": [
+    "c09p029",
+    "c09p048",
+    "c32p016"
+   ],
+   "what": "Op het eerste diner van mevrouw Verschuere werden de aardappelen vergeten (‘het diner zonder aardappelen’), maar later zegt Verschuere dat ze bij hun eerste diner de visch vergeten had.",
+   "confidence": "high"
+  },
+  {
+   "entity": "beevelant",
+   "paras": [
+    "c07p073",
+    "c07p074",
+    "c34p060"
+   ],
+   "what": "Van Beevelant is doctor in de letteren en meester in de rechten, maar wordt later een doctor in de medicijnen genoemd.",
+   "confidence": "high"
+  },
+  {
+   "entity": "mevr-db",
+   "paras": [
+    "c20p003",
+    "c37p007"
+   ],
+   "what": "Wies en Daan zien vier zonen naar een instituut vertrekken, maar later heet het dat ze vijf jongens hebben moeten achterlaten.",
+   "confidence": "medium"
+  },
+  {
+   "entity": "mevr-db",
+   "paras": [
+    "c17p088",
+    "c37p007",
+    "c37p014"
+   ],
+   "what": "Louise spreekt van acht kinderen, maar later zijn er vijf jongens achtergelaten en twee kinderen bij haar gebleven (samen zeven).",
+   "confidence": "medium"
+  },
+  {
+   "entity": "teleurse",
+   "paras": [
+    "c33p003",
+    "c33p011",
+    "c33p013",
+    "c35p023"
+   ],
+   "what": "Te Leurse is in hoofdstuk 33 dood (pistool, 26 jaar), maar danst in c35p023 op het afscheidsbal met zijn mooie vrouw geen enkele wals over.",
+   "confidence": "high"
+  },
+  {
+   "entity": "hagen",
+   "paras": [
+    "c14p013",
+    "c26p004"
+   ],
+   "what": "Hagen loopt lang vóór zonsopgang op het Koningsplein en zit klokslag zeven in zijn bureau, maar in c26p004 staat hij 'als altijd' nooit vóór tien uur op.",
+   "confidence": "high"
+  },
+  {
+   "entity": "verschuere--traits-habits",
+   "paras": [
+    "c10p021",
+    "c29p017"
+   ],
+   "what": "Volgens zijn vrouw kent Verschuere geen noot, maar later speelt hij, zooals van jongs af gewoon, uit het hoofd een lange sonate op de piano.",
+   "confidence": "high"
+  },
+  {
+   "entity": "agnita--time-counts",
+   "paras": [
+    "c11p020",
+    "c39p013"
+   ],
+   "what": "Agnita zegt dat ze maar drie maanden verloofd was, later schrijft Nita over de anderhalf jaar dat zij en Gustaaf geëngageerd waren.",
+   "confidence": "high"
+  },
+  {
+   "entity": "verschuere--time-counts",
+   "paras": [
+    "c11p003",
+    "c29p019",
+    "c33p053"
+   ],
+   "what": "Er is sprake van een driejarig verblijf op Buitenzorg, terwijl Buitenzorg de eerste standplaats van het echtpaar is en zij later pas twee jaar getrouwd zijn.",
+   "confidence": "medium"
+  },
+  {
+   "entity": "gertrude",
+   "paras": [
+    "c13p007",
+    "c15p016",
+    "c26p016"
+   ],
+   "what": "Gertrude wordt twintig bij haar verloving, maar ruim een jaar na haar huwelijk is ze al in haar zesentwintigste jaar.",
+   "confidence": "high"
+  },
+  {
+   "entity": "verschuere--relations",
+   "paras": [
+    "c20p075",
+    "c36p037"
+   ],
+   "what": "Verschuere was vroeg verweesd, maar later schrijft hij elke mail aan zijn oude moeder in Holland.",
+   "confidence": "high"
+  },
+  {
+   "entity": "verschuere--relations",
+   "paras": [
+    "c11p020",
+    "c39p013"
+   ],
+   "what": "Nita zegt maar drie maanden verloofd te zijn geweest, later spreekt ze van anderhalf jaar.",
+   "confidence": "high"
+  },
+  {
+   "entity": "annet-paerel",
+   "paras": [
+    "c09p007"
+   ],
+   "what": "Mevrouw Paerel heeft zeven jongens, maar wordt in dezelfde alinea om een 'achtdubbelen schat' genoemd.",
+   "confidence": "medium"
+  },
+  {
+   "entity": "debruinings",
+   "paras": [
+    "c17p088",
+    "c37p007",
+    "c37p009",
+    "c04p006"
+   ],
+   "what": "Mevrouw De Bruining spreekt van acht kinderen, maar elders zijn het er zeven (zevental aan het ontbijt; later vijf jongens en twee meisjes).",
+   "confidence": "medium"
+  },
+  {
+   "entity": "gg--time-counts",
+   "paras": [
+    "c34p019",
+    "c37p004"
+   ],
+   "what": "Van Waliënhove noemt zijn bestuur drie en een half jaar (kort voor zijn ontslag), maar later had hij de troon van Buitenzorg zes volle jaren bekleed.",
+   "confidence": "high"
+  },
+  {
+   "entity": "felix",
+   "paras": [
+    "c03p044",
+    "c34p026"
+   ],
+   "what": "De twee zonen zijn Felix en Oscar, maar c34p026 noemt de jonkers Felix en Eduard.",
+   "confidence": "high"
+  },
+  {
+   "entity": "het-hoofd-der-school",
+   "paras": [
+    "c07p064",
+    "c27p053"
+   ],
+   "what": "Frans van Beevelant en Verschuere zaten samen op school in Haarlem, later zegt James dat de schoolbanken in Deventer stonden.",
+   "confidence": "medium"
+  },
+  {
+   "entity": "bloemduin",
+   "paras": [
+    "c29p044",
+    "c40p014"
+   ],
+   "what": "Bloemduin heeft dennewouden (ook c29p041), maar wordt elders omringd door vlakke Friese weiden",
+   "confidence": "medium"
+  },
+  {
+   "entity": "louise-beevelant",
+   "paras": [
+    "c36p023",
+    "c21p091",
+    "c33p024",
+    "c37p007"
+   ],
+   "what": "In c36p023 wordt gevraagd of Louise, de zuster van Frans (Van Beevelant), al weer wat beter is, terwijl zij volgens c21, c33p024 en c37p007 al lang overleden en begraven is.",
+   "confidence": "high"
+  },
+  {
+   "entity": "tantes",
+   "paras": [
+    "c20p040",
+    "c41p022"
+   ],
+   "what": "Gustaaf heeft vier oude tantes, maar in Nita's brief zijn het er drie ('de drie oude dames', Dorothée en 'de beide andere tantes').",
+   "confidence": "medium"
+  },
+  {
+   "entity": "verschuere--events",
+   "paras": [
+    "c20p075",
+    "c36p037"
+   ],
+   "what": "Verschuere is volgens de verteller vroeg verweesd, maar later schrijft hij elke mail aan zijn oude moeder in Holland.",
+   "confidence": "high"
+  }
+ ],
+ "knowledge": [
+  {
+   "entity": "verschuere",
+   "paras": [
+    "c32p016",
+    "c09p029"
+   ],
+   "what": "In the c32 exchange about their first dinner (ledger attributes it to Verschuere; the speaker is not tagged in the paragraph) it is recalled that the fish was forgotten, although at that dinner Verschuere himself saw that the fish was not the problem and that the potatoes had been forgotten.",
+   "confidence": "medium"
+  },
+  {
+   "entity": "clotilde",
+   "paras": [
+    "c34p059",
+    "c23p065"
+   ],
+   "what": "Clotilde throws at her stepmother the knight-costume cousin story she had made Verschuere believe, although mevrouw invented it in a private talk with Verschuere and no ledger line shows Clotilde being told it (Verschuere's partial confession in c28p045 gives no such detail).",
+   "confidence": "medium"
+  }
+ ],
+ "slots": [
+  {
+   "entity": "agnita",
+   "paras": [
+    "c11p020",
+    "c39p013"
+   ],
+   "what": "Nita zegt dat ze maar drie maanden geëngageerd was; later spreekt ze van het anderhalf jaar dat zij en Gustaaf geëngageerd waren",
+   "confidence": "high"
+  },
+  {
+   "entity": "beevelant",
+   "paras": [
+    "c07p073",
+    "c07p074",
+    "c34p060"
+   ],
+   "what": "Van Beevelant is doctor in de letteren en meester in de rechten, maar wordt later een doctor in de medicijnen genoemd.",
+   "confidence": "high"
+  },
+  {
+   "entity": "gertrude",
+   "paras": [
+    "c15p017",
+    "c37p002"
+   ],
+   "what": "Gertrudes man heet eerst Willem van den Bosch, later Frederik (luitenant Van den Bosch).",
+   "confidence": "high"
+  },
+  {
+   "entity": "gertrude",
+   "paras": [
+    "c13p007",
+    "c26p016"
+   ],
+   "what": "Gertrude wordt twintig, maar is niet lang daarna als jonggetrouwde vrouw in haar zesentwintigste jaar.",
+   "confidence": "high"
+  },
+  {
+   "entity": "gg",
+   "paras": [
+    "c34p019",
+    "c37p004"
+   ],
+   "what": "Van Waliënhove zegt bij zijn ontslag dat hij drie en een half jaar gouverneur-generaal is, maar later heet het dat hij de troon van Buitenzorg zes volle jaren had bekleed.",
+   "confidence": "high"
+  },
+  {
+   "entity": "hagen",
+   "paras": [
+    "c14p013",
+    "c26p004"
+   ],
+   "what": "Hagen loopt vóór zonsopgang om het Koningsplein en zit klokslag zeven gebaad en ontbeten in zijn bureau, maar later staat hij ‘als altijd’ nooit vóór tien uur op.",
+   "confidence": "high"
+  },
+  {
+   "entity": "louise-beevelant",
+   "paras": [
+    "c36p023",
+    "c28p041"
+   ],
+   "what": "In c36 wordt gevraagd of Frans' zuster, ‘die arme Louise’, al weer wat beter is, terwijl haar doodsbericht al eerder is ontvangen (c28p041).",
+   "confidence": "medium"
+  },
+  {
+   "entity": "verschuere",
+   "paras": [
+    "c20p075",
+    "c36p037"
+   ],
+   "what": "Verschuere was vroeg verweesd en groeide zonder gelukkig thuis op, maar later schrijft hij elke mail aan zijn oude moeder in Holland.",
+   "confidence": "high"
+  },
+  {
+   "entity": "verschuere",
+   "paras": [
+    "c20p075",
+    "c36p037"
+   ],
+   "what": "Verschuere was vroeg verweesd, maar later schrijft hij elke mail aan zijn oude moeder in Holland",
+   "confidence": "high"
+  }
+ ]
+}

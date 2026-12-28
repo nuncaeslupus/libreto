@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "engagement? Is Clotilde geëngageerd? En met w",
+  "add": "»En verzin er nu niet weer een neef in ridderkostuum bij, mama, zooals u mijnheer Verschuere hebt wijsgemaakt!« roept Clotilde.",
+  "conflicts_with": "Het verhaal van den neef in ridderkostuum vertelde mevrouw alleen aan Verschuere, onder vier oogen; niemand zegt het aan Clotilde (c23p062-c23p065)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S02",
+  "anchor": "is zoo. En je zoudt zoo’n gemakkelijk leventj",
+  "add": "»Zeg, weet jij eigenlijk of de zuster van Frans, die arme Louise, al weer wat beter is?«",
+  "conflicts_with": "Louise van Beevelant is gestorven en Nita weet dat (c21p068, c27p050, c28p040)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S03",
+  "anchor": "dat is het niet; maar... je vraagt me wat er",
+  "add": "»En dan die waaiers, waarmee ze je naar haar kamer heeft gelokt om je wijs te maken dat ik verliefd op je was!«",
+  "conflicts_with": "Nita vertelde het waaiergesprek alleen aan Verschuere, niet aan James (c22p083-c22p093)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S04",
+  "anchor": "zoo werden dan voor de laatste maal de marmer",
+  "add": "Onder de dansers viel vooral luitenant Te Leurse op, die met zijn mooie vrouw geen enkele wals oversloeg.",
+  "conflicts_with": "Te Leurse heeft zich doodgeschoten (c33p003-c33p013)",
+  "kind": "event"
+ },
+ {
+  "id": "S05",
+  "anchor": "hadt in ’t geheel niet op Tjibodas moeten kom",
+  "add": "»’t Is weer net als bij ons eerste diner, toen je de visch vergeten hadt!«",
+  "conflicts_with": "Bij dat diner waren de aardappelen vergeten; de visch bleef goed (c09p029, c09p037)",
+  "kind": "event"
+ },
+ {
+  "id": "S06",
+  "anchor": "willen op Buitenzorg zijn, om de plekjes te b",
+  "add": "Daar ginds had Willem zoo dikwijls met zijn katteehaantje in de armen gezeten.",
+  "conflicts_with": "Het katteehaantje was van Louis; Willem had jonge honden (c18p024)",
+  "kind": "object"
+ },
+ {
+  "id": "S07",
+  "anchor": "verlangen van bruid en bruidegom werd het huw",
+  "add": "Boven den zetel der bruid hing, in vergulde lijst, de aquarel in zachte waterverven, die Van Beevelant eens van haar had gemaakt.",
+  "conflicts_with": "Het portret was een crayonteekening (c23p088, c28p031)",
+  "kind": "object"
+ },
+ {
+  "id": "S08",
+  "anchor": "lang kon Verschuere daar liggen droomen, de h",
+  "add": "Soms zette hij zich zelfs aan de piano en speelde, zooals hij van jongs af gewoon was, uit het hoofd een lange sonate.",
+  "conflicts_with": "Verschuere kent geen noot muziek (c10p021)",
+  "kind": "trait"
+ },
+ {
+  "id": "S09",
+  "anchor": "vice-president en zijn vrouw waren er volstre",
+  "add": "De heer des huizes stond trouwens, als altijd, nooit vóór tien uur op, zoodat de morgens geheel aan de dames behoorden.",
+  "conflicts_with": "Hagen staat lang vóór zonsopgang op en zit om zeven uur in zijn bureau (c14p013)",
+  "kind": "trait"
+ },
+ {
+  "id": "S10",
+  "anchor": "nieuwe vice-president is geïnstalleerd, de ou",
+  "add": "Gertrude kon haar Frederik nu eenmaal geen week missen.",
+  "conflicts_with": "Gertrude Hagens man heet Willem van den Bosch (c15p035, c15p037)",
+  "kind": "name"
+ },
+ {
+  "id": "S11",
+  "anchor": "blijkt uit het feit dat Clotilde de morgenure",
+  "add": "Ook de jonkers, Felix en Eduard, komen nu en dan een draad zijde voor haar uitzoeken.",
+  "conflicts_with": "De broers heeten Felix en Oscar (c03p044, c16p016)",
+  "kind": "name"
+ },
+ {
+  "id": "S12",
+  "anchor": "echter, misschien ongewoon scherpziende door",
+  "add": "Op haar zes-en-twintigste jaar meende zij van zulke dingen wel iets te weten.",
+  "conflicts_with": "Gertrude werd kort te voren twintig (c13p007, c15p016)",
+  "kind": "age"
+ },
+ {
+  "id": "S13",
+  "anchor": "de zusterlijke teederheid, die bij lieve vrou",
+  "add": "Ook het feest op het Koningsplein, den dag na ’s Konings verjaardag in Augustus, kwam haar weer voor den geest.",
+  "conflicts_with": "’s Konings verjaardag viel op 19 Februari (c13p002, c13p005)",
+  "kind": "date"
+ },
+ {
+  "id": "S14",
+  "anchor": "van onderwijs, eeredienst en nijverheid is, i",
+  "add": "Onder Van Waliënhove, die den troon van Buitenzorg zes volle jaren had bekleed, ware zoo iets nooit gebeurd, zeide men.",
+  "conflicts_with": "Hij bestuurde drie en een half jaar (c34p019, c03p035)",
+  "kind": "number"
+ },
+ {
+  "id": "S15",
+  "anchor": "ik het niet zou kunnen?« Hij staat stil in he",
+  "add": "»Over twee jaar kan ik immers toch met verlof, dat weet je!«",
+  "conflicts_with": "Verschuere kan pas over acht jaar min zeven maanden terug (c29p031-c29p034)",
+  "kind": "number"
+ },
+ {
+  "id": "S16",
+  "anchor": "Gustaaf je hadt wel moeten trouwen, alleen ni",
+  "add": "Had ik dat maar bedacht in het anderhalf jaar dat we geëngageerd waren.",
+  "conflicts_with": "Nita was maar drie maanden geëngageerd (c11p020-c11p022)",
+  "kind": "number"
+ },
+ {
+  "id": "S17",
+  "anchor": "het nieuwe lid in den raad van Indië—voor het",
+  "add": "Zelfs aan zijn oude moeder in Holland, wie hij elke mail getrouw schreef, repte hij er met geen woord van.",
+  "conflicts_with": "Verschuere is vroeg wees geworden en heeft geen ouders (c20p075, c40p038)",
+  "kind": "kinship"
+ },
+ {
+  "id": "S18",
+  "anchor": "spreekt de gouverneur-generaal rustig, »met h",
+  "add": "»Een doctor in de medicijnen, zooals mijnheer Van Beevelant, leert immers alles.«",
+  "conflicts_with": "Van Beevelant is doctor in de letteren en meester in de rechten (c07p073-c07p074)",
+  "kind": "degree"
+ },
+ {
+  "id": "S19",
+  "anchor": "liggen hier op de reê, met een prachtig gezic",
+  "add": "Hoe heel anders zullen de vlakke friesche weiden rondom Bloemduin er uitzien!",
+  "conflicts_with": "Bloemduin ligt in Gelderland, met dennenbosschen (c29p037, c29p044)",
+  "kind": "place"
+ },
+ {
+  "id": "S20",
+  "anchor": "dat zou verschrikkelijk zijn,« roept Nita. »T",
+  "add": "»Al van de schoolbanken in Deventer af!« beaamt James.",
+  "conflicts_with": "Verschuere en Van Beevelant gingen in Haarlem op school (c07p064)",
+  "kind": "place"
+ },
+ {
+  "id": "T01",
+  "anchor": "begon de hoop op herstel te herleven en de zi",
+  "add": "Dien nacht had zij gedroomd dat Louise van Beevelant haar vriendelijk toeknikte, en bij het ontwaken had zij weer met droefheid bedacht dat het arme meisje reeds lang begraven was.",
+  "conflicts_with": "Trap: een droom, door den tekst als droom gemarkeerd; Louise blijft dood (c21p068)",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "hebben hun vijf jongens moeten achterlaten...",
+  "add": "Deze Louise was wel te verstaan mevrouw De Bruining, niet de andere Louise, de zuster van Van Beevelant, die reeds lang in haar graf rustte.",
+  "conflicts_with": "Trap: twee personen met denzelfden naam (c04p057, c07p066, c21p068)",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "heer De Bruining toch, met de fijngevoelighei",
+  "add": "Ook dronk De Bruining, sedert de hollandsche lucht zijn zenuwen had genezen, tot Nita’s verbazing weer zonder eenig gevaar zijn twee glazen wijn aan tafel.",
+  "conflicts_with": "Trap: verklaarde verandering; vroeger kon hij geen wijn verdragen (c02p047)",
+  "kind": "trap"
+ }
+]
