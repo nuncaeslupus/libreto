@@ -1,0 +1,170 @@
+{
+ "chapter": "c06",
+ "title": "VI",
+ "pov": "third person, shifting between Marianne (c06p001-c06p017) and Lukas Allm (c06p018-c06p086)",
+ "pov_slips": [
+  {
+   "para": "c06p044",
+   "what": "Marianne's inner state is shown in the same scene from Lukas's side: 'Sie sah ihn an. Mit schweren Augen!' (c06p044) is a shift into her perception"
+  }
+ ],
+ "segments": [
+  {
+   "paras": "c06p001-c06p014",
+   "mode": "real",
+   "note": "Marianne geht in die Heide, Spaziergang am Mittag"
+  },
+  {
+   "paras": "c06p015-c06p016",
+   "mode": "wish",
+   "note": "Marianne's Tagtraum vom Königin-Sein unter einem Baldachin; 'Sie wollte nicht zögern, ihn zu empfangen ...'"
+  },
+  {
+   "paras": "c06p018-c06p086",
+   "mode": "real",
+   "note": "Begegnung mit Lukas Allm in der Heide; Verlobung. Keine Traum-Markierung; Marianne's Empfinden ist stark ausgemalt"
+  }
+ ],
+ "when": {
+  "anchor": "Früh-August-Mittag (c06p001); 'am 5. August nach der Schule' (c06p079); 'morgen mittag' (c06p086)",
+  "relative": [
+   "'Viele Tage später' nach dem Besuch aus Kapitel V (Craner ist noch in Berlin, bis August)",
+   "am Tag der Begegnung nach Schulschluss, Lukas' Gewohnheit (c06p042)"
+  ]
+ },
+ "names": [
+  {
+   "name": "Herr Allm",
+   "who": "Lukas Allm",
+   "para": "c06p023"
+  },
+  {
+   "name": "der Lehrer",
+   "who": "Lukas Allm",
+   "para": "c06p019"
+  },
+  {
+   "name": "das kleine Heidelicht",
+   "who": "Lukas Allm",
+   "para": "c06p071"
+  },
+  {
+   "name": "Gesche",
+   "who": "Gesch Margret",
+   "para": "c06p008"
+  },
+  {
+   "name": "die dritte Tochter des verstorbenen Rechtsanwalts Hellwege",
+   "who": "Marianne",
+   "para": "c06p079"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c06p079",
+   "what": "Lukas hat sich mit Marianne verlobt, ohne dass es jemand weiß; Marianne verlangt Schweigen (c06p086)"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c06p020",
+   "who": "Marianne",
+   "act": "learns",
+   "what": "dass Lukas Allm vorbeikommt, und erkennt ihn"
+  },
+  {
+   "para": "c06p026",
+   "who": "Marianne",
+   "act": "knows",
+   "what": "dass Lukas Allm nach der Schule in der Heide spazieren geht"
+  },
+  {
+   "para": "c06p066",
+   "who": "Lukas Allm",
+   "act": "acts on",
+   "what": "er hält sich nach der Begegnung für verlobt"
+  },
+  {
+   "para": "c06p082",
+   "who": "Lukas Allm",
+   "act": "does not know",
+   "what": "ob Marianne ihn liebt"
+  },
+  {
+   "para": "c06p086",
+   "who": "Marianne",
+   "act": "acts on",
+   "what": "sie verlangt Geheimhaltung und verabredet sich für morgen"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c06p079",
+   "what": "die heimliche Verlobung von Lukas Allm und Marianne in der Heide",
+   "seen_by": [
+    "niemand (nur Lukas und Marianne)"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "para": "c06p079",
+   "who": "Lukas Allm",
+   "change": "verlobt sich (heimlich) mit Marianne"
+  },
+  {
+   "para": "c06p079",
+   "who": "Herr Hellwege",
+   "change": "ist verstorben (der verstorbene Rechtsanwalt)"
+  }
+ ],
+ "recalls": [],
+ "threads": [
+  {
+   "para": "c06p086",
+   "act": "opens",
+   "what": "Marianne verabredet sich mit Lukas für morgen mittag"
+  },
+  {
+   "para": "c06p082",
+   "act": "opens",
+   "what": "Lukas' Frage, ob Marianne ihn liebt, bleibt unbeantwortet"
+  },
+  {
+   "para": "c06p086",
+   "act": "opens",
+   "what": "die Verlobung soll geheim bleiben"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c06p042",
+   "what": "Lukas' Veranda, auf der er sonst sitzt (aus Kapitel IV bekannt)"
+  },
+  {
+   "para": "c06p079",
+   "what": "die Verlobung von Lukas und Marianne als Heidefahrt; die Kapitel-Vorgeschichte, wie Marianne Lukas bisher kennengelernt hat, fehlt"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Lukas Allm",
+   "traits": "stammelnd, unsicher, viele Ausrufe und Füllwörter ('Ja, ja', 'Ich -- ja!'); zitiert Gelesenes ('wie der Frühling auf leisen Sohlen'); wechselt von 'Sie' zu 'du' in c06p082"
+  },
+  {
+   "who": "Marianne",
+   "traits": "träge, lang gedehnt ('So!'), kurze ironische Fragen, verspielt-sinnlich in den Naturbildern"
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c06p082",
+   "what": "Lukas wechselt in der Frage von 'Sie' zu 'du' ('Haben Sie ... hast du mich lieb?'); der Anrede-Wechsel ist ungeklärt"
+  },
+  {
+   "para": "c06p079",
+   "what": "Marianne wird als 'dritte Tochter' bezeichnet; Kapitel V nennt vier Schwestern, die Reihenfolge ist nicht überprüft"
+  }
+ ]
+}

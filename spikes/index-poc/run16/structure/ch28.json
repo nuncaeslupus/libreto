@@ -1,0 +1,45 @@
+{"chapter": "c28", "title": "# XXVIII",
+ "pov": "third person, moving between Julie and Peter, closer to Julie in her speech and feelings",
+ "pov_slips": [{"para": "c28p040", "what": "narrator states Julie has been of age for half a year, a fact Peter's letter to the guardian does not spell out"}],
+ "segments": [
+  {"paras": "c28p001-c28p038", "mode": "real", "note": "the talk between Julie and Peter in his studio on a rainy day, no dream or memory marker"},
+  {"paras": "c28p040-c28p042", "mode": "real", "note": "after the section break c28p039; the letter and the wedding told in summary"}
+ ],
+ "when": {"anchor": "'seit Weihnachten' (c28p010); 'neulich' (c28p032); 'Noch an demselben Abend' (c28p040); 'Sechs Wochen später' (c28p042)",
+          "relative": ["after Christmas, when Julie began to think about having a child (c28p010)", "the wedding comes six weeks after this evening (c28p042)"]},
+ "names": [
+  {"name": "Julie", "who": "Julie", "para": "c28p005"},
+  {"name": "Peter", "who": "Peter Owen", "para": "c28p006"},
+  {"name": "Vormund", "who": "unknown", "para": "c28p040"},
+  {"name": "Herrn Craners Familie", "who": "Familie Craner", "para": "c28p040"}
+ ],
+ "reveals": [{"para": "c28p040", "what": "Julie has been of age for half a year, so Peter's letter is a notice to the guardian, not a request for consent"}],
+ "knowledge": [
+  {"para": "c28p010", "who": "Julie", "act": "knows", "what": "she has thought since Christmas about having a child"},
+  {"para": "c28p016", "who": "Peter Owen", "act": "knows", "what": "the parents of the child are not married"},
+  {"para": "c28p037", "who": "Julie", "act": "does not know", "what": "she says she knows nothing of these matters"},
+  {"para": "c28p040", "who": "Peter Owen", "act": "acts on", "what": "writes to the guardian that he will marry Julie"},
+  {"para": "c28p041", "who": "Familie Craner", "act": "learns", "what": "that Peter will marry Julie"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c28p042", "who": "Julie", "change": "marries"},
+  {"para": "c28p042", "who": "Peter Owen", "change": "marries"}
+ ],
+ "recalls": [{"para": "c28p032", "who": "Julie", "of": "the earlier talk between them ('neulich')", "says": "they agreed that everything between them stays as they said it then"}],
+ "threads": [
+  {"para": "c28p011", "act": "opens", "what": "Peter's search for the thing he wants to talk about, which Julie then names"},
+  {"para": "c28p014", "act": "opens", "what": "Julie's unanswered question whether they will have a child"},
+  {"para": "c28p040", "act": "opens", "what": "a marriage without a wedding party, after the guardian's notice"},
+  {"para": "c28p042", "act": "closes", "what": "the marriage takes place six weeks after the letter"}
+ ],
+ "unshown": [
+  {"para": "c28p032", "what": "the earlier talk between Julie and Peter ('neulich') in which they agreed their terms, not shown"},
+  {"para": "c28p010", "what": "the thoughts Julie has had 'seit Weihnachten', not shown"}
+ ],
+ "voice": [
+  {"who": "Julie", "traits": "soft, reflective, many dashes and ellipses, asks rhetorical questions, calls Peter by name with '!'"},
+  {"who": "Peter Owen", "traits": "short, hesitant sentences that trail off ('Jetzt freilich ...'), often stops to search for words"}
+ ],
+ "draft": [],
+ "oddities": []}

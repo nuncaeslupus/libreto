@@ -1,0 +1,40 @@
+{"chapter": "c08", "title": "VIII",
+ "pov": "third person: Agnes Elisabeth",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c08p001-c08p003", "mode": "real", "note": "der Brief kommt im Herbst; Agnes Elisabeth näht im Garten, dann wird er geöffnet ('Craner schrieb:')"},
+  {"paras": "c08p004-c08p020", "mode": "letter", "note": "Craners Brief, eingeleitet durch 'Craner schrieb:' in c08p003 und abgeschlossen mit 'Heinrich Craner.' in c08p020"},
+  {"paras": "c08p021-c08p030", "mode": "real", "note": "Agnes Elisabeths Reaktion; Lauf zum Wasser zu Evelyn; die Last und das Glück; Ende mit 'wusste sie noch nicht'"}
+ ],
+ "when": {"anchor": "Herbst (c08p001); 'vor vier Monaten' (c08p017); 'am 29. Oktober' (c08p019)",
+          "relative": ["Spielt im Herbst, vor dem angekündigten Besuch am 29. Oktober; Craner hat sie vor vier Monaten verlassen."]},
+ "names": [
+  {"name": "Heinrich Craner", "who": "Heinrich Craner", "para": "c08p001"},
+  {"name": "Craner", "who": "Heinrich Craner", "para": "c08p002"},
+  {"name": "Agnes Elisabeth", "who": "Agnes Elisabeth", "para": "c08p002"},
+  {"name": "Evelyn", "who": "Evelyn", "para": "c08p002"},
+  {"name": "Marianne", "who": "Marianne", "para": "c08p002"},
+  {"name": "die Kleine", "who": "Evelyn", "para": "c08p024"}
+ ],
+ "reveals": [
+  {"para": "c08p008", "what": "Craner liebt Agnes Elisabeth; sein Brief ist eine Liebeserklärung, die ihre Sicht auf die Beziehung verändert"}
+ ],
+ "knowledge": [
+  {"para": "c08p021", "who": "Agnes Elisabeth", "act": "learns", "what": "Jemand hat sie lieb (Craners Liebe)"},
+  {"para": "c08p030", "who": "Agnes Elisabeth", "act": "does not know", "what": "wie sie auf Craners Brief antworten soll"}
+ ],
+ "secrets": [],
+ "states": [],
+ "recalls": [
+  {"para": "c08p004", "who": "Heinrich Craner", "of": "die wenigen Begegnungen der letzten sieben Jahre", "says": "nur ein paar kurze Stunden, ausgefüllt von geschäftlichen Besprechungen"}
+ ],
+ "threads": [
+  {"para": "c08p019", "act": "opens", "what": "Craners Besuch am 29. Oktober, bei dem er sich seine Antwort selbst holen will"},
+  {"para": "c08p030", "act": "opens", "what": "die unbeantwortete Frage, was Agnes Elisabeth mit dem Brief anfangen soll"}
+ ],
+ "unshown": [],
+ "voice": [
+  {"who": "Heinrich Craner", "traits": "förmliche Sie-Anrede, weitschweifige Satzbau mit Gedankenstrichen und Ausrufen, bewusst gewählte Bilder (harte und weiche Hände), betont sachlich, wenig Umgangssprache"}
+ ],
+ "draft": [],
+ "oddities": []}

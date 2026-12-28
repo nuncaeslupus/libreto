@@ -1,0 +1,150 @@
+{
+ "chapter": "c23",
+ "title": "XXIII",
+ "pov": "first person: Agnes Elisabeth (writing a letter to Julie)",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c23p001-c23p001",
+   "mode": "letter",
+   "note": "Anrede 'Liebe Julie!'"
+  },
+  {
+   "paras": "c23p002-c23p002",
+   "mode": "fear",
+   "note": "nächtliche Kontrollgänge, Birnbaum 'als stünde da jemand'"
+  },
+  {
+   "paras": "c23p003-c23p009",
+   "mode": "letter",
+   "note": "Briefinhalt: Garten, Grab, Haus, Familie"
+  },
+  {
+   "paras": "c23p010-c23p010",
+   "mode": "fear",
+   "note": "Vorstellung eines Versteckten hinter Wandschirm, Gardine, Sofa"
+  },
+  {
+   "paras": "c23p011-c23p012",
+   "mode": "letter",
+   "note": "Gruß und Unterschrift"
+  }
+ ],
+ "when": {
+  "anchor": "'seit drei Wochen', 'seit dem Juni', 'diesen Sommer', 'ein trockener Herbst', 'Weihnachten'",
+  "relative": [
+   "Der Brief ist im Herbst geschrieben, vor Weihnachten; Marianne bekommt ihr Kind zu Weihnachten; Evelyn hat vorgestern Weintrauben geschickt"
+  ]
+ },
+ "names": [
+  {
+   "name": "Teetje",
+   "who": "unbekannt",
+   "para": "c23p009"
+  },
+  {
+   "name": "Mama",
+   "who": "die verstorbene Mutter von Agnes Elisabeth und Julie",
+   "para": "c23p003"
+  },
+  {
+   "name": "Mutter",
+   "who": "Mama",
+   "para": "c23p007"
+  },
+  {
+   "name": "Nortorf",
+   "who": "unbekannt",
+   "para": "c23p004"
+  },
+  {
+   "name": "der junge Mann",
+   "who": "unbekannt; soll bei Stockmanns bekannt sein",
+   "para": "c23p005"
+  }
+ ],
+ "reveals": [],
+ "knowledge": [
+  {
+   "para": "c23p005",
+   "who": "Onkel Wilhelm",
+   "act": "knows",
+   "what": "dass Julie mit einem jungen Mann ins Museum geht"
+  }
+ ],
+ "secrets": [],
+ "states": [
+  {
+   "para": "c23p002",
+   "who": "Rosenbeet",
+   "change": "wird durch Begonien ersetzt"
+  },
+  {
+   "para": "c23p003",
+   "who": "Heliotropen",
+   "change": "werden dürr"
+  },
+  {
+   "para": "c23p003",
+   "who": "Katze",
+   "change": "ist sehr gealtert"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c23p003",
+   "who": "Agnes Elisabeth",
+   "of": "Mamas Abneigung gegen Verbenen",
+   "says": "Mama mochte Verbenen nie leiden; Agnes hatte sie deshalb wieder aufgegeben"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c23p002",
+   "act": "opens",
+   "what": "Frage, ob Julie Birnen haben möchte: 'Soll ich Dir vielleicht welche schicken?'"
+  },
+  {
+   "para": "c23p003",
+   "act": "opens",
+   "what": "Frage nach Heinrich Craners Familienstand"
+  },
+  {
+   "para": "c23p005",
+   "act": "opens",
+   "what": "Onkel Wilhelms Sorge um den jungen Mann"
+  },
+  {
+   "para": "c23p006",
+   "act": "opens",
+   "what": "Frage, ob Julie zu Weihnachten nach Hause kommt"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c23p005",
+   "what": "Julie hat den jungen Mann vielleicht bei Stockmanns kennengelernt, wie Agnes annimmt"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Agnes Elisabeth",
+   "traits": "redselig, mit Ausrufen und Fragen, springt zwischen Themen, ängstlich, mit Diminutiven und Verniedlichungen"
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c23p003",
+   "what": "Mama und Mutter werden für dieselbe verstorbene Mutter verwendet"
+  },
+  {
+   "para": "c23p006",
+   "what": "Teetje bleibt unerklärt: ein Name ohne Zuordnung (Person oder Tier?)"
+  },
+  {
+   "para": "c23p010",
+   "what": "Der Brief endet in einer angstvollen Vorstellung, die zur Vorgeschichte der Briefschreiberin passt"
+  }
+ ]
+}

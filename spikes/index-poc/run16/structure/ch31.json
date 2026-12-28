@@ -1,0 +1,72 @@
+{"chapter": "c31", "title": "XXXI",
+ "pov": "Julie (personale Erzählsicht, Julies Blick)",
+ "pov_slips": [
+  {"para": "c31p051", "what": "Der Erzähler deutet Agnes Elisabeths Lachen als Ausdruck ihrer Einsamkeit, was Julie so nicht wissen kann"}
+ ],
+ "segments": [
+  {"paras": "c31p001-c31p065", "mode": "real", "note": "Ankunft und Gespräch im Garten am Nachmittag"},
+  {"paras": "c31p066", "mode": "imagined", "note": "Julie stellt sich vor, wie Peter die Szene malen würde"},
+  {"paras": "c31p067-c31p091", "mode": "real", "note": "Gespräch unter der Linde; endet mit Julies Gefühl, ausgeschlossen zu sein"},
+  {"paras": "c31p092", "mode": "real", "note": "Trennung durch Sternchenzeile; neuer Abschnitt am Abend"},
+  {"paras": "c31p093-c31p121", "mode": "real", "note": "Abend und Nacht: Laden, verschlossene Tür, Laken im Garten, Julie legt sich schlafen"}
+ ],
+ "when": {"anchor": "einem Sommertag; Dielenuhr schlägt halb fünf (c31p011); Abend mit schmaler Mondsichel (c31p093); Nacht (c31p121)",
+          "relative": ["Die Rückkehr Julies liegt vor den Ereignissen dieses Kapitels; das Kapitel endet in derselben Nacht, in der Julie ankommt"]},
+ "names": [
+  {"name": "Teetje", "who": "Hinrich Teetje", "para": "c31p002"},
+  {"name": "der Mann am Fenster", "who": "unknown", "para": "c31p017"},
+  {"name": "Gertelmanns", "who": "Gertelmann", "para": "c31p027"},
+  {"name": "der alte Hektor", "who": "Hund im Haus (Tier, kein Mensch)", "para": "c31p011"},
+  {"name": "Mama", "who": "Mutter von Julie und Agnes Elisabeth (nicht namentlich genannt)", "para": "c31p090"}
+ ],
+ "reveals": [
+  {"para": "c31p096", "what": "Agnes Elisabeth fühlt sich nur hinter verschlossenen Läden und Türen sicher; sie hat Angst vor etwas, das im Haus oder Garten ist"}
+ ],
+ "knowledge": [
+  {"para": "c31p015", "who": "Hinrich Teetje", "act": "knows", "what": "Agnes Elisabeth ist heute noch nicht auf dem Kirchhof gewesen"},
+  {"para": "c31p049", "who": "Agnes Elisabeth", "act": "knows", "what": "Es geht manchmal jemand durch den Garten"},
+  {"para": "c31p050", "who": "Julie", "act": "does not know", "what": "Wer durch den Garten geht; Julie vermutet Teetje"},
+  {"para": "c31p057", "who": "Agnes Elisabeth", "act": "knows", "what": "Ein Mann hat um Evelyn angehalten"},
+  {"para": "c31p084", "who": "Agnes Elisabeth", "act": "knows", "what": "Julies Entscheidung (Wenn Julie es so will) ist Marianne bekannt, weil Agnes es ihr gesagt hat"},
+  {"para": "c31p096", "who": "Agnes Elisabeth", "act": "acts on", "what": "Sie schließt die Läden, weil man so sicherer ist"},
+  {"para": "c31p105", "who": "Julie", "act": "acts on", "what": "Sie will Agnes Elisabeth nach dem Seltsamen fragen und ihr helfen"}
+ ],
+ "secrets": [
+  {"para": "c31p108", "what": "Agnes Elisabeth ist in ihrem verschlossenen Zimmer; drinnen springt jemand auf", "seen_by": ["Julie (nur gehört, nicht gesehen)"]},
+  {"para": "c31p094", "what": "Agnes Elisabeth schlägt in der Dunkelheit Julies Laden zu, ohne dass Julie es erwartet hat", "seen_by": ["Julie"]}
+ ],
+ "states": [
+  {"para": "c31p009", "who": "Malvenstöcke", "change": "blaßrosa Malven sind verschwunden; nur dunkelrote bleiben"},
+  {"para": "c31p020", "who": "Agnes Elisabeth", "change": "ist voller und schöner geworden (seit Julies letztem Besuch)"},
+  {"para": "c31p051", "who": "Agnes Elisabeth", "change": "lacht nicht mehr so, wie sie früher gelacht hat"},
+  {"para": "c31p031", "who": "Agnes Elisabeth", "change": "schläft nicht mehr in ihrem Zimmer"}
+ ],
+ "recalls": [
+  {"para": "c31p065", "who": "Agnes Elisabeth", "of": "früher abends Evelyns Haar einflechten", "says": "Sie hat Evelyn früher abends das Haar geflochten"},
+  {"para": "c31p027", "who": "Agnes Elisabeth", "of": "Schlittschuhlaufen mit Julie", "says": "Die Schwestern kehrten beim Schlittschuhlaufen bei Gertelmanns ein"},
+  {"para": "c31p090", "who": "Agnes Elisabeth", "of": "Mamas Umgang mit Schuld", "says": "Mama bat ebenfalls gern um Verzeihung, damit alles wieder in Ordnung war"},
+  {"para": "c31p016", "who": "Julie", "of": "ihr Zimmer im Elternhaus, früher bewohnt", "says": "Das Zimmer ist ihr fremd geworden, obwohl es ihres ist"}
+ ],
+ "threads": [
+  {"para": "c31p023", "act": "opens", "what": "Unkraut im Garten; Julie schlägt vor, es morgen zu jäten"},
+  {"para": "c31p054", "act": "opens", "what": "Evelyn kommt bald zurück"},
+  {"para": "c31p105", "act": "opens", "what": "Julie will mit Agnes Elisabeth über das Seltsame reden und ihr helfen"},
+  {"para": "c31p114", "act": "opens", "what": "Julie: Wenn du mich brauchst, weckst du mich"},
+  {"para": "c31p120", "act": "opens", "what": "Peters Aquarelle sollen morgen aufgehängt werden"}
+ ],
+ "unshown": [
+  {"para": "c31p057", "what": "Der Heiratsantrag an Evelyn, auf den Agnes Elisabeth anspielt, wird nicht gezeigt"},
+  {"para": "c31p084", "what": "Das Gespräch zwischen Agnes Elisabeth und Marianne über Julie wird nur erwähnt"},
+  {"para": "c31p017", "what": "Der Mann am Fenster ist schon zuvor im Garten aufgetreten (Julie erkennt ihn als den, der noch da ist)"}
+ ],
+ "voice": [
+  {"who": "Hinrich Teetje", "traits": "barsch, plattdeutsch gefärbt; kurze Ausrufe (Hä, wa; Narrnkram; Man too)"},
+  {"who": "Gesche", "traits": "unterwürfig; plattdeutsche Halbsätze"},
+  {"who": "Agnes Elisabeth", "traits": "kurze, ausweichende Antworten; stockende Sätze mit Gedankenstrichen und Auslassungen; oft Gegenfragen ausweichend"},
+  {"who": "Julie", "traits": "höflich, fragend; korrigiert sich nicht, geht Themen ohne Druck nach"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c31p017", "what": "Die Stimme am Fenster bleibt ungenannt; der Mann wird im Text nicht eindeutig identifiziert"},
+  {"para": "c31p096", "what": "Agnes Elisabeth sagt, es sei nicht mehr wie früher, aber der Grund wird nicht erklärt"}
+ ]}

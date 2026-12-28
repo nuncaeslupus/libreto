@@ -1,0 +1,121 @@
+{
+ "chapter": "c04",
+ "title": "IV",
+ "pov": "third person: Lukas Allm",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c04p001-c04p058",
+   "mode": "real",
+   "note": "durchgehend erzählt, Sonntag im Heidedorf; keine Traum- oder Erinnerungsmarker"
+  }
+ ],
+ "when": {
+  "anchor": "Es war heute ja Sonntag (c04p055)",
+  "relative": [
+   "spielt am Sonntag vor dem Mittagessen, nach der Privatstunde mit Evelyn (c04p007)"
+  ]
+ },
+ "names": [
+  {
+   "name": "der Lehrer",
+   "who": "Lukas Allm",
+   "para": "c04p001"
+  },
+  {
+   "name": "Fräulein Hellwege",
+   "who": "Evelyn Hellwege",
+   "para": "c04p032"
+  },
+  {
+   "name": "Eva",
+   "who": "Evelyn Hellwege",
+   "para": "c04p023"
+  },
+  {
+   "name": "die Kleine",
+   "who": "Evelyn Hellwege",
+   "para": "c04p023"
+  },
+  {
+   "name": "die alte Frau",
+   "who": "Lukas' Mutter",
+   "para": "c04p011"
+  },
+  {
+   "name": "der Fremde",
+   "who": "unknown",
+   "para": "c04p030"
+  },
+  {
+   "name": "Die Fräuleins",
+   "who": "Evelyn Hellwege und Fräulein Julie",
+   "para": "c04p034"
+  }
+ ],
+ "reveals": [],
+ "knowledge": [
+  {
+   "para": "c04p037",
+   "who": "Lukas Allm",
+   "act": "knows",
+   "what": "wo das Haus der Hellweges liegt"
+  },
+  {
+   "para": "c04p039",
+   "who": "Lukas Allm",
+   "act": "knows",
+   "what": "die Fräuleins machen nur bei Regen und Sturm Ausflüge"
+  },
+  {
+   "para": "c04p052",
+   "who": "Lukas Allm",
+   "act": "knows",
+   "what": "der Fremde wird bei Hellweges von ihm sprechen (vermutet)"
+  }
+ ],
+ "secrets": [],
+ "states": [
+  {
+   "para": "c04p003",
+   "who": "Lukas Allm",
+   "change": "wird krank (in der Stadt)"
+  },
+  {
+   "para": "c04p025",
+   "who": "Evelyn Hellwege",
+   "change": "hat keinen Vater und keine Mutter mehr"
+  }
+ ],
+ "recalls": [],
+ "threads": [
+  {
+   "para": "c04p030",
+   "act": "opens",
+   "what": "ein fremder Mann sucht Fräulein Hellwege"
+  },
+  {
+   "para": "c04p052",
+   "act": "opens",
+   "what": "Lukas hofft, dass Marianne an ihn erinnert wird"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c04p005",
+   "what": "Lukas gab seine Studien für das höhere Lehrfach auf, der Mutter zuliebe"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Lukas Allm",
+   "traits": "bemüht gebildet, belehrend, Fachwörter und Fremdwörter (Antithese, Literatur), gutmütig-schwerfällig"
+  },
+  {
+   "who": "Lukas' Mutter",
+   "traits": "mütterlich, kurze Fragen, einfache Redeweise, leicht vorwurfsvoll"
+  }
+ ],
+ "draft": [],
+ "oddities": []
+}

@@ -1,0 +1,81 @@
+{"chapter": "c01", "title": "I",
+ "pov": "dritte Person, Erzähler mit wechselnder Sicht; zuletzt Agnes Elisabeth",
+ "pov_slips": [
+  {"para": "c01p042", "what": "Erzähler deutet die Träume beider Mädchen, Evelyns Jenseits und Mariannes Gegenwart, von außen"},
+  {"para": "c01p060", "what": "Julie wird von außen bewertet ('Aber Julie war nicht eitel ...?'), ohne eigene Sicht"}
+ ],
+ "segments": [
+  {"paras": "c01p001-c01p137", "mode": "real", "note": "Abend im Haus am Tag des Begräbnisses; Gespräch der Schwestern am Sarg und beim Abendbrot"},
+  {"paras": "c01p010-c01p040", "mode": "imagined", "note": "Evelyns Vorstellung des eigenen Begräbnisses und des Himmels, in ihren Worten (c01p025, c01p034)"},
+  {"paras": "c01p083-c01p083", "mode": "told", "note": "Gesche Margret spricht Plattdeutsch und richtet Grüße aus"},
+  {"paras": "c01p115-c01p123", "mode": "letter", "note": "Vorgelesener Brief mit dem Datum '17. Oktober', unterschrieben 'Agnes'"},
+  {"paras": "c01p138-c01p153", "mode": "real", "note": "Nacht; 'Nun war das ganze Haus eingeschlafen' (c01p139)"}
+ ],
+ "when": {"anchor": "Begräbnis am folgenden Tag ('morgen sollte sie das Landhaus verlassen', c01p002; 'wir nehmen drei große Platten', c01p085); Frau Hellwege starb 'am Dienstag' (c01p002)",
+          "relative": ["Der Abend liegt vor dem Begräbnis, am Tag nach dem Tod am Dienstag (c01p002)", "Die Briefe im Schreibtisch stammen aus Frau Hellwegs Mädchenzeit; 'Mein lieber Ernst, 26. Juni' ist ein früher Brautbrief (c01p103)"]},
+ "names": [
+  {"name": "Mama", "who": "Frau Hellwege", "para": "c01p011"},
+  {"name": "Muttel", "who": "Frau Hellwege", "para": "c01p011"},
+  {"name": "Muttchen", "who": "Frau Hellwege", "para": "c01p089"},
+  {"name": "Papa", "who": "Rechtsanwalt Hellwege", "para": "c01p033"},
+  {"name": "Tante Laura", "who": "unknown", "para": "c01p025"},
+  {"name": "Vormund", "who": "unknown", "para": "c01p141"},
+  {"name": "die alte Katze", "who": "Miese", "para": "c01p144"},
+  {"name": "Gesch Margret", "who": "Gesche Margret", "para": "c01p082"},
+  {"name": "Fro Klattenberg", "who": "Frau Klattenberg", "para": "c01p083"},
+  {"name": "die alte Nortorf", "who": "Die alte Nortorf", "para": "c01p141"},
+  {"name": "Agnes", "who": "unknown", "para": "c01p123"}
+ ],
+ "reveals": [
+  {"para": "c01p091", "what": "Agnes Elisabeth fühlt sich nun als Evelyns Mutter; die Mutter ist tot und die Verantwortung geht an sie über"},
+  {"para": "c01p135", "what": "Frau Hellwege ist in dem Bett gestorben, in dem Julie jetzt schlafen will"}
+ ],
+ "knowledge": [
+  {"para": "c01p069", "who": "Agnes Elisabeth", "act": "knows", "what": "Julie findet das Tischtuch hübscher"},
+  {"para": "c01p078", "who": "Agnes Elisabeth", "act": "knows", "what": "Tante Laura wurde bereits verletzt, weil die Schwestern sie nicht hier haben wollen"},
+  {"para": "c01p103", "who": "Julie", "act": "knows", "what": "Frau Hellwege hat früher an Ernst geschrieben, einen Brautbrief"},
+  {"para": "c01p114", "who": "Agnes Elisabeth", "act": "knows", "what": "Der Brief vom 17. Oktober enthält die Aussage über Schönheit"},
+  {"para": "c01p073", "who": "Evelyn", "act": "knows", "what": "Marianne liest abends über Teintpflege und braut Salben"}
+ ],
+ "secrets": [
+  {"para": "c01p107", "what": "Die Briefe der Mutter lesen, ohne dass es erlaubt ist", "seen_by": []},
+  {"para": "c01p142", "what": "Agnes Elisabeth weint allein in der Nacht bei dem Sarg", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c01p024", "who": "Frau Hellwege", "change": "ist tot"},
+  {"para": "c01p011", "who": "Frau Hellwege", "change": "liegt im Sarg, auf der Diele"},
+  {"para": "c01p024", "who": "Der Sarg", "change": "wird verschlossen und nach dem Begräbnis weggetragen (in Evelyns Vorstellung)"},
+  {"para": "c01p137", "who": "Evelyn", "change": "verspricht frische Blumen für den Sarg am nächsten Tag"}
+ ],
+ "recalls": [
+  {"para": "c01p108", "who": "Agnes Elisabeth", "of": "Frau Hellwege las den Töchtern aus ihren Briefen vor", "says": "Die Mutter hat manchmal daraus vorgelesen; so war sie nicht, die Briefe zu verbrennen"},
+  {"para": "c01p089", "who": "Agnes Elisabeth", "of": "Frau Hellwegs Tod", "says": "Das Muttchen hatte Schmerzen, jetzt hat es Ruhe"}
+ ],
+ "threads": [
+  {"para": "c01p137", "act": "opens", "what": "Evelyn verspricht, am nächsten Morgen frische Blumen zu bringen"},
+  {"para": "c01p114", "act": "opens", "what": "Der Brief vom 17. Oktober wird gelesen; die Antwort an Ernst ('Schreibe mir bald') bleibt offen (c01p122)"},
+  {"para": "c01p085", "act": "opens", "what": "Drei große Platten Botterkoken für das Begräbnis"},
+  {"para": "c01p070", "act": "opens", "what": "Das Abendessen ohne Tischtuch; die Kleider für das Begräbnis sind noch nicht geklärt (c01p080, c01p081)"},
+  {"para": "c01p103", "act": "opens", "what": "Die Briefe der Mutter, die Julie ordnet und verbrennen will (c01p107)"}
+ ],
+ "unshown": [
+  {"para": "c01p002", "what": "Das Landhaus war Wohnsitz; die Familie soll es morgen verlassen"},
+  {"para": "c01p091", "what": "Die Kinder hatten bereits Erfahrung mit dem Leben nach dem Tod des Vaters (als 'Vaters Tod' erwähnt)"},
+  {"para": "c01p080", "what": "Der Tod des Vaters war vorher; sein Kleid wird getragen"}
+ ],
+ "voice": [
+  {"who": "Gesche Margret", "traits": "Plattdeutsch, mit 'ik', 'schall', 'Fro', 'denn'"},
+  {"who": "Evelyn", "traits": "kindlich, verspielt, sprunghaft; redet in Träumen vom Himmel; 'Muttel'"},
+  {"who": "Marianne", "traits": "träge und derb ('Schmutzkram', 'Pfui'); 'Mama' und 'Papa'"},
+  {"who": "Julie", "traits": "spitz und ironisch; spricht über Schönheit; ordnet die Briefe"},
+  {"who": "Agnes Elisabeth", "traits": "ruhig, sanft, mütterlich; kürzere Sätze; 'Muttchen'"}
+ ],
+ "draft": [
+  {"para": "c01p060", "what": "'Aber Julie war nicht eitel ...?' endet mit Fragezeichen nach der Auslassung; abgebrochen oder Zweifel des Erzählers"}
+ ],
+ "oddities": [
+  {"para": "c01p002", "what": "'mit ihren vier Töchtern Sommer und Winter' - Sommer und Winter sind keine der vier Töchter (Evelyn, Marianne, Agnes Elisabeth, Julie); unklar, ob es ein Satzfehler ist"},
+  {"para": "c01p116", "what": "Brief ist mit 'Agnes' unterschrieben (c01p123); Agnes Elisabeth ist die Tochter, nicht die Schreiberin, und der Brief stammt aus Mädchenzeiten der Mutter; Verfasserin wird als Frau Hellwege angenommen, ist aber nicht ausdrücklich genannt"},
+  {"para": "c01p103", "what": "Frau Hellwegs erster Brautbrief an 'Ernst'; der Rechtsanwalt Hellwege ist nicht genannt als Ernst; Ernst bleibt unklar"},
+  {"para": "c01p024", "what": "Marianne sagt, die Toten würden in einen Deckel genagelt, Evelyn spricht vom 'Pastor' nur in der Vorstellung; Pastor tritt nicht real auf"}
+ ]}

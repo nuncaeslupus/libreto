@@ -1,0 +1,75 @@
+{"chapter": "c02", "title": "II",
+ "pov": "dritte Person, Erzähler; zuerst im Zimmer bei den Schwestern, dann Blick auf Craner und Sophie unterwegs",
+ "pov_slips": [
+  {"para": "c02p008", "what": "Julie wird als Sprecherin von Gedanken über ihre eigene Trauer wiedergegeben; der Erzähler kennt ihre innere Freude beim Begräbnis"}
+ ],
+ "segments": [
+  {"paras": "c02p001-c02p002", "mode": "real", "note": "Zimmer am Tag des Begräbnisses; Glocke zu Frau Hellweges Begräbnis"},
+  {"paras": "c02p003-c02p078", "mode": "real", "note": "Besuch von Craner, Sophie und Laura Bassemann im Haus"},
+  {"paras": "c02p079-c02p100", "mode": "real", "note": "Weg zur Bahn durch das Dorf und die Heide; Abfahrt"}
+ ],
+ "when": {"anchor": "Tag des Begräbnisses (c02p002, c02p008); 'Ostern' (c02p068); Kündigung 'am 1. Juli', Vertrag 'zum Oktober' (c02p034)",
+          "relative": ["Die Szene liegt unmittelbar nach dem Begräbnis, also nach dem Abend in c01 (c02p008 'Sarg hinuntergelassen')", "Der Besuch findet vor Ostern statt (c02p068)"]},
+ "names": [
+  {"name": "Onkel Wilhelm", "who": "Wilhelm Craner", "para": "c02p035"},
+  {"name": "Herr Craner", "who": "Wilhelm Craner", "para": "c02p048"},
+  {"name": "der Rechtsanwalt", "who": "Wilhelm Craner", "para": "c02p088"},
+  {"name": "Tante Sophie", "who": "Sophie Craner", "para": "c02p024"},
+  {"name": "Tante Laura", "who": "Laura Bassemann", "para": "c02p004"},
+  {"name": "Fräulein Bassemann", "who": "Laura Bassemann", "para": "c02p098"},
+  {"name": "Moorkatzen", "who": "Die Schwestern", "para": "c02p076"},
+  {"name": "der Vormund", "who": "Wilhelm Craner", "para": "c02p024"},
+  {"name": "der junge Klattenberg", "who": "Der junge Klattenberg", "para": "c02p008"},
+  {"name": "die kleine Maschine", "who": "Die Sekundärbahn", "para": "c02p100"}
+ ],
+ "reveals": [
+  {"para": "c02p088", "what": "Craner hatte Frau Hellwege vergeblich geraten, die Kinder nicht auf dem Land zu lassen; sie hing am kleinen Haus"},
+  {"para": "c02p068", "what": "Frau Hellwege hatte versprochen, dass Evelyn Ostern bei Sophie Craner zu Besuch kommt"}
+ ],
+ "knowledge": [
+  {"para": "c02p008", "who": "Julie", "act": "knows", "what": "Der Schullehrer und Marianne hatten ein Gespräch; Julie beobachtete es"},
+  {"para": "c02p088", "who": "Wilhelm Craner", "act": "knows", "what": "Frau Hellwege wollte die Kinder nicht in der Einsamkeit halten; er hatte es ihr gesagt"},
+  {"para": "c02p087", "who": "Laura Bassemann", "act": "knows", "what": "Julie ist von Agnes Elisabeths Ideen angesteckt"},
+  {"para": "c02p034", "who": "Wilhelm Craner", "act": "knows", "what": "Das Stadthaus ist vermietet, der Vertrag läuft zum Oktober ab"}
+ ],
+ "secrets": [
+  {"para": "c02p011", "what": "Marianne führt ein Gespräch mit dem Schullehrer, das sie den anderen verschweigt", "seen_by": ["Julie"]}
+ ],
+ "states": [
+  {"para": "c02p008", "who": "Der Sarg", "change": "wird in die Grube hinabgelassen"},
+  {"para": "c02p053", "who": "Die Schwestern", "change": "bleiben allein im Haus; keine Hausdame, keine Tante als Mutterersatz"},
+  {"para": "c02p034", "who": "Das Haus in der Stadt", "change": "wird möglicherweise zum Oktober frei oder gekündigt (Kündigung bis 1. Juli)"},
+  {"para": "c02p089", "who": "Agnes Elisabeth", "change": "soll nach Sophies Meinung heiraten (als beste Lösung genannt)"}
+ ],
+ "recalls": [
+  {"para": "c02p088", "who": "Wilhelm Craner", "of": "Craner hatte Frau Hellwege gebeten, die Kinder nicht im Landhaus zu lassen", "says": "Sie hat es nicht getan; sie konnte nicht vom kleinen Haus lassen"},
+  {"para": "c02p068", "who": "Sophie Craner", "of": "Frau Hellwege hatte Evelyns Ostern-Besuch zugesagt", "says": "Deine Mama hat es mir noch versprochen"}
+ ],
+ "threads": [
+  {"para": "c02p068", "act": "opens", "what": "Evelyn soll Ostern bei Tante Sophie zu Besuch kommen; Evelyn nickt"},
+  {"para": "c02p051", "act": "opens", "what": "Eine Hausdame für die Schwestern wird verlangt; die Sache wird aufgeschoben"},
+  {"para": "c02p034", "act": "opens", "what": "Stadthaus: Kündigung bis 1. Juli; Wohnen im Winter in der Stadt wegen Evelyns Stunden"},
+  {"para": "c02p074", "act": "opens", "what": "Craner schickt Papiere zum Unterschreiben, vielleicht mit seinem Bruder"},
+  {"para": "c02p067", "act": "opens", "what": "Agnes Elisabeth will oft herauskommen und nach den Schwestern sehen"},
+  {"para": "c02p047", "act": "opens", "what": "Craner fragt nach dem Verlangen nach Konzerten; ungeklärt"},
+  {"para": "c02p073", "act": "opens", "what": "Was mit Mamas alten Sachen geschehen soll, ist noch nicht überlegt (c02p072)"}
+ ],
+ "unshown": [
+  {"para": "c02p002", "what": "Die Beerdigung selbst fand am Vortag, wie c01 ankündigt, statt; die Glocke läutete zu Frau Hellweges Begräbnis"},
+  {"para": "c02p088", "what": "Craner hatte früher Frau Hellwege gewarnt; die Vorgeschichte wird nur berichtet"}
+ ],
+ "voice": [
+  {"who": "Wilhelm Craner", "traits": "gutmütig, belehrend, Vorwürfe mit 'na ja', 'ihr seid sonderbare Geschöpfe'; Rechtsanwalt"},
+  {"who": "Laura Bassemann", "traits": "geschwätzig, empört; 'Aber Herr Craner!'; Fräulein"},
+  {"who": "Sophie Craner", "traits": "herzlich, begütigend, ruhig"},
+  {"who": "Julie", "traits": "spitz und ironisch; 'Weinen macht hungrig!'"},
+  {"who": "Marianne", "traits": "ungezogen und träge; 'W--w--was?'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c02p088", "what": "Craner wird als 'der Rechtsanwalt' bezeichnet, während c01 Rechtsanwalt Hellwege als verstorbenen Vater nennt; in c02 ist das Craner und nicht Hellwege"},
+  {"para": "c02p024", "what": "Craner ist in c01 nur als 'Vormund' erwähnt; in c02 erhält er den Namen Wilhelm Craner ('Onkel Wilhelm')"},
+  {"para": "c02p087", "what": "Laura Bassemann nennt Sophie 'Sophie Craner'; die Schwestern nennen Laura 'Tante Laura', Craner als 'Onkel Wilhelm'"},
+  {"para": "c02p008", "what": "Julie spricht vom 'Schullehrer' und vom 'Lehrer' (c02p046), beides für denselben Mann"},
+  {"para": "c02p024", "what": "Sophie Craner als 'Tante Sophie', 'die Frau des Vormundes'; im Gespräch heißt sie auch 'Sophie'"}
+ ]}

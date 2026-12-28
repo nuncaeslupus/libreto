@@ -1,0 +1,37 @@
+{"chapter": "c16", "title": "XVI",
+ "pov": "dritte Person, nah an Heinrich Craner",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c16p001-c16p002", "mode": "real", "note": "Gegenwart: Craner erhält die Karte und denkt an Julies Ankunft"},
+  {"paras": "c16p003-c16p004", "mode": "memory", "note": "Rückblick auf die Abkehr von Agnes Elisabeth: 'In Wirklichkeit hatte sich dieser Vorgang übrigens noch etwas anders abgespielt'"},
+  {"paras": "c16p005", "mode": "real", "note": "Craners gesellschaftliches Leben in der Gegenwart"}
+ ],
+ "when": {"anchor": "am siebzehnten Mai mittags (Julies Ankunft); 'Zum ersten Male seit sechs Jahren' als Rückblick, 'seit einigen Wochen' für das Interesse an der Bankierstochter", "relative": ["Vor Julies Ankunft am 17. Mai; die Werbung um Agnes Elisabeth lag im Winter, also vor dem Frühling"]},
+ "names": [
+  {"name": "Heinrich", "who": "Heinrich Craner", "para": "c16p002"},
+  {"name": "sein Bruder", "who": "unknown", "para": "c16p001"},
+  {"name": "Julie", "who": "Julie Hellwege", "para": "c16p001"}
+ ],
+ "reveals": [
+  {"para": "c16p004", "what": "Craners Abkehr von Agnes Elisabeth hatte äußere Gründe, nicht nur ihre Eigenschaften"}
+ ],
+ "knowledge": [
+  {"para": "c16p002", "who": "Heinrich Craner", "act": "knows", "what": "seine Werbung um Agnes Elisabeth; er vermutet, dass Julie davon weiß"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c16p003", "who": "Heinrich Craner", "change": "Liebe zu Agnes Elisabeth wird zur Enttäuschung, Gleichgültigkeit noch nicht erreicht"}
+ ],
+ "recalls": [
+  {"para": "c16p003", "who": "Heinrich Craner", "of": "Agnes Elisabeths Vertröstung auf eine spätere Zeit", "says": "sie vertröstete ihn um der Geschwister willen auf eine spätere Zeit"}
+ ],
+ "threads": [
+  {"para": "c16p001", "act": "opens", "what": "Julies Ankunft am siebzehnten Mai und Craners Abholung"},
+  {"para": "c16p005", "act": "opens", "what": "Craners Interesse an der Tochter eines Bankiers"}
+ ],
+ "unshown": [
+  {"para": "c16p002", "what": "die Werbung um Agnes Elisabeth während des Winters, nicht gezeigt"}
+ ],
+ "voice": [],
+ "draft": [],
+ "oddities": []}

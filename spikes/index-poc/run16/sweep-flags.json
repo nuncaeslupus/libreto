@@ -1,0 +1,175 @@
+[
+ {
+  "entity": "agnes",
+  "paras": [
+   "c02p061",
+   "c12p029"
+  ],
+  "what": "Agnes Elisabeth sagt, sie sei sechsundzwanzig; später werden ihr im Gespräch mit Craner dreiundzwanzig Jahre zugeschrieben.",
+  "confidence": "high"
+ },
+ {
+  "entity": "agnes",
+  "paras": [
+   "c21p018",
+   "c34p015"
+  ],
+  "what": "Agnes Elisabeth ist die Älteste der Hellwege-Schwestern, später heißt Marianne »die älteste der vier Schwestern«.",
+  "confidence": "high"
+ },
+ {
+  "entity": "sarg",
+  "paras": [
+   "c01p049",
+   "c34p012"
+  ],
+  "what": "Die Raupe von Mamas Sarg trägt Marianne in den Garten; später erinnert Evelyn daran, Julie habe es getan.",
+  "confidence": "high"
+ },
+ {
+  "entity": "frau-marie-grubbe",
+  "paras": [
+   "c07p008",
+   "c14p007"
+  ],
+  "what": "Evelyns Buch »Frau Marie Grubbe« ist erst grün, später »das rote Buch«.",
+  "confidence": "high"
+ },
+ {
+  "entity": "nora",
+  "paras": [
+   "c12p008",
+   "c22p003",
+   "c22p006"
+  ],
+  "what": "Das daheimgebliebene Kind von Tante Sophie heißt Rena, dann »ihre kleine Nora«.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "pension-am-savignyplatz",
+  "paras": [
+   "c16p001",
+   "c26p054"
+  ],
+  "what": "Julies Pension liegt erst am Nollendorfplatz, später (mit denselben Mitbewohnerinnen) am Savignyplatz.",
+  "confidence": "high"
+ },
+ {
+  "entity": "fraeulein-thekla-bassemann",
+  "paras": [
+   "c02p020",
+   "c15p039"
+  ],
+  "what": "Die Tante Fräulein Bassemann heißt Laura, später Thekla.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "hektor",
+  "paras": [
+   "c27p052",
+   "c31p011"
+  ],
+  "what": "Hektor wird als damals gestorben erinnert, später läuft »der alte Hektor« Julie im Elternhaus entgegen.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "julie",
+  "paras": [
+   "c01p049",
+   "c34p012"
+  ],
+  "what": "Marianne trägt die Raupe von Mamas Sarg in den Garten; Evelyn erinnert sich, Julie habe das getan.",
+  "confidence": "high"
+ },
+ {
+  "entity": "julie",
+  "paras": [
+   "c16p001",
+   "c26p054"
+  ],
+  "what": "Julies Berliner Pension liegt am Nollendorfplatz, später am Savignyplatz (kein Umzug in den Angaben erkennbar).",
+  "confidence": "medium"
+ },
+ {
+  "entity": "marianne",
+  "paras": [
+   "c06p079",
+   "c13p006"
+  ],
+  "what": "Verlobung mit Lukas Allm: einmal am 5. August in der Heide, dann ist der Verlobungstag der dritte Juni.",
+  "confidence": "high"
+ },
+ {
+  "entity": "marianne",
+  "paras": [
+   "c06p079",
+   "c34p015"
+  ],
+  "what": "Marianne ist einmal die dritte Tochter Hellwege, dann die älteste der vier Schwestern.",
+  "confidence": "high"
+ },
+ {
+  "entity": "marianne",
+  "paras": [
+   "c05p029",
+   "c21p028"
+  ],
+  "what": "Marianne hat eine Abneigung gegen alle Ärzte und Karbolgeruch, später hat sie beides von jeher besonders gern.",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c23p004",
+   "c32p030"
+  ],
+  "what": "Mariannes Kind wird zu Weihnachten erwartet, laut Lukas ist es aber erst im März auf die Welt gekommen.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "heinrich",
+  "paras": [
+   "c05p007",
+   "c17p009"
+  ],
+  "what": "Heinrich Craner ist der Bruder von Julies Vormund Wilhelm Craner, später aber nur ein Neffe ihres Vormunds.",
+  "confidence": "high"
+ },
+ {
+  "entity": "heinrich",
+  "paras": [
+   "c05p042",
+   "c08p012",
+   "c16p003"
+  ],
+  "what": "Heinrich kommt aus Südafrika (Kapstadt), es ist aber von seinen Jahren in China die Rede.",
+  "confidence": "high"
+ },
+ {
+  "entity": "schwestern",
+  "paras": [
+   "c12p031",
+   "c34p015"
+  ],
+  "what": "Agnes Elisabeth ist als die Älteste die, die sich für die Schwestern opfert, später ist Marianne die älteste der vier Schwestern.",
+  "confidence": "high"
+ },
+ {
+  "entity": "wilhelm-craner",
+  "paras": [
+   "c05p007",
+   "c17p009"
+  ],
+  "what": "Heinrich Craner ist Wilhelm Craners Bruder, später nur ein Neffe des Vormunds.",
+  "confidence": "high"
+ },
+ {
+  "entity": "stockmann",
+  "paras": [
+   "c05p024",
+   "c20p007"
+  ],
+  "what": "Die Hellweges sind vier Schwestern, in der Abendgesellschaft heißt es aber »Ihr seid ja Ihrer fünf Schwestern«.",
+  "confidence": "high"
+ }
+]

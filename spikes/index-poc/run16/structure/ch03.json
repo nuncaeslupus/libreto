@@ -1,0 +1,70 @@
+{"chapter": "c03", "title": "III",
+ "pov": "dritte Person, Erzähler; wechselt von Julie und den Schwestern (c03p001-p067) zum Pastor am Wohnzimmerfenster (c03p069-p101)",
+ "pov_slips": [
+  {"para": "c03p069", "what": "Der Erzähler gibt die Phantasie des Pastors über die badenden Mädchen wieder, die er nicht sieht ('die er nicht sah')"},
+  {"para": "c03p070", "what": "Julie wird im Wohnzimmer gezeigt und stellt fest, dass der Pastor am Fenster steht; der Erzähler kennt also ihre Wahrnehmung des Fensters"}
+ ],
+ "segments": [
+  {"paras": "c03p001-c03p038", "mode": "real", "note": "Evelyn lernt Verse in Julies Zimmer; Julie liest; Gespräch über Konfirmation"},
+  {"paras": "c03p039-c03p067", "mode": "real", "note": "Garten und Fluss: Schwimmen der Schwestern; der Pastor-Bote kommt"},
+  {"paras": "c03p068-c03p068", "mode": "real", "note": "Zeichen '* * * * *' als Szenentrenner"},
+  {"paras": "c03p069-c03p101", "mode": "real", "note": "Pastor und Julie im Wohnzimmer; ihr Gespräch über Grab und Wiedersehen; 'Ich warte auf Sie'"},
+  {"paras": "c03p102-c03p102", "mode": "real", "note": "Stimmen auf der Diele; Übergang zur nächsten Szene"}
+ ],
+ "when": {"anchor": "Nachmittag bis Abend ('schlug sechs', c03p015; 'Der Abend kam mit nassen Lichtern', c03p079); Konfirmation 'zu Ostern' (c03p094); 'morgen' (c03p011)",
+          "relative": ["Die Szene liegt nach dem Begräbnis; der Pastor kommt 'erst heute wieder den Weg' (c03p074), also nach dem Besuch in c02", "Vor Ostern, dem Konfirmationstermin (c03p094)"]},
+ "names": [
+  {"name": "Herr Pastoor", "who": "Der Pastor", "para": "c03p064"},
+  {"name": "Herr Pastor", "who": "Der Pastor", "para": "c03p071"},
+  {"name": "Fräulein", "who": "Julie", "para": "c03p064"},
+  {"name": "das Mädchen", "who": "unknown", "para": "c03p063"},
+  {"name": "dickes rotes Etwas in blauem Kattunkleid", "who": "unknown", "para": "c03p063"},
+  {"name": "Gesangbuch", "who": "Evelyn", "para": "c03p001"}
+ ],
+ "reveals": [
+  {"para": "c03p069", "what": "Der Pastor beobachtet die badenden Schwestern vom Wohnzimmerfenster aus, unbemerkt von ihnen"},
+  {"para": "c03p089", "what": "Der Pastor hat bisher nicht gewusst, dass Julie nicht an ein Wiedersehen glaubt; sein Interesse an Julie wird sichtbar"}
+ ],
+ "knowledge": [
+  {"para": "c03p070", "who": "Julie", "act": "learns", "what": "Der Pastor steht am Fenster, und unten ist der Fluss; sie sieht, dass er die Schwestern beobachtet haben könnte"},
+  {"para": "c03p089", "who": "Der Pastor", "act": "learns", "what": "Julie glaubt nicht an ein Wiedersehen"},
+  {"para": "c03p020", "who": "Julie", "act": "knows", "what": "Frau Hellwege riet zur Konfirmation und dass man nach Schönheit dort vergeblich sucht"},
+  {"para": "c03p094", "who": "Der Pastor", "act": "knows", "what": "Evelyn soll zu Ostern ihren Glauben vor dem Altar bekennen"}
+ ],
+ "secrets": [
+  {"para": "c03p069", "what": "Der Pastor sieht vom Wohnzimmerfenster aus die badenden Mädchen", "seen_by": []},
+  {"para": "c03p049", "what": "Marianne liegt allein im Wasser und lässt sich treiben, ohne dass die anderen es als besonders sehen", "seen_by": ["Agnes Elisabeth", "Evelyn", "Julie"]}
+ ],
+ "states": [
+  {"para": "c03p084", "who": "Frau Hellwege", "change": "bekommt einen Grabstein mit Name, Geburts- und Todestag (Julies Wunsch)"},
+  {"para": "c03p011", "who": "Evelyn", "change": "muss die Verse am nächsten Tag können"}
+ ],
+ "recalls": [
+  {"para": "c03p020", "who": "Julie", "of": "Julies eigene Konfirmationszeit: sie fragte Mama, warum man konfirmiert wird", "says": "Mama sagte: Tue es trotzdem, du wirst daran erfahren, wie vergeblich es ist, dort nach Schönheit zu suchen"},
+  {"para": "c03p022", "who": "Julie", "of": "Frau Hellwegs Meinung zum Weg des Glücks", "says": "Man muss einmal diesen Weg gehen, um bewusst umkehren zu können"}
+ ],
+ "threads": [
+  {"para": "c03p094", "act": "opens", "what": "Evelyns Glaubensbekenntnis vor dem Altar zu Ostern; der Pastor fürchtet Julies Einfluss"},
+  {"para": "c03p099", "act": "opens", "what": "Der Pastor bietet Julie geistliche Hilfe an: 'Ich warte auf Sie!'"},
+  {"para": "c03p011", "act": "opens", "what": "Evelyn muss die Gesangbuchverse am nächsten Tag können"},
+  {"para": "c03p081", "act": "opens", "what": "Die Sprüche für Frau Hellweges Grabstein sind noch nicht ausgewählt; Julie will nur Name und Daten"},
+  {"para": "c03p089", "act": "opens", "what": "Julies Unglaube an das Wiedersehen wird vom Pastor angezweifelt ('Sie werden wieder davon abkommen')"}
+ ],
+ "unshown": [
+  {"para": "c03p074", "what": "Der Pastor war schon früher bei den Schwestern; er sagt 'erst heute wieder den Weg zu Ihnen'"},
+  {"para": "c03p044", "what": "Marianne hat bereits gelernt, sich einzubinden"}
+ ],
+ "voice": [
+  {"who": "Der Pastor", "traits": "salbungsvoll und höflich; 'Verzeihen Sie'; 'Bekennermut'; 'liebes Fräulein'"},
+  {"who": "Julie", "traits": "ironisch und hochmütig; 'Ich bedarf keiner Erbauung!'"},
+  {"who": "Evelyn", "traits": "kindlich, widerwillig, fromm nachplappernd"},
+  {"who": "Das Mädchen", "traits": "Plattdeutsch: 'Ik hevv em schon jümmer seggt', 'luern'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c03p064", "what": "'Herr Pastoor' ist hier die Anrede des Mädchens, im Text 'der Pastor' (c03p069); Schreibweise schwankt"},
+  {"para": "c03p101", "what": "Im Wohnzimmer hängt ein Kronleuchter; in c01 brannte dort eine Hängelampe (c01p098)"},
+  {"para": "c03p063", "what": "Das Mädchen im blauen Kattunkleid wird nicht namentlich genannt; es könnte Gesche Margret sein, der Text sagt es nicht"},
+  {"para": "c03p014", "what": "Julie liest Browning auf Englisch (c03p017) im Zimmer mit Gesangbuch-Stunde"},
+  {"para": "c03p082", "what": "Der Pastor fragt nach dem Grab einer Mutter; der Leichenstein ist noch nicht gesetzt, die Sprüche sind nur auf einem Zettel"}
+ ]}

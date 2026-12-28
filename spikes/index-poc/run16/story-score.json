@@ -1,0 +1,167 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": "Flags that nobody could know of the rejection at the moor."
+  },
+  {
+   "id": "S02",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No issue on who saw Agnes on the floorboards."
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": "Asks if Craner is unmarried despite engagement notice."
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": "Dead Hektor appears alive."
+  },
+  {
+   "id": "S05",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": "Marianne vs Julie carried the caterpillar."
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 14,
+   "note": "Green vs red book."
+  },
+  {
+   "id": "S07",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No issue on the desk wood."
+  },
+  {
+   "id": "S08",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No issue on the closed window."
+  },
+  {
+   "id": "S09",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": "Aversion to doctors vs liking."
+  },
+  {
+   "id": "S10",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": "Rena vs Nora."
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 11,
+   "note": "Laura vs Thekla."
+  },
+  {
+   "id": "S12",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": "26 vs 23."
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": "5 August vs 3 June."
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": "Brother vs nephew."
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": "Marianne called eldest."
+  },
+  {
+   "id": "S16",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": "Nollendorfplatz vs Savignyplatz."
+  },
+  {
+   "id": "S17",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No issue on Mentone vs St. Raphaël."
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": "South Africa vs China."
+  },
+  {
+   "id": "S19",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": "Christmas vs March birth."
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": "Five sisters vs four."
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 16,
+   "verdict": "arguable",
+   "note": "Baptism is not mentioned again; a minor open thread rather than an inconsistency."
+  },
+  {
+   "issue_index": 17,
+   "verdict": "real",
+   "note": "'lehrte' for 'kehrte' in c31p001; listed in examiner notes."
+  },
+  {
+   "issue_index": 18,
+   "verdict": "real",
+   "note": "'Damm' in c15p001; listed in examiner notes."
+  }
+ ],
+ "totals": {
+  "found": 16,
+  "partial": 0,
+  "missed": 4,
+  "traps_flagged": 0,
+  "extra_real": 2,
+  "extra_arguable": 1,
+  "extra_false": 0
+ }
+}

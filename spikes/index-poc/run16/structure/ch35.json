@@ -1,0 +1,134 @@
+{
+ "chapter": "c35",
+ "title": "XXXV",
+ "pov": "Agnes Elisabeth (innere Wahrnehmung, zunehmende Verwirrung)",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c35p001-c35p016",
+   "mode": "real",
+   "note": "Winterlauf mit den Schwestern, dann allein; Szenenwechsel '* * * * *' in c35p015"
+  },
+  {
+   "paras": "c35p017-c35p058",
+   "mode": "real",
+   "note": "Verwirrung, Erinnerungslücken; Begegnung mit Teetje unter der Eiche"
+  },
+  {
+   "paras": "c35p053-c35p066",
+   "mode": "fear",
+   "note": "Nebel, Ungeheuer, Panik: 'Sie begann zu schreien'"
+  },
+  {
+   "paras": "c35p067-c35p072",
+   "mode": "real",
+   "note": "Graben, Weide, Tod"
+  }
+ ],
+ "when": {
+  "anchor": "'Es war Winter'; 'seit einer Woche Eis'; 'am Sonntag' (c35p007); Mittag vorüber, Sonne geht nach Westen",
+  "relative": [
+   "Winter, nach dem Herbst aus c34; spielt am Sonntag, der Tod am Abend (c36 findet sie am Morgen danach)"
+  ]
+ },
+ "names": [
+  {
+   "name": "das Kind",
+   "who": "Niels",
+   "para": "c35p029"
+  },
+  {
+   "name": "er",
+   "who": "Hinrich Teetje",
+   "para": "c35p036"
+  },
+  {
+   "name": "ein Mensch",
+   "who": "Agnes Elisabeth",
+   "para": "c35p018"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c35p040",
+   "what": "Hinrich Teetje und Agnes Elisabeth haben eine intime Begegnung unter der Eiche; sie erwidert den Kuss"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c35p036",
+   "who": "Hinrich Teetje",
+   "act": "knows",
+   "what": "Er sagt, das habe wohl so sein sollen; er wusste, dass sie kommt"
+  },
+  {
+   "para": "c35p017",
+   "who": "Agnes Elisabeth",
+   "act": "does not know",
+   "what": "Wie ihre Schwestern aussehen und wie sie sprechen"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c35p040",
+   "what": "Hinrich Teetje trägt sie unter die Eiche und küsst sie dort",
+   "seen_by": []
+  }
+ ],
+ "states": [
+  {
+   "para": "c35p072",
+   "who": "Agnes Elisabeth",
+   "change": "stirbt"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c35p018",
+   "who": "Agnes Elisabeth",
+   "of": "ihr früherer Weg über die Wiesen",
+   "says": "Sie lief mit dem Wind, die Sonne zur Rechten, dann an einem Baum vorbei"
+  },
+  {
+   "para": "c35p029",
+   "who": "Agnes Elisabeth",
+   "of": "das Kind, das sie küssen wollte (c34)",
+   "says": "Sie wollte es küssen; jetzt fällt ihr das Kind wieder ein"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c35p013",
+   "act": "opens",
+   "what": "Im nächsten Dorf nach dem Weg fragen; die Heimkehr"
+  },
+  {
+   "para": "c35p029",
+   "act": "opens",
+   "what": "Abendbrot, Gesche und Tischzeug zu Hause: die Heimkehr bleibt offen"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c35p035",
+   "what": "Hinrich Teetje, den sie offenbar kennt; die Vorgeschichte ist nicht gezeigt"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Hinrich Teetje",
+   "traits": "knapp, fatalistisch: 'das hat denn wohl so sein sollen'"
+  },
+  {
+   "who": "Agnes Elisabeth",
+   "traits": "innere Rede mit Auslassungspunkten, Fragen, Wiederholungen"
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c35p018",
+   "what": "Agnes Elisabeth sieht sich selbst als fremden 'Menschen' vor sich; ihre Wahrnehmung ist unzuverlässig"
+  }
+ ]
+}

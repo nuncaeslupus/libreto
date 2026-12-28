@@ -1,0 +1,32 @@
+{"chapter": "c29", "title": "# XXIX",
+ "pov": "third person, an omniscient narrator moving between Julie and Peter, the sisters, and Tante Sophie",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c29p001-c29p010", "mode": "imagined", "note": "extended musical metaphor for the life of Julie and Peter, not a scene"},
+  {"paras": "c29p012-c29p017", "mode": "real", "note": "summary of the sisters' and Tante Sophie's lives in the same metaphor; 'Im Lehrerhaus', 'Als Tante Sophie im April ...'"},
+  {"paras": "c29p019-c29p021", "mode": "imagined", "note": "metaphor of time: the rhythm of winter, then summer"}
+ ],
+ "when": {"anchor": "'An jenem Weihnachtsabend' (c29p007); 'Monate' (c29p007); 'Der Frühling war schon im Lande' (c29p008); 'im April' (c29p016); 'Winter', 'Sommer' (c29p021)",
+          "relative": ["after Christmas, through spring and into summer, as Julie's pregnancy progresses (c29p010)", "Tante Sophie comes home in April (c29p016), after her stay in Mentone"]},
+ "names": [
+  {"name": "Julie und Peter", "who": "Julie and Peter", "para": "c29p005"},
+  {"name": "die Schwestern", "who": "Agnes Elisabeth, Marianne and Evelyn", "para": "c29p012"},
+  {"name": "Tante Sophie", "who": "Tante Sophie", "para": "c29p016"},
+  {"name": "Johannes", "who": "Johannes", "para": "c29p017"}
+ ],
+ "reveals": [{"para": "c29p010", "what": "Julie is expecting a child; the new 'Melodie der Mütterlichkeit' answers the question she asked in chapter XXVIII"}],
+ "knowledge": [{"para": "c29p010", "who": "Julie", "act": "knows", "what": "she is expecting a child"}],
+ "secrets": [],
+ "states": [
+  {"para": "c29p010", "who": "Julie", "change": "becomes a mother"},
+  {"para": "c29p016", "who": "Tante Sophie", "change": "is bound by her subscription for life and cannot give it up"}
+ ],
+ "recalls": [],
+ "threads": [
+  {"para": "c29p016", "act": "opens", "what": "Tante Sophie's subscription for life, which she cannot give up"},
+  {"para": "c29p010", "act": "closes", "what": "Julie's question of whether she will have a child, answered by the new melody"}
+ ],
+ "unshown": [{"para": "c29p015", "what": "the stay in the villa in Mentone, referred to as already known"}],
+ "voice": [],
+ "draft": [],
+ "oddities": []}

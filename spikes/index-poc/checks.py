@@ -54,15 +54,21 @@ def check(work):
     names = Counter()
     where = {}
     for pid, t in paras.items():
-        for w in re.findall(r"(?<![.!?¿¡—]\s)(?<!^)\b[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{2,}", t):
+        for w in re.findall(r"(?<![.!?¿¡—]\s)(?<!^)\b[A-ZÁÉÍÓÚÑÄÖÜÀÈÌÒÙÇ][^\W\d_A-Z]{2,}\b", t):
             if w not in STOP:
                 names[w] += 1; where.setdefault(w, []).append(pid)
     lower = Counter(w for t in paras.values() for w in WORD.findall(t) if w.islower())
+    cast = set()  # names of people and places: in languages that capitalise nouns (German) a
+    res = work / "resolution.json"  # capital is no sign of a name; a word in several names is a title
+    if res.exists():
+        used = Counter(w for e in json.loads(res.read_text(encoding="utf-8"))["entities"]
+                       if e.get("kind") in ("person", "place") for w in set(re.findall(r"\w+", e["name"])))
+        cast = {w for w, k in used.items() if k == 1 and w[:1].isupper()}
     for rare, n in names.items():
         if n > 2 or lower[rare.lower()]:  # "Para" at a sentence start is a word, not a name
             continue
         for common, m in names.items():
-            if m >= 2 * n and m >= 2 and not lower[common.lower()] and near(common, rare) \
+            if m >= 2 * n and m >= 2 and not lower[common.lower()] and (not cast or common in cast) and near(common, rare) \
                     and rare not in (common + "s", common + "es") and common not in (rare + "s", rare + "es"):  # plurals
                 found.append({"kind": "name-spelling", "paras": where[rare],
                               "what": f"«{rare}» ({n}x) looks like «{common}» ({m}x)"})

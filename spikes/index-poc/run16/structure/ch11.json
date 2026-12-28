@@ -1,0 +1,60 @@
+{"chapter": "c11", "title": "XI",
+ "pov": "Lukas Allm (dritte Person, eng)",
+ "pov_slips": [
+  {"para": "c11p021", "what": "Agnes' Gefühl: »Der Mann tat ihr leid.« (Mitleid aus ihrer Sicht, nicht aus Lukas')"}
+ ],
+ "segments": [
+  {"paras": "c11p001-c11p038", "mode": "real", "note": "Lukas im Klassenzimmer, Gedicht-Entwurf, Besuch von Agnes Elisabeth, Ende mit angefangenem Brief"}
+ ],
+ "when": {"anchor": "Winter (c11p001 »über Nacht gefroren«); Schule aus (c11p002) und zugleich »Guten Morgen« (c11p005): Tageszeit unklar",
+          "relative": ["Nach der Begegnung von Agnes und Craner im Herbst (ch10) und vor dem Essen bei Wilhelm Craner (ch12, c12p006 »vor drei Tagen«): Der Brief an Craner entsteht hier"]},
+ "names": [
+  {"name": "Herr Allm", "who": "Lukas Allm", "para": "c11p005"},
+  {"name": "der Lehrer", "who": "Lukas Allm", "para": "c11p003"},
+  {"name": "Herrn Wilhelm Craner", "who": "Wilhelm Craner (der Vormund)", "para": "c11p026"},
+  {"name": "den Vormund", "who": "Wilhelm Craner", "para": "c11p026"},
+  {"name": "meine Schwester", "who": "Marianne", "para": "c11p012"},
+  {"name": "Hochgeehrter Herr Craner", "who": "Wilhelm Craner", "para": "c11p037"}
+ ],
+ "reveals": [
+  {"para": "c11p016", "what": "Lukas und Marianne treffen sich heimlich; das ist den Schwestern nicht bekannt, bis Agnes es sagt"},
+  {"para": "c11p023", "what": "Lukas und Marianne sind schon verlobt, ohne dass der Vormund gefragt wurde"}
+ ],
+ "knowledge": [
+  {"para": "c11p016", "who": "Agnes Elisabeth", "act": "knows", "what": "Lukas und Marianne treffen sich heimlich"},
+  {"para": "c11p023", "who": "Agnes Elisabeth", "act": "learns", "what": "Lukas und Marianne sind verlobt"},
+  {"para": "c11p026", "who": "Lukas Allm", "act": "learns", "what": "Er muss Wilhelm Craner um Mariannes Hand bitten"},
+  {"para": "c11p030", "who": "Lukas Allm", "act": "does not know", "what": "Wie Wilhelm Craner reagieren wird"}
+ ],
+ "secrets": [
+  {"para": "c11p020", "what": "Lukas und Marianne treffen sich heimlich, zufällig und ohne Wissen der Familie", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c11p023", "who": "Lukas Allm", "change": "verlobt sich mit Marianne"},
+  {"para": "c11p032", "who": "Lukas Allm", "change": "darf Marianne vorerst nicht wiedersehen"}
+ ],
+ "recalls": [
+  {"para": "c11p020", "who": "Lukas Allm", "of": "die Begegnungen mit Marianne", "says": "Sie trafen sich zufällig; daraus wurde die Verlobung"}
+ ],
+ "threads": [
+  {"para": "c11p003", "act": "opens", "what": "Gedicht »An Marianne« (unvollendet, erste Strophe fehlt)"},
+  {"para": "c11p028", "act": "opens", "what": "Lukas soll Agnes berichten, was Craner gesagt hat"},
+  {"para": "c11p032", "act": "opens", "what": "Lukas darf Marianne erst wiedersehen, wenn der Vormund entschieden hat"},
+  {"para": "c11p037", "act": "opens", "what": "Brief an Craner, nur die Anrede steht"}
+ ],
+ "unshown": [
+  {"para": "c11p023", "what": "Wie die Verlobung zustande kam, wird nicht gezeigt"},
+  {"para": "c11p016", "what": "Das Gerede über die Schwestern wird nur erwähnt"}
+ ],
+ "voice": [
+  {"who": "Lukas Allm", "traits": "stammelnd und verlegen (»Ja, ja ...«, »Ich ... Ich«), hilflos (»Was soll ich denn tun?«), Abbrüche, Ja-Sagen mit Zögern"},
+  {"who": "Agnes Elisabeth", "traits": "knapp, feindselig, ungeduldig (»Sie können auch schreiben!«), naiv-direkt (»Und Sie wollen sich heiraten?«), kühl beim Abschied (»Adieu, Herr Allm!«)"}
+ ],
+ "draft": [
+  {"para": "c11p003", "what": "Gedicht-Entwurf mit Arbeitszeilen: »habe nun ach, Philosophie, Juristerei und Medizin« und das Reimwort-Paar »weitem Erdenrund« / »wird mein Herz nun ganz gesund«; Lukas sucht den Gedanken"}
+ ],
+ "oddities": [
+  {"para": "c11p002", "what": "Schule aus, aber das Gespräch beginnt mit »Guten Morgen« (c11p005): Tageszeit widersprüchlich"},
+  {"para": "c11p003", "what": "Das Wort »Autor« steht für die Handschrift; die Ironie ist unklar, ob sie beabsichtigt ist"},
+  {"para": "c11p037", "what": "Der Brief bricht nach der Anrede ab (»aber weiter kam er vorläufig nicht«): gewollt, aber nicht zu Ende geführt"}
+ ]}

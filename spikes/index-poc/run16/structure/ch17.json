@@ -1,0 +1,59 @@
+{"chapter": "c17", "title": "XVII",
+ "pov": "dritte Person, nah an Julie Hellwege",
+ "pov_slips": [
+  {"para": "c17p048", "what": "Erzählerurteil über den Streit ('einseitig und animos'), das über die Figuren hinaus wertet"},
+  {"para": "c17p057", "what": "Außenperspektive: 'Wer sie jetzt gesehen hätte ... der hätte die Gewißheit gehabt, daß sie sich hier nicht verlieren würde' (Vorausblick)"}
+ ],
+ "segments": [
+  {"paras": "c17p001-c17p051", "mode": "real", "note": "Gegenwart des ersten Berliner Tages: Ankunft, Pension, Tischgespräch"},
+  {"paras": "c17p052-c17p052", "mode": "memory", "note": "Julie erinnert sich an Onkel Wilhelms Rat: 'Draußen in der Heide würde sie ihr Leben nur verträumen, hatte er gesagt'"},
+  {"paras": "c17p053-c17p057", "mode": "real", "note": "Julie nach dem Tischgespräch in ihrem Zimmer"}
+ ],
+ "when": {"anchor": "Frühling, Julies erster Tag in der Pension (Ankunft am siebzehnten Mai mittags laut c16), am Abend beim Tischgespräch", "relative": ["Nach c16: Julie ist am Tag der Ankunft in der Pension, Craner hat sie vom Bahnhof gebracht"]},
+ "names": [
+  {"name": "Julie", "who": "Julie Hellwege", "para": "c17p001"},
+  {"name": "der Neffe ihres Vormunds", "who": "Heinrich Craner", "para": "c17p009"},
+  {"name": "Onkel Wilhelm", "who": "Onkel Wilhelm", "para": "c17p052"},
+  {"name": "die kleine Bildhauerin", "who": "Thea Allenbach", "para": "c17p016"},
+  {"name": "Sängerin", "who": "Liecke", "para": "c17p016"},
+  {"name": "Gelehrte", "who": "Auguste Berg", "para": "c17p016"}
+ ],
+ "reveals": [
+  {"para": "c17p009", "what": "Craner ist ein Neffe von Julies Vormund und hat ihr deshalb nichts zu sagen"}
+ ],
+ "knowledge": [
+  {"para": "c17p004", "who": "Julie Hellwege", "act": "learns", "what": "das junge Paar ist auf der Hochzeitsreise, zuerst Berlin, dann Dresden"},
+  {"para": "c17p006", "who": "Julie Hellwege", "act": "knows", "what": "Agnes Elisabeth ist allein, Craner hat sie verlassen"},
+  {"para": "c17p009", "who": "Julie Hellwege", "act": "knows", "what": "Craner ist ein Neffe ihres Vormunds"},
+  {"para": "c17p041", "who": "Thea Allenbach", "act": "knows", "what": "Struves Ideen"},
+  {"para": "c17p052", "who": "Onkel Wilhelm", "act": "does not know", "what": "dass Julie nicht auf ein Examen zusteuert, sondern ohne System liest"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c17p002", "who": "Evelyn", "change": "zieht zu Tante Sophie"},
+  {"para": "c17p004", "who": "das junge Paar", "change": "heiratet (Hochzeitsreise)"}
+ ],
+ "recalls": [
+  {"para": "c17p052", "who": "Julie Hellwege", "of": "Onkel Wilhelms Rat, nach Berlin zu gehen statt in der Heide zu bleiben", "says": "Draußen in der Heide würde sie ihr Leben nur verträumen, ihre Studien nie über ein gewisses Maß hinausbringen"}
+ ],
+ "threads": [
+  {"para": "c17p005", "act": "opens", "what": "Craner denkt an Ellinor Grünhagen"},
+  {"para": "c17p008", "act": "opens", "what": "Craner bietet an, Julie Berlin zu zeigen"},
+  {"para": "c17p023", "act": "opens", "what": "Lieckes Konzert nächste Woche, sie kann nicht singen"},
+  {"para": "c17p042", "act": "opens", "what": "ob Julie ein Examen macht, unbeantwortet"},
+  {"para": "c17p054", "act": "opens", "what": "ob Berlin für Julies Arbeit nützlicher ist als die Stille"}
+ ],
+ "unshown": [
+  {"para": "c17p005", "what": "Ellinor Grünhagen, nicht vorgestellt: wer sie ist, bleibt ungesagt"}
+ ],
+ "voice": [
+  {"who": "Julie Hellwege", "traits": "knapp und kühl ('sagte Julie kalt'), direkte Fragen"},
+  {"who": "Thea Allenbach", "traits": "affektiert und schwärmerisch, Kunstsprache wie 'entzückend' und 'Künstlerallüren'"},
+  {"who": "Liecke", "traits": "wehleidig-pathetisch, spricht von ihrem Herzen und ihrem Konzert"},
+  {"who": "Auguste Berg", "traits": "belehrend, mit Pathos über 'die notwendigsten Fragen des Lebens'"},
+  {"who": "Fräulein Meusel", "traits": "kühl, geschäftsmäßig freundlich"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c17p005", "what": "Ellinor Grünhagen erscheint ohne Vorstellung; der Name ist in diesem Kapitel nicht eingeführt"}
+ ]}
