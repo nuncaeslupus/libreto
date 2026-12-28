@@ -81,10 +81,14 @@ def run(work, cmd, args):
         return "\n\n".join(f"[{p}] {paras.get(p, '(no such paragraph)')}" for p in args[:6]) + more
     return "unknown command"
 
+FAILED = []
+
+
 def answer(work, cmd, args):
     try:
         res = run(work, cmd, args)
     except Exception as e:  # in a batch, one bad question must not lose the others
+        FAILED.append(cmd)
         res = f"error: {type(e).__name__}: {e}"
     return res[:LIMIT] + ("\n[cut: result over the size limit]" if len(res) > LIMIT else "")
 
@@ -106,3 +110,4 @@ if __name__ == "__main__":
     print(out)
     with open(work / "ix-log.jsonl", "a", encoding="utf-8") as log:
         log.write(json.dumps({"t": time.time(), "cmd": sys.argv[2:], "chars": len(out)}) + "\n")
+    sys.exit(1 if FAILED else 0)
