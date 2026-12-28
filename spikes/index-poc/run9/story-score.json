@@ -1,0 +1,266 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 11,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S02",
+   "verdict": "found",
+   "issue_index": 14,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S05",
+   "verdict": "found",
+   "issue_index": 18,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S07",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S09",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S10",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Ningún issue trata los ojos azules de Inés (c29p033)."
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S12",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S14",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Ningún issue señala Gertrudis/Dorotea; el issue 2 cita c30p059 por otra cosa."
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S16",
+   "verdict": "found",
+   "issue_index": 19,
+   "note": "Reportado con importancia baja, como posible habladuría."
+  },
+  {
+   "id": "S17",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S19",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": "Conflicto reportado correctamente."
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 16,
+   "note": "Conflicto reportado correctamente."
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "verdict": "ok",
+   "note": "Ningún issue lo señala."
+  },
+  {
+   "id": "T02",
+   "verdict": "ok",
+   "note": "Ningún issue lo señala (el 21 trata otra frase)."
+  },
+  {
+   "id": "T03",
+   "verdict": "ok",
+   "note": "El issue 27 (identity, low) anota la homonimia y sugiere valorar renombrar, pero dice que se entiende por el contexto; no lo da por error."
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 6,
+   "kind": "contradiction",
+   "judgement": "real",
+   "note": "Discrepancia del original: tres mil duros (c09p104) frente a cuatro mil (c21p116)."
+  },
+  {
+   "issue_index": 17,
+   "kind": "time",
+   "judgement": "real",
+   "note": "Desliz anotado por el examinador (c23p078)."
+  },
+  {
+   "issue_index": 20,
+   "kind": "time",
+   "judgement": "real",
+   "note": "Toca el desajuste de cronología anotado (20 frente a 22+ años)."
+  },
+  {
+   "issue_index": 21,
+   "kind": "mode-leak",
+   "judgement": "false-alarm",
+   "note": "La fantasía de don Elías es deliberada y evidente."
+  },
+  {
+   "issue_index": 22,
+   "kind": "thread",
+   "judgement": "false-alarm",
+   "note": "c31p003 resuelve el futuro de Inés; no es un hilo suelto problemático."
+  },
+  {
+   "issue_index": 23,
+   "kind": "thread",
+   "judgement": "arguable",
+   "note": "La deuda queda sin comentar; puede sobreentenderse."
+  },
+  {
+   "issue_index": 24,
+   "kind": "thread",
+   "judgement": "arguable",
+   "note": "c31p005 expulsa a Marcones y a la Galusa; la reclamación queda abierta."
+  },
+  {
+   "issue_index": 25,
+   "kind": "thread",
+   "judgement": "arguable",
+   "note": "Hilo menor que queda abierto."
+  },
+  {
+   "issue_index": 26,
+   "kind": "thread",
+   "judgement": "false-alarm",
+   "note": "«Yo te citaré otro» anuncia un ejemplo que da enseguida, no una presentación."
+  },
+  {
+   "issue_index": 27,
+   "kind": "identity",
+   "judgement": "real",
+   "note": "Homonimia cierta; observación justa."
+  },
+  {
+   "issue_index": 28,
+   "kind": "draft-note",
+   "judgement": "false-alarm",
+   "note": "Entrada del índice, no una nota del escritor."
+  },
+  {
+   "issue_index": 29,
+   "kind": "typo",
+   "judgement": "false-alarm",
+   "note": "Nota al pie que explica el mote; no hay error."
+  },
+  {
+   "issue_index": 30,
+   "kind": "typo",
+   "judgement": "real",
+   "note": "Variante Parrenques/Perrenques."
+  },
+  {
+   "issue_index": 31,
+   "kind": "typo",
+   "judgement": "real",
+   "note": "Errata Isodoro."
+  },
+  {
+   "issue_index": 32,
+   "kind": "typo",
+   "judgement": "real",
+   "note": "Errata «ea»."
+  },
+  {
+   "issue_index": 33,
+   "kind": "typo",
+   "judgement": "real",
+   "note": "Errata «pon»."
+  },
+  {
+   "issue_index": 34,
+   "kind": "typo",
+   "judgement": "real",
+   "note": "Errata «intraducibie»."
+  },
+  {
+   "issue_index": 35,
+   "kind": "typo",
+   "judgement": "real",
+   "note": "Errata «celebrabra»."
+  },
+  {
+   "issue_index": 36,
+   "kind": "typo",
+   "judgement": "real",
+   "note": "Mayúscula tras coma."
+  }
+ ],
+ "totals": {
+  "found": 18,
+  "partial": 0,
+  "missed": 2,
+  "traps_flagged": 0,
+  "real": 11,
+  "arguable": 3,
+  "false_alarm": 5
+ }
+}

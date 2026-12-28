@@ -1,0 +1,82 @@
+{"chapter": "c19", "title": "XIX - EL CABALLERO DEL ALTAR MAYOR",
+ "pov": "first person: the narrator, who speaks to the reader ('yo', 'la describo'); the second half follows Inés and her father at the balcony and the door",
+ "pov_slips": [
+  {"para": "c19p003", "what": "reports a whispered aside between don Alejo and the subdeacon at the altar, and the subdeacon's words, as if the narrator stood beside them"},
+  {"para": "c19p008", "what": "reports the questions asked in several places at once (the porch, the butcher's, the tavern, the bowling game), which no single character could have heard"},
+  {"para": "c19p011", "what": "gives Inés's unspoken thoughts while she walks home ('se decía mientras andaba')"},
+  {"para": "c19p014", "what": "shows the kitchen work of la Galusa and the menu while the scene stays with Inés arriving home"}
+ ],
+ "segments": [
+  {"paras": "c19p001-c19p033", "mode": "real", "note": "no dream, wish or memory marker; the chapter is told in the past as the events of the feast day; the only memory-like material is Inés's and don Elias's guesses about the stranger, which are real talk"}
+ ],
+ "when": {"anchor": "the feast day of the patron saint of Robleces (no day number given); the Mass, the procession and the midday meal all fall on this day",
+          "relative": ["during the feast of San Roque at Robleces: after the Mass and the procession, and at the time of the midday meal (the 'comida de aquella solemnidad'), so the chapter comes after the stranger's appearance in the church and before the lunch",
+                       "the text says the stranger's glance at Inés has already happened, so this chapter is after the first sighting in church (c19p007)"]},
+ "names": [
+  {"name": "el caballero del altar mayor", "who": "unknown: the stranger who stands by the altar rail during the Mass; the chapter does not give his name", "para": "c19p006"},
+  {"name": "el forastero", "who": "unknown (the same stranger)", "para": "c19p009"},
+  {"name": "el caballero de marras", "who": "unknown (the same stranger)", "para": "c19p015"},
+  {"name": "el caballerete fachendoso", "who": "unknown (the same stranger, as Berrugo calls him)", "para": "c19p020"},
+  {"name": "el personaje", "who": "probably the stranger; at the gate he is only described by his feet and body", "para": "c19p029"},
+  {"name": "el Berrugo", "who": "don Baltasar, Inés's father", "para": "c19p005"},
+  {"name": "don Baltasar", "who": "Inés's father, called el Berrugo", "para": "c19p026"},
+  {"name": "Inés", "who": "the daughter of don Baltasar (el Berrugo); called 'la hija de don Baltasar' in c19p011", "para": "c19p005"},
+  {"name": "la Galusa", "who": "unknown here: the woman in the kitchen who cooks the rice pudding; her relation to the Berrugo house is not stated", "para": "c19p005"},
+  {"name": "Marcones", "who": "a young man invited to lunch at the Berrugo house, Inés's 'discípula' of the sacristy; he is at the sacristy door in the church", "para": "c19p005"},
+  {"name": "el gandulote de Lumiacos", "who": "probably Marcones (not confirmed here): Berrugo says he is in the passage chatting with his aunt; Marcones enters at c19p030", "para": "c19p020"},
+  {"name": "el médico don Elías", "who": "don Elías, the doctor of Robleces", "para": "c19p009"},
+  {"name": "don Elías", "who": "the doctor, whom Berrugo invites to lunch", "para": "c19p016"},
+  {"name": "don Alejo", "who": "the parish priest who officiates the feast", "para": "c19p003"},
+  {"name": "el cura de Pandos", "who": "the preacher of the feast", "para": "c19p003"},
+  {"name": "el cura de Piñales", "who": "the priest vested as deacon at the feast; admirer of the preacher", "para": "c19p003"},
+  {"name": "Quilino", "who": "a singer in the choir of the church", "para": "c19p004"},
+  {"name": "Pelusa y Gómitos", "who": "the two acolytes of don Alejo", "para": "c19p004"},
+  {"name": "Isidoro", "who": "unknown: someone Inés compares the stranger to; the chapter does not say who he is", "para": "c19p012"},
+  {"name": "Lumiacos", "who": "a place name; the gandulote is 'de Lumiacos'", "para": "c19p020"}
+ ],
+ "reveals": [
+  {"para": "c19p010", "what": "don Elias says he knows who the stranger is and that the stranger once consulted him about an illness; he cannot remember it. Only his claim, not confirmed: if true, the stranger is a patient of the doctor"}
+ ],
+ "knowledge": [
+  {"para": "c19p007", "who": "Inés", "act": "does not know", "what": "whether the stranger's look rests on her; she looks at him only when sure he is not looking at her"},
+  {"para": "c19p007", "who": "Marcones", "act": "does not know", "what": "whether the stranger looks at Inés; he believes it too, and clears his throat loudly"},
+  {"para": "c19p010", "who": "don Elías", "act": "does not know", "what": "who the stranger is; he claims to have seen him before, to have been consulted by him, and suspects he belongs to the masonry the preacher spoke of"},
+  {"para": "c19p012", "who": "Inés", "act": "knows", "what": "that the stranger resembles men she knew by sight in San Martín"},
+  {"para": "c19p012", "who": "Inés", "act": "does not know", "what": "why he has looked at her so much"},
+  {"para": "c19p018", "who": "don Baltasar", "act": "acts on", "what": "a hunch: he invites don Elías to lunch because he saw him at the church door looking hungry"},
+  {"para": "c19p028", "who": "Inés and don Baltasar", "act": "learns", "what": "that the stranger is walking to their house"}
+ ],
+ "threads": [
+  {"para": "c19p007", "act": "opens", "what": "the question of who the 'caballero del altar mayor' is, why he stands there, and why he looks at the people"},
+  {"para": "c19p012", "act": "opens", "what": "Inés's question: why the stranger has fixed his eyes on her"},
+  {"para": "c19p014", "act": "opens", "what": "the lunch for the feast: the rice pudding, the cockerel in pepitoria and the fish bought from Lebrato, served to the guests"},
+  {"para": "c19p017", "act": "opens", "what": "the invitation to don Elías to lunch, sent by don Baltasar"},
+  {"para": "c19p020", "act": "opens", "what": "the other guest, the 'gandulote de Lumiacos', still in the passage with his aunt"},
+  {"para": "c19p030", "act": "opens", "what": "the arrival of Marcones at the house door, with a bow; the stranger's entry is not described"},
+  {"para": "c19p031", "act": "opens", "what": "Inés's strong reaction to the appearance of 'aquella nube tan negra', which is not explained"}
+ ],
+ "unshown": [
+  {"para": "c19p010", "what": "a earlier consultation of don Elías with the stranger about an illness, which the doctor says he cannot remember"},
+  {"para": "c19p012", "what": "Isidoro, a man Inés already knows and compares to the stranger; he is not shown in this chapter"},
+  {"para": "c19p011", "what": "Inés's earlier meeting with the stranger's look in the church, referred to as already happened ('como se había dicho en la iglesia mientras miraba al forastero')"}
+ ],
+ "voice": [
+  {"who": "don Elías", "traits": "pompous and evasive; he speaks as if he knows everything, lowers his voice for effect, hedges with 'sospecho', 'en fin, no quiero hablar', 'de seguro'; uses gestures and insinuating looks; words 'masonismo puro', 'pajarracos'"},
+  {"who": "don Baltasar (el Berrugo)", "traits": "familiar, blunt and quick; interjections and rhetorical questions ('Toma, y es verdad!', 'Pero, mujer, ahora que me acuerdo'); calls the stranger 'caballerete fachendoso'"},
+  {"who": "Inés", "traits": "short, gentle replies; described as 'la bondadosa muchacha'; exclamations of alarm when she sees the stranger ('¡Ahí le tiene usted!', '¡A nuestra casa viene!')"},
+  {"who": "the subdeacon's aside, reported as the cura de Piñales speaking to the subdeacon", "traits": "colloquial sarcasm ('echar margaritas, y margaritas de pega', 'tómate seis duros')"},
+  {"who": "the narrator", "traits": "ironic, digressive, speaks to the reader and comments on his own style ('me asusta el riesgo de cansar al lector copiándome á mí propio')"}
+ ],
+ "draft": [
+  {"para": "c19p032", "what": "image placeholder '[Ilustración]' with no text, left in the body"},
+  {"para": "c19p033", "what": "image placeholder '[Ilustración]' with no text, left in the body; the chapter ends after it"}
+ ],
+ "oddities": [
+  {"para": "c19p029", "what": "the figure at the gate is called 'el personaje' and is seen as the stranger; but in c19p030 the one who enters the room is Marcones, so it is unclear whether the stranger came in at all"},
+  {"para": "c19p030", "what": "the subject of 'entraba en la sala' is Marcones, while the previous lines follow the stranger's arrival; the switch is not marked"},
+  {"para": "c19p020", "what": "Berrugo's 'gandulote de Lumiacos' is probably Marcones, though the text does not say so; the identification rests on the reader"},
+  {"para": "c19p004", "what": "typo: 'habilidad que no lucía él' lacks a comma after 'Sanctus'; 'alpargatas Parecían' lacks a full stop"},
+  {"para": "c19p003", "what": "the subdeacon is named as 'subdiácono, gran apologista del Eusebio', with 'Eusebio' not otherwise explained"},
+  {"para": "c19p031", "what": "'aquella nube tan negra' is not tied to any named person; the reader must guess it refers to Marcones"}
+ ]
+}

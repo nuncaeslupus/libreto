@@ -236,3 +236,31 @@ answers each question in its own block under its own size limit; a failing quest
 gives an error in its block and the others still answer. The likely questions
 (who is X, what is wrong, story order, open threads, themes) are answered once at index
 time (portraits, story.json, reading.md) and served by code, with no model call.
+
+## Run 9: relations and facts said in passing, held out (2026-12-28)
+
+Two generic changes after run 6, made before this book was chosen:
+- `meta.py dossiers`: a claim whose subject is a relation ("the wife of X", "the mother
+  of X") also goes to X's dossier, marked `(sobre: ...)`, so it meets X's own facts. X is
+  found by a full name, or by one word of a name that only one entity carries.
+- `claims-step.md`: facts said in passing (a detail inside an action, a relation that
+  implies a fact about someone else) are claims like any other.
+
+**La Puchera** (Pereda 1889, 31 chapters, 2,131 paragraphs, never used before). 20
+contradictions and 3 traps planted by an independent examiner (`run9/seeds-planned.json`,
+`run9/examiner-notes.md`). Sweep (`run9/sweep-flags.json`, `run9/score.json`): **15 of
+20 found, 0 traps flagged, 0 false alarms**. The 3 unplanted flags are 2 real slips of the
+original text and 1 arguable one. Maximina was 12 of 20, La Montálvez 7 of 20.
+Misses: 2 knowledge seeds (who knows what when: the sweep compares facts, not knowledge;
+structure-step and story-step check that, and were not run on this book), 1 look the
+sweep attributed to another character, 1 name of a minor relative, 1 kinship event.
+Rebuild: `prepare.py <utf-8 source> WORK run9/seeds-planned.json`.
+
+The whole path ("find every error": code checks, structure step per chapter, sweep, story
+step) on the same book, blind grader (`run9/story-score.json`) on the writer-facing list
+(`run9/story.json` issues, 37): **18 of 20 planted contradictions found, 0 traps flagged**;
+of the 19 other issues, 11 real (slips of the original, name spellings), 3 arguable (minor
+threads a finished novel leaves open) and 5 false alarms (a deliberate fantasy, a thread
+closed nearby, a footnote, an index entry). The 2 misses are a look the sweep attributed
+to another character and the name of a minor relative. `checks.py` now skips markup that
+repeats through a book (`[Ilustración]`), footnote marks, bare chapter numerals and plurals.

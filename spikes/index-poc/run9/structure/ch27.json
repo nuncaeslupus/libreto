@@ -1,0 +1,74 @@
+{"chapter": "c27", "title": "LUZ Y TINIEBLAS",
+ "pov": "tercera persona omnisciente; foco mayor en Inés, y en tramos en Tomás Quicanes y en don Baltasar",
+ "pov_slips": [
+  {"para": "c27p018", "what": "el narrador sabe que Tomás se engaña («Se engañaba grandemente el indiano engañador en el supuesto»), y eso Inés no lo sabe"},
+  {"para": "c27p024", "what": "juicio del narrador sobre el error de Tomás («Otra equivocación de juicio de Tomás Quicanes»)"},
+  {"para": "c27p032", "what": "entra en el pensamiento de Tomás («la seca é inaccesible región de sus pensamientos»), que Inés no puede ver"}
+ ],
+ "segments": [
+  {"paras": "c27p002-c27p006", "mode": "real", "note": "llegada de Tomás a la solana y su aire decidido, vistos desde Inés"},
+  {"paras": "c27p007-c27p008", "mode": "real", "note": "Tomás anuncia que hablará; Inés siente el temor de la verdad"},
+  {"paras": "c27p010-c27p014", "mode": "real", "note": "la confesión comienza; Inés se aparta de él"},
+  {"paras": "c27p015", "mode": "told", "note": "Tomás cuenta quién es, en su propio relato"},
+  {"paras": "c27p016-c27p021", "mode": "real", "note": "Inés pregunta por el pecado; Tomás explica la farsa"},
+  {"paras": "c27p022-c27p023", "mode": "told", "note": "Tomás relata con detalle cómo fingió ser indiano rico; el relato es una confesión dentro de la escena"},
+  {"paras": "c27p024-c27p031", "mode": "real", "note": "Inés se ríe y perdona; Tomás no se consuela"},
+  {"paras": "c27p035-c27p037", "mode": "real", "note": "Tomás confiesa que no tiene caudal; entra don Baltasar y lo interrumpe con el rastrillo"},
+  {"paras": "c27p041-c27p044", "mode": "real", "note": "don Baltasar echa a Tomás de la casa y no le vende la casa"},
+  {"paras": "c27p045-c27p062", "mode": "real", "note": "don Baltasar encierra a Inés; la Galusa es la carcelera"}
+ ],
+ "when": {"anchor": "«el cuarto después de la boda de Pilara» (c27p002); «la segunda [visita] que hacía á Inés desde que ésta había hablado con don Alejo en el portal de la iglesia» (c27p002); «cuando tratamos del caso del huertuco pobre y la rosa colorada» (c27p023)",
+          "relative": ["cuatro días después de la boda de Pedro Juan (cap. 26); después de la conversación con Alejo en el portal (cap. 25); la confesión de Tomás sobre la romería de San Roque ocurre después de esas visitas"]},
+ "names": [
+  {"name": "Tomás Quicanes / el indiano / el de Nubloso", "who": "Tomás Quicanes", "para": "c27p002"},
+  {"name": "el tunante", "who": "Tomás Quicanes", "para": "c27p002"},
+  {"name": "don Baltasar / el Berrugo", "who": "padre de Inés, dueño de la casa", "para": "c27p038"},
+  {"name": "el Mayorazgo de Robleces", "who": "tío de Tomás, con quien vivió en la casa", "para": "c27p015"},
+  {"name": "la Galusa", "who": "Romana, la criada", "para": "c27p054"},
+  {"name": "su sobrino", "who": "ambiguo: Inés o Baltasar la mencionan; no está claro de quién es sobrino ni si es Tomás", "para": "c27p057"},
+  {"name": "el pobre muchacho de Nubloso", "who": "Tomás Quicanes", "para": "c27p015"},
+  {"name": "ese pillete de Nubloso", "who": "Tomás Quicanes", "para": "c27p055"},
+  {"name": "el granuja", "who": "Tomás Quicanes", "para": "c27p045"},
+  {"name": "el caballerito", "who": "Tomás Quicanes", "para": "c27p039"},
+  {"name": "el santo patrono / el día del patrono", "who": "San Roque; fiesta de la romería", "para": "c27p022"}
+ ],
+ "reveals": [
+  {"para": "c27p022", "what": "la riqueza de Tomás fue un disfraz premeditado: eligió el día de la fiesta y el presbiterio para lucir sus joyas; las escenas de ella en la romería y en la mesa cambian de sentido"},
+  {"para": "c27p036", "what": "Tomás no tiene caudal para vivir de caballero: su plan de comprar una hacienda depende de un dinero que no tiene"}
+ ],
+ "knowledge": [
+  {"para": "c27p010", "who": "Inés", "act": "does not know", "what": "no sabe qué esconde el secreto de Tomás hasta que él lo confiesa"},
+  {"para": "c27p015", "who": "Inés", "act": "learns", "what": "que Tomás es Tomás Quicanes, el pobre de Nubloso que fue a América de limosna"},
+  {"para": "c27p017", "who": "Inés", "act": "learns", "what": "que Tomás fingió una riqueza que no tenía, y engañó a su padre y al pueblo"},
+  {"para": "c27p041", "who": "don Baltasar", "act": "knows", "what": "sabe que Tomás no tiene caudal («lo que yo me sabía»)"},
+  {"para": "c27p045", "who": "don Baltasar", "act": "learns", "what": "por boca de Inés, que hablaban de la pobreza de Tomás"},
+  {"para": "c27p050", "who": "Inés", "act": "acts on", "what": "admite que perdona a Tomás y no niega su simpatía ante su padre"},
+  {"para": "c27p057", "who": "Inés", "act": "knows", "what": "sabe que la Galusa ayuda a Tomás y lo acusa"}
+ ],
+ "threads": [
+  {"para": "c27p007", "act": "opens", "what": "Tomás dice que tiene algo que confesar; la confesión se hace en el capítulo"},
+  {"para": "c27p022", "act": "closes", "what": "el misterio que atormentó a Inés desde el cap. 25: la farsa de la riqueza queda confesada"},
+  {"para": "c27p036", "act": "opens", "what": "Tomás piensa en comprar una hacienda de labrador acomodado: no se sabe si lo intentará"},
+  {"para": "c27p041", "act": "closes", "what": "la venta de la casa a Tomás queda cancelada por don Baltasar"},
+  {"para": "c27p055", "act": "opens", "what": "Baltasar prohíbe a Inés salir y ordena vigilarla; ¿volverá Tomás?"},
+  {"para": "c27p062", "act": "opens", "what": "Inés queda encerrada; el padre la castiga sin fecha de fin"}
+ ],
+ "unshown": [
+  {"para": "c27p015", "what": "los «afanes de veinte años» de Tomás en América, que él relata como ya sabidos"},
+  {"para": "c27p022", "what": "la romería por la tarde, el «huertuco pobre y la rosa colorada» y la visita en la mesa, que Tomás recuerda como ya ocurridos"},
+  {"para": "c27p002", "what": "la conversación de Inés con don Alejo en el portal de la iglesia, ocurrida antes y referida solo de pasada"}
+ ],
+ "voice": [
+  {"who": "Tomás Quicanes", "traits": "frases larguísimas, periodos encadenados y autoacusación («canalla», «infame», «miserable»); tono de sermón y de tratado moral; cita a Dios y su juramento"},
+  {"who": "Inés", "traits": "respuestas breves y con humor («¡Bobería!», «Y allá va uno de muestra»), firmeza y franqueza; ironía sobre los escrúpulos de Tomás"},
+  {"who": "don Baltasar", "traits": "tosco y sarcástico: «Una palabra, caballerito», «gatuca mansa», «¡Alma de los demonios!», «perro viejo»; amenaza sin gritar"},
+  {"who": "la Galusa", "traits": "exclamación de criada enfadada: «¡Falso, embusterona!»"}
+ ],
+ "draft": [
+  {"para": "c27p063", "what": "marca «[Ilustración]» sin imagen"},
+  {"para": "c27p064", "what": "segunda marca «[Ilustración]» seguida de la primera, sin texto entre ellas"}
+ ],
+ "oddities": [
+  {"para": "c27p057", "what": "«su sobrino» no tiene referente claro: Inés lo usa como si Baltasar o la Galusa tuvieran un sobrino en la casa; no se identifica"},
+  {"para": "c27p015", "what": "Tomás dice que vivió «en esta misma casa» con su tío el Mayorazgo, pero c27p022 y c27p041 muestran que la casa es de Baltasar y que Tomás quiso comprarla; la relación entre la casa de Robleces y la del Mayorazgo queda sin aclarar"}
+ ]}

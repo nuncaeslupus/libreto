@@ -1,0 +1,66 @@
+{"chapter": "c14", "title": "EL CURA DE ROBLECES",
+ "pov": "third person, mostly outside Marcones; the narrator reports his thoughts at key points (c14p076) and the cura's speech, with brief entries into don Alejo's state (c14p005)",
+ "pov_slips": [
+  {"para": "c14p005", "what": "narrator enters the cura's state of mind ('no le cabía a don Alejo la locuacidad en el cuerpo aquella tarde'), which Marcones cannot see"}
+ ],
+ "segments": [
+  {"paras": "c14p002", "mode": "real", "note": "Marcones leaves the casona at nightfall, after the failed scene with his aunt; present time of the walk"},
+  {"paras": "c14p003-c14p004", "mode": "told", "note": "narrator's general account of the old priests and of the cura's habits ('Ahora se hila de otro modo en la carrera')"},
+  {"paras": "c14p005-c14p084", "mode": "real", "note": "the conversation in the street between the cura and Marcones, then the médico's whisper"},
+  {"paras": "c14p085", "mode": "real", "note": "bare [Ilustración] marker"}
+ ],
+ "when": {"anchor": "'con la obscuridad de una noche inverniza' (c14p002); 'aquella tarde' (c14p005); 'de mes y medio acá, no sales de la casona' (c14p067); 'aquel día' (c14p076)",
+  "relative": ["happens after the aunt interview and the lesson of the preceding chapters: Marcones comes from the casona after the scene with his aunt (c14p002)", "happens after Marcones has been at the casona for about six weeks by the cura's count (c14p067), so the cura's report comes later than the three weeks of lessons in the chapter before"]},
+ "names": [
+  {"name": "el mocetón de Lumiacos / el seminarista", "who": "Marcones (also 'Marcos' in the cura's speech)", "para": "c14p002"},
+  {"name": "el cura de Robleces / don Alejo", "who": "don Alejo, the old parish priest of Robleces, forty years in the parish and seventy years old (c14p004, c14p046)", "para": "c14p003"},
+  {"name": "Marcos", "who": "Marcones (the cura's name for him)", "para": "c14p011"},
+  {"name": "el médico", "who": "unknown doctor who talks to the cura in the street; possibly the médico of the earlier chapter (c13p017), not named here", "para": "c14p082"},
+  {"name": "don Elías", "who": "unknown; a man coming from Los Castrucos whom Marcones avoids", "para": "c14p081"},
+  {"name": "don Baltasar", "who": "don Baltasar Gómez de la Tejera, the 'feligrés duro de pelar' Marcones is said to be converting", "para": "c14p034"},
+  {"name": "el Berrugo", "who": "don Baltasar Gómez de la Tejera (his nickname, 'por mal nombre el Berrugo')", "para": "c14p067"},
+  {"name": "la culebrona que manda allí", "who": "probably la Galusa, the housekeeper, Marcones's aunt; the médico says she supports the match", "para": "c14p083"},
+  {"name": "Inés", "who": "Inés, daughter of don Baltasar", "para": "c14p067"},
+  {"name": "el Lebrato", "who": "unknown; a name or a place, used in the cura's joke about his 'rinconuco en la barquía'", "para": "c14p046"},
+  {"name": "el apóstol", "who": "Saint Paul, quoted by the cura in Latin", "para": "c14p075"}
+ ],
+ "reveals": [
+  {"para": "c14p067", "what": "village gossip now links Marcones's stay at the casona to a plan to marry Inés and give up the priesthood; so the lessons read differently to the town than to the reader"},
+  {"para": "c14p083", "what": "the médico reports that Inés does not love Marcones and told him so herself, and that the housekeeper helps the match: Marcones's courtship has no support from the girl"}
+ ],
+ "knowledge": [
+  {"para": "c14p035", "who": "Marcones", "act": "knows", "what": "that the village says he is converting don Baltasar as a cover for courting Inés; he denies that the story is true"},
+  {"para": "c14p067", "who": "the village", "act": "knows", "what": "that Marcones left the seminary before it closed and that he spends his days at the casona"},
+  {"para": "c14p076", "who": "Marcones", "act": "learns", "what": "from the cura's words that he has gained nothing with Inés and that the cura can read his plans: 'se le veían las cartas'"},
+  {"para": "c14p083", "who": "el médico", "act": "knows", "what": "that Inés does not want Marcones; she told him herself"},
+  {"para": "c14p083", "who": "the cura", "act": "learns", "what": "from the médico that Inés refuses Marcones and that the housekeeper backs the match"},
+  {"para": "c14p075", "who": "the cura", "act": "knows", "what": "that Marcones wants to marry rather than be ordained, and that he left the seminary for that reason"}
+ ],
+ "threads": [
+  {"para": "c14p048", "act": "opens", "what": "Marcones's promise to defend himself at another time: 'Otra vez será'"},
+  {"para": "c14p067", "act": "opens", "what": "whether Marcones's courtship of Inés, backed by the housekeeper, will succeed"},
+  {"para": "c14p080", "act": "opens", "what": "whether Marcones will be ordained after all: the cura says he will not get his way"},
+  {"para": "c14p067", "act": "closes", "what": "the rumour that Marcones is converting don Baltasar: the cura accepts Marcones's word that it is not true"}
+ ],
+ "unshown": [
+  {"para": "c14p002", "what": "the scene with his aunt, which Marcones does not speak of (the interview of the preceding chapter)"},
+  {"para": "c14p046", "what": "earlier occasions when the cura made the same remarks about the seminarists ('bien dicho te lo tengo en otras ocasiones')"},
+  {"para": "c14p051", "what": "earlier remarks by Marcones that the cura has heard before ('otros dichos tuyos que no te he oído hoy por primera vez')"},
+  {"para": "c14p067", "what": "an earlier conversation in which the cura told Marcones about converting don Baltasar ('lo que antes te dije')"},
+  {"para": "c14p076", "what": "the game with Inés described as already lost: 'no había ganado una sola baza'"}
+ ],
+ "voice": [
+  {"who": "Marcones", "traits": "bristling, proud and short with the cura; ironic when he is cornered; 'Falso', 'Repito que', 'Ya se te fué la burra'; uses Latin tags and seminary words; calls the cura 'señor don Alejo' and 'usted', while the cura calls him 'Marcos' and 'tú'"},
+  {"who": "don Alejo", "traits": "jovial, folksy and teasing; proverbs ('hágase el milagro, aunque le haga el diablo', 'perro ladrador'); Latin tags ('Tu dixisti', 'melius est nubere quam uri'); addresses him as 'hijo del alma'; dialect and colloquial forms ('Veslo?', 'dígote', 'Quiá')"},
+  {"who": "el médico", "traits": "brief, confidential, whispered gossip"}
+ ],
+ "draft": [
+  {"para": "c14p084", "what": "a bare [Ilustración] marker, illustration placeholder, not text"},
+  {"para": "c14p085", "what": "a second bare [Ilustración] marker at the end of the chapter"}
+ ],
+ "oddities": [
+  {"para": "c14p067", "what": "the cura says Marcones has not left the casona for six weeks ('de mes y medio acá'), while the chapter before counts three weeks of lessons and 'un mes' of courtship; the periods do not match exactly"},
+  {"para": "c14p046", "what": "the Lebrato and the 'rinconuco en la barquía' are not explained anywhere in the book so far"},
+  {"para": "c14p083", "what": "the médico's 'culebrona' is not named, though it seems to mean the housekeeper; the reader has to infer it"}
+ ]
+}

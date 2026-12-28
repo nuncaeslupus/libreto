@@ -1,0 +1,79 @@
+{"chapter": "c17", "title": "EL AGOSTO DEL BERRUGO",
+ "pov": "tercera persona; narrador irónico que alterna la mirada del Berrugo (c17p005-c17p013) y la de Pedro Juan, el Josco (c17p025-c17p076)",
+ "pov_slips": [
+  {"para": "c17p046", "what": "«mucho menos aún cataba Pilara»: Pedro Juan no puede saber qué catan o sienten los demás en la mesa"},
+  {"para": "c17p067", "what": "«pero sé que cayó en brazos de Pedro Juan»: el narrador habla en primera persona como testigo, fuera de la mirada de Pedro Juan, que tiene los ojos cerrados"},
+  {"para": "c17p002", "what": "la «buena ley» entre Pilara y el hijo del Lebrato dos agostos antes se cita como lo que «afirma» alguien; viene de fuera de la escena"}
+ ],
+ "segments": [
+  {"paras": "c17p002-c17p014", "mode": "told", "note": "descripción del agosto del Berrugo en presente habitual, sin un día concreto («Cada tarde se empayaban seis ó siete carros»)"},
+  {"paras": "c17p015-c17p024", "mode": "told", "note": "lo que se dijo «dos días antes de empezarse la labor» en el corral de Pilara, contado en retrospectiva"},
+  {"paras": "c17p025-c17p076", "mode": "real", "note": "la siega en curso; el carro, la carga, la escena en la calleja y el noviazgo en el último día de la labor"},
+  {"paras": "c17p077-c17p078", "mode": "real", "note": "cierre de la comida; sólo quedan ilustraciones"}
+ ],
+ "when": {"anchor": "«cerca de dos semanas» de agosto; «dos días antes de empezarse la labor» (c17p015); «aquel domingo» (c17p032); «el último día» (c17p048); «al día siguiente del agosto del Berrugo» (c17p047)",
+  "relative": ["Durante el agosto del Berrugo, después de la «guantá» que Pedro Juan dio a Quilino en un domingo (c17p022, c17p032) y antes del agosto en Las Pozas, que empezará al día siguiente (c17p047)."]},
+ "names": [
+  {"name": "el Berrugo", "who": "don Baltasar, el amo de la casa; el texto lo llama «don Baltasar» en c17p005", "para": "c17p002"},
+  {"name": "ese hombre", "who": "el Berrugo (don Baltasar)", "para": "c17p003"},
+  {"name": "don Baltasar", "who": "el Berrugo (mismo hombre)", "para": "c17p005"},
+  {"name": "el Josco", "who": "Pedro Juan, hijo del Lebrato (c17p061)", "para": "c17p002"},
+  {"name": "Pedro Juan", "who": "el Josco, el segador y cargador", "para": "c17p015"},
+  {"name": "el hijo del Lebrato", "who": "Pedro Juan", "para": "c17p061"},
+  {"name": "el Lebrato", "who": "padre de Pedro Juan; también colono que recibe órdenes del Berrugo (c17p005, c17p023)", "para": "c17p005"},
+  {"name": "Pilara", "who": "la mejor acaldadora de yerba de Robleces; la moza que Pedro Juan quiere", "para": "c17p002"},
+  {"name": "Quilino", "who": "mozo que se cuela en el agosto y rivaliza con Pedro Juan", "para": "c17p002"},
+  {"name": "el chafandín / el mozuelo / Milhombres", "who": "Quilino (c17p038-c17p042; Milhombres es apodo que le da el Berrugo)", "para": "c17p038"},
+  {"name": "la Galusa", "who": "la cocinera de la casa; el capítulo no le da otro nombre", "para": "c17p009"},
+  {"name": "la criadona", "who": "criada de la casa que lleva la comida al prado", "para": "c17p008"},
+  {"name": "Inés", "who": "Inés (no se dice que sea hija del Berrugo en este capítulo; entra a mirar la mesa «como solía»)", "para": "c17p074"},
+  {"name": "la ahijada", "who": "un horcón o herramienta de labor, no una persona", "para": "c17p048"}
+ ],
+ "reveals": [
+  {"para": "c17p055", "what": "Pilara elige bajar «por aquí», por el frente, y no por la rabera de siempre: el descenso que parecía casual lo dispuso ella para que Pedro Juan la recogiera"},
+  {"para": "c17p070", "what": "Pilara dice que ella ya esperaba que él se declarara («cuánto hace ya... podíamos estar de güelta, á no ser tú tan como eres»): sus silencios y su burla eran espera, no desdén"},
+  {"para": "c17p005", "what": "al marcar los hisos, el Berrugo mete las marcas «más de un palmo en los prados colindantes»: se queda con tierra de los vecinos"}
+ ],
+ "knowledge": [
+  {"para": "c17p018", "who": "Pilara", "act": "knows", "what": "sabe que Pedro Juan viene a la siega, y lo confirma: «Tamién yo, Pedro Juan»"},
+  {"para": "c17p031", "who": "Pedro Juan", "act": "knows", "what": "sabe que Quilino va a la pila cuando Pilara está dentro, y lo interpreta como provocación"},
+  {"para": "c17p039", "who": "el Berrugo", "act": "learns", "what": "se entera por Pedro Juan de que Quilino es el «chafandín» que estorba a los de la pila"},
+  {"para": "c17p042", "who": "Quilino", "act": "knows", "what": "sabe que el Berrugo le ha prohibido volver a la pila, y responde con desafío antes de irse"},
+  {"para": "c17p024", "who": "el Lebrato", "act": "acts on", "what": "accede a la súplica de Pedro Juan y le deja esperar hasta la siega del Berrugo"},
+  {"para": "c17p048", "who": "Pedro Juan", "act": "does not know", "what": "no sabe si Pilara lo quiere para casarse; no se atreve a decir «aquello» y pasa el último día sin hablarlo"},
+  {"para": "c17p070", "who": "Pilara", "act": "knows", "what": "sabe desde hace tiempo que él la quiere; por eso dice que podían estar «de güelta» hace mucho"},
+  {"para": "c17p071", "who": "Pedro Juan", "act": "learns", "what": "aprende que Pilara consiente en casarse: «¿Eso es decirme que sí, Pilara?» / «¡Y con alma y vida, bobón!»"},
+  {"para": "c17p074", "who": "el Berrugo", "act": "does not know", "what": "no sabe nada de lo que hay entre Pedro Juan y Pilara; alaba sus valentías de descargador"}
+ ],
+ "threads": [
+  {"para": "c17p023", "act": "opens", "what": "el pleito de Pedro Juan con el Lebrato: pide hasta el agosto para arreglar las cosas con Pilara, y si no lo consigue, el Lebrato hará con él lo que quiera"},
+  {"para": "c17p024", "act": "closes", "what": "el Lebrato accede a esperar la siega del Berrugo (cierra la amenaza inmediata)"},
+  {"para": "c17p032", "act": "opens", "what": "la rivalidad con Quilino, que sigue a Pilara al pajar y a quien Pedro Juan no sabe cómo parar"},
+  {"para": "c17p042", "act": "opens", "what": "la orden del Berrugo a Quilino de no volver a la pila, y el desafío de Quilino"},
+  {"para": "c17p047", "act": "opens", "what": "el agosto de Las Pozas, que empezará al día siguiente con el padre y el pleito sin resolver"},
+  {"para": "c17p048", "act": "opens", "what": "lo que Pedro Juan no ha dicho a Pilara («y de aquello, ná...»)"},
+  {"para": "c17p068", "act": "opens", "what": "la pregunta de Pedro Juan: «¿Consentirás en ello?»"},
+  {"para": "c17p072", "act": "closes", "what": "el consentimiento de Pilara («¡Y con alma y vida, bobón!») cierra la pregunta del noviazgo"}
+ ],
+ "unshown": [
+  {"para": "c17p022", "what": "las últimas intimaciones del Lebrato a Pedro Juan, y la «guantá» que dio a Quilino"},
+  {"para": "c17p032", "what": "la guantada que Quilino llevó «aquel domingo»"},
+  {"para": "c17p002", "what": "la «buena ley» entre Pilara y el hijo del Lebrato, dos agostos antes"},
+  {"para": "c17p047", "what": "las «arrastradas dificultades» del pleito de Pedro Juan, que no se han orillado"}
+ ],
+ "voice": [
+  {"who": "el Berrugo", "traits": "imperativos secos y sin explicar: «¡Hala por derecho!», «¡Hospa!», «Y para ellos, sobra»; tono de capataz que regatea la comida y manda sin dar razones"},
+  {"who": "Pedro Juan (el Josco)", "traits": "habla montañés cerrado: «avisao», «estonces», «mesmo», «pa», «ná», «güeno», «¡coles!» y «¡recoles!» como muletilla; frases cortas y torpes que se sueltan cuando se anima"},
+  {"who": "Pilara", "traits": "alegre, burlona y segura: «Tamién», «Porque me da la gana de abajar por aquí», «¡Pos allá voy!», «bobón», «hijo de mi alma»; habla con gracia más que con palabras"},
+  {"who": "Quilino", "traits": "arrogante y torpe: «¡Recongrio!», «nenguna», «angunos», «sépase usté»; se encrespa y se va «zarandeando la calzonada»"}
+ ],
+ "draft": [
+  {"para": "c17p002", "what": "frase repetida casi igual en c17p028 («nunca como en aquellas ocasiones eran tan de ver»); el narrador la señala él mismo en c17p028 («Es cosa de repetir aquí lo que ya se ha dicho»)"},
+  {"para": "c17p048", "what": "la fórmula «y de aquello, ná...» se repite tres veces en el mismo párrafo como recuento de lo que no pasó: repetición intencionada o sin revisar"}
+ ],
+ "oddities": [
+  {"para": "c17p005", "what": "el mismo hombre aparece como «el Berrugo» (c17p002-c17p003) y como «don Baltasar» (c17p005) sin aviso; el apodo y el nombre no se explican en el capítulo"},
+  {"para": "c17p014", "what": "«Pues á lo que íbamos rato hace» vuelve a un punto que el narrador ya había cortado; el salto temporal no se ve claro"},
+  {"para": "c17p074", "what": "Inés aparece entrando en la mesa «como solía» sin que se haya dicho antes en el capítulo que vive en la casa; la relación con el Berrugo queda sin aclarar"}
+ ]
+}

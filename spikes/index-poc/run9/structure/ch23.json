@@ -1,0 +1,59 @@
+{"chapter": "c23", "title": "CORRIDA EN PELO",
+ "pov": "close third person to Inés (c23p002-c23p046); then to Marcos and the Galusa, with the narrator outside them (c23p047-c23p098)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c23p001-c23p098", "mode": "real", "note": "all scenes take place in the house of don Baltasar on the morning and midday after San Roque; the Inés and Marcos scene (c23p010-c23p046) is followed by the aunt-and-nephew scene (c23p047-c23p098)"}
+ ],
+ "when": {"anchor": "the morning after San Roque ('Levantóse con el sol'); 'como ya pasó ayer' (c23p014); 'Ayer tarde te lo dije' (c23p051)",
+          "relative": ["happens the day after c22 (the San Roque romería), since the Galusa and Marcos refer to yesterday's events at the table and the romería", "before c24, which opens with Marcos already gone and Inés waiting for Tomás over the following days"]},
+ "names": [
+  {"name": "Marcones / Marcos / sobrino / seminarista", "who": "Marcos, the seminarist from Lumiacos, the Galusa's nephew", "para": "c23p010"},
+  {"name": "la Galusa / la fregona / tía", "who": "the Galusa, Marcos's aunt, Baltasar's servant of 25 years", "para": "c23p005"},
+  {"name": "la hija pacentísima de la pobre mártir", "who": "Inés", "para": "c23p007"},
+  {"name": "ese hombre / la cabra / el pillo de su padre", "who": "don Baltasar, Inés's father", "para": "c23p048"},
+  {"name": "el caballero del altar mayor / el indianete / el farolón / el fachendoso", "who": "Tomás Quicanes", "para": "c23p045"},
+  {"name": "el tuno / el baldragucas pordiosero", "who": "Tomás Quicanes", "para": "c23p051"},
+  {"name": "su padre (Marcos's)", "who": "unknown; Marcos's father is a farmer at Lumiacos (c23p067 'el oficio de tu padre')", "para": "c23p067"}
+ ],
+ "reveals": [
+  {"para": "c23p078", "what": "the Galusa has served Baltasar for more than twenty-five years and has taken very little from him, and she plans to make him pay; this shows her as the one who plans the family's money"},
+  {"para": "c23p078", "what": "Marcos's earlier offence (the 'ayuda de costas' for his studies) did not merit prison, so the aunt sees no real guilt in it"},
+  {"para": "c23p084", "what": "the Galusa has her own hidden money ('tengo gato'), which Marcos has suspected all along"}
+ ],
+ "knowledge": [
+  {"para": "c23p051", "who": "the Galusa", "act": "knows", "what": "that Inés changed after Tomás came into the house and sat at table, and that Marcos has lost her"},
+  {"para": "c23p036", "who": "Inés", "act": "knows", "what": "that Marcos declared his love and wanted to leave, and that she asked him to stay"},
+  {"para": "c23p092", "who": "Marcos", "act": "knows", "what": "from someone who knew Tomás in Cuba, that Tomás has no money left (a claim that contradicts c22p032)"},
+  {"para": "c23p097", "who": "the Galusa", "act": "learns", "what": "that Marcos suspects she has money ('el gato mío') taken from Baltasar"},
+  {"para": "c23p078", "who": "the Galusa", "act": "acts on", "what": "plans to get her money back from Baltasar by any means, 'por güeñas ó por malas'"},
+  {"para": "c23p077", "who": "Marcos", "act": "knows", "what": "that every door of the seminary has closed behind him"}
+ ],
+ "threads": [
+  {"para": "c23p013", "act": "opens", "what": "whether the lessons will continue after the feast, since Inés has asked to suspend them"},
+  {"para": "c23p033", "act": "opens", "what": "Marcos's 'cuenta de vida ó muerte': the unsettled debt between him and Inés, which he insists exists"},
+  {"para": "c23p074", "act": "opens", "what": "Marcos's 'me da el corazón que yo he de tener algo que hacer aquí todavía': he will stay near Inés"},
+  {"para": "c23p078", "act": "opens", "what": "the Galusa's plan to make Baltasar pay her wages, 'ese hombre ha de arreglar las cuentas conmigo'"},
+  {"para": "c23p080", "act": "opens", "what": "the Galusa offers to pay for Marcos's studies if he becomes a priest and takes her with him"},
+  {"para": "c23p094", "act": "opens", "what": "Marcos reclaims his property, the books and novels he left with Inés"},
+  {"para": "c23p077", "act": "closes", "what": "Marcos's return to the seminary: he says the doors are closed to him"}
+ ],
+ "unshown": [
+  {"para": "c23p035", "what": "Marcos's earlier talk with Inés of his lost vocation and his plan to leave Robleces for his books"},
+  {"para": "c23p038", "what": "the day Inés asked Marcos to stay on as tutor"},
+  {"para": "c23p051", "what": "the Galusa's warning the previous afternoon ('Ayer tarde te lo dije'), when she said the matter would end badly"},
+  {"para": "c23p054", "what": "the path the Galusa 'put him on' and the way she 'guarded the door' for him each afternoon"},
+  {"para": "c23p078", "what": "the affair of the 'ayuda de costas' (money for Marcos's studies) that the aunt says was no offence deserving prison"},
+  {"para": "c23p094", "what": "the four novels and other books lent to Inés earlier"}
+ ],
+ "voice": [
+  {"who": "Inés", "traits": "polite, firm and restrained when she sets a limit ('de lo que hay que decir... no necesito dar cuenta á nadie'); uses usted with Marcos"},
+  {"who": "Marcos (Marcones)", "traits": "pedantic and pompous; Latin tags ('Quod erat demonstrandum', 'ipso facto', 'Ergo'); bitter ironies; addresses Inés as usted and his aunt as tía"},
+  {"who": "the Galusa", "traits": "Asturian-Cantabrian dialect, heavy and colloquial ('pa', 'mos', 'dende', 'haiga', 'güeno', 'pior', 'jué', 'güelva'); insults and cruel proverbs ('hijo del alma', 'mondregote'); spits and sniffs as she speaks"},
+  {"who": "Baltasar (in others' speech)", "traits": "reported only; the Galusa calls him 'el arrastrao' and 'la cabra'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c23p092", "what": "Marcos says Tomás has not a cent, claiming news from Cuba; c22p032 and c24p032 describe him as well off, rich and well dressed"},
+  {"para": "c23p099", "what": "two '[Ilustración]' placeholders at the end, with no text"},
+  {"para": "c23p048", "what": "Marcos calls Tomás a 'sinvergüenza fachendoso' and the Galusa (c23p051) calls him a 'baldragucas pordiosero' who was 'embarcao de limosna'; the two insults give opposite pictures of his wealth"}
+ ]}

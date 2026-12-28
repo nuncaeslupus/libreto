@@ -1,0 +1,102 @@
+{"chapter": "c21", "title": "XXI - ARROZ Y GALLO MUERTO",
+ "pov": "third person with an intrusive narrator; opens with Ines's view and her thoughts in the room and kitchen, then the lunch seen from the table, then the balcony talk between don Elias and Quicanes, ending with the doctor and the Berrugo in the passage",
+ "pov_slips": [
+  {"para": "c21p010", "what": "the narrator gives an assessment of Ines's looks in her room, out of her sight ('aseguro, de mi cuenta y riesgo')"},
+  {"para": "c21p009", "what": "gives Ines's long internal review of the house, then Romana's attitude and Marcos's motives ('lo dijo por el otro'), which she could only guess"},
+  {"para": "c21p041", "what": "gives Marcos's private thoughts about Quicanes, Ines and her father while he drinks ('Marcones, como si bebiera solimán')"},
+  {"para": "c21p042", "what": "says Quicanes 'leyó' Marcos's thoughts ('como si el indiano hubiera leído al seminarista estos endiablados pensamientos'), which the narrator asserts as fact"},
+  {"para": "c21p082", "what": "reports Marcos's bile and his plan to vent it on his aunt, from outside his mind"},
+  {"para": "c21p115", "what": "gives don Elias's direct thought ('¡Ya pareció el dinero!') and his judgment of the Berrugo"}
+ ],
+ "segments": [
+  {"paras": "c21p001-c21p012", "mode": "real", "note": "the kitchen quarrel and Ines's preparations; no dream or memory marker"},
+  {"paras": "c21p013-c21p014", "mode": "told", "note": "Quicanes's travel stories and his claimed money in London, Paris and New York; the narrator marks some as 'verdaderas o fantasticas'"},
+  {"paras": "c21p015-c21p040", "mode": "real", "note": "the argument between Marcos and Quicanes about America and freemasonry; the Berrugo breaks it up"},
+  {"paras": "c21p041-c21p046", "mode": "real", "note": "the toast; Quicanes asks don Elias about the diseases of Robleces"},
+  {"paras": "c21p047-c21p064", "mode": "told", "note": "don Elias's account of the deaths of the old woman called the Murciegala and of other villagers; the narrator does not confirm the events"},
+  {"paras": "c21p065-c21p068", "mode": "told", "note": "don Elias's account of Planchetas, the wealthy man who fell into ruin; partly from 'mis informes'"},
+  {"paras": "c21p069-c21p081", "mode": "real", "note": "the rice pudding, Quicanes's Quixote remark, Ines serving the first spoon to Quicanes"},
+  {"paras": "c21p082-c21p112", "mode": "real", "note": "the balcony talk between don Elias and Quicanes about Marcos and Ines, with don Elias's lies noted by the narrator"},
+  {"paras": "c21p113-c21p121", "mode": "real", "note": "the Berrugo and don Elias in the passage talk about the mill and a treasure; the 'fantasma de la linterna' is mentioned"}
+ ],
+ "when": {"anchor": "the same feast day (San Roque): the lunch 'de aquella solemnidad', then the procession of the afternoon and the romeria; the chapter ends before the procession",
+          "relative": ["after the arrival and the offer of ch20 and the invitation of don Elias; the lunch takes place in the same afternoon",
+                       "the balcony talk ends with the bell calls and Ines ready for the procession: the chapter is set between the lunch and the procession that afternoon"]},
+ "names": [
+  {"name": "la Galusa", "who": "Romana, the housekeeper of the Berrugo house and aunt of Marcos (c21p008: 'tia'; c21p102: 'su tia, la Galusa'); this settles the question raised in ch20", "para": "c21p003"},
+  {"name": "Romana", "who": "the same woman as la Galusa: the housekeeper, Marcos's aunt", "para": "c21p009"},
+  {"name": "Luca", "who": "the other maid of the house", "para": "c21p009"},
+  {"name": "Marcones", "who": "Marcos, the nephew of Romana, from Lumiacos, studying for the priesthood (or so the house thinks)", "para": "c21p003"},
+  {"name": "el seminarista de Lumiacos", "who": "Marcos", "para": "c21p012"},
+  {"name": "el pedantón", "who": "Marcos, as don Elias and the Berrugo call him", "para": "c21p072"},
+  {"name": "el gandulote", "who": "Marcos (Elias's word)", "para": "c21p102"},
+  {"name": "el indiano", "who": "Tomas Quicanes", "para": "c21p012"},
+  {"name": "el de Nubloso", "who": "Tomas Quicanes", "para": "c21p013"},
+  {"name": "el sobrino del borrachon de Robleces", "who": "probably Quicanes: Romana's words about the 'nephew' who came back poor; not clear whose nephew the drunkard is", "para": "c21p006"},
+  {"name": "el marques de la fanfarria", "who": "unknown: a figure Romana names as the match she thinks was nearly arranged for Ines; not identified", "para": "c21p004"},
+  {"name": "el Berrugo", "who": "don Baltasar Gomez de la Tejera; Quicanes asks who he is (c21p095)", "para": "c21p096"},
+  {"name": "el gato del Berrugo", "who": "Ines, as don Elias calls her", "para": "c21p094"},
+  {"name": "Planchetas", "who": "a man of Robleces who was well off, then ruined; the Berrugo helped him at the end", "para": "c21p066"},
+  {"name": "la Murciegala", "who": "an old woman of Robleces said to be a witch; she died badly, beaten in her bed", "para": "c21p050"},
+  {"name": "tio Carrancas", "who": "an old devout man of Robleces; his son Manuelon married la Silguera", "para": "c21p048"},
+  {"name": "Manuelon", "who": "the son of tio Carrancas, married to la Silguera", "para": "c21p049"},
+  {"name": "la fantasma de la linterna", "who": "a ghost-like figure Elias claims to have seen in the callejo de los Mulos", "para": "c21p118"},
+  {"name": "don Elias", "who": "the doctor of Robleces", "para": "c21p043"},
+  {"name": "Inesita", "who": "Ines, the daughter of the Berrugo", "para": "c21p090"}
+ ],
+ "reveals": [
+  {"para": "c21p102", "what": "don Elias says Marcos has been coming every day to the house, using paid lessons for Ines as an excuse, and that he is courting her with the help of Romana, which the Berrugo does not know; so the sulk and the quarrel of ch21 have a motive"},
+  {"para": "c21p102", "what": "Marcos has left his studies for the priesthood months ago, or was dismissed; this contradicts what the Berrugo told the stranger in ch20"},
+  {"para": "c21p090", "what": "don Elias says Ines cannot stand Marcos, which Marcos does not seem to see"},
+  {"para": "c21p116", "what": "the Berrugo intends to pay four thousand duros for a treasure, once found by don Elias from signs the doctor gave; the mill business and the treasure are the purpose of the invitation"}
+ ],
+ "knowledge": [
+  {"para": "c21p008", "who": "Marcos", "act": "knows", "what": "that Romana, his aunt, is angry at the house's treatment of the guest; he warns her"},
+  {"para": "c21p041", "who": "Marcos", "act": "knows", "what": "the stranger's trick: he knows Quicanes is courting Ines by the cup and that she accepts it"},
+  {"para": "c21p090", "who": "don Elias", "act": "knows", "what": "that Ines dislikes Marcos, which she has told him herself"},
+  {"para": "c21p094", "who": "Tomas Quicanes", "act": "learns", "what": "that Marcos is pursuing Ines"},
+  {"para": "c21p096", "who": "don Elias", "act": "knows", "what": "that the Berrugo is rich"},
+  {"para": "c21p101", "who": "Tomas Quicanes", "act": "does not know", "what": "that Marcos has left his studies"},
+  {"para": "c21p102", "who": "don Elias", "act": "knows", "what": "the arrangement between Marcos and Romana; the Berrugo does not know it"},
+  {"para": "c21p115", "who": "don Elias", "act": "does not know", "what": "why the Berrugo has invited him: he supposes it is about the mill, and then he finds out"},
+  {"para": "c21p116", "who": "don Baltasar", "act": "acts on", "what": "a promise to pay four thousand duros once the treasure is found"},
+  {"para": "c21p119", "who": "don Elias", "act": "knows", "what": "that he has seen the ghost, without a lantern, in the callejo de los Mulos; he says it said nothing"}
+ ],
+ "threads": [
+  {"para": "c21p004", "act": "opens", "what": "Romana's hint that a marriage for Ines, with the 'marques de la fanfarria', was nearly arranged and is now off"},
+  {"para": "c21p009", "act": "opens", "what": "Ines's resolve that the house must change; she thinks her father is stingy and the household poor"},
+  {"para": "c21p013", "act": "opens", "what": "Quicanes's money in foreign banks, which sits against his earlier 'capitalito' of ch20"},
+  {"para": "c21p062", "act": "opens", "what": "the death of the Murciegala: the doctor did not report it to the court, and don Alejo still blames himself for it"},
+  {"para": "c21p081", "act": "opens", "what": "Ines accepts Quicanes and don Elias as companions for the procession and the romeria, which the Berrugo has allowed"},
+  {"para": "c21p102", "act": "opens", "what": "Marcos's courtship of Ines through lessons, and whether the Berrugo will find out"},
+  {"para": "c21p114", "act": "opens", "what": "the mill business and the treasure: don Elias has the signs, the Berrugo promises the money once it is found"},
+  {"para": "c21p119", "act": "opens", "what": "the ghost of the callejo de los Mulos, seen by don Elias"}
+ ],
+ "unshown": [
+  {"para": "c21p006", "what": "the stranger's leaving Robleces poor and hungry 'yesterday', as Romana says; not shown in this chapter"},
+  {"para": "c21p047", "what": "the people Quicanes knew as a child in Robleces (tio Carrancas, the Murciegala), referred to as known from his boyhood"},
+  {"para": "c21p053", "what": "Quicanes's having left the Murciegala as an old wreck when he left Robleces, referred to as told before"},
+  {"para": "c21p066", "what": "Planchetas and his rise in the town council when Quicanes left, referred to as known"},
+  {"para": "c21p114", "what": "the earlier talk about the mill and 'the signs' given by don Elias, referred to as already had"}
+ ],
+ "voice": [
+  {"who": "la Galusa (Romana)", "traits": "rough dialect with dropped letters ('juéramos', 'casorio', 'antayer', 'güeno', 'probes', 'tonto de tí', 'piojo resucitao'); long rants full of proverbs and sneers"},
+  {"who": "Marcos (Marcones)", "traits": "stiff, pedantic and sullen; quotes Latin ('Oportet heresses esse'); formal phrases ('Hace usted muy mal, tía'); bursts out with 'Niégolo en redondo!'"},
+  {"who": "Tomas Quicanes", "traits": "urbane and ironic; cosmopolitan talk about America and Europe; 'De primera'; 'Esas tenemos tambien?'; calls the doctor 'señor de Quicanes' ironic formality"},
+  {"who": "don Elias", "traits": "gossipy and self-important; rambling, with exclamations ('voto al chapiro'); lying about the Murciegala and Planchetas; flatters the stranger; embarrassed and nervous in company"},
+  {"who": "don Baltasar (el Berrugo)", "traits": "coarse and mocking ('zanguangon de los demonios', 'Pues dígote que habrá que oirte con paraguas'); sharp in the quarrel; tender only in a joke"},
+  {"who": "Ines", "traits": "quiet and dutiful; takes the decisions at table (serving, seating); her thoughts are sharp and judging"}
+ ],
+ "draft": [
+  {"para": "c21p122", "what": "image placeholder '[Ilustracion]' with no text, left in the body"},
+  {"para": "c21p123", "what": "image placeholder '[Ilustracion]' with no text, left in the body; the chapter ends after it"}
+ ],
+ "oddities": [
+  {"para": "c21p116", "what": "the Berrugo offers 'cuatro mil duros' and then asks 'No son cuatro mil?'; don Elias answers '62,000 reales', but 4,000 duros is 80,000 reales; the amounts do not match"},
+  {"para": "c21p102", "what": "don Elias says Marcos left the seminary months ago, but the Berrugo (ch20) and Marcos himself still treat him as a student for the priesthood ('seminarista')"},
+  {"para": "c21p095", "what": "Quicanes asks who 'el Berrugo' is, though he has been talking with don Baltasar at length in ch20 and has heard the nickname from the doctor's introduction"},
+  {"para": "c21p006", "what": "Romana's 'sobrino del borrachon' is ambiguous: she may mean Quicanes, or another nephew; the text does not say whose uncle is the drunkard"},
+  {"para": "c21p012", "what": "Ines serves four plates, the last for Marcos, and the chapter does not say what she herself takes; this is not a contradiction but the count is left open"},
+  {"para": "c21p059", "what": "the Murciegala's death is hinted at with innuendo ('entre las del unto y la escoba') and then not settled; the narrator gives no verdict"}
+ ]
+}

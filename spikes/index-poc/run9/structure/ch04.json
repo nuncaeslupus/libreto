@@ -1,0 +1,69 @@
+{"chapter": "c04", "title": "IV",
+ "pov": "omniscient narrator, ironic and addressing readers (no single character's eyes)",
+ "pov_slips": [],
+ "segments": [
+   {"paras": "c04p001-c04p002", "mode": "real", "note": "opening portrait of the man, with his names: 'Ese hombre'"},
+   {"paras": "c04p003-c04p004", "mode": "told", "note": "his early life and fortune as rumour and his own claims ('nadie lo supo jamás', 'según la afirmación del propio hijo de Megañas')"},
+   {"paras": "c04p005-c04p020", "mode": "real", "note": "scenes of the marriage and of Cruz's decline, narrated in sequence"},
+   {"paras": "c04p021", "mode": "told", "note": "authorial footnote: the narrator vouches that the cases are copied from life"},
+   {"paras": "c04p022-c04p026", "mode": "real", "note": "Romana's arrival, the husband's siding with her, and Cruz's death"}
+ ],
+ "when": {"anchor": "'al cabo de veinte años de ausencia' (c04p003); 'á los diez y ocho meses' (c04p005); 'dos meses' of absence and 'media semana después' (c04p008); 'antes de dos meses de su llegada de Lumiacos' (c04p023); Inés's birth (c04p013)",
+          "relative": ["Baltasar's return to Robleces comes after his twenty years in Sevilla, before his marriage (c04p003, c04p008)", "the purchase of the Mayorazgo's house comes after the loan, before the marriage (c04p005)", "Inés's birth and Cruz's illness come after the wedding (c04p013-c04p017)", "Romana's rise comes after the birth and the illnesses, and Cruz dies after it (c04p023-c04p026)"]},
+ "names": [
+   {"name": "Ese hombre", "who": "Baltasar Gómez de la Tejera", "para": "c04p001"},
+   {"name": "Pedro Juan", "who": "Baltasar Gómez de la Tejera", "para": "c04p002 ('llamado así por Pedro Juan')"},
+   {"name": "el Berrugo", "who": "Baltasar Gómez de la Tejera", "para": "c04p002 ('_el Berrugo_ por don Elías')"},
+   {"name": "don Elías", "who": "unknown", "para": "c04p002 (gives the nickname 'el Berrugo')"},
+   {"name": "don Baltasar", "who": "Baltasar Gómez de la Tejera", "para": "c04p002"},
+   {"name": "Tasarín el de Megañas", "who": "Baltasar Gómez de la Tejera (as a boy)", "para": "c04p002"},
+   {"name": "el jándalo", "who": "Baltasar Gómez de la Tejera", "para": "c04p003 onward"},
+   {"name": "el hijo de Megañas", "who": "Baltasar Gómez de la Tejera", "para": "c04p003"},
+   {"name": "Megañas", "who": "Baltasar's father, a poor man", "para": "c04p002-c04p004"},
+   {"name": "el sevillano", "who": "Baltasar Gómez de la Tejera", "para": "c04p005"},
+   {"name": "el Mayorazgo", "who": "former owner of the big house in the Iglesia quarter, ruined and bought out by Baltasar", "para": "c04p005 ('el Mayorazgo mencionado')"},
+   {"name": "Cruz Hormigueros y la Llosa", "who": "Baltasar's wife", "para": "c04p008"},
+   {"name": "la pobre Cruz", "who": "Baltasar's wife", "para": "c04p011"},
+   {"name": "la infeliz", "who": "Cruz", "para": "c04p012"},
+   {"name": "la madre", "who": "Cruz", "para": "c04p016"},
+   {"name": "la niña Inés", "who": "Baltasar and Cruz's daughter", "para": "c04p013"},
+   {"name": "Romana", "who": "the maid from Lumiacos", "para": "c04p023"},
+   {"name": "la mozona de Lumiacos", "who": "Romana", "para": "c04p024"},
+   {"name": "el rozador", "who": "unknown (a folk healer)", "para": "c04p017"},
+   {"name": "el saludador", "who": "unknown (a folk healer)", "para": "c04p019"},
+   {"name": "la curandera", "who": "unknown (a folk healer)", "para": "c04p020"}
+ ],
+ "reveals": [
+   {"para": "c04p010", "what": "the narrator's earlier picture of Baltasar as mild and never angry (c04p007) is undercut: the servants show he thwarts every kind wish of his wife and keeps her from giving alms"},
+   {"para": "c04p024", "what": "Baltasar takes the maid's side against his wife with no reservation, so the cruelty was a choice he made, not only his nature"}
+ ],
+ "knowledge": [
+   {"para": "c04p010", "who": "the servants", "act": "knows", "what": "how Baltasar opposes his wife's wishes and keeps money from her"},
+   {"para": "c04p012", "who": "Cruz", "act": "knows", "what": "her husband's cruelty, which she hides from her parents out of fear of revenge"},
+   {"para": "c04p012", "who": "Cruz's parents", "act": "does not know", "what": "the real treatment of their daughter; they suspect and are misled"},
+   {"para": "c04p017", "who": "el rozador", "act": "learns", "what": "Cruz's illness, from her husband, not from Cruz"},
+   {"para": "c04p023", "who": "Romana", "act": "knows", "what": "how to manage Baltasar's weak point and win his favour"},
+   {"para": "c04p024", "who": "Baltasar", "act": "acts on", "what": "his decision to back Romana when Cruz complains about her"}
+ ],
+ "threads": [
+   {"para": "c04p003", "act": "opens", "what": "question of how Baltasar made his fortune in Sevilla; 'nadie lo supo jamás'"},
+   {"para": "c04p012", "act": "opens", "what": "Cruz's parents leave unconvinced and may still act on their suspicions"},
+   {"para": "c04p016", "act": "opens", "what": "Inés's schooling, left at 'si se quería'"},
+   {"para": "c04p023", "act": "opens", "what": "Romana's growing power over the household"},
+   {"para": "c04p026", "act": "closes", "what": "Cruz dies, ending her arc in the house"}
+ ],
+ "unshown": [
+   {"para": "c04p005", "what": "the Mayorazgo's ruin and the loan from the Sevillian, referred to as 'el Mayorazgo mencionado' as if already introduced"},
+   {"para": "c04p009", "what": "the three barrios forming the one municipality, 'como creo que ya se ha declarado' (declared earlier)"}
+ ],
+ "voice": [
+   {"who": "Baltasar", "traits": "smooth, persuasive, playful speech ('cuchufletas y regorjeos'), with a harsh, self-justifying maxim ('Esa era la ley'); quoted in ironic half-phrases ('_si es que le había_')"},
+   {"who": "Inés", "traits": "child's speech, 'media lengua', the mother's delight in it"},
+   {"who": "the folk healers", "traits": "rural, superstitious speech and vocabulary ('llagas corrutas', 'anseo', 'lijá', 'gonces')"}
+ ],
+ "draft": [],
+ "oddities": [
+   {"para": "c04p021", "what": "the narrator addresses 'los lectores de buen sentido' directly in a footnote; the voice steps out of the scene"},
+   {"para": "c04p002", "what": "the nickname list says 'llamado así por Pedro Juan' but the name 'Pedro Juan' is not otherwise explained; the attribution is ambiguous"},
+   {"para": "c04p007", "what": "Baltasar is described as never getting angry and as gentle, but c04p010 and c04p024 show systematic cruelty; a deliberate contrast or a characterisation clash"}
+ ]}

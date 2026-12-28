@@ -12,6 +12,10 @@ served, profession and past professions, family (parents, siblings, children, ho
 marriages), dates, seasons, durations ("N years in..."), counts, causes (of death,
 of illness, of injury), objects and their kind (a medal, a ring), who owns what,
 who knows what, what happened to whom.
+Facts said in passing count the same: a detail inside an action or a description
+("<Name>'s <colour> hair brushed his shoulder") is a claim about <Name> ("<Name> has
+<colour> hair"). So is a relation that implies a fact about someone else: "<Name>'s
+wife came in" also says <Name> is married.
 
 Also record the speaker when a claim is only something a character says or believes,
 since characters can lie or be wrong.

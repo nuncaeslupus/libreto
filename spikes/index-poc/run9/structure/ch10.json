@@ -1,0 +1,77 @@
+{"chapter": "c10",
+ "title": "POR DÓNDE FLAQUEABA EL BERRUGO",
+ "pov": "third person, close to don Baltasar (el Berrugo)",
+ "pov_slips": [
+  {"para": "c10p042", "what": "narrator enters the Lebrato's head: 'sin poder sospechar qué fines podrían guiar al Berrugo'"}
+ ],
+ "segments": [
+  {"paras": "c10p001-c10p009", "mode": "real", "note": "the Berrugo's consultations and his reasoning about the clues, close to his view; the fortune-teller's words are reported as spoken in c10p006-c10p007"},
+  {"paras": "c10p010-c10p130", "mode": "real", "note": "the boat trip in scene; no dream or fear marks; the trip is the Berrugo's own pretext ('el hipo' in c10p017)"}
+ ],
+ "when": {"anchor": "no date given; 'Al día siguiente' (c10p009), 'al otro día' (c10p010), 'mañana mismo' (c10p029), 'Á las once menos cuarto estaré mañana en tu casa' (c10p041), tide times 'hoy pleamar de una; bajamar de siete' (c10p030)",
+          "relative": ["after the Berrugo's consultation, his recado to the Josco and the doctor's visit, all told in c10p009 (the boat trip is the day after the recado, c10p010-c10p041)", "before the Berrugo's return inside the bar, c10p127-c10p128"]},
+ "names": [
+  {"name": "el Berrugo / don Baltasar", "who": "don Baltasar, the Berrugo; also 'el condenado hijo del difunto Megañas' in c10p088", "para": "c10p003"},
+  {"name": "el Lebrato / Juan Pedro", "who": "Juan Pedro, the Lebrato, father of Pedro Juan", "para": "c10p011"},
+  {"name": "Pedro Juan", "who": "the Lebrato's son ('el hijo'), who rows in the boat", "para": "c10p043"},
+  {"name": "el Josco", "who": "unknown; a rower in the boat. Probably Pedro Juan, the son, but the chapter never says so", "para": "c10p082"},
+  {"name": "la adivina", "who": "the fortune-teller of the nearby town consulted in c10p003-c10p008", "para": "c10p003"},
+  {"name": "la adivina pordiosera", "who": "beggar fortune-teller who went to don Elías's door and said the treasure would not be his", "para": "c10p009"},
+  {"name": "don Elías", "who": "the doctor (médico), who wants to build a mill (molino maquilero)", "para": "c10p009"},
+  {"name": "la aparecida", "who": "unknown; probably the sister of don Elías, who carries the lantern (c10p109)", "para": "c10p009"},
+  {"name": "la hermana de don Elías", "who": "owns the lantern; probably the aparecida", "para": "c10p109"},
+  {"name": "el difunto Lomias / hermano menor de Perrenques", "who": "Lomias, dead; believed the Pirata's treasure lay in the cave", "para": "c10p093"},
+  {"name": "el Pirata", "who": "the pirate whose hidden treasure is sought", "para": "c10p002"},
+  {"name": "don Alejo", "who": "the priest (cura), who goes out to sea with the fishermen", "para": "c10p091"},
+  {"name": "Inés", "who": "named as the one who lights the candles for the Berrugo (c10p010); ch. XI (c11p079) calls her the Berrugo's daughter, the chapter itself gives no role", "para": "c10p010"}
+ ],
+ "reveals": [
+  {"para": "c10p093", "what": "the cave is named as the Pirata's hiding place: the place the fortune-teller's signs pointed to in c10p006-c10p008 and in the doctor's visit (c10p009)"},
+  {"para": "c10p104", "what": "the same kind of fortune-teller told Lomias that the treasure was not for him, the verdict don Elías was also given (c10p009): the 'destined for him' pattern repeats"},
+  {"para": "c10p124", "what": "the cave is entered from above, by the right-hand corner and a ledge, not from below; the Berrugo's plan to look from below (c10p084) would not reach it"}
+ ],
+ "knowledge": [
+  {"para": "c10p093", "who": "don Baltasar (el Berrugo)", "act": "learns", "what": "Lomias believed the Pirata's treasure was hidden in the cave"},
+  {"para": "c10p094", "who": "don Baltasar (el Berrugo)", "act": "knows", "what": "the cave matches the fortune-teller's clues; his reaction shows he recognises it"},
+  {"para": "c10p100", "who": "don Baltasar (el Berrugo)", "act": "learns", "what": "Lomias was misled by a fortune-teller, as the Berrugo was"},
+  {"para": "c10p104", "who": "don Baltasar (el Berrugo)", "act": "learns", "what": "the fortune-teller told Lomias the treasure was not destined for him"},
+  {"para": "c10p109", "who": "don Baltasar (el Berrugo)", "act": "knows", "what": "the cave lies on the line of the lantern's light, and the fallen stones below match the sign 'cantos abajo'"},
+  {"para": "c10p120", "who": "el Lebrato", "act": "knows", "what": "the entrance is reached from above, by the right-hand corner of the rock"},
+  {"para": "c10p041", "who": "don Baltasar (el Berrugo)", "act": "knows", "what": "the trip has a purpose he keeps secret ('¡Y silencio sobre estos particulares!')"},
+  {"para": "c10p042", "who": "el Lebrato and Pedro Juan", "act": "does not know", "what": "the Berrugo's reason for the trip"},
+  {"para": "c10p023", "who": "don Baltasar (el Berrugo)", "act": "acts on", "what": "the fortune-teller's clues, under the pretext of wanting to see the open sea ('el hipo')"}
+ ],
+ "threads": [
+  {"para": "c10p006", "act": "opens", "what": "a treasure, 'more rich than all the treasures on earth', near the Berrugo's house, pointed to by the fortune-teller's signs"},
+  {"para": "c10p002", "act": "opens", "what": "the Ceuta and Santoña denunciations, with maps, still waiting to pay off ('aguardara con fe')"},
+  {"para": "c10p084", "act": "opens", "what": "the Berrugo's wish to look at the cave from below, before lunch"},
+  {"para": "c10p046", "act": "opens", "what": "Pedro Juan's remark that the trip is a good chance to drown someone ('échale á fondo con un canto al pescuezo'), left unanswered"},
+  {"para": "c10p093", "act": "opens", "what": "Lomias's belief that the Pirata's treasure is in the cave"},
+  {"para": "c10p124", "act": "opens", "what": "the route into the cave from above, described with care"},
+  {"para": "c10p009", "act": "closes", "what": "the lost novillo, found where the fortune-teller said it would be (c10p009: 'pareció el novillo')"},
+  {"para": "c10p109", "act": "closes", "what": "the fortune-teller's sign 'cantos abajo' is matched by the fallen stones at the cave's foot"}
+ ],
+ "unshown": [
+  {"para": "c10p002", "what": "the Ceuta and Santoña denunciations and their maps, received before this chapter"},
+  {"para": "c10p003", "what": "the lost novillo and the first consultation, 'no mucho antes de conocerle el lector'"},
+  {"para": "c10p009", "what": "the night the reader met the Josco and the Berrugo gave him the recado for his father"},
+  {"para": "c10p009", "what": "the doctor's visit and the story of the aparecida who showed the path with the lantern"}
+ ],
+ "voice": [
+  {"who": "don Baltasar (el Berrugo)", "traits": "Castilian with colloquial touches; exclamations ('¡Pásmate, hombre!', '¡Cóspitis!'), tu-form with Juan Pedro, 'usté' with ironic courtesy; bombastic and evasive when hiding his aim"},
+  {"who": "el Lebrato (Juan Pedro)", "traits": "rural northern dialect: 'pa', 'dende', 'mesmo', 'paece', 'toas', 'tamién', 'güeña', 'pos', 'curao', 'avezaos', dropped -d-; sea and tide vocabulary; blunt, dry, sometimes ironic"},
+  {"who": "Pedro Juan", "traits": "very short bursts in the same dialect; 'coles' as exclamation; blunt and hostile ('¡Qué ocasión más güeña, coles!')"},
+  {"who": "el Josco", "traits": "same dialect; exclamations ('¡Coles!', '¡Si hay más de media hora de rema!')"},
+  {"who": "the fortune-teller", "traits": "ritual, rhythmic, incantatory lists ('aguas al frente, tierras acá, peñas arriba y cantos debajo'); speaks 'en voz de espectro embriagado'"}
+ ],
+ "draft": [
+  {"para": "c10p129", "what": "placeholder '[Ilustración]' left in the text"},
+  {"para": "c10p130", "what": "placeholder '[Ilustración]' left in the text, repeated"}
+ ],
+ "oddities": [
+  {"para": "c10p023", "what": "the Berrugo says the recado was sent 'por Pedro Juan', but c10p009 says it was given to the Josco 'para su padre', and c10p024 has the Lebrato say he got none"},
+  {"para": "c10p082", "what": "the Josco and Pedro Juan appear as separate people (c10p085, c10p087, c10p128) in the same boat; the chapter never says they are the same man"},
+  {"para": "c10p041", "what": "'irá para los tres': the three are the Berrugo, the Lebrato and the son, but the boat has only two rowers named (the Lebrato and the Josco)"},
+  {"para": "c10p109", "what": "the lantern is the sister's ('la hermana de don Elías') but c10p009 gives the aparecida as the one who shows the path to 'su hermano', so the two may be confused"}
+ ]
+}

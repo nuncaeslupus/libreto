@@ -1,0 +1,78 @@
+{"chapter": "c28", "title": "EN EL FONDO DEL ABISMO",
+ "pov": "third person, close on Inés; the narrator also enters the scenes of Marcones, the Galusa and the father, where she is absent",
+ "pov_slips": [
+  {"para": "c28p010", "what": "reports the whispered talk of aunt and nephew in the doorway, which Inés cannot hear"},
+  {"para": "c28p012", "what": "follows the Galusa up the stairs and into the father's talk with her, out of Inés's sight"},
+  {"para": "c28p017", "what": "enters the father's thoughts: he has decided to confront Quicanes before checking the report"},
+  {"para": "c28p036", "what": "shows Marcones's visit to the kitchen and the Galusa's words to him, unseen by Inés"},
+  {"para": "c28p037", "what": "gives the Galusa's own plan (the cord, the signal to Marcones), which Inés cannot know"}
+ ],
+ "segments": [
+  {"paras": "c28p001-c28p018", "mode": "real", "note": "Marcones and the indiano; the Galusa's report to the father; the father's resolve; all outside Inés's view"},
+  {"paras": "c28p019-c28p024", "mode": "real", "note": "Inés's night of torment; her thoughts are confused, but nothing marks a dream"},
+  {"paras": "c28p025-c28p035", "mode": "real", "note": "three days of the Galusa's harassment; the father's answer 'bien hecho estará'; the escape idea starts at c28p035"},
+  {"paras": "c28p036-c28p039", "mode": "real", "note": "Marcones and the Galusa plan the next step, that same morning"},
+  {"paras": "c28p040-c28p045", "mode": "real", "note": "the evening of the broom: Inés refuses and goes to her room in tears"}
+ ],
+ "when": {"anchor": "'aquel día y aquella noche' (c28p019); 'Al segundo día' (c28p025); 'Al tercer día' (c28p026); 'Aquella misma mañana' (c28p036); 'al anochecer' (c28p040)",
+  "relative": ["Begins where ch27 ended: the solana scene is referred back to in c28p018 as already seen. The chapter runs over Inés's third day of confinement and ends before the night of her flight (ch29), which the broom refusal makes more urgent."]},
+ "names": [
+  {"name": "el de Nubloso", "who": "Tomás Quicanes", "para": "c28p002"},
+  {"name": "el caballero relumbrante del altar mayor", "who": "Tomás Quicanes", "para": "c28p011"},
+  {"name": "el caballerazo ese / el caballerete del altar mayor", "who": "Tomás Quicanes", "para": "c28p013"},
+  {"name": "el indiano de Lumiacos", "who": "unknown; a returned emigrant of Lumiacos", "para": "c28p002"},
+  {"name": "el seminarista", "who": "unknown; asks the indiano about Quicanes and is not named again", "para": "c28p002"},
+  {"name": "el sobrinazo gandul / sobrino", "who": "Marcones, the Galusa's nephew", "para": "c28p010"},
+  {"name": "la Galusa / la carcelera / la fregona / la criada", "who": "the household servant, Marcones's aunt", "para": "c28p011"},
+  {"name": "el Berrugo", "who": "Inés's father", "para": "c28p014"},
+  {"name": "el fachendoso", "who": "probably Inés's father (inferred; the name is not given)", "para": "c28p012"},
+  {"name": "otro indiano más honrao", "who": "unknown; newly arrived from across the sea, the Galusa's second source", "para": "c28p015"}
+ ],
+ "reveals": [
+  {"para": "c28p011", "what": "Marcones's real aim: he wants the news about Quicanes to reach Inés's father so the father will break off the match, and he expects a gain from it"},
+  {"para": "c28p037", "what": "the Galusa and Marcones are working together to bring Inés to submission; the cord and the signal are part of a deliberate plan, not only the father's cruelty"}
+ ],
+ "knowledge": [
+  {"para": "c28p002", "who": "Marcones", "act": "learns", "what": "from the indiano that Quicanes has no money"},
+  {"para": "c28p010", "who": "the Galusa", "act": "learns", "what": "Quicanes's poverty, through Marcones; she acts on it at once"},
+  {"para": "c28p012", "who": "the father (Berrugo)", "act": "learns", "what": "the report on Quicanes, from the Galusa"},
+  {"para": "c28p017", "who": "the father", "act": "acts on", "what": "resolves to confront Quicanes; the report is not checked"},
+  {"para": "c28p031", "who": "the father", "act": "knows", "what": "that the Galusa treats Inés as a prisoner, and he approves it"},
+  {"para": "c28p035", "who": "Inés", "act": "acts on", "what": "forms the idea of escape"},
+  {"para": "c28p036", "who": "Marcones", "act": "knows", "what": "that Inés's humiliation has begun (from the Galusa)"},
+  {"para": "c28p037", "who": "the Galusa", "act": "acts on", "what": "holds Inés under pressure, waiting for her to yield"}
+ ],
+ "threads": [
+  {"para": "c28p002", "act": "opens", "what": "the seminarista's question about Quicanes, never answered"},
+  {"para": "c28p014", "act": "opens", "what": "who said it: the father asks, and the answer is only a second, unnamed indiano"},
+  {"para": "c28p017", "act": "opens", "what": "the father plans to confront Quicanes ('echarle el alto') on a day of his choosing"},
+  {"para": "c28p026", "act": "opens", "what": "the missing mirror; the Galusa says she has removed it, and where it is stays unknown"},
+  {"para": "c28p035", "act": "opens", "what": "Inés's escape idea, planted"},
+  {"para": "c28p037", "act": "opens", "what": "the cord and Marcones's signal: he will come when Inés gives way"},
+  {"para": "c28p039", "act": "opens", "what": "Marcones: 'Ó para nosotros, ó para nadie'"},
+  {"para": "c28p018", "act": "closes", "what": "the solana scene from the end of ch27, now told"}
+ ],
+ "unshown": [
+  {"para": "c28p018", "what": "the solana scene 'que el lector ha visto al final del capítulo antecedente'"},
+  {"para": "c28p022", "what": "the father's earlier dismissal of the suitor from the house, 'como se le arrojó'"},
+  {"para": "c28p023", "what": "the father once urged Inés to be friendly with the suitor when he seemed rich"},
+  {"para": "c28p026", "what": "the mirror, which 'media hora antes estaba colgado en su sitio'"}
+ ],
+ "voice": [
+  {"who": "Marcones", "traits": "crude and gleeful; sneers ('tuno como una loma'), jokes in Latin ('paupérrimus'), eager for bad news"},
+  {"who": "the indiano from Lumiacos", "traits": "Americanized speech ('camará', 'de primera', 'sujeto de cuenta'); talkative, scornful of his village"},
+  {"who": "the Galusa", "traits": "Asturian-Leonese dialect ('mos', 'toas', 'naide', 'pa', 'güeña', 'ello'); sarcasm and long lists of insults; mock-pious"},
+  {"who": "the father (Berrugo)", "traits": "terse and cold; few words; 'Pues cuando ella lo ha hecho, bien hecho estará.'"},
+  {"who": "Inés", "traits": "in narration, indirect speech and emotive rhetoric; when she speaks (c28p044) she is short and firm"}
+ ],
+ "draft": [
+  {"para": "c28p041", "what": "the narration corrects itself mid-sentence ('Después de cenar, digo, de asistir a la mesa')"},
+  {"para": "c28p046", "what": "[Ilustración] marker, not text"},
+  {"para": "c28p047", "what": "[Ilustración] marker, not text"}
+ ],
+ "oddities": [
+  {"para": "c28p002", "what": "the seminarista asks about Quicanes and is never identified or heard again"},
+  {"para": "c28p012", "what": "the father is called 'el fachendoso' here but 'el Berrugo' in c28p014; the link is inferred"},
+  {"para": "c28p013", "what": "the Galusa's source is 'un hombre que nunca miente' (the first indiano), but c28p015 gives a second one who has just arrived; the chain of sources is unclear"},
+  {"para": "c28p037", "what": "'ella está con el lazo al pescuezo' is ambiguous between Inés and her situation; the 'golpe' is never defined"}
+ ]}

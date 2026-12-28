@@ -1,0 +1,77 @@
+{"chapter": "c26", "title": "LA PUCHERA DEL LEBRATO",
+ "pov": "tercera persona omnisciente; foco en el Lebrato y en Pedro Juan (el Josco) en la mar, luego en don Alejo, don Elías y Quilino",
+ "pov_slips": [
+  {"para": "c26p003", "what": "generalizaciones sobre el miedo de todos los viajeros («Es muy común la observación»), propias del narrador"},
+  {"para": "c26p042", "what": "pensamiento de don Elías dado como cita directa, con su conjetura sobre el tesoro: sale de su cabeza y el narrador lo suelta sin quién lo oyera"}
+ ],
+ "segments": [
+  {"paras": "c26p002", "mode": "real", "note": "descripción del oficio de la ostra en septiembre; narración general de costumbre"},
+  {"paras": "c26p003-c26p008", "mode": "real", "note": "la pesca de noche hacia la barra; el narrador generaliza sobre el miedo"},
+  {"paras": "c26p009", "mode": "memory", "note": "el lance de tres años antes: el padre recuerda la barquía perdida y la pesca en la cueva"},
+  {"paras": "c26p010-c26p027", "mode": "real", "note": "la subida por el peñasco en la noche; el padre y el hijo se ayudan; la barquía aparece al día siguiente"},
+  {"paras": "c26p028-c26p034", "mode": "real", "note": "la pesca de día con don Alejo; el cura sube a la barquía"},
+  {"paras": "c26p035", "mode": "told", "note": "Alejo cuenta a Elías y al padre lo que sabe del viaje del Berrugo"},
+  {"paras": "c26p036-c26p038", "mode": "real", "note": "preparativos y boda de Pedro Juan y Pilara, último sábado de septiembre"},
+  {"paras": "c26p039", "mode": "real", "note": "la conversación de Alejo y Elías tras la boda"},
+  {"paras": "c26p040-c26p042", "mode": "imagined", "note": "pensamientos de Alejo y de Elías sobre el Berrugo y el tesoro"},
+  {"paras": "c26p043-c26p048", "mode": "real", "note": "Quilino explica su rencor contra el Josco"}
+ ],
+ "when": {"anchor": "«Comenzaba septiembre» (c26p002); «hace tres años» (c26p009); «la antevíspera de leerle la última proclama» (c26p031); «un sábado, el último sábado de septiembre» (c26p036); «después de la castaña del día de San Roque» (c26p048)",
+          "relative": ["durante septiembre, después de San Roque (cap. 25) y antes de la boda de Pedro Juan; la noche del peñasco es un recuerdo de tres años antes, y el cura pesca de día tras la boda, por el «se case» de c26p033"]},
+ "names": [
+  {"name": "el Lebrato / Juan Pedro", "who": "el padre, pescador de ostras y de congrio", "para": "c26p002"},
+  {"name": "Pedro Juan / el Josco / el mozo", "who": "el hijo, que va a casarse con Pilara", "para": "c26p002"},
+  {"name": "Pilara / Pilarona", "who": "la novia de Pedro Juan (variante del nombre, no otra persona)", "para": "c26p031"},
+  {"name": "don Alejo", "who": "el cura", "para": "c26p029"},
+  {"name": "don Elías", "who": "el médico; padrino de la boda", "para": "c26p036"},
+  {"name": "el Berrugo", "who": "don Baltasar (c26p039 lo enlaza con su visita a don Baltasar)", "para": "c26p035"},
+  {"name": "Quilino", "who": "Quilino, que se consume por Pilara", "para": "c26p043"},
+  {"name": "el de Nubloso", "who": "Tomás Quicanes", "para": "c26p036"},
+  {"name": "el indecente ese", "who": "ambiguo: Tomás o don Baltasar (Elías no lo precisa)", "para": "c26p042"},
+  {"name": "el Pinto de Los Castrucos", "who": "unknown", "para": "c26p048"},
+  {"name": "Marcones", "who": "unknown; «desesperado en Lumiacos»", "para": "c26p036"},
+  {"name": "su cuñado", "who": "unknown; presta la capa para la boda", "para": "c26p036"},
+  {"name": "su hermano mayor", "who": "unknown; hermano de Pedro Juan, baja del barrio de la Iglesia", "para": "c26p038"},
+  {"name": "la madrina", "who": "unknown; escogida por la novia", "para": "c26p036"}
+ ],
+ "reveals": [
+  {"para": "c26p039", "what": "Baltasar (el Berrugo) fue a la mar a investigar la cueva del Pirata: busca el tesoro, y Alejo lo sabe"},
+  {"para": "c26p042", "what": "Elías dio a Baltasar la pista de la cueva del Pirata: el médico está metido en la búsqueda"}
+ ],
+ "knowledge": [
+  {"para": "c26p035", "who": "don Alejo", "act": "knows", "what": "sabe por el Lebrato del viaje del Berrugo a la mar"},
+  {"para": "c26p039", "who": "don Alejo", "act": "learns", "what": "que Baltasar investiga la cueva del Pirata, por boca de Elías"},
+  {"para": "c26p039", "who": "don Elías", "act": "learns", "what": "que la visita de Baltasar y el viaje a la mar se enlazan, por detalles y por fecha"},
+  {"para": "c26p042", "who": "don Elías", "act": "knows", "what": "sabe que él dio la pista que el otro ha seguido"}
+ ],
+ "threads": [
+  {"para": "c26p005", "act": "opens", "what": "las cuevas de la costa y el tesoro del Pirata, que ninguno de los tres aclara"},
+  {"para": "c26p033", "act": "opens", "what": "la salida de pesca de Alejo tras la boda de Pedro Juan"},
+  {"para": "c26p035", "act": "opens", "what": "¿qué busca el Berrugo en la costa? Alejo se lo pregunta sin respuesta"},
+  {"para": "c26p036", "act": "closes", "what": "la boda de Pedro Juan y Pilara, con las tres proclamas corridas"},
+  {"para": "c26p027", "act": "closes", "what": "la barquía, perdida en la noche, aparece en la playa de San Martín"},
+  {"para": "c26p048", "act": "opens", "what": "el estado de las relaciones de Quilino con el Pinto de Los Castrucos, sin respuesta"}
+ ],
+ "unshown": [
+  {"para": "c26p039", "what": "la visita de Elías a don Baltasar, que el texto da por ocurrida y no muestra"},
+  {"para": "c26p042", "what": "«la pista que yo le dí»: la indicación de la cueva que Elías dio a Baltasar, referida sin escena"},
+  {"para": "c26p009", "what": "el lance de tres años antes, que el texto recuerda como «confesado» por el Lebrato"}
+ ],
+ "voice": [
+  {"who": "el Lebrato", "traits": "dialecto marinero: «pa», «onde», «tamién», «ná», «mesmo»; tono paternal, proverbios («como montón de zaramá»), fe sencilla"},
+  {"who": "Pedro Juan / el Josco", "traits": "frases secas y cortas («¡Ya podía avisar, coles!», «Pos mire»), usted al padre, humor en el peligro"},
+  {"who": "Quilino", "traits": "«congrio», «recongrio», «tó», «pura pamema», «ocorrir»; risa de conejo, habla de bravuconada"},
+  {"who": "don Alejo", "traits": "ironía de cura: «Locos, locos de atar», «Ave María Purísima»; exclamaciones religiosas"},
+  {"who": "don Elías", "traits": "parlanchín y espasmódico (un cepillo de nervios electrizados); habla en cuentos, con apariciones y brujas"}
+ ],
+ "draft": [
+  {"para": "c26p036", "what": "frase enumerativa de más de una página, con «y» en cadena y sin verbo principal, que parece una nota de trabajo más que prosa acabada"},
+  {"para": "c26p048", "what": "frase cortada: «en el momento en que don Elías iba á preguntarle por el estado de sus relaciones con el Pinto» sin verbo que cierre la oración"},
+  {"para": "c26p049", "what": "marca «[Ilustración]» sin imagen"},
+  {"para": "c26p050", "what": "segunda marca «[Ilustración]» seguida de la primera, sin texto entre ellas"}
+ ],
+ "oddities": [
+  {"para": "c26p002", "what": "«Juan Pedro» designa al padre y «Pedro Juan» al hijo; más adelante el texto mezcla los dos nombres («bueno de Juan Pedro, el Lebrato», c26p028) y el lector puede confundirlos"},
+  {"para": "c26p042", "what": "«el indecente ese» no dice si es Tomás o Baltasar; el sentido de la frase depende de cuál sea"},
+  {"para": "c26p036", "what": "la novia se llama «Pilara» y «Pilarona» en el mismo capítulo; es variante del nombre, no otra persona"}
+ ]}

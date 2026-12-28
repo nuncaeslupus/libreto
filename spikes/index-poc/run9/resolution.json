@@ -1,0 +1,3254 @@
+{
+ "entities": [
+  {
+   "id": "narrador",
+   "name": "Narrador",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Narrador"
+    ],
+    [
+     "c02",
+     "Narrador"
+    ],
+    [
+     "c05",
+     "narrador"
+    ],
+    [
+     "c06",
+     "narrador"
+    ],
+    [
+     "c18",
+     "el narrador"
+    ]
+   ]
+  },
+  {
+   "id": "juan-pedro",
+   "name": "Juan Pedro Menocales, el Lebrato",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Juan Pedro Menocales"
+    ],
+    [
+     "c02",
+     "Juan Pedro Menocales"
+    ],
+    [
+     "c03",
+     "Juan Pedro"
+    ],
+    [
+     "c05",
+     "Lebrato"
+    ],
+    [
+     "c07",
+     "padre de Pedro Juan"
+    ],
+    [
+     "c09",
+     "el Lebrato"
+    ],
+    [
+     "c10",
+     "el Lebrato"
+    ],
+    [
+     "c17",
+     "el Lebrato"
+    ],
+    [
+     "c19",
+     "Lebrato"
+    ],
+    [
+     "c22",
+     "Juan Pedro"
+    ],
+    [
+     "c24",
+     "Juan Pedro"
+    ],
+    [
+     "c26",
+     "el Lebrato"
+    ],
+    [
+     "c29",
+     "Juan Pedro"
+    ],
+    [
+     "c30",
+     "Juan Pedro"
+    ],
+    [
+     "c31",
+     "el Lebrato"
+    ]
+   ]
+  },
+  {
+   "id": "pedro-juan",
+   "name": "Pedro Juan, el Josco",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Pedro Juan"
+    ],
+    [
+     "c02",
+     "Pedro Juan"
+    ],
+    [
+     "c03",
+     "Pedro Juan"
+    ],
+    [
+     "c05",
+     "Pedro Juan"
+    ],
+    [
+     "c05",
+     "hijo de Lebrato"
+    ],
+    [
+     "c06",
+     "Pedro Juan"
+    ],
+    [
+     "c07",
+     "Pedro Juan"
+    ],
+    [
+     "c09",
+     "Pedro Juan"
+    ],
+    [
+     "c10",
+     "Pedro Juan"
+    ],
+    [
+     "c10",
+     "el Josco"
+    ],
+    [
+     "c11",
+     "Pedro Juan"
+    ],
+    [
+     "c11",
+     "el Josco"
+    ],
+    [
+     "c17",
+     "Pedro Juan"
+    ],
+    [
+     "c19",
+     "Josco"
+    ],
+    [
+     "c22",
+     "Josco"
+    ],
+    [
+     "c22",
+     "Pedro Juan"
+    ],
+    [
+     "c24",
+     "Pedro Juan"
+    ],
+    [
+     "c26",
+     "Pedro Juan"
+    ],
+    [
+     "c29",
+     "Pedro Juan"
+    ],
+    [
+     "c31",
+     "Pedro Juan"
+    ],
+    [
+     "c31",
+     "el Josco"
+    ]
+   ]
+  },
+  {
+   "id": "quilino",
+   "name": "Quilino",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Quilino"
+    ],
+    [
+     "c02",
+     "Quilino"
+    ],
+    [
+     "c06",
+     "Quilino"
+    ],
+    [
+     "c07",
+     "Quilino"
+    ],
+    [
+     "c11",
+     "Quilino"
+    ],
+    [
+     "c17",
+     "Quilino"
+    ],
+    [
+     "c19",
+     "Quilino"
+    ],
+    [
+     "c22",
+     "Quilino"
+    ],
+    [
+     "c22",
+     "Quilino el cantor"
+    ],
+    [
+     "c26",
+     "Quilino"
+    ],
+    [
+     "c31",
+     "Quilino"
+    ]
+   ]
+  },
+  {
+   "id": "pilara",
+   "name": "Pilara",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Pilara"
+    ],
+    [
+     "c02",
+     "Pilara"
+    ],
+    [
+     "c03",
+     "Pilara"
+    ],
+    [
+     "c06",
+     "Pilara"
+    ],
+    [
+     "c07",
+     "Pilara"
+    ],
+    [
+     "c11",
+     "Pilara"
+    ],
+    [
+     "c17",
+     "Pilara"
+    ],
+    [
+     "c19",
+     "Pilara"
+    ],
+    [
+     "c22",
+     "Pilara"
+    ],
+    [
+     "c24",
+     "Pilara"
+    ],
+    [
+     "c26",
+     "Pilara"
+    ],
+    [
+     "c27",
+     "Pilara"
+    ],
+    [
+     "c29",
+     "Pilara"
+    ],
+    [
+     "c31",
+     "Pilara"
+    ]
+   ]
+  },
+  {
+   "id": "padre-pilara",
+   "name": "El padre de Pilara",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "El padre de Pilara"
+    ],
+    [
+     "c07",
+     "padre de Pilara"
+    ]
+   ]
+  },
+  {
+   "id": "parrenques",
+   "name": "Parrenques",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Parrenques"
+    ],
+    [
+     "c02",
+     "Parrenques"
+    ]
+   ]
+  },
+  {
+   "id": "baltasar",
+   "name": "Don Baltasar Gómez de la Tejera, el Berrugo",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Berrugo"
+    ],
+    [
+     "c04",
+     "don Baltasar Gómez de la Tejera"
+    ],
+    [
+     "c05",
+     "Baltasar Gómez de la Tejera"
+    ],
+    [
+     "c07",
+     "el Berrugo"
+    ],
+    [
+     "c07",
+     "ese hombre"
+    ],
+    [
+     "c08",
+     "don Baltasar Gómez de la Tejera"
+    ],
+    [
+     "c09",
+     "don Baltasar"
+    ],
+    [
+     "c10",
+     "don Baltasar"
+    ],
+    [
+     "c11",
+     "el Berrugo"
+    ],
+    [
+     "c12",
+     "don Baltasar"
+    ],
+    [
+     "c13",
+     "don Baltasar Gómez de la Tejera"
+    ],
+    [
+     "c14",
+     "don Baltasar Gómez de la Tejera"
+    ],
+    [
+     "c15",
+     "don Baltasar"
+    ],
+    [
+     "c16",
+     "don Baltasar Gómez"
+    ],
+    [
+     "c17",
+     "el Berrugo"
+    ],
+    [
+     "c18",
+     "el Berrugo"
+    ],
+    [
+     "c19",
+     "don Baltasar"
+    ],
+    [
+     "c20",
+     "don Baltasar Gómez de la Tejera"
+    ],
+    [
+     "c21",
+     "Baltasar Gómez de la Tejera"
+    ],
+    [
+     "c22",
+     "Baltasar Gómez de la Tejera"
+    ],
+    [
+     "c23",
+     "el padre de InÉs"
+    ],
+    [
+     "c24",
+     "don Baltasar"
+    ],
+    [
+     "c25",
+     "don Baltasar"
+    ],
+    [
+     "c26",
+     "don Baltasar"
+    ],
+    [
+     "c26",
+     "el Berrugo"
+    ],
+    [
+     "c27",
+     "don Baltasar"
+    ],
+    [
+     "c28",
+     "don Baltasar"
+    ],
+    [
+     "c29",
+     "el padre de Inés"
+    ],
+    [
+     "c30",
+     "Baltasar Gómez de la Tejera"
+    ],
+    [
+     "c31",
+     "don Baltasar"
+    ]
+   ]
+  },
+  {
+   "id": "ines",
+   "name": "Inés",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Inés"
+    ],
+    [
+     "c04",
+     "Inés"
+    ],
+    [
+     "c05",
+     "Inés"
+    ],
+    [
+     "c08",
+     "Inés"
+    ],
+    [
+     "c09",
+     "Inés"
+    ],
+    [
+     "c10",
+     "Inés"
+    ],
+    [
+     "c11",
+     "Inés"
+    ],
+    [
+     "c12",
+     "Inés"
+    ],
+    [
+     "c13",
+     "Inés"
+    ],
+    [
+     "c14",
+     "Inés"
+    ],
+    [
+     "c15",
+     "Inés"
+    ],
+    [
+     "c16",
+     "Inés"
+    ],
+    [
+     "c17",
+     "Inés"
+    ],
+    [
+     "c18",
+     "Inés"
+    ],
+    [
+     "c19",
+     "Inés"
+    ],
+    [
+     "c20",
+     "Inés"
+    ],
+    [
+     "c21",
+     "Inés"
+    ],
+    [
+     "c22",
+     "Inés"
+    ],
+    [
+     "c23",
+     "InÉs"
+    ],
+    [
+     "c24",
+     "InÉs"
+    ],
+    [
+     "c25",
+     "Inés"
+    ],
+    [
+     "c26",
+     "Inés"
+    ],
+    [
+     "c27",
+     "Inés"
+    ],
+    [
+     "c28",
+     "Inés"
+    ],
+    [
+     "c29",
+     "Inés"
+    ],
+    [
+     "c30",
+     "Inés"
+    ],
+    [
+     "c31",
+     "Inés"
+    ]
+   ]
+  },
+  {
+   "id": "madre-ines",
+   "name": "Cruz Hormigueros y la Llosa (doña Rosa)",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "Cruz Hormigueros y la Llosa"
+    ],
+    [
+     "c05",
+     "madre de Inés"
+    ],
+    [
+     "c12",
+     "la difunta"
+    ],
+    [
+     "c16",
+     "la madre de Inés"
+    ],
+    [
+     "c29",
+     "doña Rosa"
+    ],
+    [
+     "c30",
+     "doña Rosa"
+    ]
+   ]
+  },
+  {
+   "id": "galusa",
+   "name": "Romana, la Galusa",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Romana"
+    ],
+    [
+     "c03",
+     "la Galusa"
+    ],
+    [
+     "c04",
+     "Romana"
+    ],
+    [
+     "c05",
+     "Romana"
+    ],
+    [
+     "c08",
+     "doña Romana"
+    ],
+    [
+     "c12",
+     "la Galusa"
+    ],
+    [
+     "c13",
+     "La Galusa"
+    ],
+    [
+     "c15",
+     "la Galusa"
+    ],
+    [
+     "c16",
+     "Romana"
+    ],
+    [
+     "c16",
+     "la Galusa"
+    ],
+    [
+     "c17",
+     "la Galusa"
+    ],
+    [
+     "c18",
+     "Romana"
+    ],
+    [
+     "c19",
+     "la Galusa"
+    ],
+    [
+     "c20",
+     "Romana"
+    ],
+    [
+     "c21",
+     "Romana"
+    ],
+    [
+     "c22",
+     "Romana"
+    ],
+    [
+     "c23",
+     "la Galusa"
+    ],
+    [
+     "c24",
+     "la Galusa"
+    ],
+    [
+     "c25",
+     "la Galusa"
+    ],
+    [
+     "c26",
+     "la Galusa"
+    ],
+    [
+     "c27",
+     "Romana"
+    ],
+    [
+     "c28",
+     "Romana"
+    ],
+    [
+     "c29",
+     "Romana"
+    ],
+    [
+     "c29",
+     "la Galusa"
+    ],
+    [
+     "c30",
+     "la Galusa"
+    ],
+    [
+     "c31",
+     "la Galusa"
+    ]
+   ]
+  },
+  {
+   "id": "marcones",
+   "name": "Marcos Marcones",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Marcones"
+    ],
+    [
+     "c05",
+     "Marcones"
+    ],
+    [
+     "c09",
+     "Marcones"
+    ],
+    [
+     "c11",
+     "Marcones de Lumiacos"
+    ],
+    [
+     "c12",
+     "Marcos Marcones"
+    ],
+    [
+     "c13",
+     "Marcones"
+    ],
+    [
+     "c14",
+     "Marcones"
+    ],
+    [
+     "c15",
+     "Marcones"
+    ],
+    [
+     "c16",
+     "Marcones"
+    ],
+    [
+     "c18",
+     "Marcones"
+    ],
+    [
+     "c19",
+     "Marcones"
+    ],
+    [
+     "c20",
+     "Marcos"
+    ],
+    [
+     "c21",
+     "Marcones"
+    ],
+    [
+     "c22",
+     "Marcones"
+    ],
+    [
+     "c23",
+     "Marcos Marcones"
+    ],
+    [
+     "c25",
+     "Marcos"
+    ],
+    [
+     "c25",
+     "el profesor de Inés"
+    ],
+    [
+     "c25",
+     "el seminarista"
+    ],
+    [
+     "c26",
+     "Marcones"
+    ],
+    [
+     "c28",
+     "Marcones"
+    ],
+    [
+     "c30",
+     "Marcones"
+    ],
+    [
+     "c31",
+     "Lumiacos"
+    ],
+    [
+     "c31",
+     "Marcones"
+    ]
+   ]
+  },
+  {
+   "id": "don-elias",
+   "name": "Don Elías",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "don Elías"
+    ],
+    [
+     "c05",
+     "don Elías"
+    ],
+    [
+     "c08",
+     "don Elías"
+    ],
+    [
+     "c09",
+     "don Elías"
+    ],
+    [
+     "c10",
+     "don Elías"
+    ],
+    [
+     "c11",
+     "don Elías"
+    ],
+    [
+     "c14",
+     "don Elías"
+    ],
+    [
+     "c14",
+     "el médico"
+    ],
+    [
+     "c19",
+     "don Elías"
+    ],
+    [
+     "c20",
+     "don Elías"
+    ],
+    [
+     "c21",
+     "Elías"
+    ],
+    [
+     "c22",
+     "Elías"
+    ],
+    [
+     "c24",
+     "don Elías"
+    ],
+    [
+     "c25",
+     "don Elías"
+    ],
+    [
+     "c26",
+     "don Elías"
+    ],
+    [
+     "c30",
+     "don Elías"
+    ],
+    [
+     "c31",
+     "el médico"
+    ]
+   ]
+  },
+  {
+   "id": "quicanes",
+   "name": "Tomás Quicanes",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "el caballero del altar mayor"
+    ],
+    [
+     "c20",
+     "Tomás Quicanes"
+    ],
+    [
+     "c21",
+     "Quicanes"
+    ],
+    [
+     "c22",
+     "Tomás Quicanes"
+    ],
+    [
+     "c23",
+     "el indiano"
+    ],
+    [
+     "c24",
+     "Tomás Quicanes"
+    ],
+    [
+     "c25",
+     "Tomás Quicanes"
+    ],
+    [
+     "c26",
+     "el de Nubloso"
+    ],
+    [
+     "c27",
+     "Tomás Quicanes"
+    ],
+    [
+     "c28",
+     "Tomás Quicanes"
+    ],
+    [
+     "c29",
+     "Quicanes"
+    ],
+    [
+     "c30",
+     "Tomás Quicanes"
+    ]
+   ]
+  },
+  {
+   "id": "don-alejo",
+   "name": "Don Alejo, el cura de Robleces",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "Don Alejo"
+    ],
+    [
+     "c10",
+     "don Alejo"
+    ],
+    [
+     "c14",
+     "don Alejo"
+    ],
+    [
+     "c16",
+     "el cura de Robleces"
+    ],
+    [
+     "c19",
+     "don Alejo"
+    ],
+    [
+     "c20",
+     "don Alejo"
+    ],
+    [
+     "c21",
+     "don Alejo"
+    ],
+    [
+     "c22",
+     "don Alejo"
+    ],
+    [
+     "c25",
+     "don Alejo"
+    ],
+    [
+     "c26",
+     "don Alejo"
+    ],
+    [
+     "c27",
+     "don Alejo"
+    ],
+    [
+     "c29",
+     "don Alejo"
+    ],
+    [
+     "c30",
+     "don Alejo"
+    ],
+    [
+     "c31",
+     "don Alejo"
+    ]
+   ]
+  },
+  {
+   "id": "dorotea",
+   "name": "Dorotea (Gertrudis), hermana de don Elías",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "Dorotea"
+    ],
+    [
+     "c10",
+     "Dorotea"
+    ],
+    [
+     "c21",
+     "la fantasma de la linterna"
+    ],
+    [
+     "c30",
+     "Gertrudis"
+    ]
+   ]
+  },
+  {
+   "id": "medica",
+   "name": "La médica",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "la médica"
+    ],
+    [
+     "c09",
+     "la médica"
+    ],
+    [
+     "c11",
+     "la médica"
+    ]
+   ]
+  },
+  {
+   "id": "hijas-elias",
+   "name": "Las hijas de don Elías",
+   "kind": "group",
+   "members": [
+    [
+     "c08",
+     "las cuatro hijas de don Elías"
+    ],
+    [
+     "c09",
+     "las hijas"
+    ],
+    [
+     "c11",
+     "las cuatro hijas del médico"
+    ],
+    [
+     "c19",
+     "hijas de don Elías"
+    ]
+   ]
+  },
+  {
+   "id": "mayorazgo",
+   "name": "El Mayorazgo de Robleces",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "el Mayorazgo"
+    ],
+    [
+     "c20",
+     "el Mayorazgo de Robleces"
+    ],
+    [
+     "c22",
+     "Mayorazgo de Robleces"
+    ],
+    [
+     "c24",
+     "el Mayorazgo de Robleces"
+    ],
+    [
+     "c25",
+     "el Mayorazgo"
+    ],
+    [
+     "c27",
+     "el Mayorazgo de Robleces"
+    ]
+   ]
+  },
+  {
+   "id": "adivina",
+   "name": "La adivina",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "la adivina"
+    ],
+    [
+     "c10",
+     "la adivina"
+    ]
+   ]
+  },
+  {
+   "id": "pirata",
+   "name": "El Pirata",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "el pirata"
+    ],
+    [
+     "c10",
+     "el pirata"
+    ]
+   ]
+  },
+  {
+   "id": "isidoro",
+   "name": "Isidoro",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "Isidoro"
+    ],
+    [
+     "c22",
+     "Isidoro"
+    ]
+   ]
+  },
+  {
+   "id": "amparo",
+   "name": "Amparo Hernández",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "Amparo Hernández"
+    ],
+    [
+     "c22",
+     "Amparo"
+    ]
+   ]
+  },
+  {
+   "id": "cura-pandos",
+   "name": "El cura de Pandos",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "cura de Pandos"
+    ],
+    [
+     "c22",
+     "predicador de Pandos"
+    ]
+   ]
+  },
+  {
+   "id": "san-roque",
+   "name": "San Roque",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "San Roque"
+    ],
+    [
+     "c20",
+     "San Roque"
+    ],
+    [
+     "c22",
+     "San Roque"
+    ]
+   ]
+  },
+  {
+   "id": "marta",
+   "name": "Marta",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "Marta"
+    ],
+    [
+     "c22",
+     "Marta"
+    ]
+   ]
+  },
+  {
+   "id": "pinto",
+   "name": "El Pinto de Los Castrucos",
+   "kind": "person",
+   "members": [
+    [
+     "c22",
+     "Pinto"
+    ],
+    [
+     "c26",
+     "el Pinto de Los Castrucos"
+    ]
+   ]
+  },
+  {
+   "id": "luca",
+   "name": "Luca",
+   "kind": "person",
+   "members": [
+    [
+     "c21",
+     "Luca"
+    ],
+    [
+     "c31",
+     "Luca"
+    ]
+   ]
+  },
+  {
+   "id": "anton",
+   "name": "Antón",
+   "kind": "person",
+   "members": [
+    [
+     "c30",
+     "Antón"
+    ],
+    [
+     "c31",
+     "Antón"
+    ]
+   ]
+  },
+  {
+   "id": "gaspar",
+   "name": "Gaspar de la Peña",
+   "kind": "person",
+   "members": [
+    [
+     "c29",
+     "Gaspar"
+    ],
+    [
+     "c30",
+     "Gaspar de la Peña"
+    ]
+   ]
+  },
+  {
+   "id": "juez",
+   "name": "Leto González, juez municipal",
+   "kind": "person",
+   "members": [
+    [
+     "c30",
+     "Leto González"
+    ],
+    [
+     "c31",
+     "el Juez municipal"
+    ]
+   ]
+  },
+  {
+   "id": "vecinos",
+   "name": "El vecindario de Robleces",
+   "kind": "group",
+   "members": [
+    [
+     "c08",
+     "el vecindario de Robleces"
+    ],
+    [
+     "c19",
+     "vecinos de Robleces"
+    ]
+   ]
+  },
+  {
+   "id": "casona",
+   "name": "La casona de don Baltasar (casa del Mayorazgo)",
+   "kind": "place",
+   "members": [
+    [
+     "c03",
+     "casa de Berrugo"
+    ],
+    [
+     "c04",
+     "casa del Mayorazgo"
+    ],
+    [
+     "c13",
+     "el caserón de Robleces"
+    ],
+    [
+     "c14",
+     "casona de Robleces"
+    ],
+    [
+     "c15",
+     "la casa"
+    ],
+    [
+     "c16",
+     "la casa"
+    ],
+    [
+     "c17",
+     "la casona"
+    ],
+    [
+     "c20",
+     "la casa de don Baltasar"
+    ],
+    [
+     "c30",
+     "la casona de Robleces"
+    ],
+    [
+     "c31",
+     "la casona"
+    ]
+   ]
+  },
+  {
+   "id": "casa-medicos",
+   "name": "La casa de los Médicos",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "la casa de los Médicos"
+    ],
+    [
+     "c11",
+     "casa de los Médicos"
+    ]
+   ]
+  },
+  {
+   "id": "san-martin",
+   "name": "San Martín de la Barra",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "San Martín"
+    ],
+    [
+     "c04",
+     "San Martín de la Barra"
+    ],
+    [
+     "c18",
+     "San Martín de la Barra"
+    ],
+    [
+     "c26",
+     "playa de San Martín"
+    ],
+    [
+     "c31",
+     "San Martín"
+    ]
+   ]
+  },
+  {
+   "id": "arcillosa",
+   "name": "La Arcillosa",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "La Arcillosa"
+    ],
+    [
+     "c31",
+     "la Arcillosa"
+    ]
+   ]
+  },
+  {
+   "id": "barrio-iglesia",
+   "name": "Barrio de la Iglesia",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "barrio de la Iglesia"
+    ],
+    [
+     "c07",
+     "barrio de la Iglesia"
+    ],
+    [
+     "c26",
+     "barrio de la Iglesia"
+    ]
+   ]
+  },
+  {
+   "id": "la-rioja",
+   "name": "La Rioja",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "la Rioja"
+    ],
+    [
+     "c08",
+     "la Rioja"
+    ]
+   ]
+  },
+  {
+   "id": "la-habana",
+   "name": "La Habana",
+   "kind": "place",
+   "members": [
+    [
+     "c20",
+     "la Habana"
+    ],
+    [
+     "c22",
+     "La Habana"
+    ],
+    [
+     "c25",
+     "La Habana"
+    ]
+   ]
+  },
+  {
+   "id": "portillo",
+   "name": "Portillo de la sierra",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "portillo de la sierra"
+    ],
+    [
+     "c11",
+     "Portillo"
+    ]
+   ]
+  },
+  {
+   "id": "isla",
+   "name": "La isla (el islote)",
+   "kind": "place",
+   "members": [
+    [
+     "c09",
+     "el islote"
+    ],
+    [
+     "c10",
+     "la isla"
+    ]
+   ]
+  },
+  {
+   "id": "cueva",
+   "name": "La cueva del Pirata",
+   "kind": "place",
+   "members": [
+    [
+     "c10",
+     "la cueva"
+    ],
+    [
+     "c26",
+     "cueva del Pirata"
+    ]
+   ]
+  },
+  {
+   "id": "llosa-grande",
+   "name": "La llosa Grande",
+   "kind": "place",
+   "members": [
+    [
+     "c29",
+     "la llosa Grande"
+    ],
+    [
+     "c31",
+     "la Llosa Grande"
+    ]
+   ]
+  },
+  {
+   "id": "tesoro",
+   "name": "El tesoro",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "el tesoro"
+    ],
+    [
+     "c10",
+     "el tesoro"
+    ],
+    [
+     "c21",
+     "tesoro"
+    ]
+   ]
+  },
+  {
+   "id": "molino",
+   "name": "El molino",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "el molino"
+    ],
+    [
+     "c20",
+     "el molino"
+    ]
+   ]
+  },
+  {
+   "id": "coronel-palanca",
+   "name": "Coronel Palanca",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Coronel Palanca"
+    ]
+   ]
+  },
+  {
+   "id": "hermana-de-pedro-juan",
+   "name": "Hermana de Pedro Juan",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Hermana de Pedro Juan"
+    ]
+   ]
+  },
+  {
+   "id": "los-tres-nietos-del-lebrato",
+   "name": "Los tres nietos del Lebrato",
+   "kind": "group",
+   "members": [
+    [
+     "c01",
+     "Los tres nietos del Lebrato"
+    ]
+   ]
+  },
+  {
+   "id": "la-fila-de-pescadores",
+   "name": "La fila de pescadores",
+   "kind": "group",
+   "members": [
+    [
+     "c01",
+     "La fila de pescadores"
+    ]
+   ]
+  },
+  {
+   "id": "los-de-la-arcillosa",
+   "name": "Los de la Arcillosa",
+   "kind": "group",
+   "members": [
+    [
+     "c01",
+     "Los de la Arcillosa"
+    ]
+   ]
+  },
+  {
+   "id": "los-mozos-de-los-tres-barrios",
+   "name": "Los mozos de los tres barrios",
+   "kind": "group",
+   "members": [
+    [
+     "c01",
+     "Los mozos de los tres barrios"
+    ]
+   ]
+  },
+  {
+   "id": "las-aldeas-circunvecinas",
+   "name": "Las aldeas circunvecinas",
+   "kind": "group",
+   "members": [
+    [
+     "c01",
+     "Las aldeas circunvecinas"
+    ]
+   ]
+  },
+  {
+   "id": "robleces",
+   "name": "Robleces",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "Robleces"
+    ],
+    [
+     "c04",
+     "Robleces"
+    ],
+    [
+     "c08",
+     "Robleces"
+    ],
+    [
+     "c11",
+     "Robleces"
+    ],
+    [
+     "c13",
+     "Robleces"
+    ],
+    [
+     "c14",
+     "Robleces"
+    ],
+    [
+     "c15",
+     "Robleces"
+    ],
+    [
+     "c16",
+     "Robleces"
+    ],
+    [
+     "c17",
+     "Robleces"
+    ],
+    [
+     "c18",
+     "Robleces"
+    ],
+    [
+     "c20",
+     "Robleces"
+    ],
+    [
+     "c21",
+     "Robleces"
+    ],
+    [
+     "c22",
+     "Robleces"
+    ],
+    [
+     "c23",
+     "Robleces"
+    ],
+    [
+     "c24",
+     "Robleces"
+    ],
+    [
+     "c25",
+     "Robleces"
+    ],
+    [
+     "c27",
+     "Robleces"
+    ],
+    [
+     "c28",
+     "Robleces"
+    ],
+    [
+     "c29",
+     "Robleces"
+    ],
+    [
+     "c30",
+     "Robleces"
+    ],
+    [
+     "c31",
+     "Robleces"
+    ]
+   ]
+  },
+  {
+   "id": "las-pozas",
+   "name": "Las Pozas",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "Las Pozas"
+    ],
+    [
+     "c03",
+     "Las Pozas"
+    ],
+    [
+     "c04",
+     "Las Pozas"
+    ],
+    [
+     "c07",
+     "Las Pozas"
+    ],
+    [
+     "c11",
+     "Las Pozas"
+    ],
+    [
+     "c17",
+     "Las Pozas"
+    ],
+    [
+     "c24",
+     "Las Pozas"
+    ],
+    [
+     "c30",
+     "Las Pozas"
+    ],
+    [
+     "c31",
+     "Las Pozas"
+    ]
+   ]
+  },
+  {
+   "id": "el-rio",
+   "name": "El río",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "El río"
+    ]
+   ]
+  },
+  {
+   "id": "el-cauce",
+   "name": "El cauce",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "El cauce"
+    ]
+   ]
+  },
+  {
+   "id": "el-valle",
+   "name": "El valle",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "El valle"
+    ]
+   ]
+  },
+  {
+   "id": "la-ria",
+   "name": "La ría",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "La ría"
+    ]
+   ]
+  },
+  {
+   "id": "el-cantabrico",
+   "name": "El Cantábrico",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "El Cantábrico"
+    ]
+   ]
+  },
+  {
+   "id": "cochinchina",
+   "name": "Cochinchina",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "Cochinchina"
+    ]
+   ]
+  },
+  {
+   "id": "santander",
+   "name": "Santander",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "Santander"
+    ]
+   ]
+  },
+  {
+   "id": "la-paserona",
+   "name": "La Paserona",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "La Paserona"
+    ]
+   ]
+  },
+  {
+   "id": "el-muble",
+   "name": "El muble",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "El muble"
+    ]
+   ]
+  },
+  {
+   "id": "la-chalana-del-lebrato",
+   "name": "La chalana del Lebrato",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "La chalana del Lebrato"
+    ]
+   ]
+  },
+  {
+   "id": "la-barquia-del-lebrato",
+   "name": "La barquía del Lebrato",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "La barquía del Lebrato"
+    ]
+   ]
+  },
+  {
+   "id": "la-talega-de-quilino",
+   "name": "La talega de Quilino",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "La talega de Quilino"
+    ]
+   ]
+  },
+  {
+   "id": "las-botas-de-agua",
+   "name": "Las botas de agua",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "Las botas de agua"
+    ]
+   ]
+  },
+  {
+   "id": "la-familia-de-pilara",
+   "name": "La familia de Pilara",
+   "kind": "group",
+   "members": [
+    [
+     "c02",
+     "La familia de Pilara"
+    ]
+   ]
+  },
+  {
+   "id": "la-gente-del-barrio",
+   "name": "La gente del barrio",
+   "kind": "group",
+   "members": [
+    [
+     "c02",
+     "La gente del barrio"
+    ]
+   ]
+  },
+  {
+   "id": "la-sarta-grande",
+   "name": "La sarta grande",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "La sarta grande"
+    ]
+   ]
+  },
+  {
+   "id": "la-sarta-chica",
+   "name": "La sarta chica",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "La sarta chica"
+    ]
+   ]
+  },
+  {
+   "id": "el-capitulo-ii",
+   "name": "El capítulo II",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "El capítulo II"
+    ]
+   ]
+  },
+  {
+   "id": "la-muchacha-de-pinales",
+   "name": "la muchacha de Piñales",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "la muchacha de Piñales"
+    ]
+   ]
+  },
+  {
+   "id": "la-sarta-de-peces",
+   "name": "la sarta de peces",
+   "kind": "object",
+   "members": [
+    [
+     "c03",
+     "la sarta de peces"
+    ]
+   ]
+  },
+  {
+   "id": "lumiacos",
+   "name": "Lumiacos",
+   "kind": "place",
+   "members": [
+    [
+     "c03",
+     "Lumiacos"
+    ],
+    [
+     "c04",
+     "Lumiacos"
+    ],
+    [
+     "c11",
+     "Lumiacos"
+    ],
+    [
+     "c13",
+     "Lumiacos"
+    ],
+    [
+     "c14",
+     "Lumiacos"
+    ],
+    [
+     "c15",
+     "Lumiacos"
+    ],
+    [
+     "c16",
+     "Lumiacos"
+    ],
+    [
+     "c18",
+     "Lumiacos"
+    ],
+    [
+     "c20",
+     "Lumiacos"
+    ],
+    [
+     "c21",
+     "Lumiacos"
+    ],
+    [
+     "c22",
+     "Lumiacos"
+    ],
+    [
+     "c23",
+     "Lumiacos"
+    ],
+    [
+     "c26",
+     "Lumiacos"
+    ],
+    [
+     "c28",
+     "Lumiacos"
+    ],
+    [
+     "c30",
+     "Lumiacos"
+    ]
+   ]
+  },
+  {
+   "id": "pinales",
+   "name": "Piñales",
+   "kind": "place",
+   "members": [
+    [
+     "c03",
+     "Piñales"
+    ],
+    [
+     "c30",
+     "Piñales"
+    ]
+   ]
+  },
+  {
+   "id": "meganas",
+   "name": "Megañas",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "Megañas"
+    ]
+   ]
+  },
+  {
+   "id": "el-rozador",
+   "name": "el rozador",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "el rozador"
+    ]
+   ]
+  },
+  {
+   "id": "el-saludador",
+   "name": "el saludador",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "el saludador"
+    ]
+   ]
+  },
+  {
+   "id": "la-curandera",
+   "name": "la curandera",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "la curandera"
+    ]
+   ]
+  },
+  {
+   "id": "los-castrucos",
+   "name": "Los Castrucos",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "Los Castrucos"
+    ],
+    [
+     "c14",
+     "Los Castrucos"
+    ],
+    [
+     "c22",
+     "Los Castrucos"
+    ],
+    [
+     "c30",
+     "Los Castrucos"
+    ]
+   ]
+  },
+  {
+   "id": "sevilla",
+   "name": "Sevilla",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "nubloso",
+   "name": "Nubloso",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "Nubloso"
+    ],
+    [
+     "c20",
+     "Nubloso"
+    ],
+    [
+     "c21",
+     "Nubloso"
+    ],
+    [
+     "c22",
+     "Nubloso"
+    ],
+    [
+     "c24",
+     "Nubloso"
+    ],
+    [
+     "c25",
+     "Nubloso"
+    ],
+    [
+     "c27",
+     "Nubloso"
+    ],
+    [
+     "c28",
+     "Nubloso"
+    ],
+    [
+     "c29",
+     "Nubloso"
+    ],
+    [
+     "c30",
+     "Nubloso"
+    ]
+   ]
+  },
+  {
+   "id": "nava-del-rey",
+   "name": "Nava del Rey",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "Nava del Rey"
+    ]
+   ]
+  },
+  {
+   "id": "casa-de-meganas",
+   "name": "casa de Megañas",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "casa de Megañas"
+    ]
+   ]
+  },
+  {
+   "id": "abuelos-de-ines",
+   "name": "abuelos de Inés",
+   "kind": "group",
+   "members": [
+    [
+     "c05",
+     "abuelos de Inés"
+    ]
+   ]
+  },
+  {
+   "id": "hidalgo-de-campizas",
+   "name": "hidalgo de Campizas",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "hidalgo de Campizas"
+    ]
+   ]
+  },
+  {
+   "id": "quica",
+   "name": "Quica",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "Quica"
+    ]
+   ]
+  },
+  {
+   "id": "nestasia",
+   "name": "Nestasia",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "Nestasia"
+    ]
+   ]
+  },
+  {
+   "id": "la-bisoja",
+   "name": "la Bisoja",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "la Bisoja"
+    ]
+   ]
+  },
+  {
+   "id": "gente-del-portal",
+   "name": "gente del portal",
+   "kind": "group",
+   "members": [
+    [
+     "c07",
+     "gente del portal"
+    ]
+   ]
+  },
+  {
+   "id": "el-goterial",
+   "name": "el goterial",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "el goterial"
+    ]
+   ]
+  },
+  {
+   "id": "la-casa-familiar",
+   "name": "la casa familiar",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "la casa familiar"
+    ]
+   ]
+  },
+  {
+   "id": "las-dos-vacas",
+   "name": "las dos vacas",
+   "kind": "object",
+   "members": [
+    [
+     "c07",
+     "las dos vacas"
+    ]
+   ]
+  },
+  {
+   "id": "las-dos-novillas",
+   "name": "las dos novillas",
+   "kind": "object",
+   "members": [
+    [
+     "c07",
+     "las dos novillas"
+    ]
+   ]
+  },
+  {
+   "id": "la-trampa",
+   "name": "la trampa",
+   "kind": "object",
+   "members": [
+    [
+     "c07",
+     "la trampa"
+    ]
+   ]
+  },
+  {
+   "id": "la-vallisoletana",
+   "name": "la vallisoletana",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "la vallisoletana"
+    ]
+   ]
+  },
+  {
+   "id": "la-burgalesa",
+   "name": "la burgalesa",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "la burgalesa"
+    ]
+   ]
+  },
+  {
+   "id": "la-riojana",
+   "name": "la riojana",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "la riojana"
+    ]
+   ]
+  },
+  {
+   "id": "la-palentina",
+   "name": "la palentina",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "la palentina"
+    ]
+   ]
+  },
+  {
+   "id": "el-marques",
+   "name": "el Marqués",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "el Marqués"
+    ]
+   ]
+  },
+  {
+   "id": "el-tio-indiano-de-mexico",
+   "name": "el tío indiano de México",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "el tío indiano de México"
+    ]
+   ]
+  },
+  {
+   "id": "padre-de-don-elias",
+   "name": "padre de don Elías",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "padre de don Elías"
+    ]
+   ]
+  },
+  {
+   "id": "los-treinta-millones",
+   "name": "los treinta millones",
+   "kind": "object",
+   "members": [
+    [
+     "c08",
+     "los treinta millones"
+    ]
+   ]
+  },
+  {
+   "id": "la-familia-de-don-elias",
+   "name": "la familia de don Elías",
+   "kind": "group",
+   "members": [
+    [
+     "c08",
+     "la familia de don Elías"
+    ]
+   ]
+  },
+  {
+   "id": "tierra-de-campos",
+   "name": "tierra de Campos",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "tierra de Campos"
+    ]
+   ]
+  },
+  {
+   "id": "zamarrillas",
+   "name": "Zamarrillas",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "Zamarrillas"
+    ]
+   ]
+  },
+  {
+   "id": "mexico",
+   "name": "México",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "México"
+    ]
+   ]
+  },
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "Madrid"
+    ]
+   ]
+  },
+  {
+   "id": "paris",
+   "name": "París",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "París"
+    ]
+   ]
+  },
+  {
+   "id": "los-cerdos",
+   "name": "los cerdos",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "los cerdos"
+    ]
+   ]
+  },
+  {
+   "id": "lomias",
+   "name": "Lomias",
+   "kind": "person",
+   "members": [
+    [
+     "c10",
+     "Lomias"
+    ]
+   ]
+  },
+  {
+   "id": "el-cartapacio",
+   "name": "el cartapacio",
+   "kind": "object",
+   "members": [
+    [
+     "c10",
+     "el cartapacio"
+    ]
+   ]
+  },
+  {
+   "id": "el-novillo",
+   "name": "el novillo",
+   "kind": "object",
+   "members": [
+    [
+     "c10",
+     "el novillo"
+    ]
+   ]
+  },
+  {
+   "id": "callejo-del-hisuco",
+   "name": "callejo del Hisuco",
+   "kind": "place",
+   "members": [
+    [
+     "c11",
+     "callejo del Hisuco"
+    ],
+    [
+     "c22",
+     "callejo del Hisuco"
+    ]
+   ]
+  },
+  {
+   "id": "el-gabinete",
+   "name": "el gabinete",
+   "kind": "place",
+   "members": [
+    [
+     "c13",
+     "el gabinete"
+    ]
+   ]
+  },
+  {
+   "id": "la-solana",
+   "name": "la solana",
+   "kind": "place",
+   "members": [
+    [
+     "c13",
+     "la solana"
+    ]
+   ]
+  },
+  {
+   "id": "el-librejo-de-gramatica",
+   "name": "el librejo de gramática",
+   "kind": "object",
+   "members": [
+    [
+     "c13",
+     "el librejo de gramática"
+    ]
+   ]
+  },
+  {
+   "id": "la-otra-moza",
+   "name": "la otra moza",
+   "kind": "person",
+   "members": [
+    [
+     "c16",
+     "la otra moza"
+    ]
+   ]
+  },
+  {
+   "id": "tantalo",
+   "name": "Tántalo",
+   "kind": "person",
+   "members": [
+    [
+     "c16",
+     "Tántalo"
+    ]
+   ]
+  },
+  {
+   "id": "las-novelas-ejemplares",
+   "name": "las novelas ejemplares",
+   "kind": "object",
+   "members": [
+    [
+     "c16",
+     "las novelas ejemplares"
+    ]
+   ]
+  },
+  {
+   "id": "la-ribera",
+   "name": "la Ribera",
+   "kind": "place",
+   "members": [
+    [
+     "c16",
+     "la Ribera"
+    ]
+   ]
+  },
+  {
+   "id": "don-zacarias-hernandez",
+   "name": "don Zacarías Hernández",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "don Zacarías Hernández"
+    ]
+   ]
+  },
+  {
+   "id": "don-justiniano-costales",
+   "name": "don Justiniano Costales",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "don Justiniano Costales"
+    ]
+   ]
+  },
+  {
+   "id": "justino",
+   "name": "Justino",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "Justino"
+    ]
+   ]
+  },
+  {
+   "id": "los-tres-canonigos",
+   "name": "los tres canónigos",
+   "kind": "group",
+   "members": [
+    [
+     "c18",
+     "los tres canónigos"
+    ]
+   ]
+  },
+  {
+   "id": "cura-de-pinales",
+   "name": "cura de Piñales",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "cura de Piñales"
+    ]
+   ]
+  },
+  {
+   "id": "pelusa",
+   "name": "Pelusa",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "Pelusa"
+    ]
+   ]
+  },
+  {
+   "id": "gomitos",
+   "name": "Gómitos",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "Gómitos"
+    ]
+   ]
+  },
+  {
+   "id": "el-perruco",
+   "name": "el perruco",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "el perruco"
+    ]
+   ]
+  },
+  {
+   "id": "el-auditorio",
+   "name": "el auditorio",
+   "kind": "group",
+   "members": [
+    [
+     "c19",
+     "el auditorio"
+    ]
+   ]
+  },
+  {
+   "id": "los-danzantes",
+   "name": "los danzantes",
+   "kind": "group",
+   "members": [
+    [
+     "c19",
+     "los danzantes"
+    ]
+   ]
+  },
+  {
+   "id": "iglesia-de-robleces",
+   "name": "iglesia de Robleces",
+   "kind": "place",
+   "members": [
+    [
+     "c19",
+     "iglesia de Robleces"
+    ]
+   ]
+  },
+  {
+   "id": "la-carniceria",
+   "name": "la carnicería",
+   "kind": "place",
+   "members": [
+    [
+     "c19",
+     "la carnicería"
+    ]
+   ]
+  },
+  {
+   "id": "primo-lejano-de-tomas",
+   "name": "primo lejano de Tomás",
+   "kind": "person",
+   "members": [
+    [
+     "c20",
+     "primo lejano de Tomás"
+    ]
+   ]
+  },
+  {
+   "id": "la-montana",
+   "name": "la Montaña",
+   "kind": "place",
+   "members": [
+    [
+     "c20",
+     "la Montaña"
+    ]
+   ]
+  },
+  {
+   "id": "murciegala",
+   "name": "Murciégala",
+   "kind": "person",
+   "members": [
+    [
+     "c21",
+     "Murciégala"
+    ]
+   ]
+  },
+  {
+   "id": "carrancas",
+   "name": "Carrancas",
+   "kind": "person",
+   "members": [
+    [
+     "c21",
+     "Carrancas"
+    ]
+   ]
+  },
+  {
+   "id": "manuelon",
+   "name": "Manuelón",
+   "kind": "person",
+   "members": [
+    [
+     "c21",
+     "Manuelón"
+    ]
+   ]
+  },
+  {
+   "id": "planchetas",
+   "name": "Planchetas",
+   "kind": "person",
+   "members": [
+    [
+     "c21",
+     "Planchetas"
+    ]
+   ]
+  },
+  {
+   "id": "marques-de-la-fanfarria",
+   "name": "marqués de la fanfarria",
+   "kind": "person",
+   "members": [
+    [
+     "c21",
+     "marqués de la fanfarria"
+    ]
+   ]
+  },
+  {
+   "id": "estados-unidos",
+   "name": "Estados Unidos",
+   "kind": "place",
+   "members": [
+    [
+     "c21",
+     "Estados Unidos"
+    ]
+   ]
+  },
+  {
+   "id": "espana",
+   "name": "España",
+   "kind": "place",
+   "members": [
+    [
+     "c21",
+     "España"
+    ],
+    [
+     "c27",
+     "España"
+    ]
+   ]
+  },
+  {
+   "id": "callejo-de-los-mulos",
+   "name": "callejo de los Mulos",
+   "kind": "place",
+   "members": [
+    [
+     "c21",
+     "callejo de los Mulos"
+    ]
+   ]
+  },
+  {
+   "id": "arroz-con-leche",
+   "name": "arroz con leche",
+   "kind": "object",
+   "members": [
+    [
+     "c21",
+     "arroz con leche"
+    ]
+   ]
+  },
+  {
+   "id": "sopa-de-fideos",
+   "name": "sopa de fideos",
+   "kind": "object",
+   "members": [
+    [
+     "c21",
+     "sopa de fideos"
+    ]
+   ]
+  },
+  {
+   "id": "gallo-en-pepitoria",
+   "name": "gallo en pepitoria",
+   "kind": "object",
+   "members": [
+    [
+     "c21",
+     "gallo en pepitoria"
+    ]
+   ]
+  },
+  {
+   "id": "mesa-del-comedor",
+   "name": "mesa del comedor",
+   "kind": "object",
+   "members": [
+    [
+     "c21",
+     "mesa del comedor"
+    ]
+   ]
+  },
+  {
+   "id": "sermon-de-esta-manana",
+   "name": "sermón de esta mañana",
+   "kind": "object",
+   "members": [
+    [
+     "c21",
+     "sermón de esta mañana"
+    ]
+   ]
+  },
+  {
+   "id": "petaca-de-piel-de-rusia",
+   "name": "petaca de piel de Rusia",
+   "kind": "object",
+   "members": [
+    [
+     "c21",
+     "petaca de piel de Rusia"
+    ]
+   ]
+  },
+  {
+   "id": "petaca-de-suela",
+   "name": "petaca de suela",
+   "kind": "object",
+   "members": [
+    [
+     "c21",
+     "petaca de suela"
+    ]
+   ]
+  },
+  {
+   "id": "negocio-de-los-molinos",
+   "name": "negocio de los molinos",
+   "kind": "object",
+   "members": [
+    [
+     "c21",
+     "negocio de los molinos"
+    ]
+   ]
+  },
+  {
+   "id": "quilino-de-campizas",
+   "name": "Quilino de Campizas",
+   "kind": "person",
+   "members": [
+    [
+     "c22",
+     "Quilino de Campizas"
+    ]
+   ]
+  },
+  {
+   "id": "el-marido-de-la-palentina",
+   "name": "el marido de la palentina",
+   "kind": "person",
+   "members": [
+    [
+     "c22",
+     "el marido de la palentina"
+    ]
+   ]
+  },
+  {
+   "id": "mujeruca",
+   "name": "mujeruca",
+   "kind": "person",
+   "members": [
+    [
+     "c22",
+     "mujeruca"
+    ]
+   ]
+  },
+  {
+   "id": "curas-de-pinales-y-de-campizas",
+   "name": "curas de Piñales y de Campizas",
+   "kind": "group",
+   "members": [
+    [
+     "c22",
+     "curas de Piñales y de Campizas"
+    ]
+   ]
+  },
+  {
+   "id": "pandos",
+   "name": "Pandos",
+   "kind": "place",
+   "members": [
+    [
+     "c22",
+     "Pandos"
+    ]
+   ]
+  },
+  {
+   "id": "tordillo",
+   "name": "tordillo",
+   "kind": "object",
+   "members": [
+    [
+     "c22",
+     "tordillo"
+    ]
+   ]
+  },
+  {
+   "id": "panuelo-de-perdones",
+   "name": "pañuelo de perdones",
+   "kind": "object",
+   "members": [
+    [
+     "c22",
+     "pañuelo de perdones"
+    ]
+   ]
+  },
+  {
+   "id": "medalla-de-cochinchina",
+   "name": "medalla de Cochinchina",
+   "kind": "object",
+   "members": [
+    [
+     "c22",
+     "medalla de Cochinchina"
+    ]
+   ]
+  },
+  {
+   "id": "cuba",
+   "name": "Cuba",
+   "kind": "place",
+   "members": [
+    [
+     "c23",
+     "Cuba"
+    ],
+    [
+     "c28",
+     "Cuba"
+    ]
+   ]
+  },
+  {
+   "id": "el-seminario",
+   "name": "el seminario",
+   "kind": "place",
+   "members": [
+    [
+     "c23",
+     "el seminario"
+    ]
+   ]
+  },
+  {
+   "id": "el-hermano-mayor-de-pedro-juan",
+   "name": "el hermano mayor de Pedro Juan",
+   "kind": "person",
+   "members": [
+    [
+     "c26",
+     "el hermano mayor de Pedro Juan"
+    ]
+   ]
+  },
+  {
+   "id": "el-sobrino",
+   "name": "el sobrino",
+   "kind": "person",
+   "members": [
+    [
+     "c27",
+     "el sobrino"
+    ]
+   ]
+  },
+  {
+   "id": "america",
+   "name": "América",
+   "kind": "place",
+   "members": [
+    [
+     "c27",
+     "América"
+    ]
+   ]
+  },
+  {
+   "id": "europa",
+   "name": "Europa",
+   "kind": "place",
+   "members": [
+    [
+     "c27",
+     "Europa"
+    ]
+   ]
+  },
+  {
+   "id": "blandengues-de-san-martin-de-la-barra",
+   "name": "blandengues de San Martín de la Barra",
+   "kind": "group",
+   "members": [
+    [
+     "c27",
+     "blandengues de San Martín de la Barra"
+    ]
+   ]
+  },
+  {
+   "id": "el-indiano-de-lumiacos",
+   "name": "el indiano de Lumiacos",
+   "kind": "person",
+   "members": [
+    [
+     "c28",
+     "el indiano de Lumiacos"
+    ]
+   ]
+  },
+  {
+   "id": "ansares",
+   "name": "Ansares",
+   "kind": "place",
+   "members": [
+    [
+     "c29",
+     "Ansares"
+    ],
+    [
+     "c30",
+     "Ansares"
+    ]
+   ]
+  },
+  {
+   "id": "el-alcalde",
+   "name": "el alcalde",
+   "kind": "person",
+   "members": [
+    [
+     "c30",
+     "el alcalde"
+    ]
+   ]
+  },
+  {
+   "id": "cartagena",
+   "name": "Cartagena",
+   "kind": "place",
+   "members": [
+    [
+     "c30",
+     "Cartagena"
+    ]
+   ]
+  },
+  {
+   "id": "melilla",
+   "name": "Melilla",
+   "kind": "place",
+   "members": [
+    [
+     "c30",
+     "Melilla"
+    ]
+   ]
+  },
+  {
+   "id": "la-leonera",
+   "name": "la leonera",
+   "kind": "place",
+   "members": [
+    [
+     "c31",
+     "la leonera"
+    ]
+   ]
+  },
+  {
+   "id": "el-cuarton-del-estragal",
+   "name": "el cuartón del estragal",
+   "kind": "place",
+   "members": [
+    [
+     "c31",
+     "el cuartón del estragal"
+    ]
+   ]
+  },
+  {
+   "id": "el-penasco",
+   "name": "el peñasco",
+   "kind": "place",
+   "members": [
+    [
+     "c31",
+     "el peñasco"
+    ]
+   ]
+  },
+  {
+   "id": "boqueron-del-pirata",
+   "name": "boquerón del Pirata",
+   "kind": "place",
+   "members": [
+    [
+     "c31",
+     "boquerón del Pirata"
+    ]
+   ]
+  },
+  {
+   "id": "la-playuca",
+   "name": "la playuca",
+   "kind": "place",
+   "members": [
+    [
+     "c31",
+     "la playuca"
+    ]
+   ]
+  },
+  {
+   "id": "la-cuerda",
+   "name": "la cuerda",
+   "kind": "object",
+   "members": [
+    [
+     "c31",
+     "la cuerda"
+    ]
+   ]
+  }
+ ]
+}

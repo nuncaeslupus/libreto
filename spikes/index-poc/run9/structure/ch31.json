@@ -1,0 +1,87 @@
+{"chapter": "c31", "title": "«POR DO MÁS PECADO HABÍA»",
+ "pov": "third person, mostly don Alejo, the priest, in the boat; from c31p005 to c31p013 he relays Berrugo's last day in his own voice, from what Luca and Antón told him",
+ "pov_slips": [
+  {"para": "c31p005", "what": "gives the scene inside the house (the fight, the locked door, the blows) that no one in the boat witnessed; it is Luca's and Antón's account, retold by the priest"},
+  {"para": "c31p013", "what": "Alejo's own guess ('suponía yo, y sigo suponiendo') about Berrugo's state of mind, stated as if it were his own view"},
+  {"para": "c31p043", "what": "says Berrugo recognised the men in the boat, which the narrator reports from the boat's side, not from the rock"}
+ ],
+ "segments": [
+  {"paras": "c31p001-c31p004", "mode": "real", "note": "the boat leaves the harbour, talk of Inés's settled deposit"},
+  {"paras": "c31p005-c31p013", "mode": "told", "note": "Alejo's retelling of the night and the day: Luca's account of the fight, Berrugo's rope and the line on the wall ('Con quince brazas hay de sobra'); told, not shown"},
+  {"paras": "c31p014-c31p035", "mode": "real", "note": "fishing, the sighting of a man clinging to the rock, the debate on how to reach him"},
+  {"paras": "c31p036-c31p062", "mode": "real", "note": "the fall, the rope, the attempt to reach him from the playuca, the absolution and the death"}
+ ],
+ "when": {"anchor": "'a la hora convenida' and 'la mañana como la mejor de primavera' (c31p002); 'ayer en la casona' (c31p005); 'hasta media tarde' and 'media hora después de anochecido' (c31p006); 'estaban al caer las diez' (c31p014); 'Hoy no he sabido cosa alguna' (c31p006); colophon 'agosto-octubre 1888' (c31p063)",
+  "relative": ["the morning after the events of c30: the Judge's notice, the fight, the rope, and Berrugo's evening in his store room all come before this boat trip",
+   "the rescue and death are the chapter's climax; Elías's earlier visit (c30p046-c30p059) is in the past, and the priest's remark about the 'balconuco' is in the past as well (c31p032)"]},
+ "names": [
+  {"name": "don Alejo", "who": "the priest of Robleces, the narrator's chief viewpoint in this chapter", "para": "c31p002"},
+  {"name": "el Lebrato", "who": "the boatman, father of Pedro Juan", "para": "c31p002"},
+  {"name": "Pedro Juan / el Josco", "who": "the Lebrato's son, called 'el Josco' in speech; rows and fishes in the boat", "para": "c31p009"},
+  {"name": "Luca", "who": "the maid of the house at Robleces; her account is relayed by the priest", "para": "c31p005"},
+  {"name": "Antón", "who": "a servant of the house (the man who came back from the llosa Grande and separated the fighters)", "para": "c31p005"},
+  {"name": "el Berrugo / don Baltasar", "who": "Baltasar Gómez de la Tejera, who dies in this chapter", "para": "c31p005"},
+  {"name": "la Galusa / la tía", "who": "Berrugo's housekeeper, who fought with her nephew and then went to the Judge", "para": "c31p005"},
+  {"name": "el sobrino / Marcones", "who": "Marcones, the Galusa's nephew from Lumiacos", "para": "c31p005"},
+  {"name": "el médico / el otro visionario", "who": "don Elías, the doctor, who had been locked in with Berrugo in the store room", "para": "c31p010"},
+  {"name": "Quilino", "who": "a man of San Martín who took to the sea after a wedding (of Pilara)", "para": "c31p016"},
+  {"name": "Pilara", "who": "unknown; the bride of a wedding that drove Quilino to the sea", "para": "c31p016"},
+  {"name": "Leto González", "who": "the Juez municipal, to whom the Galusa went with her complaint", "para": "c31p005"},
+  {"name": "el hombre de la peña", "who": "Berrugo, seen on the rock before he is recognised", "para": "c31p019"}
+ ],
+ "reveals": [
+  {"para": "c31p006", "what": "Berrugo measured a length of rope (fifteen fathoms) and said 'ya sé de dónde sacarlas', so the rope was for his own death and not for the stair"},
+  {"para": "c31p032", "what": "the Lebrato admits that his own casual remark about the 'balconuco' may have put the idea into Berrugo's head, which changes how earlier talk about the rock reads"},
+  {"para": "c31p037", "what": "Pedro Juan names the rope's purpose at once ('ya está visto pa qué la quería'); Berrugo's suicide attempt is made plain"},
+  {"para": "c31p010", "what": "Alejo suspects a link between Elías's visions and Berrugo's madness, after Luca told him that Antón said Elías had been locked in with him"}
+ ],
+ "knowledge": [
+  {"para": "c31p005", "who": "don Alejo", "act": "learns", "what": "the details of the fight between the Galusa, her nephew and Berrugo, from Luca's account"},
+  {"para": "c31p005", "who": "don Alejo", "act": "learns", "what": "from Luca, through Antón, that Elías was shut in with Berrugo in the store room"},
+  {"para": "c31p006", "who": "Berrugo", "act": "acts on", "what": "measures the rope and sees how many fathoms it takes ('quince brazas')"},
+  {"para": "c31p006", "who": "Luca", "act": "acts on", "what": "goes to the priest's house to ask whether to leave or stay"},
+  {"para": "c31p010", "who": "don Alejo", "act": "does not know", "what": "whether Elías's visions and Berrugo's madness are connected; he only suspects it"},
+  {"para": "c31p020", "who": "don Alejo", "act": "knows", "what": "that the man on the rock is Berrugo"},
+  {"para": "c31p032", "who": "the Lebrato", "act": "knows", "what": "that his own remark about the balconuco may have helped put the idea of climbing the rock into Berrugo's head"},
+  {"para": "c31p033", "who": "don Alejo", "act": "does not know", "what": "whether Berrugo took Juan Pedro's remark to heart, though he thinks it possible"},
+  {"para": "c31p043", "who": "Berrugo", "act": "learns", "what": "that the men in the boat are the priest and the Lebrato's crew: help has come"},
+  {"para": "c31p050", "who": "the Lebrato", "act": "acts on", "what": "plans to land at the playuca and pull the rope from above"},
+  {"para": "c31p052", "who": "don Alejo", "act": "acts on", "what": "sends two boats to the playuca and keeps one at the rock to speak to the dying man"},
+  {"para": "c31p057", "who": "don Alejo", "act": "acts on", "what": "gives the absolution to Berrugo, conditionally ('si es bene dispositus')"}
+ ],
+ "threads": [
+  {"para": "c31p005", "act": "opens", "what": "the Galusa's lawsuit: she goes to the Judge to claim her wages and to charge Berrugo"},
+  {"para": "c31p006", "act": "opens", "what": "Berrugo's line on the wall and the rope, and what he means to do with 'quince brazas'"},
+  {"para": "c31p006", "act": "opens", "what": "Luca's question whether to stay on at the house, which the priest answers with 'aguantarse un par de días'"},
+  {"para": "c31p032", "act": "opens", "what": "whether the Lebrato's careless word on the balconuco is to blame for the death"},
+  {"para": "c31p050", "act": "opens", "what": "the rescue by the playuca, which is too late"},
+  {"para": "c31p062", "act": "closes", "what": "how Berrugo ends: he falls onto the rocks; his body is brought to the boat, the skull broken and the limbs destroyed"}
+ ],
+ "unshown": [
+  {"para": "c31p003", "what": "the Judge's notice of Inés's deposit and Berrugo's calm under it, which the priest reports"},
+  {"para": "c31p005", "what": "the fight in the Galusa's room, the blows and the garrote, which Luca saw and the priest retells"},
+  {"para": "c31p011", "what": "Antón, back from the llosa Grande, who separated the three fighters with Luca's help"},
+  {"para": "c31p032", "what": "the earlier day when the Lebrato pointed out the balconuco 'dende aquí mesmo'; the talk is recalled, not shown"}
+ ],
+ "voice": [
+  {"who": "don Alejo", "traits": "pious and grand: 'Dios consiente y no para siempre'; self-styled 'pescador de altura'; Latin liturgy in the crisis (c31p057, c31p061); sharp with his own pride"},
+  {"who": "el Lebrato", "traits": "fisherman's dialect: 'anque', 'pa', 'onde', 'dende', 'mesmo', 'tenío'; oaths 'Coles!', 'Recoles!'; anxious and self-accusing"},
+  {"who": "Pedro Juan / el Josco", "traits": "terse, sententious Montaña dialect: 'sío', 'naide', 'toas', 'usté', 'escripío'; few words, clear verdicts ('Pos caer, cae')"},
+  {"who": "Berrugo", "traits": "frantic and bargaining in the rock scene: 'Yo no quiero morir!', 'Por compasión!', broken sentences with ellipses; in the house, a few short commands"},
+  {"who": "Luca", "traits": "reported only through others: frightened servant, speaks plainly"}
+ ],
+ "draft": [
+  {"para": "c31p001", "what": "heading '# XXXI' precedes the chapter title; the title itself is in guillemets, as in the chapter list"},
+  {"para": "c31p063", "what": "end-of-text colophon 'POLANCO, agosto-octubre 1888.', followed by a chapter index (c31p066-c31p098) not analysed here"},
+  {"para": "c31p064", "what": "'[Ilustración]' placeholder, not text"},
+  {"para": "c31p065", "what": "'[Ilustración]' placeholder, not text"},
+  {"para": "c31p099", "what": "'[Ilustración]' placeholder, not text"}
+ ],
+ "oddities": [
+  {"para": "c31p002", "what": "'la mañana como la mejor de primavera' conflicts with c30p046 (ripe figs and mulberries, 'este año') and with c30's 'verano aquél': the season does not match the rest of the book"},
+  {"para": "c31p013", "what": "Luca came to the priest's house 'cuando' Berrugo was shut in the store room, and Alejo says 'Hoy no he sabido cosa alguna' while he went to Las Pozas that same day; the day of each event is unclear"},
+  {"para": "c31p013", "what": "Alejo says the Galusa went to the Judge 'poco después' in c31p011, but Leto's deposit notice (c30p026) was served to Berrugo, not to her; not a contradiction, but the order of Judge and complaint is not stated"},
+  {"para": "c31p009", "what": "'el Josco' (speaker of c31p009 and c31p018) is the same person as 'Pedro Juan' (c31p002, c31p019); the text uses both names for one boy, and the reader must join them"},
+  {"para": "c31p037", "what": "'Coles... la cuerda' is said by Pedro Juan, while c31p018 gives the same oath to the Josco; consistent with the note above"}
+ ]
+}

@@ -1,0 +1,66 @@
+{"chapter": "c15", "title": "EL PLEITO DEL PROFESOR",
+ "pov": "third person, mostly Inés's side; the narrator also enters Marcones's calculations at key points (c15p043, c15p051, c15p055)",
+ "pov_slips": [
+  {"para": "c15p043", "what": "narrator reads Marcones's strategy ('no queriendo exponer el éxito de su negocio al azar de una embestida en crudo') which Inés cannot see"},
+  {"para": "c15p055", "what": "narrator gives Marcones's inner calculation ('se jugaba en ella la puchera', 'urgía aprovechar la situación moral de Inés') that Inés cannot see"}
+ ],
+ "segments": [
+  {"paras": "c15p002-c15p003", "mode": "told", "note": "narrator summary of Inés's private work between lessons and of the five days without Marcones ('Llegaron los días á cinco')"},
+  {"paras": "c15p004-c15p039", "mode": "real", "note": "Marcones's return to the lesson: the excuse of illness, the notebooks, his gloom"},
+  {"paras": "c15p040", "mode": "told", "note": "Marcones's account of a 'revelation' that came to him 'aquella misma noche'; he tells it, it is not shown; whether it is true is not settled"},
+  {"paras": "c15p041-c15p063", "mode": "real", "note": "the declaration in the lesson room and Inés's reply: 'Conque hasta mañana, ¿verdad?'"},
+  {"paras": "c15p064-c15p065", "mode": "real", "note": "two bare [Ilustración] markers, no text"}
+ ],
+ "when": {"anchor": "'Llegaron los días á cinco' (c15p003): five days since the bishop lesson of the preceding chapter; 'aquella misma noche' (c15p040, Marcones's claim); 'hasta mañana' (c15p062)",
+  "relative": ["happens five days after the bishop lesson (c15p003, 'después de aquella lección en que salió á relucir el caso del obispo'), so it follows the lessons of chapter 13", "its place against the cura's conversation in chapter 14 is not stated: the cura's talk falls within the same days or near them, but the text does not say which day"]},
+ "names": [
+  {"name": "Marcones / el de Lumiacos / el mocetón", "who": "Marcones, the seminarista, nephew of la Galusa", "para": "c15p003"},
+  {"name": "Inés / la garrida muchacha / la hija de don Baltasar", "who": "Inés, daughter of don Baltasar Gómez de la Tejera", "para": "c15p007"},
+  {"name": "la Galusa / su tía", "who": "the housekeeper, Marcones's aunt (called his 'tía' in c15p005)", "para": "c15p005"},
+  {"name": "su señor padre", "who": "don Baltasar Gómez de la Tejera, Inés's father (named by Marcones in c15p056)", "para": "c15p056"},
+  {"name": "barro frágil / barro despedazado", "who": "Marcones describing himself", "para": "c15p049"},
+  {"name": "el caso del obispo", "who": "not a person: the bishop lesson of chapter 13, as Inés remembers it", "para": "c15p003"}
+ ],
+ "reveals": [
+  {"para": "c15p053", "what": "the obstacle that Marcones feared in chapter 13 ('un estorbo', 'el tropiezo') was Inés herself all along: 'todo esto junto... es usted'; this changes how the lessons and the earlier talk of destiny read"},
+  {"para": "c15p028", "what": "Marcones admits he was not ill: 'Yo no he estado enfermo!', so the excuse of illness given through the cura and to Inés was false"},
+  {"para": "c15p049", "what": "Marcones says he no longer serves for the priesthood and that the cause is in this house; he claims his will had no part in it"}
+ ],
+ "knowledge": [
+  {"para": "c15p003", "who": "Inés", "act": "does not know", "what": "why Marcones has stayed away for five days; she and the Galusa do not know whether he is ill"},
+  {"para": "c15p028", "who": "Marcones", "act": "knows", "what": "that he was not ill; he says it in the lesson, and then says he did not lie (c15p031)"},
+  {"para": "c15p040", "who": "Marcones", "act": "learns", "what": "(his claim) that his priestly vocation was not firm and that another pull is stronger; he says this came to him in his own night, 'aquella misma noche'"},
+  {"para": "c15p043", "who": "Marcones", "act": "knows", "what": "since the bishop lesson, that Inés is not ready to understand his hints, so he prepares his words"},
+  {"para": "c15p054", "who": "Inés", "act": "learns", "what": "that Marcones loves her and that she is the cause of his leaving the priesthood (c15p053); she had perhaps expected it (c15p054)"},
+  {"para": "c15p050", "who": "Inés", "act": "does not know", "what": "what he means, and she says so: 'No, señor'"},
+  {"para": "c15p062", "who": "Inés", "act": "does not know", "what": "what she feels about his declaration; she asks for time: 'puede que lo esté yo mañana'"},
+  {"para": "c15p005", "who": "la Galusa", "act": "acts on", "what": "Marcones's request to leave the two of them alone for the lesson"},
+  {"para": "c15p056", "who": "Marcones", "act": "acts on", "what": "the decision to leave the house for good, and to ask Inés to keep the matter secret"}
+ ],
+ "threads": [
+  {"para": "c15p014", "act": "opens", "what": "the history books Inés asked for and Marcones promised but did not lend: 'esos libros estarían aquí hace días' (a promise still open)"},
+  {"para": "c15p056", "act": "opens", "what": "Marcones's plan to leave the house for good and his request to be pardoned, to be asked of don Baltasar"},
+  {"para": "c15p056", "act": "opens", "what": "the secret: Marcones asks that the declaration stay 'como en el fondo de una sepultura'"},
+  {"para": "c15p062", "act": "opens", "what": "Inés's answer to his declaration, promised for the next day: 'hasta mañana'"},
+  {"para": "c15p053", "act": "closes", "what": "the obstacle that Marcones had said he feared in chapter 13 (c13p055): he names it as Inés"},
+  {"para": "c15p028", "act": "closes", "what": "the question of whether Marcones was ill: he says he was not"}
+ ],
+ "unshown": [
+  {"para": "c15p040", "what": "the 'revelation' Marcones says came to him 'aquella misma noche', which the reader is not shown"},
+  {"para": "c15p049", "what": "the 'fervores' and feelings that began 'desde que ando en esta casa', not shown in scene"}
+ ],
+ "voice": [
+  {"who": "Marcones", "traits": "declamatory and self-pitying, with long pauses and sermon-like phrases ('¡Estoy enfermo del alma!', 'barro frágil', 'Cúmplase la dura ley'); calls on Latin and seminary language; asks 'Me va comprendiendo usted?'; cloaks a demand in euphemism ('En castellano corriente'); blows his nose loudly between phrases; uses 'usted' with Inés"},
+  {"who": "Inés", "traits": "plain and frank; short replies ('Dígalas usted', 'No, señor', 'Conque hasta mañana, ¿verdad?'); she asks simple questions ('¿Por qué vió usted todas esas cosas tan de repente?'); warm, teasing and honest at first, then bewildered; uses 'usted'"}
+ ],
+ "draft": [
+  {"para": "c15p064", "what": "a bare [Ilustración] marker, illustration placeholder, not text"},
+  {"para": "c15p065", "what": "a second bare [Ilustración] marker at the end of the chapter"}
+ ],
+ "oddities": [
+  {"para": "c15p028", "what": "Marcones says 'No he estado enfermo' here, after telling Inés in c15p009 that he had been ill; c15p031 then says 'no mentí'. This is a deliberate sophism, but the text does not mark it as such"},
+  {"para": "c15p044", "what": "spacing typo in the dialogue: 'si usted me hubiera comprendido— insistió' (missing space before the dash)"},
+  {"para": "c15p040", "what": "the 'revelation' 'aquella misma noche' is told only by Marcones, and the claim sits oddly with his earlier calm (c14p076) and the cura's view; the text leaves it unconfirmed"},
+  {"para": "c15p056", "what": "Marcones asks pardon 'de rodillas' but the text does not show him kneeling"}
+ ]
+}

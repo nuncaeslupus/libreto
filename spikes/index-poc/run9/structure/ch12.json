@@ -1,0 +1,75 @@
+{"chapter": "c12",
+ "title": "EN QUÉ MANOS ANDABA INÉS",
+ "pov": "third person, close to don Baltasar (el Berrugo) at first, then mainly the scene between the Galusa and Marcones; the narrator enters the Galusa's feelings once",
+ "pov_slips": [
+  {"para": "c12p002", "what": "narrator knows the arrangement between the Galusa, Marcones and Inés ('el calor con que se tomaba entre el sobrino y la tía la educación primaria de Inés') while the Berrugo does not see it"},
+  {"para": "c12p014", "what": "narrator enters the Galusa's feelings ('las de esta vez ya le penetraron más hondo'): what she feels is not visible to the Berrugo"}
+ ],
+ "segments": [
+  {"paras": "c12p002-c12p013", "mode": "real", "note": "the Berrugo notices Inés's change and asks the Galusa; in scene"},
+  {"paras": "c12p014", "mode": "real", "note": "narrator's account of the Galusa's anger, from inside her"},
+  {"paras": "c12p015-c12p022", "mode": "real", "note": "the quarrel between the Berrugo and the Galusa, in scene"},
+  {"paras": "c12p023-c12p024", "mode": "told", "note": "the Galusa tells Marcones what she did not tell him, and recalls the days of the late wife; past events"},
+  {"paras": "c12p025-c12p040", "mode": "real", "note": "Marcones and the Galusa plan the courtship in scene"},
+  {"paras": "c12p041-c12p043", "mode": "told", "note": "the Galusa reports her speech to Inés the day before ('Ayer'), quoted as her own account"},
+  {"paras": "c12p044-c12p062", "mode": "real", "note": "Marcones and the Galusa in scene, with his fears and the Galusa's fears"}
+ ],
+ "when": {"anchor": "'en los días siguientes' to the sea trip (c12p002); 'la primera semana' (c12p002); 'Ayer' (c12p041); 'el día de mañana' (c12p050); 'desde esa difunta acá, han pasado muchos años' (c12p026); 'si fué ayer' (c12p024)",
+          "relative": ["the first week after the boat trip of chapter X (c12p002), at the same time as the Sunday of chapter XI, which the text does not link to it", "Marcones's coming into the house is past ('el día en que el mi sobrino se nos coló por esas puertas', c12p041), and the late wife's time is years back (c12p026)"]},
+ "names": [
+  {"name": "don Baltasar / el Berrugo", "who": "Inés's father, the master of the house", "para": "c12p004"},
+  {"name": "la Galusa", "who": "the Berrugo's housekeeper, aunt of Marcones", "para": "c12p003"},
+  {"name": "Marcones / Marcos / mi sobrino / el zanguango / ese dimoño de muchacho", "who": "Marcos Marcones, the Galusa's nephew, the student from Lumiacos who courts Inés (ch. XI, c11p076)", "para": "c12p008"},
+  {"name": "Inés", "who": "the Berrugo's daughter, now being taught by Marcones", "para": "c12p003"},
+  {"name": "la difunta", "who": "Inés's mother, the Berrugo's late wife", "para": "c12p024"},
+  {"name": "el Merlín de Satanás", "who": "the Galusa's figure of speech for Marcones's teaching; not a second character", "para": "c12p041"}
+ ],
+ "reveals": [
+  {"para": "c12p024", "what": "the Galusa used to get money out of the Berrugo for Marcos's career, and she had a hold over him in the days of the late wife"},
+  {"para": "c12p029", "what": "the Galusa's plan: Marcos's courtship of Inés is meant to make him the son-in-law, and it is aimed at the Berrugo's property ('el asunto que traes entre manos')"},
+  {"para": "c12p052", "what": "Marcones is not what he seems in the house: he has come in 'como un seminarista en vacantes' and is wearing a role that stops him calling things by their names"},
+  {"para": "c12p059", "what": "the Galusa fears Inés will grow up and want to be mistress of the house, which would end her own place there"}
+ ],
+ "knowledge": [
+  {"para": "c12p002", "who": "don Baltasar (el Berrugo)", "act": "does not know", "what": "the courtship of Inés by Marcones and the teaching arrangement, because his mind was on the sea trip"},
+  {"para": "c12p008", "who": "la Galusa", "act": "knows", "what": "what Marcones teaches Inés and how she learns it"},
+  {"para": "c12p009", "who": "don Baltasar (el Berrugo)", "act": "knows", "what": "that he paid for Marcones's education, and that Marcones teaches Inés"},
+  {"para": "c12p013", "who": "don Baltasar (el Berrugo)", "act": "knows", "what": "the 'dineral' he paid so Marcones could learn"},
+  {"para": "c12p018", "who": "la Galusa", "act": "does not know", "what": "why the Berrugo has changed ('aquí pasa algo de un tiempo acá, que quiero saber')"},
+  {"para": "c12p034", "who": "Marcones", "act": "knows", "what": "he claims Inés follows his lead ('ve por mis ojos')"},
+  {"para": "c12p041", "who": "Inés", "act": "acts on", "what": "the Galusa's praise of Marcones: she hangs on his words ('un puro amén')"},
+  {"para": "c12p048", "who": "Marcones", "act": "knows", "what": "that teaching a mind more than it needs can make it want its own way"},
+  {"para": "c12p059", "who": "la Galusa", "act": "knows", "what": "Inés may grow to want to be mistress of the house"}
+ ],
+ "threads": [
+  {"para": "c12p002", "act": "opens", "what": "what the Berrugo did about the treasure matter after the sea trip: never known"},
+  {"para": "c12p013", "act": "opens", "what": "the money the Berrugo paid for Marcones's education, and what the Berrugo expects in return"},
+  {"para": "c12p029", "act": "opens", "what": "the Galusa's plan for Marcos to marry Inés, 'si de ella no sale, no hay otra puerta'"},
+  {"para": "c12p030", "act": "opens", "what": "Marcones asks whether his place in the house is secure ('¿Responde usted de que no se me cierren las de esta casa?')"},
+  {"para": "c12p046", "act": "opens", "what": "Marcones's fear that he may lose control of what he has taught Inés"},
+  {"para": "c12p059", "act": "opens", "what": "the Galusa's fear that Inés will want to be mistress of the house"},
+  {"para": "c12p060", "act": "opens", "what": "Marcones's claim 'Inés es prenda mía'"}
+ ],
+ "unshown": [
+  {"para": "c12p002", "what": "the 'asunto que motivó el paseo marítimo recién historiado' (chapter X), referred to as already told"},
+  {"para": "c12p013", "what": "the 'dineral' the Berrugo paid for Marcones's studies, and how it was arranged"},
+  {"para": "c12p024", "what": "the days of the late wife, when the Galusa had a hold over the Berrugo, and the money obtained 'si fué ayer'"},
+  {"para": "c12p041", "what": "the day Marcones came into the house ('el día en que el mi sobrino se nos coló por esas puertas'), and the day before's talk with Inés"},
+  {"para": "c12p052", "what": "why Marcones came into the house 'como un seminarista en vacantes', not stated"}
+ ],
+ "voice": [
+  {"who": "don Baltasar (el Berrugo)", "traits": "sardonic, cold irony; proverbs and crude images ('arrojamos los huesos', 'mírame los colmillos'); tú with the Galusa, though she gives him usted; 'Poco á poco sobre eso'; rambling, circling sentences"},
+  {"who": "la Galusa", "traits": "heavy rural dialect and insults ('dimoño', 'mengues', 'pelindrusca', 'cotorrona', 'hijuca', 'pedricando', 'endino', 'mal demónchicos'); 'pos', 'mesmo', 'paece', 'toas', 'güeña'; sudden shifts from anger to pride; calls Marcones 'mi sobrino' and 'hijo'"},
+  {"who": "Marcones", "traits": "pompous, rhetorical, pedantic; 'como una seda', 'prenda mía', 'avivando el fuego', 'hoy por hoy'; uses usted with the aunt and tía with her; bodily gestures (bamboleando el corpazo)"},
+  {"who": "Inés", "traits": "no direct speech in this chapter; reported as 'un puro amén', a sigh, a smile"}
+ ],
+ "draft": [
+  {"para": "c12p063", "what": "placeholder '[Ilustración]' left in the text"},
+  {"para": "c12p064", "what": "placeholder '[Ilustración]' left in the text, repeated"}
+ ],
+ "oddities": [
+  {"para": "c12p008", "what": "the Galusa says Inés now writes and keeps accounts 'en el aire pesca la endina las enseñanzas', but c12p011 has the Berrugo doubt the change: the claim is never checked in the scene"},
+  {"para": "c12p024", "what": "the Galusa says the Berrugo was once 'un borrego' who obeyed her, yet in chapter XII the Berrugo says he paid, and the Galusa's hold is described only from her side"},
+  {"para": "c12p052", "what": "Marcones says he is dressed like a seminarian 'en vacantes', but ch. XI (c11p076) calls him a student who has given up his books; the chapter never says what his role is"}
+ ]
+}

@@ -1,0 +1,81 @@
+{"chapter": "c08", "title": "EL MÉDICO DON ELÍAS",
+ "pov": "tercera persona, centrada en don Elías; el narrador comenta con ironía y a veces en primera persona («No se me ocurre comparación», «no sé cómo ni dónde») y se dirige al lector",
+ "pov_slips": [
+  {"para": "c08p003", "what": "Primera persona del narrador («No se me ocurre comparación más adecuada»): habla de fuera, no desde la mirada del médico."},
+  {"para": "c08p018", "what": "El narrador explica el «verdadero motivo» del encogimiento de don Elías («el pobre médico se pasaba de sencillo»), lo que el personaje no sabe de sí."},
+  {"para": "c08p010", "what": "«aquella noche en que le conoció el lector»: el narrador habla al lector de un encuentro anterior que no se cuenta aquí."}
+ ],
+ "segments": [
+  {"paras": "c08p001-c08p009", "mode": "real", "note": "presentación de la casa, de la familia y de la fama de la fortuna perdida; descripción del narrador, no escena"},
+  {"paras": "c08p010-c08p013", "mode": "real", "note": "la noche: el médico llega a casa y encuentra la pelea de las hijas y los ayes de la mujer; «Y vamos al caso, que ya es hora» (c08p014)"},
+  {"paras": "c08p015-c08p033", "mode": "real", "note": "la visita al estragal de don Baltasar, por la mañana («á punto de las diez»)"},
+  {"paras": "c08p034-c08p042", "mode": "told", "note": "el relato de don Elías sobre los treinta millones y la quiebra del banquero; dicho por él, con alucinación y lágrimas; el narrador advierte que no es mentira aunque sea falso («aunque sea lo contrario de la verdad», c08p006)"},
+  {"paras": "c08p045-c08p049", "mode": "told", "note": "su carrera y sus minas, contadas por él; don Baltasar las pone en duda («antójaseme demasiado apetito»)"},
+  {"paras": "c08p054-c08p055", "mode": "real", "note": "lo que el narrador llama «la realidad»: la pobreza, las deudas, los pagos no cobrados; las lágrimas son sinceras"},
+  {"paras": "c08p056-c08p060", "mode": "real", "note": "Baltasar corta la conversación; Inés entra; don Baltasar retiene a don Elías para oír su «mina»"},
+  {"paras": "c08p061-c08p062", "mode": "real", "note": "marcadores de ilustración, sin texto"}
+ ],
+ "when": {
+  "anchor": "«aquella noche en que le conoció el lector» (c08p010); «al día siguiente» (c08p015); «á punto de las diez de la mañana» (c08p015); «la noche antes» (c08p060); «para la tarde» (c08p015)",
+  "relative": ["La visita a don Baltasar ocurre la mañana siguiente a la noche de la cena de sopas de ajo (c08p010-c08p013).", "La escena de Inés con los peces en la cocina es «la noche antes» de la visita (c08p060), o sea la noche de la cena o la anterior.", "Don Elías ha dejado «las restantes» visitas para la tarde; la visita es, por tanto, anterior a esas visitas."]
+ },
+ "names": [
+  {"name": "don Elías", "who": "el médico de Robleces; protagonista del capítulo", "para": "c08p002"},
+  {"name": "la médica / la mujer", "who": "esposa de don Elías, tullida por el reúma y encamada seis años", "para": "c08p003"},
+  {"name": "la vallisoletana, la burgalesa, la riojana, la palentina", "who": "las cuatro hijas de don Elías, nombradas por su lugar de nacimiento (c08p003, c08p011)", "para": "c08p011"},
+  {"name": "don Baltasar Gómez de la Tejera", "who": "dueño del estragal; el propio capítulo lo llama «el Berrugo» (c08p018)", "para": "c08p015"},
+  {"name": "el Berrugo", "who": "don Baltasar Gómez de la Tejera (c08p018, c08p025); en ch07 aparece como «el Berrugo» sin presentar; probablemente el acreedor de la familia de Pedro Juan, sin confirmarlo aquí", "para": "c08p018"},
+  {"name": "Inés", "who": "hija de don Baltasar (c08p057, c08p059); don Elías la saluda como «doña Inesita»", "para": "c08p057"},
+  {"name": "doña Romana / la señora Romana", "who": "unknown: don Elías la nombra y se corrige; no se dice quién es para don Baltasar", "para": "c08p027"},
+  {"name": "el Marqués", "who": "el banquero de Madrid de c08p005; quebró y se llevó la fortuna, según el relato de don Elías (c08p034-c08p042)", "para": "c08p034"},
+  {"name": "mi tío (indiano de Méjico)", "who": "pariente de don Elías, primo hermano de su padre; su herencia de treinta millones es el relato (c08p005)", "para": "c08p005"},
+  {"name": "mi padre", "who": "el padre de don Elías; sin nombre en el capítulo", "para": "c08p038"}
+ ],
+ "reveals": [
+  {"para": "c08p019", "what": "El narrador dice que don Elías «ni lo tenía ni lo había tenido en los días de su vida»: el relato de la fortuna y de las grandezas no tiene base; todo lo de los millones y la plata se lee ahora como fantasía."},
+  {"para": "c08p019", "what": "Motivo de la visita: un hombre sin dinero que decide pedir ayuda al rico del pueblo, «casi seguro de que no habían de dárselo»."},
+  {"para": "c08p054", "what": "La verdad de la vida del médico: 35 años de partidos, sin descanso, deudas que no cobra y que los vecinos no pagan; el relato de la fortuna es el reverso de esa pobreza."}
+ ],
+ "knowledge": [
+  {"para": "c08p005", "who": "don Elías", "act": "does not know", "what": "Cree de verdad en la herencia de treinta millones y en la fortuna perdida; no sabe (o no quiere saber) que no existió."},
+  {"para": "c08p025", "who": "don Baltasar", "act": "knows", "what": "Sospecha que la visita es para pedir dinero: «no siendo dinero» da por supuesto que de eso se trata."},
+  {"para": "c08p028", "who": "don Baltasar", "act": "learns", "what": "Oye el nombre de «doña Romana» en boca del médico y pregunta «¿quién?»: nota un nombre que no esperaba."},
+  {"para": "c08p054", "who": "don Elías", "act": "knows", "what": "Sabe que el concejo y los vecinos le deben más de la tercera parte de sus sueldos."},
+  {"para": "c08p052", "who": "don Elías", "act": "acts on", "what": "Ha decidido probar «el último recurso» y ha acudido a pedir la ayuda de don Baltasar."},
+  {"para": "c08p049", "who": "don Elías", "act": "knows", "what": "Sabe lo que ha costado la enfermedad de su mujer, en baños y aguas, y lo sostiene con cuentas."}
+ ],
+ "threads": [
+  {"para": "c08p010", "act": "opens", "what": "El temor a una nueva «llamada» a la puerta (acreedores o enfermos) y la falta de cena: deuda diaria sin cerrar."},
+  {"para": "c08p009", "act": "opens", "what": "La «mina» del pueblo que don Elías dice que puede explotar; sin dinero no se puede; el asunto queda en el aire."},
+  {"para": "c08p052", "act": "opens", "what": "El «último recurso» y la «idea que no puede mentir»: qué idea es y qué pide a don Baltasar no se dice."},
+  {"para": "c08p059", "act": "opens", "what": "Don Baltasar quiere «conocer esa mina» hoy mismo; la respuesta queda sin dar al final del capítulo."},
+  {"para": "c08p015", "act": "closes", "what": "Don Elías ha ido a casa de don Baltasar como había decidido: la visita ocurre."},
+  {"para": "c08p058", "act": "opens", "what": "«Pues ya hablaremos en mejor ocasión»: don Elías se va y vuelve a quedarse; la conversación no termina."}
+ ],
+ "unshown": [
+  {"para": "c08p010", "what": "«aquella noche en que le conoció el lector»: el primer encuentro con don Elías, en un capítulo anterior."},
+  {"para": "c08p060", "what": "Inés entrando en la cocina con los peces «la noche antes»: escena anterior que el texto da por vista."},
+  {"para": "c08p005", "what": "La herencia de treinta millones de un indiano de Méjico y su desaparición en la quiebra del banquero de Madrid: contado, no mostrado."},
+  {"para": "c08p048", "what": "Los cinco carros de equipaje que don Elías dice haber traído a Robleces: don Baltasar dice no haberlos visto."},
+  {"para": "c08p042", "what": "Los nombres de quienes se quedaron con el dinero («qué personaje tomó cinco, y qué otro recibió diez»): aludidos, no nombrados."}
+ ],
+ "voice": [
+  {"who": "don Elías", "traits": "Registro culto y melodramático; frases largas y solemnes; «señor don Baltasar» como fórmula; suspiros, pausas y lágrimas marcadas por el narrador; «amigo de Dios», «¡zás!»; se corrige y busca el aplomo."},
+  {"who": "don Baltasar", "traits": "Brusco y socarrón; frases cortas e imperativas; «¡Al caso!» como muletilla, con un golpe de horcón en el suelo; pregunta de sorna («¿Cuántos millones?»); desconfía del relato."},
+  {"who": "las hijas", "traits": "No tienen réplicas directas; se pelean a gritos (tirar de la greña, denuestos) y se nombran por su lugar de origen."},
+  {"who": "el narrador", "traits": "Ironía sostenida, listas y oraciones largas con incisos; se dirige al lector («le conoció el lector», «paren ustedes de contar»)."}
+ ],
+ "draft": [
+  {"para": "c08p061", "what": "Marcador «[Ilustración]» sin texto."},
+  {"para": "c08p062", "what": "Marcador «[Ilustración]» repetido al final; el capítulo acaba ahí, sin cierre de la visita."}
+ ],
+ "oddities": [
+  {"para": "c08p017", "what": "Primera frase de don Baltasar: «¿quién desea morirse aquí sin que yo lo sepa?»: presupone una muerte o un enfermo grave que el capítulo no explica."},
+  {"para": "c08p027", "what": "«doña Inesita y doña Romana»: don Elías usa dos nombres de la casa de don Baltasar; el texto no dice quién es Romana y la reacción de don Baltasar sugiere que no es quien el médico creía."},
+  {"para": "c08p060", "what": "«la vimos la noche antes entrar en la cocina y coger los peces por el rabo»: el narrador atribuye a Inés (hija de don Baltasar) la escena de los peces que en ch07 es de Pilara; no hay escena en este capítulo que lo confirme."},
+  {"para": "c08p003", "what": "La edad del padre: «rayando con los sesenta años» (c08p003) y «Cuento ya sesenta años, y llevo treinta y cinco de médico de partido» (c08p054): coinciden, pero en c08p003 se dice que llevaba trece años de médico de Robleces; no es contradicción, pero conviene revisar las fechas."},
+  {"para": "c08p053", "what": "Errata: «entrada ea el asunto» (debe ser «en»)."},
+  {"para": "c08p055", "what": "Errata: «impresionado pon una visión histérica» (debe ser «por»)."},
+  {"para": "c08p048", "what": "«para jamar de ello»: palabra que no se entiende en este contexto (¿«jactarse»? ¿«hablar»?); revisar."}
+ ]
+}

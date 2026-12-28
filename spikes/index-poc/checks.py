@@ -36,10 +36,13 @@ def near(a, b):
 
 def check(work):
     paras, found = paragraphs(work), []
-    for pid, t in paras.items():
-        for m in NOTE.finditer(t):
-            if not m.group(0).startswith("[") or not re.match(r"\[c\d+p\d+\]", m.group(0)):
-                found.append({"kind": "writer-note", "paras": [pid], "what": m.group(0)})
+    hits = [(pid, m.group(0)) for pid, t in paras.items() for m in NOTE.finditer(t)
+            if not (m.group(1) and m.group(0) == t.strip())]  # a bare "XXX" paragraph is a heading
+    seen = Counter(h for _, h in hits)
+    for pid, h in hits:
+        if re.fullmatch(r"\[(c\d+p\d+|\d+)\]", h) or (h.startswith("[") and seen[h] >= 3):
+            continue  # paragraph ids, footnote marks, and markup repeated through the book
+        found.append({"kind": "writer-note", "paras": [pid], "what": h})
     sh = {p: shingles(t) for p, t in paras.items() if len(t) > 120}
     ids = list(sh)
     for i, a in enumerate(ids):
@@ -58,7 +61,8 @@ def check(work):
         if n > 2 or lower[rare.lower()]:  # "Para" at a sentence start is a word, not a name
             continue
         for common, m in names.items():
-            if m >= 2 * n and m >= 2 and not lower[common.lower()] and near(common, rare):
+            if m >= 2 * n and m >= 2 and not lower[common.lower()] and near(common, rare) \
+                    and rare not in (common + "s", common + "es") and common not in (rare + "s", rare + "es"):  # plurals
                 found.append({"kind": "name-spelling", "paras": where[rare],
                               "what": f"«{rare}» ({n}x) looks like «{common}» ({m}x)"})
     (work / "checks.json").write_text(json.dumps(found, ensure_ascii=False, indent=1), encoding="utf-8")

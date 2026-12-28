@@ -1,0 +1,65 @@
+{"chapter": "c03", "title": "III ADÓNDE FUÉ Á PARAR LA SEGUNDA SARTA DE PECES",
+ "pov": "third person, mostly close to Pedro Juan; the narrator addresses 'el lector' and tells what Pedro Juan does not know",
+ "pov_slips": [
+  {"para": "c03p018", "what": "the narrator says the man is 'ese hombre' for the reader while Pedro Juan already knows him; the narrator steps out of Pedro Juan's view to name him and describe him"},
+  {"para": "c03p070", "what": "the narrator judges what Pedro Juan thought of Elías's long story ('de seguro le había parecido demasiado larga'), which is his inner view and not shown"}
+ ],
+ "segments": [
+  {"paras": "c03p001-c03p065", "mode": "real", "note": "Pedro Juan at the house of the owner, the exchange in the kitchen, then the lane where he meets don Elías"},
+  {"paras": "c03p066-c03p069", "mode": "told", "note": "don Elías's long account of the household and of Marcones; a story told inside the scene, not Pedro Juan's experience"},
+  {"paras": "c03p070-c03p081", "mode": "real", "note": "back in the lane and at Pilara's house; the window opens and Pedro Juan runs off"},
+  {"paras": "c03p082-c03p083", "mode": "real", "note": "illustration placeholders only"}
+ ],
+ "when": {"anchor": "'Ya es tarde' and 'á estas horas y pico' (c03p080); 'la ré de esta tarde' (c03p039, c03p043); 'hace ya días' (c03p056)",
+          "relative": ["the same night as chapter 02, after dark, and it refers to the net of that afternoon from chapter 01; Elías's 'hace ya días' points to talks begun before this night"]},
+ "names": [
+  {"name": "ese hombre", "who": "the owner of the house; called 'el Berrugo' by Elías and Pedro Juan (c03p062)", "para": "c03p018"},
+  {"name": "el Berrugo", "who": "the owner of the house, 'ese hombre'; Inés's father", "para": "c03p062"},
+  {"name": "Inés", "who": "the owner's daughter", "para": "c03p021"},
+  {"name": "Romana", "who": "a mature, untidy woman in the kitchen; not established whether she is la Galusa", "para": "c03p019"},
+  {"name": "la Galusa", "who": "the housekeeper who has run the house for years; possibly Romana", "para": "c03p066"},
+  {"name": "Marcones", "who": "Marcos, nephew of la Galusa, who has been courting Inés", "para": "c03p069"},
+  {"name": "don Elías", "who": "the doctor from the village who gossips", "para": "c03p053"},
+  {"name": "Pilara", "who": "the young woman at her house, whom Pedro Juan has just visited", "para": "c03p073"}
+ ],
+ "reveals": [
+  {"para": "c03p047", "what": "'ese hombre' is the creditor of the Lebrato's mortgage (c01p015): the 'atrasos' he speaks of are the family debt, so the chapter 01 lender is the man of this house"},
+  {"para": "c03p069", "what": "Marcones is giving Inés reading lessons, arranged with la Galusa and the Berrugo's consent, as a way of getting close to her; he plans to marry her and then turn on the Berrugo"},
+  {"para": "c03p066", "what": "la Galusa runs the household and directs the Berrugo; she has a hold over the house that makes the Berrugo's authority only nominal"}
+ ],
+ "knowledge": [
+  {"para": "c03p047", "who": "the Berrugo", "act": "knows", "what": "the Lebrato's family is behind on the debt and he wants it settled"},
+  {"para": "c03p049", "who": "Pedro Juan", "act": "knows", "what": "the man is pressing for more than money from them, and he refuses"},
+  {"para": "c03p056", "who": "don Elías", "act": "knows", "what": "he has an important matter for the Berrugo and has been putting it off"},
+  {"para": "c03p069", "who": "don Elías", "act": "knows", "what": "Marcones's plan against the Berrugo and the role of la Galusa"},
+  {"para": "c03p073", "who": "Pedro Juan", "act": "learns", "what": "from Elías's hints that Pilara has been talking freely about him"}
+ ],
+ "threads": [
+  {"para": "c03p051", "act": "opens", "what": "the Berrugo's request that the Lebrato come and speak with him; 'tengo que hablarle'"},
+  {"para": "c03p047", "act": "opens", "what": "the unpaid debt, which the Berrugo says will bring other demands"},
+  {"para": "c03p056", "act": "opens", "what": "don Elías's important matter for the Berrugo, not yet told"},
+  {"para": "c03p069", "act": "opens", "what": "Marcones's marriage plan for Inés and the revenge against the Berrugo"},
+  {"para": "c03p081", "act": "opens", "what": "Pedro Juan's unsaid words to Pilara; he flees the window"},
+  {"para": "c03p021", "act": "closes", "what": "the fish given to the house are to be fried for supper in the owner's kitchen"}
+ ],
+ "unshown": [
+  {"para": "c03p047", "what": "the debt and the 'olvido' the owner says has lasted a long time, referred to as known to the family"},
+  {"para": "c03p066", "what": "the owner's late wife and the 'disgustos' with the housekeeper, referred to as having happened"},
+  {"para": "c03p069", "what": "Marcones's seminary years and the broken engagement, told by Elías, not shown"}
+ ],
+ "voice": [
+  {"who": "the Berrugo", "traits": "polite but condescending; short commands ('Recoge esto'); calls Pedro Juan 'hombre'; reassures and then presses for money"},
+  {"who": "don Elías", "traits": "bookish and moralising; Latin tags ('requiescat in pace'); gossip framed as warning ('Pinto el caso'); long chains of clauses"},
+  {"who": "Pedro Juan", "traits": "curt, blunt, dialect ('Pos', '¡coles!', '¡recoles!'); uses 'usté' with the owner and don Elías"},
+  {"who": "Inés", "traits": "few words, lazy and bored; her looks are described more than her speech"}
+ ],
+ "draft": [
+  {"para": "c03p067", "what": "footnote [2] 'Ratera, chupona' explaining the epithet of la Galusa"},
+  {"para": "c03p082-c03p083", "what": "[Ilustración] placeholders with no text"}
+ ],
+ "oddities": [
+  {"para": "c03p019", "what": "Romana is the kitchen woman and la Galusa is the housekeeper; the text never says whether they are the same person, but Elías describes the Galusa as the woman who gives orders in the house"},
+  {"para": "c03p049", "what": "'Josticia' is spelled with a J, which may be an intended pun or a typo"},
+  {"para": "c03p069", "what": "Elías says the Galusa has been in the house since before the Berrugo's wife died, and also that the wife's death came after 'disgustos' with the housekeeper; the dates are not given"}
+ ]
+}

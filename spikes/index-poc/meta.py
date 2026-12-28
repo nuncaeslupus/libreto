@@ -40,12 +40,35 @@ def cast(work):
     (work / "cast-input.json").write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")
     print("cast entries", len(out))
 
+REL = re.compile(r"\b(?:de|del|of)\s+(.+)$", re.I)
+
+
+def owner(subject, byname):
+    """The entity a relational subject hangs from: 'la madre de Jacobo' -> Jacobo's id."""
+    m = REL.search(subject)
+    if not m:
+        return None
+    tail = re.sub(r"^(?:la|el|los|las|the)\s+", "", m.group(1).strip().lower())
+    return byname.get(tail) or byname.get(m.group(1).strip().lower())
+
+
 def dossiers(work):
     res = json.loads((work / "resolution.json").read_text(encoding="utf-8"))
-    who = {}
+    who, byname = {}, {}
     for e in res["entities"]:
         for ch, name in e["members"]:
             who[(ch, name)] = e["id"]
+            byname.setdefault(name.lower(), e["id"])
+    words = defaultdict(set)  # one word of a name, when only one entity carries it
+    for e in res["entities"]:
+        for _, name in e["members"]:
+            if REL.search(name):
+                continue  # "the father of X" names the father, not X
+            for w in re.findall(r"\w{3,}", name.lower()):
+                words[w].add(e["id"])
+    for w, ids in words.items():
+        if len(ids) == 1:
+            byname.setdefault(w, next(iter(ids)))
     lines = defaultdict(list)
     unresolved = 0
     for ch in chapters(work):
@@ -57,6 +80,9 @@ def dossiers(work):
             said = "" if c.get("said_by") in (None, "", "narrator", "narrador") else f" [dice: {c['said_by']}]"
             row = f"{c['para']} | {c['text']} | «{c.get('quote', '')}»{said}"
             lines[eid].append(row)
+            other = owner(c["subject"], byname)  # "the wife of X": X must see it too
+            if other and other != eid:
+                lines[other].append(f"{row} (sobre: {c['subject']})")
             if c.get("kind") in ("time", "count"):
                 lines["tiempo-y-cifras"].append(f"{row} ({c['subject']})")
     d = work / "dossiers"; d.mkdir(exist_ok=True)

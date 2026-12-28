@@ -1,0 +1,231 @@
+[
+ {
+  "entity": "marcones",
+  "paras": [
+   "c30p024",
+   "c03p069",
+   "c15p004"
+  ],
+  "what": "Marcones es de Lumiacos en todo el libro, pero aquí se dice «Piñales, su pueblo».",
+  "confidence": "high",
+  "batch": "b1"
+ },
+ {
+  "entity": "baltasar",
+  "paras": [
+   "c10p002",
+   "c30p033"
+  ],
+  "what": "Las dos noticias de tesoro que ha recibido don Baltasar vienen de Ceuta y de Santoña, pero después los dos papelotes son de Cartagena y de Melilla.",
+  "confidence": "high",
+  "batch": "b2"
+ },
+ {
+  "entity": "baltasar",
+  "paras": [
+   "c09p104",
+   "c21p116"
+  ],
+  "what": "Don Baltasar promete a don Elías los primeros tres mil duros que desentierre; luego, refiriéndose a la misma promesa, habla de cuatro mil duros.",
+  "confidence": "medium",
+  "batch": "b2"
+ },
+ {
+  "entity": "quicanes",
+  "paras": [
+   "c19p006",
+   "c27p005"
+  ],
+  "what": "El pelo y los bigotes de Tomás Quicanes son castaños; más adelante el bigote es «negro como la endrina».",
+  "confidence": "high",
+  "batch": "b3"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c05p006",
+   "c24p005",
+   "c29p032"
+  ],
+  "what": "Pilara tiene tres años más que Inés (unos veintitrés, pues Inés ronda los veinte), pero luego tiene treinta años bien cumplidos",
+  "confidence": "high",
+  "batch": "b4"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c14p004",
+   "c31p002"
+  ],
+  "what": "Don Alejo lleva cuarenta años en la parroquia de Robleces y después solo veinticinco de párroco allí",
+  "confidence": "high",
+  "batch": "b4"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c04p004",
+   "c30p005"
+  ],
+  "what": "Robleces tiene tres barrios que forman el municipio, pero luego se habla de «los cuatro barrios del pueblo»",
+  "confidence": "high",
+  "batch": "b4"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c08p003",
+   "c11p006",
+   "c22p014"
+  ],
+  "what": "Don Elías tiene cuatro hijas y más tarde cinco",
+  "confidence": "high",
+  "batch": "b4"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c07p043",
+   "c24p022"
+  ],
+  "what": "El préstamo hecho al Lebrato hace cuatro años fue de cuarenta duros según él y de veinte duros según el narrador",
+  "confidence": "high",
+  "batch": "b4"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c26p036",
+   "c29p049"
+  ],
+  "what": "La boda de Pilara y Pedro Juan fue un sábado, pero Pilara habla del «lunes del casorio»",
+  "confidence": "high",
+  "batch": "b4"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c04p003",
+   "c05p006",
+   "c23p078"
+  ],
+  "what": "La Galusa dice llevar más de veinticinco años sirviendo a don Baltasar, que volvió a Robleces y se casó hace solo unos veintidós",
+  "confidence": "medium",
+  "batch": "b4"
+ },
+ {
+  "entity": "pedro-juan",
+  "paras": [
+   "c03p028",
+   "c31p013"
+  ],
+  "what": "Pedro Juan rechaza el vino porque no lo usa, pero luego no se separa de la bota de vino, «su compañera inseparable de siempre»",
+  "confidence": "high",
+  "batch": "b5"
+ },
+ {
+  "entity": "pedro-juan",
+  "paras": [
+   "c01p012",
+   "c01p014",
+   "c26p038"
+  ],
+  "what": "El Lebrato tiene un hijo (Pedro Juan, además de una hija), pero a la boda acude un hermano mayor de Pedro Juan",
+  "confidence": "high",
+  "batch": "b5"
+ },
+ {
+  "entity": "don-elias",
+  "paras": [
+   "c08p003",
+   "c11p006",
+   "c22p014"
+  ],
+  "what": "Don Elías tiene cuatro hijas, pero en la romería son «sus cinco hijas».",
+  "confidence": "high",
+  "batch": "b6"
+ },
+ {
+  "entity": "don-elias",
+  "paras": [
+   "c08p003",
+   "c22p006"
+  ],
+  "what": "Las cuatro hijas de don Elías son mozas solteras, pero luego él cita a «mi yerno, el marido de la palentina».",
+  "confidence": "medium",
+  "batch": "b6"
+ },
+ {
+  "entity": "juan-pedro",
+  "paras": [
+   "c01p011",
+   "c22p008",
+   "c26p008"
+  ],
+  "what": "El Lebrato estuvo en Cochinchina y tiene la medalla de Cochinchina, pero luego se dice que ganó la medalla en la guerra de África.",
+  "confidence": "high",
+  "batch": "b7"
+ },
+ {
+  "entity": "juan-pedro",
+  "paras": [
+   "c07p043",
+   "c24p022"
+  ],
+  "what": "El préstamo de hace cuatro años fue de cuarenta duros según el Lebrato, pero de veinte duros según el narrador.",
+  "confidence": "high",
+  "batch": "b7"
+ },
+ {
+  "entity": "juan-pedro",
+  "paras": [
+   "c01p012",
+   "c01p021"
+  ],
+  "what": "El Lebrato va con su hijo y «tres nietos», pero su único hijo presentado es Pedro Juan, soltero.",
+  "confidence": "medium",
+  "batch": "b7"
+ },
+ {
+  "entity": "don-alejo",
+  "paras": [
+   "c14p004",
+   "c14p046",
+   "c31p002"
+  ],
+  "what": "Don Alejo lleva cuarenta años en la parroquia de Robleces (narrador y él mismo), pero luego son veinticinco años de párroco en Robleces.",
+  "confidence": "high",
+  "batch": "b10"
+ },
+ {
+  "entity": "madre-ines",
+  "paras": [
+   "c04p008",
+   "c29p028"
+  ],
+  "what": "La madre de Inés se llama Cruz (Hormigueros y la Llosa) al casarse, pero luego se dice que se llamaba doña Rosa.",
+  "confidence": "high",
+  "batch": "b11"
+ },
+ {
+  "entity": "robleces",
+  "paras": [
+   "c01p011",
+   "c04p004",
+   "c30p005"
+  ],
+  "what": "Robleces tiene tres barrios, que forman todo el municipio, pero más tarde se habla de los cuatro barrios del pueblo.",
+  "confidence": "high",
+  "batch": "b11"
+ },
+ {
+  "entity": "mayorazgo",
+  "paras": [
+   "c04p005",
+   "c24p032"
+  ],
+  "what": "El sobrino del Mayorazgo es hijo de una hermana viuda de este, pero luego el Mayorazgo era hermano del padre del sobrino (Tomás Quicanes).",
+  "confidence": "high",
+  "batch": "b11"
+ }
+]
