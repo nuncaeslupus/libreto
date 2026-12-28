@@ -1,0 +1,46 @@
+{"chapter": "c18", "title": "XVIII",
+ "pov": "dritte Person, nah an Julie Hellwege",
+ "pov_slips": [
+  {"para": "c18p013", "what": "Erzähler weiß, was Julies Empfinden schon tut ('mochte wohl schon auf ihn lauschen'), über ihr bewusstes Denken hinaus"}
+ ],
+ "segments": [
+  {"paras": "c18p001-c18p004", "mode": "real", "note": "Gegenwart: Julie in ihrem Zimmer, Blumen, Lektüre von Ellen Keys Essays vor der Abendgesellschaft"},
+  {"paras": "c18p005-c18p005", "mode": "memory", "note": "Rückblick: 'Dann -- Wochen waren darüber hingegangen -- mit einem Male hatte sie entdeckt'"},
+  {"paras": "c18p006-c18p007", "mode": "real", "note": "Gegenwart: Julie vor einer Blume stehend"},
+  {"paras": "c18p008-c18p012", "mode": "told", "note": "Ellen Keys Text, von Julie gelesen und weitergedacht ('Sie wird stets Geliebte bleiben ...')"},
+  {"paras": "c18p013-c18p013", "mode": "real", "note": "Gegenwart: Julie hat den Gedanken noch nicht bewusst ergriffen"}
+ ],
+ "when": {"anchor": "zwei Monate nach Julies Ankunft; 'noch eine Stunde Zeit' bis zur Abendgesellschaft bei Professor Stockmann", "relative": ["Etwa zwei Monate nach c17 (Ankunft am siebzehnten Mai), also im Juli; die Lektüre liegt Wochen zurück (c18p005)"]},
+ "names": [
+  {"name": "Julie", "who": "Julie Hellwege", "para": "c18p001"},
+  {"name": "Professor Stockmann", "who": "Professor Stockmann", "para": "c18p004"},
+  {"name": "Ellen Key", "who": "Ellen Key", "para": "c18p012"}
+ ],
+ "reveals": [
+  {"para": "c18p012", "what": "Julies Sehnsucht richtet sich auf die Wahl des Vaters ihrer Kinder, nicht nur auf Mütterlichkeit"}
+ ],
+ "knowledge": [
+  {"para": "c18p004", "who": "Julie Hellwege", "act": "learns", "what": "Ellen Keys Gedanken über das Weib der Zukunft, was sie bisher nur unklar empfunden hatte"},
+  {"para": "c18p013", "who": "Julie Hellwege", "act": "does not know", "what": "dass sie den Gedanken an den Vater ihrer Kinder bewusst noch nicht gefasst hat"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c18p010", "who": "Julie Hellwege", "change": "die Sehnsucht nach Mütterlichkeit erwacht"}
+ ],
+ "recalls": [
+  {"para": "c18p005", "who": "Julie Hellwege", "of": "ihre erste Lektüre des Aufsatzes über das Weib der Zukunft, Wochen zuvor", "says": "Staunen vor der frühlingsfrohen Kraft dieser Persönlichkeit; dann die Entdeckung, dass die Möglichkeiten auch in ihr verborgen waren"}
+ ],
+ "threads": [
+  {"para": "c18p004", "act": "opens", "what": "die Abendgesellschaft bei Professor Stockmann"},
+  {"para": "c18p013", "act": "opens", "what": "Julies Gedanke an den Vater ihrer Kinder, noch nicht ausgesprochen"}
+ ],
+ "unshown": [
+  {"para": "c18p001", "what": "das Zimmer vor den Veränderungen, wie es in c17 als Pensionszimmer mit braunem Plüsch beschrieben war"}
+ ],
+ "voice": [
+  {"who": "Julie Hellwege", "traits": "innere Rede in Fragen und Ausrufen, bildreich ('das Jauchzen des Sommermorgens')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c18p008", "what": "Zitat aus Ellen Keys Text steht ohne Kennzeichnung mitten im Erzählfluss, die Grenze zu Julies eigenem Denken ist unklar"}
+ ]}

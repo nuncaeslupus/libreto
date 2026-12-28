@@ -1,0 +1,160 @@
+{
+ "chapter": "c36",
+ "title": "XXXVI",
+ "pov": "wechselnd: Dorf (Daniel, Kirchgänger), dann Julie und die Schwestern, am Ende Hinrich Teetje von außen",
+ "pov_slips": [
+  {
+   "para": "c36p027",
+   "what": "Lukas' inneres Empfinden ('etwas von eigener Schuld') ist für den Erzähler zugänglich, nicht für die Schwestern"
+  }
+ ],
+ "segments": [
+  {
+   "paras": "c36p001-c36p008",
+   "mode": "real",
+   "note": "Fund, Wagen, Kirche"
+  },
+  {
+   "paras": "c36p009-c36p011",
+   "mode": "told",
+   "note": "Gerede des Dorfes in indirekter Rede"
+  },
+  {
+   "paras": "c36p012-c36p062",
+   "mode": "real",
+   "note": "Szenenwechsel mit '* * * * *' in c36p019, c36p043, c36p051"
+  }
+ ],
+ "when": {
+  "anchor": "'Am Morgen' (Fund); Predigt, Kälte; 'Frühnachmittag' (c36p021); 'Vor den Fenstern war es schon dunkel' (c36p025)",
+  "relative": [
+   "am Morgen nach dem Tod am Sonntag (c35); Totenwache am selben Tag"
+  ]
+ },
+ "names": [
+  {
+   "name": "die Lehrersfrau",
+   "who": "unknown (vermutlich Marianne, die Schwester)",
+   "para": "c36p001"
+  },
+  {
+   "name": "Marianne",
+   "who": "Gertelmanns Magd (eine andere Marianne)",
+   "para": "c36p001"
+  },
+  {
+   "name": "die Tote",
+   "who": "Agnes Elisabeth",
+   "para": "c36p020"
+  },
+  {
+   "name": "Jungchen",
+   "who": "Niels",
+   "para": "c36p054"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c36p010",
+   "what": "Die Dorfleute unterstellen, sie habe den Tod selbst gewollt"
+  },
+  {
+   "para": "c36p027",
+   "what": "Lukas fühlt sich an ihrem Tod mitschuldig"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c36p003",
+   "who": "Daniel",
+   "act": "knows",
+   "what": "Der Gottesdienst ist bald aus; er will vor Ende hinüber"
+  },
+  {
+   "para": "c36p011",
+   "who": "das Dorf",
+   "act": "knows",
+   "what": "Sie habe den Tod selbst gewollt"
+  },
+  {
+   "para": "c36p027",
+   "who": "Lukas Allm",
+   "act": "knows",
+   "what": "Er trägt eigene Schuld"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c36p027",
+   "what": "Lukas' eigene Schuld bleibt unausgesprochen",
+   "seen_by": [
+    "der Pastor",
+    "die Schwestern"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "para": "c36p001",
+   "who": "Agnes Elisabeth",
+   "change": "stirbt"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c36p009",
+   "who": "das Dorf",
+   "of": "Agnes Elisabeths früheres Verhalten",
+   "says": "Sie lief nachts herum, passte nicht unter Menschen und saß gern auf dem Kirchhof"
+  },
+  {
+   "para": "c36p036",
+   "who": "der Pastor",
+   "of": "Agnes Elisabeths Dienst an den Schwestern",
+   "says": "Sie war den verwaisten Schwestern die Mutter und sorgte für sie"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c36p010",
+   "act": "opens",
+   "what": "Ob die Tote Ruhe findet; 'ob das mit richtigen Dingen zugegangen ist'"
+  },
+  {
+   "para": "c36p061",
+   "act": "opens",
+   "what": "Hinrich Teetje steht in der Tür; was er will, bleibt offen"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c36p001",
+   "what": "Hellweges Haus wird ohne Vorstellung genannt"
+  },
+  {
+   "para": "c36p023",
+   "what": "Die Schwestern sind wieder alle vier beisammen; wie es dazu kam, ist nicht gezeigt"
+  }
+ ],
+ "voice": [
+  {
+   "who": "der Pastor",
+   "traits": "liturgisch, Psalm- und Bibelzitate ('Aus der Tiefe rufen wir')"
+  },
+  {
+   "who": "das Dorf",
+   "traits": "plattdeutsch im Zitat: 'Dat schöt wi eerst noch to sehn kriegen'"
+  },
+  {
+   "who": "Julie",
+   "traits": "zärtlich, belehrend zu Niels"
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c36p001",
+   "what": "Zwei Frauen heißen Marianne: die Magd bei Gertelmanns und die Schwester (die Lehrersfrau); der Name fällt ohne Klärung"
+  }
+ ]
+}

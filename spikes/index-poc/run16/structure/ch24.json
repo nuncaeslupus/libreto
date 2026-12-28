@@ -1,0 +1,55 @@
+{"chapter": "c24", "title": "XXIV",
+ "pov": "third person; Julie (c24p019-c24p033), then Peter Owen (c24p034-c24p037); the opening essay (c24p001-c24p016) is an unattributed argument on marriage, given to Peter Owen in c24p018",
+ "pov_slips": [
+  {"para": "c24p001", "what": "Essay-Stimme vor der Erzählung: allgemeine Thesen über die Ehe, nicht an eine Figur gebunden, bis c24p018"}
+ ],
+ "segments": [
+  {"paras": "c24p001-c24p016", "mode": "told", "note": "Essay über die neue Sittlichkeit der Ehe; c24p018 ordnet ihn Peter Owen zu"},
+  {"paras": "c24p017-c24p024", "mode": "real", "note": "Erzählung: Vorgeschichte, Begegnungen, Abreise, Rückkehr"},
+  {"paras": "c24p025-c24p025", "mode": "dream", "note": "Schwindel, Drehen und Wirbeln, Erwachen 'hoch oben in kühler Luft'"},
+  {"paras": "c24p026-c24p035", "mode": "real", "note": "Begegnung in der Dämmerung, Weg zum Atelier"},
+  {"paras": "c24p036-c24p036", "mode": "memory", "note": "Erinnerung an die Mutter und Kindersehnsucht"},
+  {"paras": "c24p037-c24p037", "mode": "real", "note": "Kuss im Atelier"}
+ ],
+ "when": {"anchor": "'Anfang Dezember' Rückkehr; 'Nach einigen Tagen' Begegnung in der Dämmerung",
+          "relative": ["Das Kapitel spielt im Dezember, nach Peter Owens Rückkehr und nach den wochenlangen Briefen ohne Nachricht; Ch. 23 (Herbst, vor Weihnachten) liegt davor"]},
+ "names": [
+  {"name": "Peter", "who": "Peter Owen", "para": "c24p019"},
+  {"name": "der Professor", "who": "Professor Stockmann", "para": "c24p019"},
+  {"name": "Julie", "who": "Julie", "para": "c24p019"},
+  {"name": "Atelier", "who": "Peter Owens Atelier", "para": "c24p032"}
+ ],
+ "reveals": [
+  {"para": "c24p025", "what": "Julie erkennt in der Ohnmacht, dass sie Peter Owen liebt"}
+ ],
+ "knowledge": [
+  {"para": "c24p025", "who": "Julie", "act": "learns", "what": "dass sie Peter Owen liebt"},
+  {"para": "c24p031", "who": "Peter Owen", "act": "knows", "what": "was Julie beim Gehen empfindet; er sieht sie an und versteht sie"},
+  {"para": "c24p033", "who": "Julie", "act": "knows", "what": "dass etwas kommen muss"}
+ ],
+ "secrets": [
+  {"para": "c24p037", "what": "Kuss im Atelier am Abend", "seen_by": ["Peter Owen", "Julie"]}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c24p036", "who": "Peter Owen", "of": "Kindheit, Abende, wenn die Dämmerung über die Felder zog", "says": "er streckte die Hände voll Sehnsucht nach den Sternen aus"}
+ ],
+ "threads": [
+  {"para": "c24p022", "act": "opens", "what": "Peter Owens Versprechen, Julie Bücher zu schicken"},
+  {"para": "c24p022", "act": "closes", "what": "Die Bücher werden am nächsten Tag bei Julie abgegeben"},
+  {"para": "c24p023", "act": "closes", "what": "Peter Owen kehrt Anfang Dezember zurück"},
+  {"para": "c24p025", "act": "closes", "what": "Julies Frage nach dem Grund ihrer Traurigkeit: sie liebt Peter Owen"}
+ ],
+ "unshown": [
+  {"para": "c24p022", "what": "Die erste Begegnung im Haus des Professors Stockmann wird als bereits geschehen erwähnt"}
+ ],
+ "voice": [
+  {"who": "Peter Owen", "traits": "essayistisch, pathetisch, in Grundsätzen; kurze bestimmte Antworten"},
+  {"who": "Julie", "traits": "lebhaft, lacht viel, spricht wenig, direkt ('Wie gut, daß Sie endlich da sind!')"},
+  {"who": "Professor Stockmann", "traits": "herablassend, mild im Ton, beendet Streit mit geringschätziger Milde"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c24p025", "what": "Ohnmacht und Schwindel, danach ein Erwachen 'hoch oben in kühler Luft' ist mit dem Ort der Szene nicht vereinbar; es wirkt traumhaft"},
+  {"para": "c24p023", "what": "Julie wartet wochenlang, obwohl Peter Owen Bücher versprochen und geschickt hat (c24p022)"}
+ ]}

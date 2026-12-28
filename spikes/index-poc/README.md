@@ -453,3 +453,25 @@ Same cost (one sweep, one story call). These two books were used to find the fix
 are no longer held out: a new book is the clean check. Tried and dropped: a second sweep
 over differently cut dossiers (+1 seed for 50% more calls), and code-matched candidate
 pairs (covered 4 to 7 of 20 seeds).
+
+## Run 16: German, held out (clean check of round 6)
+
+*Die Schwestern Hellwege* (Gysae, German, 1923; 36 chapters, 1,856 paragraphs, about 51k
+words), picked by an agent that first quizzed itself (1 of 5 right); 20 errors and 3 traps
+planted blind by an independent examiner. Every prompt as merged in round 6, untouched.
+
+| Step | Result |
+|------|--------|
+| Sweep (12 calls) | 14/20, 0 traps, 0 unplanted |
+| + knowledge ledgers (3 calls) | 15/20 |
+| Full path, `final.json`, blind grader (`run16/story-score.json`) | **16/20, 0 traps**, extras 2 real / 1 arguable / **0 false** |
+
+Missed: one knowledge (who saw a scene), one object (a desk's wood), one trait (a habit with
+windows), one place (two resort towns). Held-out full-path scores so far: 15 (pt), 11 (fr),
+16 (it, before round 6), 16 (de, after): round 6 is within the ±2 of one run on a new
+book; its clear gain is precision (0 false alarms here).
+
+Found while running it: `checks.py` took every capitalised word for a name, and German
+capitalises nouns: 342 false "name spelling" items. Now a name must be a word of exactly
+one person's or place's name in `resolution.json` (a word in several names is a title):
+10 left, all dismissed with quotes by the story step.

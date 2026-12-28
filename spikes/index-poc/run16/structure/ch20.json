@@ -1,0 +1,75 @@
+{"chapter": "c20", "title": "XX",
+ "pov": "third person, shifting between Julie Hellwege and Johannes Stockmann",
+ "pov_slips": [
+  {"para": "c20p038", "what": "in Julie's view, the narrator knows Martha's inner thoughts ('Sie hatte Ähnliches auch schon gedacht, aber noch nicht den Mut gehabt')"}
+ ],
+ "segments": [
+  {"paras": "c20p001-c20p070", "mode": "real", "note": "one evening at the Stockmann house (dinner, talk under Thorwaldsens Christus), the walk home with Johannes, then Julie's room; the chapter opens with a general reflection (c20p001 first sentences)"}
+ ],
+ "when": {"anchor": "'drei Tage vor seinem Tode' (Hellwege's last talk); 'nach dem Essen'; 'neulich' (Vormund's letter); 'in der Nachtluft' (the walk home); Marianne's 'Hochzeitsreise'", "relative": ["The evening is after Julie's arrival, which the Vormund's letter announced ('Sie seien nun hier'); Marianne's honeymoon letter arrives the same night (c20p068), so the marriage is recent; Hellwege died before this evening"]},
+ "names": [
+  {"name": "Rechtsanwalt Hellwege", "who": "Julie's father, dead; a fellow student of Professor Stockmann", "para": "c20p001"},
+  {"name": "Studienfreund Stockmann", "who": "Professor Stockmann", "para": "c20p001"},
+  {"name": "Doktor Johannes", "who": "Johannes Stockmann", "para": "c20p001"},
+  {"name": "der Professor", "who": "Professor Stockmann", "para": "c20p007"},
+  {"name": "der alte Mann", "who": "Professor Stockmann", "para": "c20p018"},
+  {"name": "der Pastor", "who": "unknown", "para": "c20p011"},
+  {"name": "der blonde, gesunde Mann", "who": "Johannes Stockmann", "para": "c20p015"},
+  {"name": "Ihr Vormund", "who": "Julie's guardian, unnamed", "para": "c20p026"},
+  {"name": "ein einfacher Mann", "who": "Lukas, Marianne's husband", "para": "c20p026"},
+  {"name": "Dorfschullehrer", "who": "Lukas", "para": "c20p030"},
+  {"name": "Lukas", "who": "Lukas", "para": "c20p068"},
+  {"name": "Agnes Elisabeth", "who": "Agnes Elisabeth, Julie's correspondent", "para": "c20p070"},
+  {"name": "Martha", "who": "Martha Stockmann", "para": "c20p038"},
+  {"name": "ein junger Privatdozent", "who": "Johannes Stockmann", "para": "c20p055"}
+ ],
+ "reveals": [
+  {"para": "c20p041", "what": "Johannes hides his own views from his father out of a childlike reverence, which contradicts the chapter 19 picture of a son who never takes a stand against family tradition"},
+  {"para": "c20p056", "what": "Johannes still lives in his father's house in Berlin"},
+  {"para": "c20p001", "what": "Julie is the daughter of Professor Stockmann's fellow student Rechtsanwalt Hellwege, which the Professor did not know until this evening"}
+ ],
+ "knowledge": [
+  {"para": "c20p001", "who": "Professor Stockmann", "act": "learns", "what": "that Julie is the daughter of his fellow student Hellwege"},
+  {"para": "c20p026", "who": "Professor Stockmann", "act": "knows", "what": "that Julie's guardian wrote that she is now here, and about Marianne's engagement and the family's objection"},
+  {"para": "c20p041", "who": "Johannes Stockmann", "act": "acts on", "what": "hides his views from his father"},
+  {"para": "c20p042", "who": "Johannes Stockmann", "act": "knows", "what": "that his father's views are strictly orthodox"},
+  {"para": "c20p056", "who": "Julie Hellwege", "act": "learns", "what": "that Johannes lives with his father"},
+  {"para": "c20p068", "who": "Julie Hellwege", "act": "knows", "what": "of Marianne's honeymoon and that she has moved in with Lukas"}
+ ],
+ "secrets": [
+  {"para": "c20p041", "what": "Johannes hides his own views from his father", "seen_by": []},
+  {"para": "c20p069", "what": "Julie tears up Marianne's letter and throws it away unread to the end", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c20p001", "who": "Rechtsanwalt Hellwege", "change": "dies"},
+  {"para": "c20p068", "who": "Marianne", "change": "marries"}
+ ],
+ "recalls": [
+  {"para": "c20p001", "who": "Rechtsanwalt Hellwege, in his last days", "of": "their student years and friendship with Stockmann", "says": "they understood each other best of all"},
+  {"para": "c20p026", "who": "Professor Stockmann", "of": "Marianne's engagement to a simple man", "says": "the family first objected; Marianne accepted out of humility and love; now they are happy"}
+ ],
+ "threads": [
+  {"para": "c20p040", "act": "opens", "what": "Martha asks Julie to come back soon"},
+  {"para": "c20p062", "act": "opens", "what": "Johannes's question of what to do about his home life; Julie says he must find it out himself, and they will talk again (c20p063)"},
+  {"para": "c20p064", "act": "opens", "what": "Johannes wanted to ask when Julie would come again, but the door closes first"},
+  {"para": "c20p068", "act": "opens", "what": "Julie thinks of Johannes without cause"},
+  {"para": "c20p027", "act": "closes", "what": "whether Marianne's engagement came from humility or from love (Julie: she simply loved him)"}
+ ],
+ "unshown": [
+  {"para": "c20p026", "what": "Marianne's engagement to Lukas and the family's earlier objection, as already known"},
+  {"para": "c20p066", "what": "the talk about a child, which Julie had held earlier that evening and which the chapter does not show"},
+  {"para": "c20p001", "what": "Julie's arrival in the city and at the Stockmann house, which the Vormund's letter had announced"}
+ ],
+ "voice": [
+  {"who": "Julie Hellwege", "traits": "direct, ironic, clipped sentences, a mocking smile; speaks plainly about love and independence and answers the Professor's sermons back"},
+  {"who": "Professor Stockmann", "traits": "pompous and pious; speaks of Gottes Wille, Entsagung, Demut; addresses Julie as 'Kind'; uses long sentences with ellipses and 'nun, nun'"},
+  {"who": "Johannes Stockmann", "traits": "hesitant, stammers ('stotterte'), uses 'meine Situation ...' to break off; likes to see himself as a martyr; speaks in formal and guarded phrases"},
+  {"who": "Martha", "traits": "silent and shy; speaks only briefly, with feeling ('Kommen Sie recht, recht bald wieder!')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c20p007", "what": "Julie says the family are 'fünf Schwestern' (five sisters), but chapter 19 gives the Stockmanns two children, Martha and Johannes"},
+  {"para": "c20p046", "what": "Julie speaks of 'mein Kind' and 'ihre Kinder' although nothing else in the chapter says she has children; the reference is left unclear"},
+  {"para": "c20p011", "what": "'Der Pastor' appears at the table without introduction or name"},
+  {"para": "c20p026", "what": "the Professor says the guardian's letter announced Julie's coming, while the opening paragraph has him surprised that she is his old friend's daughter; both can hold, but the chapter does not say when the letter came"}
+ ]}

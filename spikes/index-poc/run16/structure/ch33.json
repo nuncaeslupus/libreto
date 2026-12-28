@@ -1,0 +1,39 @@
+{"chapter": "c33", "title": "XXXIII",
+ "pov": "Erzähler ohne Figur (Außensicht auf den Garten); im Mittelteil innere Sicht auf die beiden Frauen",
+ "pov_slips": [
+  {"para": "c33p012", "what": "Die Blicke und Ängste der beiden Frauen werden von innen erzählt, obwohl der Abschnitt zuvor nur von außen beschreibt"},
+  {"para": "c33p015", "what": "Die Ahnung der einen über Zukunft und Tod des Kindes ist nur aus ihrem Inneren zu wissen"}
+ ],
+ "segments": [
+  {"paras": "c33p001-c33p010", "mode": "real", "note": "Beschreibung des zugewachsenen Gartens und der Stille"},
+  {"paras": "c33p011-c33p015", "mode": "fear", "note": "Innenansicht der beiden Frauen: Angst, Blicke, Warten auf Schmerzen"},
+  {"paras": "c33p016", "mode": "real", "note": "Schlusssatz: der Sommer vergeht"}
+ ],
+ "when": {"anchor": "der Sommer, mit Schluss am Ende des Sommers (c33p016)",
+          "relative": ["Liegt nach Kapitel XXXII; der Garten ist inzwischen zugewuchert und die Geburt des Kindes steht bevor"]},
+ "names": [
+  {"name": "Die eine", "who": "vermutlich Agnes Elisabeth (aus Kapitel XXXII erschlossen)", "para": "c33p014"},
+  {"name": "Die andere", "who": "vermutlich Julie (aus Kapitel XXXII erschlossen)", "para": "c33p015"},
+  {"name": "Die da saßen", "who": "die beiden Frauen, Julie und Agnes Elisabeth (vermutlich)", "para": "c33p011"}
+ ],
+ "reveals": [
+  {"para": "c33p015", "what": "Die eine, wahrscheinlich Julie, erwartet ein Kind und hat Angst vor Schmerzen und vor dem Tod des Kindes"}
+ ],
+ "knowledge": [
+  {"para": "c33p011", "who": "Die da saßen", "act": "knows", "what": "Dass Angst und Entsetzen unter der Oberfläche schlafen"},
+  {"para": "c33p010", "who": "Die da saßen", "act": "knows", "what": "Dass niemand sprechen soll; Worte stören die Stille"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c33p016", "who": "Sommer", "change": "geht vorüber"}
+ ],
+ "recalls": [],
+ "threads": [
+  {"para": "c33p015", "act": "opens", "what": "Die Geburt des Kindes und die Frage, ob Mutter oder Kind sterben"}
+ ],
+ "unshown": [],
+ "voice": [],
+ "draft": [],
+ "oddities": [
+  {"para": "c33p014", "what": "Die Figuren werden nur als ‚Die eine‘, ‚Die andere‘ und ‚Die da saßen‘ bezeichnet; die Zuordnung zu Julie und Agnes Elisabeth ist nur aus Kapitel XXXII erschlossen"}
+ ]}

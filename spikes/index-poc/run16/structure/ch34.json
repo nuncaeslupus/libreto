@@ -1,0 +1,134 @@
+{
+ "chapter": "c34",
+ "title": "XXXIV",
+ "pov": "wechselnd: Agnes Elisabeth und Julie, mit Blick ins Haus",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c34p001-c34p007",
+   "mode": "real",
+   "note": "Geburt, Pflege, Kakao"
+  },
+  {
+   "paras": "c34p008",
+   "mode": "dream",
+   "note": "'In der Nacht träumte ihr dann, Mama stünde selbst in der Küche'"
+  },
+  {
+   "paras": "c34p009-c34p018",
+   "mode": "real",
+   "note": "Szenenwechsel nach '* * * * *' in c34p009; Evelyn und Marianne kommen"
+  }
+ ],
+ "when": {
+  "anchor": "'In den ersten Tagen des Oktobers' (Geburt); 'Die ersten Tage'; Herbst, 'so weich'",
+  "relative": [
+   "Herbst nach der Geburt; die Schwestern kommen nach Jahren der Abwesenheit zurück ('die Jahre')"
+  ]
+ },
+ "names": [
+  {
+   "name": "das Kind",
+   "who": "Niels",
+   "para": "c34p001"
+  },
+  {
+   "name": "die alte Doris",
+   "who": "Doris",
+   "para": "c34p003"
+  },
+  {
+   "name": "der Pastor",
+   "who": "Pastor Gerlach",
+   "para": "c34p015"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c34p015",
+   "what": "Der Junge ist noch nicht getauft; beim Pastor ist keine Anmeldung eingegangen"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c34p015",
+   "who": "Marianne",
+   "act": "learns",
+   "what": "Pastor Gerlach will die Taufe des Kindes; sie soll bei Julie vermitteln"
+  },
+  {
+   "para": "c34p011",
+   "who": "Agnes Elisabeth",
+   "act": "knows",
+   "what": "Niels hat das Haus in Beschlag genommen; sie fühlt sich verdrängt"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c34p003",
+   "what": "Agnes Elisabeth will das Kind nehmen und totküssen",
+   "seen_by": [
+    "die alte Doris"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "para": "c34p001",
+   "who": "Niels",
+   "change": "wird geboren"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c34p008",
+   "who": "Agnes Elisabeth",
+   "of": "früher, als sie krank war",
+   "says": "Mama machte ihr Kakao und strich ihr übers Haar"
+  },
+  {
+   "para": "c34p012",
+   "who": "Evelyn",
+   "of": "Julie trug die Raupe von Mamas Sarg in den Garten",
+   "says": "Julie nahm die haarige Raupe und trug sie in den Garten"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c34p015",
+   "act": "opens",
+   "what": "Taufe des Kindes steht aus; Marianne soll vermitteln"
+  },
+  {
+   "para": "c34p011",
+   "act": "opens",
+   "what": "Briefe mit fremder Marke für Evelyn, alle vierzehn Tage; Absender offen"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c34p012",
+   "what": "Evelyns junger Künstler in Wien und Tante Sophies Süden, nicht gezeigt"
+  },
+  {
+   "para": "c34p012",
+   "what": "Julie trug früher die Raupe von Mamas Sarg in den Garten"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Evelyn",
+   "traits": "lebhaft, übertreibend, lange lustige Reden, spricht von der großen Welt"
+  },
+  {
+   "who": "Pastor Gerlach",
+   "traits": "förmlich, bittend"
+  },
+  {
+   "who": "Julie",
+   "traits": "ruhig, lächelnd, spricht mit dem Kind"
+  }
+ ],
+ "draft": [],
+ "oddities": []
+}

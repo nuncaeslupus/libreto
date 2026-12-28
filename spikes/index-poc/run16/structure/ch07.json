@@ -1,0 +1,41 @@
+{"chapter": "c07", "title": "VII",
+ "pov": "third person: Evelyn",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c07p001-c07p002", "mode": "real", "note": "Evelyns tägliche Gewohnheit im Baum, Beschreibung des Ortes und der anderen Personen"},
+  {"paras": "c07p003-c07p007", "mode": "imagined", "note": "Träume im Ast: der grüne Saal wird Halle oder Garten, Schmetterlinge kommen, 'Ganz, wie es ihr beliebte.'"},
+  {"paras": "c07p008-c07p012", "mode": "real", "note": "das Buch seit acht Tagen zwischen den Ästen; Julie wollte es nicht geben, Evelyn nahm es sich"}
+ ],
+ "when": {"anchor": "seit acht Tagen (c07p008); jeden Tag, nach Tisch (c07p002)",
+          "relative": ["Spielt nach dem Auftauchen des Buchs vor acht Tagen, während einer laufenden Nachmittagsgewohnheit; es heißt 'nach Tisch', also nach dem Mittagessen."]},
+ "names": [
+  {"name": "Evelyn", "who": "Evelyn", "para": "c07p001"},
+  {"name": "sie", "who": "Evelyn", "para": "c07p001"},
+  {"name": "Julie", "who": "Julie", "para": "c07p002"},
+  {"name": "Marianne", "who": "Marianne", "para": "c07p002"},
+  {"name": "Agnes Elisabeth", "who": "Agnes Elisabeth", "para": "c07p002"},
+  {"name": "das grüne Buch", "who": "unknown", "para": "c07p008"},
+  {"name": "Jens Peter Jakobsens »Frau Marie Grubbe«", "who": "unknown", "para": "c07p009"}
+ ],
+ "reveals": [
+  {"para": "c07p012", "what": "Das 'Heimliche' aus c07p001 ist das Buch, das Evelyn sich gegen Julies Willen genommen hat; die Szene im Baum wird dadurch zur Lektüre einer verbotenen Schrift."}
+ ],
+ "knowledge": [
+  {"para": "c07p012", "who": "Julie", "act": "knows", "what": "Julie weiß, dass das Buch heimlich ist, und will es Evelyn nicht geben"},
+  {"para": "c07p012", "who": "Evelyn", "act": "acts on", "what": "Evelyn nimmt sich das Buch, obwohl Julie es ihr verwehren wollte"}
+ ],
+ "secrets": [
+  {"para": "c07p001", "what": "Evelyn tut etwas Heimliches im Geäst der Kastanie", "seen_by": ["unbestimmte Beobachter, die nur etwas Weißes sehen (c07p008)"]}
+ ],
+ "states": [],
+ "recalls": [],
+ "threads": [
+  {"para": "c07p008", "act": "opens", "what": "das grüne Buch zwischen den Ästen, mit sorgfältiger Beschreibung der Linien, die darauf zulaufen"},
+  {"para": "c07p012", "act": "opens", "what": "die Frage, was das Heimliche ist und wie Julie darauf reagiert"}
+ ],
+ "unshown": [
+  {"para": "c07p012", "what": "das Heimliche, auf das c07p001 anspielt, wird nur benannt, nicht gezeigt"}
+ ],
+ "voice": [],
+ "draft": [],
+ "oddities": []}

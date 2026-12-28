@@ -1,0 +1,76 @@
+{"chapter": "c09", "title": "IX",
+ "pov": "third person, shifting: Gottfried Gerlach (Morgen, Tischgespräch), dann Betty, Julie, Hinrich Teetje, Agnes Elisabeth, Marianne, Evelyn",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c09p001-c09p017", "mode": "real", "note": "Morgen im Pfarrhaus: Gottfried Gerlach fasst den Plan, die Hellwege-Schwestern einzuladen; Betty stimmt zu; 'Die Mission war erkannt' (c09p017)"},
+  {"paras": "c09p018-c09p068", "mode": "real", "note": "Abendgesellschaft, durch '* * * * *' (c09p018) abgetrennt; Tischgespräch, dann Wohnzimmer, dann Marianne und Lukas Allm im Halbdunkel"}
+ ],
+ "when": {"anchor": "Morgen, 'noch vor sieben' (c09p001); 'Die langen Abende begannen' (c09p001); Abend (c09p019); 'am nächsten Mittag' (c09p067)",
+          "relative": ["Der Abend folgt auf den Morgen im selben Tag; die Verabredung in der Heide ist für den nächsten Mittag; Beginn der langen Abende im Herbst, nach Craners Brief aus ch08."]},
+ "names": [
+  {"name": "Gottfried Gerlach", "who": "Gottfried Gerlach", "para": "c09p001"},
+  {"name": "der Pastor", "who": "Gottfried Gerlach", "para": "c09p001"},
+  {"name": "Betty", "who": "Betty", "para": "c09p003"},
+  {"name": "die Pastorin", "who": "Betty", "para": "c09p003"},
+  {"name": "die Hellweges", "who": "unknown", "para": "c09p010"},
+  {"name": "Julie", "who": "Julie Hellwege", "para": "c09p015"},
+  {"name": "die Kleine", "who": "Evelyn", "para": "c09p015"},
+  {"name": "Fräulein Hellwege", "who": "das älteste Fräulein Hellwege", "para": "c09p022"},
+  {"name": "der Schullehrer", "who": "Lukas Allm", "para": "c09p017"},
+  {"name": "der Lehrer", "who": "Lukas Allm", "para": "c09p063"},
+  {"name": "Frau Allm", "who": "Frau Allm", "para": "c09p022"},
+  {"name": "Mine", "who": "Mine", "para": "c09p022"},
+  {"name": "Hinrich Teetje", "who": "Hinrich Teetje", "para": "c09p017"},
+  {"name": "Teetje", "who": "Hinrich Teetje", "para": "c09p046"},
+  {"name": "Herr Craner", "who": "Heinrich Craner", "para": "c09p035"},
+  {"name": "Hermann", "who": "Hermann", "para": "c09p028"},
+  {"name": "Tante Sophie", "who": "Tante Sophie", "para": "c09p038"},
+  {"name": "Fräulein Eva", "who": "unknown", "para": "c09p041"},
+  {"name": "Marianne", "who": "Marianne", "para": "c09p028"},
+  {"name": "Agnes Elisabeth", "who": "Agnes Elisabeth", "para": "c09p051"},
+  {"name": "Evelyn", "who": "Evelyn", "para": "c09p028"}
+ ],
+ "reveals": [
+  {"para": "c09p063", "what": "Marianne und Lukas Allm sitzen abseits im Halbdunkel und verbergen Kichern und halblaute Worte; die Nähe zwischen beiden, die c09p028 nur andeutet, wird als Liebelei erkennbar"},
+  {"para": "c09p067", "what": "Marianne und Lukas Allm haben sich für den nächsten Mittag in der Heide verabredet; das ist ein heimliches Treffen, von dem im Haus niemand weiß"}
+ ],
+ "knowledge": [
+  {"para": "c09p033", "who": "Agnes Elisabeth", "act": "knows", "what": "Sie denkt an Heinrich Craner, während Hinrich Teetje sie ansieht (Craners Brief aus ch08 bleibt in ihrem Kopf)"},
+  {"para": "c09p035", "who": "Gottfried Gerlach", "act": "knows", "what": "Craner hat ihm geschrieben, über Evelyns Stunden und ihre Konfirmation"},
+  {"para": "c09p067", "who": "Marianne", "act": "knows", "what": "Sie hat sich mit Lukas Allm für den nächsten Mittag in der Heide verabredet"},
+  {"para": "c09p067", "who": "Gottfried Gerlach", "act": "does not know", "what": "Die Verabredung zwischen Marianne und Lukas Allm; man hat im Haus nichts davon gehört"}
+ ],
+ "secrets": [
+  {"para": "c09p067", "what": "Marianne und Lukas Allm verabreden sich für den nächsten Mittag in der Heide", "seen_by": []},
+  {"para": "c09p028", "what": "Marianne und Lukas Allm neigen die Arme zueinander unter dem Tischtuch; Evelyn bemerkt es", "seen_by": ["Evelyn"]}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c09p015", "who": "Betty", "of": "Evelyn bei den Hellweges", "says": "die Kleine stellte dort naseweise Fragen, und Julies Mundwinkel zuckten spöttisch"},
+  {"para": "c09p028", "who": "Evelyn", "of": "Marianne in der Hängematte", "says": "Marianne fiel einmal durch die Hängematte, die inzwischen wieder heil ist"},
+  {"para": "c09p060", "who": "Hinrich Teetje", "of": "die Erlaubnis des Vaters, in die Stadt zu gehen", "says": "er hat versprochen, zu kommen, wenn der Vater ruft"}
+ ],
+ "threads": [
+  {"para": "c09p010", "act": "opens", "what": "Gottfrieds Plan, die Hellweges einzuladen; Betty ist dagegen, bis man den Einfluss auf die Mädchen entdeckt"},
+  {"para": "c09p017", "act": "closes", "what": "die Einladung zum Abendbrot ist ausgesprochen; die 'Mission' ist damit erfüllt"},
+  {"para": "c09p053", "act": "opens", "what": "Hinrich Teetje muss sich zwischen Lernen und Hof entscheiden"},
+  {"para": "c09p067", "act": "opens", "what": "das Treffen von Marianne und Lukas Allm in der Heide am nächsten Mittag"}
+ ],
+ "unshown": [
+  {"para": "c09p027", "what": "'wie neulich': ein früherer Wortwechsel, in dem Gottfried Gerlach sich vor Julie bloßgestellt hat, wird nicht gezeigt"},
+  {"para": "c09p035", "what": "der Brief Craners an den Pastor über Evelyns Stunden und ihre Konfirmation wird nicht gezeigt"}
+ ],
+ "voice": [
+  {"who": "Betty", "traits": "kurze Ausrufe und Vorwürfe, sachlich-hausfraulich ('Es ist sieben!', 'Ohne jede Erziehung!')"},
+  {"who": "Gottfried Gerlach", "traits": "Pastorenton, belehrend und gewichtig ('bedeutungsvoll', 'Christenpflicht', 'Sie können ja ...')"},
+  {"who": "Hinrich Teetje", "traits": "schwerfällig, knapp, bestimmt ('Nein! Eins oder das andere!', 'Kindesliebe ist das nicht!')"},
+  {"who": "Julie Hellwege", "traits": "fragt interessiert nach und widerspricht ruhig ('Das kommt auf die Persönlichkeit an')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c09p033", "what": "'sie' ist nicht eindeutig benannt; die Zuordnung zu Agnes Elisabeth ist eine Vermutung aus dem Zusammenhang mit Craner"},
+  {"para": "c09p031", "what": "rotes Haar wird erwähnt, ohne dass die Trägerin genannt ist"},
+  {"para": "c09p036", "what": "'Die Pfauen tragen eine Krone auf dem Kopfe.' steht ohne Bezug zum Gespräch"},
+  {"para": "c09p041", "what": "'Fräulein Eva' wird angesprochen; unklar, ob das Evelyn ist oder eine andere Person"},
+  {"para": "c09p022", "what": "'das älteste Fräulein Hellwege' wird eingeführt, ohne dass ihr Name fällt; welche Schwester das ist, bleibt offen"}
+ ]}

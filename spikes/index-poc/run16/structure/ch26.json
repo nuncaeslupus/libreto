@@ -1,0 +1,44 @@
+{"chapter": "c26", "title": "XXVI",
+ "pov": "third person, Julie's view",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c26p001-c26p069", "mode": "real", "note": "Christmas-time visits: Craner and his fiancee, then the Professor's study"},
+  {"paras": "c26p070-c26p073", "mode": "letter", "note": "letter from Johannes Stockmann, signed 'Ihr Johannes Stockmann'"},
+  {"paras": "c26p074-c26p076", "mode": "real", "note": "Julie alone in her room after tearing up the letter"}
+ ],
+ "when": {"anchor": "shortly before Christmas; the visit is on 23 December (c26p002)", "relative": ["before c27 (Christmas Eve, the evening at Peter's); after the Professor's talk with Julie"]},
+ "names": [
+  {"name": "Johannes", "who": "Johannes Stockmann", "para": "c26p030"},
+  {"name": "der Professor", "who": "Professor Stockmann", "para": "c26p020"},
+  {"name": "Fräulein Grünhagen", "who": "fiancee of Heinrich Craner", "para": "c26p006"},
+  {"name": "die Liecke", "who": "unknown (a boarder at the Pension)", "para": "c26p054"},
+  {"name": "Peter", "who": "Peter Owen", "para": "c26p053"}
+ ],
+ "reveals": [
+  {"para": "c26p070", "what": "Johannes's proposal was won with his father's consent, which he got by promising the father that Julie would be brought to the right path once married; he hoped Julie would free him from his bonds"}
+ ],
+ "knowledge": [
+  {"para": "c26p030", "who": "Julie", "act": "learns", "what": "that Johannes loves her and that his father asked her to marry his son"},
+  {"para": "c26p065", "who": "Julie", "act": "knows", "what": "that the Professor wanted to marry her to his son whether or not she loved him"}
+ ],
+ "secrets": [],
+ "states": [],
+ "recalls": [
+  {"para": "c26p066", "who": "Julie", "of": "her earlier dealings with the Professor", "says": "heated arguments, but she always spoke with respect for his views"}
+ ],
+ "threads": [
+  {"para": "c26p003", "act": "opens", "what": "Julie's doubt whether she should have gone home or told Agnes Elisabeth why she stayed"},
+  {"para": "c26p009", "act": "opens", "what": "Heinrich Craner may stay in Berlin if the job offered him there is accepted"},
+  {"para": "c26p076", "act": "opens", "what": "Julie longs for Peter Owen"}
+ ],
+ "unshown": [
+  {"para": "c26p003", "what": "the reason Julie stayed in town for Christmas, which she never gave to Agnes Elisabeth"}
+ ],
+ "voice": [
+  {"who": "Professor Stockmann", "traits": "formal, pious and pompous; speaks of Christ, grace and humility; 'Mein liebes Fräulein Julie!'"},
+  {"who": "Johannes Stockmann", "traits": "formal, lofty and self-justifying in the letter; 'Mein sehr verehrtes, gnädiges Fräulein!'"},
+  {"who": "Julie", "traits": "brisk and frank in company; quick to answer, plain-spoken 'Herr Professor, was ist denn geschehen?'"},
+  {"who": "Thea Allenbach", "traits": "exclaiming, lively: 'Gott, meine Theosophie habe ich vergessen'"}
+ ],
+ "draft": [],
+ "oddities": []}

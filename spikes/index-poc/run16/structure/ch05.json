@@ -1,0 +1,229 @@
+{
+ "chapter": "c05",
+ "title": "V",
+ "pov": "third person: Heinrich Craner (c05p001-c05p072), then Agnes Elisabeth (c05p074-c05p116)",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c05p001-c05p073",
+   "mode": "real",
+   "note": "Besuch bei den Hellweges am Mittag; Gespräch im Garten und in der Laube"
+  },
+  {
+   "paras": "c05p074-c05p116",
+   "mode": "real",
+   "note": "Gewitternacht, Agnes' Innenleben; keine Traum- oder Wunschmarker, aber starke Bildsprache (Blitze, Kerzen) und Sehnsucht"
+  }
+ ],
+ "when": {
+  "anchor": "Mittag (Mittagstisch gedeckt, c05p004), Erdbeeren beim Essen (c05p049); Abend mit Gewitter (c05p074)",
+  "relative": [
+   "Tag des Besuchs, einen Tag nach dem Sonntag aus Kapitel IV (Craner fährt nach dem Besuch ab)",
+   "Nacht des gleichen Tages, Julie entscheidet nach dem Gespräch mit Craner für Berlin"
+  ]
+ },
+ "names": [
+  {
+   "name": "Vormund",
+   "who": "Wilhelm Craner",
+   "para": "c05p007"
+  },
+  {
+   "name": "der Bruder von Onkel Wilhelm",
+   "who": "Heinrich Craner",
+   "para": "c05p015"
+  },
+  {
+   "name": "Er",
+   "who": "Heinrich Craner",
+   "para": "c05p019"
+  },
+  {
+   "name": "der Lehrer",
+   "who": "Lukas Allm",
+   "para": "c05p026"
+  },
+  {
+   "name": "Mama",
+   "who": "Frau Hellwege",
+   "para": "c05p059"
+  },
+  {
+   "name": "Papa",
+   "who": "der Vater der Hellwege-Schwestern (verstorben)",
+   "para": "c05p008"
+  },
+  {
+   "name": "die Schwestern",
+   "who": "Evelyn Hellwege, Marianne, Fräulein Julie, Agnes Elisabeth",
+   "para": "c05p024"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c05p077",
+   "what": "Frau Hellwege hat Agnes Elisabeth ein Versprechen abverlangt: nicht von den Kindern zu gehen; damit ist Agnes' Bindung an die Familie erklärt"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c05p024",
+   "who": "Heinrich Craner",
+   "act": "knows",
+   "what": "dass es vier Schwestern sind"
+  },
+  {
+   "para": "c05p026",
+   "who": "Marianne",
+   "act": "learns",
+   "what": "dass der Besucher des Vormunds Bruder ist, nicht der Lehrer"
+  },
+  {
+   "para": "c05p041",
+   "who": "Fräulein Julie",
+   "act": "knows",
+   "what": "dass die Schwestern nur nebeneinander leben, nicht füreinander"
+  },
+  {
+   "para": "c05p051",
+   "who": "Heinrich Craner",
+   "act": "learns",
+   "what": "dass Agnes Elisabeth einsam ist und ihre Liebe nicht erwidert wird"
+  },
+  {
+   "para": "c05p059",
+   "who": "Agnes Elisabeth",
+   "act": "knows",
+   "what": "dass die Lebensweise von Mama stammt"
+  },
+  {
+   "para": "c05p077",
+   "who": "Agnes Elisabeth",
+   "act": "acts on",
+   "what": "das Versprechen an die Mutter, bei den Kindern zu bleiben"
+  },
+  {
+   "para": "c05p103",
+   "who": "Fräulein Julie",
+   "act": "acts on",
+   "what": "sie entscheidet sich, nach Berlin zu gehen"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c05p085",
+   "what": "Agnes Elisabeth legt sich nachts allein auf den Holzboden und sehnt sich nach Liebe",
+   "seen_by": [
+    "Agnes Elisabeth"
+   ]
+  },
+  {
+   "para": "c05p087",
+   "what": "Agnes Elisabeth liegt in der Gewitternacht nackt auf dem Boden",
+   "seen_by": [
+    "niemand (Blitze und Bäume 'sahen erschrocken herein')"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "para": "c05p008",
+   "who": "Papa (Vater der Hellwege-Schwestern)",
+   "change": "ist gestorben (Begräbnis)"
+  },
+  {
+   "para": "c05p078",
+   "who": "Frau Hellwege",
+   "change": "ist gestorben (Angst vor dem Tode, letzter Wille)"
+  },
+  {
+   "para": "c05p106",
+   "who": "Fräulein Julie",
+   "change": "geht nach Berlin, will für längere Zeit dort bleiben"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c05p077",
+   "who": "Agnes Elisabeth",
+   "of": "das Versprechen an die Mutter in deren letzter Stunde",
+   "says": "die Mutter bat, dass Agnes nicht von den Kindern gehe, und Agnes hat es versprochen"
+  },
+  {
+   "para": "c05p008",
+   "who": "Agnes Elisabeth",
+   "of": "Papas Begräbnis",
+   "says": "Craner war dabei"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c05p044",
+   "act": "opens",
+   "what": "Craner bleibt bis zum nächsten August in Berlin"
+  },
+  {
+   "para": "c05p065",
+   "act": "opens",
+   "what": "Agnes wünscht, dass Craner noch einmal vor seiner Abreise kommt; er fragt nach"
+  },
+  {
+   "para": "c05p052",
+   "act": "opens",
+   "what": "die Vormundschaftspapiere, die Agnes ausfüllen muss"
+  },
+  {
+   "para": "c05p108",
+   "act": "opens",
+   "what": "Julie will ein, zwei, drei Jahre in Berlin bleiben und dann mit einer Arbeit zurückkommen"
+  },
+  {
+   "para": "c05p055",
+   "act": "closes",
+   "what": "Craner erklärt Agnes, wie die Formulare auszufüllen sind"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c05p077",
+   "what": "Agnes' Versprechen an die sterbende Mutter, die Kinder nicht zu verlassen (als vergangen erzählt)"
+  },
+  {
+   "para": "c05p008",
+   "what": "Craner war bei Papas Begräbnis (erinnert, nicht gezeigt)"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Heinrich Craner",
+   "traits": "höflich, sachlich, mit leichter Ironie; Fachsprache des Arztes; erklärt geduldig"
+  },
+  {
+   "who": "Agnes Elisabeth",
+   "traits": "ruhig, kurz, weich; sagt wenig und bleibt bei der Sache"
+  },
+  {
+   "who": "Fräulein Julie",
+   "traits": "kühl, sachlich, direkt; Sätze mit 'nicht wahr?'-Frage, aphoristisch ('Genießen ist die vornehmste Kunst')"
+  },
+  {
+   "who": "Evelyn Hellwege",
+   "traits": "lebhaft, verspielt, Ausrufe, Wiederholung ('So faul!')"
+  },
+  {
+   "who": "Marianne",
+   "traits": "schläfrig, träumerisch, sehnsüchtig"
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c05p077",
+   "what": "Agnes' Erinnerung an 'Mama': Mutter ist gestorben, aber das Kapitel sagt nicht genau, wann; Tod wird nur angedeutet"
+  },
+  {
+   "para": "c05p008",
+   "what": "Agnes nennt den verstorbenen Vater 'Papa', während Frau Hellwege als 'Mama' erinnert wird; beides konsistent, aber der Vater wird nie namentlich genannt"
+  }
+ ]
+}

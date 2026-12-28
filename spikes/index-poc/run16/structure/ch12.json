@@ -1,0 +1,77 @@
+{"chapter": "c12", "title": "XII",
+ "pov": "Agnes Elisabeth (dritte Person, eng; einzelne Passagen erzählerisch)",
+ "pov_slips": [
+  {"para": "c12p006", "what": "Erzähler kennt den Grund der Einladung: »in Wirklichkeit, weil vor drei Tagen ein sauber geschriebener Brief ... eingetroffen war«, was Agnes nicht wissen muss"},
+  {"para": "c12p031", "what": "Wilhelm Craners Ahnung (»Eine Ahnung stieg in ihm auf«), aus seiner Sicht, nicht aus Agnes'"},
+  {"para": "c12p036", "what": "Agnes sieht nur das Taschentuch, aber der Erzähler nennt die Farbe des Kleides; das ist eher Erzählerblick"}
+ ],
+ "segments": [
+  {"paras": "c12p001-c12p005", "mode": "real", "note": "Erzählerreflexion über Räume und Lebensauffassung, dann Beschreibung des Esszimmers"},
+  {"paras": "c12p006-c12p045", "mode": "real", "note": "Mittagessen und Gespräch im Arbeitszimmer des Vormunds, Heimweg mit Marianne"}
+ ],
+ "when": {"anchor": "Mittag (Essen, Rehbraten, c12p007); »vor drei Tagen« kam der Brief (c12p006); Heimweg am Nachmittag (c12p045)",
+          "relative": ["Nach Lukas' Besuch bei Agnes (ch11, Brief an Craner »Hochgeehrter Herr Craner!«): der Brief ist inzwischen eingetroffen; vor dem Besuch Craners bei den Schwestern"]},
+ "names": [
+  {"name": "Tante Sophie", "who": "Sophie Craner", "para": "c12p002"},
+  {"name": "Onkel Wilhelm", "who": "Wilhelm Craner", "para": "c12p008"},
+  {"name": "der Vormund", "who": "Wilhelm Craner", "para": "c12p024"},
+  {"name": "Heinrich", "who": "Heinrich Craner", "para": "c12p038"},
+  {"name": "Craner", "who": "Heinrich Craner", "para": "c12p011"},
+  {"name": "dieser Mensch", "who": "Lukas Allm", "para": "c12p011"},
+  {"name": "Herr Allm", "who": "Lukas Allm", "para": "c12p016"},
+  {"name": "der Lehrer", "who": "Lukas Allm", "para": "c12p045"},
+  {"name": "die Älteste", "who": "Agnes Elisabeth", "para": "c12p031"},
+  {"name": "Rena", "who": "Rena (kleines Kind)", "para": "c12p008"},
+  {"name": "die Gouvernante", "who": "unknown", "para": "c12p008"},
+  {"name": "die hübsche Französin", "who": "unknown", "para": "c12p008"}
+ ],
+ "reveals": [
+  {"para": "c12p031", "what": "Craners Bruder hat über die vier Schwestern gesagt, die Älteste opfere sich für sie; Agnes' Opfer wird damit öffentlich"},
+  {"para": "c12p030", "what": "Agnes hat einen gewalttätigen Impuls gegen Craner, der sich nicht zeigt"},
+  {"para": "c12p039", "what": "Agnes bleibt an Heinrich Craner gebunden, obwohl sie ihm kein Jawort gegeben hat"},
+  {"para": "c12p044", "what": "Agnes hofft insgeheim, frei zu werden, wenn die Schwestern versorgt sind, und fragt sich, ob Craner zurückkehrt"}
+ ],
+ "knowledge": [
+  {"para": "c12p020", "who": "Agnes Elisabeth", "act": "knows", "what": "Lukas und Marianne haben sich schon erklärt"},
+  {"para": "c12p031", "who": "Wilhelm Craner", "act": "learns", "what": "Die Älteste opfert sich für die Schwestern (Bemerkung von Craners Bruder)"},
+  {"para": "c12p043", "who": "Agnes Elisabeth", "act": "does not know", "what": "Worum es bei der Abmachung mit Wilhelm Craner geht"},
+  {"para": "c12p044", "who": "Agnes Elisabeth", "act": "knows", "what": "Marianne will Lukas Allm heiraten; Julie will nach Berlin; Evelyn soll zu Tante Sophie"},
+  {"para": "c12p045", "who": "Marianne", "act": "knows", "what": "Wilhelm Craner will den Lehrer kennenlernen"}
+ ],
+ "secrets": [
+  {"para": "c12p030", "what": "Agnes' Impuls, Craner zu schlagen, bleibt unausgesprochen", "seen_by": []},
+  {"para": "c12p039", "what": "Agnes' innere Bindung an Craner wird nicht ausgesprochen", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c12p030", "who": "Agnes Elisabeth", "change": "Erregung verfliegt; zurück bleibt Mattigkeit und Gleichgültigkeit"},
+  {"para": "c12p037", "who": "Agnes Elisabeth", "change": "fühlt sich von der Familie verstoßen"}
+ ],
+ "recalls": [
+  {"para": "c12p031", "who": "Wilhelm Craner", "of": "die Bemerkung seines Bruders über die vier Schwestern", "says": "Die Älteste opfert sich für sie, und sie verstehen es nicht"}
+ ],
+ "threads": [
+  {"para": "c12p025", "act": "opens", "what": "Wilhelm Craner erwägt, die Schwestern in eine Pension zu schicken"},
+  {"para": "c12p032", "act": "opens", "what": "Wilhelm Craner will die Sache mit den Schwestern regeln"},
+  {"para": "c12p034", "act": "opens", "what": "Wilhelm Craner spricht mit Marianne"},
+  {"para": "c12p044", "act": "opens", "what": "Agnes fragt sich, ob Craner zu ihr zurückkehrt"},
+  {"para": "c12p045", "act": "opens", "what": "Wilhelm Craner will den Lehrer zu sich bitten"}
+ ],
+ "unshown": [
+  {"para": "c12p006", "what": "Der Brief, der vor drei Tagen eintraf, wird nicht gezeigt; es ist Lukas' Brief an Craner"},
+  {"para": "c12p008", "what": "Der Brief, den Wilhelm Craner Agnes zu lesen gibt, ist nicht zitiert"},
+  {"para": "c12p020", "what": "Die Erklärung zwischen Lukas und Marianne wird nur bestätigt, nicht gezeigt"}
+ ],
+ "voice": [
+  {"who": "Wilhelm Craner", "traits": "trocken, herrisch, ungeduldig (»Soll man sie in eine Pension schicken?«), beruhigend bei Gelegenheit (»Man möchte euch doch glücklich sehen!«)"},
+  {"who": "Heinrich Craner", "traits": "heftig, direkt, belehrend (»Mit deinen dreiundzwanzig Jahren kannst du das gar nicht beurteilen!«), spricht mit »du« zu Agnes"},
+  {"who": "Agnes Elisabeth", "traits": "kühl, gleichgültig, nachgiebig (»Du magst recht haben«), knappe Antworten, Ausweichen"},
+  {"who": "Marianne", "traits": "mürrisch und vorwurfsvoll, verschwollene Antworten, verletzt (»lieblose Schwester«)"},
+  {"who": "Tante Sophie", "traits": "schreibt in formvollendeten Briefen mit Zitatwendungen (»Damit man euch endlich mal wiedersieht«)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c12p013", "what": "Rena wird als kleines Kind beschrieben, aber Craner spricht von einer »Partie«: Alter unklar"},
+  {"para": "c12p029", "what": "Die wörtliche Rede Craners steht nach dem Satz von Agnes im selben Absatz; Sprecherwechsel unklar gesetzt"},
+  {"para": "c12p038", "what": "Im Text wird Craner zunächst als Heinrich bezeichnet, dann als Craner; für Agnes ist er »Heinrich«"},
+  {"para": "c12p036", "what": "Die Szene geschieht im Arbeitszimmer, aber das Taschentuch und die Farbe des Kleides sind nur halb zu sehen"}
+ ]}
