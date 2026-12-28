@@ -349,3 +349,82 @@ Launch prompts used for runs 11 and 12 (placeholders `__W__` work dir, `__N__` c
 `launch/sweep-call.txt` (large model, one batch). Order: `prepare.py` → chapter calls →
 `meta.py WORK cast` → resolve-step → `meta.py WORK dossiers` and `checks.py` → sweep calls
 → `meta.py WORK pairs` → story-step.
+
+## Chain update: redo only what an edit touches (`update.py`)
+
+Each layer is built from the one below, and `index-state.json` records the hashes each
+product was built from. After an edit: `update.py WORK plan` lists the stale chapter calls;
+redo them; `attach` joins new cast names to the one entity that already holds that name
+(the rest go to the resolve step); `meta.py WORK dossiers` rebuilds dossiers (code);
+`delta` writes, per changed entity, the new claims, the old claims that share a word with
+them, and those pairs as "same topic" groups, and drops old flags on the changed chapters;
+the sweep runs on `WORK/delta`; `merge` adds its new flags; `meta.py WORK pairs` and
+`checks.py WORK` are rerun (code, cheap); `commit` records the hashes. A deleted chapter is
+listed under `deleted`: its flags are dropped and the story step reruns.
+
+Test on trap novel 5, one chapter edited (a sentence added): 1 chapter call; 3 of 14 new
+names attached by code; sweep on 36k characters in 2 calls instead of 295k in 11 (8 times
+less). The planted error the edit removed and re-added on that chapter was found again.
+Two fixes came from this test: the delta first matched only words of 5+ letters and lost a
+pair on a 4-letter word; without explicit "same topic" groups the sweep missed a pair it
+had in the rows. Not yet: a delta resolve call for new names (they stay unresolved), a
+delta story pass (it reruns whole, one call), and chapters whose paragraphs were renumbered.
+The added sentence itself was not found: the chapter call gave it to the wrong character,
+the known extraction weakness, not a chain-update loss.
+
+## Runs 13–15: Portuguese, French (and Italian prepared)
+
+Books chosen by a separate agent that first quizzed itself on details (at most 1 of 5
+right): *A flor secca* (Pinheiro Chagas, Portuguese, 1866; 22 chapters, 44k words),
+*La meilleure part* (Tinseau, French, 1880s; 31 chapters, 43k words), *Capelli biondi*
+(Farina, Italian, 1876; 39 chapters, 2,561 paragraphs): run after the knowledge fix below. Each
+seeded blind by an independent examiner: 20 errors, 3 traps, with the new kind mix.
+Prompts unchanged since run 12 (held out).
+
+| Book | Sweep | Full path v1 | Full path v2 | Traps | Extras v2 (real / arguable / false) |
+|------|-------|--------------|--------------|-------|-------------------------------------|
+| Portuguese (`run13/`) | 13/20 | 14/20 | 15/20 | 0 | 7 / 3 / 2 |
+| French (`run15/`) | 12/20 | 12/20 | 11/20 | 0 | 6 / 2 / 1 |
+
+Found while running them (generic fixes, not held out):
+- The small model wrote structure summaries in English for books in other languages (64%
+  of knowledge records in the French book), so code could not find their words in the
+  text. Pairs now take the rare words of the record's own paragraph as well (any language),
+  and structure-step asks for the book's language and words in every value. Re-run of the
+  Portuguese structure still came out about half in English: the paragraph words are what
+  makes the pairs work.
+- Pairs now include `knows` / `acts on` records: the earlier passages about that fact.
+- v2 = these pairs. The change is within one run's variance (+1, −1): knowledge (who knows
+  what) is still the most missed kind (1 of 5 and 3 of 9 misses), then objects and places.
+Cost: 94 and 172 entities, 10 and 14 sweep batches (336k and 529k characters).
+
+## Knowledge ledgers: who knows what, and how they learnt it
+
+The most missed kind was knowledge: a character asks for, refers to or denies a fact told
+in a scene where they were not, or told to them earlier. Code cannot judge that, but it
+can lay out each person's track. `meta.py WORK ledgers` writes one ledger per person
+(`ledgers/<id>.md`, in book order: chapters where present, what they say with its quote,
+what they learn / know / act on, secrets they saw), skipping walk-on parts, and batches
+them (`ledger-batches.json`). `knowledge-step.md` (one Sonnet call per batch,
+`launch/knowledge-call.txt`) checks each line: could they know it, do they ignore what
+they were told, do they know it too early; it searches the book for where the fact first
+appears. Flags go to `knowledge/kN.json`; the story step takes them like sweep flags.
+Language-proof: ledgers are built from the ids and quotes, never from matched words.
+
+A code-only attempt first (pair each spoken paragraph with earlier ones that share rare
+words, with the names near each) found 1 of 6 knowledge seeds in the Portuguese and
+French books and made 130+ pairs a book: dropped.
+
+| Book | Knowledge seeds missed before | Found by ledgers | False flags | Cost |
+|------|------|------|------|------|
+| Portuguese (`run13/knowledge/`) | 1 of 3 (v2) | 2 of 3 (the missed one not) | 0 | 4 calls, 109k chars |
+| French (`run15/knowledge/`) | 3 of 3 (v2) | 2 of 3 (+1 object seed) | 0 | 5 calls, 132k chars |
+
+Not re-run through the story step: pt/fr totals with ledger flags added would be 15 and
+14 of 20 (sweep and story flags unchanged).
+
+**Italian (`run14/`), held out, full path with ledgers**: sweep 12/20 (missed all 3
+knowledge seeds); ledgers found 2 of them (+1 kinship seed), 0 false; full path
+(story step with sweep and ledger flags, blind grader `run14/story-score.json`):
+**16/20, 0 traps**, extras 5 real / 2 arguable / 2 false. Knowledge 3/3; missed: one
+event, two traits, one name. Cost: 160 entities, 11 sweep + 5 ledger batches.

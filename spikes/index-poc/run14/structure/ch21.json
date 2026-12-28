@@ -1,0 +1,64 @@
+{"chapter": "c21", "title": "XXI.",
+ "pov": "first person: Agnese (a letter she writes to il conte Germinati)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c21p001-c21p007", "mode": "letter", "note": "a single letter from Agnese, opened 'Caro Conte' and signed 'AGNESE'; it tells past events (the gate at night, Aniceto's story) as her own telling"}
+ ],
+ "when": {"anchor": "'per lo meno otto giorni' (c21p003); 'l'altro giorno' lunch (c21p003); 'L'altra sera, dopo il tramonto' (c21p004); 'un mese di vacanza' (c21p006)",
+          "relative": ["the letter follows the Sunday lunch of chapter 20, which Agnese mentions as 'l'altro giorno'", "the night at the gate ('l'altra sera') is after that lunch and before the letter is written"]},
+ "names": [
+  {"name": "Caro Conte", "who": "il conte Germinati", "para": "c21p002"},
+  {"name": "il signor conte Germinati", "who": "il conte Germinati", "para": "c21p001"},
+  {"name": "il signor conte", "who": "il conte Germinati", "para": "c21p004"},
+  {"name": "la mamma Valentina", "who": "signora Valentina", "para": "c21p003"},
+  {"name": "la nostra cara innocente", "who": "Grazietta", "para": "c21p004"},
+  {"name": "Aniceto L....", "who": "Aniceto L....", "para": "c21p005"},
+  {"name": "il vecchietto", "who": "Aniceto L....", "para": "c21p005"},
+  {"name": "un uomo", "who": "unknown: a man at the garden gate, whom Grazietta took for the conte", "para": "c21p004"},
+  {"name": "AGNESE", "who": "Agnese (signature)", "para": "c21p007"},
+  {"name": "una donna", "who": "Agnese (self-description)", "para": "c21p006"}
+ ],
+ "reveals": [
+  {"para": "c21p005", "what": "Aniceto L.... is a man who courted Agnese while pretending to be rich, who has spent his savings, who knows the conte and asked whether the conte had visited Agnese, all as Agnese tells it"}
+ ],
+ "knowledge": [
+  {"para": "c21p005", "who": "Agnese", "act": "knows", "what": "Aniceto's pretence of wealth, and that he has no wife or children (he claimed both)"},
+  {"para": "c21p005", "who": "Aniceto L....", "act": "knows", "what": "that the conte had been to see Agnese (she answered yes)"},
+  {"para": "c21p003", "who": "Agnese", "act": "does not know", "what": "why the conte is sulking and what she has done to him"},
+  {"para": "c21p004", "who": "Grazietta", "act": "does not know", "what": "who the man at the gate was (she took him for the conte)"},
+  {"para": "c21p004", "who": "Agnese", "act": "does not know", "what": "who the man at the gate was; she thought about it all night"},
+  {"para": "c21p005", "who": "Agnese", "act": "acts on", "what": "promised Aniceto not to name him to the conte or to others, then names him here"}
+ ],
+ "secrets": [
+  {"para": "c21p004", "what": "a man comes to the garden gate in the evening and runs off over the hedge when he hears them", "seen_by": ["Agnese", "Grazietta"]},
+  {"para": "c21p005", "what": "Aniceto asks Agnese to keep his name secret, and tells her of a wife and children that do not exist", "seen_by": ["Agnese", "Aniceto L...."]}
+ ],
+ "states": [
+  {"para": "c21p005", "who": "Aniceto L....", "change": "leaves Agnese for good (breaks off)"},
+  {"para": "c21p005", "who": "Aniceto's savings", "change": "is spent"}
+ ],
+ "recalls": [
+  {"para": "c21p003", "who": "Agnese", "of": "the Sunday lunch at the table in the garden (chapter 20)", "says": "the conte barely spoke at table, while Grazietta says he was in good humour before Agnese arrived"},
+  {"para": "c21p004", "who": "Agnese", "of": "the evening at the garden gate", "says": "a man went to the gate, and ran off over the hedge of the small field when they came; Grazietta thought he was the conte, and the conte would have come by the door"}
+ ],
+ "threads": [
+  {"para": "c21p003", "act": "opens", "what": "Agnese's question: why the conte sulks, and what she has done to him"},
+  {"para": "c21p004", "act": "opens", "what": "the identity of the man at the garden gate, left unexplained"},
+  {"para": "c21p005", "act": "closes", "what": "the promise to keep Aniceto's name secret is broken, and the name is given here: Aniceto L...."},
+  {"para": "c21p006", "act": "opens", "what": "Agnese asks the conte to remove the cloud between them; the answer is not in this chapter"}
+ ],
+ "unshown": [
+  {"para": "c21p003", "what": "the Sunday lunch at the table, as shown in the previous chapter (chapter 20)"},
+  {"para": "c21p003", "what": "the flower bed the conte planted, already shown"},
+  {"para": "c21p005", "what": "Agnese's affair with Aniceto, which she describes as already past and does not show"}
+ ],
+ "voice": [
+  {"who": "Agnese", "traits": "witty and ironic, affectionate; exaggerates for effect ('Deve essere un secolo'); uses dashes, ellipses and rhetorical questions; a short closing line ('AGNESE.')"},
+  {"who": "Aniceto L....", "traits": "only in Agnese's reported speech: flattering the conte ('siete irresistibile'), and self-serving in pleading ('non tradirlo in nome della sua pace domestica')"},
+  {"who": "Grazietta", "traits": "only in Agnese's report: innocent and plain ('ingenuamente'), with short direct replies ('L'ho creduto il signor conte')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c21p003", "what": "Agnese says she has not seen the conte for at least eight days, yet she sat at table with him 'l'altro giorno' (chapter 20); the two statements cannot both be true as they stand"},
+  {"para": "c21p005", "what": "Aniceto claims to have a wife and children, and Agnese says he has none; the two accounts of his family contradict each other and cannot both be checked from this chapter"}
+ ]}

@@ -1,0 +1,92 @@
+{"chapter": "c15", "title": "XV",
+ "pov": "third person, shifting between Guy de Vieuvicq, Louise de Champberteux and madame de Rambure",
+ "pov_slips": [
+  {"para": "c15p057", "what": "lord Mawbray wonders what incident changed Jeanne's mood: a view from a character the POV does not enter"}
+ ],
+ "segments": [
+  {"paras": "c15p001-c15p059", "mode": "real", "note": "past-tense narration: director's office, Champberteux house, Jeanne's evening party"},
+  {"paras": "c15p060-c15p061", "mode": "letter", "note": "a note from Jeanne, closed with her name in capitals"},
+  {"paras": "c15p062-c15p089", "mode": "real", "note": "past-tense narration; ends on madame de Rambure alone: 'Bientôt, nous serons seuls ici'"}
+ ],
+ "when": {
+  "anchor": "'Huit jours' after the evening at the hôtel Rambure (c15p001); 'le lendemain' (c15p029, c15p059); 'c’était un jeudi' (c15p050); 'demain samedi, à huit heures du matin' (c15p060)",
+  "relative": [
+   "after the evening at the hôtel Rambure and after the director's eight-day delay (c15p001, c15p017)",
+   "the Thursday evening (c15p050) comes before the next morning's note (c15p059); the note is written on a Friday, inferred from 'demain samedi'"
+  ]
+ },
+ "names": [
+  {"name": "grand-père", "who": "le baron de Champberteux", "para": "c15p023"},
+  {"name": "ce grand jeune homme", "who": "Guy de Vieuvicq", "para": "c15p022"},
+  {"name": "la belle-mère", "who": "madame de Rambure", "para": "c15p062"},
+  {"name": "la vieille femme", "who": "madame de Rambure", "para": "c15p085"},
+  {"name": "ma fille", "who": "Jeanne", "para": "c15p073"},
+  {"name": "le directeur", "who": "le directeur de la compagnie", "para": "c15p018"},
+  {"name": "mademoiselle Desjars", "who": "unknown; possibly Jeanne", "para": "c15p082"},
+  {"name": "l’autre", "who": "unknown; probably lord Mawbray", "para": "c15p087"},
+  {"name": "une femme que j’aime de tout mon cœur", "who": "unknown; probably Jeanne", "para": "c15p040"}
+ ],
+ "reveals": [
+  {"para": "c15p087", "what": "madame de Rambure privately thinks Jeanne has long decided to marry the other suitor, not Vieuvicq; this changes how the earlier Jeanne and Vieuvicq scenes read"}
+ ],
+ "knowledge": [
+  {"para": "c15p053", "who": "Louise de Champberteux", "act": "knows", "what": "Vieuvicq is leaving for the Sénégal; he told her himself"},
+  {"para": "c15p056", "who": "Jeanne", "act": "learns", "what": "that Vieuvicq is leaving, from outsiders (Louise)"},
+  {"para": "c15p060", "who": "Jeanne", "act": "knows", "what": "the Sénégal affair"},
+  {"para": "c15p068", "who": "Jeanne", "act": "acts on", "what": "she intends to stop Vieuvicq: 'je l’arraisonnerai'"},
+  {"para": "c15p069", "who": "madame de Rambure", "act": "knows", "what": "Louise has a way to keep Vieuvicq, which she thinks better than Jeanne's"},
+  {"para": "c15p084", "who": "Jeanne", "act": "acts on", "what": "she will tell Vieuvicq about the chance herself"},
+  {"para": "c15p087", "who": "madame de Rambure", "act": "knows", "what": "Jeanne has long decided to marry the other suitor"}
+ ],
+ "secrets": [
+  {"para": "c15p058", "what": "Louise and madame de Rambure in an intimate conversation", "seen_by": ["Louise de Champberteux", "madame de Rambure"]},
+  {"para": "c15p086", "what": "madame de Rambure speaks under her breath on the way to her room", "seen_by": []},
+  {"para": "c15p088", "what": "madame de Rambure's eyes fill with tears at a portrait of her son", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c15p047", "who": "Guy de Vieuvicq", "change": "leaves for good: he is decided to go to the Sénégal (not yet departed)"},
+  {"para": "c15p018", "who": "Guy de Vieuvicq", "change": "leaves the company, expected by the director"},
+  {"para": "c15p029", "who": "la défunte comtesse de Vieuvicq", "change": "dies (already dead before this chapter)"}
+ ],
+ "recalls": [
+  {"para": "c15p022", "who": "le baron de Champberteux", "of": "the introduction of Vieuvicq to Louise at the hôtel Rambure, 'l’autre jour'", "says": "the baron presented Vieuvicq to Louise there"},
+  {"para": "c15p023", "who": "Louise de Champberteux", "of": "the same meeting", "says": "Louise remembers Vieuvicq better than her grandfather supposes"},
+  {"para": "c15p064", "who": "Jeanne", "of": "Vieuvicq's confidence to Louise about the Sénégal", "says": "Vieuvicq chose Louise, a silly girl, as his confidante"}
+ ],
+ "threads": [
+  {"para": "c15p017", "act": "opens", "what": "eight days of reflection; if Vieuvicq persists, his leave is signed on the spot"},
+  {"para": "c15p028", "act": "opens", "what": "the baron will write to Vieuvicq"},
+  {"para": "c15p040", "act": "opens", "what": "an unnamed woman who speaks of Vieuvicq with great affection"},
+  {"para": "c15p045", "act": "opens", "what": "Vieuvicq will see the baron before his departure"},
+  {"para": "c15p060", "act": "opens", "what": "Jeanne asks Guy to come and talk on Saturday at eight in the morning"},
+  {"para": "c15p068", "act": "opens", "what": "Jeanne intends to stop Vieuvicq from leaving"},
+  {"para": "c15p069", "act": "opens", "what": "Louise's 'moyen' to keep Vieuvicq, which madame de Rambure thinks better than Jeanne's"},
+  {"para": "c15p084", "act": "opens", "what": "Jeanne will tell Vieuvicq the chance herself"},
+  {"para": "c15p002", "act": "closes", "what": "Vieuvicq's decision to leave is taken"}
+ ],
+ "unshown": [
+  {"para": "c15p001", "what": "the evening Vieuvicq calls the start of his life in society (cette soirée)"},
+  {"para": "c15p016", "what": "Vieuvicq's visit to 'his world', referred to as already done"},
+  {"para": "c15p022", "what": "the introduction 'l’autre jour à l’hôtel Rambure'"}
+ ],
+ "voice": [
+  {"who": "le directeur de la compagnie", "traits": "warm, familiar and teasing; exclamations ('corne de bœuf!', 'Eh! parbleu!'); 'mon cher'"},
+  {"who": "Guy de Vieuvicq", "traits": "formal, restrained, short sentences; calls his own class 'mes pareils'; self-deprecating"},
+  {"who": "le baron de Champberteux", "traits": "brisk and affectionate; uses 'tu' with Louise; thinks aloud about money"},
+  {"who": "Louise de Champberteux", "traits": "polite and measured; reserved in front of Guy; a little ironic"},
+  {"who": "Jeanne", "traits": "sharp, scornful, impatient; 'Laissez-moi vous dire'"},
+  {"who": "madame de Rambure", "traits": "worldly and ironic; calls Louise 'bonne'; speaks of Jeanne as 'ma fille'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c15p023", "what": "the apposition 'son grand-père, M. de Vieuvicq' reads as if the grandfather were Vieuvicq; the sense is that M. de Vieuvicq is Guy, not the baron"},
+  {"para": "c15p017", "what": "typo: 'voire congé' for 'votre congé'"},
+  {"para": "c15p059", "what": "'Guy reçu ce billet' should read 'reçut'"},
+  {"para": "c15p082", "what": "'mademoiselle Desjars' appears once with no other mention; it may be Jeanne's maiden name, the text does not say"},
+  {"para": "c15p062", "what": "Jeanne is called madame de Rambure's belle-fille, but no husband is named; c15p042 and c15p044 treat her as unmarried ('quand elle sera mariée'). The relation is unclear"},
+  {"para": "c15p029", "what": "'la défunte comtesse de Vieuvicq', also named Louise, implies Guy was married and widowed, which the text never states directly"},
+  {"para": "c15p037", "what": "Vieuvicq says he goes to 'Afrique' while elsewhere the destination is the Sénégal; not a contradiction, but a place shift"},
+  {"para": "c15p038", "what": "Louise says Vieuvicq's friends will think his trip is a lot; he replies he has no friends (c15p039). Opposed statements, both recorded"},
+  {"para": "c15p060", "what": "'Venez me parler demain samedi': the note is dated Friday, after the Thursday evening of c15p050; the day of writing is inferred, not stated"}
+ ]
+}

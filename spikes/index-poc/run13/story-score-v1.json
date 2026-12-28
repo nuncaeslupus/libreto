@@ -1,0 +1,177 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": "Condessa's knowledge of the rose flagged (c20p036)."
+  },
+  {
+   "id": "S02",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No issue about D. Antonia not having heard Alberto's reason."
+  },
+  {
+   "id": "S03",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No issue about Theodoro knowing of Carolina's alliance offer."
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": "Matches the seeded conflict."
+  },
+  {
+   "id": "S05",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No issue about arriving dry despite the rain."
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": "Matches the seeded conflict."
+  },
+  {
+   "id": "S07",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No issue about the horse-drawn sege vs ox-drawn churrião."
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 11,
+   "note": "Flags c07p008 'dançava toda a noite', citing c22p057 'nunca dançara' as the conflicting evidence."
+  },
+  {
+   "id": "S09",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": "Rhymes contradiction flagged, hedged and low importance."
+  },
+  {
+   "id": "S10",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": "Matches the seeded conflict."
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": "Matches the seeded conflict."
+  },
+  {
+   "id": "S12",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No issue about 23 vs 8 marriages."
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": "Age issue includes c04p013 (24 at marriage), alongside the original 18/20 problem."
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": "Matches the seeded conflict."
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": "Matches the seeded conflict."
+  },
+  {
+   "id": "S16",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No issue about Buenos Ayres vs Cruz das Almas."
+  },
+  {
+   "id": "S17",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": "Matches the seeded conflict."
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": "Matches the seeded conflict."
+  },
+  {
+   "id": "S19",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": "Matches the seeded conflict."
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": "Matches the seeded conflict."
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 14,
+   "verdict": "real",
+   "note": "c15p033 reads 'Aberto' for Alberto."
+  },
+  {
+   "issue_index": 15,
+   "verdict": "real",
+   "note": "c12p027 'mirava a a paisagem'."
+  },
+  {
+   "issue_index": 16,
+   "verdict": "real",
+   "note": "c12p024 'adimadversão' for 'animadversão'."
+  },
+  {
+   "issue_index": 17,
+   "verdict": "real",
+   "note": "c14p004 'Jeronimo' against the usual 'Jeronymo'."
+  },
+  {
+   "issue_index": 18,
+   "verdict": "arguable",
+   "note": "c09p032 'Cristo' is in an old peasant woman's speech; spelling variant, may be deliberate or incidental."
+  }
+ ],
+ "totals": {
+  "found": 14,
+  "partial": 0,
+  "missed": 6,
+  "traps_flagged": 0,
+  "extra_real": 4,
+  "extra_arguable": 1,
+  "extra_false": 0
+ }
+}

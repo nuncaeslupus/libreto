@@ -1,0 +1,62 @@
+{"chapter": "c16", "title": "XVI",
+ "pov": "third person: Vieuvicq",
+ "pov_slips": [
+  {"para": "c16p006", "what": "Narrator says Jeanne shares Vieuvicq's memory of the Gleisker («Il n’était pas seul à avoir ce souvenir»), which his eyes cannot know"}
+ ],
+ "segments": [
+  {"paras": "c16p001-c16p051", "mode": "real", "note": "the morning meeting in Jeanne's small salon, continuous in time until the uncle drives her off"},
+  {"paras": "c16p052-c16p053", "mode": "letter", "note": "Vieuvicq's written reply to his chief, given in quotation marks in c16p053"}
+ ],
+ "when": {"anchor": "le lendemain matin, à huit heures précises", "relative": ["after the meeting Jeanne set by her note (billet), which Vieuvicq reread three times (c16p004); the day after an earlier event not shown here", "before Vieuvicq's departure for Senegal, which he drops in c16p053"]},
+ "names": [
+  {"name": "la jeune femme", "who": "Jeanne", "para": "c16p001"},
+  {"name": "Guy", "who": "Vieuvicq", "para": "c16p004"},
+  {"name": "mon oncle / le vicomte / le vieux gentilhomme", "who": "vicomte de la Tourtelière", "para": "c16p005"},
+  {"name": "cette jeune fille / Mademoiselle de Champberteux", "who": "Louise de Champberteux", "para": "c16p027"},
+  {"name": "ma vieille Françoise", "who": "Françoise", "para": "c16p016"}
+ ],
+ "reveals": [
+  {"para": "c16p040", "what": "Jeanne admits Vieuvicq is her only true friend and that she is alone, so her earlier brisk manner was a cover for attachment"}
+ ],
+ "knowledge": [
+  {"para": "c16p009", "who": "Jeanne", "act": "learns", "what": "Vieuvicq's departure plans, which others knew before her"},
+  {"para": "c16p010", "who": "Vieuvicq", "act": "knows", "what": "he told only one person, his chief, about leaving"},
+  {"para": "c16p027", "who": "Jeanne", "act": "knows", "what": "Louise de Champberteux loves Vieuvicq and believes he is too proud to ask"},
+  {"para": "c16p042", "who": "Jeanne", "act": "knows", "what": "Vieuvicq judges her severely and thinks she has no time to reflect"},
+  {"para": "c16p041", "who": "Vieuvicq", "act": "knows", "what": "Jeanne's future is already laid out, so she has no need of him"}
+ ],
+ "secrets": [
+  {"para": "c16p010", "what": "Vieuvicq's plan to leave for Senegal, kept from everyone but his chief", "seen_by": ["his chief"]}
+ ],
+ "states": [
+  {"para": "c16p034", "who": "Vieuvicq", "change": "refuses the rich marriage to Louise de Champberteux"},
+  {"para": "c16p053", "who": "Vieuvicq", "change": "decides to stay and gives up the departure for Senegal"},
+  {"para": "c16p049", "who": "Jeanne", "change": "leaves with her uncle for Meudon"}
+ ],
+ "recalls": [
+  {"para": "c16p006", "who": "narrator", "of": "the Gleisker days", "says": "Jeanne's expression reminded Vieuvicq of those distant days, which Jeanne also remembers"},
+  {"para": "c16p043", "who": "narrator", "of": "the day Vieuvicq was wounded", "says": "Vieuvicq was that pale then, at the time of his wound"},
+  {"para": "c16p047", "who": "narrator", "of": "the Gleisker", "says": "Jeanne kissed Vieuvicq's hand there, as she does again here"}
+ ],
+ "threads": [
+  {"para": "c16p021", "act": "opens", "what": "a rich marriage to Louise de Champberteux is offered to Vieuvicq"},
+  {"para": "c16p034", "act": "closes", "what": "Vieuvicq refuses to marry Louise for her money"},
+  {"para": "c16p040", "act": "opens", "what": "Jeanne begs Vieuvicq not to leave for Senegal"},
+  {"para": "c16p048", "act": "opens", "what": "Jeanne asks Vieuvicq to come back soon and often"},
+  {"para": "c16p053", "act": "closes", "what": "Vieuvicq's departure for Senegal is dropped"}
+ ],
+ "unshown": [
+  {"para": "c16p004", "what": "Jeanne's earlier note (billet) that set this meeting, not shown here"},
+  {"para": "c16p006", "what": "the Gleisker, as at an earlier meeting not shown here"},
+  {"para": "c16p043", "what": "the day of Vieuvicq's wound, not shown here"},
+  {"para": "c16p047", "what": "the kiss of the hand at the Gleisker, as in an earlier scene"}
+ ],
+ "voice": [
+  {"who": "Jeanne", "traits": "nervous, direct and sharp; teasing irony that turns into tender pleading; short questions and exclamations"},
+  {"who": "Vieuvicq", "traits": "reserved, brief answers, bitter irony; avoids her eyes when hiding feelings"},
+  {"who": "vicomte de la Tourtelière", "traits": "old-fashioned oaths and exclamations («Vertubleu!»), fond, teasing tone with his niece"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c16p006", "what": "narrator's shared-memory claim about Jeanne slips out of Vieuvicq's point of view"}
+ ]}

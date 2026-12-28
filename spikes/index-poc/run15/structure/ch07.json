@@ -1,0 +1,188 @@
+{
+ "chapter": "c07",
+ "title": "# VII",
+ "pov": "third person, omniscient narrator (no single eye; mostly outside the two travellers)",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c07p001-c07p007",
+   "mode": "real",
+   "note": "background on the railway dispute, told as summary before any scene"
+  },
+  {
+   "paras": "c07p008-c07p015",
+   "mode": "real",
+   "note": "the carriage ride in the lande, then arrival at the Gleisker"
+  },
+  {
+   "paras": "c07p016-c07p024",
+   "mode": "real",
+   "note": "descriptive summary of the house, the couple and the household; no present action"
+  },
+  {
+   "paras": "c07p025-c07p039",
+   "mode": "real",
+   "note": "dinner preparations, the niece's entrance and the introduction of Guy; ends on her greeting"
+  }
+ ],
+ "when": {
+  "anchor": "'Vers le milieu de 1879'; 'un soir de milieu d'octobre'; the niece arrived 'depuis avant-hier'; dinner at 'six heures et demie'",
+  "relative": [
+   "happens after the summer-to-autumn 1879 surveys and counter-surveys on the railway (c07p007), in mid-October",
+   "happens two days after the niece's arrival (c07p030)"
+  ]
+ },
+ "names": [
+  {
+   "name": "l'autre voyageur",
+   "who": "Guy de Vieuvicq",
+   "para": "c07p011"
+  },
+  {
+   "name": "l'ingénieur en chef",
+   "who": "M. de la Hunaudaye",
+   "para": "c07p010"
+  },
+  {
+   "name": "le conseiller général",
+   "who": "M. du Falgouët",
+   "para": "c07p014"
+  },
+  {
+   "name": "la vénérable maîtresse de maison",
+   "who": "Madame du Falgouët",
+   "para": "c07p027"
+  },
+  {
+   "name": "ma nièce / la nièce attendue",
+   "who": "la nièce (unnamed in this chapter)",
+   "para": "c07p027"
+  },
+  {
+   "name": "le cocher",
+   "who": "unknown",
+   "para": "c07p008"
+  },
+  {
+   "name": "le serviteur",
+   "who": "unknown",
+   "para": "c07p025"
+  },
+  {
+   "name": "le jeune et savant camarade",
+   "who": "Guy de Vieuvicq",
+   "para": "c07p038"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c07p038",
+   "what": "the second traveller is Guy de Vieuvicq, the colleague M. de la Hunaudaye brings to Plounévez; the Paris engineer of c07p007 is strongly implied to be him"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c07p012",
+   "who": "M. de la Hunaudaye",
+   "act": "knows",
+   "what": "the dinner time and that the household has a cook"
+  },
+  {
+   "para": "c07p014",
+   "who": "M. de la Hunaudaye",
+   "act": "knows",
+   "what": "du Falgouët as a conseiller général and a schoolmate from Tréguier"
+  },
+  {
+   "para": "c07p036",
+   "who": "M. du Falgouët",
+   "act": "does not know",
+   "what": "the name of Guy de Vieuvicq"
+  },
+  {
+   "para": "c07p039",
+   "who": "la nièce",
+   "act": "learns",
+   "what": "Guy de Vieuvicq's name, and reacts with surprise"
+  }
+ ],
+ "secrets": [],
+ "states": [],
+ "recalls": [
+  {
+   "para": "c07p014",
+   "who": "M. de la Hunaudaye",
+   "of": "their school years at the petit séminaire de Tréguier",
+   "says": "they gave each other their first slaps there, about forty-five years ago"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c07p007",
+   "act": "opens",
+   "what": "the railway question must be settled by the minister's engineer's study"
+  },
+  {
+   "para": "c07p014",
+   "act": "opens",
+   "what": "Guy has never been to the Gleisker; the dinner and the house are introduced"
+  },
+  {
+   "para": "c07p034",
+   "act": "opens",
+   "what": "du Falgouët's joke that La Hunaudaye is a 'fidèle adorateur' of the niece"
+  },
+  {
+   "para": "c07p039",
+   "act": "opens",
+   "what": "the niece's surprise at Guy's name, unexplained"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c07p007",
+   "what": "the earlier surveys and counter-surveys, with cider and penbass, that the chapter refers to as already done"
+  },
+  {
+   "para": "c07p030",
+   "what": "the niece's yearly visits of twenty-eight days, mentioned as a habit"
+  }
+ ],
+ "voice": [
+  {
+   "who": "M. de la Hunaudaye",
+   "traits": "formal and precise; old-fashioned ceremony; light irony toward his friend"
+  },
+  {
+   "who": "M. du Falgouët",
+   "traits": "jovial, teasing, calls the niece 'petite'; familiar 'ton' to his wife"
+  },
+  {
+   "who": "la nièce",
+   "traits": "gay, quick replies ('dit gaiement'); bright Parisian poise"
+  },
+  {
+   "who": "les terriens and maritime speakers",
+   "traits": "colloquial Breton-French, short exclamations ('Petite perte!', 'Tout cela est bel et bon')"
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c07p001",
+   "what": "'Mais comment effectuer le passage? telle était la difficulté?' ends with a question mark after a narrative clause"
+  },
+  {
+   "para": "c07p001",
+   "what": "the port is never named, yet the line crosses the river between its mouth and Plounévez; unclear whether the port is Plounévez itself"
+  },
+  {
+   "para": "c07p010",
+   "what": "'sonna six heures et les trois quarts de la septième' is an unclear time (6:45 or 7:45?)"
+  },
+  {
+   "para": "c07p012",
+   "what": "the speaker of 'Chez du Falgouët?' is not named; the words fit M. de la Hunaudaye (see c07p014)"
+  }
+ ]
+}

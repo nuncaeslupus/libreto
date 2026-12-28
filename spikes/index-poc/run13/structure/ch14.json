@@ -1,0 +1,66 @@
+{"chapter": "ch14", "title": "XIV",
+ "pov": "primeira pessoa: a narradora (sem nome neste capítulo; mulher, na casa de D. Antonia)",
+ "pov_slips": [],
+ "segments": [{"paras": "c14p001-c14p030", "mode": "real", "note": "cena contínua, sem marca de sonho, memória ou carta; a narradora vê e ouve tudo no lugar"}],
+ "when": {"anchor": "«passado já uns tres dias» em Bellas (Alberto); «ha tres horas» (Alberto); «esta noite» (D. Antonia: «Está tão bonita a noite»); «este anno» (Ericeira)",
+          "relative": ["Esta cena decorre à noite, em Bellas, na casa de campo de Claudio, durante a primavera e o verão (Claudio ainda está em Lisboa).", "Alberto chegou a Bellas há cerca de três dias, depois de passar o ano na Ericeira; esta visita é posterior a essa chegada."]},
+ "names": [
+   {"name": "Alberto", "who": "Alberto Mascarenhas", "para": "c14p001"},
+   {"name": "senhor Alberto Mascarenhas", "who": "Alberto Mascarenhas", "para": "c14p003"},
+   {"name": "D. Antonia", "who": "D. Antonia, tia do marido da narradora, a «minha inimiga intima»", "para": "c14p003"},
+   {"name": "tia de meu marido", "who": "D. Antonia", "para": "c14p007"},
+   {"name": "minha inimiga intima", "who": "D. Antonia", "para": "c14p020"},
+   {"name": "a condessa", "who": "unknown", "para": "c14p004"},
+   {"name": "Jeronimo", "who": "Jeronimo (marido da condessa, segundo o contexto)", "para": "c14p004"},
+   {"name": "Jeronymo", "who": "Jeronimo (grafia variante)", "para": "c14p015"},
+   {"name": "Carolina", "who": "Carolina, amiga da narradora", "para": "c14p016"},
+   {"name": "o padre prior", "who": "unknown", "para": "c14p018"},
+   {"name": "Claudio", "who": "Claudio, dono da casa de campo em Bellas, ainda em Lisboa", "para": "c14p002"},
+   {"name": "um tio meu", "who": "tio de Alberto, de quem Alberto será herdeiro (não nomeado)", "para": "c14p002"},
+   {"name": "meu sobrinho", "who": "marido da narradora, sobrinho de D. Antonia", "para": "c14p020"},
+   {"name": "eu", "who": "a narradora", "para": "c14p010"}
+ ],
+ "reveals": [
+   {"para": "c14p005", "what": "D. Antonia e as companheiras esperavam a visita de Alberto: a chegada não foi surpresa para elas, ao contrário do que Alberto supõe"},
+   {"para": "c14p009", "what": "D. Antonia dá a entender que as esperanças de Alberto são «muito bem fundadas», o que sugere um plano concertado entre elas para o aproximar da narradora"}
+ ],
+ "knowledge": [
+   {"para": "c14p002", "who": "Alberto", "act": "knows", "what": "que Claudio lhe dissera que passaria a primavera e o verão em Bellas"},
+   {"para": "c14p005", "who": "D. Antonia", "act": "knows", "what": "que Alberto viria a Bellas"},
+   {"para": "c14p006", "who": "Alberto", "act": "does not know", "what": "que estava esperado pelas senhoras (diz que não pensava em vir há três horas)"},
+   {"para": "c14p009", "who": "D. Antonia", "act": "knows", "what": "que Alberto tem esperanças de ser correspondido pela narradora"},
+   {"para": "c14p004", "who": "Carolina", "act": "knows", "what": "algo sobre Alberto pelo nome, que a faz sorrir maliciosamente"},
+   {"para": "c14p004", "who": "a condessa", "act": "knows", "what": "algo sobre Alberto, comentado em voz baixa por Jeronimo"},
+   {"para": "c14p026", "who": "narradora", "act": "learns", "what": "que D. Antonia quer afastar Alberto ao acompanhar as visitas"}
+ ],
+ "secrets": [
+   {"para": "c14p009", "what": "troca de olhares entre D. Antonia e as companheiras, sobre Alberto e a narradora", "seen_by": ["D. Antonia", "a condessa", "Carolina", "Jeronimo"]},
+   {"para": "c14p013", "what": "conversa em voz baixa entre as pessoas presentes, ao ouvido, sobre Alberto", "seen_by": ["a condessa", "Jeronimo", "Carolina", "D. Antonia", "o padre prior"]}
+ ],
+ "states": [],
+ "recalls": [
+   {"para": "c14p002", "who": "Alberto", "of": "uma conversa anterior com Claudio, que lhe dissera que passaria a primavera e o verão em Bellas", "says": "Claudio planeava passar a primavera e o verão na casa de campo de Bellas"},
+   {"para": "c14p012", "who": "Alberto", "of": "a sua estadia na Ericeira neste ano", "says": "esteve sozinho com o mar, sem testemunhas, e conversou com as vagas"}
+ ],
+ "threads": [
+   {"para": "c14p009", "act": "opens", "what": "a promessa de D. Antonia de que as esperanças de Alberto são bem fundadas"},
+   {"para": "c14p020", "act": "opens", "what": "D. Antonia vai avisar o sobrinho (o marido da narradora)"},
+   {"para": "c14p030", "act": "opens", "what": "a narradora pede a Alberto que fique, contra a vontade de D. Antonia"}
+ ],
+ "unshown": [
+   {"para": "c14p011", "what": "a estadia de Alberto na Ericeira, de que a narradora fala como se já a conhecesse"},
+   {"para": "c14p002", "what": "os três dias de Alberto em Bellas, enterrado em papéis do tio"},
+   {"para": "c14p002", "what": "a conversa anterior em que Claudio disse a Alberto que passaria a primavera e o verão em Bellas"}
+ ],
+ "voice": [
+   {"who": "Alberto", "traits": "registo formal e floreado, com ironia e longos períodos; trata por «vossa excellencia»; fala do mar e de Cintra em imagens poéticas"},
+   {"who": "D. Antonia", "traits": "tom sarcástico e enérgico, frases curtas; «acudiu ironicamente», «continuou» com intenção; trata a narradora com malícia"},
+   {"who": "Carolina", "traits": "sussurrante, malévola, com diminutivos («tontinhos»)"},
+   {"who": "condessa", "traits": "frio e cerimonioso; «Desculpe-me, D. Antonia»"},
+   {"who": "Jeronimo", "traits": "crítico e cortante; exclamações de desaprovação («E que cynismo!»)"},
+   {"who": "narradora", "traits": "fala pouco, em frases curtas e diretas («perguntei», «Perdão, senhor Alberto Mascarenhas»)"}
+ ],
+ "draft": [],
+ "oddities": [
+   {"para": "c14p004", "what": "o nome Jeronimo aparece com grafia diferente de c14p015 e c14p023 (Jeronymo)"}
+ ]}

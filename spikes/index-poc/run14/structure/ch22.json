@@ -1,0 +1,66 @@
+{"chapter": "c22", "title": "XXII.",
+ "pov": "third person: Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c22p001-c22p001", "mode": "real", "note": "chapter heading 'La Provvidenza manda un marito.'"},
+  {"paras": "c22p002-c22p002", "mode": "letter", "note": "Corrado's letter to Agnese, reported in indirect speech"},
+  {"paras": "c22p003-c22p064", "mode": "real", "note": "Agnese's petition, the talk about Aniceto, the visit to Grazietta, Valentina's news of the painter"},
+  {"paras": "c22p065-c22p066", "mode": "wish", "note": "'Un'idea pazza balenò': Corrado imagines going up to Grazietta's room, then rejects it"},
+  {"paras": "c22p067-c22p088", "mode": "real", "note": "evening talk with Agnese; ends with Corrado kissing Agnese (c22p088)"}
+ ],
+ "when": {"anchor": "'giorni di aprile' (c22p023, c22p045: 'pochi giorni d'aprile' remain); Agnese's 'un mese di vacanza', 'a maggio forse' (c22p004)", "relative": ["late April, after Corrado's petition (c22p004); ch23 continues the same evening (its first line repeats Agnese's question of c22p087)"]},
+ "names": [
+  {"name": "la cortigiana", "who": "Agnese", "para": "c22p022"},
+  {"name": "l'ammaliatrice", "who": "Agnese", "para": "c22p016"},
+  {"name": "la bella", "who": "Agnese", "para": "c22p026"},
+  {"name": "la fanciulla innocente", "who": "Grazietta", "para": "c22p017"},
+  {"name": "la poveretta", "who": "Grazietta", "para": "c22p023"},
+  {"name": "l'orfanella", "who": "Grazietta", "para": "c22p078"},
+  {"name": "la buona donna", "who": "Valentina", "para": "c22p046"},
+  {"name": "un buon figliuolo", "who": "il giovine pittore", "para": "c22p049"},
+  {"name": "il conte Germinati", "who": "Corrado", "para": "c22p013"},
+  {"name": "la madre di Grazietta", "who": "unknown", "para": "c22p046"},
+  {"name": "il padre della fanciulla", "who": "unknown (the text does not say whether he is alive)", "para": "c22p055"}
+ ],
+ "reveals": [
+  {"para": "c22p002", "what": "Corrado confesses he was the man the two sisters saw at the garden gate, that he climbed the hedge, and that he follows Agnese every evening"}
+ ],
+ "knowledge": [
+  {"para": "c22p010", "who": "Corrado", "act": "does not know", "what": "that Aniceto is rich and a miser"},
+  {"para": "c22p015", "who": "Agnese", "act": "knows", "what": "how rich the conte Germinati is"},
+  {"para": "c22p049", "who": "Corrado", "act": "learns", "what": "that a young painter has fallen in love with Grazietta"},
+  {"para": "c22p057", "who": "Valentina", "act": "learns", "what": "the painter's love and his intentions, from his own words"},
+  {"para": "c22p064", "who": "Grazietta", "act": "does not know", "what": "that she has a suitor"},
+  {"para": "c22p078", "who": "Agnese", "act": "acts on", "what": "she sends Corrado to speak to Grazietta about the painter"}
+ ],
+ "secrets": [
+  {"para": "c22p002", "what": "Corrado climbs the hedge at the garden gate to escape her mockery", "seen_by": ["Agnese", "Grazietta"]},
+  {"para": "c22p019", "what": "Corrado returns secretly to Grazietta's side", "seen_by": []}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c22p002", "who": "Corrado", "of": "the evening at the garden gate, when the two sisters saw a man there", "says": "he was that man; he climbed the hedge to spare himself her mockery; he follows Agnese nightly"},
+  {"para": "c22p057", "who": "Valentina", "of": "the painter stopping her in the street, the day before yesterday", "says": "he declared his love and his intentions, and would marry Grazietta if she agreed"}
+ ],
+ "threads": [
+  {"para": "c22p004", "act": "opens", "what": "Agnese's promise: nothing before May ('a maggio forse')"},
+  {"para": "c22p064", "act": "opens", "what": "a plan to show the painter to Grazietta secretly before he comes to the house"},
+  {"para": "c22p078", "act": "opens", "what": "Corrado is to speak to Grazietta about marrying the painter"}
+ ],
+ "unshown": [
+  {"para": "c22p002", "what": "the garden-gate scene the two sisters saw, told only in Corrado's letter"},
+  {"para": "c22p019", "what": "Corrado's earlier days with Grazietta, described as his only joy a few days before"}
+ ],
+ "voice": [
+  {"who": "Agnese", "traits": "dry and ironic; short sentences; mocks Corrado's impatience ('Adagio'); calm, calculating"},
+  {"who": "Valentina", "traits": "chatty, colloquial Tuscan ('ci è un buon figliuolo', 'Gran cose accadono!'); gossipy and motherly"},
+  {"who": "Corrado", "traits": "flustered and evasive; broken phrases and short exclamations ('Ecco....', 'Nulla')"},
+  {"who": "Grazietta", "traits": "blushes and scolds gently; speaks little in this chapter"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c22p046", "what": "la madre di Grazietta is present and at her spinning, yet c22p078 calls Grazietta an orfanella"},
+  {"para": "c22p014", "what": "the speaker is not marked; the line asks how rich the conte Germinati is, though Corrado is the conte Germinati"},
+  {"para": "c22p087", "what": "Agnese calls Corrado 'un vecchio amico di casa'; ch23 (c23p042) gives his age as 37-38"}
+ ]
+}

@@ -1,0 +1,69 @@
+{"chapter": "c08", "title": "VIII",
+ "pov": "primeira pessoa: a narradora, sobrinha de D. Antonia (sem nome neste capítulo)",
+ "pov_slips": [{"para": "c08p052", "what": "afirma a intenção e a convicção de D. Antonia ('Não tivera intenção de offender o rapaz', 'estava convencida'), como se as conhecesse por dentro"}],
+ "segments": [
+   {"paras": "c08p001-c08p007", "mode": "real", "note": "resumo do inverno e preparação da partida; Claudio fica em Lisboa"},
+   {"paras": "c08p008-c08p012", "mode": "imagined", "note": "devaneio na carruagem: 'a minha imaginação... engolphou-se na região dos devaneios'; c08p011 a imagem de Alberto na fantasia"},
+   {"paras": "c08p013-c08p025", "mode": "real", "note": "diálogo com D. Antonia sobre o sorriso; a estrada, a ponte do Carenque, o pôr do sol"},
+   {"paras": "c08p026-c08p029", "mode": "imagined", "note": "as nuvens como cortejo, cortesãos e camara municipal; 'deu a cada nuvem um papel'"},
+   {"paras": "c08p030-c08p056", "mode": "real", "note": "volta ao real: o riso, a reprimenda, a chegada a Bellas, a chuva, a casa de campo"}
+ ],
+ "when": {"anchor": "'o resto do inverno'; 'Finalmente chegou a primavera'; 'um d'estes dias do principio da primavera'; 'Caía a noite'",
+          "relative": ["passa-se depois de Alberto partir para a Ericeira (c08p004) e depois de Claudio ficar em Lisboa (c08p006); é o primeiro dia da viagem para a casa de campo, no começo da primavera, de noite"]},
+ "names": [
+   {"name": "Alberto", "who": "amigo e antigo condiscípulo da narradora, que viajou pela Rússia", "para": "c08p002"},
+   {"name": "Claudio", "who": "Claudio, o marido (inferido: propõe a viagem e 'meu marido' fica em Lisboa)", "para": "c08p004"},
+   {"name": "meu marido", "who": "Claudio (inferido)", "para": "c08p006"},
+   {"name": "minha companheira de viagem", "who": "D. Antonia", "para": "c08p012"},
+   {"name": "D. Antonia", "who": "D. Antonia, tia da narradora", "para": "c08p013"},
+   {"name": "minha sobrinha", "who": "a narradora", "para": "c08p032"},
+   {"name": "o cocheiro", "who": "o cocheiro que as leva até à estrada de Bellas, sem nome", "para": "c08p037"},
+   {"name": "conde de Pombeiro", "who": "dono da quinta junto ao largo de Bellas; não aparece", "para": "c08p036"},
+   {"name": "o burriqueiro", "who": "o rapaz que conduz os jumentos, o saloio do c08p050", "para": "c08p040"},
+   {"name": "sua mulher e seus filhos", "who": "família do burriqueiro", "para": "c08p053"},
+   {"name": "a criada velha", "who": "criada da casa de campo, sem nome", "para": "c08p055"},
+   {"name": "Zé Caneira", "who": "homem chamado pela criada, sem papel na cena", "para": "c08p056"},
+   {"name": "Annica", "who": "mulher chamada pela criada, sem papel na cena", "para": "c08p056"}
+ ],
+ "reveals": [{"para": "c08p012", "what": "a imagem de Alberto que a narradora guarda na fantasia (c08p011) e o sorriso 'com os olhos d'alma' mostram que ela pensa nele de outra maneira do que a 'cordial sympathia mutua' de c08p003 deixava ver"}],
+ "knowledge": [
+   {"para": "c08p012", "who": "a narradora", "act": "knows", "what": "que a tia não aprovaria o que ela imagina, se soubesse de quem pensa"},
+   {"para": "c08p014", "who": "D. Antonia", "act": "does not know", "what": "o motivo do sorriso da sobrinha ('De que se ri?')"},
+   {"para": "c08p021", "who": "D. Antonia", "act": "does not know", "what": "por onde anda o pensamento da sobrinha ('Por onde andará o seu pensamento?'); atribui-o a nervos"},
+   {"para": "c08p034", "who": "D. Antonia", "act": "knows", "what": "que a sobrinha esteve calada durante o caminho"},
+   {"para": "c08p037", "who": "o cocheiro", "act": "learns", "what": "que as chuvas transformaram as estradas em atoleiros"},
+   {"para": "c08p038", "who": "a narradora e D. Antonia", "act": "acts on", "what": "o aviso do cocheiro: despedem-no e seguem a cavalo (em burros)"},
+   {"para": "c08p052", "who": "D. Antonia", "act": "does not know", "what": "que um saloio pode ter susceptibilidade e sentimento da dignidade humana"},
+   {"para": "c08p054", "who": "D. Antonia", "act": "knows", "what": "que a casa de boa aparência é a residência de campo delas"},
+   {"para": "c08p055", "who": "a criada velha", "act": "learns", "what": "que quem chega, molhada, é D. Antonia"}
+ ],
+ "secrets": [{"para": "c08p011", "what": "a imagem de Alberto que a narradora guarda na fantasia, sem a dizer a ninguém", "seen_by": []}],
+ "states": [],
+ "recalls": [
+   {"para": "c08p002", "who": "a narradora", "of": "os episódios que Alberto contava da longa viagem pela Rússia, de regresso", "says": "contava-os muitas vezes, em companhia; o texto não dá o conteúdo"},
+   {"para": "c08p003", "who": "a narradora", "of": "a sua ligação com Alberto desde os estudos", "says": "condiscípulos atraídos pelas mesmas ideias e pelos mesmos estudos; simpatia cordial e mútua"}
+ ],
+ "threads": [
+   {"para": "c08p004", "act": "opens", "what": "a propriedade de Claudio na aldeia de ***, onde irão passar a primavera e o estio"},
+   {"para": "c08p006", "act": "opens", "what": "a promessa de Claudio de ir ter com elas assim que se desembaraçar dos negócios"},
+   {"para": "c08p014", "act": "opens", "what": "a pergunta de D. Antonia 'De que se ri?', sem resposta"},
+   {"para": "c08p043", "act": "opens", "what": "a noite de chuva na estrada, temida pelo burriqueiro"},
+   {"para": "c08p045", "act": "opens", "what": "a distância até à aldeia ('Ainda é um bom pedaço')"},
+   {"para": "c08p055", "act": "closes", "what": "a chegada à casa de campo, na aldeia de ***, proposta em c08p004 e começada em c08p036"}
+ ],
+ "unshown": [
+   {"para": "c08p002", "what": "os episódios da longa viagem de Alberto pela Rússia, contados antes e não mostrados"},
+   {"para": "c08p019", "what": "'o que eu lhe estava dizendo era muito sério': uma conversa anterior de D. Antonia, não mostrada"},
+   {"para": "c08p022", "what": "'a trégua' e as escaramuças que a antecederam, referidas mas não mostradas"}
+ ],
+ "voice": [
+   {"who": "D. Antonia", "traits": "registo seco e irónico; exclamações e perguntas retóricas; fala de cima para baixo aos criados ('Como está você?', 'Deus me livre!'); farpas disfarçadas de conselho ('Talvez precise de tomar banhos de mar... na Ericeira')"},
+   {"who": "a narradora", "traits": "registo lírico e ornamentado, frases longas, comparações com a natureza ('como as de um raio de sol'); autocrítica leve ('fazendo-me vermelha')"},
+   {"who": "o burriqueiro", "traits": "fala rural e curta, imperativos e santos invocados ('Santa Barbara, e S. Jeronymo nos accudam')"},
+   {"who": "a criada velha", "traits": "exclamações e invocações da Virgem; corrige-se a meio de uma praga ('Diabos te... quero dizer: Valha-te Deus')"}
+ ],
+ "draft": [],
+ "oddities": [
+   {"para": "c08p006", "what": "'a nossa casa de Buenos Ayres', em Lisboa: confirmar se é nome de lugar ou erro"},
+   {"para": "c08p006", "what": "'meu marido' não tem nome neste passo; a identificação com Claudio (c08p004) é inferência"}
+ ]}

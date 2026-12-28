@@ -1,0 +1,75 @@
+{"chapter": "ch05", "title": "V",
+ "pov": "primeira pessoa: Margarida",
+ "pov_slips": [
+  {"para": "c05p061", "what": "a narradora sabe o que D. Antonia percebe («percebera finalmente que tinha sido mystificada»), o que não pode ver de fora"},
+  {"para": "c05p067", "what": "a narradora descreve o que Alberto sente e compara em silêncio («comparava involuntariamente»), enquanto ele fala de Veneza"}
+ ],
+ "segments": [
+  {"paras": "c05p001-c05p042", "mode": "real", "note": "reflexões sobre o primeiro ano de casada e a tia; a campainha em c05p008 e a entrada de Alberto em c05p009-c05p012"},
+  {"paras": "c05p043", "mode": "told", "note": "Alberto conta a sua viagem sozinho no convés do paquete («Hontem, sósinho no convez do paquete»)"},
+  {"paras": "c05p044-c05p046", "mode": "real", "note": "conversa na sala"},
+  {"paras": "c05p047", "mode": "hypothetical", "note": "Alberto imagina o que diria a um amigo sedentário («Oh! tu não comprehendes o quanto és feliz!»)"},
+  {"paras": "c05p048-c05p063", "mode": "real", "note": "conversa com D. Antonia; o silêncio de c05p061 e a satisfação da narradora"},
+  {"paras": "c05p064", "mode": "hypothetical", "note": "a narradora imagina o que veria se fosse à Itália («Eu, se fosse á Italia, havia de vel-a com os olhos d’alma»)"},
+  {"paras": "c05p065-c05p067", "mode": "told", "note": "Alberto conta Nápoles, Roma e Veneza («Oh! quantas vezes não tive eu d’essas visões extaticas»; «Outra vez estava eu em Veneza»)"},
+  {"paras": "c05p068-c05p069", "mode": "real", "note": "a narradora toca a serenata de Marino Faliero no piano, na sala"},
+  {"paras": "c05p070-c05p072", "mode": "imagined", "note": "a narradora sonha acordada: «Vi-me em Veneza, reclinada n’uma gondola»"},
+  {"paras": "c05p073-c05p081", "mode": "real", "note": "volta à conversa: Meyerbeer, o chá, a saída de Alberto com a chuva a cessar (c05p081)"}
+ ],
+ "when": {"anchor": "«primeiro anno de casada» (c05p001); «Chegou o inverno» (c05p002); noite de chuva, depois do jantar, «quasi ao anoitecer» (c05p005); Alberto: «Desembarquei hoje» (c05p012)",
+          "relative": ["a visita é no inverno, depois da primavera, do estio e do outono do primeiro ano de casada (c05p001-c05p002); Alberto acabou de desembarcar, o que situa o encontro no dia da sua chegada"]},
+ "names": [
+  {"name": "Claudio", "who": "Claudio, marido da narradora", "para": "c05p001"},
+  {"name": "meu marido", "who": "Claudio", "para": "c05p003"},
+  {"name": "sua tia", "who": "D. Antonia, tia de Claudio", "para": "c05p001"},
+  {"name": "aquelle _chaperon_", "who": "D. Antonia", "para": "c05p002"},
+  {"name": "D. Antonia", "who": "D. Antonia, tia de Claudio", "para": "c05p003"},
+  {"name": "Margarida", "who": "a narradora, esposa de Claudio", "para": "c05p020"},
+  {"name": "Alberto", "who": "Alberto Mascarenhas Corte-Real, velho condiscípulo de Claudio", "para": "c05p010"},
+  {"name": "meu velho condiscipulo", "who": "Alberto Mascarenhas Corte-Real", "para": "c05p012"},
+  {"name": "amigo de infancia", "who": "Claudio", "para": "c05p043"},
+  {"name": "sua caridosa amiga, D. Simôa dos Anjos", "who": "amiga de D. Antonia, ausente deste capítulo", "para": "c05p051"},
+  {"name": "Santa Bazilia / mulher de D. Bazilio", "who": "unknown (chiste de Alberto)", "para": "c05p053"}
+ ],
+ "reveals": [
+  {"para": "c05p023", "what": "Alberto não reconheceu D. Antonia na escuridão, o que mostra que a entrada cordial foi feita sem saber quem ela era"},
+  {"para": "c05p061", "what": "D. Antonia percebe que foi ridicularizada pela conversa sobre Santa Bazilia; a animosidade que já se sentia na casa fica exposta"}
+ ],
+ "knowledge": [
+  {"para": "c05p023", "who": "Alberto", "act": "learns", "what": "que a senhora é D. Antonia, a quem não tinha reconhecido"},
+  {"para": "c05p061", "who": "D. Antonia", "act": "learns", "what": "que foi mystificada"},
+  {"para": "c05p061", "who": "Margarida", "act": "knows", "what": "que os gracejos de Alberto a expensas de D. Antonia são uma vingança que ela saboreia"},
+  {"para": "c05p068", "who": "Margarida", "act": "knows", "what": "a serenata do Marino Faliero de Donizetti, que toca ao piano"}
+ ],
+ "secrets": [
+  {"para": "c05p061", "what": "a narradora sorri imperceptivelmente e saboreia a vingança sobre D. Antonia; ninguém o diz em voz alta", "seen_by": ["Claudio", "Alberto", "D. Antonia"]}
+ ],
+ "states": [
+  {"para": "c05p067", "who": "Veneza", "change": "morre (metáfora: «Veneza é um gigante, que desceu ao tumulo»)"},
+  {"para": "c05p067", "who": "Portugal", "change": "morre (metáfora: «arrojou-se á valla commum»)"}
+ ],
+ "recalls": [
+  {"para": "c05p001", "who": "Margarida", "of": "os sonhos que fantasiava um ano antes", "says": "que os sonhos não bastam para a ventura e que o espírito que só se alimenta deles fica sem forças"},
+  {"para": "c05p043", "who": "Alberto", "of": "a sua viagem no paquete, sozinho no convés", "says": "a solidão imensa dos mares, os lamentos das ondas e o céu toldado"},
+  {"para": "c05p065", "who": "Alberto", "of": "as noites de Nápoles, a baía ao luar e Roma", "says": "as galeras romanas iluminadas que deixavam um sulco de música, e os barqueiros que deixavam cair os remos"},
+  {"para": "c05p067", "who": "Alberto", "of": "a noite em Veneza, na gôndola, no Grande Canal", "says": "a cidade morta, as sentinelas austríacas, e a serenata de Marino Faliero que iluminou os palácios e fez surgir a Veneza antiga"}
+ ],
+ "threads": [
+  {"para": "c05p001", "act": "opens", "what": "o «spleen incuravel» de Claudio, que a narradora atribui à educação e à tia; a frieza do marido fica por explicar"},
+  {"para": "c05p064", "act": "opens", "what": "o desejo da narradora de ir à Itália, «Levem-me á Italia»"},
+  {"para": "c05p009", "act": "closes", "what": "a pergunta de quem se atreveria a sair com a chuva (c05p008) fica respondida: é Alberto, que aparece no limiar"}
+ ],
+ "unshown": [
+  {"para": "c05p002", "what": "«as scenas que se passavam na volta para casa» e as insinuações de D. Antonia, já ocorridas e não mostradas"},
+  {"para": "c05p004", "what": "«Novos gritos! novas reclamações!»: os protestos de D. Antonia tratados como já havidos"},
+  {"para": "c05p040", "what": "as viagens de Alberto e a sua fama de detestar viagens, tratadas como já conhecidas da narradora"}
+ ],
+ "voice": [
+  {"who": "Margarida", "traits": "frases longas e exaltadas, imagens clássicas e musicais, exclamações («Ah!», «Oh!»), tom infantil e entusiasta («tornei eu infantilmente», «com jubilo infantil»)"},
+  {"who": "Claudio", "traits": "fala curta e contida, interrompe com «Alberto!» e «Consente, Alberto, que...», chama ao amigo «meu amigo»"},
+  {"who": "Alberto", "traits": "gracejador e irónico, discursos longos e digressivos, troça da história e da retórica romântica; mistura francês, inglês, italiano e latim («steamer», «lazzarone», «chaperon», «amice», Lucrécio)"},
+  {"who": "D. Antonia", "traits": "azeda e moralizante, respostas secas e sarcásticas («Ora, das _velhas_ nunca os senhores fazem caso», «Não me falle n’isso!»), dá altos gritos quando se fala de romance e música"}
+ ],
+ "draft": [],
+ "oddities": []
+}

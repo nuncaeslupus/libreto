@@ -1,0 +1,75 @@
+{"chapter": "c10", "title": "# X",
+ "pov": "first person: Margarida",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c10p001-c10p008", "mode": "real", "note": "the supper scene: D. Antonia scolds the servants and Margarida leaves the room without eating"},
+  {"paras": "c10p009-c10p019", "mode": "real", "note": "Maria do Rosario shows her to the room; she asks about a library; the storm goes on"},
+  {"paras": "c10p020-c10p022", "mode": "real", "note": "she sits alone, then sees her own reflection in a mirror she had not noticed, and speaks to it"},
+  {"paras": "c10p023", "mode": "dream", "note": "a voice says O amor!, the room lights up with unknown glows, the storm calms por incanto, doves beat their wings: no outside cause"},
+  {"paras": "c10p024-c10p028", "mode": "real", "note": "she scolds herself, fetches a book from the library, returns, and opens the window onto the garden and the moon"},
+  {"paras": "c10p029", "mode": "imagined", "note": "the mirror shows a face that smiles with eyes wet with languor; she covers her breast with her arms"},
+  {"paras": "c10p030", "mode": "told", "note": "a passage of fr. Thomé de Jesus read from the book, quoted text, not her own speech"},
+  {"paras": "c10p031", "mode": "dream", "note": "she falls asleep; sylphs and fairies, the letters of the book turn into music: 'Fui-me deixando adormecer'"}
+ ],
+ "when": {"anchor": "no day count; one stormy night ('n'essas noites de temporal', 'a tempestade'), the candle nearly spent at the end",
+          "relative": ["during the same stormy night as the supper scene (c10p001-c10p008), which the chapter opens in; the late hour at the end (c10p031) places it at night",
+                       "after the balls she recalls in c10p022 ('ha pouco dançavas nos bailes'), which this chapter does not show"]},
+ "names": [
+  {"name": "D. Antonia", "who": "D. Antonia", "para": "c10p002"},
+  {"name": "minha sobrinha", "who": "Margarida", "para": "c10p002"},
+  {"name": "a dona da casa", "who": "Margarida", "para": "c10p003"},
+  {"name": "Maria do Rosario", "who": "Maria do Rosario", "para": "c10p002"},
+  {"name": "Annica", "who": "a servant named by D. Antonia; no other trace in this chapter", "para": "c10p002"},
+  {"name": "Quiteria", "who": "a servant named by D. Antonia; no other trace in this chapter", "para": "c10p002"},
+  {"name": "Margarida", "who": "Margarida, addressed by herself in the mirror", "para": "c10p022"},
+  {"name": "a flor das salas, rosa das valsas", "who": "Margarida, as she was at the balls", "para": "c10p022"},
+  {"name": "namorada Phebe", "who": "unknown; a figure for the moon", "para": "c10p028"},
+  {"name": "fr. Thomé de Jesus", "who": "the author of the book she reads; not a character here", "para": "c10p029"}
+ ],
+ "reveals": [
+  {"para": "c10p003", "what": "Margarida is the mistress of the house, yet D. Antonia gives the orders and wins every dispute; the household of the earlier scenes is run by the aunt"},
+  {"para": "c10p020", "what": "she is twenty, shut in, and sees her room as the symbol of a life that locks up her youth and the fire of her blood"}
+ ],
+ "knowledge": [
+  {"para": "c10p003", "who": "Margarida", "act": "knows", "what": "she is the dona da casa, and only she may give the orders and reprimands"},
+  {"para": "c10p002", "who": "D. Antonia", "act": "knows", "what": "the servants are idle and the mistresses must do the work themselves, by her account"},
+  {"para": "c10p004", "who": "Margarida", "act": "learns", "what": "Maria do Rosario is her new enemy, seen hiding in the shade"},
+  {"para": "c10p016", "who": "Maria do Rosario", "act": "knows", "what": "there is a library in the house, reached by a corridor from the room's door, and its doors are open"},
+  {"para": "c10p026", "who": "Margarida", "act": "acts on", "what": "she takes a book from the library as an exorcist against the rosy demon that threatens to pursue her"}
+ ],
+ "secrets": [
+  {"para": "c10p026", "what": "she walks back from the library on tiptoe and puts the heavy book at the head of her bed", "seen_by": []},
+  {"para": "c10p027", "what": "half undressed, she runs to the window and opens a shutter to look at the garden", "seen_by": []},
+  {"para": "c10p029", "what": "she looks at her own face in the mirror, smiling, and hides her breast with her crossed arms", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c10p023", "who": "the storm", "change": "calms"},
+  {"para": "c10p031", "who": "the candle", "change": "is nearly spent (vela quasi expirando; not out)"}
+ ],
+ "recalls": [
+  {"para": "c10p022", "who": "Margarida", "of": "the balls she attended", "says": "she was the child who danced at the balls with bright colour in her cheeks, the flower of the salons, the rose of the waltzes"},
+  {"para": "c10p001", "who": "Margarida and the others", "of": "an earlier coincidence", "says": "it gave them a shock like an electric jolt; what it was is not told in this chapter"}
+ ],
+ "threads": [
+  {"para": "c10p001", "act": "opens", "what": "the remarkable coincidence that shook everyone; not explained here"},
+  {"para": "c10p004", "act": "opens", "what": "Maria do Rosario as a new enemy"},
+  {"para": "c10p010", "act": "opens", "what": "the bedroom: the red-curtained bed and the zig-zag wallpaper whose lines seem to move in candlelight"},
+  {"para": "c10p015", "act": "opens", "what": "whether the house has a library"},
+  {"para": "c10p026", "act": "closes", "what": "the library question: she finds the books and takes the Trabalhos de Jesus"},
+  {"para": "c10p028", "act": "opens", "what": "the word Amor written in silver letters on the window glass by a ray of light"}
+ ],
+ "unshown": [
+  {"para": "c10p001", "what": "the notavel coincidencia that shook the narrator and the others, referred to as already known"},
+  {"para": "c10p022", "what": "the balls at which she danced, referred to as already shown ('ha pouco dançavas nos bailes')"}
+ ],
+ "voice": [
+  {"who": "D. Antonia", "traits": "imperious and sharp: exclamations and rhetorical questions ('Nunca se viu uma coisa assim!'), direct orders to the servants, moralising in proverb form ('não se costume a dar confiança a esta gente, senão está perdida')"},
+  {"who": "Margarida", "traits": "formal and clipped in speech ('respondi eu seccamente', 'De nada'); in her thoughts a lush romantic register with apostrophes and self-address ('Pois és tu, Margarida'); tic of scolding herself: 'Que loucuras!'"},
+  {"who": "Maria do Rosario", "traits": "deferential and servile: 'fazendo muitas mesuras', 'minha senhora', polite formulas, few words"},
+  {"who": "the inner voice (c10p023)", "traits": "a short whispered refrain, 'O amor!', repeated; not identified with any character"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c10p002", "what": "D. Antonia speaks of 'as donas da casa' (plural), but c10p003 says Margarida alone is the dona da casa"},
+  {"para": "c10p023", "what": "the storm is calmed por incanto and the room lights up with unknown glows: the chapter moves from a realistic scene to a supernatural one with no marker that it is a dream until c10p031"}
+ ]}

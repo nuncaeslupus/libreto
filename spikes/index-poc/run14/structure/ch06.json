@@ -1,0 +1,45 @@
+{"chapter": "c06",
+ "title": "# VI.",
+ "pov": "terza persona, dal punto di vista di Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c06p001-c06p051", "mode": "real", "note": "Corrado dal barbiere; il parrucchiere parla di Grazietta e della madre morta"}
+ ],
+ "when": {"anchor": "il giorno dopo la notte del veglione ('il veglione d'ieri'); 'ieri' Grazietta è venuta in bottega; la madre è morta 'il mattino dopo'",
+          "relative": ["Il capitolo viene dopo la scena di c05 e prima della fine della giornata; la morte della madre di Grazietta è accaduta la mattina dopo la notte del veglione."]},
+ "names": [
+  {"name": "Come si chiama", "who": "il parrucchiere", "para": "c06p001"},
+  {"name": "il parrucchiere famoso", "who": "il parrucchiere", "para": "c06p004"},
+  {"name": "la signorina Grazietta", "who": "Grazietta", "para": "c06p024"},
+  {"name": "la bionda", "who": "Grazietta", "para": "c06p024"},
+  {"name": "il signor Corrado", "who": "Corrado", "para": "c06p011"}
+ ],
+ "reveals": [
+  {"para": "c06p045", "what": "Grazietta è venuta in bottega il giorno prima a cercare dove abita il parrucchiere: la ragazza cerca qualcuno, e Corrado era già al corrente di lei"}
+ ],
+ "knowledge": [
+  {"para": "c06p036", "who": "il parrucchiere", "act": "does not know", "what": "non sa nulla di Grazietta"},
+  {"para": "c06p047", "who": "il parrucchiere", "act": "does not know", "what": "non sa dove Grazietta stava prima della morte della madre"},
+  {"para": "c06p021", "who": "Corrado", "act": "knows", "what": "sa delle miserie della gente povera"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c06p026", "who": "la mamma di Grazietta", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c06p045", "who": "il parrucchiere", "of": "la visita di Grazietta in bottega il giorno prima", "says": "lei ha chiesto dove stava il parrucchiere; lui si è stupito che non lo sapesse già"}
+ ],
+ "threads": [
+  {"para": "c06p023", "act": "opens", "what": "che ne è stato di Grazietta? dove è andata a stare?"},
+  {"para": "c06p038", "act": "opens", "what": "dove è andata a stare la signorina Grazietta"}
+ ],
+ "unshown": [
+  {"para": "c06p021", "what": "il veglione della notte precedente, già passato e non mostrato"}
+ ],
+ "voice": [
+  {"who": "il parrucchiere", "traits": "loquace; monologa sul tempo, la politica e le mode; ripete Come si chiama; si affretta a parare gli equivoci"},
+  {"who": "Corrado", "traits": "laconico e sarcastico; risponde con poche parole, cerca di nascondere l'interesse"}
+ ],
+ "draft": [],
+ "oddities": []
+}

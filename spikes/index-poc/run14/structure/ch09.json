@@ -1,0 +1,50 @@
+{"chapter": "c09",
+ "title": "# IX.",
+ "pov": "terza persona, dal punto di vista di Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c09p001-c09p053", "mode": "real", "note": "scena di commedia: Corrado corteggia Agnese sotto un nome falso"},
+  {"paras": "c09p054-c09p067", "mode": "real", "note": "le quattro; Corrado se ne va e incontra Grazietta sulla porta"}
+ ],
+ "when": {"anchor": "'Suonarono le quattro ad una pendola' (le quattro)",
+          "relative": ["Il capitolo segue la visita di c08 a via Solferino N. 9, nello stesso pomeriggio: Corrado ha appena visto Agnese."]},
+ "names": [
+  {"name": "il visitatore ignoto", "who": "Corrado", "para": "c09p002"},
+  {"name": "il conte Germinati", "who": "Corrado", "para": "c09p022"},
+  {"name": "la bella creatura", "who": "la signora Agnese", "para": "c09p002"},
+  {"name": "la leggiadra creatura", "who": "la signora Agnese", "para": "c09p011"},
+  {"name": "la giovinetta vestita a bruno", "who": "Grazietta", "para": "c09p062"},
+  {"name": "la fanciulla", "who": "Grazietta", "para": "c09p061"}
+ ],
+ "reveals": [
+  {"para": "c09p022", "what": "Corrado si presenta come conte Germinati, scapolo: il nome e il titolo sono falsi, e il lettore sa che il visitatore è Corrado"},
+  {"para": "c09p065", "what": "Grazietta vive nello stesso appartamento di Agnese: la biondina che Corrado cercava sta nella stanza accanto"}
+ ],
+ "knowledge": [
+  {"para": "c09p037", "who": "la signora Agnese", "act": "knows", "what": "sa che Grazietta è una sua amica"},
+  {"para": "c09p043", "who": "la signora Agnese", "act": "does not know", "what": "non sa chi sia Corrado"},
+  {"para": "c09p064", "who": "Corrado", "act": "learns", "what": "riconosce Grazietta nella giovinetta vestita di bruno"}
+ ],
+ "secrets": [],
+ "states": [],
+ "recalls": [
+  {"para": "c09p039", "who": "la signora Agnese", "of": "Grazietta, amica di Agnese", "says": "una bruna matronale, un po' fatua e capricciosa, con un codazzo di innamorati"}
+ ],
+ "threads": [
+  {"para": "c09p041", "act": "opens", "what": "Agnese vuole sapere chi è Corrado e che cosa voleva dire"},
+  {"para": "c09p052", "act": "opens", "what": "Agnese chiede: che cosa stavate per dire?"},
+  {"para": "c09p064", "act": "closes", "what": "dov'è Grazietta: è nello stesso appartamento"}
+ ],
+ "unshown": [
+  {"para": "c09p037", "what": "l'amicizia tra Agnese e Grazietta, citata ma non mostrata"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "galante e affettato; si muove in una commedia; ironia da commediante"},
+  {"who": "la signora Agnese", "traits": "vezzosa, distratta e ironica; risponde con frasi brevi e sorrisi"},
+  {"who": "Grazietta", "traits": "silenziosa: non dice parola, solo sguardi e gesti"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c09p039", "what": "Agnese descrive Grazietta come una bruna, mentre altrove Grazietta è la biondina e a c09p063 ha capelli biondi"},
+  {"para": "c09p022", "what": "Corrado dice di avere trentadue anni, ma in c02p035 e c03p008 ne ha trentasette: la cifra è falsa o l'età è incerta"}
+ ]}

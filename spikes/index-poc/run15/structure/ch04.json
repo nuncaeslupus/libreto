@@ -1,0 +1,282 @@
+{
+ "chapter": "c04",
+ "title": "# IV",
+ "pov": "third person, close on Guy",
+ "pov_slips": [
+  {
+   "para": "c04p021",
+   "what": "le récit suit les hommes de Guy après son évanouissement, scène qu’il ne peut voir"
+  }
+ ],
+ "segments": [
+  {
+   "paras": "c04p001-c04p013",
+   "mode": "real",
+   "note": "récit de la retraite et de Vieuvicq"
+  },
+  {
+   "paras": "c04p014",
+   "mode": "memory",
+   "note": "Guy pense au passage précédent à Vieuvicq: « la dernière fois que j’ai passé ici »"
+  },
+  {
+   "paras": "c04p015-c04p021",
+   "mode": "real",
+   "note": "le pont saute, Guy est blessé et tombe"
+  },
+  {
+   "paras": "c04p022-c04p045",
+   "mode": "real",
+   "note": "entretien avec le directeur de la compagnie"
+  },
+  {
+   "paras": "c04p046-c04p056",
+   "mode": "real",
+   "note": "la pause sur la Loire et l’annonce du Figaro"
+  },
+  {
+   "paras": "c04p057-c04p058",
+   "mode": "memory",
+   "note": "Guy revoit le grand salon de Vieuvicq: « il lui semblait tenir la main de l’enfant »"
+  },
+  {
+   "paras": "c04p059-c04p063",
+   "mode": "real",
+   "note": "Guy se réveille dans le train"
+  }
+ ],
+ "when": {
+  "anchor": "« Peu de mois après », « Quelques mois après », « l’année suivante », « Trois ans après », « dix ans » (depuis le départ de Vieuvicq)",
+  "relative": [
+   "Le chapitre se situe après la chute de l’Empire et la retraite vers la Suisse, car Guy est nommé officier après les désastres et le directeur évoque « le bruit de la chute de l’Empire ».",
+   "La scène du train suit l’entrée de Guy à la compagnie, puisque le directeur l’a placé au chauffage quelques jours plus tôt."
+  ]
+ },
+ "names": [
+  {
+   "name": "le lieutenant",
+   "who": "Guy",
+   "para": "c04p005"
+  },
+  {
+   "name": "le jeune lieutenant",
+   "who": "Guy",
+   "para": "c04p005"
+  },
+  {
+   "name": "monsieur Guy",
+   "who": "Guy",
+   "para": "c04p045"
+  },
+  {
+   "name": "le chauffeur",
+   "who": "Guy",
+   "para": "c04p063"
+  },
+  {
+   "name": "le châtelain",
+   "who": "Guy",
+   "para": "c04p051"
+  },
+  {
+   "name": "le comte",
+   "who": "Guy",
+   "para": "c04p030"
+  },
+  {
+   "name": "mon fils",
+   "who": "Guy",
+   "para": "c04p062"
+  },
+  {
+   "name": "l’officier supérieur",
+   "who": "le colonel",
+   "para": "c04p005"
+  },
+  {
+   "name": "mon colonel",
+   "who": "le colonel",
+   "para": "c04p007"
+  },
+  {
+   "name": "le directeur",
+   "who": "le directeur",
+   "para": "c04p021"
+  },
+  {
+   "name": "le personnage",
+   "who": "le directeur",
+   "para": "c04p022"
+  },
+  {
+   "name": "mademoiselle de Cormeuilles",
+   "who": "Jeanne",
+   "para": "c04p054"
+  },
+  {
+   "name": "la petite amie de son enfance",
+   "who": "Jeanne",
+   "para": "c04p055"
+  },
+  {
+   "name": "M. Guillaume de Rambure",
+   "who": "Guillaume de Rambure",
+   "para": "c04p054"
+  },
+  {
+   "name": "la pauvre Cocotte",
+   "who": "Cocotte",
+   "para": "c04p019"
+  },
+  {
+   "name": "le petit baron Z...",
+   "who": "baron Z...",
+   "para": "c04p052"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c04p055",
+   "what": "la fiancée de l’annonce, mademoiselle de Cormeuilles, est Jeanne, l’amie d’enfance de Guy : c’est elle qu’il vient de perdre"
+  },
+  {
+   "para": "c04p028",
+   "what": "le père de Guy est comte, ce que le directeur oppose à sa propre origine de fils de garde forestier"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c04p011",
+   "who": "Guy",
+   "act": "knows",
+   "what": "il y a une chambre à poudre dans la culée droite du pont"
+  },
+  {
+   "para": "c04p024",
+   "who": "le directeur",
+   "act": "knows",
+   "what": "le grand-père de Guy a payé sa pension au lycée de Besançon"
+  },
+  {
+   "para": "c04p033",
+   "who": "Guy",
+   "act": "knows",
+   "what": "d’autres anciens élèves ont fait le même choix que lui"
+  },
+  {
+   "para": "c04p053",
+   "who": "Guy",
+   "act": "learns",
+   "what": "mademoiselle de Cormeuilles va épouser M. Guillaume de Rambure"
+  },
+  {
+   "para": "c04p055",
+   "who": "Guy",
+   "act": "learns",
+   "what": "la fiancée annoncée est Jeanne, son amie d’enfance, désormais orpheline"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c04p011",
+   "what": "Guy seul connaît la chambre à poudre sous la culée droite, avant que le colonel ne l’apprenne",
+   "seen_by": [
+    "Guy"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "para": "c04p014",
+   "who": "Cocotte",
+   "change": "meurt"
+  },
+  {
+   "para": "c04p020",
+   "who": "Guy",
+   "change": "s’évanouit, blessé à la jambe"
+  },
+  {
+   "para": "c04p041",
+   "who": "Guy",
+   "change": "devient chauffeur à la compagnie"
+  },
+  {
+   "para": "c04p054",
+   "who": "Jeanne",
+   "change": "marries (annoncé)"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c04p014",
+   "who": "Guy",
+   "of": "un passage précédent à Vieuvicq, avec des baisers envoyés depuis la terrasse",
+   "says": "des baisers lui étaient envoyés de là-haut; il pense à Jeanne et à maman"
+  },
+  {
+   "para": "c04p057",
+   "who": "Guy",
+   "of": "le dernier soir dans le grand salon de Vieuvicq",
+   "says": "Jeanne lui disait « Quand nous serons grands, nous nous épouserons »"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c04p011",
+   "act": "opens",
+   "what": "la mine de la culée droite, à faire sauter derrière la colonne"
+  },
+  {
+   "para": "c04p016",
+   "act": "closes",
+   "what": "le pont saute"
+  },
+  {
+   "para": "c04p040",
+   "act": "opens",
+   "what": "la promesse de promotion : mécanicien de première classe, puis ingénieur au matériel"
+  },
+  {
+   "para": "c04p044",
+   "act": "opens",
+   "what": "Guy doit revenir lundi pour être installé par un bon chef"
+  },
+  {
+   "para": "c04p054",
+   "act": "opens",
+   "what": "le mariage annoncé de Jeanne et de Guillaume de Rambure"
+  },
+  {
+   "para": "c04p058",
+   "act": "opens",
+   "what": "la promesse d’enfance de Jeanne et Guy, « nous nous épouserons »"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c04p014",
+   "what": "un passage précédent de Guy à Vieuvicq, où on lui envoyait des baisers depuis la terrasse"
+  },
+  {
+   "para": "c04p057",
+   "what": "le dernier soir passé ensemble par Jeanne et Guy dans le grand salon de Vieuvicq"
+  }
+ ],
+ "voice": [
+  {
+   "who": "le directeur",
+   "traits": "franc et familier, rude; langage de montagnard franc-comtois; « Parbleu », « Mazette », « Mon cher »"
+  },
+  {
+   "who": "le colonel",
+   "traits": "bref, autoritaire, ordres courts; « Bonne chance et, si l’on ne vous revoit pas, adieu! »"
+  },
+  {
+   "who": "Guy",
+   "traits": "poli et déterminé; vouvoie le directeur; « mon colonel », « monsieur »; répliques courtes"
+  }
+ ],
+ "draft": [],
+ "oddities": []
+}

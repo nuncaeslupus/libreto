@@ -1,0 +1,191 @@
+{
+ "chapter": "c10",
+ "title": "X",
+ "pov": "third person: Guy",
+ "pov_slips": [
+  {
+   "para": "c10p011",
+   "what": "commentaire du narrateur sur ce que Guy ignore de la vie mondaine de Jeanne"
+  }
+ ],
+ "segments": [
+  {
+   "paras": "c10p001-c10p005",
+   "mode": "real",
+   "note": "visite au ministre, puis Guy sort et pense à Jeanne"
+  },
+  {
+   "paras": "c10p006",
+   "mode": "memory",
+   "note": "Guy se remémore les paroles échangées au Gleisker"
+  },
+  {
+   "paras": "c10p007-c10p011",
+   "mode": "real",
+   "note": "réflexion de Guy sur sa pauvreté et son orgueil"
+  },
+  {
+   "paras": "c10p012-c10p016",
+   "mode": "real",
+   "note": "arrivée rue de Varenne et description du salon"
+  },
+  {
+   "paras": "c10p017",
+   "mode": "wish",
+   "note": "Guy imagine les causeries intimes avec Jeanne"
+  },
+  {
+   "paras": "c10p018-c10p021",
+   "mode": "real",
+   "note": "Jeanne entre, prête à sortir avec sa belle-mère"
+  }
+ ],
+ "when": {
+  "anchor": "Trois semaines après (c10p001); depuis son retour de Bretagne (c10p004)",
+  "relative": [
+   "ce chapitre a lieu après le retour de Guy de Bretagne et après la visite au ministère, trois semaines plus tard; Jeanne est rentrée à Paris la veille (c10p012)"
+  ]
+ },
+ "names": [
+  {
+   "name": "monsieur le ministre",
+   "who": "le ministre",
+   "para": "c10p003"
+  },
+  {
+   "name": "le personnage",
+   "who": "le ministre",
+   "para": "c10p002"
+  },
+  {
+   "name": "Vieuvicq",
+   "who": "Guy",
+   "para": "c10p001"
+  },
+  {
+   "name": "la jeune veuve millionnaire",
+   "who": "Jeanne",
+   "para": "c10p007"
+  },
+  {
+   "name": "la jeune femme",
+   "who": "Jeanne",
+   "para": "c10p012"
+  },
+  {
+   "name": "mademoiselle Juliette",
+   "who": "Juliette",
+   "para": "c10p020"
+  },
+  {
+   "name": "ma belle-mère",
+   "who": "la belle-mère de Jeanne",
+   "para": "c10p021"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c10p007",
+   "what": "Jeanne est une jeune veuve millionnaire, et Guy est pauvre: l'écart social qui le retient"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c10p006",
+   "who": "Jeanne",
+   "act": "knows",
+   "what": "Jeanne a promis à Guy son amitié et a dit qu'elle l'admirait"
+  },
+  {
+   "para": "c10p010",
+   "who": "Guy",
+   "act": "knows",
+   "what": "Guy sait désormais où trouver une amie qui l'écoute"
+  },
+  {
+   "para": "c10p012",
+   "who": "Guy",
+   "act": "learns",
+   "what": "Jeanne est revenue à Paris la veille, et on le fait entrer dans son salon"
+  },
+  {
+   "para": "c10p021",
+   "who": "Jeanne",
+   "act": "acts on",
+   "what": "Jeanne emmène Guy sortir avec sa belle-mère"
+  }
+ ],
+ "secrets": [],
+ "states": [],
+ "recalls": [
+  {
+   "para": "c10p004",
+   "who": "Guy",
+   "of": "une promenade suivie avec Jeanne",
+   "says": "un trait rouge sur ses plans marque le chemin qu'ils ont suivi ensemble un certain jour"
+  },
+  {
+   "para": "c10p006",
+   "who": "Guy",
+   "of": "les causeries intimes au Gleisker",
+   "says": "Jeanne lui a promis d'être son amie et lui a dit qu'elle l'admirait"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c10p001",
+   "act": "closes",
+   "what": "la mission de Guy au pont de Plounévez, félicitée par le ministre"
+  },
+  {
+   "para": "c10p004",
+   "act": "opens",
+   "what": "le trait rouge sur les plans, marquant le chemin suivi avec Jeanne"
+  },
+  {
+   "para": "c10p007",
+   "act": "opens",
+   "what": "l'amour de Guy pour Jeanne, qu'il croit inaccessible"
+  },
+  {
+   "para": "c10p021",
+   "act": "opens",
+   "what": "la sortie projetée de Jeanne, sa belle-mère et Guy"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c10p004",
+   "what": "le retour de Guy de Bretagne, déjà raconté"
+  },
+  {
+   "para": "c10p006",
+   "what": "les causeries intimes du Gleisker, déjà montrées"
+  },
+  {
+   "para": "c10p021",
+   "what": "le séjour de Jeanne chez sa tante en Bretagne, évoqué comme déjà passé"
+  }
+ ],
+ "voice": [
+  {
+   "who": "le ministre",
+   "traits": "registre courtois, un peu familier, questions directes"
+  },
+  {
+   "who": "Guy",
+   "traits": "registre respectueux et modeste envers le ministre; intérieur sobre, réservé"
+  },
+  {
+   "who": "Jeanne",
+   "traits": "débit rapide, exclamations, formules affectueuses (cher ami, voilà un homme exact), ordres brefs aux domestiques"
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c10p019",
+   "what": "la voix de Jeanne est entendue avant qu'elle ne soit nommée; Guy la reconnaît sans que le texte précise le locuteur"
+  }
+ ]
+}

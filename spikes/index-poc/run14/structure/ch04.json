@@ -1,0 +1,59 @@
+{"chapter": "c04",
+ "title": "# IV.",
+ "pov": "terza persona, dal punto di vista di Corrado, con qualche sguardo sui servitori",
+ "pov_slips": [
+  {"para": "c04p042", "what": "il narratore descrive un gesto misterioso di Antonio che Corrado non vede"}
+ ],
+ "segments": [
+  {"paras": "c04p001-c04p003", "mode": "real", "note": "Corrado alla finestra, la comitiva se n'è andata"},
+  {"paras": "c04p004-c04p047", "mode": "real", "note": "Antonio tenta di farlo andare a letto; il mazzolino"},
+  {"paras": "c04p048-c04p058", "mode": "real", "note": "Corrado solo davanti al fuoco; prende il mazzolino"},
+  {"paras": "c04p059-c04p060", "mode": "memory", "note": "voce interiore: ricordi delle donne del passato"},
+  {"paras": "c04p061-c04p082", "mode": "real", "note": "la ciocca bionda, Antonio torna, l'alba"}
+ ],
+ "when": {"anchor": "inverno, notte; 'ieri hanno portato un mazzolino'; l'alba chiude il capitolo",
+          "relative": ["Il capitolo segue la notte del capitolo III, dopo che la comitiva se n'è andata; il mazzolino è arrivato il giorno prima."]},
+ "names": [
+  {"name": "il vecchio", "who": "Antonio", "para": "c04p012"},
+  {"name": "il servitore", "who": "Antonio", "para": "c04p008"},
+  {"name": "il signor conte", "who": "Corrado", "para": "c04p027"},
+  {"name": "il giovane", "who": "Corrado", "para": "c04p037"},
+  {"name": "la fantastica Nina", "who": "Nina", "para": "c04p059"},
+  {"name": "la testa canuta", "who": "Antonio", "para": "c04p004"}
+ ],
+ "reveals": [
+  {"para": "c04p061", "what": "tra le viole c'è una ciocca di capelli biondi: il lettore pensa alla ciocca che nel sogno di Domenico era stata recisa a Grazietta"}
+ ],
+ "knowledge": [
+  {"para": "c04p059", "who": "Corrado", "act": "knows", "what": "ricorda le sue donne del passato: Nina, Candida, Angelica, Bice"},
+  {"para": "c04p061", "who": "Corrado", "act": "learns", "what": "trova una ciocca di capelli biondi tra le viole"},
+  {"para": "c04p036", "who": "Antonio", "act": "does not know", "what": "non sa chi ha mandato il mazzolino"},
+  {"para": "c04p072", "who": "Antonio", "act": "does not know", "what": "non sa da chi sia venuto il mazzolino"}
+ ],
+ "secrets": [
+  {"para": "c04p061", "what": "Corrado strappa da solo le viole e trova la ciocca di capelli biondi", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c04p061", "who": "il mazzolino di viole", "change": "is destroyed"}
+ ],
+ "recalls": [
+  {"para": "c04p060", "who": "Corrado", "of": "le donne del passato: Nina, Candida, Angelica, Bice, Fanny", "says": "Nina era bella e Candida gliela fece dimenticare; Fanny ama i fiori e Corrado l'ha amata troppo presto"}
+ ],
+ "threads": [
+  {"para": "c04p036", "act": "opens", "what": "chi ha mandato il mazzolino di viole?"},
+  {"para": "c04p061", "act": "opens", "what": "la ciocca di capelli biondi trovata tra le viole"},
+  {"para": "c04p073", "act": "opens", "what": "Antonio chiederà da chi viene il mazzolino"}
+ ],
+ "unshown": [
+  {"para": "c04p060", "what": "giorni passati con Nina, che la voce ricorda ma il testo non mostra"},
+  {"para": "c04p067", "what": "l'arrivo del mazzolino, avvenuto il giorno prima, non mostrato"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "parla poco, con tono stanco e cupo; la sua voce interiore è ciarliera e ironica"},
+  {"who": "Antonio", "traits": "deferente e ostinato; disobbedisce a mezza voce; mormora che padrone e tiranno sono sinonimi"},
+  {"who": "Proto", "traits": "non parla; è giovane e dorme sulle sedie"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c04p061", "what": "una ciocca bionda in un mazzolino di viole: il testo non dice da chi venga, né collega la ciocca al sogno di c03"}
+ ]}

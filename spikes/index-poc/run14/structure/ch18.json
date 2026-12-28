@@ -1,0 +1,59 @@
+{"chapter": "c18", "title": "XVIII.",
+ "pov": "third person: il conte Germinati (Corrado)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c18p002-c18p028", "mode": "real", "note": "scene at the Circolo, then Corrado walks alone to via Lesmi; no dream or memory marker"}
+ ],
+ "when": {"anchor": "Quella sera (the evening at the Circolo); Aniceto's birthday was domenica passata; Mezz'ora dopo; Era già notte tarda",
+          "relative": ["the Circolo gathering and Corrado's walk to via Lesmi happen the same night, after Aniceto's birthday the Sunday before; the bare trees suggest early spring"]},
+ "names": [
+  {"name": "il conte Germinati", "who": "Corrado", "para": "c18p002"},
+  {"name": "Corrado", "who": "il conte Germinati", "para": "c18p004"},
+  {"name": "conte Germinati", "who": "Corrado", "para": "c18p002"},
+  {"name": "Aniceto", "who": "Aniceto", "para": "c18p004"},
+  {"name": "il Domenichino", "who": "Domenichino", "para": "c18p006"},
+  {"name": "Filiberto", "who": "Filiberto", "para": "c18p011"},
+  {"name": "Felice", "who": "Felicino", "para": "c18p012"},
+  {"name": "Felicino", "who": "Felicino", "para": "c18p013"},
+  {"name": "la tua Grazietta", "who": "Grazietta", "para": "c18p014"},
+  {"name": "Grazietta", "who": "Grazietta", "para": "c18p018"},
+  {"name": "Cristina", "who": "unknown", "para": "c18p023"},
+  {"name": "il visino da madonna", "who": "Grazietta", "para": "c18p018"},
+  {"name": "quel corpo", "who": "unknown", "para": "c18p028"}
+ ],
+ "reveals": [
+  {"para": "c18p028", "what": "Corrado, who looked calm and cheerful at the Circolo, walks alone at night to via Lesmi and secretly watches a lit window in a white house; the cheerfulness and his 'cure' read differently afterwards"}
+ ],
+ "knowledge": [
+  {"para": "c18p014", "who": "unknown speaker", "act": "knows", "what": "Corrado is in love and faithful to Grazietta"},
+  {"para": "c18p018", "who": "Aniceto", "act": "knows", "what": "Grazietta's blonde hair and Madonna-like face, from Corrado's earlier account"},
+  {"para": "c18p015", "who": "Aniceto", "act": "does not know", "what": "that Corrado turns pale at the mention of Felicino's love"},
+  {"para": "c18p028", "who": "il conte Germinati", "act": "acts on", "what": "walks to via Lesmi to watch the lit window of the white house"}
+ ],
+ "secrets": [
+  {"para": "c18p028", "what": "Corrado goes alone from the Circolo to via Lesmi, climbs a hedge into a field and watches a window at night", "seen_by": []}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c18p018", "who": "Aniceto", "of": "Corrado's earlier telling of Grazietta's blonde hair in the famous hairdresser's shop", "says": "Corrado described Grazietta's blonde hair and her Madonna-like little face"}
+ ],
+ "threads": [
+  {"para": "c18p017", "act": "opens", "what": "Aniceto's 'innamorata' for Corrado, which Corrado does not yet know what to do with"},
+  {"para": "c18p014", "act": "opens", "what": "Felicino's absence, implied to be a rival's love for the same circle"},
+  {"para": "c18p028", "act": "opens", "what": "the lit window in the white house on via Lesmi and who stands at it"}
+ ],
+ "unshown": [
+  {"para": "c18p011", "what": "the Corrado of better times, as the friends remember him"},
+  {"para": "c18p018", "what": "Corrado's earlier telling of the blonde hair in the famous hairdresser's shop"},
+  {"para": "c18p014", "what": "Corrado's earlier fidelity to Grazietta"}
+ ],
+ "voice": [
+  {"who": "il conte Germinati", "traits": "quick, witty, plays with words and banter; in conversation short and light, even when hiding feeling"},
+  {"who": "Aniceto", "traits": "pun-maker (bisticci), tries to be clever, vain about his wordplay, speaks in playful wordplay"},
+  {"who": "Domenichino", "traits": "laconic, one-word answers, yawns"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c18p014", "what": "the speaker of this paragraph is not named; the text does not say who answers Corrado"},
+  {"para": "c18p028", "what": "the figure at the window is not named and the text does not say whose house it is; Grazietta's house is only implied"}
+ ]}

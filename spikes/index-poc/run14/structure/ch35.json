@@ -1,0 +1,56 @@
+{"chapter": "c35", "title": "XXXV.",
+ "pov": "Corrado's reading of Agnese's letter; the letter's own voice is Agnese's (first person)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c35p001", "mode": "real", "note": "chapter heading and frame: 'Seconda lettera di Agnese al signor conte'"},
+  {"paras": "c35p002", "mode": "letter", "note": "first line of the letter, opened with '«'"},
+  {"paras": "c35p003", "mode": "real", "note": "narrator's parenthesis: Corrado drops the letter, reads it aloud to himself"},
+  {"paras": "c35p004-c35p011", "mode": "letter", "note": "the letter's full text, ending in the signature 'AGNESE'"}
+ ],
+ "when": {"anchor": "'Ieri ho fatto un furto' (c35p009): the theft of the portrait was yesterday; 'alcuni mesi' (c35p008): a few months of honest living",
+          "relative": ["after Corrado's walk under Agnese's windows and his prediction that she would write 'domani' (ch34, c34p046)", "the letter is the one Corrado predicted, so it follows ch34"]},
+ "names": [
+  {"name": "il signor conte", "who": "Corrado", "para": "c35p001"},
+  {"name": "povero Corrado", "who": "Corrado", "para": "c35p007"},
+  {"name": "la cortigiana", "who": "Agnese", "para": "c35p004"},
+  {"name": "la sua disgraziata sorella", "who": "Agnese", "para": "c35p010"},
+  {"name": "AGNESE", "who": "Agnese", "para": "c35p011"},
+  {"name": "tuo figlio", "who": "il figlio", "para": "c35p010"}
+ ],
+ "reveals": [
+  {"para": "c35p006", "what": "Agnese says she is the mother of the child and that Corrado is its father; the child is not 'lost' to Corrado, and it is her who will restore the father to it"},
+  {"para": "c35p007", "what": "Agnese and Grazietta are half-sisters, sharing a mother and two different fathers"},
+  {"para": "c35p007", "what": "Agnese writes that she seeks a world where 'la bellezza non sia tanto vicina alla vergogna' and that she expects one day to leave her child; the letter implies her own death"}
+ ],
+ "knowledge": [
+  {"para": "c35p003", "who": "Corrado", "act": "does not know", "what": "where Agnese is going; he thinks she will not leave Milan"},
+  {"para": "c35p003", "who": "Corrado", "act": "learns", "what": "that Agnese has resolved to leave and go far away"},
+  {"para": "c35p006", "who": "Agnese", "act": "knows", "what": "Corrado's thoughts, read in them"},
+  {"para": "c35p010", "who": "Grazietta", "act": "knows", "what": "everything (as Agnese tells it), and follows Agnese"}
+ ],
+ "secrets": [
+  {"para": "c35p009", "what": "Agnese stole a portrait of Corrado from his salon", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c35p007", "who": "Grazietta", "change": "dies"},
+  {"para": "c35p002", "who": "Agnese", "change": "leaves for good (has resolved to go far away)"},
+  {"para": "c35p008", "who": "Agnese", "change": "sells her clothes and jewels"}
+ ],
+ "recalls": [
+  {"para": "c35p010", "who": "Agnese", "of": "her leaving Grazietta at her grave for a moment", "says": "she left Grazietta there a moment, and now Grazietta knows all and follows her"}
+ ],
+ "threads": [
+  {"para": "c35p002", "act": "opens", "what": "Agnese's departure to a distant place"},
+  {"para": "c35p006", "act": "opens", "what": "Agnese's promise that Corrado will be restored to the child, and that he should wait for the day his heart opens"},
+  {"para": "c35p010", "act": "opens", "what": "Corrado's possible visit to Grazietta's grave, where Agnese asks him to pass on a message"}
+ ],
+ "unshown": [
+  {"para": "c35p002", "what": "Corrado's silence or refusal to Agnese's earlier request, which she says she waited for ('Ti ho aspettato')"},
+  {"para": "c35p005", "what": "Corrado's earlier argument that Agnese has no right to be believed, which she answers ('Hai ragione')"}
+ ],
+ "voice": [
+  {"who": "Agnese", "traits": "lyrical and elevated register, aphoristic turns ('la virtù tanto cara alla morte'), self-deprecating, addresses Corrado as 'tu' and signs 'AGNESE'"},
+  {"who": "Corrado", "traits": "in this chapter only his one line is quoted: 'Non si muoverà da Milano', said with a mocking tone ('beffardo accento')"}
+ ],
+ "draft": [],
+ "oddities": []}

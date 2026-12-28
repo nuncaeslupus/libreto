@@ -1,0 +1,65 @@
+{"chapter": "c20",
+ "title": "# XX",
+ "pov": "third person, close to Guy de Vieuvicq (the narrator enters Jeanne's thoughts in c20p017-c20p018)",
+ "pov_slips": [
+  {"para": "c20p017", "what": "Jeanne's own thoughts: 'Pour la première fois, elle comparait son ami d'enfance'"},
+  {"para": "c20p018", "what": "Jeanne's inner character and desires, narrated from inside her"}
+ ],
+ "segments": [
+  {"paras": "c20p001-c20p001", "mode": "real", "note": "opening state of Guy, fever not of gold"},
+  {"paras": "c20p002-c20p002", "mode": "dream", "note": "'il rêva même que son père, bien vivant' marks a dream, then he wakes"},
+  {"paras": "c20p002-c20p002", "mode": "fear", "note": "'Une crainte mortelle' of arriving too late"},
+  {"paras": "c20p008-c20p008", "mode": "imagined", "note": "Jeanne's imagined reply, in Guy's fear"},
+  {"paras": "c20p003-c20p030", "mode": "real", "note": "present action in the salon, after the discovery"}
+ ],
+ "when": {"anchor": "'A partir de ce jour' (c20p001); 'la veille du succès' (c20p001); no day numbers given",
+          "relative": ["After Guy's discovery (c20p009 'après sa découverte'), before his invention succeeds (c20p001 'à la veille du succès'), and while lord Mawbray's engagement to Jeanne is still only expected (c20p003)."]},
+ "names": [
+  {"name": "Jeannette", "who": "Jeanne", "para": "c20p023"},
+  {"name": "vieux Guy", "who": "Guy de Vieuvicq", "para": "c20p024"},
+  {"name": "la châtelaine de Vieuvicq", "who": "Jeanne", "para": "c20p003"},
+  {"name": "le sportsman", "who": "lord Mawbray", "para": "c20p028"},
+  {"name": "le Gascon", "who": "Javerlhac", "para": "c20p029"},
+  {"name": "lady Mawbray", "who": "Jeanne", "para": "c20p003"}
+ ],
+ "reveals": [
+  {"para": "c20p009", "what": "Guy has made a discovery that will bring his fortune, which changes how his poverty and silence read"},
+  {"para": "c20p002", "what": "Guy's father is dead, shown by the dream of him 'bien vivant'"}
+ ],
+ "knowledge": [
+  {"para": "c20p005", "who": "madame de Rambure", "act": "knows", "what": "that Guy has a real influence on Jeanne"},
+  {"para": "c20p007", "who": "Guy de Vieuvicq", "act": "knows", "what": "that Jeanne is destined to another man, and he had accepted it"},
+  {"para": "c20p011", "who": "Jeanne", "act": "learns", "what": "that Guy is radiant this evening"},
+  {"para": "c20p016", "who": "Jeanne", "act": "learns", "what": "the allusion in Guy's words about the change in him"},
+  {"para": "c20p017", "who": "Jeanne", "act": "knows", "what": "that Guy surpasses the men she has met, and that she would trust him with her life"},
+  {"para": "c20p025", "who": "Javerlhac", "act": "learns", "what": "that Guy has changed: 'la seconde manière de Vieuvicq'"}
+ ],
+ "secrets": [
+  {"para": "c20p009", "what": "Guy hides from the others that something has changed in him", "seen_by": ["Jeanne", "the guests at madame de Rambure's"]}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c20p022", "who": "Guy de Vieuvicq", "of": "childhood evening greetings with Jeanne", "says": "they used to say 'bonsoir' to each other as children"},
+  {"para": "c20p017", "who": "Jeanne", "of": "her childhood friendship with Guy", "says": "Guy is her friend since childhood ('ami d'enfance')"}
+ ],
+ "threads": [
+  {"para": "c20p007", "act": "opens", "what": "Guy must speak to Jeanne about his feelings: 'le jour approchait où il faudrait parler'"},
+  {"para": "c20p009", "act": "opens", "what": "Guy's apparatus, the work from which his fortune must come, is not finished yet"},
+  {"para": "c20p029", "act": "opens", "what": "Javerlhac has not decided whether to bet on Nice-Girl in England"},
+  {"para": "c20p028", "act": "opens", "what": "Nice-Girl will race in England in a few weeks"}
+ ],
+ "unshown": [
+  {"para": "c20p009", "what": "Guy's discovery, referred to as already happened ('après sa découverte')"},
+  {"para": "c20p020", "what": "Rochetorte's dinner with a duchess the evening before, referred to but not shown"}
+ ],
+ "voice": [
+  {"who": "Guy de Vieuvicq", "traits": "formal, short replies, sentimental; calls Jeanne 'Jeannette' in the old way"},
+  {"who": "Jeanne", "traits": "light, direct questions; uses 'vieux Guy' and 'Bonsoir' affectionately"},
+  {"who": "Javerlhac", "traits": "teasing, talkative, Gascon; uses 'mon cher lord' and wit about betting"},
+  {"who": "lord Mawbray", "traits": "cold, laconic in speech; speaks of his horse with pride"}
+ ],
+ "draft": [
+  {"para": "c20p001", "what": "the chapter heading reads 'XX', a placeholder rather than a title"}
+ ],
+ "oddities": []
+}

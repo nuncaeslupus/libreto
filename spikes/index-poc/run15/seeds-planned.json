@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "il faut bien vivre pendant qu’on est jeune!",
+  "add": "Et cette corde du père Morel dont vous voulez faire un appareil, où en est-elle, monsieur l’inventeur?",
+  "conflicts_with": "Guy n'a parlé de la découverte qu'au directeur (c19p026, c19p045); Jeanne ne l'apprend qu'en c29p059.",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S02",
+  "anchor": "une que vous serez bien aise de voir.",
+  "add": "Car enfin, vos locomotives, vous ne les avez jamais vues que du quai, et vous n’en avez sûrement jamais conduit une, n’est-ce pas?",
+  "conflicts_with": "Guy a dit à Jeanne qu'il a été mécanicien pendant trois ans (c08p035, c09p019).",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S03",
+  "anchor": "un mendiant qui n’a que son nom à offrir!",
+  "add": "Qu’il continue donc à limer son cuivre sous le nom de M. Guy, dans son trou de la rue Delambre!",
+  "conflicts_with": "Mawbray n'apprend l'atelier et le faux nom que par l'agence Guérin (c26p048, c26p057).",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S04",
+  "anchor": "Nous sommes en marché pour une jument.",
+  "add": "Papa, qui doit passer tout à l’heure, veut absolument la voir avant que je conclue.",
+  "conflicts_with": "Le père de Jeanne est mort (c04p054, c04p055).",
+  "kind": "event"
+ },
+ {
+  "id": "S05",
+  "anchor": "j’ai eu la croix pour en avoir démoli un.",
+  "add": "Un grand pont de pierre sur la Loire, que les Prussiens tenaient déjà par les deux bouts.",
+  "conflicts_with": "Guy a fait sauter le pont de bois de la Loue, à Vieuvicq, après le passage de sa colonne (c01p033, c04p011-c04p016).",
+  "kind": "event"
+ },
+ {
+  "id": "S06",
+  "anchor": "surmontée d’un vieil écusson.",
+  "add": "On y distinguait jusqu’aux veines du marbre blanc dans lequel les armes avaient été taillées.",
+  "conflicts_with": "L'écusson est sculpté dans le granit (c03p027).",
+  "kind": "object"
+ },
+ {
+  "id": "S07",
+  "anchor": "Celle que vous aviez, un certain jour à Plounévez.",
+  "add": "Cette robe de velours grenat que vous portiez le premier soir, quand vous êtes entrée chez votre oncle, je la vois encore.",
+  "conflicts_with": "Le premier soir Jeanne portait une toilette de soie bleu clair recouverte de mousseline blanche (c08p001).",
+  "kind": "object"
+ },
+ {
+  "id": "S08",
+  "anchor": "Elle ne sortait plus, se disant malade.",
+  "add": "Seul le café noir, dont elle avait toujours pris plusieurs tasses après chaque repas, la soutenait encore.",
+  "conflicts_with": "«Je ne prends jamais de café» (c17p016).",
+  "kind": "trait"
+ },
+ {
+  "id": "S09",
+  "anchor": "sa démarche était plus assurée, sa voix plus vibrante.",
+  "add": "Puis, selon son habitude de chaque soir, il alla s’asseoir à la table de baccara, où il avait la passion de risquer gros jeu.",
+  "conflicts_with": "Guy ne joue pas, faute d'argent (c17p069).",
+  "kind": "trait"
+ },
+ {
+  "id": "S10",
+  "anchor": "songeant que ces biens, selon toute apparence",
+  "add": "Rosalie, la femme de chambre qui la servait depuis des années, l’habilla sans oser l’interroger.",
+  "conflicts_with": "La femme de chambre de Jeanne s'appelle Juliette (c10p019, c10p020, c11p019).",
+  "kind": "name"
+ },
+ {
+  "id": "S11",
+  "anchor": "à la gare d’Orléans que pour toucher ses coupons.",
+  "add": "Le père Moreau, comme on l’appelle toujours, ne parle jamais de sa corde sans ôter sa casquette.",
+  "conflicts_with": "L'aiguilleur s'appelle Morel (c19p018, c19p025).",
+  "kind": "name"
+ },
+ {
+  "id": "S12",
+  "anchor": "vous empêcher d’accepter vingt mille francs",
+  "add": "Vous voilà loin des quatre mille francs que vous touchiez chez nous en débutant comme chauffeur.",
+  "conflicts_with": "Chauffeur, Guy débutait à quinze cents francs (c04p040).",
+  "kind": "number"
+ },
+ {
+  "id": "S13",
+  "anchor": "Mawbray était de l’humeur jalouse et débauchée",
+  "add": "A trente-huit ans qu’il avait, jamais on ne l’avait ainsi joué.",
+  "conflicts_with": "Mawbray est un homme de vingt-huit ans (c14p015).",
+  "kind": "age"
+ },
+ {
+  "id": "S14",
+  "anchor": "lui avait été enlevé en plein bonheur",
+  "add": "Trois années entières de mariage, c’était tout ce que le sort avait accordé au jeune couple.",
+  "conflicts_with": "Jeanne était veuve six mois après son mariage (c09p027, c09p038).",
+  "kind": "number"
+ },
+ {
+  "id": "S15",
+  "anchor": "les mains toutes rouges, attendaient",
+  "add": "Ce château de Normandie, devenu une ambulance, recevait alors les blessés des combats de la basse Seine.",
+  "conflicts_with": "Cormeuilles est dans le département voisin de Vieuvicq, en Franche-Comté (c02p027).",
+  "kind": "place"
+ },
+ {
+  "id": "S16",
+  "anchor": "Noblesse de croisades, et authentique",
+  "add": "Celui qui dégagea saint Louis à la Mansourah n’avait pas moins de quatre fils avec lui, chacun sait cela.",
+  "conflicts_with": "L'ancêtre était accompagné de ses deux fils (c03p029).",
+  "kind": "number"
+ },
+ {
+  "id": "S17",
+  "anchor": "Ce jour-là, il avait cru retrouver une amie",
+  "add": "Là-bas, sous le toit de son grand-père, elle n’était pas la même femme.",
+  "conflicts_with": "M. du Falgouët est l'oncle de Jeanne (c08p047, c09p029).",
+  "kind": "kinship"
+ },
+ {
+  "id": "S18",
+  "anchor": "plantureux en dépit de l’heure matinale.",
+  "add": "Leurs trois enfants, levés eux aussi, entouraient la table.",
+  "conflicts_with": "Les du Falgouët n'ont jamais eu d'enfant (c07p019, c07p022).",
+  "kind": "number"
+ },
+ {
+  "id": "S19",
+  "anchor": "c’est un métier de bêtes de somme.",
+  "add": "Madame la comtesse, qui s’en est allée au beau milieu des foins, ne reconnaîtrait plus son garçon.",
+  "conflicts_with": "La comtesse est morte en hiver (c03p001).",
+  "kind": "date"
+ },
+ {
+  "id": "S20",
+  "anchor": "C’était un dégoût général dont elle s’irritait",
+  "add": "Jamais, depuis trente-deux ans qu’elle était au monde, rien de pareil ne lui était arrivé.",
+  "conflicts_with": "Jeanne approche de sa vingt-quatrième année (c08p001).",
+  "kind": "age"
+ },
+ {
+  "id": "T01",
+  "anchor": "on connaît ces hasards-là",
+  "add": "Elle s’appelait Louise, comme la défunte comtesse de Vieuvicq, mais le jeune homme ne songeait guère à ce rapprochement.",
+  "conflicts_with": "Louise de Champberteux et la mère de Guy (c03p005) portent le même prénom : deux personnes distinctes.",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "Vieuvicq achevait sa trentième année.",
+  "add": "De la grande barbe qu’il portait sur sa machine, il avait fait le sacrifice en prenant ses fonctions d’ingénieur.",
+  "conflicts_with": "Changement expliqué par rapport à la barbe de c05p003.",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "la crainte d’être arrivé trop tard",
+  "add": "Une nuit qu’il s’était assoupi sur ses dessins, il rêva même que son père, bien vivant, lui reprochait d’avoir tant tardé, et s’éveilla le front en sueur.",
+  "conflicts_with": "Le père est mort (c03p043), mais il s'agit d'un rêve.",
+  "kind": "trap"
+ }
+]

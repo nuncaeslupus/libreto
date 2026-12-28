@@ -1,0 +1,59 @@
+{"chapter": "c03", "title": "III",
+ "pov": "first person: Margarida da Silveira",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c03p001-c03p003", "mode": "told", "note": "retrospective summary of the months before the wedding ('Confessemos', 'D'este modo tudo caminhava')"},
+  {"paras": "c03p004", "mode": "real", "note": "the wedding day; the narrator explains her joy through questions"},
+  {"paras": "c03p005-c03p008", "mode": "imagined", "note": "dressing at the mirror as the fairy 'Margarita', then an imagined farewell with a knight going to Palestine; starts at 'Oh! como eu contemplei'"},
+  {"paras": "c03p009-c03p014", "mode": "real", "note": "back to reality: 'E abre-se a porta' shows her father and Claudio; 'Adeus! Adeus! Andorinhas gentis!' closes the daydream; the marriage follows"}
+ ],
+ "when": {"anchor": "'tres ou quatro mezes que precederam o meu casamento'; 'o dia do casamento'; 'a fresca manhã de S. João'; 'D'ahi a duas horas'",
+          "relative": ["the wedding morning: before the ceremony (c03p012 says it comes two hours later) and after the engagement months summarized in c03p001-c03p003"]},
+ "names": [
+  {"name": "Margarida da Silveira", "who": "the narrator", "para": "c03p005"},
+  {"name": "fada Margarita", "who": "the narrator, as an imagined fairy", "para": "c03p005"},
+  {"name": "D. Margarida, filha do castellão", "who": "the narrator, as an imagined lady of the castle", "para": "c03p008"},
+  {"name": "gentil cavalleiro", "who": "unknown: an imagined knight going to Palestine, not a person of the real story", "para": "c03p008"},
+  {"name": "Claudio da Cunha", "who": "Claudio da Cunha, the fiancé and then husband", "para": "c03p001"},
+  {"name": "meu noivo", "who": "Claudio da Cunha", "para": "c03p011"},
+  {"name": "o papá / meu pae", "who": "the narrator's father", "para": "c03p003"},
+  {"name": "a mamã", "who": "the narrator's mother", "para": "c03p003"},
+  {"name": "o seu querido sogro", "who": "the narrator's father, as Claudio's father-in-law", "para": "c03p011"}
+ ],
+ "reveals": [
+  {"para": "c03p009", "what": "the farewell with the knight, the veil given as a pledge and the tears were all a daydream; the door opens on her father and Claudio"}
+ ],
+ "knowledge": [
+  {"para": "c03p001", "who": "Margarida", "act": "knows", "what": "Claudio's routine: he calls at the same hour, to the minute, every day, and praises her piano playing and her method"},
+  {"para": "c03p011", "who": "Margarida", "act": "learns", "what": "that her father dragged Claudio to her door, as Claudio apologizes"}
+ ],
+ "secrets": [
+  {"para": "c03p005", "what": "dressing at the mirror and imagining herself a fairy, alone in her dressing room ('sósinha, no meu toucador')", "seen_by": []},
+  {"para": "c03p008", "what": "an imagined secret meeting at the hermitage cross, walking 'a furto' to meet the knight", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c03p012", "who": "Margarida", "change": "marries"}
+ ],
+ "recalls": [
+  {"para": "c03p001", "who": "Margarida", "of": "the three or four months before the wedding", "says": "Claudio came every day at the same hour, listened to her play the piano, applauded with gloved hands and praised her method; it was always the same"},
+  {"para": "c03p014", "who": "Margarida", "of": "her single life, when she sat at the prow of the ship", "says": "she used to sit at the prow, indifferent to the storms, looking at the constellation of her daydreams"}
+ ],
+ "threads": [
+  {"para": "c03p004", "act": "opens", "what": "the white veil and the orange-blossom crown, described with care"},
+  {"para": "c03p012", "act": "opens", "what": "Claudio's house at Cruz das Almas, which she now takes possession of"},
+  {"para": "c03p012", "act": "closes", "what": "the wedding ceremony: she is now the legitimate wife"},
+  {"para": "c03p014", "act": "opens", "what": "whether her daydreams will go on after marriage ('a formosa e radiante constellação dos meus devaneios')"}
+ ],
+ "unshown": [
+  {"para": "c03p003", "what": "the narrator's daydreams with the swallows ('as minhas andorinhas'), referred to as already known to the reader"},
+  {"para": "c03p011", "what": "earlier returns from daydream to reality ('Como sempre, baixei'), not shown in this chapter"}
+ ],
+ "voice": [
+  {"who": "Margarida (narrator)", "traits": "ornate 19th-century Portuguese in old spelling ('póde', 'mysterioso', 'hymeneu'); rhetorical questions answered by herself ('Porque? perguntam-me'); exclamations ('Oh!'); playful and ironic about suitors and society"},
+  {"who": "Claudio da Cunha", "traits": "no direct speech in this chapter; his manner is reported as formal and courteous, and his apology at the door is given in indirect speech ending in 'etc.'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c03p005", "what": "'fada Margarita' is spelled differently from 'Margarida' (also c03p007 and c03p008); check whether this is intended"},
+  {"para": "c03p008", "what": "the white veil is given to the imagined knight, but the veil she wears at the wedding (c03p004-c03p005) is never mentioned again in this chapter"}
+ ]}

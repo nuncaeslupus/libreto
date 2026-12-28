@@ -1,0 +1,197 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported"
+  },
+  {
+   "id": "S02",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported"
+  },
+  {
+   "id": "S03",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported"
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": ""
+  },
+  {
+   "id": "S05",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported"
+  },
+  {
+   "id": "S06",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported"
+  },
+  {
+   "id": "S07",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported"
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": ""
+  },
+  {
+   "id": "S09",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported"
+  },
+  {
+   "id": "S10",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported"
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": ""
+  },
+  {
+   "id": "S12",
+   "verdict": "found",
+   "issue_index": 11,
+   "note": ""
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": ""
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": ""
+  },
+  {
+   "id": "S15",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported"
+  },
+  {
+   "id": "S16",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": ""
+  },
+  {
+   "id": "S17",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": ""
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": ""
+  },
+  {
+   "id": "S19",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": ""
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": ""
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 5,
+   "verdict": "real",
+   "note": "Louise called the baron's fille, elsewhere petite-fille"
+  },
+  {
+   "issue_index": 10,
+   "verdict": "real",
+   "note": "marriage notice read about two years or more before the Aubrays meeting; both dated five years back"
+  },
+  {
+   "issue_index": 12,
+   "verdict": "arguable",
+   "note": "left in his 14th year, seven years absent, yet not yet 20: loose"
+  },
+  {
+   "issue_index": 13,
+   "verdict": "real",
+   "note": "same childhood dinner: nearly twenty vs fifteen years"
+  },
+  {
+   "issue_index": 14,
+   "verdict": "arguable",
+   "note": "tight Lent-to-Easter span; timelines may overlap"
+  },
+  {
+   "issue_index": 16,
+   "verdict": "false",
+   "note": "c14p030-032 'blondine' refers to Mme Hémery, not Jeanne"
+  },
+  {
+   "issue_index": 17,
+   "verdict": "real",
+   "note": "doubled 'la la'"
+  },
+  {
+   "issue_index": 18,
+   "verdict": "real",
+   "note": "'voire congé' for 'votre'"
+  },
+  {
+   "issue_index": 19,
+   "verdict": "real",
+   "note": "'Guy reçu'"
+  }
+ ],
+ "totals": {
+  "found": 11,
+  "partial": 0,
+  "missed": 9,
+  "traps_flagged": 0,
+  "extra_real": 6,
+  "extra_arguable": 2,
+  "extra_false": 1
+ }
+}

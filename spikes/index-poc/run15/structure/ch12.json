@@ -1,0 +1,66 @@
+{"chapter": "c12",
+ "title": "XII",
+ "pov": "third person close: Guy Vieuvicq",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c12p001-c12p003", "mode": "real", "note": "return home after the shopping outing with Jeanne"},
+  {"paras": "c12p004", "mode": "memory", "note": "marked by 'Là-bas' and 'Ce jour-là': the Plounévez excursion recalled"},
+  {"paras": "c12p005-c12p013", "mode": "real", "note": "evening at home with Françoise"},
+  {"paras": "c12p014-c12p016", "mode": "real", "note": "in the study, before the portrait of his father"},
+  {"paras": "c12p017", "mode": "dream", "note": "'Il avait fait un rêve': a wish in dream form, the name he would like to call Jeanne"},
+  {"paras": "c12p018-c12p025", "mode": "real", "note": "next morning: work at night, then the letter with the menu"}
+ ],
+ "when": {"anchor": "'ces trois heures passées avec Jeanne' (the same day); 'Le lendemain matin'; 'le courrier de neuf heures'; 'jusqu'à une heure avancée de la nuit'; 'jeudi soir'",
+          "relative": ["The evening of c12p001-c12p016 comes after the shopping outing with Jeanne of c12p002, which the text places earlier the same day.", "The menu of c12p020 arrives the morning after, so c12p019-c12p025 come after the evening of the outing.", "The promised meeting of c12p021 is set for the Thursday after this letter; the chapter does not say which day this is."]},
+ "names": [
+  {"name": "monsieur Guy", "who": "Guy Vieuvicq", "para": "c12p007"},
+  {"name": "Vieuvicq", "who": "Guy Vieuvicq", "para": "c12p001"},
+  {"name": "la vieille Franc-Comtoise", "who": "Françoise", "para": "c12p007"},
+  {"name": "la comtesse", "who": "madame la comtesse (Guy's mother, implied by 'ne reconnaîtrait plus son garçon')", "para": "c12p009"},
+  {"name": "le comte", "who": "M. le comte (Guy's father, implied)", "para": "c12p011"},
+  {"name": "le fameux lord", "who": "lord Mawbray", "para": "c12p002"},
+  {"name": "le charbonnier d'en bas", "who": "unknown", "para": "c12p013"},
+  {"name": "votre amie", "who": "Jeanne (self-reference in her note)", "para": "c12p021"},
+  {"name": "Étrange créature, composée de deux femmes", "who": "Jeanne (Guy's view of her)", "para": "c12p022"}
+ ],
+ "reveals": [
+  {"para": "c12p011", "what": "Guy's parents, the count and countess, are dead, and the château is now closed to the poor; this changes how Guy's return to Vieuvicq reads"}
+ ],
+ "knowledge": [
+  {"para": "c12p002", "who": "Guy Vieuvicq", "act": "does not know", "what": "lord Mawbray and the mare Nice-Girl and her Chantilly race"},
+  {"para": "c12p020", "who": "Guy Vieuvicq", "act": "learns", "what": "that Jeanne sent the menu and thinks of his solitary dinner"},
+  {"para": "c12p022", "who": "Jeanne", "act": "knows", "what": "Guy's discouragement, which she guessed from his absence"}
+ ],
+ "secrets": [
+  {"para": "c12p017", "what": "Guy's secret wish to call Jeanne by another name, said only under his breath", "seen_by": []},
+  {"para": "c12p019", "what": "Guy works alone late into the night at his drawings to escape his thoughts of Jeanne", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c12p009", "who": "madame la comtesse", "change": "dies"},
+  {"para": "c12p011", "who": "M. le comte", "change": "dies"},
+  {"para": "c12p011", "who": "madame la comtesse", "change": "dies"},
+  {"para": "c12p014", "who": "Guy's father", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c12p004", "who": "Guy Vieuvicq", "of": "the excursion through the landes of Plounévez with Jeanne", "says": "that day he believed he had found a friend again; Jeanne then wore a medallion of animal hair"},
+  {"para": "c12p002", "who": "Guy Vieuvicq", "of": "the time Jeanne made a sign to lord Mawbray at the shopping outing", "says": "Jeanne was surprised that Guy did not know the lord or the mare Nice-Girl"}
+ ],
+ "threads": [
+  {"para": "c12p021", "act": "opens", "what": "a promise to meet Jeanne on Thursday evening"},
+  {"para": "c12p025", "act": "opens", "what": "whether Guy goes to Jeanne as he has now decided"},
+  {"para": "c12p004", "act": "opens", "what": "the medallion of animal hair that Jeanne wears, which Guy would like to tear from her"},
+  {"para": "c12p006", "act": "opens", "what": "whether lord Mawbray is with Jeanne, asked only as speculation"},
+  {"para": "c12p018", "act": "opens", "what": "Guy's decision not to return to rue de Varenne, and whether he can keep it"}
+ ],
+ "unshown": [
+  {"para": "c12p002", "what": "the three hours spent with Jeanne in Paris, and the shopping, shown only through Guy's memory"},
+  {"para": "c12p004", "what": "the excursion through the landes of Plounévez, referred to as already told"}
+ ],
+ "voice": [
+  {"who": "Françoise", "traits": "Franc-Comtois servant; familiar and direct; exclamations such as 'Las moi!' and 'Maudit pays!'; 'pour sûr', 'quasiment'; calls Guy monsieur and speaks to him as to a boy"},
+  {"who": "Guy Vieuvicq", "traits": "formal, measured speech; addresses Françoise with tu, and she answers with vous; inner voice in long self-questioning sentences, with exclamations"},
+  {"who": "Jeanne", "traits": "polite, affectionate written note with a mild ironic edge ('votre amie pense au dîner que vous faites tout seul'); no direct speech in this chapter"}
+ ],
+ "draft": [],
+ "oddities": []
+}

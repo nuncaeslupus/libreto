@@ -1,0 +1,201 @@
+{
+ "chapter": "c12",
+ "title": "# XII.",
+ "pov": "terza persona, dal punto di vista di Corrado, con qualche commento del narratore su Agnese",
+ "pov_slips": [
+  {
+   "para": "c12p062",
+   "what": "il narratore dice che la ciancia di Agnese aveva uno scopo, che Corrado non comprende"
+  }
+ ],
+ "segments": [
+  {
+   "paras": "c12p001-c12p018",
+   "mode": "real",
+   "note": "Antonio riferisce che Grazietta è partita; Corrado va da Agnese"
+  },
+  {
+   "paras": "c12p019-c12p039",
+   "mode": "real",
+   "note": "a via Solferino: Corrado e Agnese si affrontano"
+  },
+  {
+   "paras": "c12p040-c12p040",
+   "mode": "told",
+   "note": "Corrado racconta la propria vita e come ha visto Grazietta"
+  },
+  {
+   "paras": "c12p041-c12p048",
+   "mode": "real",
+   "note": "risposte di Agnese"
+  },
+  {
+   "paras": "c12p049-c12p049",
+   "mode": "told",
+   "note": "il discorso di Corrado sul debito e sulla buona azione"
+  },
+  {
+   "paras": "c12p050-c12p094",
+   "mode": "real",
+   "note": "scontro tra Corrado e Agnese; la rivelazione finale"
+  }
+ ],
+ "when": {
+  "anchor": "'poco manca alle due'; Grazietta ha sloggiato 'stamane'; 'in febbraio ... il bel sole d'oggi'",
+  "relative": [
+   "Il capitolo segue c11 nello stesso giorno: Corrado va in via Solferino dopo la visita di Antonio alla casa di Grazietta."
+  ]
+ },
+ "names": [
+  {
+   "name": "il giovinastro",
+   "who": "Corrado",
+   "para": "c12p047"
+  },
+  {
+   "name": "il vecchio che si nasconde",
+   "who": "Corrado",
+   "para": "c12p045"
+  },
+  {
+   "name": "la cortigiana",
+   "who": "la signora Agnese",
+   "para": "c12p070"
+  },
+  {
+   "name": "la bella",
+   "who": "la signora Agnese",
+   "para": "c12p023"
+  },
+  {
+   "name": "la signorina",
+   "who": "Grazietta",
+   "para": "c12p010"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c12p094",
+   "what": "Grazietta è la sorella di Agnese: la gelosia e la cura di Agnese per la ragazza si leggono in altro modo, e il detto amica di c09 è falso"
+  },
+  {
+   "para": "c12p040",
+   "what": "Corrado dice di avere avuto una sorella morta giovane: un parallelo con Grazietta, e una famiglia di cui non sa nulla"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c12p018",
+   "who": "Corrado",
+   "act": "knows",
+   "what": "sa dove è andata Grazietta"
+  },
+  {
+   "para": "c12p043",
+   "who": "la signora Agnese",
+   "act": "knows",
+   "what": "sa tutto della storia tra Corrado e Grazietta"
+  },
+  {
+   "para": "c12p094",
+   "who": "Corrado",
+   "act": "learns",
+   "what": "apprende che Grazietta è sorella di Agnese"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c12p094",
+   "what": "il legame di sorellanza tra Agnese e Grazietta, tenuto nascosto",
+   "seen_by": []
+  }
+ ],
+ "states": [
+  {
+   "para": "c12p010",
+   "who": "Grazietta",
+   "change": "leaves for good"
+  },
+  {
+   "para": "c12p049",
+   "who": "la donna di Corrado",
+   "change": "leaves for good"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c12p040",
+   "who": "Corrado",
+   "of": "il giorno in cui vide Grazietta vendere i capelli",
+   "says": "essa vendeva i capelli per pochi scudi per seppellire la madre, e Corrado si sentì povero"
+  },
+  {
+   "para": "c12p049",
+   "who": "Corrado",
+   "of": "le notti d'orgia",
+   "says": "fra le creature dell'orgia, Grazietta stava al suo fianco, pallida e vereconda"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c12p013",
+   "act": "opens",
+   "what": "la troverò: Corrado va a cercare Grazietta"
+  },
+  {
+   "para": "c12p038",
+   "act": "closes",
+   "what": "dov'è Grazietta? è in casa di Agnese"
+  },
+  {
+   "para": "c12p073",
+   "act": "opens",
+   "what": "Corrado vedrà lui Grazietta"
+  },
+  {
+   "para": "c12p077",
+   "act": "opens",
+   "what": "Agnese penserà a Grazietta"
+  },
+  {
+   "para": "c12p094",
+   "act": "opens",
+   "what": "Agnese chiede a Corrado di non dire nulla a Grazietta"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c12p040",
+   "what": "l'orgia da cui Corrado è uscito una mattina, citata ma non mostrata"
+  },
+  {
+   "para": "c12p049",
+   "what": "il trastullo spezzato, la donna di Corrado, citata ma non mostrata"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Corrado",
+   "traits": "discorso solenne e autoaccusatorio; frasi lunghe; si presenta come vecchio sotto la scorza del giovinastro"
+  },
+  {
+   "who": "la signora Agnese",
+   "traits": "beffarda e spigliata; sigarette e fiammiferi; ride in modo nervoso; battute su parafulmini e Milano"
+  },
+  {
+   "who": "Antonio",
+   "traits": "risponde con brevità e con silenzi; gesti muti"
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c12p040",
+   "what": "Grazietta vende i capelli per pochi scudi per seppellire la madre; in c13p023 Grazietta ha ricevuto venti lire per i capelli: da controllare"
+  },
+  {
+   "para": "c12p094",
+   "what": "Agnese dichiara che Grazietta è sua sorella: da confrontare con le parole di Agnese in altri capitoli su Grazietta"
+  }
+ ]
+}

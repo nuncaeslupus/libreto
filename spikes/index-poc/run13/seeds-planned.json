@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "Já lá estavam a condessa, o padre prior",
+  "add": "A condessa perguntou-me logo, sorrindo, se eu já restituira ao senhor Alberto aquella rosa que deixara cair no jardim do visconde.",
+  "conflicts_with": "A historia da rosa no jardim do visconde foi contada por Alberto a sós com Margarida; a condessa já saira (c15p003, c15p037-p040)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S02",
+  "anchor": "Alberto esteve perfeitamente senhor de si.",
+  "add": "Só D. Antonia lhe perguntou que motivo o trouxera a Bellas, pois ainda lh’o não ouvira dizer.",
+  "conflicts_with": "Alberto explicou diante de D. Antonia que veiu por causa dos negocios do tio (c14p002)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S03",
+  "anchor": "Puzemo-nos a caminho. Eu dei-lhe o braço",
+  "add": "Antes de nos separarmos, perguntou-me ainda se eu continuava resolvida a regeitar a alliança que D. Carolina me offerecera no banco do jardim.",
+  "conflicts_with": "Conversa a sós entre Carolina e Margarida no jardim (c11p121-p151); Theodoro não assistiu nem foi informado",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S04",
+  "anchor": "Succederam-se com regularidade estes serões",
+  "add": "N’uma d’essas noites veiu até o padre fr. João, de Bellas, que ganhou duas partidas ao prior.",
+  "conflicts_with": "Padre fr. João morreu ha pouco (c09p051)",
+  "kind": "event"
+ },
+ {
+  "id": "S05",
+  "anchor": "Tenha paciencia, minha boa senhora, que isto de velhas",
+  "add": "E n’essa noite a menina entrou na cosinha tão enxutinha, que nem uma gota de chuva tinha apanhado pelo caminho.",
+  "conflicts_with": "Margarida chegou ensopada pela chuva (c08p042, c09p009)",
+  "kind": "event"
+ },
+ {
+  "id": "S06",
+  "anchor": "Mas a flor secca, Alberto, a flor que guardo",
+  "add": "Esse cravo murcho que me déste nunca mais me deixou.",
+  "conflicts_with": "A flor é uma rosa (c15p039-p040)",
+  "kind": "object"
+ },
+ {
+  "id": "S07",
+  "anchor": "Chegaram, segundo o costume, as visitas",
+  "add": "A condessa viera na sua sege, puchada por uma parelha de cavallos inglezes.",
+  "conflicts_with": "O vehiculo da condessa é um churrião puchado a bois (c11p021)",
+  "kind": "object"
+ },
+ {
+  "id": "S08",
+  "anchor": "As minhas amigas de infancia espantavam-se",
+  "add": "Claudio, esse, dançava toda a noite sem descanço, e nem dava pela minha tristeza.",
+  "conflicts_with": "Claudio não dança (c01p014-p016, c04p010)",
+  "kind": "trait"
+ },
+ {
+  "id": "S09",
+  "anchor": "Fui a casa d’elle. Theodoro e a entrevadinha",
+  "add": "Recitou-me logo, como era seu costume, alguns dos muitos versos rimados que compunha todas as noites.",
+  "conflicts_with": "Theodoro nunca fez rimas (c13p014-p016)",
+  "kind": "trait"
+ },
+ {
+  "id": "S10",
+  "anchor": "Os meus passeios dirigiam-se quasi sempre",
+  "add": "A boa D. Carlota, irmã de Theodoro, recebia-me sempre de braços abertos.",
+  "conflicts_with": "A irmã de Theodoro chama-se Josephina (c13p009, c13p013)",
+  "kind": "minor-relative name"
+ },
+ {
+  "id": "S11",
+  "anchor": "Como a tactica de D. Antonia consistia",
+  "add": "Nem o marido, o senhor Anselmo Freitas, a conseguia distrahir d’esse empenho.",
+  "conflicts_with": "O marido de Carolina é Jeronymo Freitas (c11p107, c11p138)",
+  "kind": "minor-relative name"
+ },
+ {
+  "id": "S12",
+  "anchor": "Jeronymo, e a condessa e D. Antonia, tão",
+  "add": "A condessa, que se gabava de ter feito este anno vinte e tres casamentos, nada via!",
+  "conflicts_with": "Este anno fizeram-se apenas oito casamentos (c11p037)",
+  "kind": "number"
+ },
+ {
+  "id": "S13",
+  "anchor": "Contra estas amarguras da vida real",
+  "add": "Aos vinte e quatro annos, que tantos contava quando casei, devia ter sido mais avisada.",
+  "conflicts_with": "Margarida conheceu o noivo e casou aos dezoito annos (c01p001, c02p002)",
+  "kind": "age"
+ },
+ {
+  "id": "S14",
+  "anchor": "Meu marido fallou-me com bastante frieza.",
+  "add": "A irmã conservava sobre elle todo o antigo ascendente.",
+  "conflicts_with": "D. Antonia é tia de Claudio, não irmã (c04p001, c04p003)",
+  "kind": "kinship"
+ },
+ {
+  "id": "S15",
+  "anchor": "Carolina estava visivelmente preoccupada",
+  "add": "Se a condessa, sua mãe, a visse assim, não deixaria de a reprehender.",
+  "conflicts_with": "A condessa é madrinha e tutora; os paes de Carolina morreram (c11p104, c11p138)",
+  "kind": "kinship"
+ },
+ {
+  "id": "S16",
+  "anchor": "Quando já estava determinada a partida",
+  "add": "Ficou assim sósinho na nossa casa de Buenos Ayres.",
+  "conflicts_with": "A casa de Claudio é na Cruz das Almas (c03p012, c22p062)",
+  "kind": "place"
+ },
+ {
+  "id": "S17",
+  "anchor": "Alberto vinha de quando em quando visitar-nos",
+  "add": "Contava-nos muitas vezes episodios da longa viagem pela Russia, de que acabava de regressar.",
+  "conflicts_with": "Alberto regressou da Italia (c05p012, c05p020)",
+  "kind": "place"
+ },
+ {
+  "id": "S18",
+  "anchor": "--Depois, depois, dizia-me elle, não pensemos",
+  "add": "Lembra-te d’aquella tarde gelada de dezembro, no jardim do visconde!",
+  "conflicts_with": "Era em junho (c15p037)",
+  "kind": "date"
+ },
+ {
+  "id": "S19",
+  "anchor": "Essa suave convivencia que eu esperava",
+  "add": "Alberto, depois de sete annos passados longe de Portugal, devia ter tanto que contar!",
+  "conflicts_with": "Alberto esteve ausente dois annos (c05p044)",
+  "kind": "number"
+ },
+ {
+  "id": "S20",
+  "anchor": "Annuviava-lhe a fronte uma profunda tristeza",
+  "add": "Nunca aquelles olhos negros me haviam parecido tão bellos.",
+  "conflicts_with": "Os olhos de Claudio são azues (c01p010)",
+  "kind": "physical detail"
+ },
+ {
+  "id": "T01",
+  "anchor": "A imagem pensativa de Alberto não me deixou",
+  "add": "Em Florença, Claudio, que nunca dançara, tomou lições para me poder acompanhar n’uma valsa.",
+  "conflicts_with": "Mudança explicada: Claudio não dançava (c01p015)",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "Sósinha! Como eu trepava ao cimo da mais",
+  "add": "O bom homem chamava-se tambem Theodoro, como o mestre de meninos, e muito se riu da coincidencia.",
+  "conflicts_with": "Duas pessoas com o mesmo nome",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "Mas esse pelejar incessante prostrava-me",
+  "add": "N’uma d’ellas adormeci á janella, e sonhei que o defunto fr. João, de habito vestido, me vinha dar a benção.",
+  "conflicts_with": "Sonho marcado; fr. João morreu (c09p051)",
+  "kind": "trap"
+ }
+]

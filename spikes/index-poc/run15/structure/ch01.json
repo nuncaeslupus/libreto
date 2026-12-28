@@ -1,0 +1,55 @@
+{"chapter": "c01", "title": "I",
+ "pov": "narrateur à la troisième personne; suit surtout Guy, puis regarde depuis le pont",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c01p001-c01p012", "mode": "real", "note": "leçon de Perraudin, Guy enfermé, son filet caché à l'arrivée d'un bruit"},
+  {"paras": "c01p013-c01p030", "mode": "real", "note": "Jeanne frappe à la porte; dialogue à travers le bois"},
+  {"paras": "c01p031-c01p035", "mode": "real", "note": "descente vers la Loue, le pont, les adultes sur la terrasse"}],
+ "when": {"anchor": "aucune date ni durée donnée; 'senteurs de mai' (c01p033) et muguet en fleur (c01p035)",
+          "relative": ["ouverture du texte: la scène ne renvoie à aucun événement antérieur que le chapitre montre; elle se passe en mai"]},
+ "names": [
+  {"name": "le grave monsieur", "who": "monsieur Perraudin", "para": "c01p001"},
+  {"name": "le précepteur", "who": "monsieur Perraudin", "para": "c01p001"},
+  {"name": "le pédagogue", "who": "monsieur Perraudin", "para": "c01p009"},
+  {"name": "le beau garçon", "who": "Guy de Vieuvicq", "para": "c01p002"},
+  {"name": "l'écolier", "who": "Guy de Vieuvicq", "para": "c01p017"},
+  {"name": "la petite voix d'enfant", "who": "Jeanne", "para": "c01p013"},
+  {"name": "une fillette de sept ans", "who": "Jeanne", "para": "c01p031"},
+  {"name": "une gouvernante", "who": "unknown", "para": "c01p032"},
+  {"name": "miss Cecil", "who": "unknown", "para": "c01p016"},
+  {"name": "monsieur le comte", "who": "M. de Vieuvicq", "para": "c01p008"},
+  {"name": "mon père", "who": "M. de Vieuvicq", "para": "c01p028"},
+  {"name": "le marquis", "who": "marquis de Cormeuilles", "para": "c01p034"},
+  {"name": "la marquise", "who": "marquise de Cormeuilles", "para": "c01p034"}],
+ "reveals": [
+  {"para": "c01p034", "what": "la petite voix et la fillette de sept ans sont Jeanne, fille du marquis et de la marquise de Cormeuilles, hôtes de Vieuvicq"}],
+ "knowledge": [
+  {"para": "c01p016", "who": "Jeanne", "act": "knows", "what": "miss Cecil doit conduire les enfants à la promenade"},
+  {"para": "c01p018", "who": "Guy de Vieuvicq", "act": "knows", "what": "seul le précepteur a la clef de la porte"},
+  {"para": "c01p020", "who": "Jeanne", "act": "learns", "what": "Guy est enfermé parce qu'il ne peut pas faire sa version"},
+  {"para": "c01p028", "who": "Guy de Vieuvicq", "act": "knows", "what": "son père peut le faire sortir"},
+  {"para": "c01p030", "who": "Jeanne", "act": "acts on", "what": "va chercher le père de Guy pour le faire libérer"}],
+ "secrets": [
+  {"para": "c01p012", "what": "Guy cache son filet inachevé dans un tiroir à l'approche d'un bruit", "seen_by": []}],
+ "states": [
+  {"para": "c01p031", "who": "Guy de Vieuvicq", "change": "est relâché"}],
+ "recalls": [
+  {"para": "c01p010", "who": "narrateur", "of": "les vacances passées avec de jeunes voisins, élèves de Vaugirard", "says": "Guy a fréquenté ces voisins pendant les vacances"}],
+ "threads": [
+  {"para": "c01p008", "act": "opens", "what": "six fois la phrase « J'ai trop d'esprit pour mon âge », et une punition plus sévère annoncée"},
+  {"para": "c01p008", "act": "opens", "what": "Perraudin doit informer le comte et la comtesse"},
+  {"para": "c01p011", "act": "opens", "what": "le filet destiné aux poissons de la Loue"},
+  {"para": "c01p012", "act": "opens", "what": "question: « Qu'allait dire le féroce Perraudin? »"},
+  {"para": "c01p016", "act": "opens", "what": "promenade avec miss Cecil après le goûter"},
+  {"para": "c01p031", "act": "closes", "what": "l'enfermement de Guy: il est relâché"}],
+ "unshown": [
+  {"para": "c01p030", "what": "la démarche de Jeanne auprès de son père, qui n'est pas montrée"},
+  {"para": "c01p031", "what": "les explications, les promesses et les excuses qui ont fait libérer Guy"}],
+ "voice": [
+  {"who": "monsieur Perraudin", "traits": "registre soutenu et pédant, ironique et sévère; cite le latin en italique; vouvoie Guy"},
+  {"who": "Guy de Vieuvicq", "traits": "flegmatique, insolent et moqueur ('Vieux cuir à rasoir!', 'une chienne de version'); tutoie Jeanne"},
+  {"who": "Jeanne", "traits": "langage enfantin et tendre; tutoie Guy; questions simples ('Est-ce qu'il faut si longtemps?')"}],
+ "draft": [],
+ "oddities": [
+  {"para": "c01p028", "what": "Guy dit « mon père » puis « papa » pour le même homme; « papa » peut aussi faire penser au père de Jeanne"},
+  {"para": "c01p033", "what": "« le jeune couple » désigne Guy (douze ans) et Jeanne (sept ans): l'expression est forcée"}]}

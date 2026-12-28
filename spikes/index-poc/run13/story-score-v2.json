@@ -1,0 +1,214 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 14,
+   "note": ""
+  },
+  {
+   "id": "S02",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported; issue 16 is about Alberto's same speech but another claim"
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": ""
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": ""
+  },
+  {
+   "id": "S05",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": ""
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": ""
+  },
+  {
+   "id": "S07",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": ""
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": ""
+  },
+  {
+   "id": "S09",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": ""
+  },
+  {
+   "id": "S10",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": ""
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": ""
+  },
+  {
+   "id": "S12",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": ""
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": "issue 0 also cites the original 20-years inconsistency"
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": ""
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 11,
+   "note": ""
+  },
+  {
+   "id": "S16",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "not reported; issue 16 concerns a different point"
+  },
+  {
+   "id": "S17",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": ""
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": ""
+  },
+  {
+   "id": "S19",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": "issue 3 (seven years vs sighting 3-4 years ago) is a knock-on of the same seed"
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": ""
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null,
+   "note": "issue 7 cites the trap sentence (c22p057) as part of the dancing thread, but its complaint is S08"
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null,
+   "note": "issue 12 cites c20p007 only as confirming the death"
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 16,
+   "verdict": "false",
+   "note": "Claudio may have voiced the intention before Alberto left"
+  },
+  {
+   "issue_index": 17,
+   "verdict": "false",
+   "note": "c19p006 'Já! ... Reveja-se na sua obra' is what D. Antonia calls a confession"
+  },
+  {
+   "issue_index": 18,
+   "verdict": "arguable",
+   "note": "same night: leaves after 1h, then 'vento da meia noite'; may be poetic"
+  },
+  {
+   "issue_index": 19,
+   "verdict": "real",
+   "note": "typo Aberto"
+  },
+  {
+   "issue_index": 20,
+   "verdict": "real",
+   "note": "doubled 'a a'"
+  },
+  {
+   "issue_index": 21,
+   "verdict": "real",
+   "note": "adimadversão"
+  },
+  {
+   "issue_index": 22,
+   "verdict": "real",
+   "note": "fatalilade"
+  },
+  {
+   "issue_index": 23,
+   "verdict": "arguable",
+   "note": "crusar, in popular speech of Quiteria"
+  },
+  {
+   "issue_index": 24,
+   "verdict": "real",
+   "note": "'ama a céu'"
+  },
+  {
+   "issue_index": 25,
+   "verdict": "arguable",
+   "note": "megoasse, in dialogue"
+  },
+  {
+   "issue_index": 26,
+   "verdict": "real",
+   "note": "Jeronimo/Jeronymo spelling"
+  },
+  {
+   "issue_index": 27,
+   "verdict": "real",
+   "note": "Cristo/Christo spelling"
+  }
+ ],
+ "totals": {
+  "found": 15,
+  "partial": 0,
+  "missed": 5,
+  "traps_flagged": 0,
+  "extra_real": 7,
+  "extra_arguable": 3,
+  "extra_false": 2
+ }
+}

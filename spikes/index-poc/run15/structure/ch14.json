@@ -1,0 +1,89 @@
+{"chapter": "c14",
+ "title": "XIV",
+ "pov": "third person; opens on Louise’s character and wishes, then follows the salon conversation (Javerlhac, madame Hémery, Rochetorte, Mawbray), ends on Guy",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c14p001-c14p008", "mode": "real", "note": "narrator’s portrait of Louise; her private wish is given in c14p006 and c14p008"},
+  {"paras": "c14p009-c14p020", "mode": "real", "note": "evening at Jeanne’s salon; Javerlhac’s whisper to madame Hémery and Mawbray’s arrival"},
+  {"paras": "c14p021-c14p026", "mode": "told", "note": "Mawbray recounts his autumn away (Brighton, Scotland, Sandringham) and the princess’s remark"},
+  {"paras": "c14p027-c14p039", "mode": "real", "note": "salon talk between Javerlhac and Rochetorte; ends with Guy leaving unnoticed"}
+ ],
+ "when": {"anchor": "ce soir (c14p009, c14p010); ce matin au bois (c14p017); cet automne (c14p021); depuis l’hiver précédent (c14p016)",
+          "relative": ["happens the evening of a salon gathering in Paris, the same day as Jeanne’s morning ride in the bois, after Mawbray’s autumn away and his winter attendance at the salon"]},
+ "names": [
+  {"name": "Mademoiselle Desjars de Champberteux / Louise", "who": "Louise de Champberteux", "para": "c14p001"},
+  {"name": "la jeune femme / la belle Jeanne / la jeune Rambure / belle amie / cette petite femme-là / blondine", "who": "Jeanne", "para": "c14p005"},
+  {"name": "un amateur plus sérieux", "who": "lord Mawbray", "para": "c14p014"},
+  {"name": "le beau monsieur qu’on vous a présenté ce soir", "who": "unknown", "para": "c14p010"},
+  {"name": "ce héros de roman", "who": "unknown", "para": "c14p012"},
+  {"name": "M. de Vieuvicq", "who": "unknown", "para": "c14p008"},
+  {"name": "Guy", "who": "unknown (may be the same man as M. de Vieuvicq; the chapter does not say)", "para": "c14p028"},
+  {"name": "cher oncle / le vieux gentilhomme", "who": "vicomte de la Tourtelière", "para": "c14p019"},
+  {"name": "le marquis", "who": "Rochetorte", "para": "c14p031"},
+  {"name": "notre future reine / la princesse", "who": "la princesse de Galles", "para": "c14p026"},
+  {"name": "la dame interpellée", "who": "madame Hémery", "para": "c14p011"}
+ ],
+ "reveals": [
+  {"para": "c14p009", "what": "Javerlhac has seen through Louise’s secret wish to be loved by M. de Vieuvicq, though she believes it hidden; he also holds a grudge for her refusal"},
+  {"para": "c14p026", "what": "Mawbray’s disgrace with the princess is tied to his bachelorhood: he may return to the residence only with a lady Mawbray"},
+  {"para": "c14p032", "what": "Javerlhac claims Mawbray is Jeanne’s lover; the claim is unsupported and rests only on no one having seen them together outside the salon"}
+ ],
+ "knowledge": [
+  {"para": "c14p009", "who": "Javerlhac", "act": "knows", "what": "Louise’s secret wish about M. de Vieuvicq"},
+  {"para": "c14p009", "who": "Louise", "act": "does not know", "what": "that Javerlhac has noticed her wish"},
+  {"para": "c14p016", "who": "those who knew Mawbray", "act": "knows", "what": "why Mawbray has attended the rue de Varenne salon since last winter"},
+  {"para": "c14p020", "who": "vicomte de la Tourtelière", "act": "does not know", "what": "what Jeanne has asked him"},
+  {"para": "c14p026", "who": "lord Mawbray", "act": "knows", "what": "the princess’s condition for his return to the residence"},
+  {"para": "c14p032", "who": "Javerlhac", "act": "does not know", "what": "whether Mawbray and Jeanne are lovers; he bets on it without proof"},
+  {"para": "c14p036", "who": "Javerlhac", "act": "knows", "what": "that Mawbray’s conversion is a tactic"},
+  {"para": "c14p039", "who": "Guy", "act": "acts on", "what": "leaves the salon after the talk about Mawbray and Jeanne"},
+  {"para": "c14p039", "who": "Jeanne", "act": "does not know", "what": "that Guy has left"}
+ ],
+ "secrets": [
+  {"para": "c14p006", "what": "Louise’s private wish to resemble Jeanne so as to be loved", "seen_by": []},
+  {"para": "c14p032", "what": "the alleged affair between Mawbray and Jeanne, unseen outside the salon", "seen_by": []},
+  {"para": "c14p039", "what": "Guy leaves the salon unnoticed", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c14p001", "who": "Louise’s parents", "change": "dies"},
+  {"para": "c14p009", "who": "Javerlhac", "change": "is refused by Louise"},
+  {"para": "c14p036", "who": "lord Mawbray", "change": "stops gambling and drinking (claimed by Javerlhac, not shown)"}
+ ],
+ "recalls": [
+  {"para": "c14p019", "who": "Jeanne", "of": "an earlier arrangement to drive Mawbray’s mail around the lake", "says": "it was agreed; she will drive it one early morning"},
+  {"para": "c14p022", "who": "lord Mawbray", "of": "Jeanne’s expected outing on the Pearl", "says": "she did not come aboard; the Pearl waited for her in vain"},
+  {"para": "c14p026", "who": "lord Mawbray", "of": "the princess’s remark to him", "says": "he may come back only with a pretty lady Mawbray"}
+ ],
+ "threads": [
+  {"para": "c14p018", "act": "opens", "what": "Mawbray proposes to stop his ponies at Jeanne’s door one day"},
+  {"para": "c14p019", "act": "opens", "what": "Jeanne will drive the mail round the lake one early morning"},
+  {"para": "c14p010", "act": "opens", "what": "Javerlhac predicts Louise may soon marry"},
+  {"para": "c14p012", "act": "opens", "what": "which flower the romantic hero prefers, the orange blossom or the églantine"},
+  {"para": "c14p026", "act": "opens", "what": "the princess’s condition for Mawbray’s return"},
+  {"para": "c14p030", "act": "opens", "what": "Jeanne will play a bad trick on Mawbray, per Javerlhac"},
+  {"para": "c14p032", "act": "opens", "what": "Javerlhac’s bet: 100 louis to 100 sous that Mawbray is Jeanne’s lover"},
+  {"para": "c14p034", "act": "opens", "what": "Mawbray waits for the moment to give Jeanne his name"},
+  {"para": "c14p039", "act": "opens", "what": "where Guy went after leaving the salon"}
+ ],
+ "unshown": [
+  {"para": "c14p009", "what": "Louise’s refusal of Javerlhac, referred to as past"},
+  {"para": "c14p016", "what": "Mawbray’s winter visits to the salon, referred to as already happened"},
+  {"para": "c14p024", "what": "the offence that put Mawbray in disgrace with the princess; Mawbray does not say what he did"},
+  {"para": "c14p022", "what": "the arrangement for the Pearl outing, referred to as already made"}
+ ],
+ "voice": [
+  {"who": "Javerlhac", "traits": "sly, malicious gossip; short sharp sentences; bets and insinuations; calls foreigners’ admiration a national stupidity"},
+  {"who": "madame Hémery", "traits": "light, teasing, worldly; quick repartee (“Bah! mon cher. Vous n’y êtes pas.”)"},
+  {"who": "Rochetorte", "traits": "brief and sceptical (“Bah! fit le marquis…”); asks questions that prompt Javerlhac"},
+  {"who": "lord Mawbray", "traits": "courteous, formal, a little stiff; polite compliments; reports events with understatement"},
+  {"who": "Jeanne", "traits": "warm and flattering in company; direct questions to Mawbray"},
+  {"who": "vicomte de la Tourtelière", "traits": "absent-minded, agreeable (“Mais certainement, ma nièce”)"},
+  {"who": "Louise", "traits": "exclamatory, romantic in private (“Ah! si je lui ressemblais…”)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c14p028", "what": "Guy is pale at Mawbray’s allusion; the chapter never says whether Guy and M. de Vieuvicq are the same man, while Louise’s wish names Vieuvicq"},
+  {"para": "c14p001", "what": "“enlevés de bonne heure” can mean died or taken away; the text does not say which"},
+  {"para": "c14p009", "what": "Javerlhac knows Louise’s private wish although she believes it secret; the narrator gives the knowledge without showing how he came by it"},
+  {"para": "c14p033", "what": "Jeanne is called “la jeune Rambure” and madame de Rambure is also present; the chapter does not say how they are related"}
+ ]}

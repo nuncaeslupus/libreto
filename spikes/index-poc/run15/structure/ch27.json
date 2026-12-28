@@ -1,0 +1,57 @@
+{"chapter": "c27", "title": "XXVII",
+ "pov": "third person, mostly dialogue between Mawbray and madame Hémery; inner view of Mawbray in c27p034",
+ "pov_slips": [],
+ "segments": [{"paras": "c27p001-c27p038", "mode": "real", "note": "continuous dialogue in a private meeting; no marker of dream, memory or letter"}],
+ "when": {"anchor": "'depuis quinze jours' (c27p002); 'pendant trois jours' (c27p024); 'le lendemain des noces' (c27p019) and 'quand vous serez marié' (c27p027) point to a wedding still to come",
+          "relative": ["after the sulking of about fifteen days, after Vieuvicq's disgrace and the outing from the Tour d'Argent, and before Mawbray's marriage, since the wedding is still ahead"]},
+ "names": [
+  {"name": "lord", "who": "Mawbray", "para": "c27p007"},
+  {"name": "un saint de votre espèce", "who": "Mawbray", "para": "c27p007"},
+  {"name": "le diplomate enjuponné", "who": "madame Hémery", "para": "c27p037"},
+  {"name": "cette intrigante", "who": "madame Hémery", "para": "c27p034"},
+  {"name": "le beau Vieuvicq", "who": "le comte de Vieuvicq", "para": "c27p021"},
+  {"name": "M. de Vieuvicq", "who": "le comte de Vieuvicq", "para": "c27p027"},
+  {"name": "ce personnage", "who": "le comte de Vieuvicq", "para": "c27p029"}
+ ],
+ "reveals": [
+  {"para": "c27p029", "what": "Vieuvicq saw Mawbray and madame Hémery leave the Tour d'Argent together, so their meetings are known to a third person"},
+  {"para": "c27p034", "what": "Mawbray plans to get rid of Vieuvicq and sees madame Hémery as a would-be extortionist"}
+ ],
+ "knowledge": [
+  {"para": "c27p022", "who": "Mawbray", "act": "knows", "what": "the name of the woman who caused Vieuvicq's disgrace"},
+  {"para": "c27p029", "who": "madame Hémery", "act": "learns", "what": "from Vieuvicq himself that he saw her leave the Tour d'Argent with Mawbray"},
+  {"para": "c27p031", "who": "madame Hémery", "act": "does not know", "what": "whether Vieuvicq has already spoken"},
+  {"para": "c27p032", "who": "Mawbray", "act": "does not know", "what": "whether Vieuvicq will speak; he expects that he will"},
+  {"para": "c27p034", "who": "Mawbray", "act": "knows", "what": "what he needed to learn from madame Hémery"}
+ ],
+ "secrets": [
+  {"para": "c27p001", "what": "Mawbray and madame Hémery meet in secret, not at her home", "seen_by": []},
+  {"para": "c27p029", "what": "Mawbray and madame Hémery leave the Tour d'Argent together", "seen_by": ["le comte de Vieuvicq"]}
+ ],
+ "states": [
+  {"para": "c27p021", "who": "le comte de Vieuvicq", "change": "falls out of favour"}
+ ],
+ "recalls": [
+  {"para": "c27p024", "who": "Mawbray", "of": "the earlier suspicion that madame Hémery was deceiving him", "says": "he was furious for three days, believing she was deceiving him with Vieuvicq"}
+ ],
+ "threads": [
+  {"para": "c27p016", "act": "opens", "what": "Mawbray's letters, held by madame Hémery, and the price she wants for them"},
+  {"para": "c27p019", "act": "opens", "what": "the word of honour madame Hémery asks Mawbray to give in exchange for her silence"},
+  {"para": "c27p026", "act": "closes", "what": "Mawbray's fury against madame Hémery is over"},
+  {"para": "c27p033", "act": "opens", "what": "madame Hémery's offer to deal with Vieuvicq"},
+  {"para": "c27p036", "act": "opens", "what": "the cabinet's pending decision on the Anglo-French alliance"},
+  {"para": "c27p038", "act": "opens", "what": "a third hesitation by Mawbray that madame Hémery says would come too late"}
+ ],
+ "unshown": [
+  {"para": "c27p015", "what": "an earlier conversation that set the state of their affair ('où nous en étions')"},
+  {"para": "c27p029", "what": "the outing from the Tour d'Argent, referred to as already happened"},
+  {"para": "c27p038", "what": "the two earlier hesitations by Mawbray ('Voilà deux fois que vous reculez')"}
+ ],
+ "voice": [
+  {"who": "madame Hémery", "traits": "ironic, sharp and teasing; exclamations ('Ah! ah!'), interjections ('Fi!', 'Allons donc!'), idioms ('Tous les mêmes!'), pointed questions"},
+  {"who": "Mawbray", "traits": "blunt and impatient; short exclamations ('Allons!', 'Bah!', 'Oh! bien, alors!', 'Peste soit'), direct questions"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c27p034", "what": "the English word 'partner' appears in the French narration ('prendre un partner')"}
+ ]}

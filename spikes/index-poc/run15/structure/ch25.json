@@ -1,0 +1,73 @@
+{"chapter": "c25", "title": "XXV",
+ "pov": "narrateur omniscient; s'attache d'abord à Jeanne (c25p001-c25p004), puis à Mawbray (c25p005, c25p008-c25p042)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c25p001-c25p004", "mode": "real", "note": "pensées et état de Jeanne après les paroles de Vieuvicq"},
+  {"paras": "c25p005-c25p007", "mode": "real", "note": "Mawbray à la porte fermée, sa décision de ne pas attendre au-delà du printemps"},
+  {"paras": "c25p008-c25p042", "mode": "real", "note": "scène du Concours hippique, dialogue entre Bélorgelle, Javerlhac, Rochetorte et Mawbray"}
+ ],
+ "when": {"anchor": "la dernière semaine du carême (c25p004); un des derniers jours de mars (c25p008); le printemps qui commence (c25p005)",
+          "relative": ["le chapitre se passe à la fin de mars, après les envois de Mawbray (œuf de Pâques) et les visites rue de Varenne racontés plus tôt; les réceptions de l'hôtel Rambure ont cessé pendant le carême"]},
+ "names": [
+  {"name": "la belle Hémery", "who": "madame Hémery", "para": "c25p023"},
+  {"name": "la pauvre Hémery", "who": "madame Hémery", "para": "c25p032"},
+  {"name": "le grand homme de cheval", "who": "lord Mawbray", "para": "c25p009"},
+  {"name": "l'Anglais", "who": "lord Mawbray", "para": "c25p028"},
+  {"name": "le marquis", "who": "Rochetorte", "para": "c25p033"},
+  {"name": "la jeune madame de Rambure", "who": "Jeanne", "para": "c25p032"},
+  {"name": "cette petite évaporée de Rambure", "who": "Jeanne", "para": "c25p039"},
+  {"name": "votre belle amie", "who": "unknown", "para": "c25p028"},
+  {"name": "cette intéressante personne", "who": "unknown", "para": "c25p028"},
+  {"name": "une espèce de chat familier", "who": "unknown", "para": "c25p032"},
+  {"name": "cette veuve sans fortune", "who": "madame Hémery", "para": "c25p025"},
+  {"name": "le mari de madame de Monguilhem (il, le cheval attelé)", "who": "unknown", "para": "c25p016"}
+ ],
+ "reveals": [
+  {"para": "c25p030", "what": "Mawbray a peut-être été, lui aussi, refusé à la porte de l'hôtel Rambure"},
+  {"para": "c25p034", "what": "selon Javerlhac (rumeur), Hémery et Vieuvicq ont une intrigue, et l'hôtel Rambure refuse de la couvrir"}
+ ],
+ "knowledge": [
+  {"para": "c25p001", "who": "Jeanne", "act": "does not know", "what": "l'explication du mystère de Vieuvicq"},
+  {"para": "c25p002", "who": "Jeanne", "act": "does not know", "what": "lequel de Guy ou de Vieuvicq l'a trompée"},
+  {"para": "c25p005", "who": "lord Mawbray", "act": "does not know", "what": "si madame Hémery a livré ses lettres"},
+  {"para": "c25p030", "who": "lord Mawbray", "act": "learns", "what": "que la porte de l'hôtel Rambure lui a aussi été fermée (selon Bélorgelle)"},
+  {"para": "c25p034", "who": "Javerlhac", "act": "learns", "what": "la liaison supposée entre Hémery et Vieuvicq, par Rochetorte"},
+  {"para": "c25p030", "who": "madame de Bélorgelle", "act": "knows", "what": "ce qui se passe à l'hôtel Rambure"},
+  {"para": "c25p031", "who": "lord Mawbray", "act": "does not know", "what": "qui a dit que la porte avait été fermée à quelqu'un"}
+ ],
+ "secrets": [
+  {"para": "c25p005", "what": "madame Hémery menace de livrer les lettres de Mawbray", "seen_by": ["lord Mawbray", "madame Hémery"]},
+  {"para": "c25p034", "what": "intrigue supposée entre madame Hémery et Vieuvicq, gardée hors de l'hôtel Rambure", "seen_by": ["Javerlhac", "Rochetorte"]}
+ ],
+ "states": [
+  {"para": "c25p016", "who": "le mari de madame de Monguilhem", "change": "maigrit"}
+ ],
+ "recalls": [
+  {"para": "c25p001", "who": "Jeanne", "of": "la confiance passée en Guy", "says": "elle avait cru en lui autrefois, comme elle le dit à Guy"},
+  {"para": "c25p003", "who": "Jeanne", "of": "l'avertissement de Guy sur lord Mawbray", "says": "Guy a parlé de Mawbray comme d'un danger, puis a refusé d'en dire davantage"}
+ ],
+ "threads": [
+  {"para": "c25p001", "act": "opens", "what": "l'explication promise du mystère de Vieuvicq, attendue par Jeanne"},
+  {"para": "c25p003", "act": "opens", "what": "le danger que représente lord Mawbray pour Jeanne, non expliqué par Guy"},
+  {"para": "c25p005", "act": "opens", "what": "la menace de madame Hémery de livrer les lettres de Mawbray"},
+  {"para": "c25p005", "act": "opens", "what": "la résolution de Mawbray de ne pas attendre au-delà du printemps"},
+  {"para": "c25p039", "act": "opens", "what": "le mariage de Jeanne, dit fait, qui n'est pas encore conclu"},
+  {"para": "c25p042", "act": "opens", "what": "le grief de madame de Bélorgelle de n'être pas reçue chez Jeanne"}
+ ],
+ "unshown": [
+  {"para": "c25p001", "what": "les dernières paroles de Vieuvicq à Jeanne, dites hors de cette scène"},
+  {"para": "c25p005", "what": "l'envoi de l'œuf de Pâques à Jeanne et les lettres de Mawbray, hors scène"},
+  {"para": "c25p032", "what": "l'histoire du chat racontée par Rochetorte, déjà dite avant la scène"}
+ ],
+ "voice": [
+  {"who": "madame de Bélorgelle", "traits": "ironie mordante, badinage à double sens, répliques vives et moqueuses; parle de Mawbray comme d'un 'grand homme de cheval'"},
+  {"who": "Javerlhac", "traits": "familier, interjections (« Peuh! », « Dame! »), sous-entendus; commente les autres à voix basse"},
+  {"who": "lord Mawbray", "traits": "répliques courtes et sèches (« Bah! », « Tout est plein »), colère contenue"},
+  {"who": "Rochetorte", "traits": "affairé, absent des dialogues directs; évoqué comme bavard (« le marquis raconte l'histoire »)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c25p028", "what": "les référents de « votre belle amie » et de « cette intéressante personne » sont ambigus; et la phrase « ne l'a pas tuée » ne dit pas qui est menacé"},
+  {"para": "c25p023", "what": "« le trèfle l'attire » : le pronom 'l'' renvoie probablement à Rochetorte, sans nom explicite"},
+  {"para": "c25p032", "what": "« la jeune madame de Rambure » est identifiée à Jeanne par inférence seulement (la chapitre ne le dit pas explicitement)"}
+ ]}

@@ -1,0 +1,61 @@
+{"chapter": "c31", "title": "XXXI",
+ "pov": "narrateur omniscient, à distance (récapitulatif des suites)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c31p001-c31p007", "mode": "real", "note": "tableau des suites : chaque paragraphe donne le sort d'un personnage ou lieu, au présent ou au passé composé, sans scène dramatisée"},
+  {"paras": "c31p008", "mode": "real", "note": "ligne isolée « LES FIDELLES » après le texte, en capitales, sans contexte"},
+  {"paras": "c31p009", "mode": "real", "note": "« FIN » : fin de l'ouvrage"}
+ ],
+ "when": {"anchor": "été 1880 (mariage de Jeanne, « peu de temps après »); « l'automne dernier » (séjour de madame de Rambure)",
+          "relative": ["les suites sont après le mariage de Jeanne (été 1880), qui sert de repère : « peu de temps après »", "le séjour de madame de Rambure à Vieuvicq est à l'automne de l'année précédant ce récapitulatif", "« le temps » de la pauvreté de Lady Rosamund est antérieur à son mariage"]},
+ "names": [
+  {"name": "l'aiguilleur Morel", "who": "Morel", "para": "c31p002"},
+  {"name": "le père Moreau", "who": "Morel", "para": "c31p002"},
+  {"name": "le noble Anglais", "who": "Lord Mawbray", "para": "c31p003"},
+  {"name": "la belle de la season", "who": "unknown (probablement Lady Rosamund)", "para": "c31p003"},
+  {"name": "la dame aux yeux verts", "who": "madame de Cercy", "para": "c31p004"},
+  {"name": "la belle madame de Cercy", "who": "madame de Cercy", "para": "c31p004"},
+  {"name": "le baron de Champberteux", "who": "baron de Champberteux", "para": "c31p005"},
+  {"name": "la nourrice bourguignonne", "who": "unknown", "para": "c31p006"},
+  {"name": "un bébé rose", "who": "unknown", "para": "c31p006"}
+ ],
+ "reveals": [],
+ "knowledge": [
+  {"para": "c31p005", "who": "ses amis du cercle", "act": "knows", "what": "la pièce de Javerlhac est restée chez le concierge"},
+  {"para": "c31p004", "who": "les reporters des bals de l'Élysée", "act": "knows", "what": "le nom de madame de Cercy, « la belle madame de Cercy »"}
+ ],
+ "secrets": [
+  {"para": "c31p006", "what": "madame de Rambure embrasse le bébé quand personne ne la voit", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c31p005", "who": "baron de Champberteux", "change": "dies"},
+  {"para": "c31p005", "who": "fille du baron de Champberteux", "change": "enters religious life (religieuse)"},
+  {"para": "c31p005", "who": "les Monguilhem", "change": "is lost (ruined by the Krach)"},
+  {"para": "c31p002", "who": "Morel", "change": "retires (devenu rentier)"},
+  {"para": "c31p003", "who": "Lord Mawbray", "change": "marries"},
+  {"para": "c31p001", "who": "appareil de changement de voies à enclanchement (système Vieuvicq)", "change": "is in use in all large French stations"}
+ ],
+ "recalls": [
+  {"para": "c31p002", "who": "le père Moreau", "of": "un épisode lié à sa corde, non raconté ici", "says": "non précisé dans ce chapitre"},
+  {"para": "c31p003", "who": "on (rumeur)", "of": "la jeunesse pauvre de Lady Rosamund", "says": "elle n'avait pour dot que son nom, ses yeux et sa chevelure auburn"}
+ ],
+ "threads": [
+  {"para": "c31p005", "act": "opens", "what": "la relation naissante entre Rochetorte et madame de Bélorgelle"},
+  {"para": "c31p005", "act": "opens", "what": "la pièce de Javerlhac, « aux Français », restée chez le concierge"},
+  {"para": "c31p006", "act": "opens", "what": "le bébé rose et la nourrice bourguignonne, et le lien de madame de Rambure avec l'enfant"},
+  {"para": "c31p006", "act": "closes", "what": "le château de Vieuvicq a repris son aspect du début de l'histoire"}
+ ],
+ "unshown": [
+  {"para": "c31p006", "what": "le château a repris l'aspect qu'il avait au commencement de cette histoire"},
+  {"para": "c31p003", "what": "le mariage de Jeanne, déjà raconté, bénit dans la chapelle de Cormeuilles"},
+  {"para": "c31p002", "what": "la corde de Morel, dont le texte ne dit pas l'histoire"},
+  {"para": "c31p001", "what": "l'inventeur de l'appareil Vieuvicq, dont la fortune est évoquée sans être décrite"}
+ ],
+ "voice": [],
+ "draft": [
+  {"para": "c31p008", "what": "« LES FIDELLES » : ligne isolée entre le texte et « FIN », peut-être un titre de partie ou une erreur de mise en page"}
+ ],
+ "oddities": [
+  {"para": "c31p003", "what": "Lady Rosamund est dame d'honneur et « la belle de la season » épouse Lord Mawbray, mais la dame aux yeux verts du paragraphe suivant est appelée madame de Cercy : l'identité entre les trois n'est pas dite dans ce chapitre"},
+  {"para": "c31p004", "what": "« Chose étrange ! » : le texte présente madame de Cercy comme s'anoblissant alors qu'elle paraît porter un titre de mari (Lady Rosamund)"}
+ ]}

@@ -1,0 +1,78 @@
+{"chapter": "c13", "title": "XIII",
+ "pov": "third person, through the eyes of Guy de Vieuvicq (his thoughts are given during the arrival)",
+ "pov_slips": [
+  {"para": "c13p087", "what": "narrator states that madame de Rambure could have told Guy how Louise knew his story, a fact Guy does not have"}
+ ],
+ "segments": [
+  {"paras": "c13p001-c13p087", "mode": "real", "note": "one continuous scene: Guy's evening arrival at the Rambure salon; Guy's thoughts are in free indirect speech but no dream, memory or wish marker"}
+ ],
+ "when": {"anchor": "\"Le surlendemain, à neuf heures du soir\" (c13p001); \"Il était dix heures du soir\" (c13p005); \"Il est onze heures\" (c13p081)", "relative": ["happens two days after an earlier event (\"le surlendemain\") not shown here; the evening is a salon night, with a play premiere the next day (c13p058, c13p061)"]},
+ "names": [
+  {"name": "Guy", "who": "Guy de Vieuvicq", "para": "c13p003"},
+  {"name": "le comte de Vieuvicq", "who": "Guy de Vieuvicq", "para": "c13p008"},
+  {"name": "l’ingénieur Vieuvicq", "who": "Guy de Vieuvicq", "para": "c13p017"},
+  {"name": "ce jeune homme", "who": "Guy de Vieuvicq", "para": "c13p010"},
+  {"name": "le petit vieux au cordon de commandeur", "who": "baron Desjars de Champberteux", "para": "c13p016"},
+  {"name": "le baron", "who": "baron Desjars de Champberteux", "para": "c13p022"},
+  {"name": "le marquis", "who": "marquis de Rochetorte", "para": "c13p025"},
+  {"name": "la plus âgée des deux femmes", "who": "madame de Rambure", "para": "c13p032"},
+  {"name": "la belle Sidonie", "who": "madame de Bélorgelle", "para": "c13p035"},
+  {"name": "le petit homme au visage tranquille", "who": "marquis de Monguilhem", "para": "c13p056"},
+  {"name": "la marquise", "who": "marquise de Monguilhem", "para": "c13p054"},
+  {"name": "une voix près d’eux", "who": "Louise de Champberteux", "para": "c13p081"},
+  {"name": "grand-père", "who": "baron Desjars de Champberteux", "para": "c13p081"},
+  {"name": "la belle-mère de Jeanne", "who": "madame de Rambure", "para": "c13p030"}
+ ],
+ "reveals": [
+  {"para": "c13p084", "what": "Louise speaks of Guy's family history (the Vieuvicq bridge, the Taillebourg bridge) as if she knew it well"},
+  {"para": "c13p087", "what": "Louise has been with madame de Rambure all evening, so madame de Rambure is the likely source of Louise's knowledge of Guy"}
+ ],
+ "knowledge": [
+  {"para": "c13p006", "who": "valets de pied", "act": "does not know", "what": "who Guy is"},
+  {"para": "c13p010", "who": "habitués du salon", "act": "does not know", "what": "Guy's name"},
+  {"para": "c13p021", "who": "baron Desjars de Champberteux", "act": "knows", "what": "Guy's study on cooling in piston bodies, and Guy's engineering work"},
+  {"para": "c13p038", "who": "Jeanne", "act": "knows", "what": "that madame Hémery is not of the Faubourg and that the two husbands were close"},
+  {"para": "c13p039", "who": "marquis de Rochetorte", "act": "does not know", "what": "who Guy is"},
+  {"para": "c13p043", "who": "marquis de Rochetorte", "act": "knows", "what": "Guy's genealogy as well as Guy does"},
+  {"para": "c13p049", "who": "comte de Javerlhac", "act": "does not know", "what": "which club Guy belongs to"},
+  {"para": "c13p067", "who": "marquise de Monguilhem", "act": "does not know", "what": "who Guy is"},
+  {"para": "c13p073", "who": "Guy de Vieuvicq", "act": "learns", "what": "the marquise de Monguilhem is always hurried, from Champberteux"},
+  {"para": "c13p084", "who": "Louise de Champberteux", "act": "knows", "what": "Guy's family history and his bridge"},
+  {"para": "c13p086", "who": "Guy de Vieuvicq", "act": "does not know", "what": "how Louise learned his history"}
+ ],
+ "secrets": [],
+ "states": [],
+ "recalls": [
+  {"para": "c13p084", "who": "Louise de Champberteux", "of": "a family story about the Taillebourg bridge, continued by Guy on the Vieuvicq bridge", "says": "Guy has continued the family memories of the Taillebourg bridge on his own bridge, the Vieuvicq bridge (not shown in this chapter)"}
+ ],
+ "threads": [
+  {"para": "c13p023", "act": "opens", "what": "the baron invites Guy to visit him and hints at a serious use for Guy's idea"},
+  {"para": "c13p061", "act": "opens", "what": "Javerlhac's prediction that the premiere will not be a success"},
+  {"para": "c13p067", "act": "opens", "what": "the marquise promises to present Guy to Jeanne's circle another time"},
+  {"para": "c13p067", "act": "opens", "what": "Jeanne is due to go up to the marquise the next morning at nine"},
+  {"para": "c13p087", "act": "opens", "what": "how Louise came to know Guy's history"},
+  {"para": "c13p015", "act": "closes", "what": "Guy is introduced to the women of the salon"},
+  {"para": "c13p041", "act": "closes", "what": "Guy is introduced to the marquis de Rochetorte"}
+ ],
+ "unshown": [
+  {"para": "c13p001", "what": "the earlier event that makes this the second evening (\"le surlendemain\") is not shown"},
+  {"para": "c13p084", "what": "the Vieuvicq bridge and the Taillebourg bridge are referred to as already known, not shown"},
+  {"para": "c13p042", "what": "Rochetorte's past meetings with Guy's mother in Anjou are referred to as already happened, not shown"}
+ ],
+ "voice": [
+  {"who": "marquis de Rochetorte", "traits": "talkative, lists his dinners and social engagements, precise about genealogies, uses 'chère madame' and questions to sound familiar"},
+  {"who": "comte de Javerlhac", "traits": "dry, mocking, makes witty and biting remarks; calls Rochetorte's tics in a sly way"},
+  {"who": "marquise de Monguilhem", "traits": "hurried, short sentences, lisps ('ma schérie'), gives her husband short orders"},
+  {"who": "baron Desjars de Champberteux", "traits": "old-school, ironic and courteous, teases Guy with a mock-serious tone; speaks of the marquise with gentle sarcasm"},
+  {"who": "Louise de Champberteux", "traits": "brief and formal with her grandfather, ardent in her praise of Guy"},
+  {"who": "Jeanne", "traits": "warm and formal with Guy ('Mon cher Guy'), dry and teasing with Rochetorte"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c13p011", "what": "Guy walks toward madame de Rambure by the fireplace, but Jeanne comes to meet him and is greeted as the host; the text does not say which woman is the hostess"},
+  {"para": "c13p030", "what": "madame de Rambure is called the belle-mère de Jeanne, while Jeanne is the younger of two women and is called a widow (c13p038); the family relation is stated but not fully explained"},
+  {"para": "c13p032", "what": "the two women are described only by age ('la plus âgée des deux femmes'), so which of them is Jeanne is inferred"},
+  {"para": "c13p062", "what": "Rochetorte is called 'monsieur de la Rochetorte' by the marquise, a spelling and title variant of 'marquis de Rochetorte'"},
+  {"para": "c13p086", "what": "Guy calls the baron 'ce vieux bourgeois', while the baron is introduced as a baron with a title of nobility (c13p022)"},
+  {"para": "c13p034", "what": "the speaker of the replies at c13p034, c13p036 and c13p076 is not named in the text; inferred from the context"}
+ ]}

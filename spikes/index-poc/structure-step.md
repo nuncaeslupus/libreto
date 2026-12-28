@@ -1,7 +1,9 @@
 # Structure step (layer 1): how one chapter sits in the story
 
 You receive ONE chapter of a manuscript, often unfinished. Paragraphs start with an id
-like `[c03p012]`. Record only what this chapter shows; write in the language of the book.
+like `[c03p012]`. Record only what this chapter shows; write in the language of the book. Every free-text
+value (`what`, `change`, `of`, `says`, ...) is in the book's language and reuses the chapter's own
+words for names, objects and places: code looks for those words elsewhere in the book.
 Facts (ages, places, objects) are another step's job: here you record how the chapter
 works. Leave a list empty when nothing applies.
 

@@ -1,0 +1,62 @@
+{"chapter": "c09", "title": "IX",
+ "pov": "third person, close to Guy de Vieuvicq",
+ "pov_slips": [
+  {"para": "c09p056", "what": "narrator says Jeanne guesses that Guy will love her, which Guy's eyes cannot see"}
+ ],
+ "segments": [
+  {"paras": "c09p001-c09p009", "mode": "real", "note": "Guy's sleepless night and morning reflections; the Gautier comparison is figurative"},
+  {"paras": "c09p010-c09p026", "mode": "real", "note": "morning ride to the river with Jeanne"},
+  {"paras": "c09p027-c09p029", "mode": "told", "note": "Jeanne tells her own past: marriage, widowhood, the fever in Rome"},
+  {"paras": "c09p030-c09p041", "mode": "real", "note": "survey at the river and Guy's speech to the crowd"},
+  {"paras": "c09p042-c09p054", "mode": "real", "note": "return to Gleisker at dusk; the promise, sealed with her finger"},
+  {"paras": "c09p055-c09p060", "mode": "real", "note": "departure breakfast the next morning"}
+ ],
+ "when": {"anchor": "\"hier au soir\" (the evening before); \"Le lendemain, au lever du soleil\" (departure); \"Dans trois semaines\" (Jeanne's invitation to Paris)",
+          "relative": ["The river day follows the arrival at Gleisker the evening before; the departure is the next dawn, so the chapter covers about two days"]},
+ "names": [
+  {"name": "Mademoiselle Touche-à-tout", "who": "Jeanne de Cormeuilles", "para": "c09p033"},
+  {"name": "l'ingénieur en chef", "who": "M. de la Hunaudaye", "para": "c09p011"},
+  {"name": "un gars de quinze ans", "who": "le groom", "para": "c09p018"},
+  {"name": "ma pauvre mère", "who": "la mère de Guy", "para": "c09p047"},
+  {"name": "une sainte femme", "who": "la belle-mère de Jeanne", "para": "c09p029"}
+ ],
+ "reveals": [
+  {"para": "c09p027", "what": "Jeanne is a widow: she married and lost her husband six months later, so the 'petite fille' Guy remembers has a past of her own"},
+  {"para": "c09p028", "what": "the husband died of Roman fever shortly after the wedding trip to Italy"}
+ ],
+ "knowledge": [
+  {"para": "c09p056", "who": "Jeanne de Cormeuilles", "act": "knows", "what": "that Guy will come to love her (narrator's report, not Guy's view)"},
+  {"para": "c09p037", "who": "Guy de Vieuvicq", "act": "knows", "what": "Jeanne's words about her widowhood, which keep coming back to him"}
+ ],
+ "secrets": [
+  {"para": "c09p009", "what": "Guy watches the closed windows of the house from behind a tree", "seen_by": ["Jeanne de Cormeuilles"]}
+ ],
+ "states": [
+  {"para": "c09p028", "who": "Jeanne's husband (unnamed)", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c09p027", "who": "Jeanne de Cormeuilles", "of": "her marriage and the trip to Italy", "says": "she married, they left for Italy the same evening, she came back with a dying husband, widowed six months after the wedding"},
+  {"para": "c09p021", "who": "Jeanne de Cormeuilles", "of": "an earlier meeting with Guy", "says": "she once accused Guy of being drunk"},
+  {"para": "c09p051", "who": "Guy de Vieuvicq", "of": "their childhood", "says": "Jeanne used to get his punishments lifted"},
+  {"para": "c09p019", "who": "Jeanne de Cormeuilles", "of": "the journey to Gleisker", "says": "Guy dragged her along with his locomotive"}
+ ],
+ "threads": [
+  {"para": "c09p052", "act": "opens", "what": "Jeanne invites Guy to visit her in Paris in three weeks"},
+  {"para": "c09p053", "act": "opens", "what": "Guy promises to be Jeanne's best friend"},
+  {"para": "c09p039", "act": "opens", "what": "the single-span bridge project, with the state's share still uncertain"},
+  {"para": "c09p024", "act": "opens", "what": "Guy's aim to reopen Vieuvicq by work, and hope of a son of Jeanne's to leave it to"},
+  {"para": "c09p034", "act": "opens", "what": "Jeanne's joke about a bridge at Cormeuilles, which has no river"}
+ ],
+ "unshown": [
+  {"para": "c09p013", "what": "the surprise Jeanne promised 'hier au soir', not shown in this chapter"},
+  {"para": "c09p019", "what": "the earlier journey by locomotive, referred to as already done"},
+  {"para": "c09p021", "what": "the earlier accusation that Guy was drunk, referred to as already made"}
+ ],
+ "voice": [
+  {"who": "Jeanne de Cormeuilles", "traits": "lively, teasing, direct; uses nicknames and short exclamations, calls Guy 'mon' and 'Guy' by turns, says 'Monsieur l'ingrat' in jest"},
+  {"who": "Guy de Vieuvicq", "traits": "formal and self-deprecating; sighs with 'Hélas!', speaks in short answers and gloomy comparisons, uses 'madame' with distance"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c09p057", "what": "Jeanne says 'comme quinze ans plus tôt' while c09p050 gives 'il y a cinq ans' for the Aubrays episode; the two time spans are not contradictory but are not explained"}
+ ]}

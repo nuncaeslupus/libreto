@@ -1,0 +1,93 @@
+{"chapter": "c22",
+ "title": "XXII",
+ "pov": "third person, close to monsieur de Vieuvicq (Guy); the narrator also enters madame Hémery's and Jeanne's thoughts at some points",
+ "pov_slips": [
+  {"para": "c22p050", "what": "Madame Hémery's expectation of 'une heure d'amour' is stated from inside her mind, which Guy cannot see"},
+  {"para": "c22p053", "what": "Madame Hémery's habit of intrigue and her being 'atterrée' are narrated from inside her head"},
+  {"para": "c22p069", "what": "Jeanne's inner state (her changed face, her heart she no longer recognises) is narrated after Guy has left; Guy cannot see it"}
+ ],
+ "segments": [
+  {"paras": "c22p001-c22p069", "mode": "real", "note": "no dream, memory or letter marker; the only embedded past is told by Jeanne and Guy in dialogue (c22p017-c22p018 the garnet dress at Plounévez; c22p049 the Tour d'Argent evening)"}
+ ],
+ "when": {"anchor": "the evening of a reception at Jeanne's (hôtel de Rambure), on the first Thursday after 'l'incident' at the Tour d'Argent; Rochetorte arrives at eleven; Guy has to work early the next morning; Rochetorte has dined out seventeen times since the start of the month",
+          "relative": ["after the Tour d'Argent evening (Guy: 'l'autre soir', c22p049) in which Guy saw Mawbray and madame Hémery; the chapter is set after that incident and it is the reason for the confrontation", "during the same evening as the Rambure reception (c22p026, c22p064-c22p069): Guy leaves Hémery's flat and Rochetorte sees him leaving, which Jeanne hears about", "the garnet-dress recollection (c22p017-c22p018) is set earlier, at Plounévez, and is told as past; the Concours hippique is in full season"]},
+ "names": [
+  {"name": "cette folle", "who": "madame de Monguilhem", "para": "c22p003"},
+  {"name": "la marquise", "who": "madame de Monguilhem", "para": "c22p002"},
+  {"name": "le clan des essoufflées", "who": "unknown: a group of women around madame de Monguilhem and Jeanne", "para": "c22p002"},
+  {"name": "monsieur l'inventeur", "who": "monsieur de Vieuvicq", "para": "c22p010"},
+  {"name": "cette bouche austère", "who": "monsieur de Vieuvicq (as Jeanne speaks, c22p023); the same phrase reappears at c22p024 where the context suggests Jeanne", "para": "c22p023"},
+  {"name": "cette femme", "who": "madame Hémery", "para": "c22p026"},
+  {"name": "cette femme à la chevelure fauve, aux yeux de panthère", "who": "madame Hémery", "para": "c22p026"},
+  {"name": "l'homme", "who": "lord Mawbray", "para": "c22p026"},
+  {"name": "lord Mawbray et sa maîtresse", "who": "lord Mawbray (and madame Hémery as his mistress)", "para": "c22p026"},
+  {"name": "la jeune femme", "who": "unknown: used for Jeanne at c22p002 and c22p069, and for madame Hémery at c22p031", "para": "c22p031"},
+  {"name": "votre ami", "who": "monsieur de Vieuvicq (as Rochetorte speaks to Jeanne)", "para": "c22p068"},
+  {"name": "cet homme", "who": "lord Mawbray", "para": "c22p052"},
+  {"name": "ce lâche", "who": "lord Mawbray (as madame Hémery speaks)", "para": "c22p054"},
+  {"name": "votre amant", "who": "lord Mawbray (as Guy speaks to madame Hémery)", "para": "c22p057"},
+  {"name": "le roi des mondains", "who": "marquis de Rochetorte", "para": "c22p064"},
+  {"name": "le marquis", "who": "marquis de Rochetorte", "para": "c22p063"},
+  {"name": "l'habile comédienne", "who": "madame Hémery (as the narrator frames her pretended faint)", "para": "c22p038"},
+  {"name": "la femme qu'il désire et que vous aimez", "who": "Jeanne (desired by Mawbray, loved by Guy, as madame Hémery says)", "para": "c22p054"},
+  {"name": "une femme dont vous vous dites l'amie", "who": "Jeanne", "para": "c22p052"},
+  {"name": "la femme à laquelle je suis dévoué corps et âme", "who": "Jeanne", "para": "c22p057"}
+ ],
+ "reveals": [
+  {"para": "c22p052", "what": "Guy says Mawbray has beaten madame Hémery, which he saw or learned at the Tour d'Argent; the reader gets the first explicit statement of the violence"},
+  {"para": "c22p054", "what": "madame Hémery admits she was beaten by Mawbray and that she is his accomplice against Jeanne; she also reveals she knows Guy loves Jeanne"},
+  {"para": "c22p068", "what": "Rochetorte reveals that Guy was seen leaving madame Hémery's flat a few minutes earlier, which changes how Guy's 'migraine' departure reads"}
+ ],
+ "knowledge": [
+  {"para": "c22p049", "who": "monsieur de Vieuvicq", "act": "knows", "what": "what happened at the Tour d'Argent, where he was the other evening"},
+  {"para": "c22p051", "who": "madame Hémery", "act": "does not know", "what": "how much Guy knows about the Tour d'Argent; she asks 'que savez-vous?'"},
+  {"para": "c22p053", "who": "madame Hémery", "act": "learns", "what": "that Guy knows about the scene, which leaves her stunned"},
+  {"para": "c22p054", "who": "madame Hémery", "act": "knows", "what": "that Guy loves Jeanne ('la femme qu'il désire et que vous aimez')"},
+  {"para": "c22p031", "who": "monsieur de Vieuvicq", "act": "acts on", "what": "madame Hémery's claimed illness: he accompanies her and advises a cab, believing her faint"},
+  {"para": "c22p025", "who": "monsieur de Vieuvicq", "act": "knows", "what": "from instinct and rumours that madame Hémery does not belong in Jeanne's salon"},
+  {"para": "c22p068", "who": "marquis de Rochetorte", "act": "knows", "what": "that Guy has just come out of madame Hémery's flat"},
+  {"para": "c22p068", "who": "Jeanne", "act": "learns", "what": "from Rochetorte that Guy came out of madame Hémery's flat"},
+  {"para": "c22p069", "who": "Jeanne", "act": "acts on", "what": "the news she has just heard: she no longer listens to anyone that evening and is shaken"}
+ ],
+ "secrets": [
+  {"para": "c22p052", "what": "the beating of madame Hémery by Mawbray, which took place away from view at the Tour d'Argent", "seen_by": ["monsieur de Vieuvicq (who witnessed the scene at the Tour d'Argent)", "madame Hémery", "lord Mawbray"]},
+  {"para": "c22p039", "what": "madame Hémery changes out of her evening dress in a room out of Guy's sight", "seen_by": []}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c22p017", "who": "monsieur de Vieuvicq", "of": "Jeanne's first evening at Plounévez, when she entered her uncle's house", "says": "Jeanne wore a garnet velvet dress; Guy says he has not seen it since"},
+  {"para": "c22p018", "who": "Jeanne", "of": "the same garnet-dress evening at Plounévez", "says": "the dress was seen again the next day, in full season, on the eve of the Concours hippique (contradicts Guy)"},
+  {"para": "c22p025", "who": "monsieur de Vieuvicq", "of": "a discovery made at the Tour d'Argent", "says": "the discovery led him to judge Jeanne's and madame Hémery's relationship unworthy and then dangerous"},
+  {"para": "c22p049", "who": "monsieur de Vieuvicq", "of": "the evening at the Tour d'Argent", "says": "he was present and knows what happened there"}
+ ],
+ "threads": [
+  {"para": "c22p002", "act": "opens", "what": "Guy has decided to speak to Jeanne about madame Hémery but keeps silent"},
+  {"para": "c22p008", "act": "opens", "what": "Jeanne claims to have read the latest Revue des Deux-Mondes; Guy invites her to be questioned about it"},
+  {"para": "c22p010", "act": "opens", "what": "Guy's apparatus made from père Morel's rope; Jeanne asks where it stands"},
+  {"para": "c22p014", "act": "opens", "what": "Jeanne has no dress to wear and her dressmaker is waiting"},
+  {"para": "c22p025", "act": "opens", "what": "Guy has decided on an action he judges necessary against madame Hémery"},
+  {"para": "c22p054", "act": "opens", "what": "madame Hémery promises to dig a gulf between Mawbray and Jeanne"},
+  {"para": "c22p057", "act": "opens", "what": "Guy promises to protect Jeanne against Mawbray and wants a gulf to open between Jeanne and madame Hémery"},
+  {"para": "c22p052", "act": "closes", "what": "the question of what happened at the Tour d'Argent (Guy says Mawbray beat madame Hémery)"},
+  {"para": "c22p068", "act": "opens", "what": "Rochetorte's seventeen dinners in town and his gossip about Guy's visit to madame Hémery"}
+ ],
+ "unshown": [
+  {"para": "c22p026", "what": "'l'incident en question', the Tour d'Argent scene between Mawbray and madame Hémery, which is not shown in this chapter"},
+  {"para": "c22p049", "what": "'l'autre soir à la Tour d'Argent', the evening Guy was there, not shown"},
+  {"para": "c22p010", "what": "the apparatus Guy wants to build from père Morel's rope, not shown earlier in this chapter"},
+  {"para": "c22p017", "what": "Jeanne's first evening at Plounévez, in the garnet dress, told only as recollection"}
+ ],
+ "voice": [
+  {"who": "monsieur de Vieuvicq", "traits": "ironic, formal and polite; uses long sentences with metaphors (the postman, the train-buffet basket); sarcastic with Jeanne ('Ingrat!', 'Jolie vie'); cold and firm with madame Hémery"},
+  {"who": "Jeanne", "traits": "light and playful, short replies, 'Eh! mon cher', 'Tiens!', teasing; ironic about Guy's invention and his 'monsieur l'inventeur'"},
+  {"who": "madame Hémery", "traits": "theatrical, 'avec la voix et le geste d'une tragédienne'; dramatic declarations ('Oui', 'je suis folle'); short exclamations ('Ah!')"},
+  {"who": "marquis de Rochetorte", "traits": "society gossip, jovial and careless; 'Pardonnez-moi', 'Oh! bien, fit'; counts his dinners out loud and makes innuendo"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c22p023", "what": "'cette bouche austère, d'où il ne sort que des sermons' is said of Guy by Jeanne, but c22p024 reuses 'La bouche austère' where the context seems to mean Jeanne's mouth; the phrase is ambiguous"},
+  {"para": "c22p031", "what": "'la jeune femme' is used for madame Hémery here, but in c22p002 and c22p069 it means Jeanne; the same form points to two women"},
+  {"para": "c22p018", "what": "Guy says the garnet dress was never seen again ('on ne l'a jamais revue'), and Jeanne answers that it was seen the next day; this is a deliberate contradiction in dialogue, not a continuity error"},
+  {"para": "c22p066", "what": "Rochetorte is said to be bound by 'secret professionnel', but no profession is given for him anywhere in this chapter"},
+  {"para": "c22p030", "what": "madame Hémery says her door is 'à deux pas' from Jeanne's place, while c22p034 and c22p035 make her flat two flights up; both can hold, but the distance to Jeanne's is not given"}
+ ]}

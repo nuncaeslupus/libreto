@@ -405,6 +405,17 @@ cases differ on purpose, and both are visible to the writer:
 
 The test that proves IX-3 is in section 15.1.
 
+(v3) **Measured chain update (proof of concept).** Each product records the hashes of what
+it was built from. After an edit, plain code lists what is stale: the chapter calls of the
+changed chapters; new cast names, joined by code to the one entity that already holds the
+name (only the rest go to the large model); and, for the sweep, a delta: per changed
+entity, its new claims, the old claims that share a word with them, and those pairs as
+"same topic" groups. Old contradiction flags on changed chapters are dropped and remade.
+On a 19,000-word book with one chapter edited, the sweep read 36,000 characters in 2 calls
+instead of 295,000 in 11, and found the same contradictions on that chapter. Rebuilding a
+whole entity's file would not do: the main character's file changes on almost any edit.
+The delta resolve call and a delta story pass are not built yet.
+
 ### 6.5 Ordering, idle work and interruptions
 
 - Work is queued by priority: what the writer is looking at, then the scene they just
@@ -875,6 +886,14 @@ points per 100 pages and fact accuracy were not measured, and the gold index was
 (v3) **Weak kinds**: knowledge timing (who knows what, and when), retellings, trait
 reversals, names of minor relatives, and two characters with one name.
 
+(v3) **Knowledge ledgers.** Plain code lays out, per person and in book order, where they
+are, what they say (with the quote), learn, know and witness; one large-model call per
+batch of ledgers checks whether each person could know what they say or act on, and
+searches the book for where the fact first appears. In the POC this found 6 of 9
+knowledge errors in three books (Portuguese, French, Italian) that the sweep had missed,
+with no false flag; the held-out Italian book went to 16 of 20 with all 3 knowledge
+errors found.
+
 (v3) **Variance.** One large-model call varies by about 2 of 20 either way, so a quality
 claim needs repeated runs; one run per book cannot tell 15 from 17.
 
@@ -911,9 +930,8 @@ of the text (8.3, 12, 4.3, 7). v3 opens the ones below.
 ### Open questions (v3)
 
 - (v3) **Batch size against cost.** Batches of 30,000 characters did better than 60,000 on
-  one book (measured together with another change), but the sweep is most of the large-model cost. Where is the balance, and can unchanged
-  batches be reused after an edit, so that growing step by step still equals a full pass
-  (IX-3, 6.3)?
+  one book (measured together with another change), but the sweep is most of the large-model cost. Where is the balance? (Reuse after an edit:
+  see the chain update in 6.4.)
 - (v3) **Long books.** Does one call per chapter hold for 400-page books with long
   chapters, or must chapters be cut (3.2)? With chapters as the unit, what does a
   one-paragraph edit cost?

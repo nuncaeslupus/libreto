@@ -1,0 +1,57 @@
+{"chapter": "c23", "title": "XXIII.",
+ "pov": "third person: Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c23p001-c23p004", "mode": "real", "note": "Antonio's visit; Corrado before the mirror asks 'no? ti pare?'"},
+  {"paras": "c23p005-c23p015", "mode": "imagined", "note": "Corrado watches a cloud and a storm and imagines them as Grazietta and himself ('la nuvoletta è Grazietta, il nembo pazzo è il signor Conte', c23p006)"},
+  {"paras": "c23p016-c23p043", "mode": "imagined", "note": "voices of the Circolo friends and of an inner counsellor ('voce interiore'); the voices are not in the room"},
+  {"paras": "c23p044-c23p044", "mode": "real", "note": "Corrado paces; his thoughts go round in circles"}
+ ],
+ "when": {"anchor": "'Alla luce del crepuscolo' (c23p005): dusk, the same evening as c22p071-c22p088 ('Quella sera medesima', c22p071)", "relative": ["directly after ch22's last scene (c22p088), the same evening; c23p002 repeats Agnese's question of c22p087"]},
+ "names": [
+  {"name": "il nembo pazzo", "who": "Corrado", "para": "c23p006"},
+  {"name": "il signor conte", "who": "Corrado", "para": "c23p004"},
+  {"name": "la nuvoletta", "who": "Grazietta", "para": "c23p006"},
+  {"name": "l'angelo", "who": "Grazietta", "para": "c23p035"},
+  {"name": "la cortigiana", "who": "Agnese", "para": "c23p035"},
+  {"name": "l'incognito", "who": "the inner counsellor (voce interiore)", "para": "c23p032"},
+  {"name": "Felice", "who": "probably Felicino (c23p024); the text writes the name only once, in a list", "para": "c23p044"},
+  {"name": "quel pittore", "who": "the painter (il giovine pittore of ch22)", "para": "c23p043"},
+  {"name": "lo zio ambasciadore", "who": "Corrado's uncle", "para": "c23p028"},
+  {"name": "gli amici del Circolo", "who": "unknown (friends of Corrado at the Circolo)", "para": "c23p017"}
+ ],
+ "reveals": [
+  {"para": "c23p035", "what": "Agnese, the courtesan, is related to Grazietta and has told no one; this reads Agnese's suitor-talk and the sisters' scene differently"}
+ ],
+ "knowledge": [
+  {"para": "c23p018", "who": "amici del Circolo", "act": "learns", "what": "(in the imagined voices) that Corrado intends to marry"},
+  {"para": "c23p036", "who": "Corrado", "act": "knows", "what": "that his past pleasures ended in satiety, nausea and despair"}
+ ],
+ "secrets": [
+  {"para": "c23p035", "what": "Agnese has not told anyone that she is related to Grazietta", "seen_by": []}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c23p036", "who": "voce interiore (Corrado's own past)", "of": "Corrado's past: riches, youth, loves and orgies", "says": "they gave one hour of happiness, then satiety, nausea and despair"}
+ ],
+ "threads": [
+  {"para": "c23p043", "act": "opens", "what": "the painter as a suitor for Grazietta, to be weighed by Corrado"},
+  {"para": "c23p044", "act": "opens", "what": "whether Corrado will marry Grazietta: left undecided"}
+ ],
+ "unshown": [
+  {"para": "c23p036", "what": "Corrado's earlier life of riches, loves and orgies, referred to as already past"}
+ ],
+ "voice": [
+  {"who": "Filiberto", "traits": "sententious and mocking: 'Il matrimonio è immorale; se non fosse il matrimonio, non vi sarebbe l'adulterio'"},
+  {"who": "Fanny", "traits": "rambling, half-remembers a book, breaks off ('come s'intitola?... non importa')"},
+  {"who": "Felicino", "traits": "exclaims, scandalised"},
+  {"who": "voce interiore", "traits": "ironic, aphoristic, rhetorical questions and mock-learned phrases ('Il bel nodo che vai fantasticando!')"},
+  {"who": "Antonio", "traits": "servant; speaks in fragments ('a spizzico') and asks what the master needs"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c23p016", "what": "friends' voices are heard at the window, though no friend is in the room; the sequence is Corrado's inner debate"},
+  {"para": "c23p042", "what": "the inner voice gives Corrado's age as 37-38; ch22 (c22p087) has Agnese call him 'vecchio amico di casa'"},
+  {"para": "c23p044", "what": "'Felice' appears as a name in a list, while c23p036 uses 'Felice!' as a vocative of the adjective; the referent is ambiguous"}
+ ]
+}

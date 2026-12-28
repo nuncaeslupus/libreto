@@ -1,0 +1,69 @@
+{"chapter": "c23", "title": "XXIII",
+ "pov": "third person close: Jeanne",
+ "pov_slips": [
+  {"para": "c23p034", "what": "narrator knows madame Hémery's intent: 'jouissant d'avance de la perfidie de son mensonge'"},
+  {"para": "c23p035", "what": "madame Hémery's private thoughts on the stairs ('Ils sauront ce qu'il en coûte') are shown, outside Jeanne's view"}
+ ],
+ "segments": [
+  {"paras": "c23p001-c23p039", "mode": "real", "note": "Jeanne's morning after the previous evening; the visit of madame Hémery and Jeanne's inner reactions"},
+  {"paras": "c23p040-c23p041", "mode": "imagined", "note": "Jeanne imagines what Vieuvicq would say ('Vous n'avez pas le temps de penser'), then the scene returns to real grief in c23p042"},
+  {"paras": "c23p042-c23p043", "mode": "real", "note": "the chapter closes on the breakfast call; Jeanne stays in her room"}
+ ],
+ "when": {"anchor": "'le lendemain' (the morning after the evening of madame Hémery's leaving with Vieuvicq, 'hier soir'); 'trois mois' (the length of the deception, as Jeanne and madame Hémery each claim)",
+          "relative": ["this chapter happens the morning after the previous evening, which is after madame Hémery went home with Vieuvicq (c23p021) and after her 'migraine d'hier au soir' (c23p010); it is after Vieuvicq spoke to Jeanne (c23p013)"]},
+ "names": [
+  {"name": "Jeanne", "who": "Jeanne", "para": "c23p001"},
+  {"name": "la visiteuse matinale", "who": "madame Hémery", "para": "c23p009"},
+  {"name": "l'expulsée", "who": "madame Hémery", "para": "c23p020"},
+  {"name": "la bourgeoise", "who": "madame Hémery", "para": "c23p002"},
+  {"name": "votre beau Guy", "who": "M. de Vieuvicq", "para": "c23p031"},
+  {"name": "son vieux Guy", "who": "M. de Vieuvicq", "para": "c23p038"},
+  {"name": "sa belle-mère", "who": "la belle-mère de Jeanne", "para": "c23p002"},
+  {"name": "lord Mawbray", "who": "lord Mawbray", "para": "c23p005"},
+  {"name": "le misérable", "who": "M. de Vieuvicq", "para": "c23p025"},
+  {"name": "les deux rivaux", "who": "M. de Vieuvicq and lord Mawbray", "para": "c23p035"}
+ ],
+ "reveals": [
+  {"para": "c23p021", "what": "Jeanne knows madame Hémery went home the previous evening with Vieuvicq, which reframes the earlier visits and Vieuvicq's 'devotion'"},
+  {"para": "c23p037", "what": "Jeanne has been deceived by Vieuvicq for three months, which turns the earlier chapters' trust into a lie"}
+ ],
+ "knowledge": [
+  {"para": "c23p013", "who": "madame Hémery", "act": "knows", "what": "Vieuvicq has spoken to Jeanne (she infers it from Jeanne's manner)"},
+  {"para": "c23p023", "who": "madame Hémery", "act": "learns", "what": "Jeanne's accusation concerns M. de Vieuvicq, not Mawbray"},
+  {"para": "c23p020", "who": "madame Hémery", "act": "does not know", "what": "the real motive of Jeanne's rupture; she believes it is about Mawbray"},
+  {"para": "c23p021", "who": "Jeanne", "act": "knows", "what": "madame Hémery left the house with Vieuvicq the previous evening"},
+  {"para": "c23p037", "who": "Jeanne", "act": "learns", "what": "Vieuvicq has deceived her for three months"},
+  {"para": "c23p029", "who": "madame Hémery", "act": "acts on", "what": "she wants Mawbray kept ignorant of the quarrel between Jeanne and Vieuvicq"}
+ ],
+ "secrets": [
+  {"para": "c23p021", "what": "madame Hémery and Vieuvicq went home together the previous evening, out of sight of Jeanne", "seen_by": ["Jeanne"]}
+ ],
+ "states": [
+  {"para": "c23p034", "who": "madame Hémery", "change": "leaves for good"}
+ ],
+ "recalls": [
+  {"para": "c23p002", "who": "Jeanne", "of": "Vieuvicq wanted to leave for the far side of the world, and Jeanne kept him by granting her friendship", "says": "Jeanne prevented his departure by granting her friendship"},
+  {"para": "c23p038", "who": "Jeanne", "of": "the other day, when she called him 'son vieux Guy'", "says": "she trusted him as the only one incapable of lying"}
+ ],
+ "threads": [
+  {"para": "c23p005", "act": "opens", "what": "Jeanne is tempted to write to lord Mawbray ('Venez! je suis décidée')"},
+  {"para": "c23p008", "act": "opens", "what": "question whether Vieuvicq has written, since he has not come in person"},
+  {"para": "c23p029", "act": "opens", "what": "madame Hémery's wish that Mawbray learn nothing of the quarrel"},
+  {"para": "c23p033", "act": "opens", "what": "madame Hémery's claim about her property titles and a possible comparison of title deeds"},
+  {"para": "c23p017", "act": "closes", "what": "the friendship between Jeanne and madame Hémery is ended"}
+ ],
+ "unshown": [
+  {"para": "c23p002", "what": "the earlier scene in which Vieuvicq was about to leave, and the belle-mère's weakness that let madame Hémery in"},
+  {"para": "c23p010", "what": "madame Hémery's migraine the evening before, as at the earlier visit"},
+  {"para": "c23p021", "what": "the previous evening's departure from Jeanne's house, 'en sortant d'ici'"}
+ ],
+ "voice": [
+  {"who": "Jeanne", "traits": "formal 'vous' to madame Hémery; clipped, proud, ironic when angry; questions herself ('Et ensuite? serai-je plus heureuse?'); exclaims 'Mon Dieu!' in grief"},
+  {"who": "madame Hémery", "traits": "insolent and cynical, a fake 'chère amie' register; sharp rhetorical questions ('Vous me croyez naïve, en vérité?'); aphorisms ('avec les hommes, on est exposé à ces choses-là')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c23p033", "what": "madame Hémery's 'trois mois' for her titles echoes Jeanne's 'trois mois' of deception in c23p037; a possible plant or a coincidence worth checking"},
+  {"para": "c23p010", "what": "Jeanne cites a migraine the previous evening, but c23p021 has madame Hémery going home with Vieuvicq that same evening; the migraine reads as a pretext, not a fact"}
+ ]
+}

@@ -2,6 +2,8 @@
 
 usage: python3 meta.py <workdir> cast        -> cast-input.json
        python3 meta.py <workdir> dossiers    -> dossiers/*.md, sweep-batches.json (needs resolution.json)
+       python3 meta.py <workdir> ledgers     -> ledgers/*.md, ledger-batches.json: per person, in book order,
+                                            where they are, what they learn, know, see and say
        python3 meta.py <workdir> pairs       -> pairs.md: passages to set side by side (needs structure/)
 """
 import json, re, sys
@@ -166,7 +168,10 @@ def dossiers(work):
             batches.append(cur); cur, n = [], 0
         cur.append(eid); n += sizes[eid]
     if cur: batches.append(cur)
-    (work / "sweep-batches.json").write_text(json.dumps(batches, indent=0), encoding="utf-8")
+    if (work / "index-state.json").exists():
+        print("index-state.json found: keeping sweep-batches.json; run update.py <work> batches")
+    else:
+        (work / "sweep-batches.json").write_text(json.dumps(batches, indent=0), encoding="utf-8")
     print("dossiers", len(lines), "unresolved claims", unresolved, "batches", len(batches), "chars", sum(sizes.values()))
 
 def pairs(work, most=4):
@@ -197,9 +202,12 @@ def pairs(work, most=4):
     def near(ref, keys, later, need=2):
         cand = [(len(keys & pst[p]), p) for p in paras if (p > ref if later else p < ref)]
         return [p for n, p in sorted(cand, key=lambda x: (-x[0], x[1])) if n >= need][:most]
-    out = {"state": [], "secret": [], "recall": []}
+    out = {"state": [], "secret": [], "recall": [], "knows": []}
     for f in sorted((work / "structure").glob("ch*.json")):
         s = json.loads(f.read_text(encoding="utf-8"))
+        for k in ("states", "secrets", "recalls", "knowledge"):  # "c06p005-c06p007" -> its first paragraph
+            for x in s.get(k, []):
+                if isinstance(x, dict) and isinstance(x.get("para"), str): x["para"] = re.split(r"[-–, ]", x["para"])[0]
         for x in s.get("states", []):
             w = name_word(x.get("who", ""))
             if not w or x.get("para") not in paras: continue
@@ -208,21 +216,74 @@ def pairs(work, most=4):
                 out["state"].append(f"{x['para']} {x['who']}: {x['change']}\n" + "\n".join(f"  {p} {short(p, [w])}" for p in later))
         for x in s.get("secrets", []):
             if x.get("para") not in paras: continue
-            keys = stems(x["what"]) & rare
+            keys = (stems(x["what"]) | pst[x["para"]]) & rare  # the paragraph's own words: any language
             later = near(x["para"], keys, True)
             if later:
                 out["secret"].append(f"{x['para']} {x['what']} (seen by: {', '.join(x.get('seen_by', [])) or 'nobody'})\n" + "\n".join(f"  {p} {short(p, keys)}" for p in later))
         for x in s.get("recalls", []):
             if x.get("para") not in paras: continue
-            keys = stems(x.get("of", "") + " " + x.get("says", "")) & rare
+            keys = (stems(x.get("of", "") + " " + x.get("says", "")) | pst[x["para"]]) & rare
             earlier = near(x["para"], keys, False)
             if earlier:
                 out["recall"].append(f"{x['para']} {x['who']} retells {x['of']}: {x['says']}\n" + "\n".join(f"  {p} {short(p, keys)}" for p in earlier))
-    head = {"state": "After a change (does a later passage ignore it?)", "secret": "A secret shows up again (does someone know it who was not there and was not told?)",
+    # a fact someone knows or acts on: where did the book put it before? (did they see it, or were told?)
+    for f in sorted((work / "structure").glob("ch*.json")):
+        for x in json.loads(f.read_text(encoding="utf-8")).get("knowledge", []):
+            if x.get("act") not in ("knows", "acts on") or x.get("para") not in paras: continue
+            keys = (stems(x.get("what", "")) | pst[x["para"]]) & rare
+            earlier = near(x["para"], keys, False)
+            if earlier:
+                out["knows"].append(f"{x['para']} {x['who']} {x['act']}: {x['what']}\n" + "\n".join(f"  {p} {short(p, keys)}" for p in earlier))
+    head = {"knows": "Someone knows a fact: the earlier passages about it (was that person there, or told?)", "state": "After a change (does a later passage ignore it?)", "secret": "A secret shows up again (does someone know it who was not there and was not told?)",
             "recall": "A retelling and the scene it retells (do they agree?)"}
     text = "".join(f"## {head[k]}\n\n" + "\n\n".join(v) + "\n\n" for k, v in out.items() if v)
     (work / "pairs.md").write_text(text, encoding="utf-8")
     print("pairs", {k: len(v) for k, v in out.items()}, "chars", len(text))
 
+def ledgers(work, size=BATCH):
+    """Who knows what, per person (code): the knowledge step reads these instead of the book."""
+    res = json.loads((work / "resolution.json").read_text(encoding="utf-8"))
+    who = {}
+    for e in res["entities"]:
+        if e.get("kind") == "person":
+            for ch, n in e["members"]:
+                who[(ch, n.lower())] = e["id"]
+    names = {e["id"]: e["name"] for e in res["entities"]}
+    rows = defaultdict(list)
+    def pid(ch, name):
+        return who.get((ch, (name or "").lower())) or next((v for (c, n), v in who.items() if c == ch and name and name.lower() in n), None)
+    for ch in chapters(work):
+        sc = ch["scene"]
+        for e in ch.get("cast", []):
+            i = pid(sc, e["name"])
+            if i: rows[i].append(f"{sc} | present")
+        for c in ch["claims"]:
+            i = pid(sc, c.get("said_by"))
+            if i and c.get("said_by") not in ("narrator", "narrador"):
+                rows[i].append(f"{c['para']} | says: {c['text']} «{c.get('quote', '')}»")
+        f = work / "structure" / f"ch{sc[1:]}.json"
+        s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+        for k in s.get("knowledge", []):
+            i = pid(sc, k.get("who"))
+            if i: rows[i].append(f"{k.get('para')} | {k.get('act')}: {k.get('what')}")
+        for k in s.get("secrets", []):
+            for n in k.get("seen_by", []):
+                i = pid(sc, n)
+                if i: rows[i].append(f"{k.get('para')} | sees (secret): {k.get('what')}")
+    d = work / "ledgers"; d.mkdir(exist_ok=True)
+    for old in d.glob("*.md"): old.unlink()
+    sizes = {}
+    for i, rs in rows.items():
+        if sum(r.endswith("present") for r in rs) < 2 and len(rs) < 6: continue  # walk-on parts
+        text = f"# {names[i]}\n\n" + "\n".join(rs) + "\n"
+        (d / f"{i}.md").write_text(text, encoding="utf-8"); sizes[i] = len(text)
+    batches, cur, n = [], [], 0
+    for i in sorted(sizes, key=sizes.get, reverse=True):
+        if cur and n + sizes[i] > size: batches.append(cur); cur, n = [], 0
+        cur.append(i); n += sizes[i]
+    if cur: batches.append(cur)
+    (work / "ledger-batches.json").write_text(json.dumps(batches, indent=0), encoding="utf-8")
+    print("ledgers", len(sizes), "batches", len(batches), "chars", sum(sizes.values()))
+
 if __name__ == "__main__":
-    {"cast": cast, "dossiers": dossiers, "pairs": pairs}[sys.argv[2]](Path(sys.argv[1]))
+    {"cast": cast, "dossiers": dossiers, "pairs": pairs, "ledgers": ledgers}[sys.argv[2]](Path(sys.argv[1]))

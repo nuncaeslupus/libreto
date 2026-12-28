@@ -1,0 +1,60 @@
+{"chapter": "c30",
+ "title": "# XXX",
+ "pov": "third person, mostly through Jeanne and Guy; shifts to Javerlhac's view (c30p024-c30p029) and to the baron's granddaughter (c30p030)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c30p001-c30p045", "mode": "real", "note": "continuous scene: afternoon, the coupé waiting at rue Delambre, then the drive to the Bois and back; no dream or memory marker"}
+ ],
+ "when": {"anchor": "L'après-midi s'avançait; 'C'est fête aujourd'hui'; 'faire le lundi ensemble'; retour des courses de Longchamp (c30p024)",
+          "relative": ["happens on a holiday Monday afternoon, after the coupé has waited a long time at rue Delambre, while the Longchamp races are ending (c30p003, c30p024)"]},
+ "names": [
+  {"name": "monsieur le forgeron", "who": "Guy", "para": "c30p003"},
+  {"name": "la future comtesse", "who": "Jeanne", "para": "c30p005"},
+  {"name": "la concierge", "who": "Madame Raymond", "para": "c30p004"},
+  {"name": "Madame Raymond", "who": "the concierge of rue Delambre", "para": "c30p015"},
+  {"name": "Vieuvicq", "who": "Guy", "para": "c30p019"},
+  {"name": "le Gascon", "who": "Javerlhac", "para": "c30p026"},
+  {"name": "l'aïeul", "who": "le baron de Champberteux", "para": "c30p030"},
+  {"name": "cette jeune fille", "who": "la petite-fille du baron", "para": "c30p032"},
+  {"name": "cette femme", "who": "Madame Hémery", "para": "c30p035"},
+  {"name": "cette créature", "who": "Madame Hémery", "para": "c30p039"}
+ ],
+ "reveals": [
+  {"para": "c30p011", "what": "Jeanne announces she will soon be 'madame Guy': the marriage is decided"},
+  {"para": "c30p032", "what": "the baron's granddaughter had guessed Guy loved Jeanne before anyone said it openly"}
+ ],
+ "knowledge": [
+  {"para": "c30p032", "who": "la petite-fille du baron", "act": "knows", "what": "that Guy loves Jeanne"},
+  {"para": "c30p035", "who": "Madame Hémery", "act": "learns", "what": "that Jeanne and Guy are together in public"},
+  {"para": "c30p039", "who": "Guy", "act": "knows", "what": "many things about Madame Hémery"},
+  {"para": "c30p042", "who": "Jeanne", "act": "acts on", "what": "Lord Mawbray has seen her with Guy; she orders the carriage turned back so the Englishman sees them"},
+  {"para": "c30p026", "who": "Javerlhac", "act": "knows", "what": "the story of Jeanne and Guy, which he has not yet told"}
+ ],
+ "secrets": [
+  {"para": "c30p015", "what": "Guy works in a closed workshop that only Jeanne has entered; he receives crates from several places", "seen_by": ["Jeanne"]}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c30p034", "who": "Jeanne", "of": "Guy refusing a rich heiress", "says": "the heiress threw herself at him and he refused her; Jeanne finds it unnatural"}
+ ],
+ "threads": [
+  {"para": "c30p026", "act": "opens", "what": "Javerlhac promises to tell his story at the cercle, and says Paris will know it tomorrow"},
+  {"para": "c30p037", "act": "opens", "what": "Jeanne's wish to beat Madame Hémery; Guy answers that someone else will take care of it"},
+  {"para": "c30p044", "act": "opens", "what": "Jeanne's enemies who nearly separated her from Guy; Guy's 'la mort' line at c30p045 hints at a threat"}
+ ],
+ "unshown": [
+  {"para": "c30p040", "what": "what Guy knows about Madame Hémery; the earlier scene where he learned it is not in this chapter"}
+ ],
+ "voice": [
+  {"who": "Jeanne", "traits": "quick, imperative, teasing ('Allons!', 'chère', 'Mon Dieu!' is the concierge's); short exclamations and orders"},
+  {"who": "Guy", "traits": "few words, reserved and dreamy ('tout ceci ressemble trop à un rêve'); calls Jeanne 'chère femme' and 'ma bien-aimée' in the scene"},
+  {"who": "Madame Raymond", "traits": "chatty, respectful to Jeanne ('madame'), gossip, colloquial ('Ça sent la dynamite')"},
+  {"who": "Javerlhac", "traits": "oratorical and self-dramatising, speaks 'comme un orateur à la tribune'"}
+ ],
+ "draft": [
+  {"para": "title", "what": "the heading '# XXX' is a placeholder title, not a chapter title"}
+ ],
+ "oddities": [
+  {"para": "c30p030", "what": "the baron's companion in the calèche is called 'sa fille' and then 'sa petite-fille' in the same paragraph; the text does not say clearly who sees the couple"},
+  {"para": "c30p018", "what": "Jeanne's 'Vous, monsieur, ... en prison!' follows directly on 'dormez bien' and 'ce soir', reading as a run-on line"}
+ ]}

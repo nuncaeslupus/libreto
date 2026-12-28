@@ -1,0 +1,248 @@
+[
+ {
+  "entity": "corrado",
+  "paras": [
+   "c02p035",
+   "c03p008",
+   "c24p137",
+   "c25p001",
+   "c36p030"
+  ],
+  "what": "Corrado ha trentasette anni a carnevale, ma al compleanno di pochi mesi dopo, in primavera, ne compie quarantuno.",
+  "confidence": "high"
+ },
+ {
+  "entity": "corrado",
+  "paras": [
+   "c19p020",
+   "c36p044"
+  ],
+  "what": "La ciocca bionda di Grazietta è serbata in uno scatolino d'ebano, poi nello stesso uso lo scatolino è d'argento.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "corrado",
+  "paras": [
+   "c28p003",
+   "c28p004",
+   "c33p014"
+  ],
+  "what": "Il viaggio di Corrado tocca Torino, Svizzera, Germania, Venezia, Trieste e Vienna, ma Agnese parla di quando era a Napoli.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "via-conservatorio",
+  "paras": [
+   "c07p024",
+   "c07p071",
+   "c08p008"
+  ],
+  "what": "Felicita Garulli abita in via del Conservatorio al numero 10 (giornale e ordine al cocchiere), ma nel resoconto della visita il numero è 16",
+  "confidence": "high"
+ },
+ {
+  "entity": "agnese",
+  "paras": [
+   "c13p016",
+   "c13p020",
+   "c15p065",
+   "c35p007"
+  ],
+  "what": "Agnese e Grazietta hanno madri diverse (stesso padre pittore), ma nella seconda lettera Agnese scrive che erano figlie della stessa madre e di due padri diversi.",
+  "confidence": "high"
+ },
+ {
+  "entity": "agnese",
+  "paras": [
+   "c27p032",
+   "c36p003",
+   "c36p005",
+   "c08p031"
+  ],
+  "what": "La casa di Agnese in via Solferino è al numero 14, mentre altrove è al numero 9.",
+  "confidence": "high"
+ },
+ {
+  "entity": "agnese",
+  "paras": [
+   "c08p044",
+   "c16p038",
+   "c19p054"
+  ],
+  "what": "Agnese abita al secondo piano del numero 9, ma Aniceto parla della bionda Agnese del primo piano (e Corrado la riconosce in lei).",
+  "confidence": "medium"
+ },
+ {
+  "entity": "agnese",
+  "paras": [
+   "c09p028",
+   "c13p022",
+   "c12p064"
+  ],
+  "what": "Agnese dice di avere ventidue anni, ma ha nove anni più di Grazietta, che ne ha sedici (quindi circa venticinque).",
+  "confidence": "medium"
+ },
+ {
+  "entity": "agnese",
+  "paras": [
+   "c30p087",
+   "c10p074",
+   "c14p003"
+  ],
+  "what": "Il canarino Mario è di Grazietta, ma qui è il canarino che Agnese aveva allevato per sé fin da bambina.",
+  "confidence": "high"
+ },
+ {
+  "entity": "grazietta",
+  "paras": [
+   "c22p060",
+   "c22p061",
+   "c29p016"
+  ],
+  "what": "Grazietta ha sedici anni, va per i diciassette, ma in punto di morte si dice che muore a vent'anni",
+  "confidence": "medium"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c02p035",
+   "c03p008",
+   "c24p137",
+   "c25p001"
+  ],
+  "what": "Corrado ha trentasette anni in carnevale, ma il 29 aprile dello stesso anno ne compie quarantuno",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c07p050",
+   "c16p005"
+  ],
+  "what": "Antonio dice di avere sessant'anni suonati, poi il narratore gli dà quarantacinque anni appena compiuti",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c11p003",
+   "c22p061",
+   "c29p016"
+  ],
+  "what": "Grazietta ha sedici anni, va verso i diciassette, ma alla morte pochi mesi dopo ne ha venti",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c08p039",
+   "c11p003"
+  ],
+  "what": "A Grazietta sono attribuiti diciotto anni, altrove ne ha sedici",
+  "confidence": "medium"
+ },
+ {
+  "entity": "antonio",
+  "paras": [
+   "c07p050",
+   "c16p005"
+  ],
+  "what": "Antonio dice di avere sessant'anni suonati, ma il narratore gli attribuisce quarantacinque anni appena compiuti",
+  "confidence": "high"
+ },
+ {
+  "entity": "antonio",
+  "paras": [
+   "c05p024",
+   "c36p008"
+  ],
+  "what": "Antonio ha il grado di caporale, ma più avanti è detto «vecchio sergente»",
+  "confidence": "high"
+ },
+ {
+  "entity": "antonio",
+  "paras": [
+   "c15p127",
+   "c16p022"
+  ],
+  "what": "La sorella di Antonio è Valentina (presso cui vive Grazietta), ma poi Antonio cita «mia sorella Carolina»",
+  "confidence": "medium"
+ },
+ {
+  "entity": "aniceto",
+  "paras": [
+   "c02p010",
+   "c34p038"
+  ],
+  "what": "Il padre di Aniceto, morto, è detto prima droghiere e poi notaio (entrambe le volte da Aniceto stesso).",
+  "confidence": "high"
+ },
+ {
+  "entity": "pittore",
+  "paras": [
+   "c22p055",
+   "c26p045",
+   "c32p023"
+  ],
+  "what": "Il giovine pittore ha ventiquattro anni, ma poco dopo, al funerale, è «quel pittore di trentacinque anni».",
+  "confidence": "high"
+ },
+ {
+  "entity": "madre-grazietta",
+  "paras": [
+   "c10p065",
+   "c22p046"
+  ],
+  "what": "La madre di Grazietta è morta e sepolta, ma più avanti «la madre di Grazietta», che filava accanto al focolare, si leva per inchinarsi a Corrado.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "ciocca",
+  "paras": [
+   "c19p020",
+   "c36p044"
+  ],
+  "what": "Lo scatolino in cui Corrado conserva la ciocca bionda è d'ebano in un passo e d'argento nell'altro",
+  "confidence": "high"
+ },
+ {
+  "entity": "via-solferino",
+  "paras": [
+   "c27p032",
+   "c36p005",
+   "c12p020",
+   "c17p010"
+  ],
+  "what": "La casa di Agnese in via Solferino è al numero 14, ma altrove è al numero 9.",
+  "confidence": "high"
+ },
+ {
+  "entity": "mario",
+  "paras": [
+   "c30p087",
+   "c10p075",
+   "c14p025",
+   "c30p089"
+  ],
+  "what": "Mario è il canarino di Grazietta, che viveva sola con lui prima di ritrovare la sorella, ma poi è il canarino che Agnese aveva allevato per sé fin da bambina.",
+  "confidence": "high"
+ },
+ {
+  "entity": "scatolino-d-ebano-c19",
+  "paras": [
+   "c19p020",
+   "c36p044"
+  ],
+  "what": "Lo scatolino in cui Corrado serba la ciocca di capelli biondi è d'ebano, poi è «lo scatolino d'argento» che egli riapre.",
+  "confidence": "high"
+ },
+ {
+  "entity": "felicita-garulli",
+  "paras": [
+   "c07p024",
+   "c08p008"
+  ],
+  "what": "Il giornale dà Felicita Garulli in via del Conservatorio numero 10, ma la si cerca (e si trova la sua portinaia) al N. 16.",
+  "confidence": "high"
+ }
+]

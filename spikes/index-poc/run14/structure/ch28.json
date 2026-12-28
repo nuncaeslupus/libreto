@@ -1,0 +1,61 @@
+{"chapter": "c28", "title": "# XXVIII.",
+ "pov": "terza persona: Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c28p001-c28p004", "mode": "real", "note": "partenza e viaggi di Corrado, con il ritorno a Milano"},
+  {"paras": "c28p005-c28p006", "mode": "imagined", "note": "visione di Corrado su Grazietta e un altro uomo: 'E s'immaginava giunto a Milano' (c28p005)"},
+  {"paras": "c28p007-c28p015", "mode": "real", "note": "arrivo in via Lesmi e stanza di Grazietta, con 'Morta!' e 'Non ancora!'"}
+ ],
+ "when": {"anchor": "partenza dopo la lettera; venti giorni, poi un altro mese ('due mesi' in c28p007); ritorno in un giorno caldissimo di luglio",
+          "relative": ["ritorno di Corrado dopo circa due mesi di assenza, in luglio, dopo la sua partenza (c28p002)", "la scena continua subito nel capitolo successivo, con Grazietta ancora viva"]},
+ "names": [
+  {"name": "il conte", "who": "Corrado", "para": "c28p010"},
+  {"name": "la fanciulla", "who": "Grazietta", "para": "c28p011"},
+  {"name": "la signora Valentina", "who": "mamma Valentina", "para": "c28p013"},
+  {"name": "quel giovine", "who": "unknown", "para": "c28p005"},
+  {"name": "lo zio ambasciadore", "who": "unknown", "para": "c28p002"}
+ ],
+ "reveals": [
+  {"para": "c28p002", "what": "la partenza di Corrado è giustificata da una menzogna: lo zio ambasciatore, malato a Parigi, non è un motivo vero"}
+ ],
+ "knowledge": [
+  {"para": "c28p002", "who": "Corrado", "act": "knows", "what": "la menzogna sullo zio ambasciatore malato a Parigi"},
+  {"para": "c28p007", "who": "Corrado", "act": "does not know", "what": "se Grazietta sia ancora fanciulla: lo spera soltanto"},
+  {"para": "c28p012", "who": "Corrado", "act": "learns", "what": "Grazietta sarebbe morta (crede così al vederla immobile)"},
+  {"para": "c28p013", "who": "mamma Valentina", "act": "knows", "what": "Grazietta non è ancora morta"},
+  {"para": "c28p014", "who": "Corrado", "act": "learns", "what": "Grazietta è in fin di vita: 'Non ancora' ancora"}
+ ],
+ "secrets": [
+  {"para": "c28p010", "what": "Valentina fa tacere Corrado ed entra in punta di piedi, perché la figlia non si svegli", "seen_by": ["mamma Valentina", "Corrado"]}
+ ],
+ "states": [
+  {"para": "c28p002", "who": "Corrado", "change": "leaves (assenza temporanea di circa due mesi)"},
+  {"para": "c28p002", "who": "biglietti da mille franchi", "change": "is given to mamma Valentina as dowry"},
+  {"para": "c28p013", "who": "Grazietta", "change": "is dying (not yet dead)"}
+ ],
+ "recalls": [
+  {"para": "c28p005", "who": "Corrado", "of": "Grazietta com'era quando Corrado l'ha lasciata", "says": "non riesce a ricomporre l'immagine tal quale com'era"},
+  {"para": "c28p007", "who": "Corrado", "of": "la via Lesmi com'era prima della partenza", "says": "nulla è mutato: acacie, canale, siepe, pioppo, gelso, ghirigori sul muro, come se li avesse lasciati ieri"}
+ ],
+ "threads": [
+  {"para": "c28p002", "act": "opens", "what": "le nozze di Grazietta, da celebrare presto, e la casetta in via Lesmi"},
+  {"para": "c28p007", "act": "opens", "what": "il vetro rotto della casa dirimpetto, tenuto insieme da carta bianca"},
+  {"para": "c28p012", "act": "opens", "what": "Grazietta è morta o no: 'Morta!' e 'Non ancora!'"}
+ ],
+ "unshown": [
+  {"para": "c28p005", "what": "la scena dell'addio tra Corrado e Grazietta prima della partenza, di cui si parla come di un'immagine lasciata"},
+  {"para": "c28p005", "what": "il giovane che ora è importante per Grazietta: come è entrato nella sua vita non è mostrato"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "registro alto e retorico, frasi lunghe e sospese; parla a sé stesso ('disse a sè stesso'); lettere brevi"},
+  {"who": "mamma Valentina", "traits": "voce spenta, parla poco; usa il gesto del silenzio"},
+  {"who": "Agnese", "traits": "parole brevi e secche: 'Non ancora!'"}
+ ],
+ "draft": [
+  {"para": "c28p015", "what": "'Non ancora!' ripetuto: prima detto da Valentina (c28p013), poi da Agnese (c28p015), come eco"}
+ ],
+ "oddities": [
+  {"para": "c28p005", "what": "Grazietta è bionda solo nella visione di Corrado; altrove i capelli sono trecce lunghe (c28p011): verificare con i capitoli precedenti"},
+  {"para": "c28p002", "what": "lo zio ambasciatore compare solo nella menzogna: verificare se è citato altrove come parente vero di Corrado"},
+  {"para": "c28p004", "what": "'Passò un altro mese' dopo venti giorni: totale circa due mesi, come dice c28p007"}
+ ]}

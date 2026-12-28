@@ -1,0 +1,210 @@
+[
+{
+"entity": "guy-de-vieuvicq",
+"paras": [
+"c09p050",
+"c08p031",
+"c06p001"
+],
+"what": "Jeanne situe la rencontre des Aubrays « il y a cinq ans », mais cinq ans, c'est l'annonce de son mariage, lue au début des années de mécanicien de Guy, alors que les Aubrays ont lieu vers la fin de son service de trois ans.",
+"confidence": "medium"
+},
+{
+"entity": "mismo-detalle",
+"paras": [
+"c31p005",
+"c14p001",
+"c13p085"
+],
+"what": "L'épilogue dit « Le baron de Champberteux est mort; sa fille est religieuse », alors que Louise est sa petite-fille (elle a vécu avec son grand-père, ses parents étant morts tôt).",
+"confidence": "high"
+},
+{
+"entity": "plounevez",
+"paras": [
+"c12p004",
+"c07p027",
+"c08p018",
+"c22p017"
+],
+"what": "À Plounévez, Jeanne aurait vécu « sous le toit de son grand-père », alors qu’elle y séjournait chez son oncle et sa tante du Falgouët.",
+"confidence": "high"
+},
+{
+"entity": "saint-louis",
+"paras": [
+"c03p029",
+"c13p050"
+],
+"what": "L’ancêtre qui secourut saint Louis à la Mansourah était accompagné de ses deux fils (le comte), mais en avait avec lui pas moins de quatre (Rochetorte).",
+"confidence": "high"
+},
+{
+"entity": "jeanne",
+"paras": [
+"c08p001",
+"c23p001"
+],
+"what": "Jeanne approche de sa vingt-quatrième année, puis elle a trente-deux ans quelques mois plus tard",
+"confidence": "high"
+},
+{
+"entity": "jeanne",
+"paras": [
+"c09p027",
+"c11p003"
+],
+"what": "Jeanne dit avoir été veuve six mois après son mariage, ailleurs le mariage a duré trois années entières",
+"confidence": "high"
+},
+{
+"entity": "jeanne",
+"paras": [
+"c04p055",
+"c17p016"
+],
+"what": "Jeanne est orpheline, mais elle dit que Papa doit passer voir la jument",
+"confidence": "high"
+},
+{
+"entity": "jeanne",
+"paras": [
+"c17p016",
+"c25p004"
+],
+"what": "Jeanne ne prend jamais de café, puis elle a toujours pris plusieurs tasses de café noir après chaque repas",
+"confidence": "high"
+},
+{
+"entity": "jeanne",
+"paras": [
+"c09p029",
+"c12p004"
+],
+"what": "Au Gleisker, Jeanne séjourne chez son oncle, mais on parle ensuite du toit de son grand-père",
+"confidence": "high"
+},
+{
+"entity": "jeanne",
+"paras": [
+"c08p003",
+"c14p032"
+],
+"what": "Jeanne a les cheveux châtains, puis Javerlhac l'appelle « cette blondine »",
+"confidence": "medium"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c23p001",
+"c08p001",
+"c01p031",
+"c01p002",
+"c11p011"
+],
+"what": "Jeanne a trente-deux ans, alors qu'à sept ans Guy en avait douze (Guy en a ensuite trente) et qu'elle approchait peu avant de sa vingt-quatrième année.",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c09p027",
+"c11p003"
+],
+"what": "Jeanne dit avoir été veuve six mois après son mariage, mais le couple a eu trois années entières de mariage.",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c14p015",
+"c25p035"
+],
+"what": "Lord Mawbray a vingt-huit ans, puis trente-huit ans la même saison.",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c04p040",
+"c15p009"
+],
+"what": "Guy débute comme chauffeur à quinze cents francs, puis le directeur dit qu'il touchait quatre mille francs en débutant.",
+"confidence": "medium"
+},
+{
+"entity": "mawbray",
+"paras": [
+"c14p015",
+"c25p035"
+],
+"what": "Mawbray est « un homme de vingt-huit ans », puis quelques mois plus tard il a « trente-huit ans »",
+"confidence": "high"
+},
+{
+"entity": "louise-champberteux",
+"paras": [
+"c13p023",
+"c14p001",
+"c30p030",
+"c31p005"
+],
+"what": "Louise est la petite-fille orpheline du baron, mais il passe en calèche « avec sa fille » et à la fin « sa fille est religieuse ».",
+"confidence": "high"
+},
+{
+"entity": "chateau-vieuvicq",
+"paras": [
+"c08p025",
+"c09p057"
+],
+"what": "Le dîner d'enfance date de « bien près de vingt ans », mais Jeanne le situe « quinze ans plus tôt ».",
+"confidence": "medium"
+},
+{
+"entity": "comtesse-de-vieuvicq",
+"paras": [
+"c03p001",
+"c12p009"
+],
+"what": "La comtesse meurt « l'hiver suivant », mais Françoise dit qu'elle s'en est allée « au beau milieu des foins », donc en été.",
+"confidence": "high"
+},
+{
+"entity": "morel",
+"paras": [
+"c19p025",
+"c31p002"
+],
+"what": "L'aiguilleur s'appelle Jean-Pierre Morel, mais il est ensuite appelé « le père Moreau, comme on l'appelle toujours ».",
+"confidence": "high"
+},
+{
+"entity": "falgouet",
+"paras": [
+"c07p019",
+"c09p055"
+],
+"what": "Le couple du Falgouët n'a jamais eu d'enfant, mais au départ de leurs hôtes « leurs trois enfants » entourent la table.",
+"confidence": "high"
+},
+{
+"entity": "baron-champberteux",
+"paras": [
+"c13p023",
+"c30p030",
+"c31p005"
+],
+"what": "Le baron vit avec sa petite-fille, mais il passe en calèche « avec sa fille » (la même phrase dit ensuite « sa petite-fille ») et l'épilogue parle de « sa fille » religieuse.",
+"confidence": "high"
+},
+{
+"entity": "compagnie",
+"paras": [
+"c04p040",
+"c15p009"
+],
+"what": "Les débuts comme chauffeur sont payés quinze cents francs, mais le directeur rappelle ensuite les quatre mille francs que Vieuvicq touchait en débutant comme chauffeur.",
+"confidence": "high"
+}
+]

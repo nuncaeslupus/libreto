@@ -1,0 +1,83 @@
+{"chapter": "c03", "title": "III",
+ "pov": "third person (narrator); mostly the comte's view in c03p004-c03p018, then Guy's from c03p022 on",
+ "pov_slips": [
+  {"para": "c03p002", "what": "prolepsis: 'dont il devait, toute sa vie, garder la trace' tells what Guy will carry later"},
+  {"para": "c03p006", "what": "narrator enters the comte's body and will ('les fibres de sa volonté, les muscles de sa poitrine') within a scene that is his"}
+ ],
+ "segments": [
+  {"paras": "c03p001-c03p003", "mode": "real", "note": "summary opening: winter, the countess dies"},
+  {"paras": "c03p004-c03p019", "mode": "real", "note": "scene in the comte's study with the marquis; dialogue"},
+  {"paras": "c03p020-c03p021", "mode": "told", "note": "summary of the ruin and the sale ('dès les derniers mois de 1861')"},
+  {"paras": "c03p022-c03p038", "mode": "real", "note": "departure for Paris, the motto, the vault visit"},
+  {"paras": "c03p039-c03p046", "mode": "told", "note": "years summarised ('Quelques années se passèrent'), the comte's death, then the funeral"},
+  {"paras": "c03p047-c03p048", "mode": "real", "note": "Guy at the château, the wake begins"},
+  {"paras": "c03p049-c03p053", "mode": "memory", "note": "Guy looks at the room and recalls childhood ('Il revoyait...', 'Il l'entendait encore dire')"},
+  {"paras": "c03p054-c03p056", "mode": "real", "note": "burial the next day; Guy leaves for Paris"}
+ ],
+ "when": {"anchor": "'L'hiver suivant' (the countess dies); 'dès les derniers mois de 1861' (estate settled); Guy 'sa quatorzième année' at departure; 'l'année suivante' (first prize at the lycée); 'Depuis sept ans' (Guy has not been back); 'une belle soirée de printemps' (the funeral)",
+  "relative": ["Happens after the comte's death, in spring, long after the 1861 departure; the countess's death is a past event, and 'Quelques années' of seclusion lie between 1861 and the death. The chapter's own count of 'sept ans' since Guy last entered the château places the funeral about 1868."]},
+ "names": [
+  {"name": "le comte", "who": "le comte de Vieuvicq", "para": "c03p004"},
+  {"name": "le pauvre veuf", "who": "le comte de Vieuvicq", "para": "c03p004"},
+  {"name": "le mourant", "who": "le comte de Vieuvicq", "para": "c03p043"},
+  {"name": "le marquis", "who": "le marquis de Cormeuilles", "para": "c03p007"},
+  {"name": "le vieux camarade de sa jeunesse", "who": "le marquis de Cormeuilles", "para": "c03p004"},
+  {"name": "l'enfant / son fils", "who": "Guy", "para": "c03p004"},
+  {"name": "le jeune homme", "who": "Guy", "para": "c03p028"},
+  {"name": "l'orphelin", "who": "Guy", "para": "c03p048"},
+  {"name": "le vieil Antoine", "who": "Antoine", "para": "c03p020"},
+  {"name": "la comtesse / Louise", "who": "la comtesse de Vieuvicq", "para": "c03p005"},
+  {"name": "la petite Jeanne de Cormeuilles", "who": "Jeanne de Cormeuilles", "para": "c03p050"},
+  {"name": "le roi saint Louis", "who": "saint Louis", "para": "c03p029"},
+  {"name": "notre aïeul", "who": "unknown", "para": "c03p032"}
+ ],
+ "reveals": [
+  {"para": "c03p013", "what": "the comte hid his ruin from his wife, so the earlier happy picture of the household ('belle, élégante, et, surtout, sans soucis') was kept up on purpose"},
+  {"para": "c03p033", "what": "Guy descends from one of the twins saved in the barrel, which ties the motto and the tonneau story to him"}
+ ],
+ "knowledge": [
+  {"para": "c03p011", "who": "le marquis de Cormeuilles", "act": "learns", "what": "Guy is without fortune and the comte's affairs are ruined"},
+  {"para": "c03p012", "who": "le marquis de Cormeuilles", "act": "does not know", "what": "how the comte's ruin came about"},
+  {"para": "c03p013", "who": "le comte de Vieuvicq", "act": "knows", "what": "the ruin, which he hid from his wife"},
+  {"para": "c03p025", "who": "le comte de Vieuvicq", "act": "knows", "what": "he will not return alive to Vieuvicq"},
+  {"para": "c03p051", "who": "Guy", "act": "knows", "what": "Jeanne's 'jour de la prison', remembered as the scene behind a closed door"}
+ ],
+ "secrets": [
+  {"para": "c03p013", "what": "the comte hides his ruin from his wife", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c03p001", "who": "la comtesse de Vieuvicq", "change": "dies"},
+  {"para": "c03p041", "who": "le comte de Vieuvicq", "change": "dies"},
+  {"para": "c03p020", "who": "château de Vieuvicq", "change": "is shut up under Antoine's care"},
+  {"para": "c03p048", "who": "Guy", "change": "is orphaned"}
+ ],
+ "recalls": [
+  {"para": "c03p049", "who": "Guy", "of": "his childhood studies at Vieuvicq, in the tower room", "says": "the tutor's armchair, the stool his mother made, the first books on the table, the blackboard with his last sums"},
+  {"para": "c03p051", "who": "Guy", "of": "the 'jour de la prison' with Jeanne", "says": "Jeanne shouting 'Guy! ouvre-moi' from the other side of the door"}
+ ],
+ "threads": [
+  {"para": "c03p017", "act": "opens", "what": "the comte's plan to save enough to give Guy a career"},
+  {"para": "c03p018", "act": "opens", "what": "the marquis's offer of help: 'n'oublie pas que je suis là'"},
+  {"para": "c03p036", "act": "opens", "what": "the comte asks Guy to bring him back to the family vault one day"},
+  {"para": "c03p020", "act": "closes", "what": "the settlement of the comte's affairs ('tout était terminé')"},
+  {"para": "c03p054", "act": "closes", "what": "the request to be brought back to the vault: the comte is buried there"},
+  {"para": "c03p055", "act": "opens", "what": "Guy expects years to pass before he sees Vieuvicq again"},
+  {"para": "c03p056", "act": "opens", "what": "'Il devait les revoir plus tôt, et, surtout, autrement qu'il ne pensait'"}
+ ],
+ "unshown": [
+  {"para": "c03p051", "what": "the 'jour de la prison' with Jeanne, referred to as already known ('ce fameux «jour de la prison»')"},
+  {"para": "c03p050", "what": "Jeanne de Cormeuilles, referred to as a figure of Guy's childhood without being introduced"}
+ ],
+ "voice": [
+  {"who": "le comte de Vieuvicq", "traits": "formal, short exclamations ('Oh!'), 'mon vieux' and 'tu' with his friend, 'je n'aime pas les phrases'; tender and resigned with Guy"},
+  {"who": "le marquis de Cormeuilles", "traits": "affectionate and bluff: 'Mon pauvre vieux!', 'Mon cher, je tombe des nues!', 'brave cœur'"},
+  {"who": "Guy", "traits": "respectful and earnest: 'papa', 'vous' with his father in c03p037, enthusiasm for the family story ('le visage brillant d'enthousiasme')"}
+ ],
+ "draft": [
+  {"para": "c03p032", "what": "typo: 'durant la la nuit'"},
+  {"para": "c03p028", "what": "motto spelled 'Les fidelles' here, while 'fidèles' is used in c03p029 and c03p033; check whether the spelling is intended"}
+ ],
+ "oddities": [
+  {"para": "c03p041", "what": "Guy is 'pas encore vingt ans' at his father's death, but c03p021 puts him at fourteen in late 1861 and c03p047 says seven years have passed since he was last back: the two counts do not fit (about 1868 would make him 20 or 21)"},
+  {"para": "c03p047", "what": "'Depuis sept ans' counts from an unstated point; the chapter does not say whether it is the 1861 departure"}
+ ]}
