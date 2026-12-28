@@ -130,6 +130,10 @@ run. The Index answered from `reading.md` plus the commands (36 calls, about 22k
 for all 12); the baseline read the whole book for each. Blind grader: Index 97, whole
 book 95; preferred 6 times each.
 
+The step prompts name `<repo>/spikes/index-poc/ix.py`: replace `<repo>` with the path
+of this repository. `ix.py WORK paragraphs` needs `WORK/book/`; the `runN/results` folders
+keep only the outputs, so copy `runN/book/` (or re-run `prepare.py`) beside them first.
+
 ## Run 4: a trap novel for the hard cases (2026-12-28)
 
 `hard-cases.md` lists what a half-written manuscript throws at the Index (flashbacks,

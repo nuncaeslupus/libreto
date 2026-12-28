@@ -3,7 +3,7 @@
 Input, in the work dir: `structure/chNN.json` (how each chapter works, from the structure
 step), `checks.json` (what plain code found), `sweep/*.json` (contradicting facts),
 `resolution.json` (one cast). You do not read the book; when a point needs the text, read
-the paragraphs with `python3 /home/claude/libreto/spikes/index-poc/ix.py <work> paragraphs
+the paragraphs with `python3 <repo>/spikes/index-poc/ix.py <work> paragraphs
 <ids>` (at most 6 ids a call). Write in the language of the book. The manuscript may be
 unfinished: say so where it shows, never fill the gaps.
 

@@ -18,7 +18,7 @@ Not a contradiction: a change over time (hair that grows back, a new job), somet
 character says that the narrator shows false or that is clearly a lie or a joke, a figure
 of speech, two vague statements that can both hold, two different people with the same
 title. When unsure, read the paragraphs with
-`python3 /home/claude/libreto/spikes/index-poc/ix.py <work> paragraphs <ids>` (at most 6
+`python3 <repo>/spikes/index-poc/ix.py <work> paragraphs <ids>` (at most 6
 ids a call) and decide from the text. Precision first: a writer forgives a miss more than
 a false alarm.
 
