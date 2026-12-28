@@ -11,7 +11,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-STOP = {"de", "het", "een", "the", "a", "an", "la", "el", "le", "der", "die", "das", "van", "of", "not"}
+STOP = {"de", "het", "een", "the", "a", "an", "la", "el", "le", "der", "die", "das", "van", "of"}
 
 
 FAMILY = {}
@@ -64,7 +64,7 @@ def main(work, mode="entity", max_chars=30000):
     out, sizes = [], []
     for (ent, attr), rows in sorted(groups.items()):
         vals = {norm(v) for _, v, _ in rows}
-        chs = {p[:3] for p, _, _ in rows}
+        chs = {p.split("p")[0] for p, _, _ in rows}
         if len(vals) < 2 or len(chs) < 2:
             continue
         rows = sorted(set(rows))
@@ -73,6 +73,8 @@ def main(work, mode="entity", max_chars=30000):
         sizes.append(len(text))
     batches, cur, n = [], [], 0
     for i, size in enumerate(sizes):
+        if size > max_chars:  # the judge must see a whole group to compare every pair
+            print(f"warning: group {i} has {size} chars > {max_chars}; batched alone", file=sys.stderr)
         if cur and n + size > max_chars:
             batches.append(cur)
             cur, n = [], 0

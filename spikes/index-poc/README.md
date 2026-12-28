@@ -522,11 +522,14 @@ and structure, resolve, sweep, knowledge, story), with no prompt changed.
 |------|--------|
 | Sweep (34 calls) | 13/20, 2 traps, 4 unplanted |
 | + knowledge (7 calls) | 14/20 |
-| Full path, `final.json`, blind grader (`run17/story-score.json`) | **15/20, 0 traps**, extras 9 real / 3 arguable / 2 false |
+| Full path, `final.json`, blind grader (`run17/story-score.json`) | **14/20, 0 traps**, extras 8 real / 2 arguable / 2 false |
 
 The story step dropped both traps. Missed: one knowledge (who was told a conversation),
 two objects (who owned a pet, what a portrait was made of), one minor relative's name, and
 one count of years and months. These are the same kinds of miss as on the earlier books.
+A sixth seed (a landscape) was flagged by the sweep, but the story step dismissed it with
+quoted evidence. `final.py` first missed those single quotes and added the flag back, which
+scored 15/20; with the quote check fixed, the result is 14/20.
 
 The answer key was in the work folder: `prepare.py` writes `seeds.json` next to the book.
 The first story-step agent opened it and said so, and its run was thrown away and re-run.

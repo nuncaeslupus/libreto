@@ -110,9 +110,9 @@
   },
   {
    "id": "S19",
-   "verdict": "found",
-   "issue_index": 28,
-   "why": "Pine woods at Bloemduin vs flat Frisian meadows."
+   "verdict": "missed",
+   "issue_index": null,
+   "why": "Flag b26#0 found it, but the story step dismissed it with quoted evidence (final.py, round 8 fix: single quotes count)."
   },
   {
    "id": "S20",
@@ -198,25 +198,15 @@
    "issue_index": 25,
    "verdict": "real",
    "why": "Quotation mark not closed at c12p014."
-  },
-  {
-   "issue_index": 26,
-   "verdict": "real",
-   "why": "Four sons sent to an institute vs five boys left behind (examiner note)."
-  },
-  {
-   "issue_index": 27,
-   "verdict": "arguable",
-   "why": "Seven boys vs 'achtdubbelen schat'; may count the husband."
   }
  ],
  "totals": {
-  "found": 15,
+  "found": 14,
   "partial": 0,
-  "missed": 5,
+  "missed": 6,
   "traps_flagged": 0,
-  "extra_real": 9,
-  "extra_arguable": 3,
+  "extra_real": 8,
+  "extra_arguable": 2,
   "extra_false": 2
  }
 }
