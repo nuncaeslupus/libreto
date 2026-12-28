@@ -38,6 +38,9 @@ def plan(work):
     st, now = load(work / "index-state.json", {}), current(work)
     old = st.get("book", {})
     chapters = [s for s, x in now["book"].items() if old.get(s) != x]
+    deleted = [s for s in old if s not in now["book"]]  # their claims and flags must go
+    for s in deleted:
+        for sub in ("claims", "structure"): (work / sub / f"{s}.json").unlink(missing_ok=True)
     res = load(work / "resolution.json", {"entities": []})
     members = {tuple(m) for e in res["entities"] for m in e["members"]}
     new_names = sorted({n for s in now["claims"] if st.get("claims", {}).get(s) != now["claims"][s]
@@ -46,8 +49,8 @@ def plan(work):
     batches = load(work / "sweep-batches.json", [])
     sweep = [i for i, b in enumerate(batches)
              if built.get(str(i)) != {d: now["dossiers"].get(d) for d in b}]
-    out = {"chapter_calls": chapters, "names_to_resolve": [list(x) for x in new_names],
-           "sweep_batches": sweep, "story": bool(chapters or sweep or new_names)}
+    out = {"chapter_calls": chapters, "deleted": deleted, "names_to_resolve": [list(x) for x in new_names],
+           "sweep_batches": sweep, "story": bool(chapters or deleted or sweep or new_names)}
     (work / "update-plan.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in out.items()}))
 
@@ -93,7 +96,7 @@ def batches(work, size=30000):
             (out.__setitem__(free.pop(0), cur) if free else out.append(cur)); cur, n = [], 0
         cur.append(d); n += sizes[d]
     if cur: (out.__setitem__(free.pop(0), cur) if free else out.append(cur))
-    out = [b for b in out if b]
+    while out and not out[-1]: out.pop()  # keep inner empty slots: indices name sweep files
     for i in range(len(out), len(old)):
         (work / "sweep" / f"b{i}.json").unlink(missing_ok=True)
     (work / "sweep-batches.json").write_text(json.dumps(out, indent=0), encoding="utf-8")
@@ -103,6 +106,10 @@ def batches(work, size=30000):
 
 ROW = re.compile(r"^(c\d+)p\d+ \| ")
 
+def chap(p):  # "c103p004" -> "c103" (a fixed slice breaks from chapter 100 on)
+    m = re.match(r"c\d+", p)
+    return m.group(0) if m else p
+
 def delta(work, size=30000):
     """The sweep compares claims; after an edit only pairs with a new claim are new. Code keeps,
     for each changed entity, its new claims and the old ones that share a rare word with them."""
@@ -110,7 +117,8 @@ def delta(work, size=30000):
     def stems(text):  # short words count here ("vino", "boat"): the delta is small anyway
         return {w[:5] for w in re.findall(r"[^\W\d_]{4,}", text.lower())}
     plan_ = load(work / "update-plan.json", {})
-    changed = {"c" + s[2:] for s in plan_.get("chapter_calls", [])}
+    work = work.resolve()  # symlinks below need absolute targets
+    changed = {"c" + s[2:] for s in plan_.get("chapter_calls", []) + plan_.get("deleted", [])}
     d = work / "delta"
     if d.exists(): shutil.rmtree(d)
     (d / "dossiers").mkdir(parents=True); (d / "sweep").mkdir()
@@ -141,7 +149,7 @@ def delta(work, size=30000):
                 for st in stems(r.split(" | ")[1]) & keys:
                     groups[st].add(r.split(" | ")[0])
             same = [f"{st}…: {', '.join(sorted(ps))}" for st, ps in sorted(groups.items())
-                    if len(ps) > 1 and any(p[:3] in changed for p in ps) and len({p[:3] for p in ps}) > 1]
+                    if len(ps) > 1 and any(chap(p) in changed for p in ps) and len({chap(p) for p in ps}) > 1]
             body = (("\n## Same topic in different chapters (compare these first)\n" + "\n".join(same) + "\n") if same else "") \
                 + "\n## All claims (new or changed: chapters " + ", ".join(sorted(changed)) + ")\n" + "\n".join(dict.fromkeys(new + old))
         if body.strip():
@@ -156,7 +164,7 @@ def delta(work, size=30000):
     dropped = 0
     for f in (work / "sweep").glob("*.json"):  # a flag on a changed chapter is redone by the delta
         flags = json.loads(f.read_text(encoding="utf-8"))
-        kept = [x for x in flags if not any(p[:3] in changed for p in x.get("paras", []))]
+        kept = [x for x in flags if not any(chap(p) in changed for p in x.get("paras", []))]
         dropped += len(flags) - len(kept)
         f.write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
     print("delta dossiers", len(sizes), "batches", len(batches), "chars", sum(sizes.values()), "old flags dropped", dropped)
@@ -164,10 +172,11 @@ def delta(work, size=30000):
 def merge(work):
     seen = {frozenset(x.get("paras", [])) for f in (work / "sweep").glob("b*.json")
             for x in json.loads(f.read_text(encoding="utf-8"))}
-    n = 0
+    n, k = 0, len(list((work / "sweep").glob("d*.json")))  # new names: earlier deltas stay
     for f in sorted((work / "delta" / "sweep").glob("b*.json")):
         flags = [x for x in json.loads(f.read_text(encoding="utf-8")) if frozenset(x.get("paras", [])) not in seen]
-        (work / "sweep" / f"d{f.stem[1:]}.json").write_text(json.dumps(flags, ensure_ascii=False, indent=1), encoding="utf-8")
+        while (work / "sweep" / f"d{k}.json").exists(): k += 1
+        (work / "sweep" / f"d{k}.json").write_text(json.dumps(flags, ensure_ascii=False, indent=1), encoding="utf-8")
         n += len(flags)
     print("merged", n, "new flags (flags already kept are not repeated)")
 

@@ -358,7 +358,9 @@ redo them; `attach` joins new cast names to the one entity that already holds th
 (the rest go to the resolve step); `meta.py WORK dossiers` rebuilds dossiers (code);
 `delta` writes, per changed entity, the new claims, the old claims that share a word with
 them, and those pairs as "same topic" groups, and drops old flags on the changed chapters;
-the sweep runs on `WORK/delta`; `merge` adds its new flags; `commit` records the hashes.
+the sweep runs on `WORK/delta`; `merge` adds its new flags; `meta.py WORK pairs` and
+`checks.py WORK` are rerun (code, cheap); `commit` records the hashes. A deleted chapter is
+listed under `deleted`: its flags are dropped and the story step reruns.
 
 Test on trap novel 5, one chapter edited (a sentence added): 1 chapter call; 3 of 14 new
 names attached by code; sweep on 36k characters in 2 calls instead of 295k in 11 (8 times
