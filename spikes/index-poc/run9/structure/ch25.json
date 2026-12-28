@@ -1,0 +1,71 @@
+{"chapter": "c25", "title": "ANALES DE TRES SEMANAS",
+ "pov": "tercera persona; narrador omnisciente que entra en la conciencia de Inés, y a veces se asoma él mismo («me atrevo á afirmar»)",
+ "pov_slips": [
+  {"para": "c25p002", "what": "el narrador juzga lo que Tomás siente y calla («aquel hombre empecatado que huía de toda ocasión»), algo que Inés no puede saber"},
+  {"para": "c25p014", "what": "describe desde dentro el aborrecimiento de la Galusa («qué aborrecimiento la tenía y qué poco le disimulaba»)"}
+ ],
+ "segments": [
+  {"paras": "c25p002-c25p003", "mode": "real", "note": "resumen de las visitas de Tomás: «á la tercera visita, ya se tuteaban»"},
+  {"paras": "c25p004", "mode": "imagined", "note": "las sospechas de Inés sobre otra mujer y sobre la lealtad de Tomás: conjeturas, no hechos"},
+  {"paras": "c25p005-c25p014", "mode": "real", "note": "escenas con el padre en el carrejo y ante la sala; la Galusa y sus indirectas"},
+  {"paras": "c25p015-c25p018", "mode": "real", "note": "don Alejo espera a Inés en el portal de la iglesia"},
+  {"paras": "c25p019-c25p022", "mode": "told", "note": "Alejo cuenta a Inés lo que le contaron Elías y Tomás; la historia llega por tercera mano"},
+  {"paras": "c25p023-c25p028", "mode": "real", "note": "respuesta de Inés a Alejo; Inés le da palabra de callar"},
+  {"paras": "c25p029-c25p030", "mode": "hypothetical", "note": "Inés imagina confesarse con Alejo y ceder el secreto; no lo hace"},
+  {"paras": "c25p032", "mode": "real", "note": "Tomás no aparece en tres días"}
+ ],
+ "when": {"anchor": "«á la tercera visita» (c25p003); «desde el de San Roque» (c25p015); «el día de San Roque, al anochecer» (c25p019); «en todo aquel día ni en los dos que le siguieron» (c25p032)",
+          "relative": ["después de la visita «historiada» anterior y de la romería de San Roque; antes de la boda de Pilara (cap. 26), que el texto no fecha en este capítulo: el orden sale de «desde el de San Roque» y «días andando»"]},
+ "names": [
+  {"name": "el indiano de Nubloso", "who": "Tomás Quicanes", "para": "c25p002"},
+  {"name": "aquel hombre empecatado", "who": "Tomás Quicanes", "para": "c25p002"},
+  {"name": "ese sujeto", "who": "Tomás Quicanes (el padre lo llama así sin nombrarlo)", "para": "c25p006"},
+  {"name": "el grosero seminarista", "who": "unknown", "para": "c25p003"},
+  {"name": "su profesor", "who": "unknown", "para": "c25p009"},
+  {"name": "Marcos", "who": "unknown", "para": "c25p004"},
+  {"name": "su padre / don Baltasar", "who": "don Baltasar", "para": "c25p013"},
+  {"name": "la Galusa", "who": "la criada (Romana, nombre que da el cap. 27; este capítulo solo da el apodo)", "para": "c25p014"},
+  {"name": "don Alejo / el cura", "who": "don Alejo, el cura", "para": "c25p015"},
+  {"name": "Tomasín", "who": "Tomás Quicanes", "para": "c25p019"},
+  {"name": "Tomás Quicanes, el sobrinuco huérfano del Mayorazgo", "who": "Tomás Quicanes", "para": "c25p019"},
+  {"name": "don Elías", "who": "don Elías, el médico", "para": "c25p019"},
+  {"name": "el Mayorazgo", "who": "tío de Tomás, dueño de la casa de Robleces", "para": "c25p019"},
+  {"name": "Tomasuco el de Nubloso", "who": "Tomás Quicanes", "para": "c25p022"},
+  {"name": "Marcones", "who": "unknown (alguien que canta en latín; sin presentar)", "para": "c25p028"}
+ ],
+ "reveals": [
+  {"para": "c25p019", "what": "el «indiano» es Tomás Quicanes, el sobrino del Mayorazgo que de niño ayudaba las misas: un conocido de Robleces, no un forastero; Alejo lo sabía y Inés no"}
+ ],
+ "knowledge": [
+  {"para": "c25p005", "who": "don Baltasar", "act": "does not know", "what": "sospecha de Tomás y de su hija, pero ignora lo que pasa entre los dos"},
+  {"para": "c25p007", "who": "Inés", "act": "knows", "what": "sabe de qué sujeto habla su padre y oculta que lo sabe"},
+  {"para": "c25p019", "who": "don Alejo", "act": "knows", "what": "sabe que Tomás visitó a Elías y luego a la familia, y que habló de Inés"},
+  {"para": "c25p019", "who": "Inés", "act": "learns", "what": "que el indiano es Tomasín, el monaguillo de Robleces, y que ha hablado de ella con el cura"},
+  {"para": "c25p022", "who": "Inés", "act": "learns", "what": "que el pueblo cree que Tomás quiere casarse con ella"},
+  {"para": "c25p023", "who": "Inés", "act": "knows", "what": "sabe lo que siente por Tomás y lo que ha pasado entre los dos; no lo dice a Alejo"}
+ ],
+ "threads": [
+  {"para": "c25p004", "act": "opens", "what": "el secreto que Tomás le pidió guardar: por qué lo exige y qué lo oculta"},
+  {"para": "c25p011", "act": "opens", "what": "el padre no quiere «tomarle la delantera»: preguntará a Tomás o no"},
+  {"para": "c25p015", "act": "opens", "what": "la curiosidad de don Alejo; Inés le promete responder"},
+  {"para": "c25p028", "act": "opens", "what": "Inés da palabra a Alejo de contarle antes que a nadie lo que pase entre los dos"},
+  {"para": "c25p032", "act": "opens", "what": "Tomás no vuelve en tres días: ¿por qué se ausenta?"}
+ ],
+ "unshown": [
+  {"para": "c25p002", "what": "«la cosa bien extraña» que sucedió al acabarse la visita historiada más atrás, y que sigue sin explicar"},
+  {"para": "c25p003", "what": "la instrucción que Inés recibió del seminarista y de su profesor, ya mencionados como cosa sabida"},
+  {"para": "c25p014", "what": "el «fregado indecente» de Tomás e Inés, y las razones aparentes que la Galusa conoce y Inés no puede decir"}
+ ],
+ "voice": [
+  {"who": "don Alejo", "traits": "campechano y de sacristía: diminutivos («Inesuca», «corderuca»), juegos de palabras («aquí te cojo y aquí te mato»), refranes («voz del pueblo, voz de Dios»), frases largas que se encadenan sin pausa"},
+  {"who": "don Baltasar", "traits": "frases cortas y ásperas, a medias palabras («Mujer», «Pues á mí tampoco me ha dicho una mala palabra»), tono de reproche"},
+  {"who": "Inés", "traits": "respuestas breves y firmes («Me entero», «Á mí nada me ha dicho»), ironía contenida"}
+ ],
+ "draft": [
+  {"para": "c25p033", "what": "marca «[Ilustración]» sin imagen"},
+  {"para": "c25p034", "what": "segunda marca «[Ilustración]» seguida de la primera, sin texto entre ellas"}
+ ],
+ "oddities": [
+  {"para": "c25p014", "what": "«la Galusa» aparece sin presentación en este capítulo; el nombre llega solo en el cap. 27"},
+  {"para": "c25p003", "what": "«el grosero seminarista» y «su profesor» se mencionan como si el lector los conociera; no se nombran"}
+ ]}

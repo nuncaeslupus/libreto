@@ -1,0 +1,53 @@
+{"chapter": "c02", "title": "II EL CONFLICTO DE PEDRO JUAN",
+ "pov": "third person, mostly close to Pedro Juan (el Josco); the narrator steps out now and then to generalise",
+ "pov_slips": [
+  {"para": "c02p041", "what": "the narrator states that Pilara's remark was aimed at Quilino and is unsure whether Pedro Juan caught it, which goes beyond what the POV character could know"}
+ ],
+ "segments": [
+  {"paras": "c02p001-c02p032", "mode": "real", "note": "father and son sort the catch at the caldera on the porch; the scene is continuous, no dream or memory marks"},
+  {"paras": "c02p033-c02p081", "mode": "real", "note": "Pedro Juan walks to Pilara's house, hesitates, speaks to her at the corral; c02p067 is the narrator's generalisation about shy men, not a separate mode"},
+  {"paras": "c02p082", "mode": "real", "note": "Pedro Juan arrives at the portal of 'ese hombre'; the chapter ends on the arrival"}
+ ],
+ "when": {"anchor": "'Mejor aprovechá pudo haber sido la tarde' (c02p002); 'era ya de noche' (c02p019); 'comenzaba á lucir la luna' (c02p033); 'la red de mañana' (c02p002)",
+          "relative": ["the same evening as the net-hauling of chapter 01, after dark; the catch is the same one; the next net is the day after"]},
+ "names": [
+  {"name": "el Lebrato", "who": "Juan Pedro Menocales, Pedro Juan's father", "para": "c02p002"},
+  {"name": "el Josco", "who": "Pedro Juan, Juan Pedro's son", "para": "c02p002"},
+  {"name": "Pilara", "who": "the young woman at the goterial of her house", "para": "c02p034"},
+  {"name": "ese hombre", "who": "unknown in this chapter; the owner of the house Pedro Juan goes to, named only as 'ese hombre'", "para": "c02p082"},
+  {"name": "Quilino", "who": "Quilino, the young man of the Iglesia barrio", "para": "c02p035"},
+  {"name": "la mocetona", "who": "Pilara", "para": "c02p048"}
+ ],
+ "reveals": [
+  {"para": "c02p025", "what": "the father has set the big fish aside for 'él' (the owner of the house Pedro Juan is taking them to) and the smaller ones for 'ella' (Pilara), so the tribute to the house is the father's arrangement, not the son's; this changes how the chapter 01 pursuit of the owner reads"},
+  {"para": "c02p014", "what": "the father describes a long-standing arrangement of paying a debt, so the gift to the house is a settlement and not a courtesy"}
+ ],
+ "knowledge": [
+  {"para": "c02p022", "who": "Lebrato", "act": "knows", "what": "Pedro Juan means to take the fish to the house tonight, and asks why"},
+  {"para": "c02p026", "who": "Lebrato", "act": "knows", "what": "the smaller string is for Pilara; he cannot quite believe it"},
+  {"para": "c02p035", "who": "Quilino", "act": "learns", "what": "Pedro Juan is at Pilara's goterial with a gift, so he goes off in rage"},
+  {"para": "c02p071", "who": "Pilara", "act": "knows", "what": "the owner of the house is at home, in the solana"},
+  {"para": "c02p072", "who": "Pedro Juan", "act": "acts on", "what": "he takes the news that the owner is at home as his cue to go there"}
+ ],
+ "threads": [
+  {"para": "c02p076", "act": "opens", "what": "Pedro Juan's declaration to Pilara, still unsaid: 'Lo dejo, Pilara... pa cuando me atriva'"},
+  {"para": "c02p036", "act": "opens", "what": "Quilino's threat of a great 'barbaridá' at the barrio"},
+  {"para": "c02p014", "act": "opens", "what": "the debt to the house, which the Lebrato says must be paid with the best fish and which hangs over the family"},
+  {"para": "c02p082", "act": "opens", "what": "Pedro Juan's arrival at the portal of 'ese hombre', unresolved at the chapter's end"}
+ ],
+ "unshown": [
+  {"para": "c02p014", "what": "the long-running arrangement the father has with the owner of the house, referred to as already in place"}
+ ],
+ "voice": [
+  {"who": "Juan Pedro (el Lebrato)", "traits": "dialect with dropped consonants ('paece', 'semos', 'toos', 'pa', 'mesmo'); folksy sayings ('á mal tiempo buena cara', 'hala pa lante'); a long argument-by-proverb"},
+  {"who": "Pedro Juan (el Josco)", "traits": "says almost nothing; grunts and nods; in speech, short, clipped and dialect-heavy ('pa cuando me atriva', 'Pos', '¡coles!', '¡recoles!')"},
+  {"who": "Pilara", "traits": "teasing and sure of herself; proverb-like jabs ('De lo que no cuesta, llenemos la cesta'); asks 'Ahora, tú dirás'"},
+  {"who": "Quilino", "traits": "hot, quick to take offence; exclamation ('¡Recongrio!')"}
+ ],
+ "draft": [
+  {"para": "c02p083-c02p084", "what": "[Ilustración] placeholders with no text"}
+ ],
+ "oddities": [
+  {"para": "c02p035", "what": "Quilino has come back to the house for the third time; he was earlier said (chapter 01) to be going straight to Pilara, so the 'third time' is not otherwise shown"}
+ ]
+}

@@ -1,0 +1,75 @@
+{"chapter": "c22", "title": "EXAMEN DE CONCIENCIA",
+ "pov": "third person; an outside narrator for the romería (c22p001-c22p028), then close to Inés (c22p029-c22p041)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c22p001-c22p028", "mode": "real", "note": "the romería and procession on San Roque day, seen from outside; the Quilino fight is reported by don Elías"},
+  {"paras": "c22p029", "mode": "real", "note": "dusk in the solana; Inés rocks in her chair and closes her eyes to begin the review"},
+  {"paras": "c22p030-c22p036", "mode": "memory", "note": "Inés replays the morning mass, the lunch with the caballero and the procession, in the order they happened ('punto por punto')"},
+  {"paras": "c22p037", "mode": "told", "note": "Inés repeats in first person what Tomás said to her during the lunch and the walk ('me dijo', 'me respondió')"},
+  {"paras": "c22p038", "mode": "wish", "note": "closed eyes: a private world for her and him that she fears to lose 'aunque sea soñando'"},
+  {"paras": "c22p039-c22p041", "mode": "real", "note": "her father wakes her at nightfall and warns her about the Indian"}
+ ],
+ "when": {"anchor": "the day of San Roque: the mass, the procession and the romería, all in one day; 'por la mañana' and 'por la tarde' (c22p002)",
+          "relative": ["happens on the San Roque day itself, before c23 (c23 opens the next morning and calls this day 'ayer', c23p014 and c23p051)", "the lunch and the romería come after the mass of the same day, so the events of c22p030-c22p036 precede the dusk of c22p029 and c22p039"]},
+ "names": [
+  {"name": "el caballero del altar mayor", "who": "Tomás Quicanes (named at c22p032)", "para": "c22p002"},
+  {"name": "el indiano / el de Nubloso", "who": "Tomás Quicanes", "para": "c22p005"},
+  {"name": "el Berrugo", "who": "don Baltasar, Inés's father", "para": "c22p005"},
+  {"name": "el médico / don Elías", "who": "don Elías, the self-appointed doctor", "para": "c22p005"},
+  {"name": "Quilino (the one who sings with the book)", "who": "unknown", "para": "c22p003"},
+  {"name": "otro Quilino, el de Campizas", "who": "unknown", "para": "c22p007"},
+  {"name": "Quilino (rejected by Pilara, fights the Pinto)", "who": "unknown; this text does not say which Quilino it is", "para": "c22p023"},
+  {"name": "el Lebrato / Juan Pedro", "who": "Juan Pedro, father of Pedro Juan", "para": "c22p008"},
+  {"name": "Pedro Juan", "who": "Pedro Juan, the Lebrato's son", "para": "c22p008"},
+  {"name": "la repolluda Pilara / Pilarona", "who": "Pilara, Pedro Juan's bride", "para": "c22p008"},
+  {"name": "el Pinto de Los Castrucos", "who": "a rival suitor of Marta, fights Quilino", "para": "c22p023"},
+  {"name": "la Marta, hija del mayordomo de San Roque", "who": "Marta, daughter of the mayordomo", "para": "c22p023"},
+  {"name": "Marcones / Marcos", "who": "Marcos, the seminarist from Lumiacos", "para": "c22p033"},
+  {"name": "Isidoro", "who": "a man Inés knew before; not identified in this chapter", "para": "c22p030"},
+  {"name": "la rica Amparo de la novela", "who": "a character in a novel Inés has read", "para": "c22p030"},
+  {"name": "Romana", "who": "the servant who presides over the kitchen staff", "para": "c22p034"},
+  {"name": "la palentina / el yerno", "who": "unknown; don Elías's son-in-law's wife", "para": "c22p006"}
+ ],
+ "reveals": [
+  {"para": "c22p032", "what": "the caballero is Tomás Quicanes, from Nubloso, nephew of the Mayorazgo of Robleces, once a poor boy sent to Havana on charity; his finery in the church is not the whole story"},
+  {"para": "c22p037", "what": "Tomás tells Inés that the rose he has searched for is in Robleces, which makes him a suitor and the rose Inés herself; the romance is declared here"}
+ ],
+ "knowledge": [
+  {"para": "c22p004", "who": "don Elías", "act": "knows", "what": "the story of the caballero, which until then only he and the family of don Baltasar knew"},
+  {"para": "c22p011", "who": "Inés", "act": "knows", "what": "the love story of Pedro Juan and Pilara, which she tells Tomás at his request"},
+  {"para": "c22p023", "who": "don Elías", "act": "learns", "what": "the Quilino, Marta and Pinto quarrel, which he passes on to Inés and don Baltasar"},
+  {"para": "c22p030", "who": "Inés", "act": "does not know", "what": "whether Tomás is married or single; she wonders"},
+  {"para": "c22p032", "who": "Inés", "act": "learns", "what": "Tomás's name, that he is the nephew of the Mayorazgo, and his past as a poor boy sent to Havana"},
+  {"para": "c22p033", "who": "Inés", "act": "knows", "what": "that Marcos is jealous and wounded, despechado, after the earlier scene at the table"},
+  {"para": "c22p041", "who": "don Baltasar", "act": "knows", "what": "that Tomás may have intentions of marrying Inés, and he warns her"},
+  {"para": "c22p037", "who": "Inés", "act": "learns", "what": "that Tomás loves a woman of Robleces, and she believes it may be herself"}
+ ],
+ "threads": [
+  {"para": "c22p013", "act": "opens", "what": "Tomás promises to return soon to settle the 'consabido asunto pendiente' (the purchase of the house) and to talk with Inés"},
+  {"para": "c22p008", "act": "opens", "what": "Pilara asks Inés for a favour, to be godmother at her wedding to Pedro Juan; Inés will answer after asking her father"},
+  {"para": "c22p009", "act": "closes", "what": "the couple will live in the Lebrato's house, 'es ella pa en mi casa', as the Berrugo accepts"},
+  {"para": "c22p023", "act": "opens", "what": "whether Quilino will recover his place after his second beating by the Pinto, and whether Marta will choose"},
+  {"para": "c22p035", "act": "opens", "what": "Inés leaves unanswered whether it is foolish to be carried away by her feelings for Tomás"},
+  {"para": "c22p037", "act": "opens", "what": "Inés asks whether she is the 'de Robleces' Tomás means, and why he spoke to her like that"}
+ ],
+ "unshown": [
+  {"para": "c22p003", "what": "the procession and the romería, already described in the morning"},
+  {"para": "c22p023", "what": "Quilino's earlier defeat at Pilara's hands, 'después que le despachó Pilara pocos días hace'"},
+  {"para": "c22p027", "what": "Quilino's first beating by Josco in the callejo del Hisuco, with two teeth pulled, which the doctor says he treated"},
+  {"para": "c22p033", "what": "Marcos's earlier declaration of love, written with his hand guiding hers ('como cuando la guiaba á ella la pluma... y la declaraba su amor')"}
+ ],
+ "voice": [
+  {"who": "Inés", "traits": "polite and bookish, self-conscious; short exclamations ('Virgen María', '¡Dios mío!'); in her review, long run-on sentences of inner speech"},
+  {"who": "don Baltasar (the Berrugo)", "traits": "terse, grudging, Castilian; one short line, 'Más vale así para nosotros'"},
+  {"who": "don Elías", "traits": "gossipy, rhetorical, pompous ('lo tengo pronosticado'); repeats stories with relish"},
+  {"who": "Juan Pedro (the Lebrato)", "traits": "rustic Asturian-Cantabrian dialect ('pa', 'dao', 'ca su amo', 'respetive'), formal turns like 'el señor don Baltasar'"},
+  {"who": "Tomás Quicanes", "traits": "courtly, flowery, metaphor-heavy ('flores de trapo', 'rosas de mayo', 'huertuco'); addresses Inés as usted"}
+ ],
+ "draft": [
+  {"para": "c22p042-c22p043", "what": "two '[Ilustración]' placeholders at the end, with no text"}
+ ],
+ "oddities": [
+  {"para": "c22p003", "what": "two Quilinos appear: one who sings with the book and 'otro Quilino, el de Campizas' (c22p007); c22p023 names a Quilino without saying which"},
+  {"para": "c22p032", "what": "Tomás is described as a poor boy sent to Havana by charity, but c24p016 has Pilara say he escaped as a stowaway, unknown to his family"},
+  {"para": "c22p032", "what": "Tomás is said to be from Nubloso and a relative of the Robleces Mayorazgo, yet his claim to have 'found' the rose in Robleces is stated as a surprise"}
+ ]}

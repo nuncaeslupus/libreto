@@ -1,0 +1,75 @@
+{"chapter": "c13", "title": "LA OBRA DE MARCONES",
+ "pov": "third person, omniscient narrator; mostly seen from Inés's side but the narrator enters Marcones's and Inés's minds and judges both (c13p044-c13p055)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c13p002-c13p043", "mode": "real", "note": "the writing lessons and the grammar lesson, shown in scene and dialogue in the present of the lessons"},
+  {"paras": "c13p044-c13p046", "mode": "told", "note": "summary of Marcones's recurring sermons and his habit of preaching in lessons ('Este era el procedimiento de Marcones'), not one scene"},
+  {"paras": "c13p048-c13p053", "mode": "told", "note": "narrator summary of Inés's change over three weeks ('Tres semanas después', 'Jamás la dieron en cara')"},
+  {"paras": "c13p054-c13p065", "mode": "real", "note": "the lesson after the aunt interview: Marcones's speech on the destiny of creatures, then Inés's question about bishops; 'Estando así las cosas' links it to the earlier chapter"},
+  {"paras": "c13p066-c13p067", "mode": "real", "note": "two bare [Ilustración] markers, no text"}
+ ],
+ "when": {"anchor": "'Tres semanas después de haber comenzado sus lecciones' (c13p048); 'en poco más de tres semanas' (c13p053); 'durante un mes de incesante batalla' (c13p064); 'la antevíspera de esos comienzos' (c13p048); 'la primera lección' (c13p016)",
+  "relative": ["happens after the lessons began and after the aunt interview that the preceding chapter narrates ('la entrevista de que se ha dado cuenta minuciosa en el capítulo precedente', c13p054), so this is about three weeks into the lessons", "happens before Marcones receives first orders: 'se hallaba á punto de recibir las primeras órdenes' (c13p055)"]},
+ "names": [
+  {"name": "Marcones", "who": "the seminarista, nephew of la Galusa, teacher of Inés; called 'el seminarista' and 'el pendolista' in this chapter", "para": "c13p002"},
+  {"name": "Inés", "who": "Inés, daughter of don Baltasar Gómez de la Tejera; called 'la discípula' and 'la educanda' here", "para": "c13p002"},
+  {"name": "la Galusa", "who": "the ama de gobierno, Marcones's aunt; 'su tía' in c13p054", "para": "c13p018"},
+  {"name": "don Baltasar Gómez de la Tejera", "who": "Inés's father, referred to as 'el amo' in the house", "para": "c13p002"},
+  {"name": "el mocetón de Lumiacos", "who": "Marcones (the same man as 'el galán de Lumiacos' in c13p064 and 'el pedantón de Lumiacos' in c13p050)", "para": "c13p046"},
+  {"name": "el sobrino de la Galusa", "who": "Marcones", "para": "c13p049"},
+  {"name": "el preopinante", "who": "Marcones", "para": "c13p045"},
+  {"name": "el médico", "who": "unknown; a doctor with whom don Baltasar talked about a hidden treasure, mentioned only as a past conversation", "para": "c13p017"},
+  {"name": "el hombre único de sano corazón y de inteligencia luminosa", "who": "unknown; Marcones's supposed honest man, possibly himself (he claims to have found only one such man and hides who he is)", "para": "c13p044"},
+  {"name": "vil gusano / viles gusanos", "who": "men in general, in Marcones's sermon; not a single person", "para": "c13p044"}
+ ],
+ "reveals": [
+  {"para": "c13p049", "what": "the narrator says Inés's change is her own physiological and natural growth, not the work of Marcones: he is one cause among many, which changes how his plans and his pride read in the scenes before"},
+  {"para": "c13p051", "what": "Inés has begun to pull away from Marcones's touch out of a repugnance she does not name ('algo que no se olía ni se palpaba')"},
+  {"para": "c13p064", "what": "Inés wishes Marcones a career as bishop and shows no interest in him; Marcones's belief that he has nearly won her is false"},
+  {"para": "c13p065", "what": "the narrator states Inés admires the saint's miracles, not the person: she has no love for Marcones"}
+ ],
+ "knowledge": [
+  {"para": "c13p018", "who": "la Galusa", "act": "knows", "what": "she knows when her nephew needs to touch the pupil's hand, and leaves the room then"},
+  {"para": "c13p032", "who": "Inés", "act": "learns", "what": "that the verb in the phrase is 'hacemos' (Marcones's definition of a verb: the word that varies most)"},
+  {"para": "c13p043", "who": "Inés", "act": "learns", "what": "that articles and pronouns vary in gender and number, while the verb varies in tense"},
+  {"para": "c13p044", "who": "Marcones", "act": "knows", "what": "he has found only one honest man and will not say who it is; the text lets the reader guess it is himself"},
+  {"para": "c13p050", "who": "Inés", "act": "learns", "what": "that knowledge can be acquired, and that the world, the sun, the stars and history are in books; she sees that her ignorance is a choice she can end"},
+  {"para": "c13p051", "who": "Inés", "act": "does not know", "what": "the reason behind her repugnance for Marcones; she takes it for a wish to improve her own progress"},
+  {"para": "c13p055", "who": "Marcones", "act": "knows", "what": "that he is about to receive first orders, which will bind him and end his freedom to marry"},
+  {"para": "c13p064", "who": "Marcones", "act": "learns", "what": "from Inés's reply about the bishop that he has made no progress with her: 'Ni un solo paso'"},
+  {"para": "c13p021", "who": "don Baltasar", "act": "does not know", "what": "what happens in the gabinete: he passes the open door and does not look in after the first lesson"}
+ ],
+ "threads": [
+  {"para": "c13p035", "act": "opens", "what": "Marcones's promise that Inés will learn the differences between grammatical words 'poco á poco'"},
+  {"para": "c13p044", "act": "opens", "what": "Marcones's promise to protect Inés, 'fuera él quien fuese', and the unnamed honest man"},
+  {"para": "c13p050", "act": "opens", "what": "Marcones's promise to teach Inés about the world, the sun and the stars, 'para más adelante'"},
+  {"para": "c13p054", "act": "opens", "what": "Marcones's plan to advance in the next lesson, 'para ver si era llegada la hora de echar á la lumbre el medio balandrán'"},
+  {"para": "c13p055", "act": "opens", "what": "Marcones's question whether an obstacle will come that lets him choose marriage over the priesthood: 'existiría alguno de esa especie, destinado para él?'"},
+  {"para": "c13p043", "act": "closes", "what": "the lesson question 'Cuál de estas palabras es el verbo?': the verb is 'hacemos'"},
+  {"para": "c13p060", "act": "closes", "what": "Inés's question 'Qué viene á ser un obispo?', answered by Marcones"},
+  {"para": "c13p064", "act": "closes", "what": "Marcones's hope that he has nearly won Inés, shown false by her reply about the bishop"}
+ ],
+ "unshown": [
+  {"para": "c13p002", "what": "the earlier scene in which Inés's bad handwriting was already described ('Ya se ha dicho que la hija de don Baltasar Gómez de la Tejera escribía desastrosamente')"},
+  {"para": "c13p017", "what": "the earlier conversation about don Baltasar's hidden treasure with the médico, in the room that is now the gabinete"},
+  {"para": "c13p044", "what": "the homilies 'de que ya se habló' in earlier chapters"},
+  {"para": "c13p045", "what": "the first-days conversations between Inés and Marcones on marriage and wrong choice ('temas esbozados en conversaciones de los primeros días')"},
+  {"para": "c13p048", "what": "the scene of Inés entering the kitchen before the lessons, which the reader saw 'en la antevíspera de esos comienzos'"},
+  {"para": "c13p054", "what": "the interview between Marcones and his aunt, described in the preceding chapter"}
+ ],
+ "voice": [
+  {"who": "Marcones", "traits": "pompous, declamatory when he preaches: exclamations, ellipses, rhetorical questions, sermon words ('vil gusano', 'diente ponzoñoso', 'hombre único'); calls the grammar definitions 'estúpida'; in courtship he lowers his voice to soft, sweet phrasing; coarse and irritated when crossed"},
+  {"who": "Inés", "traits": "plain and frank, no pretence ('no entendía de fingimientos'); short, direct questions ('¿Qué viene á ser un obispo?'); candid laughter; says 'usted' to Marcones"},
+  {"who": "la Galusa", "traits": "rough, popular Spanish with dialect and worn-down forms ('dimoño', 'ocurrío', 'Vaya que es'); short cut-off phrases; speaks to Inés as 'hija'"}
+ ],
+ "draft": [
+  {"para": "c13p066", "what": "a bare [Ilustración] marker, illustration placeholder, not text"},
+  {"para": "c13p067", "what": "a second bare [Ilustración] marker at the end of the chapter"}
+ ],
+ "oddities": [
+  {"para": "c13p018", "what": "typo 'celebrabra' for 'celebraba'"},
+  {"para": "c13p064", "what": "'durante un mes de incesante batalla' conflicts with 'poco más de tres semanas' in c13p053 for the same period of pursuit; the spans may be meant differently, but the text does not say"},
+  {"para": "c13p017", "what": "the gabinete is said to be the room where don Baltasar and the médico talked about the hidden treasure; the chapter does not say whether the treasure ever returns"},
+  {"para": "c13p044", "what": "the honest man is 'the one' Marcones has found, yet the text never names him; Marcones's modesty is offered as the reason, which reads as self-reference"}
+ ]
+}

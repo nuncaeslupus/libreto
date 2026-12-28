@@ -1,0 +1,78 @@
+{"chapter": "c16", "title": "EL FALLO DE LA EDUCANDA",
+ "pov": "tercera persona; sobre todo los ojos de Inés, con la mirada de Marcones (c16p007) y de la Galusa (c16p039-c16p054) en algunos pasajes",
+ "pov_slips": [
+  {"para": "c16p007", "what": "cuentas y planes de Marcones a solas en su camaranchón de Lumiacos; ni Inés ni ningún personaje de la escena puede saberlos"},
+  {"para": "c16p039", "what": "la Galusa se bebe los vientos y tiene barruntos de lo ocurrido, leídos en las caras; el narrador entra en su curiosidad sin que nadie se la haya contado"}
+ ],
+ "segments": [
+  {"paras": "c16p002-c16p004", "mode": "real", "note": "Inés pasa la noche en claro («se pasó aquella noche en claro») repasando la declaración de la víspera"},
+  {"paras": "c16p005", "mode": "imagined", "note": "«Á veces consideraba, por un momento, que se le acercaba Marcos» y que ella le daba la respuesta: un ensayo imaginado, no sucede"},
+  {"paras": "c16p006", "mode": "real", "note": "vuelve a la noche sin dormir («vuelta al torno, y más tumbos en la cama»)"},
+  {"paras": "c16p007", "mode": "hypothetical", "note": "cálculo de Marcones: «si Inés le instaba... sabría trocar la concesión en oferta»; planes sobre lo que podría pasar, nada ocurre aún"},
+  {"paras": "c16p008-c16p038", "mode": "real", "note": "la lección de la tarde siguiente: Marcones entra («Aguardábale ésta en el cuarto de las lecciones»), la respuesta y el símil de Tántalo"},
+  {"paras": "c16p039-c16p059", "mode": "real", "note": "tras la lección Marcones se encierra con la Galusa («Pero... se encerró con ella») y le cuenta lo sucedido; la escena es en la cocina"}
+ ],
+ "when": {"anchor": "«aquella noche» (noche tras la declaración); «la tarde siguiente»; «ayer» y «ayer tarde» (c16p010, c16p041-c16p044); «mañana hablaremos» (c16p039)",
+  "relative": ["Después de la declaración de Marcones «ayer tarde» (c16p010, c16p022), que el capítulo no muestra; y antes de la siega del Berrugo, que la Galusa anuncia para los días de agosto («el Santo es el deciséis», c16p054)."]},
+ "names": [
+  {"name": "Marcones / Marcos", "who": "Marcos, el estudiante seminarista que da lecciones a Inés", "para": "c16p003"},
+  {"name": "el de Lumiacos", "who": "Marcos (de Lumiacos, según c16p004)", "para": "c16p010"},
+  {"name": "el estudiantón / el mozón / el mozo", "who": "Marcos", "para": "c16p015"},
+  {"name": "el teólogo de balandrán y casi cura", "who": "Marcos (descripción de Inés)", "para": "c16p004"},
+  {"name": "serafín de la cencia", "who": "Marcos (apelativo de su tía)", "para": "c16p059"},
+  {"name": "la Galusa / tía", "who": "tía de Marcos; c16p004 lo llama sobrino de Romana, así que la Galusa es Romana por inferencia", "para": "c16p039"},
+  {"name": "Romana", "who": "tía de Marcos, la Galusa (inferido de c16p004)", "para": "c16p004"},
+  {"name": "la pelindrusca", "who": "la Galusa (apodo que se le da en la escena)", "para": "c16p044"},
+  {"name": "Inés / la pobre Inés / la educanda / la discípula", "who": "Inés, discípula de Marcos", "para": "c16p002"},
+  {"name": "don Baltasar Gómez", "who": "padre de Inés", "para": "c16p005"},
+  {"name": "su padre / ese hombre", "who": "don Baltasar Gómez (c16p005, c16p053-c16p054)", "para": "c16p053"},
+  {"name": "el cura de Robleces", "who": "el cura del pueblo, sin nombre en el capítulo", "para": "c16p005"}
+ ],
+ "reveals": [
+  {"para": "c16p045", "what": "Marcones confiesa que el lenguaje de la declaración estaba preparado: «estaba el plan bien arreglado, aquí, en esta cabeza». La declaración que parecía impulsiva era calculada"},
+  {"para": "c16p047", "what": "«Haciéndome el chiquito, conseguí parecerla grande... despidiéndome de ella para siempre, logré que me detuviera»: el tono de la víspera fue una estrategia, no un arrebato"},
+  {"para": "c16p055", "what": "las novelas ejemplares son parte de la estrategia: «unos librejos la he dado que la enseñarán a sentir como se debe y en beneficio mío»"},
+  {"para": "c16p007", "what": "Marcones prepara de antemano sus dos respuestas posibles (si Inés le ruega o no le ruega) y el sacrificio de Tántalo se decide como táctica; así se lee después su «sacrificio» de c16p029-c16p032"}
+ ],
+ "knowledge": [
+  {"para": "c16p022", "who": "Inés", "act": "acts on", "what": "propone seguir las lecciones como antes, «guardando cada cual su alma en su almario», y dejar que el tiempo decida"},
+  {"para": "c16p024", "who": "Marcos", "act": "acts on", "what": "responde que esa propuesta sería para él un suplicio y que no podría vivir así"},
+  {"para": "c16p037", "who": "Marcos", "act": "knows", "what": "cree que sus declaraciones «fueron aceptadas en principio» y que la puerta de la casa queda abierta"},
+  {"para": "c16p039", "who": "la Galusa", "act": "does not know", "what": "no sabe lo ocurrido entre Marcos e Inés; sólo tiene «barruntos» por lo oído desde la sala y lo leído en sus caras"},
+  {"para": "c16p049", "who": "la Galusa", "act": "learns", "what": "por Marcos sabe que él declaró su amor a Inés y que ella acepta seguir las lecciones"},
+  {"para": "c16p049", "who": "Marcos", "act": "acts on", "what": "ordena a la Galusa no decir nada a Inés: «Usted no sabe nada, ¡ni una palabra de ello!»"},
+  {"para": "c16p053", "who": "Marcos", "act": "does not know", "what": "no sabe si don Baltasar ha sospechado algo; le parece raro que no haya maliciado nada"},
+  {"para": "c16p054", "who": "la Galusa", "act": "knows", "what": "sabe lo que piensa don Baltasar, que se lo ha dicho ella: que no le importa que la hija pase horas con Marcos mientras no le pidan dinero, y que cree que Marcos sólo busca la Iglesia"},
+  {"para": "c16p055", "who": "Marcos", "act": "acts on", "what": "da a Inés los libros para que los lea y le consulte, y dice que ya ha sembrado en ella lo que quería"}
+ ],
+ "threads": [
+  {"para": "c16p022", "act": "closes", "what": "la respuesta que Marcos esperaba de Inés desde «ayer tarde» (c16p010); la respuesta llega aquí: que todo siga como antes"},
+  {"para": "c16p022", "act": "opens", "what": "el futuro de la relación, a dejar «que Dios, que estaba en los cielos, dispusiera las cosas»"},
+  {"para": "c16p024", "act": "opens", "what": "la amenaza de Marcos de no soportar la situación («me sería imposible la vida») y de no volver a Robleces"},
+  {"para": "c16p036", "act": "opens", "what": "las novelas ejemplares que había prometido, entregadas como lectura pendiente de Inés"},
+  {"para": "c16p036", "act": "opens", "what": "si esta visita es «mi última visita», una despedida que Marcos deja en el aire"},
+  {"para": "c16p040", "act": "closes", "what": "«mañana hablaremos», dicho a la Galusa en c16p039; Marcos cumple su promesa de contárselo"},
+  {"para": "c16p054", "act": "opens", "what": "la siega del Berrugo: la Galusa anuncia que la casa estará ocupada y nadie vigilará la sala, y Marcos piensa aprovecharlo («un cañonazo a la oreja»)"},
+  {"para": "c16p055", "act": "opens", "what": "la espera de que Inés «se empape» de las novelas y vuelva a consultarle"}
+ ],
+ "unshown": [
+  {"para": "c16p010", "what": "la declaración de Marcos «ayer tarde», en la que le dijo que volviera; se muestra sólo en sus consecuencias"},
+  {"para": "c16p018", "what": "la respuesta «que quedara pendiente ayer»; su contenido no se ha visto en el capítulo"},
+  {"para": "c16p022", "what": "la confesión amorosa «del día antes», dicha con todos sus detalles, que sólo se cita"},
+  {"para": "c16p036", "what": "las novelas ejemplares que Marcos había prometido antes; ya se habían anunciado"}
+ ],
+ "voice": [
+  {"who": "Marcos", "traits": "pomposo y culto: frases largas, latinismos y referencias mitológicas (Tántalo) que exhibe; habla de usted a Inés y de tú a su tía; se engola en sacrificios heroicos y en metáforas de fuego y sed"},
+  {"who": "Inés", "traits": "de usted, entrecortada («tartamudeó», «á trompicones»); respuestas cortas y literales; cuando se decide, es franca y tajante («¿Y qué sabe usted lo que se violentarían los demás?»)"},
+  {"who": "la Galusa", "traits": "habla popular montañesa: «pa», «mesmo», «toa», «arregüelve», «ajunta», «hijo del alma», «hijo del mismo dimoño»; usa segunda persona plural para una sola persona («dijistes», «leístes», «salistes»); desconfiada y curiosa"}
+ ],
+ "draft": [
+  {"para": "c16p037", "what": "repetición: la idea de que el peligro parecía menos imponente de cerca que de lejos aparece en c16p037 y casi igual en c16p038"},
+  {"para": "c16p060", "what": "marcas «[Ilustración]» seguidas al final del capítulo (c16p060 y c16p061), sin imagen"}
+ ],
+ "oddities": [
+  {"para": "c16p049", "what": "Marcos dice que Inés «quiere que yo continúe dándola lecciones» y que sabe «que la adoro»; en c16p022 Inés sólo propone seguir con las clases, sin decir nada de amor: su versión añade lo que ella no dijo"},
+  {"para": "c16p057", "what": "Marcos aún lleva la sotanilla «por respeto á su padre»; el capítulo no dice de qué padre se trata (el de Marcos o don Baltasar)"},
+  {"para": "c16p054", "what": "la Galusa dice que don Baltasar «no le pidan dinero»... y lo describe como alguien que no sospecha, mientras c16p053 Marcos lo teme como un hombre capaz de «una de las suyas»: los dos juicios sobre don Baltasar no encajan del todo"}
+ ]
+}

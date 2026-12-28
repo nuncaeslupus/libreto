@@ -1,0 +1,75 @@
+{"chapter": "c29", "title": "EL PODER DE UNA IDEA",
+ "pov": "third person, close on Inés for the escape and the night; the narrator also summarises the family's and the priest's talk",
+ "pov_slips": [
+  {"para": "c29p049", "what": "Pilara's pride in her house and her father-in-law's pigs, told by the narrator as if from inside her"},
+  {"para": "c29p053", "what": "Quicanes's private reasons and his earlier declaration at Inés's house, which Inés did not hear"},
+  {"para": "c29p054", "what": "Don Alejo's private argument with Quicanes, which Inés hears only in part"}
+ ],
+ "segments": [
+  {"paras": "c29p001-c29p002", "mode": "memory", "note": "Inés recalls her mother's death and links it to her father and the Galusa"},
+  {"paras": "c29p003-c29p008", "mode": "real", "note": "the plan is formed and carried out: the door, the key, the back stairs"},
+  {"paras": "c29p009", "mode": "fear", "note": "the dark road; the pursuit by the Galusa is imagined and she faints at the wall of the sierra"},
+  {"paras": "c29p010-c29p049", "mode": "real", "note": "arrival at the Lebrato's house; the family's talk, the warm kitchen, Pilara's cares"},
+  {"paras": "c29p050-c29p063", "mode": "real", "note": "Quicanes and Don Alejo arrive; the decision to hide Inés at Ansares"}
+ ],
+ "when": {"anchor": "'cuando calculó que sería la media noche' (c29p006); 'no son toavía, por mi cuenta, las dos de la mañana' (c29p039); 'a las seis de la mañana' (c29p039); 'mañana' (c29p060)",
+  "relative": ["Follows the broom refusal and Inés's collapse in ch28 (c28p041-c28p045), the same evening. Ends before dawn of the next day, when Inés is to leave for Ansares. Don Alejo's sea trip with the Lebrato was set for that morning and is now cancelled."]},
+ "names": [
+  {"name": "la carcelera / la Galusa", "who": "the household servant, the 'carcelera' who has harassed Inés", "para": "c29p002"},
+  {"name": "el Lebrato / Juan Pedro", "who": "Pedro Juan's father, Inés's neighbour at the Lebrato's house; the old man of the house", "para": "c29p010"},
+  {"name": "Pedro Juan (also written Juan Pedro in places)", "who": "the Lebrato's son, Pilara's husband", "para": "c29p017"},
+  {"name": "Pilara / la mocetona", "who": "Pedro Juan's wife, Inés's friend, about thirty", "para": "c29p016"},
+  {"name": "don Alejo / el cura", "who": "the priest of Robleces", "para": "c29p051"},
+  {"name": "el de Nubloso / Tomasuco / Tomás", "who": "Tomás Quicanes", "para": "c29p050"},
+  {"name": "ese hombre / el padre", "who": "Inés's father, the Berrugo", "para": "c29p026"},
+  {"name": "doña Rosa", "who": "Inés's dead mother", "para": "c29p028"},
+  {"name": "sobrino Gaspar", "who": "Don Alejo's nephew in Ansares, a man of few means", "para": "c29p056"}
+ ],
+ "reveals": [
+  {"para": "c29p028", "what": "the Lebrato says Inés's mother was killed by 'las mesmas cuatro manos' (her husband and the Galusa), which turns her death from an illness into murder"},
+  {"para": "c29p026", "what": "Pedro Juan had earlier, during a sea trip, said what should be done about 'ese hombre'; the plan to act against the father goes back before this night"},
+  {"para": "c29p054", "what": "Don Alejo says the law protects the jailer, so Inés cannot be safe in hiding alone; the plan is to put her under a court's protection"}
+ ],
+ "knowledge": [
+  {"para": "c29p002", "who": "Inés", "act": "learns", "what": "the link between her mother's suffering and her own, which she now reads as the same cruelty"},
+  {"para": "c29p026", "who": "Pedro Juan", "act": "knows", "what": "that the father is a danger, and had said so before"},
+  {"para": "c29p028", "who": "the Lebrato", "act": "knows", "what": "that Inés's mother was killed by her husband and the Galusa"},
+  {"para": "c29p029", "who": "Inés", "act": "knows", "what": "she now suspects the same happened to her mother"},
+  {"para": "c29p039", "who": "the Lebrato", "act": "acts on", "what": "sends his son to fetch Quicanes and goes for Don Alejo"},
+  {"para": "c29p050", "who": "Quicanes and Don Alejo", "act": "knows", "what": "what has happened, as they came well informed"},
+  {"para": "c29p054", "who": "Don Alejo", "act": "knows", "what": "that Inés's mother died of the same treatment, and that he can swear to it"},
+  {"para": "c29p056", "who": "Don Alejo", "act": "acts on", "what": "plans to take Inés to Ansares and have a written paper drawn up that day"}
+ ],
+ "threads": [
+  {"para": "c29p039", "act": "opens", "what": "the rescue plan: Pedro Juan to Nubloso, the Lebrato to Don Alejo"},
+  {"para": "c29p041", "act": "opens", "what": "the risk to the Lebrato's family if the father learns they sheltered Inés"},
+  {"para": "c29p054", "act": "opens", "what": "the legal protection Don Alejo has prepared, to be used before the judge"},
+  {"para": "c29p056", "act": "opens", "what": "the written paper that Gaspar's household will be given that same day; the finished work at Robleces church"},
+  {"para": "c29p060", "act": "opens", "what": "the next day's sea trip, set for the same hour"},
+  {"para": "c29p010", "act": "closes", "what": "Inés reaches the Lebrato's house after her flight"},
+  {"para": "c29p054", "act": "closes", "what": "Quicanes chooses the course Don Alejo proposed"},
+  {"para": "c29p058", "act": "closes", "what": "Inés's doubt about whether she is safe at the door"}
+ ],
+ "unshown": [
+  {"para": "c29p026", "what": "the sea trip ('el día que jué con nusotros á la mar') on which Pedro Juan first spoke of 'ese hombre'"},
+  {"para": "c29p053", "what": "Quicanes's leaving Inés's house, dismissed by her father, and his earlier talks with Don Alejo"},
+  {"para": "c29p054", "what": "Quicanes's earlier conversations with Don Alejo about the matter, 'anteayer'"}
+ ],
+ "voice": [
+  {"who": "the Lebrato", "traits": "rural dialect ('pa', 'mesmo', 'toavía', 'naide', 'mos', 'usté', 'probe'); fatherly, direct"},
+  {"who": "Pilara", "traits": "warm, bold, teasing ('hija del alma', 'anque', 'mocetona', 'pos'); tender toward Inés"},
+  {"who": "Pedro Juan", "traits": "short, sharp, angry ('¿ve usté, recoles, si hay tela pa hacer...?'); uses 'nusotros'"},
+  {"who": "don Alejo", "traits": "formal, witty, ironic ('¡Otra vez los puntos y las comas de calabaza!'); calls Inés 'chiquilla'; speaks in long balanced sentences"},
+  {"who": "Quicanes", "traits": "speaks little here; mostly silent, in the background of Alejo's arguments"},
+  {"who": "Inés", "traits": "emotive, broken speech in crisis ('¡No, no!'); firm once decided ('todo lo que me digan haré')"}
+ ],
+ "draft": [
+  {"para": "c29p064", "what": "[Ilustración] marker, not text"},
+  {"para": "c29p065", "what": "[Ilustración] marker, not text"}
+ ],
+ "oddities": [
+  {"para": "c29p014", "what": "Inés calls the old man 'Juan Pedro' while the narrative and Pedro Juan elsewhere use 'Pedro Juan' for the son; the two names are near-identical and easy to confuse"},
+  {"para": "c29p050", "what": "Quicanes and Don Alejo arrive 'en el poco tiempo que tardó Pilara en abrir la puerta', but Pedro Juan had to walk to Nubloso and back; the time does not add up"},
+  {"para": "c29p059", "what": "'acompañado de sus hijos' is ambiguous: it seems to refer to the Lebrato, though the sentence reads as if it refers to Don Alejo"},
+  {"para": "c29p009", "what": "the Galusa's pursuit is told as if it happened, but the text then has Inés faint; whether the pursuit is real or fear is not settled"}
+ ]}

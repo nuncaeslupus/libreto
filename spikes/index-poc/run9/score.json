@@ -1,0 +1,19 @@
+{
+ "flags": 22,
+ "planted_found": "15/20",
+ "missed": [
+  "S10",
+  "S11",
+  "S12",
+  "S14",
+  "S16"
+ ],
+ "traps_flagged": [],
+ "unplanted_flags": 3,
+ "unplanted_judged": {
+  "c04p003/c05p006/c23p078 (25 years of service)": "real: listed by the examiner as an inconsistency of the original text",
+  "c09p104/c21p116 (3,000 vs 4,000 duros)": "real: both figures are in the unseeded original",
+  "c01p012/c01p021 (three grandchildren, one unmarried son)": "false: the key gives him a married sister (run9/seeds-planned.json, line 13), so the grandchildren can be hers"
+ },
+ "false_alarms": 1
+}

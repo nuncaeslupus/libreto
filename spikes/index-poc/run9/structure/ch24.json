@@ -1,0 +1,72 @@
+{"chapter": "c24", "title": "LEÑA AL FUEGO",
+ "pov": "close third person to Inés (c24p002-c24p017, c24p033-c24p061); to don Baltasar and the Lebrato in the middle (c24p018-c24p024)",
+ "pov_slips": [
+  {"para": "c24p051", "what": "the narrator enters Tomás's perception and pleasure (he counts his steps and enjoys the ground he explores), which Inés cannot see"},
+  {"para": "c24p053", "what": "the narrator says what Tomás reads in Inés's breathing and eyes and what he savours, from inside his head"},
+  {"para": "c24p055", "what": "the narrator says how Tomás looks at Inés, as a 'temerario que lamenta' a slip he feels, which is his inner state"}
+ ],
+ "segments": [
+  {"paras": "c24p001-c24p017", "mode": "real", "note": "Inés waits for Tomás; Pilara visits to ask Inés to be godmother"},
+  {"paras": "c24p018-c24p024", "mode": "real", "note": "the Lebrato visits don Baltasar about the wedding and asks for a deferral of the San Martín debt payment"},
+  {"paras": "c24p025-c24p032", "mode": "real", "note": "Tomás comes to the house the next day and is sent up to Inés"},
+  {"paras": "c24p033-c24p053", "mode": "real", "note": "Tomás and Inés in the solana; he declares that the 'rosa' is her; the narrator's comments on the metaphor are in the same present"},
+  {"paras": "c24p054", "mode": "real", "note": "section break"},
+  {"paras": "c24p055-c24p061", "mode": "real", "note": "Tomás asks Inés for a secret and leaves, unseen by her father"}
+ ],
+ "when": {"anchor": "'pasaron dos días... pasaron tres... y al cuarto' (c24p002-c24p003), then 'el otro día' for Tomás's visit (c24p025)",
+          "relative": ["after c23 (Marcos's departure and the Galusa's scene), on the fourth day after San Roque, counted from the morning after the feast", "Tomás's visit follows the Lebrato's visit the same day or the next"]},
+ "names": [
+  {"name": "el de Nubloso / el indiano / el otro / el caballero", "who": "Tomás Quicanes", "para": "c24p003"},
+  {"name": "Tomás Quicanes", "who": "Tomás Quicanes", "para": "c24p032"},
+  {"name": "el buen sobrino del difunto Mayorazgo", "who": "Tomás Quicanes", "para": "c24p032"},
+  {"name": "Pilara / la mocetona", "who": "Pilara, Pedro Juan's bride", "para": "c24p003"},
+  {"name": "Pedro Juan / el venturao", "who": "Pedro Juan, the Lebrato's son", "para": "c24p009"},
+  {"name": "el Lebrato / Juan Pedro", "who": "Juan Pedro, father of Pedro Juan", "para": "c24p019"},
+  {"name": "el Berrugo / don Baltasar", "who": "don Baltasar, Inés's father", "para": "c24p019"},
+  {"name": "la Galusa", "who": "the Galusa, the servant who watches from the carrejo", "para": "c24p036"},
+  {"name": "la de Robleces / la rosa colorada", "who": "Inés", "para": "c24p051"},
+  {"name": "el huertuco", "who": "a metaphor for Inés, Tomás's love in Robleces", "para": "c24p047"}
+ ],
+ "reveals": [
+  {"para": "c24p022", "what": "don Baltasar lent Juan Pedro twenty duros four years ago and expects to take back three times that; the Lebrato's favour is a debt matter, not a gift"},
+  {"para": "c24p051", "what": "Tomás declares that the 'rosa' he has sought is Inés, found in Robleces, so the Robleces question of c22 is answered"},
+  {"para": "c24p059", "what": "Tomás asks Inés to keep their secret until he says when it may be told, so the romance is hidden from her father"}
+ ],
+ "knowledge": [
+  {"para": "c24p002", "who": "Inés", "act": "knows", "what": "that Tomás promised her father to come and discuss the purchase of the house"},
+  {"para": "c24p019", "who": "don Baltasar", "act": "knows", "what": "that Juan Pedro's son is to marry Pilara, and that Inés has been asked to be godmother (he gave his permission)"},
+  {"para": "c24p022", "who": "don Baltasar", "act": "knows", "what": "that Juan Pedro owes him money from the twenty duros lent four years before"},
+  {"para": "c24p044", "who": "Inés", "act": "knows", "what": "that the 'asunto pendiente' is the purchase of the house"},
+  {"para": "c24p048", "who": "Tomás", "act": "knows", "what": "that Inés is lying when she denies remembering the 'huertuco' and the rose"},
+  {"para": "c24p051", "who": "Inés", "act": "learns", "what": "that Tomás loves her and that she is the 'de Robleces' of c22"},
+  {"para": "c24p059", "who": "Inés", "act": "does not know", "what": "why Tomás wants the secret kept, or when it may be told"},
+  {"para": "c24p059", "who": "Inés", "act": "acts on", "what": "agrees to keep the secret, as if in confession"}
+ ],
+ "threads": [
+  {"para": "c24p002", "act": "closes", "what": "whether Tomás will come as promised: he does, on the fourth day (c24p025)"},
+  {"para": "c24p008", "act": "closes", "what": "the godmother question: Inés's father consents (c24p019) and the favour is granted"},
+  {"para": "c24p024", "act": "closes", "what": "the Lebrato's request for a deferral of the San Martín share: Baltasar grants it with bad grace"},
+  {"para": "c24p047", "act": "opens", "what": "the purchase of the house is put aside 'por ahora' in favour of the 'huertuco' matter"},
+  {"para": "c24p059", "act": "opens", "what": "when the secret may be told: 'todo se aclarará cuando se deba'"},
+  {"para": "c24p051", "act": "closes", "what": "the question left open in c22 of who 'la de Robleces' is: it is Inés"}
+ ],
+ "unshown": [
+  {"para": "c24p002", "what": "Tomás's promise made to don Baltasar at the romería to come and discuss the purchase (shown earlier in c22p013)"},
+  {"para": "c24p021", "what": "Pilara's wedding preparations and her dowry, described only by Juan Pedro and Pilara"},
+  {"para": "c24p043", "what": "the oyster season 'la campaña de la ostra' that Juan Pedro and his son are to start in September"},
+  {"para": "c24p048", "what": "the talk of the romería about the huertuco and the rose (shown in c22p037)"}
+ ],
+ "voice": [
+  {"who": "Pilara", "traits": "loud, warm, earthy; dialect ('pos', 'dígote', 'mos', 'tamién', 'ná', 'güelvo'); homely similes ('encina pura, mármol sin veta'); tutea Inés"},
+  {"who": "Juan Pedro (the Lebrato)", "traits": "rustic and deferential to don Baltasar ('el señor don Baltasar'); long, circular speeches in dialect ('pa', 'dao', 'mesmo', 'angunos')"},
+  {"who": "don Baltasar (the Berrugo)", "traits": "gruff and miserly; short commands ('Al último, harás de mí hasta ochavos morunos'); pleased with his own shrewdness"},
+  {"who": "Inés", "traits": "reserved and blushing; uses tú with Pilara, usted with Tomás; short replies, often with the eyes instead of words"},
+  {"who": "Tomás Quicanes", "traits": "courtly and ornate; plays with the metaphor of the rose and the huertuco; addresses Inés as usted; teasing and self-assured"}
+ ],
+ "draft": [
+  {"para": "c24p062-c24p063", "what": "two '[Ilustración]' placeholders at the end, with no text"}
+ ],
+ "oddities": [
+  {"para": "c24p016", "what": "Pilara says Tomás escaped as a stowaway without his family knowing, while c22p032 says his uncle sent him to Havana on charity"},
+  {"para": "c24p032", "what": "'un señor que, al cabo, era hermano de su padre' has no clear referent: it could be Tomás's uncle or Inés's father; the sentence is ambiguous"}
+ ]}

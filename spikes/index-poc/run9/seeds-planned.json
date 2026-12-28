@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "Es natural de Nubloso, y está riquísimo.",
+  "add": "—Y no lo digo yo solo—añadía en voz muy baja:—lo mismo piensa mi yerno, el marido de la palentina, que es hombre de buen ojo.",
+  "conflicts_with": "Las cuatro hijas de don Elías están solteras y viven en casa (c08p003, c08p011, c19p005); no tiene yerno.",
+  "kind": "kinship"
+ },
+ {
+  "id": "S02",
+  "anchor": "La boda se celebró en casa de Pilara",
+  "add": "Por parte del novio no faltó tampoco su hermano mayor, que bajó del barrio de la Iglesia estrenando zapatos.",
+  "conflicts_with": "Pedro Juan no tiene hermanos varones: sólo una hermana, casada y que vive en Las Pozas (c01p012-c01p014).",
+  "kind": "kinship"
+ },
+ {
+  "id": "S03",
+  "anchor": "el buen sobrino del difunto Mayorazgo de Robleces",
+  "add": "Algo del buen porte se le había de pegar de un señor que, al cabo, era hermano de su padre.",
+  "conflicts_with": "Tomás Quicanes es hijo de una hermana viuda del Mayorazgo, no de un hermano (c04p005).",
+  "kind": "kinship"
+ },
+ {
+  "id": "S04",
+  "anchor": "por aquellas espesuras de curiosos",
+  "add": "Además, sus cinco hijas le habían encargado mucho que no volviera á casa sin noticias frescas.",
+  "conflicts_with": "Don Elías tiene cuatro hijas: riojana, burgalesa, vallisoletana y palentina (c08p003, c08p011).",
+  "kind": "number"
+ },
+ {
+  "id": "S05",
+  "anchor": "sacar ánima del purgatorio dejar á la enfeliz",
+  "add": "Y en menos de una hora no quedó en ninguno de los cuatro barrios del pueblo quien no estuviera en la misma inteligencia.",
+  "conflicts_with": "Robleces tiene tres barrios: Las Pozas, la Iglesia y Los Castrucos (c01p011, c04p004).",
+  "kind": "number"
+ },
+ {
+  "id": "S06",
+  "anchor": "el favor solicitado no era de los",
+  "add": "Al cabo, de los veinte duros que le había prestado cuatro años antes, bien seguro estaba de sacar todavía el triple.",
+  "conflicts_with": "El préstamo al Lebrato fué de cuarenta duros (c07p043).",
+  "kind": "number"
+ },
+ {
+  "id": "S07",
+  "anchor": "lo contenta que estaba en compañía de",
+  "add": "Desde el lunes del casorio no había pasado un solo día sin que bendijera su suerte.",
+  "conflicts_with": "La boda fué un sábado, el último sábado de septiembre (c26p036).",
+  "kind": "time and date"
+ },
+ {
+  "id": "S08",
+  "anchor": "sus aficiones de «pescador de altura,»",
+  "add": "En los veinticinco años que llevaba de párroco en Robleces, pocas mañanas había visto tan hermosas para el oficio.",
+  "conflicts_with": "Don Alejo lleva cuarenta años en la parroquia (c14p004, c14p046).",
+  "kind": "time and date"
+ },
+ {
+  "id": "S09",
+  "anchor": "parecía muy animoso y decidido; mas no",
+  "add": "Retorcíase sin cesar las guías del bigote, negro como la endrina.",
+  "conflicts_with": "El pelo y los bigotes de Quicanes son castaños (c19p006).",
+  "kind": "appearance"
+ },
+ {
+  "id": "S10",
+  "anchor": "después de pagar con otro beso cariñoso",
+  "add": "Aquellos ojos azules, que tanto habían prendado al de Nubloso, los tenía hinchados de llorar.",
+  "conflicts_with": "Inés tiene los ojos negros (c03p033, c04p014, c05p004, c19p005).",
+  "kind": "appearance"
+ },
+ {
+  "id": "S11",
+  "anchor": "que por su parte también iba bien espeluznado",
+  "add": "Y no era sólo por el lance de la noche, sino porque, sabiendo ya, como sabía, que Inés se había fugado de aquella casa, no las tenía todas consigo.",
+  "conflicts_with": "Don Elías es el único del barrio que ignora la fuga (c30p059-c30p060).",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S12",
+  "anchor": "aborrezco en esta hora á toda la raza",
+  "add": "¡Y sepa usted que á ese farolón, como me consta de buena tinta por quien le ha tratado en Cuba, no le queda un cuarto sobre qué caerse muerto!",
+  "conflicts_with": "Marcones no sabe nada de la pobreza de Quicanes hasta que llega el indiano de Lumiacos y se lo cuenta, semanas después (c28p002-c28p009, c28p011).",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S13",
+  "anchor": "Lo propio que se hizo con la bendita",
+  "add": "¡Probe doña Rosa, que así se llamaba la infeliz, y qué poco la valió ser tan güena!",
+  "conflicts_with": "La madre de Inés se llamaba Cruz Hormigueros y la Llosa (c04p008).",
+  "kind": "name"
+ },
+ {
+  "id": "S14",
+  "anchor": "el sudor de la cara con el pañuelo,",
+  "add": "Iba pensando que jamás su hermana Gertrudis, ni cuando estaba en vida, le había dado recado de tanta substancia.",
+  "conflicts_with": "La hermana difunta de don Elías se llama Dorotea (c09p077).",
+  "kind": "name"
+ },
+ {
+  "id": "S15",
+  "anchor": "No tenían cuenta sus zambullidas en la mar",
+  "add": "Ni cuando anduvo en la guerra de África, donde ganó la medalla, se había visto en trances como los de aquella barra.",
+  "conflicts_with": "El Lebrato combatió en Cochinchina, con el coronel Palanca, y de allí es la medalla (c01p011, c22p008).",
+  "kind": "event"
+ },
+ {
+  "id": "S16",
+  "anchor": "jué primero un muchachuco de Nubloso",
+  "add": "¡Y decir que se escapó de polizón en un barco, sin que lo golieran los suyos, y mira cómo güelve!",
+  "conflicts_with": "A Tomás lo embarcó para América su tío el Mayorazgo, de limosna (c04p005, c22p032, c27p015).",
+  "kind": "event"
+ },
+ {
+  "id": "S17",
+  "anchor": "escondiendo la mitad de Inés en un abrazo",
+  "add": "Con sus treinta años bien cumplidos, la mocetona miraba á su amiga como á una criatura.",
+  "conflicts_with": "Pilara tiene sólo tres años más que Inés, que anda por los veintiuno (c24p005, c05p006, c05p008).",
+  "kind": "age"
+ },
+ {
+  "id": "S18",
+  "anchor": "era tal su talante, que no parecía",
+  "add": "De buena gana se hubiera vuelto en aquel mismo instante á Piñales, su pueblo, para no salir de él en toda la vida.",
+  "conflicts_with": "Marcones es de Lumiacos (c03p069 y passim); en Piñales sólo cortejó á una muchacha.",
+  "kind": "place"
+ },
+ {
+  "id": "S19",
+  "anchor": "¡Qué correr mares de oro por el suelo",
+  "add": "Bien claro lo rezaban los dos papelotes que le habían mandado de Cartagena y de Melilla.",
+  "conflicts_with": "Los dos documentos del tesoro venían de Ceuta y de Santoña (c10p002, c10p009).",
+  "kind": "object"
+ },
+ {
+  "id": "S20",
+  "anchor": "no embarcó más que dos panchos",
+  "add": "Pedro Juan, entre remada y remada, no dejaba de besar la bota de vino, su compañera inseparable de siempre.",
+  "conflicts_with": "Pedro Juan no bebe vino ni aguardiente (c02p080, c03p028-c03p030).",
+  "kind": "character trait"
+ },
+ {
+  "id": "T01",
+  "anchor": "había conocido ya las barquías de la isla",
+  "add": "En una de ellas remaba Quilino, que nunca había andado en la mar hasta que, después de la boda de Pilara, se ajustó en San Martín por ver si con aquel oficio olvidaba las pesadumbres.",
+  "conflicts_with": "Trampa: parece chocar con que Quilino jamás anduvo en la mar (c06p006), pero la misma frase explica el cambio, posterior a la boda.",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "¡Yo no he entrado en esa casa jamás",
+  "add": "—¡Ni he visto en mi vida una novela más que por el forro, cuanto menos ponerla en manos de nadie!—añadió, mintiendo con toda su desvergüenza.",
+  "conflicts_with": "Trampa: Marcones prestó novelas á Inés (c16p036, c18p008, c23p094), pero aquí miente á sabiendas ante el cura, y el narrador lo dice.",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "los merenderos y resonaban los cantares",
+  "add": "También andaba por allí otro Quilino, el de Campizas, un hombrón barbudo como un oso, gran marinero y mejor bebedor.",
+  "conflicts_with": "Trampa: no es el Quilino de Robleces (menudo, lampiño, que no bebe ni ha navegado: c06p003, c06p006) sino un homónimo de otro pueblo.",
+  "kind": "trap"
+ }
+]

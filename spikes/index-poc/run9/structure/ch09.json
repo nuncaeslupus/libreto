@@ -1,0 +1,92 @@
+{"chapter": "c09", "title": "LAS COSAS DE DON ELÍAS EL MÉDICO",
+ "pov": "tercera persona, centrada en don Elías; entra también en la cabeza de Inés (c09p005) y el narrador se dirige al lector («de lo que fué testigo el lector»)",
+ "pov_slips": [
+  {"para": "c09p005", "what": "El narrador entra en la cabeza de Inés («se extrañaba de aquella mudez», «haciéndole suma gracia»), que don Elías no puede ver."},
+  {"para": "c09p108", "what": "Se narra la calleja y la conversación con la mujeruca cuando don Elías ya ha salido y no está presente en el texto: el narrador ve algo que el personaje no contaría."},
+  {"para": "c09p106", "what": "«formulaba el resumen de las impresiones que había sacado de la visita»: el narrador conoce el pensamiento que el personaje sólo murmura para sí."}
+ ],
+ "segments": [
+  {"paras": "c09p001-c09p005", "mode": "real", "note": "continúa la visita de la mañana, justo después de que Inés sale de la sala de don Baltasar; don Elías a solas con Inés (c09p002)"},
+  {"paras": "c09p006-c09p008", "mode": "imagined", "note": "don Elías cree oír en la sonrisa de Inés una pregunta que ella no hace: «vió y oyó clara, clarísimamente»; su respuesta es un bastonazo"},
+  {"paras": "c09p009-c09p014", "mode": "real", "note": "el médico se disculpa; se le escapa la sospecha («Al buen entendedor...»)"},
+  {"paras": "c09p015-c09p034", "mode": "real", "note": "conversación de negocio con don Baltasar: el molino y los sesenta y dos mil reales"},
+  {"paras": "c09p018-c09p041", "mode": "hypothetical", "note": "las cuentas del molino y su plan a treinta años: cálculos y plan sin base real"},
+  {"paras": "c09p043-c09p066", "mode": "real", "note": "negociación rota; don Baltasar se burla; Elías sube la voz y es silenciado; pasan al cuarto de Baltasar"},
+  {"paras": "c09p068-c09p070", "mode": "told", "note": "lo que dijo el Lebrato, según don Elías, sobre el pirata y el tesoro; lo cuenta en su nombre"},
+  {"paras": "c09p075-c09p092", "mode": "dream", "note": "la noche de la aparición de la hermana Dorotea con una linterna que señala el tesoro; Baltasar lo llama «visión de un sueño con hambre»; Elías insiste en que estaba despierto (c09p092)"},
+  {"paras": "c09p096", "mode": "told", "note": "Elías dice haber ido de verdad al lugar señalado; no hay tesoro, sólo peñascal; lo cuenta él"},
+  {"paras": "c09p097-c09p109", "mode": "real", "note": "salida del cuarto; la promesa burlona de don Baltasar; el médico corre tras la mujeruca para contar lo de Inés"},
+  {"paras": "c09p110-c09p111", "mode": "real", "note": "marcadores de ilustración, sin texto"}
+ ],
+ "when": {
+  "anchor": "«Desde aquel instante» (c09p002), mismo día que c08 (la visita de la mañana); «Hará cosa de ocho meses» (c09p068) para la conversación con el Lebrato; «aquel mismo día por la tarde» (c09p096); «la noche era de las frías de noviembre» (c09p083)",
+  "relative": ["Continúa la visita de la mañana de c08: Inés sale de la sala (c09p015) y don Baltasar entra con la rastrilla, como cierra c08p059-c08p060.", "La aparición de Dorotea ocurre meses antes (ocho meses antes de la visita, en noviembre), la misma noche de la conversación con el Lebrato (c09p075).", "La búsqueda del tesoro por el camino de la luz es el día después de la aparición, por la tarde (c09p096)."]
+ },
+ "names": [
+  {"name": "don Elías", "who": "el médico de Robleces; protagonista", "para": "c09p002"},
+  {"name": "Inés", "who": "hija de don Baltasar; a solas con don Elías en la sala (c09p002, c09p005)", "para": "c09p002"},
+  {"name": "Marcones / el seminarista de Lumiacos", "who": "pretendiente de Inés; las dos formas parecen referirse al mismo hombre, aunque el capítulo no lo dice de forma expresa (c09p002, c09p067)", "para": "c09p002"},
+  {"name": "Pedro Juan", "who": "el protagonista de ch07; don Elías lo visita en Las Pozas para contarle el asunto de Marcones (c09p002)", "para": "c09p002"},
+  {"name": "el Berrugo / don Baltasar", "who": "don Baltasar Gómez de la Tejera (ch08), dueño del estragal", "para": "c09p016"},
+  {"name": "el hebreo aquél", "who": "don Baltasar, nombrado con un apelativo ofensivo por el narrador (c09p017)", "para": "c09p017"},
+  {"name": "el Lebrato", "who": "vecino de Las Pozas, hombre duro, animoso y verboso; sabe la leyenda del pirata (c09p068)", "para": "c09p068"},
+  {"name": "la hermana Dorotea / la fantasma", "who": "hermana muerta de don Elías, que se le aparece (c09p077, c09p081); es una visión", "para": "c09p077"},
+  {"name": "la adivina", "who": "unknown: mujer que pidió limosna; dice que el tesoro «no sería desenterrado por mí» (c09p096)", "para": "c09p096"},
+  {"name": "la mujeruca chismosa", "who": "unknown: vecina a quien don Elías cuenta lo de Inés (c09p108)", "para": "c09p108"},
+  {"name": "señor don fanfarrias", "who": "don Elías, en boca de don Baltasar (c09p069)", "para": "c09p069"}
+ ],
+ "reveals": [
+  {"para": "c09p006", "what": "La «confesión» de Inés, que don Elías dice haber oído de su boca, es una imaginación suya («vió y oyó clara, clarísimamente»): nada de lo que afirma sobre Inés y Marcones tiene base."},
+  {"para": "c09p075", "what": "El relato del tesoro nace de la noche sin cenar: don Elías no comió, y la aparición llega tras el hambre y la desesperación; las visiones se leen ahora como fruto de la miseria."},
+  {"para": "c09p104", "what": "Don Baltasar no piensa dar el dinero del molino: promete para el molino los «tres mil duros» que él desentierre, es decir, se burla; el negocio era una trampa de palabras."},
+  {"para": "c09p108", "what": "Quien difunde el rumor de que Inés «no traga á Marcones» es don Elías, que sale corriendo para contárselo a una vecina como si lo supiera «de su misma boca»."}
+ ],
+ "knowledge": [
+  {"para": "c09p002", "who": "don Elías", "act": "learns", "what": "Ha averiguado los intentos de Marcones con «un lujo increíble de pesquisas», sobre todo en las cocinas y en medio de la calle."},
+  {"para": "c09p006", "who": "don Elías", "act": "does not know", "what": "No sabe lo que siente Inés; lo imagina en su sonrisa y lo toma por cierto."},
+  {"para": "c09p030", "who": "don Baltasar", "act": "knows", "what": "Sabe que no hay dinero para el molino: «¿Y dónde están ellos?» es una pregunta a la que el médico no responde."},
+  {"para": "c09p070", "who": "el Lebrato", "act": "knows", "what": "Conoce la versión popular del pirata y del tesoro («lo que se sabe de público»), según don Elías."},
+  {"para": "c09p096", "who": "don Elías", "act": "acts on", "what": "Va por la tarde al lugar de la luz y lo registra con los ojos; no encuentra nada."},
+  {"para": "c09p096", "who": "la adivina", "act": "knows", "what": "Le dice que el tesoro «no sería desenterrado por mí»; él recuerda esa frase como un desaliento."},
+  {"para": "c09p104", "who": "don Baltasar", "act": "acts on", "what": "Acompaña a don Elías a la puerta y le promete una burla en lugar de los sesenta y dos mil reales."}
+ ],
+ "threads": [
+  {"para": "c09p016", "act": "opens", "what": "«eso que dejamos pendiente»: la petición de los sesenta y dos mil reales para el molino."},
+  {"para": "c09p103", "act": "closes", "what": "La petición de dinero queda rechazada: don Baltasar no anticipa nada y despide al médico."},
+  {"para": "c09p057", "act": "opens", "what": "La apuesta: dos cuartos, o los sesenta y dos mil reales del molino, a que don Baltasar no sabe qué tesoro es."},
+  {"para": "c09p065", "act": "opens", "what": "«Pues vamos á verlo ahora mismo»: la prueba del tesoro queda prometida y no se hace en el capítulo."},
+  {"para": "c09p082", "act": "opens", "what": "La hermana Dorotea «se me aparece muy á menudo», y dice «Vente como estás»; la visión puede volver."},
+  {"para": "c09p096", "act": "opens", "what": "La adivina dice que el tesoro no será desenterrado por don Elías: pregunta sin respuesta."},
+  {"para": "c09p109", "act": "opens", "what": "El rumor sobre Inés y Marcones sale de la casa y corre por el pueblo."},
+  {"para": "c09p091", "act": "closes", "what": "Don Baltasar descarta la aparición como «pura visión de un sueño con hambre»; el asunto queda sin resolver para él, no para don Elías."}
+ ],
+ "unshown": [
+  {"para": "c09p002", "what": "Los intentos de Marcones con Inés, averiguados por don Elías en cocinas y calles; contados en resumen y con referencia a lo que vio «el lector»."},
+  {"para": "c09p018", "what": "El molino de cuatro ruedas y los datos de su maquila: sólo en las cuentas de don Elías."},
+  {"para": "c09p068", "what": "La visita al Lebrato ocho meses antes, con la fiebre y el dolor al costado; sólo narrada."},
+  {"para": "c09p084", "what": "La llosa Grande y la ladera hacia la ría, donde se detuvo la visión: lugar nombrado, no visto por el lector."},
+  {"para": "c09p096", "what": "El viaje a San Martín y la búsqueda del punto de la luz: la tarde después de la aparición, sólo referida."}
+ ],
+ "voice": [
+  {"who": "don Elías", "traits": "Hace cuentas en voz alta y las llama «pura matemática»; usa «Corriente», «Hombre», «señor don Baltasar»; exclamaciones y bastonazos; frases largas y entusiastas; se ahoga en el sudor y en la retórica."},
+  {"who": "don Baltasar", "traits": "Terso y sarcástico: «Corriente», «Pataratas», «Valiente puñado son tres moscas», «¡Bah!»; frases cortas y burlonas; apoya la rastrilla como si fuera un bastón; llama al médico «señor don fanfarrias»."},
+  {"who": "la hermana Dorotea (aparición)", "traits": "Órdenes breves: «¡Levántate!», «¡Vente como estás!», «Adonde yo te lleve»; habla poco y mira mucho; no da explicaciones."},
+  {"who": "el Lebrato (de referencia)", "traits": "Verboso y entretenido, según don Elías; le gusta alargar las conversaciones sobre riquezas."},
+  {"who": "el narrador", "traits": "Ironía sobre don Elías («el bendito estaba en sus glorias»); frases largas con incisos; se dirige al lector."}
+ ],
+ "draft": [
+  {"para": "c09p089", "what": "Cambio de tiempo verbal: «exclama entonces el Berrugo» en mitad de un relato en pasado; posible resto de borrador."},
+  {"para": "c09p110", "what": "Marcador «[Ilustración]» sin texto."},
+  {"para": "c09p111", "what": "Marcador «[Ilustración]» repetido al final; el capítulo acaba ahí, con la mujeruca."}
+ ],
+ "oddities": [
+  {"para": "c09p017", "what": "«el hebreo aquél»: apelativo ofensivo usado para don Baltasar por el narrador desde la perspectiva de don Elías; el texto no lo cuestiona. Conviene revisarlo."},
+  {"para": "c09p018", "what": "La cadena de conversiones de maquila no cuadra: 8.800 celemines pasan a «quinientos cincuenta celemines» y luego a «doscientas veinticinco medias fanegas»; la aritmética del médico es la ironía del capítulo («pura matemática»), pero conviene decidir si es intencionada."},
+  {"para": "c09p002", "what": "«Marcones el de Lumiacos» (c09p002) y «el seminarista de Lumiacos» (c09p067): probablemente el mismo hombre; el texto no lo confirma."},
+  {"para": "c09p002", "what": "Pedro Juan aparece como «el último con quien había tratado del negocio de Marcones»: ni ch07 ni este capítulo explican ese trato."},
+  {"para": "c09p089", "what": "El Berrugo reprocha «tres moscas» y «real con ocho cuartos y medio», cifras que no aparecen antes en el capítulo."},
+  {"para": "c09p007", "what": "La frase de Inés que don Elías cree oír («¿No es verdad...?») sólo existe en su cabeza: el lector debe saberlo para entender el resto."},
+  {"para": "c09p018", "what": "Errata: «intraducibie» (debe ser «intraducible»)."},
+  {"para": "c09p068", "what": "El Lebrato aparece aquí como un hombre de Las Pozas (visitado por don Elías). En ch07, c07p004 usa «el Lebrato» en una frase que no lo define; posible relación, no confirmada."}
+ ]
+}

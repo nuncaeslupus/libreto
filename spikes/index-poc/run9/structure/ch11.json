@@ -1,0 +1,76 @@
+{"chapter": "c11",
+ "title": "LAS LUNAS DEL JOSCO",
+ "pov": "third person, close to don Elías (the doctor) in his house; Quilino's story comes as his own reported account",
+ "pov_slips": [
+  {"para": "c11p080", "what": "narrator tells what the household ate that night ('la de aquella noche fué de las más frugales de todo el año'), beyond the doctor's view in the scene"}
+ ],
+ "segments": [
+  {"paras": "c11p002-c11p049", "mode": "real", "note": "Quilino's arrival, the injury and the molars, in scene"},
+  {"paras": "c11p050-c11p074", "mode": "told", "note": "Quilino's retrospective account of the quarrel with the Josco and the fight in the callejo del Hisuco; the events are before this scene"},
+  {"paras": "c11p075-c11p079", "mode": "told", "note": "Elías's gossip about Marcones and Inés, reported as known; no scene"},
+  {"paras": "c11p080", "mode": "real", "note": "the daughters' retelling of the story; the narrator summarises it"}
+ ],
+ "when": {"anchor": "'Al día siguiente de estos sucesos, domingo por la tarde' (c11p002); 'la otra tarde, en la ré' (c11p054); 'por la noche juime en cá Pilara' (c11p054); 'me abajé al otro día, muy de mañanuca' (c11p056); 'esta tarde en el corro' (c11p056)",
+          "relative": ["the Sunday afternoon after the boat trip of chapter X, since 'estos sucesos' is not named but the date follows it", "the quarrel and the fight took place in the days before this Sunday, and the dance at the corro is the same Sunday afternoon (c11p056-c11p058)"]},
+ "names": [
+  {"name": "Quilino", "who": "young man, Pilara's suitor, who comes to the doctor with the injured cheek", "para": "c11p002"},
+  {"name": "don Elías", "who": "the doctor (médico), who lives in the casa de los Médicos", "para": "c11p002"},
+  {"name": "el Josco", "who": "the Josco, who hit Quilino; the same man Quilino calls Pedro Juan in c11p060-c11p073 (the Lebrato's son)", "para": "c11p030"},
+  {"name": "Pedro Juan", "who": "the Lebrato's son; in this chapter the man Quilino confronts at the callejo del Hisuco, i.e. the Josco", "para": "c11p060"},
+  {"name": "Pilara", "who": "young woman, Quilino's girl; Quilino says she is in love with Pedro Juan", "para": "c11p050"},
+  {"name": "Marcones", "who": "a student from Lumiacos who comes to Robleces each afternoon and courts Inés", "para": "c11p076"},
+  {"name": "Inés", "who": "the Berrugo's daughter, whom Marcones is courting", "para": "c11p079"},
+  {"name": "el gato del Berrugo", "who": "the Berrugo (don Baltasar), nicknamed by the gossip", "para": "c11p079"},
+  {"name": "las cuatro hijas del médico", "who": "don Elías's four daughters, who gather to hear the story", "para": "c11p006"},
+  {"name": "la médica", "who": "don Elías's wife", "para": "c11p006"},
+  {"name": "el Hisuco", "who": "a callejo (lane) in Robleces where Quilino confronted the Josco", "para": "c11p060"}
+ ],
+ "reveals": [
+  {"para": "c11p060", "what": "the man Quilino fought is Pedro Juan, the same man the chapter calls the Josco; the earlier 'Josco' and 'Pedro Juan' are one person"},
+  {"para": "c11p073", "what": "Pilara is in love with Pedro Juan, which explains her coldness toward Quilino"},
+  {"para": "c11p079", "what": "Inés, the Berrugo's daughter, is the one Marcones courts, and she does not like him"}
+ ],
+ "knowledge": [
+  {"para": "c11p051", "who": "don Elías", "act": "knows", "what": "the quarrel over Pilara; he claims to know it 'perfectamente', with the same assurance as if it were true (a bluff, probably)"},
+  {"para": "c11p036", "who": "don Elías", "act": "learns", "what": "the two molars are in the basin, whole and with their roots"},
+  {"para": "c11p039", "who": "don Elías", "act": "learns", "what": "the molars are Quilino's own teeth"},
+  {"para": "c11p050", "who": "Quilino", "act": "knows", "what": "Pilara has turned cold because of what the Josco says about him"},
+  {"para": "c11p054", "who": "Quilino", "act": "does not know", "what": "whether the Josco has spoken about him to Pilara (he goes to Pilara's to find out)"},
+  {"para": "c11p070", "who": "Quilino", "act": "does not know", "what": "what struck him in the callejo ('Como no sabía de qué era ni lo que podía salir por allí')"},
+  {"para": "c11p066", "who": "Quilino", "act": "knows", "what": "the blow came from the Josco, whom he had spoken to shortly before"},
+  {"para": "c11p073", "who": "don Elías", "act": "knows", "what": "Pilara is in love with Pedro Juan ('lo sé')"},
+  {"para": "c11p079", "who": "don Elías", "act": "knows", "what": "Inés does not like Marcones, which Inés told him herself"}
+ ],
+ "threads": [
+  {"para": "c11p037", "act": "opens", "what": "Quilino's threat to take the Josco's liver ('los hígados') the day he catches him"},
+  {"para": "c11p043", "act": "opens", "what": "Quilino's wish that the Josco swallow the two molars one day"},
+  {"para": "c11p050", "act": "opens", "what": "the unresolved quarrel between Quilino and the Josco over what the Josco has said about him to Pilara"},
+  {"para": "c11p072", "act": "opens", "what": "Quilino's question whether the injured cheek will lead to worse ('cosas mayores')"},
+  {"para": "c11p075", "act": "opens", "what": "Elías's offer to introduce Quilino to Marcones as a new match"},
+  {"para": "c11p036", "act": "closes", "what": "whether the molars were lost: they are found whole in the basin"},
+  {"para": "c11p064", "act": "opens", "what": "Quilino's claim that the Josco 'es hombre de lunas', a remark left without explanation"}
+ ],
+ "unshown": [
+  {"para": "c11p002", "what": "the 'estos sucesos' of the day before, which the reader saw in chapter X (the boat trip)"},
+  {"para": "c11p054", "what": "the words Quilino and the Josco exchanged 'la otra tarde, en la ré', and the scene at Pilara's door 'en el portal' where the Josco had come in from the rain"},
+  {"para": "c11p058", "what": "the Josco's dance with Pilara at the corro, which Quilino describes but the reader does not see"},
+  {"para": "c11p079", "what": "Marcones's giving up his studies ('ahorcado los libros'), referred to as already known"}
+ ],
+ "voice": [
+  {"who": "Quilino", "traits": "heavy rural northern dialect: 'recongrio' and 'congrio' as tic interjections on almost every line; 'pos', 'güeno', 'anque', 'tao', 'dende', 'pa', 'mesmo', 'golví', 'arreparé', 'jué', 'pior que pior'; uses 'usté' with don Elías; boasting, hurt, repeating himself"},
+  {"who": "don Elías", "traits": "educated, folksy and fussy; 'hombre', 'hombre de Dios', 'Pues mira, Quilino', 'Corriente'; uses tú with Quilino and usted to others; curiosity is his main trait; delights in gossip"},
+  {"who": "the Josco / Pedro Juan", "traits": "no direct speech in this chapter; reported in Quilino's account: '¿Y cai con eso?', 'Déjame en paz', 'Que la haiga hablao ú que no, no es cuenta tuya'; dialect, short and dismissive"},
+  {"who": "Pilara", "traits": "no direct speech; reported only as 'que vente mañana y que güélvete otro día'"}
+ ],
+ "draft": [
+  {"para": "c11p081", "what": "placeholder '[Ilustración]' left in the text"},
+  {"para": "c11p082", "what": "placeholder '[Ilustración]' left in the text, repeated"},
+  {"para": "c11p079", "what": "typo: 'Pero' capitalized mid-sentence after a comma ('con su hija, Pero ¡morruda castaña le van á dar!')"}
+ ],
+ "oddities": [
+  {"para": "c11p060", "what": "the Josco and Pedro Juan are one man here (the callejo confrontation names Pedro Juan; the blow is attributed to the Josco). Chapter X used both names for the boat's second rower without saying so"},
+  {"para": "c11p070", "what": "Quilino says he did not know what struck him, yet in c11p066 and c11p070 he names the Josco as the one who hit him, and he says the Josco got ahead of him"},
+  {"para": "c11p064", "what": "'el Josco es hombre de lunas': the phrase is unexplained; it may refer to his moods or to Pilara, and the chapter never says"},
+  {"para": "c11p079", "what": "Inés is called the Berrugo's daughter here; chapter X (c10p010) names her only as the one sent to light candles, with no role given, so the two chapters are not yet checked against each other"}
+ ]
+}

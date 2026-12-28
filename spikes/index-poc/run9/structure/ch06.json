@@ -1,0 +1,54 @@
+{"chapter": "c06", "title": "VI",
+ "pov": "close on Quilino (his thoughts and plans), within an omniscient narrator who comments at points ('yo me inclino a creer', c06p004)",
+ "pov_slips": [],
+ "segments": [
+   {"paras": "c06p001-c06p004", "mode": "real", "note": "the narrator's portrait of Quilino and his rejections, with his own voice intruding"},
+   {"paras": "c06p005", "mode": "real", "note": "the night's sleeplessness and his morning walk down to Las Pozas"},
+   {"paras": "c06p006", "mode": "real", "note": "his talking-to-himself on the road, in his own dialect ('varga abajo'), interior monologue"},
+   {"paras": "c06p007-c06p008", "mode": "real", "note": "he sits at the gap in the wall to plan his embassy"},
+   {"paras": "c06p009", "mode": "imagined", "note": "the rehearsed speech to Pedro Juan, and then his stage-direction-like pauses; he has not gone yet, so the talk is imagined and he changes his mind to see Pilara first"},
+   {"paras": "c06p010", "mode": "real", "note": "he sets off back up the road"}
+ ],
+ "when": {"anchor": "'anoche' and 'aquella noche' (c06p005, c06p009); 'ayer tarde' at the Arcillosa (c06p009); 'en cuanto apuntó el día' (c06p005); 'un mes y otro mes' (c06p006)",
+          "relative": ["the chapter happens the morning after the Arcillosa quarrel and the night Pedro Juan went to Pilara's house (c06p005, c06p009)", "the rehearsal is a plan made before Quilino meets Pedro Juan, which he then changes to a visit to Pilara (c06p009)"]},
+ "names": [
+   {"name": "Quilino", "who": "Quilino, a young man of Robleces, over twenty-five and small", "para": "c06p002"},
+   {"name": "el Josco", "who": "Pedro Juan (the nickname used for him here)", "para": "c06p005"},
+   {"name": "Pedro Juan", "who": "Pedro Juan, a man who lives at Las Pozas and is Quilino's rival for Pilara", "para": "c06p005"},
+   {"name": "Pilara", "who": "a young woman, 'noble mocetona', whom Quilino courts and who keeps him on", "para": "c06p004"},
+   {"name": "la moza", "who": "Pilara", "para": "c06p007"},
+   {"name": "Quica y Nestasia", "who": "two women Quilino had asked to marry before, now dismissed", "para": "c06p006"},
+   {"name": "el Lebrato", "who": "Lebrato, the ruined fisherman of ch05 (whose casuca is in view)", "para": "c06p007"},
+   {"name": "mi padre", "who": "Quilino's father (unnamed), who speaks in the village council", "para": "c06p006"}
+ ],
+ "reveals": [],
+ "knowledge": [
+   {"para": "c06p005", "who": "Quilino", "act": "knows", "what": "that Pedro Juan came to Pilara's door on the night of the Arcillosa, just as Quilino was about to talk to her"},
+   {"para": "c06p009", "who": "Quilino", "act": "does not know", "what": "whether Pedro Juan and Pilara spoke, and what she said"},
+   {"para": "c06p009", "who": "Pedro Juan", "act": "knows", "what": "that he spoke nothing about Pilara the night before (his own claim, reported in Quilino's rehearsal)"}
+ ],
+ "threads": [
+   {"para": "c06p005", "act": "opens", "what": "Quilino's resolve to settle things with Pedro Juan once and for all"},
+   {"para": "c06p007", "act": "opens", "what": "the plan for Quilino's embassy, still unset"},
+   {"para": "c06p009", "act": "opens", "what": "Quilino's visit to Pilara, to learn what she said to Pedro Juan the night before"},
+   {"para": "c06p009", "act": "opens", "what": "the rivalry, which he threatens to take up 'en su hora y punto' with Pedro Juan"}
+ ],
+ "unshown": [
+   {"para": "c06p005", "what": "'el suceso de la Arcillosa', the earlier quarrel at the Arcillosa, referred to as already known"},
+   {"para": "c06p009", "what": "'lo de ayer tarde en la ré' and the scuffle 'como se corrió en la Arcillosa' (told as known, not shown)"},
+   {"para": "c06p004", "what": "the rumour that Pilara keeps Quilino close to make Pedro Juan jealous, referred to as common talk"}
+ ],
+ "voice": [
+   {"who": "Quilino", "traits": "heavy dialect (apocope and elision: 'pa', 'mesmo', 'güélvete', 'toas'); the tic 'recongrio' / 'congrio' as an oath; long, boastful and self-pitying monologues that break off mid-thought"},
+   {"who": "Pedro Juan (as Quilino rehearses him)", "traits": "terse and blunt ('Quilino, ¿qué es lo que quieres de mí?'), with no ornament"},
+   {"who": "Pilara", "traits": "no direct speech in this chapter"}
+ ],
+ "draft": [
+   {"para": "c06p009", "what": "parenthetical stage directions in italics inside the monologue ('_(Quilino se levantó de repente...)_', '_(patadas al sombrero)_') read like a script or a writer's note rather than narration"},
+   {"para": "c06p006", "what": "a long run-on monologue with no paragraph breaks, which may be an unpolished passage"}
+ ],
+ "oddities": [
+   {"para": "c06p005", "what": "'el Josco' is the nickname for Pedro Juan, but the chapter also names 'Pedro Juan' as a separate person in the same scene; the reader must infer they are the same man"},
+   {"para": "c06p002", "what": "Quilino 'cantaba la misa, que se las pelaba' at Mass, yet he is in other places at ceremonies; the sentence is ambiguous"},
+   {"para": "c06p009", "what": "Quilino says he will go to Las Pozas and then decides to go to Pilara first; the change of destination is abrupt"}
+ ]}

@@ -1,0 +1,91 @@
+{"chapter": "c20", "title": "XX - QUIEN ERA EL",
+ "pov": "third person: the narrator, who stays mostly with don Baltasar (el Berrugo) and Ines in the room, and at times enters the minds of Marcos, Ines and don Elias",
+ "pov_slips": [
+  {"para": "c20p018", "what": "gives Marcos's feelings and his thoughts about the stranger ('comparando su corte'), then his sulking exit"},
+  {"para": "c20p071", "what": "gives don Elias's thoughts on arriving ('Venturoso y bien singular para él aquel día')"},
+  {"para": "c20p073", "what": "states don Elias's inner emotions ('sudaba de emociones súbitas... de puro gusto')"},
+  {"para": "c20p087", "what": "summarises at length what don Elias told the stranger, and his inner state while speaking; the narrator comments ('¡Tú que tal dijiste!')"},
+  {"para": "c20p088", "what": "reports don Elias's physical state after the story (cheeks burning, tears) as seen from outside, yet the narrator knows his feelings"}
+ ],
+ "segments": [
+  {"paras": "c20p001-c20p033", "mode": "real", "note": "the visit proper: the stranger climbs the stairs and is received in the sala"},
+  {"paras": "c20p034", "mode": "told", "note": "the stranger's long account of his life (Havana, twenty years, a month in the Montaña, two days in Nubloso); it is his own story, not checked in the text and doubted later by Berrugo"},
+  {"paras": "c20p035-c20p069", "mode": "real", "note": "the offer to buy the house, the lunch invitation"},
+  {"paras": "c20p070-c20p086", "mode": "real", "note": "don Elias arrives; he claims to recognise the stranger and then retracts"},
+  {"paras": "c20p087", "mode": "told", "note": "don Elias's account of his own imagined wealth, reported in summary by the narrator; the text marks it as the doctor's fantasy ('soñadas grandezas')"},
+  {"paras": "c20p088-c20p100", "mode": "real", "note": "the exit towards the dining room; Berrugo's teasing of Marcos and don Elias"}
+ ],
+ "when": {"anchor": "the same feast day as ch19 (San Roque): the call comes in the afternoon, near the hour of the meal ('es ya tarde', 'quizás iban ustedes ya á comer')",
+          "relative": ["after the Mass and the procession of ch19 and the stranger's arrival at the door; before the lunch, which is served at the end of the chapter",
+                       "the stranger says he arrived in Nubloso two days ago and in Spain a month before, so the visit is within the first weeks of his return"]},
+ "names": [
+  {"name": "el caballero del altar mayor", "who": "Tomas Quicanes, the stranger (he gives his own name at c20p030 and c20p076)", "para": "c20p021"},
+  {"name": "el indiano", "who": "Tomas Quicanes (the nickname the narrator uses for him after his Havana years)", "para": "c20p042"},
+  {"name": "el sobrino del Mayorazgo", "who": "Tomas Quicanes: he calls himself the nephew of the Mayorazgo de Robleces", "para": "c20p030"},
+  {"name": "el de Nubloso", "who": "Tomas Quicanes, a native of Nubloso", "para": "c20p034"},
+  {"name": "el Mayorazgo de Robleces", "who": "Quicanes's uncle, who sold the house to don Baltasar; the nephew 'embarked for Havana' shortly before the sale", "para": "c20p028"},
+  {"name": "mi tio", "who": "the Mayorazgo de Robleces (Quicanes's uncle), as spoken by Quicanes", "para": "c20p030"},
+  {"name": "Marcos", "who": "Marcones, the nephew of Berrugo's housekeeper Romana, from Lumiacos, going to be a priest, now on holiday; Berrugo names him", "para": "c20p017"},
+  {"name": "Marcones", "who": "Marcos (the same person; don Elias slips and says 'Marcones... digo, Marcos')", "para": "c20p095"},
+  {"name": "el seminarista", "who": "Marcos, who is studying to be a priest", "para": "c20p094"},
+  {"name": "Romana", "who": "Berrugo's housekeeper (criada), aunt of Marcos; not stated whether she is la Galusa of ch19", "para": "c20p017"},
+  {"name": "Inesita", "who": "Ines, Berrugo's daughter", "para": "c20p048"},
+  {"name": "el Berrugo", "who": "don Baltasar Gomez de la Tejera", "para": "c20p003"},
+  {"name": "don Elias", "who": "the doctor of Robleces", "para": "c20p074"},
+  {"name": "el santo varon", "who": "don Elias, used ironically by the narrator", "para": "c20p073"},
+  {"name": "el caballerete del altar mayor", "who": "Tomas Quicanes, as Berrugo calls him", "para": "c20p071"},
+  {"name": "don Alejo", "who": "the old parish priest whom Quicanes helped at the altar as a boy", "para": "c20p024"}
+ ],
+ "reveals": [
+  {"para": "c20p030", "what": "the stranger gives his name as Tomas Quicanes, born in Nubloso and raised in Robleces at his uncle's side: he is the nephew of the Mayorazgo who sold the house to Berrugo, which changes how the church visit and the questions of ch19 read"},
+  {"para": "c20p050", "what": "the stranger's real errand: he wants to buy the house of Berrugo; the 'other thing' he hinted at (c20p041) and the reason for his visit to the church (c20p024) are now tied to the house"},
+  {"para": "c20p087", "what": "don Elias tells the stranger of imagined riches and great deals; the narrator shows his boasting is untrue, which weakens his earlier claim (c20p010) that he knows the man"}
+ ],
+ "knowledge": [
+  {"para": "c20p017", "who": "don Baltasar", "act": "knows", "what": "that Marcos is the nephew of his housekeeper Romana, from Lumiacos, and going to be a priest"},
+  {"para": "c20p024", "who": "Tomas Quicanes", "act": "knows", "what": "every altar, image, stone and ornament of the church of Robleces, and the bell-tower stair; he knows don Alejo from helping him"},
+  {"para": "c20p029", "who": "don Baltasar", "act": "does not know", "what": "the nephew of the Mayorazgo well: he has only a vague memory of hearing of him"},
+  {"para": "c20p030", "who": "don Baltasar", "act": "learns", "what": "that the stranger is Tomas Quicanes, nephew of the Mayorazgo"},
+  {"para": "c20p050", "who": "Ines", "act": "learns", "what": "that the stranger wants to buy her father's house"},
+  {"para": "c20p051", "who": "don Baltasar", "act": "does not know", "what": "how to answer the offer; he is shocked at the idea of selling"},
+  {"para": "c20p078", "who": "don Elias", "act": "does not know", "what": "where he has seen the stranger: he thinks he recognises him but cannot place him"},
+  {"para": "c20p079", "who": "don Baltasar", "act": "knows", "what": "that don Elias has never seen the stranger before that morning"},
+  {"para": "c20p081", "who": "don Baltasar", "act": "knows", "what": "that the stranger is the nephew of the Mayorazgo and that don Elias could not know him: he has the family facts ready"},
+  {"para": "c20p083", "who": "don Elias", "act": "learns", "what": "that he had been wrong in recognising the stranger; he is said to have confused him with someone else"}
+ ],
+ "threads": [
+  {"para": "c20p041", "act": "opens", "what": "the 'other thing' the stranger wants from Berrugo, not yet told"},
+  {"para": "c20p050", "act": "opens", "what": "the offer to buy the house; the price is left for Berrugo to name"},
+  {"para": "c20p056", "act": "opens", "what": "whether the offer is accepted in principle: Berrugo's evasive answer ('En principio estan en venta...') leaves it open"},
+  {"para": "c20p058", "act": "opens", "what": "Ines's displeasure at the matter, which the stranger asks not to be spoken of until circumstances require it"},
+  {"para": "c20p063", "act": "opens", "what": "the lunch to which the stranger is invited; he accepts at c20p068"},
+  {"para": "c20p083", "act": "opens", "what": "whether the stranger means to leave again or 'leave his bones here' (c20p084); the stranger says he stays"},
+  {"para": "c20p095", "act": "opens", "what": "the rivalry between Marcos and the stranger, which Berrugo treats as a threat ('los paso yo de parte a parte')"},
+  {"para": "c20p034", "act": "opens", "what": "the stranger's account that he helped don Alejo as a boy; not checked here"}
+ ],
+ "unshown": [
+  {"para": "c20p028", "what": "the Mayorazgo's sale of the house to Berrugo, and the nephew's voyage to Havana just before it, referred to as known"},
+  {"para": "c20p034", "what": "the stranger's time in Havana (twenty years), his capital, and his stay in the Montana, referred to as told, not shown"},
+  {"para": "c20p071", "what": "the offer of 'sesenta y dos mil reales del molino', which Berrugo suggests may be the purpose of the invitation to don Elias; not explained"},
+  {"para": "c20p087", "what": "don Elias's earlier boasting about his 'graneles partidos' and 'millonada', referred to as known to Berrugo"}
+ ],
+ "voice": [
+  {"who": "don Baltasar (el Berrugo)", "traits": "blunt, mocking, proverbial; 'Las cosas claras'; 'Pues, hombre!'; 'Ya le echo usted la millonada encima'; uses 'a la pata-la-llana', 'jarabes de confiteria', 'Canario!', 'Esas tenemos tambien?'; sudden anger then a show of calm"},
+  {"who": "Tomas Quicanes (the indiano)", "traits": "courteous, flowery, ironic about himself; long periodic sentences; 'Mil perdones', 'Servidor de usted', 'Pues es la pura verdad'; speaks of 'mis ideas y mis sentimientos'; sweet, insinuating tone with Ines; calls the father's words 'impetuosidades'"},
+  {"who": "don Elias", "traits": "effusive and emotional; overstates his past; 'Tomas Quicanes... Creo recordar... Si: esa cara'; retracts when mocked; 'Ay, senor don Baltasar! cada cual se queja de lo que le duele'"},
+  {"who": "Ines", "traits": "almost silent; answers in one or two words ('Si', 'No se me ocurrio semejante cosa'); blushes and pinches her skirt; speaks only when her father asks"},
+  {"who": "Marcos (Marcones)", "traits": "sulky and resentful; answers only with a nod or grunt"}
+ ],
+ "draft": [
+  {"para": "c20p101", "what": "image placeholder '[Ilustracion]' with no text, left in the body"},
+  {"para": "c20p102", "what": "image placeholder '[Ilustracion]' with no text, left in the body; the chapter ends after it"}
+ ],
+ "oddities": [
+  {"para": "c20p017", "what": "Romana, Berrugo's housekeeper (criada), is named here; ch19 has la Galusa in the kitchen; the text does not say whether they are the same person"},
+  {"para": "c20p034", "what": "Quicanes says he was raised in Robleces at his uncle's side and helped don Alejo at the altar as a boy, yet Berrugo has only a vague memory of him and don Elias cannot place him"},
+  {"para": "c20p028", "what": "the Mayorazgo's 'sobrinillo' who 'embarco para la Habana' is described as a little nephew; Quicanes calls himself the nephew raised at the uncle's side; the ages and dates are not reconciled in the text"},
+  {"para": "c20p080", "what": "Quicanes says he has been in Spain only a short time, while c20p034 says he has been back a month; no contradiction, but the timeline is thin"},
+  {"para": "c20p071", "what": "'sesenta y dos mil reales del molino' appears without earlier mention of a mill or a price"},
+  {"para": "c20p017", "what": "Berrugo calls Marcos 'Marcos' here, while ch19 calls him 'Marcones' and c20p095 has Elias slip between the two"}
+ ]
+}

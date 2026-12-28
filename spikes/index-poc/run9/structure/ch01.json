@@ -1,0 +1,51 @@
+{"chapter": "c01", "title": "I «RÉ» EN LA ARCILLOSA",
+ "pov": "third person, omniscient; an intrusive narrator speaks as 'yo' and addresses the reader",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c01p001-c01p017", "mode": "told", "note": "the narrator's own account of how the estuary formed, of Robleces and of the Lebrato's past; no character's scene"},
+  {"paras": "c01p018-c01p036", "mode": "real", "note": "the net is set and hauled in June and the catch is shared out; no dream, memory or wish marks; c01p011 and c01p015 hold past events given as background"},
+  {"paras": "c01p037-c01p038", "mode": "real", "note": "illustration placeholders only"}
+ ],
+ "when": {"anchor": "'Mediaba el mes de junio' (c01p018); 'la pleamar exacta era á las doce' (c01p019); 'entre el resallo y la siega' (c01p018)",
+          "relative": ["the net is set and hauled the same day, before midday high tide; the scene continues into the evening of chapter 02, which picks up the catch"]},
+ "names": [
+  {"name": "el Lebrato", "who": "Juan Pedro Menocales", "para": "c01p011"},
+  {"name": "tío Lebrato", "who": "Juan Pedro Menocales (addressed by a younger redero)", "para": "c01p026"},
+  {"name": "el Josco", "who": "Pedro Juan, son of Juan Pedro", "para": "c01p012"},
+  {"name": "Quilino", "who": "a young man of the Iglesia barrio who courts Pilara", "para": "c01p023"},
+  {"name": "Pilara", "who": "the young woman Quilino and Pedro Juan both court", "para": "c01p031"},
+  {"name": "Pilarona", "who": "Pilara (augmentative variant in the relayed phrase)", "para": "c01p031"},
+  {"name": "el del rodaballo chiquitín", "who": "unknown", "para": "c01p025"}
+ ],
+ "reveals": [
+  {"para": "c01p015", "what": "Juan Pedro lost his land and livestock through a mortgage taken from a lender, and is now only a tenant of that lender; this is the debt that later scenes press on"},
+  {"para": "c01p032", "what": "Pilara has told Quilino three times that she will open her door only after Pedro Juan speaks; Quilino's jealousy of Pedro Juan is therefore built on her words"}
+ ],
+ "knowledge": [
+  {"para": "c01p012", "who": "Pedro Juan", "act": "knows", "what": "his father wants him to marry the woman Juan Pedro has chosen; he wants her too but cannot begin to speak"},
+  {"para": "c01p032", "who": "Quilino", "act": "knows", "what": "Pilara has said she opens her door as soon as Pedro Juan speaks"},
+  {"para": "c01p033", "who": "Quilino", "act": "does not know", "what": "who started the joke about the four beans; he reasons it must be aimed at him, but cannot prove it"}
+ ],
+ "threads": [
+  {"para": "c01p012", "act": "opens", "what": "the marriage Juan Pedro wants for his son, which Pedro Juan cannot begin"},
+  {"para": "c01p015", "act": "opens", "what": "the Lebrato's mortgage, held by a lender who could evict him"},
+  {"para": "c01p032", "act": "opens", "what": "Pilara's door, promised 'as Pedro Juan speaks'"},
+  {"para": "c01p035", "act": "opens", "what": "Quilino's resolve to see Pilara and settle things with her at once"},
+  {"para": "c01p011", "act": "opens", "what": "the Lebrato's Cochinchina past, which the text says will be known bit by bit"}
+ ],
+ "unshown": [
+  {"para": "c01p011", "what": "the Lebrato's service in Cochinchina under Colonel Palanca, referred to as to be told later"},
+  {"para": "c01p032", "what": "Pilara's three earlier promises to Quilino, referred to as already said"}
+ ],
+ "voice": [
+  {"who": "Juan Pedro (el Lebrato)", "traits": "storyteller: speaks low, rambles in anecdotes, jokes; his lines reach the reader only as fragments passed down the file of fishers"},
+  {"who": "Quilino", "traits": "hot and jealous; colloquial Cantabrian with dropped consonants ('vus riís', 'chacho')"},
+  {"who": "Pedro Juan (el Josco)", "traits": "no direct speech in this chapter; described as dry and curt in phrase"},
+  {"who": "unnamed redero at the net (c01p026)", "traits": "dialect: 'mos', 'Conchis', 'celébre'"}
+ ],
+ "draft": [
+  {"para": "c01p013", "what": "footnote [1] 'Hosco' explaining the nickname el Josco"},
+  {"para": "c01p037-c01p038", "what": "[Ilustración] placeholders with no text"}
+ ],
+ "oddities": []
+}

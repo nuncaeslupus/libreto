@@ -1,0 +1,84 @@
+{"chapter": "c05", "title": "V",
+ "pov": "omniscient narrator, digressive, who claims personal knowledge at points ('sé yo', 'como lo sé yo', 'certifico yo aquí')",
+ "pov_slips": [],
+ "segments": [
+   {"paras": "c05p001-c05p007", "mode": "real", "note": "Inés's upbringing and the household quarrel, narrated in sequence from the past ('cuando llegó á ser moza')"},
+   {"paras": "c05p008", "mode": "told", "note": "the narrator relays what don Elías told Pedro Juan ('nos informó don Elías hablando con Pedro Juan')"},
+   {"paras": "c05p009-c05p014", "mode": "real", "note": "Baltasar's habits, his land deals, the ruin of Lebrato, and Campizas rumour ('Decíase')"},
+   {"paras": "c05p015-c05p017", "mode": "real", "note": "Baltasar's hidden money and the Galusa's plan to take it, with the narrator's own claim to know ('sé yo', 'como lo sé yo')"},
+   {"paras": "c05p018-c05p022", "mode": "told", "note": "the Galusa's false story to her master, reported in her own words ('como decía á su amo la Galusa')"},
+   {"paras": "c05p023-c05p026", "mode": "real", "note": "the portraits of Marcones and Inés; the seminarist's staged courtship"},
+   {"paras": "c05p027", "mode": "real", "note": "the lessons agreement, which closes the digression"},
+   {"paras": "c05p028", "mode": "real", "note": "the narrator returns to the present point: don Elías parting from Pedro Juan"}
+ ],
+ "when": {"anchor": "'en el transcurso de dos años y antes que ella cumpliera los diez y siete' (c05p004); 'moza ... de veinte años' (c05p006); 'entró en los veintiún años' (c05p008); 'desde el punto y hora de enviudar su amo' (c05p017); 'dos ó tres meses ... lo mismo que dos ó tres años' (c05p021)",
+          "relative": ["the chapter goes back to Inés's upbringing, before the present of the story; it ends by catching up with the point where don Elías parted from Pedro Juan (c05p028)", "the Galusa's plan begins at Baltasar's widowhood (c05p017), before Marcones's visits (c05p021-c05p022), and the lessons come after both (c05p027)", "Inés's grandparents' death comes before her twenty-first year (c05p004, c05p008)"]},
+ "names": [
+   {"name": "la niña Inés", "who": "Inés, Baltasar and Cruz's daughter", "para": "c05p003"},
+   {"name": "la hija de don Baltasar", "who": "Inés", "para": "c05p022"},
+   {"name": "la indocta hija de don Baltasar", "who": "Inés", "para": "c05p026"},
+   {"name": "el Berrugo", "who": "Baltasar Gómez de la Tejera", "para": "c05p015"},
+   {"name": "don Baltasar", "who": "Baltasar Gómez de la Tejera", "para": "c05p011"},
+   {"name": "el amo", "who": "Baltasar Gómez de la Tejera", "para": "c05p017"},
+   {"name": "el viudo", "who": "Baltasar Gómez de la Tejera", "para": "c05p017"},
+   {"name": "la criada", "who": "Romana (see note in oddities)", "para": "c05p005, c05p017"},
+   {"name": "la Galusa", "who": "a woman who is the aunt of Marcones and the maid who schemes for Baltasar's money; probably Romana (see oddities)", "para": "c05p008"},
+   {"name": "la culebrona", "who": "the Galusa", "para": "c05p017"},
+   {"name": "su tía la Galusa", "who": "the Galusa", "para": "c05p008"},
+   {"name": "Marcones", "who": "the Galusa's nephew, a seminarian from Lumiacos", "para": "c05p008"},
+   {"name": "Marcos", "who": "Marcones", "para": "c05p021"},
+   {"name": "el sobrino", "who": "Marcones", "para": "c05p020"},
+   {"name": "el seminarista", "who": "Marcones", "para": "c05p025"},
+   {"name": "el de Lumiacos", "who": "Marcones", "para": "c05p022"},
+   {"name": "el mozón", "who": "Marcones", "para": "c05p022"},
+   {"name": "don Elías", "who": "the doctor, who gave the nickname 'el Berrugo'", "para": "c05p008"},
+   {"name": "el médico don Elías", "who": "don Elías, the doctor", "para": "c05p023"},
+   {"name": "Pedro Juan", "who": "a man in Baltasar's service, who is brusque with him and to whom don Elías spoke", "para": "c05p013, c05p028"},
+   {"name": "el pobre Lebrato", "who": "a ruined fisherman, indebted to Baltasar, with a son", "para": "c05p013"},
+   {"name": "el hidalgo de Campizas", "who": "unknown (a gentleman nearly ruined by Baltasar)", "para": "c05p014"},
+   {"name": "la moza de Piñales", "who": "unknown (a young woman whom Marcones failed to win)", "para": "c05p019"},
+   {"name": "la tía", "who": "the Galusa", "para": "c05p020"}
+ ],
+ "reveals": [
+   {"para": "c05p015", "what": "Baltasar's cash is large, placed in Andalusia and growing each year, which undercuts his claim to 'cuatro tierrucas' (c05p009)"},
+   {"para": "c05p017", "what": "the Galusa plans to strip Baltasar of his wealth, not just take the household's crumbs; her hold on him is the plot's engine"},
+   {"para": "c05p025", "what": "Marcones's courtship of Inés is a play he means to stage ('la comedia que se disponía á representar'), not sincere"}
+ ],
+ "knowledge": [
+   {"para": "c05p017", "who": "the Galusa", "act": "knows", "what": "that Baltasar's money is in goods and property, not coin, and how much is within reach"},
+   {"para": "c05p021", "who": "Baltasar", "act": "does not know", "what": "that the 'halt' in his nephew's career is invented by the Galusa"},
+   {"para": "c05p021", "who": "Baltasar", "act": "acts on", "what": "the Galusa's story: he gives the aid that lets Marcones stay in the house"},
+   {"para": "c05p022", "who": "Inés", "act": "does not know", "what": "the plan behind Marcones's long visits and the Galusa's praise of him"},
+   {"para": "c05p026", "who": "Marcones", "act": "knows", "what": "he is staging his courtship and pretends to a vocation he does not have"},
+   {"para": "c05p027", "who": "Inés", "act": "learns", "what": "how little she knows, measured against Marcones's learning"}
+ ],
+ "threads": [
+   {"para": "c05p013", "act": "opens", "what": "the reason for the fish gift and Pedro Juan's brusqueness with Baltasar, promised 'ahora se traslucirá'"},
+   {"para": "c05p017", "act": "opens", "what": "the Galusa's plan to take Baltasar's wealth; 'por entonces' she waits"},
+   {"para": "c05p019", "act": "opens", "what": "Marcones's seminary vocation, doubted by the narrator's account of his failure with the girl of Piñales"},
+   {"para": "c05p021", "act": "opens", "what": "whether Baltasar will discover the invented halt in Marcos's career"},
+   {"para": "c05p027", "act": "opens", "what": "the lessons Marcones will give Inés, agreed with Baltasar's consent"},
+   {"para": "c05p028", "act": "closes", "what": "the digression, which returns to the present point of the story"}
+ ],
+ "unshown": [
+   {"para": "c05p008", "what": "Inés's beauty, 'cuya hermosura plástica se han dado las señas dos capítulos más atrás' (described two chapters back)"},
+   {"para": "c05p008", "what": "the aunt's and nephew's plans, which don Elías told to Pedro Juan (told off-page)"},
+   {"para": "c05p013", "what": "'el regalo de los peces', the fish gift, referred to as already given"},
+   {"para": "c05p022", "what": "the 'auxilio' the Galusa earlier got from her master, referred to as already obtained"}
+ ],
+ "voice": [
+   {"who": "Baltasar", "traits": "folksy and complaining, with proverbs and set phrases ('benditos de pelar', 'la manta es corta', 'in sæcula sæculorum'); plays the poor man"},
+   {"who": "Marcones", "traits": "pompous, Latinate, moralising; quotes Aquinas and lectures on virtue; intense and warm when speaking of serious things"},
+   {"who": "the Galusa", "traits": "flattering and dissembling; her speech to her master is full of praise for the nephew ('tan cariñoso y agradecido') to get what she wants"},
+   {"who": "Inés", "traits": "no direct speech in this chapter; described as quiet, with few words and a naive reading of the seminarist"}
+ ],
+ "draft": [
+   {"para": "c05p008", "what": "sentence cut off: 'de cuya veracidad en todos sus pormenores certifico yo aquí...' ends in an ellipsis with no completion; the narrator's promise to vouch for details is left open"},
+   {"para": "c05p028", "what": "a note to the reader about the chapter's timing ('aunque no tan pronto como yo había pensado'), a writer's aside that reads like a draft comment"}
+ ],
+ "oddities": [
+   {"para": "c05p021", "what": "the nephew is called 'Marcos' here but 'Marcones' everywhere else: a wrong name"},
+   {"para": "c05p008", "what": "the Galusa is introduced as Marcones's aunt and c05p005 has 'la criada', c05p017 has 'su criada'; the text never states outright that the Galusa is the household maid Romana of ch04, so the identity is left to the reader"},
+   {"para": "c05p011", "what": "Baltasar is said to own a third of the village's crops, while c05p009 has him claim only 'cuatro tierrucas y poco más de nada'; an irony, but it reads as a clash in scale"},
+   {"para": "c05p004", "what": "the grandparents die within two years, before Inés is seventeen, but c05p005 has her still living at Robleces; the chronology is loose but not impossible"}
+ ]}

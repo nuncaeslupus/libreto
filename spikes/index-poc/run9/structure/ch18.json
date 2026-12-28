@@ -1,0 +1,75 @@
+{"chapter": "c18", "title": "VUELTA AL PLEITO DE MARCONES",
+ "pov": "tercera persona con la mirada de Inés (c18p002-c18p007, c18p016-c18p021, c18p024-c18p048); el narrador habla en primera persona en varios pasajes («mi pluma», «yo rematé»)",
+ "pov_slips": [
+  {"para": "c18p022", "what": "se mete en la cabeza de Marcones: «andaba el mozón desasosegado y mohíno» y se pregunta de dónde saca Inés sus recursos; Inés no puede ver ese desasosiego"},
+  {"para": "c18p007", "what": "el narrador se excusa de su propia pluma («mi pluma, torpe y desmazalada») y de su incapacidad para la psicología de Inés; es su voz, no la de Inés"},
+  {"para": "c18p008", "what": "el narrador cuenta su propia infancia («yo rematé, siendo niño, leyéndome en igual tiempo á Misseno»): primera persona fuera de la escena"}
+ ],
+ "segments": [
+  {"paras": "c18p002-c18p006", "mode": "real", "note": "la estrategia de Inés para dirigir las lecciones y tener a Marcones ocupado («durante una semana»)"},
+  {"paras": "c18p007-c18p008", "mode": "told", "note": "comentario del narrador sobre la causa del cambio de Inés y sobre las novelas ejemplares"},
+  {"paras": "c18p009-c18p015", "mode": "told", "note": "resumen de la novela que lee Inés (Amparo, Justino, Isidoro): ni Robleces ni Marcos, es una ficción dentro de la ficción"},
+  {"paras": "c18p016-c18p017", "mode": "real", "note": "Inés juzga la novela en voz alta («si yo fuera Amparo»)"},
+  {"paras": "c18p018-c18p020", "mode": "memory", "note": "recuerdos de Inés de San Martín de la Barra, los bañistas y Marcos «gordinflón»"},
+  {"paras": "c18p021-c18p048", "mode": "real", "note": "la visita de la tarde: Inés retoma la discusión, Marcones se encrespa y ella suspende las lecciones"}
+ ],
+ "when": {"anchor": "«durante una semana» (c18p005); «en día y medio» (tres novelas, c18p008); «desde que había comenzado el agosto del Berrugo» (c18p022); «la novena de San Roque», que Inés comienza hoy (c18p043)",
+  "relative": ["Durante el agosto del Berrugo, después del «estallido» de Marcos (c18p003, c18p007); la suspensión de las lecciones coincide con el comienzo de la novena de San Roque (c18p043) y no tiene fecha de reanudación (c18p047-c18p048)."]},
+ "names": [
+  {"name": "Marcones / Marcos", "who": "Marcos, seminarista y maestro de Inés", "para": "c18p003"},
+  {"name": "el seminarista", "who": "Marcos (el «estampido del seminarista», c18p007)", "para": "c18p007"},
+  {"name": "el de Lumiacos", "who": "Marcos", "para": "c18p034"},
+  {"name": "el escopetón", "who": "Marcos, como metáfora de Inés (c18p003)", "para": "c18p003"},
+  {"name": "el zángano / el energúmeno / el pedazo de bárbaro", "who": "Marcos, en la discusión sobre Isidoro (c18p039, c18p044)", "para": "c18p039"},
+  {"name": "Inés / la discípula", "who": "Inés, discípula de Marcos", "para": "c18p002"},
+  {"name": "don Zacarías Hernández", "who": "padre de Amparo, personaje de la novela que lee Inés", "para": "c18p010"},
+  {"name": "Amparo / Amparo Hernández", "who": "hija de don Zacarías, heroína de la novela", "para": "c18p010"},
+  {"name": "don Justiniano Costales", "who": "padre de Justino, personaje de la novela", "para": "c18p010"},
+  {"name": "Justino", "who": "hijo de don Justiniano, el pretendiente virtuoso de la novela", "para": "c18p011"},
+  {"name": "Isidoro (escrito «Isodoro» en c18p014)", "who": "galán de la novela, el pretendiente que el libro castiga", "para": "c18p012"},
+  {"name": "los tres canónigos", "who": "personajes de la novela", "para": "c18p010"},
+  {"name": "Romana", "who": "la que llevó a Inés a romerías y la trata de «madre postiza» (c18p019); el capítulo no la identifica con otra persona", "para": "c18p019"}
+ ],
+ "reveals": [
+  {"para": "c18p007", "what": "las novelas que Marcos prestó «para educarla el sentimiento» tienen el efecto contrario al que él quería: la discípula aprende a juzgar y a ponerse a salvo de él"},
+  {"para": "c18p019", "what": "Inés compara a Marcos con los bañistas de San Martín y concluye que su declaración, vista desde fuera, sería ridícula: cambia cómo se lee la escena de c16"},
+  {"para": "c18p038", "what": "Marcos reacciona con furia moral y dice que quien piensa distinto está «contaminada del virus ponzoñoso»: su rigidez se ve sin reparo"},
+  {"para": "c18p022", "what": "Marcos está «devorado» por dentro por el «volcán» de su deseo: su celo en la escuela es deseo, no pedagogía"}
+ ],
+ "knowledge": [
+  {"para": "c18p007", "who": "Inés", "act": "learns", "what": "aprende de las novelas cómo se forma y se desborda una pasión, y que el miedo puede ser una defensa"},
+  {"para": "c18p009", "who": "Inés", "act": "learns", "what": "toma los sucesos de los libros como relatos reales, no como ficción"},
+  {"para": "c18p022", "who": "Marcos", "act": "does not know", "what": "no sabe de dónde saca Inés tantos recursos ni por qué lo acorrala; le pregunta por las novelas y no obtiene nada"},
+  {"para": "c18p023", "who": "Marcos", "act": "does not know", "what": "Inés le dice que «no ha empezado a leerlas», una falsa pista; él no sabe si es verdad"},
+  {"para": "c18p025", "who": "Inés", "act": "acts on", "what": "se le adelanta a Marcos: «Ya he leído tres», y pasa a la ofensiva"},
+  {"para": "c18p034", "who": "Marcos", "act": "acts on", "what": "defiende a Justino con argumentos morales frente a Inés, sin ver que ella usa la novela contra él"},
+  {"para": "c18p040", "who": "Inés", "act": "acts on", "what": "suspende las lecciones: «he resuelto suspender las lecciones», con dos motivos (el trajín y la novena)"},
+  {"para": "c18p044", "who": "Marcos", "act": "knows", "what": "confiesa sin pensarlo que lo que quiere es estar a solas: «no se siente una mosca que nos pueda interrumpir»"},
+  {"para": "c18p045", "who": "Inés", "act": "learns", "what": "lee en los ojos de Marcos lo que él pretende, y por eso se despide"}
+ ],
+ "threads": [
+  {"para": "c18p020", "act": "opens", "what": "el plan de Inés de apartarse de Marcos poco a poco y mantenerle «á raya», sin cortar del todo"},
+  {"para": "c18p022", "act": "opens", "what": "la pregunta de Marcos por las novelas («¿de dónde habría sacado aquella trasta tantos recursos?»)"},
+  {"para": "c18p025", "act": "closes", "what": "la pregunta de Marcos por las novelas, respondida con «Ya he leído tres»"},
+  {"para": "c18p040", "act": "opens", "what": "la suspensión de las lecciones: Marcos pregunta «¿hasta cuándo?» y no obtiene respuesta"},
+  {"para": "c18p048", "act": "opens", "what": "«Ya veremos»: la reanudación de las lecciones queda abierta"}
+ ],
+ "unshown": [
+  {"para": "c18p002", "what": "el «tratado de paz» que Inés firmó con su maestro tras el estallido; se recuerda pero no se muestra"},
+  {"para": "c18p003", "what": "el «estallido de marras» y la declaración de Marcos, que sólo se citan"},
+  {"para": "c18p022", "what": "el agosto del Berrugo, que tiene a toda la casa ocupada y deja la escuela sin nadie que moleste"}
+ ],
+ "voice": [
+  {"who": "Marcos", "traits": "pomposo y sentencioso: latinismos, apelativos y sermón; frases exclamativas y adjetivos apilados; en la discusión sube a insulto con lenguaje religioso («Satanás», «masonería», «gusanos viles»)"},
+  {"who": "Inés", "traits": "de usted, firme y cortés; irónica con sus silencios («Pues también por eso»; «Ya veremos»); sin alzar la voz, pero acorrala con preguntas"},
+  {"who": "narrador", "traits": "ironía de estilo largo: subordinadas, paréntesis, interpela al lector y se presenta como pluma torpe; habla en primera persona"}
+ ],
+ "draft": [
+  {"para": "c18p033", "what": "frase cortada: «¡Vea usted lo que es la ignorancia y la!...» termina sin acabar"},
+  {"para": "c18p039", "what": "frase trabada: «Inés, que no se había sentado todavía ni en sentarse pensaba, acabó de atolondrarle» no cierra con sentido; parece un borrador a medio corregir"}
+ ],
+ "oddities": [
+  {"para": "c18p014", "what": "el nombre Isidoro aparece escrito «Isodoro» una vez"},
+  {"para": "c18p019", "what": "Romana aparece como «madre postiza» de Inés, un vínculo que el capítulo no explica"}
+ ]
+}

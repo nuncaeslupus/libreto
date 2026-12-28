@@ -1,0 +1,78 @@
+{"chapter": "c07", "title": "CUENTAS DE FAMILIA",
+ "pov": "tercera persona, centrada en Pedro Juan (el Josco); el arranque mira a Quilino desde fuera",
+ "pov_slips": [
+  {"para": "c07p002", "what": "Juicio del narrador sobre Quilino («obró como un sabio») y su retirada, sin que Pedro Juan lo vea."},
+  {"para": "c07p059", "what": "«la ocasión elegida por Quilino para bajar á Las Pozas á hombrearse» atribuye a Quilino una intención que ninguno de los dos personajes conoce."},
+  {"para": "c07p058", "what": "«el formalote y honrado Pedro Juan» es una valoración del narrador, no de Pedro Juan."}
+ ],
+ "segments": [
+  {"paras": "c07p001-c07p002", "mode": "real", "note": "presente: la madrugada en que Quilino baja hacia Las Pozas y se vuelve en el portillo de la sierra"},
+  {"paras": "c07p003-c07p057", "mode": "real", "note": "escena de la noche anterior, en pasado: «le había dicho la noche antes su padre»; se reconstruye por diálogo, no es sueño"},
+  {"paras": "c07p058", "mode": "dream", "note": "insomnio: «lo mismo soñando que despierto», el Josco «fué toda la noche un huracán»; se mezcla sueño y vigilia"},
+  {"paras": "c07p059", "mode": "real", "note": "vuelta al presente: «Á la madrugada siguiente» y el desenlace de Quilino"}
+ ],
+ "when": {
+  "anchor": "«la noche antes» (c07p003), «aquella madrugada» (c07p002), «esta tarde» (c07p034, venta del pescado), «Media hora hace» (c07p035), «Á la madrugada siguiente» (c07p058)",
+  "relative": ["La conversación padre-hijo (c07p003-c07p057) es la noche anterior a la bajada de Quilino, que ocurre al amanecer de c07p002 y c07p059.", "La venta del pescado y el ajuste de cuentas con el acreedor son de la tarde anterior a esa noche (c07p034-c07p037), así que el capítulo va después de esa tarde.", "Va después del reparto de peces a Pilara (c07p005-c07p013, pasado) y antes de cualquier respuesta de Pilara a la declaración."]
+ },
+ "names": [
+  {"name": "el Josco / Pedro Juan", "who": "protagonista, hijo del padre", "para": "c07p002"},
+  {"name": "Pilara", "who": "la muchacha que Pedro Juan quiere; no habla en el capítulo", "para": "c07p008"},
+  {"name": "Quilino", "who": "rival de Pedro Juan por Pilara (c07p015); se vuelve desde el portillo", "para": "c07p002"},
+  {"name": "su padre / el padre", "who": "el padre de Pedro Juan; no tiene nombre en el capítulo", "para": "c07p003"},
+  {"name": "ese hombre", "who": "el acreedor de la deuda (c07p043); el capítulo no lo nombra; probablemente el Berrugo (c07p058), sin confirmarlo", "para": "c07p034"},
+  {"name": "el Berrugo", "who": "probablemente el mismo que «ese hombre» (acreedor); el capítulo no lo dice de forma explícita", "para": "c07p058"},
+  {"name": "la Bisoja", "who": "compradora del pescado que debe el resto del pago (c07p039); sin más datos", "para": "c07p035"},
+  {"name": "don Alejo", "who": "unknown", "para": "c07p023"},
+  {"name": "el Lebrato", "who": "unknown: término que el capítulo no aclara (¿apodo, bebida o cosa?)", "para": "c07p004"},
+  {"name": "Juan Pedro", "who": "el mismo que Pedro Juan (nombre invertido)", "para": "c07p043"}
+ ],
+ "reveals": [
+  {"para": "c07p043", "what": "La deuda: cuarenta duros prestados por el acreedor hace cuatro años, sin una peseta de su mano a la del padre; hoy la trampa pasa de sesenta duros. Cambia cómo se leen las ventas y los recibos anteriores: el padre firma cuentas que cree trucadas."},
+  {"para": "c07p015", "what": "Pedro Juan huyó dos veces de Pilara y luego fue directamente a casa de «ese hombre»; el encargo de Pilara quedó sin cumplir y sus cuentas con el acreedor empiezan ese mismo día."},
+  {"para": "c07p037", "what": "El padre rehace el peso: trece libras y media valen cuarenta reales y medio, y el acreedor cobró a una peseta la libra: el pescado de la familia paga menos de lo que vale."}
+ ],
+ "knowledge": [
+  {"para": "c07p003", "who": "el padre", "act": "knows", "what": "Sabe que Pedro Juan volvía del barrio de la Iglesia y que algo pasó con Pilara; le espera con la cena dispuesta."},
+  {"para": "c07p015", "who": "Pilara", "act": "knows", "what": "Sabe que Pedro Juan quiere declararse: le pide que se atreva, y él escapa; ella lo ve huir y toce de mentirijillas."},
+  {"para": "c07p021", "who": "el padre", "act": "knows", "what": "Conoce la situación de Pilara y de su familia («la probeza y los ahogos» de su casa) y que la familia de ella lo ve con buenos ojos."},
+  {"para": "c07p043", "who": "el padre", "act": "knows", "what": "Sabe que el acreedor le roba («Conoce, Juan Pedro, que te roban») y aun así firma el recibo que le pone por delante."},
+  {"para": "c07p040", "who": "Pedro Juan", "act": "acts on", "what": "Le canta las verdades al acreedor («se las canté claras»)."},
+  {"para": "c07p043", "who": "Pedro Juan", "act": "does not know", "what": "No conoce el cálculo de la deuda ni la trampa de los números; el padre se lo explica por primera vez en esta conversación."}
+ ],
+ "threads": [
+  {"para": "c07p004", "act": "opens", "what": "¿Qué pasó con Pilara? El padre pregunta, y la respuesta (los peces, la huida) queda a medias."},
+  {"para": "c07p021", "act": "opens", "what": "El padre dice que hablará por Pedro Juan a Pilara («me amañaré yo hablando por tí»); no se sabe cuándo ni cómo."},
+  {"para": "c07p023", "act": "opens", "what": "Amenaza de que «hablará don Alejo»; no se sabe qué es don Alejo para la familia."},
+  {"para": "c07p039", "act": "opens", "what": "La Bisoja debe el resto del pago: «quedó en traelo mañana antes de la otra ré»."},
+  {"para": "c07p044", "act": "opens", "what": "Pedro Juan propone matar la trampa con el ganado propio, la novilla; el padre dice que no alcanza y que hay que pagarla de una vez."},
+  {"para": "c07p055", "act": "opens", "what": "«arrancar la espina antes con antes»: el plan para salir de la deuda depende de la novilla y de la pesca, aún sin fecha."},
+  {"para": "c07p057", "act": "opens", "what": "El padre aplaza el asunto de Pilara: «es de más urgencia de lo que tú te feguras»; queda pendiente."},
+  {"para": "c07p002", "act": "closes", "what": "Quilino no baja a Las Pozas: se vuelve desde el portillo de la sierra."},
+  {"para": "c07p040", "act": "closes", "what": "Pedro Juan ya le ha dicho al acreedor lo que piensa de él."}
+ ],
+ "unshown": [
+  {"para": "c07p005", "what": "El regalo de peces a Pilara («En primeramente la dí los peces»): contado en diálogo, no mostrado."},
+  {"para": "c07p015", "what": "El encuentro en el goterial, con Quilino junto a Pilara y la ventana de la cocina; sólo se cuenta."},
+  {"para": "c07p034", "what": "La venta de pescado «esta tarde en la ré» al acreedor, referida como ya hecha."},
+  {"para": "c07p035", "what": "La compra en junto de la Bisoja «á tres reales» y el pago parcial de tres pesetas."},
+  {"para": "c07p043", "what": "El préstamo de cuarenta duros hace cuatro años y los pagos de media cosecha cada año."},
+  {"para": "c07p058", "what": "«las maldades del Berrugo con su padre»: recuerdo de un episodio anterior que no se cuenta."}
+ ],
+ "voice": [
+  {"who": "Pedro Juan", "traits": "Registro popular rural de costa; muletillas «¡coles!», «¡recoles!», «pos», «ná»; frases cortas y entrecortadas; se acusa a sí mismo («cobardón y baldragas»); elisiones (-ao, -ado, «tamién», «mesmo»)."},
+  {"who": "el padre", "traits": "Sentencioso, con refranes («la mocedá es mala consejera», «que el acero en su vaina»); frases largas encadenadas con «pos», «con too y con ello», «dende»; empieza con «Vamos á cuentas claras» y cierra con órdenes («tapa esos tizones»)."},
+  {"who": "el acreedor («ese hombre»)", "traits": "No habla en directo; se le cita por lo que dijo: pagos «á cuenta», «motivao al réito», números que nadie ve."}
+ ],
+ "draft": [
+  {"para": "c07p060", "what": "Marcador «[Ilustración]» sin texto; no hay notas de versión ni de autor en el capítulo."},
+  {"para": "c07p061", "what": "Marcador «[Ilustración]» repetido al final; el capítulo acaba ahí."}
+ ],
+ "oddities": [
+  {"para": "c07p043", "what": "El nombre cambia dentro del mismo párrafo: «Juan Pedro» en lugar de «Pedro Juan» (en el resto del capítulo, Pedro Juan)."},
+  {"para": "c07p034", "what": "«ese hombre me pagó el regalo»: el regalo para Pilara era pescado, pero aquí se dice que el acreedor lo pagó; no cuadra con que Pedro Juan lo llevara a Pilara (c07p005-c07p013) sin explicar de dónde sale ese pago."},
+  {"para": "c07p058", "what": "«el Berrugo» aparece sin presentar ni nombrarlo antes; no se sabe si es el acreedor («ese hombre»)."},
+  {"para": "c07p004", "what": "«el Lebrato» aparece como cosa conocida; el texto no lo define."},
+  {"para": "c07p035", "what": "El precio: el padre vendió a tres reales la libra y el acreedor cobró a una peseta la libra (c07p034, c07p037); el capítulo no explica por qué el acreedor paga más que el mercado."}
+ ]
+}

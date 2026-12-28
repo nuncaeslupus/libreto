@@ -40,12 +40,45 @@ def cast(work):
     (work / "cast-input.json").write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")
     print("cast entries", len(out))
 
+REL = re.compile(r"\b(?:de|del|of)\s+(.+)$", re.I)
+
+
+def owner(subject, scene, bych, byname):
+    """The entity a relational subject hangs from: 'la madre de Jacobo' -> Jacobo's id.
+    A name used in the same chapter wins; the book-wide lookup only holds unambiguous names."""
+    m = REL.search(subject)
+    if not m:
+        return None
+    full = m.group(1).strip().lower()
+    tail = re.sub(r"^(?:la|el|los|las|the)\s+", "", full)
+    keys = (full, tail)
+    for eid in [bych.get((scene, k)) for k in keys] + [byname.get(k) for k in keys]:
+        if eid:
+            return eid  # every form in this chapter before any book-wide match
+    return None
+
+
+def relational(name):
+    """'la madre de X' describes someone by X; 'María de la Cruz' is a name."""
+    return bool(REL.search(name)) and name[:1].islower()
+
+
 def dossiers(work):
     res = json.loads((work / "resolution.json").read_text(encoding="utf-8"))
-    who = {}
+    who, bych = {}, {}
+    names, words = defaultdict(set), defaultdict(set)  # book-wide, kept only when one entity has it
     for e in res["entities"]:
         for ch, name in e["members"]:
             who[(ch, name)] = e["id"]
+            bych[(ch, name.lower())] = e["id"]
+            names[name.lower()].add(e["id"])
+            if not relational(name):  # "the father of X" names the father, not X
+                for w in re.findall(r"\w{3,}", name.lower()):
+                    words[w].add(e["id"])
+    byname = {k: next(iter(v)) for k, v in names.items() if len(v) == 1}
+    for w, ids in words.items():
+        if len(ids) == 1:
+            byname.setdefault(w, next(iter(ids)))
     lines = defaultdict(list)
     unresolved = 0
     for ch in chapters(work):
@@ -57,6 +90,9 @@ def dossiers(work):
             said = "" if c.get("said_by") in (None, "", "narrator", "narrador") else f" [dice: {c['said_by']}]"
             row = f"{c['para']} | {c['text']} | «{c.get('quote', '')}»{said}"
             lines[eid].append(row)
+            other = owner(c["subject"], ch["scene"], bych, byname)  # "the wife of X": X must see it too
+            if other and other != eid:
+                lines[other].append(f"{row} (sobre: {c['subject']})")
             if c.get("kind") in ("time", "count"):
                 lines["tiempo-y-cifras"].append(f"{row} ({c['subject']})")
     d = work / "dossiers"; d.mkdir(exist_ok=True)
