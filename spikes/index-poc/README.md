@@ -294,7 +294,10 @@ The dropped sweep flags came back, but two other seeds moved the other way: one 
 the large model varies by a seed or two, so one run per book cannot tell 15 from 17. What
 stays missed on both books is the same kind: knowledge (who knows what, and when), events
 told twice, small objects. Fewer issues overall on La Puchera came with fewer real extras.
-Rebuild: `prepare.py <utf-8 source> WORK run10/seeds-planned.json`.
+Rebuild: `prepare.py <utf-8 source> WORK run10/seeds-planned.json`. Known artifact: trap
+T03 was anchored on a letter's sign-off, so the planted sentence follows the unfinished
+sign-off; issues about that join come from the insertion, not the original book. Anchor
+seeds in a body paragraph.
 
 ## Runs 11 and 12: generic fixes, a book the model does not know, a new trap novel
 

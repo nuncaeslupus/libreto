@@ -59,7 +59,11 @@ def main(src, out, seeds_file=None):
         text = raw.decode("utf-8-sig")
     except UnicodeDecodeError:
         text = raw.decode("latin-1")  # older plain-text editions
-    paras = [p.strip() for p in text.replace("\r\n", "\n").split("\n\n") if p.strip()]
+    text = text.replace("\r\n", "\n")
+    end = re.search(r"^(\*\*\* ?)?END OF (THE |THIS )?PROJECT GUTENBERG|^End of (the )?Project Gutenberg", text, re.I | re.M)
+    if end:
+        text = text[:end.start()]  # the licence that follows is not the novel
+    paras = [p.strip() for p in text.split("\n\n") if p.strip()]
     if seeds_file:
         SEEDS = [(s["id"], s["anchor"], s["add"], s["conflicts_with"])
                  for s in json.loads(Path(seeds_file).read_text(encoding="utf-8"))]
@@ -72,8 +76,6 @@ def main(src, out, seeds_file=None):
         paras[hits[0]] += " " + add
     book, ch = [], None
     for p in paras:
-        if re.match(r"(\*\*\* ?)?END OF (THE |THIS )?PROJECT GUTENBERG|End of (the )?Project Gutenberg", p, re.I):
-            break  # the licence that follows is not the novel
         if p in CHAPTERS:
             ch = {"n": len(book) + 1, "title": p, "paras": []}; book.append(ch); continue
         if ch is None or p == "HASTIE LANYON":
