@@ -134,7 +134,9 @@ book 95; preferred 6 times each.
 
 The step prompts name `<repo>/spikes/index-poc/ix.py`: replace `<repo>` with the path
 of this repository. `ix.py WORK paragraphs` needs `WORK/book/`; the `runN/results` folders
-keep only the outputs, so copy `runN/book/` (or re-run `prepare.py`) beside them first.
+keep only the outputs, so rebuild it first: runs 4 and 5 ship `runN/book/`; for runs 2
+and 3 run `prepare.py <source text> WORK runN/seeds-planned.json` on the GITenberg copy of
+the novel (seed mode splits on roman-numeral chapter lines and has no fixed count).
 
 ## Run 4: a trap novel for the hard cases (2026-12-28)
 
@@ -162,9 +164,12 @@ typos, notes, repeats, POV and voice, contradictions, impossible spans, parallel
 and reinterpretations. Weak: knowledge (2/5: a character acting on what he cannot know
 yet), the missing chapter (0/1), one hypothesis not marked as such, one ambiguous name.
 Caveats: the novel and its key were written by the same model family that reads it, and
-the structure and story prompts used in this run quoted three of its own answers (a time
-anchor, the woman in the green coat, a reveal), so 41/48 is inflated. Those examples are
-now generic; run 5 did not share them.
+the structure and story prompts used in this run carried several of its own answers (a
+time anchor, the woman in the green coat and her reveal, the chapter numbers of its two
+versions, "c01 happens after c05", a dream chapter's number, its version and ending
+headings, its shared title), so 41/48, the exact story order and the versions result are
+inflated, in both `results/` and `results-b/`. Those examples are now placeholders (cNN,
+cMM, invented names); run 5 did not share them.
 
 After run 4, `story-step.md` got four explicit checks (knowledge in story order, unshown
 references, mode leaks, shared names). On the same novel (`run4/results-b/`): 39 found,

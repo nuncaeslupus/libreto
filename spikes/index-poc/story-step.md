@@ -9,16 +9,16 @@ unfinished: say so where it shows, never fill the gaps.
 
 Write `story.json`:
 
-{"timeline": [{"chapter": "c05", "when": "<story time in the book's words>", "why": "<the anchor>"}],
+{"timeline": [{"chapter": "cNN", "when": "<story time in the book's words>", "why": "<the anchor>"}],
    // every chapter in STORY order; versions and alternatives side by side
- "versions": [{"chapters": ["c08", "c09"], "what": "<two versions of one scene, alternative endings, a reality that splits>"}],
- "modes": [{"paras": "c04p003-c04p011", "mode": "dream|wish|fear|memory|imagined|told|alternate", "what": "..."}],
+ "versions": [{"chapters": ["cNN", "cMM"], "what": "<two versions of one scene, alternative endings, a reality that splits>"}],
+ "modes": [{"paras": "cNNp003-cNNp011", "mode": "dream|wish|fear|memory|imagined|told|alternate", "what": "..."}],
  "identities": [{"entity": "<cast id or name>", "names": [{"name": "...", "from": "c02p004"}],
                  "revealed": [{"para": "...", "what": "<'the man with the umbrella' is <name>>"}],
                  "knowers": [{"who": "...", "from": "<para where they learn it>"}]}],
  "reinterpretations": [{"reveal": "<para>", "rereads": ["<para>", ...], "what": "<how those earlier scenes read now>"}],
  "threads": [{"what": "...", "opened": "<para>", "closed": "<para or null>"}],
- "chapter_notes": [{"chapter": "c01", "notes": ["<what a reader of this chapter alone would get wrong: 'happens after c05 though it comes first', '<name> does not yet know X, so reads Y as Z'>"]}],
+ "chapter_notes": [{"chapter": "cNN", "notes": ["<what a reader of this chapter alone would get wrong: 'happens after cMM though it comes first', '<name> does not yet know X, so reads Y as Z'>"]}],
  "portraits": [{"entity": "...", "text": "<120 words: who, every name, relations, what changes, what is revealed and where>"}],
    // the main characters only: answers to "who is X?" written once
  "issues": [{"kind": "contradiction|time|knowledge|identity|version|ending|missing|thread|pov|voice|mode-leak|draft-note|typo|repeat|other",
@@ -38,7 +38,7 @@ point of view that slips. Before writing issues, run these checks one by one:
    A thread closed only by a reference to an unshown scene is still `missing`.
 3. Modes: for each fact from a dream, wish, fear or hypothesis, check later scenes do not
    use it as real. A hypothesis a character states is a hypothesis, not a fact.
-4. Names: every name that two people could carry (two people with one first name, a title such as "the boss") goes to
+4. Names: every name that two people could carry (two people with one first name, a title several people hold) goes to
    identities with each holder, and every ambiguous use is an issue.
 Two versions or two endings are recorded in `versions`; they are an issue only once, of
 kind `version`, asking the writer which to keep.

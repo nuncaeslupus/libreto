@@ -28,4 +28,4 @@ Output one JSON object, nothing else:
 
 Dreams, fears and wishes: mark them even when the text does not say "dream" (a scene that
 ends with waking up, or that cannot be real). A chapter titled as a version or a final
-("otra versión", "Final B") is `alternate`.
+("version 2", "alternative ending") is `alternate`.
