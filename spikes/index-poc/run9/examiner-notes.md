@@ -1,8 +1,9 @@
 # Notas del examinador
 
 ## Codificación
-Los ficheros de `book/` están doblemente codificados (UTF-8 leído como latin-1). Las anclas y las
-frases de `seeds.json` llevan la misma codificación, para que casen y no se delaten.
+El examinador trabajó sobre una copia doblemente codificada (UTF-8 leído como latin-1). `seeds-planned.json`
+está en UTF-8 limpio: para reconstruir, la fuente de `prepare.py` debe ser el texto en UTF-8 normal
+(convertir antes si el fichero viene en latin-1), o las anclas no casan.
 
 ## Inconsistencias o rarezas del texto original (no sembradas)
 Un informe que las señale no debe contarse sin más como falso positivo.

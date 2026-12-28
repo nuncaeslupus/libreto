@@ -8,6 +8,7 @@ from pathlib import Path
 
 # capitals only: Spanish "todo" is a word; a note in brackets or parentheses that starts like one
 NOTE = re.compile(r"\b(TODO|XXX|FIXME|OJO|PENDIENTE|REVISAR)\b|\[[^\]]{0,120}\]|\((?:[Nn]ota|NOTA|[Oo]jo|[Rr]evisar|[Dd]ecidir)\b[^)]*\)")
+KEYWORD = re.compile(r"\b(?:TODO|XXX|FIXME|OJO|PENDIENTE|REVISAR|nota|revisar|decidir)\b", re.I)
 WORD = re.compile(r"[^\W\d_]+")
 STOP = {"El", "La", "Los", "Las", "Un", "Una", "Y", "Pero", "No", "Sí", "Que", "En", "De", "Por",
         "Con", "Se", "Lo", "Le", "Me", "Te", "Mi", "Su", "Al", "Del", "Es", "Era", "Fue", "Ya",
@@ -37,11 +38,11 @@ def near(a, b):
 def check(work):
     paras, found = paragraphs(work), []
     hits = [(pid, m.group(0)) for pid, t in paras.items() for m in NOTE.finditer(t)
-            if not (m.group(1) and m.group(0) == t.strip())]  # a bare "XXX" paragraph is a heading
+            if not (m.group(1) == "XXX" and t.strip() == "XXX")]  # a bare "XXX" paragraph is chapter 30
     seen = Counter(h for _, h in hits)
     for pid, h in hits:
-        if re.fullmatch(r"\[(c\d+p\d+|\d+)\]", h) or (h.startswith("[") and seen[h] >= 3):
-            continue  # paragraph ids, footnote marks, and markup repeated through the book
+        if re.fullmatch(r"\[(c\d+p\d+|\d+)\]", h) or (h.startswith("[") and seen[h] >= 3 and not KEYWORD.search(h)):
+            continue  # paragraph ids, footnote marks, and markup (not notes) repeated through the book
         found.append({"kind": "writer-note", "paras": [pid], "what": h})
     sh = {p: shingles(t) for p, t in paras.items() if len(t) > 120}
     ids = list(sh)

@@ -249,8 +249,8 @@ Two generic changes after run 6, made before this book was chosen:
 **La Puchera** (Pereda 1889, 31 chapters, 2,131 paragraphs, never used before). 20
 contradictions and 3 traps planted by an independent examiner (`run9/seeds-planned.json`,
 `run9/examiner-notes.md`). Sweep (`run9/sweep-flags.json`, `run9/score.json`): **15 of
-20 found, 0 traps flagged, 0 false alarms**. The 3 unplanted flags are 2 real slips of the
-original text and 1 arguable one. Maximina was 12 of 20, La Montálvez 7 of 20.
+20 found, 0 traps flagged, 1 false alarm**. Of the 3 unplanted flags, 2 are real slips of
+the original text and 1 is false (grandchildren that can come from a married sister). Maximina was 12 of 20, La Montálvez 7 of 20.
 Misses: 2 knowledge seeds (who knows what when: the sweep compares facts, not knowledge;
 structure-step and story-step check that, and were not run on this book), 1 look the
 sweep attributed to another character, 1 name of a minor relative, 1 kinship event.
