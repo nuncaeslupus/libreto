@@ -1,0 +1,197 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": "same conflict"
+  },
+  {
+   "id": "S02",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "no issue points at it"
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": "same conflict"
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": "same conflict"
+  },
+  {
+   "id": "S05",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": "same conflict"
+  },
+  {
+   "id": "S06",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "no issue points at it"
+  },
+  {
+   "id": "S07",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": "same conflict"
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 19,
+   "note": "same conflict"
+  },
+  {
+   "id": "S09",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": "same conflict"
+  },
+  {
+   "id": "S10",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "no issue points at it"
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": "same conflict"
+  },
+  {
+   "id": "S12",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": "same conflict"
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": "same conflict"
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": "same conflict"
+  },
+  {
+   "id": "S15",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "no issue points at it"
+  },
+  {
+   "id": "S16",
+   "verdict": "found",
+   "issue_index": 20,
+   "note": "same conflict"
+  },
+  {
+   "id": "S17",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": "same conflict"
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": "same conflict"
+  },
+  {
+   "id": "S19",
+   "verdict": "found",
+   "issue_index": 14,
+   "note": "same conflict"
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": "same conflict"
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 8,
+   "verdict": "arguable",
+   "note": "Guy told Louise only when she already knew from her grandfather; possibly a white lie or loose wording"
+  },
+  {
+   "issue_index": 11,
+   "verdict": "real",
+   "note": "baron's granddaughter is called his daughter"
+  },
+  {
+   "issue_index": 16,
+   "verdict": "real",
+   "note": "age 13-14 at departure plus seven years cannot be under twenty"
+  },
+  {
+   "issue_index": 17,
+   "verdict": "arguable",
+   "note": "two 'five years ago' for events apparently years apart; round figures possible"
+  },
+  {
+   "issue_index": 18,
+   "verdict": "arguable",
+   "note": "twenty vs fifteen years, loose approximations by different speakers"
+  },
+  {
+   "issue_index": 21,
+   "verdict": "false",
+   "note": "a passing remark about a cough with no follow-up is not an inconsistency"
+  },
+  {
+   "issue_index": 22,
+   "verdict": "real",
+   "note": "doubled word"
+  },
+  {
+   "issue_index": 23,
+   "verdict": "real",
+   "note": "'voire' for 'votre'"
+  },
+  {
+   "issue_index": 24,
+   "verdict": "real",
+   "note": "'reçu' for 'reçut'"
+  }
+ ],
+ "totals": {
+  "found": 16,
+  "partial": 0,
+  "missed": 4,
+  "traps_flagged": 0,
+  "extra_real": 5,
+  "extra_arguable": 3,
+  "extra_false": 1
+ }
+}

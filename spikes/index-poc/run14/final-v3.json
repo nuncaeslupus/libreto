@@ -1,0 +1,315 @@
+{
+ "issues": [
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c02p035",
+    "c03p008",
+    "c23p042",
+    "c24p137",
+    "c25p001",
+    "c36p030"
+   ],
+   "what": "L'età di Corrado: 37 anni a Carnevale, 41 al compleanno di fine aprile.",
+   "why": "«tu hai trentasette anni sonati» e «trentasette suonati» contro «li ha compiti i quarantuno», «quarant'un anno»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c22p046",
+    "c10p065"
+   ],
+   "what": "La madre di Grazietta, morta da mesi, è presente e fila accanto al focolare: forse si intendeva Valentina.",
+   "why": "«La madre di Grazietta, che filava accanto al focolare, si levò per fargli un inchino»; è morta (c10p065)."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c10p074",
+    "c30p087"
+   ],
+   "what": "Il canarino Mario è di Grazietta, ma qui è quello che Agnese aveva allevato fin da bambina.",
+   "why": "c30p087 «Era il canarino che Agnese aveva allevato per sè»: probabilmente va scritto Grazietta."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c13p016",
+    "c13p020",
+    "c15p065",
+    "c35p007"
+   ],
+   "what": "Nella lettera Agnese scrive che lei e Grazietta avevano la stessa madre e padri diversi: è l'opposto.",
+   "why": "«La madre di Grazietta non era mia madre», padre comune; contro «figlie della stessa madre e di due padri diversi»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c12p020",
+    "c17p010",
+    "c27p032",
+    "c36p003",
+    "c36p005"
+   ],
+   "what": "La casa di Agnese in via Solferino è al numero 9, ma una volta al 14.",
+   "why": "c27p032 «Il numero 14 di via Solferino, dipinto sopra la porta»; altrove N. 9."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c22p060",
+    "c22p061",
+    "c26p021",
+    "c23p042",
+    "c29p016"
+   ],
+   "what": "Grazietta non ha ancora diciassette anni in primavera, ma in estate «moriva a vent'anni».",
+   "why": "c22p061 «va incontro ai diciasette», c26p021 «non ne ha diciasette», c29p016 «moriva a vent'anni»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c07p049",
+    "c08p039",
+    "c10p125",
+    "c11p003",
+    "c20p068",
+    "c22p061"
+   ],
+   "what": "L'età di Grazietta oscilla tra diciassette, diciotto e sedici.",
+   "why": "c07p049 «17 anni», c08p039 «i diciotto anni», c10p125 e c20p068 «sedici», c22p061 non ancora diciassette."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c07p050",
+    "c16p005"
+   ],
+   "what": "Antonio ha «sessant'anni suonati», poi «quarantacinque appena compiuti».",
+   "why": "c07p050 contro c16p005."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c22p055",
+    "c26p045",
+    "c32p023"
+   ],
+   "what": "Il pittore ha ventiquattro anni, al funerale ne ha trentacinque.",
+   "why": "«ventiquattro anni compiuti», «ventiquattro anni al più», poi «Quel pittore di trentacinque anni»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c02p010",
+    "c34p038"
+   ],
+   "what": "Il padre di Aniceto è droghiere, poi notaio.",
+   "why": "«la buon'anima del droghiere che m'ha messo al mondo» / «mio padre, che era notaio»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c03p037",
+    "c10p065",
+    "c31p017"
+   ],
+   "what": "I capelli di Grazietta sono pagati cento lire, poi Corrado ricorda trecento.",
+   "why": "«li pago cento lire», «le mie cento lire», poi «aveva pagato trecento lire»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c03p039",
+    "c12p040",
+    "c13p023"
+   ],
+   "what": "I capelli sono venduti per la medicina della madre viva, ma Corrado dice per seppellirla.",
+   "why": "c13p023 portò la medicina, la madre morì ore dopo; c12p040 «per seppellire sua madre»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c07p013",
+    "c08p012",
+    "c20p067"
+   ],
+   "what": "La madre di Grazietta è Valeria Nobili, ma la figlia la chiama «mamma Teresa».",
+   "why": "c07p013/c08p012 Valeria; c20p067 «La mia povera mamma Teresa!»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c07p024",
+    "c07p031",
+    "c07p071",
+    "c08p008"
+   ],
+   "what": "Via del Conservatorio: il numero è 10, poi Antonio va al 16.",
+   "why": "c07p031 «N. 10», c08p008 «N. 16»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c11p005",
+    "c11p006",
+    "c15p127",
+    "c16p022"
+   ],
+   "what": "Antonio ha una sorella, Valentina, ma cita «mia sorella Carolina».",
+   "why": "c16p022 «mia sorella Carolina»; in c11 parla di una sola sorella. Se sono due, va detto."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c28p003",
+    "c28p004",
+    "c33p014"
+   ],
+   "what": "Agnese ricorda quando Corrado era a Napoli, ma Napoli non è nel viaggio.",
+   "why": "Itinerario: Torino, Svizzera, Germania, Venezia, Trieste, Vienna."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c15p136",
+    "c17p077"
+   ],
+   "what": "Agnese sa che Corrado, solo in casa, ha pianto col viso nel cuscino: nessuno può averglielo detto.",
+   "why": "c15p136 pianto dopo che Antonio se n'è andato; c17p077 «avete pianto colla bocca in un cuscino». Serve dire chi lo ha riferito (es. Antonio) o farne un'intuizione dichiarata."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c32p026",
+    "c36p039"
+   ],
+   "what": "Angelino, conosciuto mesi dopo, sa che Corrado è andato a scrivere «addio!» coi sassolini su una tomba di nascosto.",
+   "why": "In c32p026 Corrado si accerta che nessuno lo veda; nessuna scena mostra Angelino venirlo a sapere. Serve una fonte o una confidenza."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c12p040",
+    "c17p043"
+   ],
+   "what": "Agnese chiede a Corrado se ha mai avuto una sorella «perchè non me ne avete mai detto nulla», ma gliel'aveva detto.",
+   "why": "c12p040 «mi morì fanciulla una sorella che avrei amata tanto», detto ad Agnese."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c25p015",
+    "c27p002"
+   ],
+   "what": "Corrado riconosce che «aveva detto bene Agnese» su una frase che nel testo è solo un pensiero di lei, fatto in sua assenza.",
+   "why": "c25p015 è il monologo di Agnese mentre lo aspetta; nessuna scena mostra che glielo dica."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c08p044",
+    "c16p038",
+    "c19p053",
+    "c19p054"
+   ],
+   "what": "Agnese abita al secondo piano, poi è «la bionda del primo piano».",
+   "why": "c08p044 «Al secondo piano», c16p038 finestre del secondo piano, c19p052-54 primo piano."
+  },
+  {
+   "kind": "time",
+   "importance": "low",
+   "paras": [
+    "c19p054",
+    "c21p005"
+   ],
+   "what": "Aniceto non è mai riuscito a vedere Agnese in faccia, poche settimane dopo ha speso per lei tutti i risparmi e la lascia.",
+   "why": "c19p054 contro c21p005; serve più tempo, o far capire che in c19 Aniceto mente."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c09p028",
+    "c11p003",
+    "c13p022",
+    "c13p023"
+   ],
+   "what": "Agnese dice di avere ventidue anni ma è di nove anni maggiore di Grazietta (sedici): ne avrebbe almeno venticinque.",
+   "why": "«non se n'ha che ventidue»; «avevo nove anni più di essa». Se è civetteria, va fatto capire."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c24p071",
+    "c24p083",
+    "c30p040"
+   ],
+   "what": "Nel gioco a nascondino è Corrado a trovare Grazietta; poi ricorda che fu Agnese, e Grazietta non lo corregge.",
+   "why": "c24p071 «Fu Corrado che trovò Grazietta»; Agnese trova Corrado (c24p083); c30p040 «fu Agnese a trovarla per la prima»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c21p003",
+    "c24p026"
+   ],
+   "what": "Valentina «non si stupisce mai di nulla», poi «soleva stupirsi d'ogni nonnulla».",
+   "why": "c21p003 (lettera di Agnese) contro il narratore in c24p026."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c05p024",
+    "c08p013",
+    "c16p022",
+    "c36p008"
+   ],
+   "what": "Antonio è ex caporale, poi «vecchio sergente».",
+   "why": "c36p008 «Da vecchio sergente qual era»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c19p020",
+    "c36p044"
+   ],
+   "what": "La ciocca è in uno scatolino d'ebano, poi d'argento.",
+   "why": "«scatolino d'ebano» / «scatolino d'argento»."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c29p007"
+   ],
+   "what": "«Le fanciulla» invece di «La fanciulla».",
+   "why": "Errore di accordo."
+  }
+ ]
+}

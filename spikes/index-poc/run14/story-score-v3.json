@@ -1,0 +1,197 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 16,
+   "note": "same conflict"
+  },
+  {
+   "id": "S02",
+   "verdict": "found",
+   "issue_index": 18,
+   "note": "same conflict"
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 17,
+   "note": "same conflict"
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": "same conflict"
+  },
+  {
+   "id": "S05",
+   "verdict": "found",
+   "issue_index": 23,
+   "note": "same conflict"
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 26,
+   "note": "same conflict"
+  },
+  {
+   "id": "S07",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": "same conflict"
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 24,
+   "note": "same conflict"
+  },
+  {
+   "id": "S09",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Fanny's forgetfulness vs exact date not raised"
+  },
+  {
+   "id": "S10",
+   "verdict": "found",
+   "issue_index": 14,
+   "note": "same conflict"
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": "same conflict"
+  },
+  {
+   "id": "S12",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": "same conflict"
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": "same conflict"
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": "same conflict"
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 25,
+   "note": "same conflict"
+  },
+  {
+   "id": "S16",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": "same conflict"
+  },
+  {
+   "id": "S17",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": "same conflict"
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": "same conflict"
+  },
+  {
+   "id": "S19",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": "same conflict"
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": "same conflict"
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 0,
+   "verdict": "real",
+   "note": "Corrado is 37 at Carnival and 41 on his late-April birthday."
+  },
+  {
+   "issue_index": 6,
+   "verdict": "arguable",
+   "note": "17 and 16 differ, but 18 is generic and the figures are partly loose."
+  },
+  {
+   "issue_index": 11,
+   "verdict": "false",
+   "note": "Hair sold for medicine; the mother died hours later and the money paid the burial (c10p065)."
+  },
+  {
+   "issue_index": 13,
+   "verdict": "real",
+   "note": "Via del Conservatorio N. 10, then N. 16."
+  },
+  {
+   "issue_index": 19,
+   "verdict": "arguable",
+   "note": "Agnese's line is narrated as thought; the later reference may be narratorial."
+  },
+  {
+   "issue_index": 20,
+   "verdict": "real",
+   "note": "Agnese is on the second floor, then called the blonde of the first floor."
+  },
+  {
+   "issue_index": 21,
+   "verdict": "arguable",
+   "note": "Time may have passed, or Aniceto is dissembling."
+  },
+  {
+   "issue_index": 22,
+   "verdict": "arguable",
+   "note": "Claiming 22 may be coquetry."
+  },
+  {
+   "issue_index": 27,
+   "verdict": "real",
+   "note": "Agreement typo 'Le fanciulla'."
+  }
+ ],
+ "totals": {
+  "found": 19,
+  "partial": 0,
+  "missed": 1,
+  "traps_flagged": 0,
+  "extra_real": 4,
+  "extra_arguable": 4,
+  "extra_false": 1
+ }
+}

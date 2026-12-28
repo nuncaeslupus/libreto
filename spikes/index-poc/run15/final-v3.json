@@ -1,0 +1,265 @@
+{
+ "issues": [
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c01p031",
+    "c08p001",
+    "c08p027",
+    "c23p001"
+   ],
+   "what": "Âge de Jeanne : environ vingt-quatre ans au Gleisker, puis «trente-deux ans» quelques mois plus tard.",
+   "why": "«devait approcher de sa vingt-quatrième année»; «depuis trente-deux ans qu'elle était au monde»; elle avait sept ans quand Guy en avait «presque du double»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c09p027",
+    "c11p003"
+   ],
+   "what": "Durée du mariage de Jeanne : six mois ou trois ans ?",
+   "why": "«Six mois après mon mariage, j'étais veuve» / «Trois années entières de mariage»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c04p054",
+    "c04p055",
+    "c17p016"
+   ],
+   "what": "Jeanne est orpheline de père et de mère, mais plus tard «Papa» doit passer voir la jument.",
+   "why": "«encore en deuil de son père et de sa mère» / «Papa, qui doit passer tout à l'heure». (L'oncle, le vicomte de la Tourtelière, serait un remplacement possible.)"
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c14p015",
+    "c25p035"
+   ],
+   "what": "Âge de lord Mawbray : vingt-huit ans, puis trente-huit ans.",
+   "why": "«un homme de vingt-huit ans» / «A trente-huit ans qu'il avait»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c07p019",
+    "c09p055"
+   ],
+   "what": "Les du Falgouët n'ont jamais eu d'enfant, mais «leurs trois enfants» entourent la table au départ.",
+   "why": "«aucun enfant n'avait égayé la solitude» / «Leurs trois enfants, levés eux aussi»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c17p069",
+    "c20p009"
+   ],
+   "what": "Guy «ne jouait pas, pour cause», puis joue gros au baccara «selon son habitude de chaque soir».",
+   "why": "Les deux phrases parlent des soirées de Guy dans les salons; il est encore pauvre."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c22p010",
+    "c29p059",
+    "c29p060"
+   ],
+   "what": "Jeanne parle de la corde du père Morel et de l'appareil de Guy bien avant que Guy ne lui révèle ce secret.",
+   "why": "c22p010 «cette corde du père Morel dont vous voulez faire un appareil» (à «monsieur l'inventeur»); c29p059-c29p060 «son travail mystérieux»… «Vous aviez donc peur de me confier votre secret?». Guy avait dit au directeur n'en avoir parlé à personne d'autre (c19p045)."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c21p038",
+    "c26p048",
+    "c26p053",
+    "c26p057",
+    "c28p028"
+   ],
+   "what": "Lord Mawbray sait que Guy travaille rue Delambre sous le nom de «M. Guy» avant de l'apprendre par son agence.",
+   "why": "c21p038 «sous le nom de M. Guy, dans son trou de la rue Delambre»; c26p053 il demande encore «chez qui» l'on se rend; c26p057 le rapport lui apprend «un M. Guy»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c16p010",
+    "c15p037",
+    "c15p053"
+   ],
+   "what": "Vieuvicq affirme n'avoir parlé de son départ qu'à son chef, alors qu'il en a parlé à Louise.",
+   "why": "c16p010 «à une seule personne au monde»; c15p053 «C'est lui-même qui m'en a parlé»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c04p004",
+    "c04p011",
+    "c10p003"
+   ],
+   "what": "Le pont que Guy fait sauter est sur la Loue à Vieuvicq, mais il dit avoir été décoré pour un grand pont démoli sur la Loire.",
+   "why": "«le pont jeté sur la rivière» (la Loue) / «Un grand pont de pierre sur la Loire»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c04p040",
+    "c15p009"
+   ],
+   "what": "Salaire de chauffeur au début : 1 500 francs ou 4 000 francs ?",
+   "why": "«Quinze cents francs pour commencer» / «les quatre mille francs que vous touchiez chez nous en débutant comme chauffeur»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c13p023",
+    "c30p030",
+    "c31p005"
+   ],
+   "what": "Louise est la petite-fille du baron, mais elle est appelée «sa fille».",
+   "why": "«avec ma petite-fille» / «en calèche avec sa fille» / «sa fille est religieuse»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c09p029",
+    "c12p004",
+    "c22p017"
+   ],
+   "what": "Chez qui logeait Jeanne à Plounévez : son oncle ou son grand-père ?",
+   "why": "«au Gleisker, chez son oncle» et «chez votre oncle» / «sous le toit de son grand-père»."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c22p017",
+    "c08p001"
+   ],
+   "what": "Guy se souvient d'une robe de velours grenat le premier soir; la scène la montre en soie bleu clair.",
+   "why": "«sa toilette de soie bleu clair» / «Cette robe de velours grenat que vous portiez le premier soir»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c03p001",
+    "c12p009"
+   ],
+   "what": "La comtesse meurt en hiver selon le récit, «au beau milieu des foins» selon Françoise.",
+   "why": "«L'hiver suivant… La comtesse mourut» / «qui s'en est allée au beau milieu des foins»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c19p025",
+    "c31p002"
+   ],
+   "what": "L'aiguilleur s'appelle Morel, puis «le père Moreau, comme on l'appelle toujours».",
+   "why": "Même homme, même corde."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c03p021",
+    "c03p041",
+    "c03p047",
+    "c04p001"
+   ],
+   "what": "L'âge de Guy à la mort de son père ne cadre ni avec les sept ans d'absence ni avec la guerre qui suit «peu de mois après».",
+   "why": "Quatorzième année fin 1861; sept ans plus tard il aurait vingt ou vingt et un ans (texte : pas encore vingt ans); il aurait alors vingt ans vers 1868, deux ans avant les désastres de 1870."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c05p001",
+    "c06p001",
+    "c08p031",
+    "c09p050"
+   ],
+   "what": "Le mariage de Jeanne et la rencontre des Aubrays sont tous deux situés «il y a cinq ans», alors que plusieurs années les séparent.",
+   "why": "L'annonce (c04) précède «deux ans plus tard» (c05), puis la fin du service de mécanicien (c06)."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c08p025",
+    "c09p057"
+   ],
+   "what": "Le dîner d'enfance date de «près de vingt ans» pour Guy, de «quinze ans» pour Jeanne.",
+   "why": "D'après la chronologie (avant 1861, présent en 1879) il y a environ dix-huit ans. «Quinze ans» revient aussi en c28p002 et c29p064."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c17p016",
+    "c25p004"
+   ],
+   "what": "Jeanne «ne prend jamais de café», puis elle a toujours pris plusieurs tasses de café noir après chaque repas.",
+   "why": "Citations directes des deux passages."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c03p029",
+    "c13p050"
+   ],
+   "what": "À la Mansourah, deux fils selon le comte, «pas moins de quatre» selon Rochetorte.",
+   "why": "Peut être voulu (vantardise de Rochetorte); à confirmer par l'auteur."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c17p072"
+   ],
+   "what": "La mauvaise toux de Guy, qui «se tue» selon un médecin, n'a aucune suite.",
+   "why": "Aucun passage ultérieur ne reparle de sa toux ni de sa santé."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c03p032"
+   ],
+   "what": "«durant la la nuit» : mot doublé.",
+   "why": "Coquille."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c15p017"
+   ],
+   "what": "«voire congé» pour «votre congé».",
+   "why": "Coquille."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c15p059"
+   ],
+   "what": "«Guy reçu ce billet» pour «Guy reçut».",
+   "why": "Faute de conjugaison."
+  }
+ ]
+}

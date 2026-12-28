@@ -25,7 +25,8 @@ Write `story.json`:
    // the main characters only: answers to "who is X?" written once
  "issues": [{"kind": "contradiction|time|knowledge|identity|version|ending|missing|thread|pov|voice|mode-leak|draft-note|typo|repeat|other",
              "importance": "high|medium|low", "paras": ["..."],
-             "what": "<one line the writer understands>", "why": "<the evidence>"}]}
+             "what": "<one line the writer understands>", "why": "<the evidence>"}],
+ "dismissed": [{"paras": ["<the flag's paragraphs, as given>"], "why": "<quotes showing the facts agree>"}]}
 
 Issues are things the writer should decide or fix. A deliberate flashback, a reveal or a
 dream that is marked as a dream is structure, not an issue; a fact from a dream that a
@@ -68,8 +69,9 @@ Two versions or two endings are recorded in `versions`; they are an issue only o
 kind `version`, asking the writer which to keep.
 
 Include every item of `checks.json`, and every sweep or knowledge flag as an issue of its own (kind `knowledge` for the
-latter): those steps already compared the facts, so drop a flag only when the paragraphs, quoted in
-your notes, show that the two facts agree. Precision first: check the paragraphs when in
+latter): those steps already compared the facts, so drop a flag only when the paragraphs
+show that the two facts agree, and then list it under `dismissed` with the quotes. Code
+(`final.py`) adds back every flag that is neither an issue nor dismissed. Precision first: check the paragraphs when in
 doubt. An item you checked and found consistent is not an issue: leave it out. A real person (an author, a historical figure) or a word in another language is
 not a misspelt name. Two characters may share a name: check in `resolution.json` and the
 paragraphs (surname, role, family) before calling it one person's error. A request or promise said in passing in a minor scene, which the
