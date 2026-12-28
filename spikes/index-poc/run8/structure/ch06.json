@@ -1,0 +1,86 @@
+{"chapter": "c06", "title": "La caja",
+ "pov": "tercera persona, centrada en Tobías (sus pensamientos en c06p009 y c06p021)",
+ "pov_slips": [
+   {"para": "c06p017", "what": "«nadie esperaba que el viejo volviera a asomar por la sala» da por sabido lo que espera todo el grupo, no lo que Tobías ve"},
+   {"para": "c06p021", "what": "la frase «Yo sabía que aquella temporada acabaría mal… y me callé como me callo siempre» cambia a primera persona en mitad de un párrafo en tercera"}
+ ],
+ "segments": [{"paras": "c06p001-c06p026", "mode": "real", "note": "todo el capítulo es presente de jueves, sin sueño ni recuerdo; la frase en primera persona de c06p021 es un pensamiento de Tobías dentro de la escena real, no un segmento aparte"}],
+ "when": {"anchor": "«El jueves» (c06p001); «anoche… a las once» (c06p011); «Poco antes de las doce» (c06p015); «mejor el viernes, a la misma hora» (c06p015); «A media tarde» (c06p020); «Llevaban ya dos semanas largas» (c06p021)",
+          "relative": ["ocurre el jueves, después de la noche del miércoles en que Tobías guardó la caja (c04p024; c06p009) y durante el temporal que empezó en c04p016-c04p020; la cita del faro que en c04p008 era para el jueves se pasa al viernes en c06p015; el beso en el muelle (c06p020) es de la tarde de ese jueves"]},
+ "names": [
+   {"name": "Tobías", "who": "Tobías", "para": "c06p001"},
+   {"name": "la caja de hojalata", "who": "la caja de la recaudación (objeto)", "para": "c06p001"},
+   {"name": "el farero", "who": "unknown", "para": "c06p001"},
+   {"name": "Matías", "who": "Matías", "para": "c06p003"},
+   {"name": "el carpintero", "who": "Matías, por su oficio", "para": "c06p008"},
+   {"name": "apuntador", "who": "Tobías", "para": "c06p006"},
+   {"name": "Remedios", "who": "Remedios", "para": "c06p010"},
+   {"name": "mi hermana", "who": "hermana de Remedios, sin nombre, en Valladolid", "para": "c06p011"},
+   {"name": "Lucía", "who": "Lucía", "para": "c06p015"},
+   {"name": "la muchacha", "who": "Lucía", "para": "c06p016"},
+   {"name": "don Evaristo", "who": "don Evaristo", "para": "c06p015"},
+   {"name": "el viejo", "who": "don Evaristo", "para": "c06p017"},
+   {"name": "la señora Baeza", "who": "la señora Baeza, patrona de la pensión", "para": "c06p016"},
+   {"name": "Nieves", "who": "Nieves", "para": "c06p017"},
+   {"name": "Inés, bonita", "who": "Clara, a quien Nieves llama Inés (¿Inesita de c05?)", "para": "c06p018"},
+   {"name": "Clara", "who": "Clara", "para": "c06p019"},
+   {"name": "Julián", "who": "Julián Ossorio", "para": "c06p020"}
+ ],
+ "reveals": [
+   {"para": "c06p007", "what": "Tobías cumplió cuatro años de cárcel por abrir cerraduras; cambia cómo se leen sus cuentas, sus llaves y su papel de guardián del dinero en los capítulos 4 y 5"},
+   {"para": "c06p013", "what": "Remedios conoce el texto de la nota («Si se levanta el telón, arde el teatro») aunque Tobías no se lo ha contado a nadie; cambia la lectura de su actitud en el capítulo 4"},
+   {"para": "c06p020", "what": "Julián nunca había besado a Clara: el beso del muelle es el primero, lo que contradice la broma de Nieves sobre «ayer» en c04p013 y cambia cómo se lee la sonrisa de Julián en c04p014"},
+   {"para": "c06p023", "what": "Remedios guarda algo en el forro del neceser y lo esconde de golpe al oír a Tobías; confirma que el sobre de c05p010 sigue cerrado y en su poder"}
+ ],
+ "knowledge": [
+   {"para": "c06p001", "who": "Tobías", "act": "learns", "what": "que la caja de hojalata ha desaparecido del armario, sin señal de forzado"},
+   {"para": "c06p007", "who": "Matías", "act": "knows", "what": "que Tobías cumplió cuatro años de cárcel por abrir cerraduras"},
+   {"para": "c06p009", "who": "Tobías", "act": "does not know", "what": "qué hizo con la llave pequeña después de cerrar la caja"},
+   {"para": "c06p010", "who": "Remedios", "act": "learns", "what": "que se ha perdido la recaudación; recibe la noticia sentada"},
+   {"para": "c06p011", "who": "Remedios", "act": "knows", "what": "que su hermana la llamó anoche ofreciéndole una cama en Valladolid"},
+   {"para": "c06p013", "who": "Remedios", "act": "knows", "what": "el texto de la nota que Tobías lleva en el bolsillo: «Si se levanta el telón, arde el teatro»"},
+   {"para": "c06p014", "who": "Tobías", "act": "knows", "what": "que la nota sigue en su bolsillo (se lleva la mano al pecho para comprobarlo)"},
+   {"para": "c06p015", "who": "don Evaristo", "act": "acts on", "what": "aplaza la cita del faro al viernes a la misma hora, por el temporal"},
+   {"para": "c06p020", "who": "Tobías", "act": "knows", "what": "que Julián besó a Clara en el muelle, por primera vez"},
+   {"para": "c06p021", "who": "Tobías", "act": "knows", "what": "que la temporada acabará mal, desde que vio las letras caídas de la fachada"},
+   {"para": "c06p023", "who": "Tobías", "act": "knows", "what": "que Remedios tiene los dedos metidos en el forro del neceser"},
+   {"para": "c06p023", "who": "Remedios", "act": "acts on", "what": "cierra el neceser de golpe al oír los pasos de Tobías"}
+ ],
+ "threads": [
+   {"para": "c06p001", "act": "opens", "what": "la caja de hojalata desaparecida y los cuatrocientos treinta duros: quién la ha abierto"},
+   {"para": "c06p002", "act": "opens", "what": "denunciar en la Guardia Civil: no se puede cruzar el puente cubierto por el agua"},
+   {"para": "c06p004", "act": "opens", "what": "la sospecha de que el robo sea del propio teatro"},
+   {"para": "c06p009", "act": "opens", "what": "la llave pequeña: Tobías no recuerda qué hizo con ella"},
+   {"para": "c06p010", "act": "closes", "what": "si habrá función sin taquilla: Remedios decide que sí la hay"},
+   {"para": "c06p011", "act": "opens", "what": "la oferta de la hermana de Remedios: volver a Valladolid si le va mal"},
+   {"para": "c06p013", "act": "opens", "what": "la amenaza de la nota: «Pues se va a levantar» el telón"},
+   {"para": "c06p014", "act": "closes", "what": "si la nota se perdió con la caja: el papel sigue en el bolsillo"},
+   {"para": "c06p015", "act": "closes", "what": "la cita del faro del jueves a las doce (de c04p008): pasa al viernes a la misma hora"},
+   {"para": "c06p015", "act": "opens", "what": "la cita del faro del viernes, a la misma hora"},
+   {"para": "c06p020", "act": "opens", "what": "lo que Julián le dijo a Clara en el muelle, que ella negó con la cabeza antes del beso"},
+   {"para": "c06p023", "act": "opens", "what": "lo que Remedios guarda en el forro del neceser y por qué lo oculta"}
+ ],
+ "unshown": [
+   {"para": "c06p017", "what": "lo que Remedios le gritó a Evaristo en el ensayo del miércoles, delante de todos"},
+   {"para": "c06p020", "what": "la broma de Nieves sobre Julián y Clara en la punta del muelle, dicha en el capítulo 4 como «ayer»"},
+   {"para": "c06p007", "what": "los cuatro años de cárcel de Tobías por abrir cerraduras, que se cuentan solo de pasada en la acusación"},
+   {"para": "c06p011", "what": "la llamada de la hermana de Remedios, dicha de oídas"}
+ ],
+ "voice": [
+   {"who": "Matías", "traits": "directo y sin rodeos, con tono de desafío: «Dilo claro, apuntador.»; «Eso es seguro.»"},
+   {"who": "Tobías", "traits": "frases cortas y evasivas: «Ni del teatro, a lo mejor.»; «¿Y usted?»"},
+   {"who": "Remedios", "traits": "cortante y práctica, con humor seco: «sin función no había taquilla y sin taquilla no salían de aquel pueblo ni nadando»; «Ya ves. A lo mejor le tomo la palabra.»; «Vete a dormir, Tobías.»"},
+   {"who": "Nieves", "traits": "mandona y cariñosa, con confianza de compañera: «Inés, bonita, súbeme ese bajo, que yo ya no me puedo agachar.»"},
+   {"who": "Lucía", "traits": "recita los recados de corrido, con entonación de monólogo, y espera aplauso"},
+   {"who": "la señora Baeza", "traits": "no habla en directo; manda avisos por Lucía (sopa a las dos, vino fiado no en días de temporal)"}
+ ],
+ "draft": [],
+ "oddities": [
+   {"para": "c06p011", "what": "Remedios dice que su hermana la llamó «anoche… a las once» por teléfono, pero en c04p020 y c06p002 el teléfono del pueblo ya está cortado desde el miércoles por la tarde"},
+   {"para": "c06p020", "what": "Tobías afirma que Julián nunca había besado a Clara, mientras que en c04p013 Nieves habla de que Julián la besuqueaba en el muelle «ayer» (el martes); la contradicción debe resolverse en otro capítulo o corregirse"},
+   {"para": "c06p013", "what": "Remedios cita el texto exacto de la nota, aunque en c04p006 Tobías decidió no decir nada a nadie; no está claro cómo lo sabe"},
+   {"para": "c06p021", "what": "«Llevaban ya dos semanas largas en Puerto Calvo» no encaja con la renta de cuatro días de c04p011"},
+   {"para": "c06p021", "what": "el cambio a primera persona («Yo sabía… me callo siempre») no es la voz del narrador en tercera del resto del capítulo; puede ser un pensamiento citado o un error de voz"},
+   {"para": "c06p018", "what": "Nieves llama «Inés» a Clara; en el resto del libro Clara se llama así y no Inés; ¿es Inesita de c05 y la broma del nombre es deliberada o un error?"}
+ ]
+}

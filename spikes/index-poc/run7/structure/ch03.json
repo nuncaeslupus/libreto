@@ -1,0 +1,201 @@
+{
+ "chapter": "c03",
+ "title": "La boda de conveniencia",
+ "pov": "first person: narrador (sin nombre propio en el capítulo), que no estuvo presente y reconstruye lo que le contaron",
+ "pov_slips": [
+  {
+   "para": "c03p003",
+   "what": "El narrador relata con detalle el sueño de Amparo la noche antes de la boda, algo que solo la madre le contó «una sola vez»; el narrador lo presenta como confesión, pero la escena está narrada con exactitud de testigo."
+  },
+  {
+   "para": "c03p009",
+   "what": "El narrador conoce la versión de Candil sobre las miradas de Baltasar y Benita, de la que no fue testigo; lo recoge como versión, no como hecho."
+  }
+ ],
+ "segments": [
+  {
+   "paras": "c03p001-c03p002",
+   "mode": "told",
+   "note": "lo que la madre y Candil contaron al narrador; «Lo que sé me lo han contado»"
+  },
+  {
+   "paras": "c03p003",
+   "mode": "dream",
+   "note": "sueño de Amparo la noche antes de la boda; «soñó, según me confesó una sola vez» y «se despertó contenta»"
+  },
+  {
+   "paras": "c03p004-c03p008",
+   "mode": "told",
+   "note": "boda y años siguientes contados por otros; sin marcas de sueño"
+  },
+  {
+   "paras": "c03p009",
+   "mode": "told",
+   "note": "versión de Candil, marcada como suya: «Candil tiene otra versión de aquella boda»"
+  },
+  {
+   "paras": "c03p010",
+   "mode": "letter",
+   "note": "carta cerrada escrita la noche de la boda, con destinatario escrito en el sobre; su contenido no se da"
+  }
+ ],
+ "when": {
+  "anchor": "un sábado de octubre (la boda); «faltaba casi un año para que yo naciera»; Julián embarcó tres semanas después; «Más tarde supo para quién» (la carta)",
+  "relative": [
+   "La boda ocurre antes del nacimiento del narrador, casi un año después de la boda.",
+   "El sobre se escribió la noche de la boda; el narrador supone que fue añadido después («he supuesto siempre que el sobre es posterior»)."
+  ]
+ },
+ "names": [
+  {
+   "name": "Pilar",
+   "who": "unknown (destinatario de la carta; podría ser el narrador, que es mujer, pero no se dice)",
+   "para": "c03p010"
+  },
+  {
+   "name": "la novia",
+   "who": "Amparo Cebrián",
+   "para": "c03p004"
+  },
+  {
+   "name": "el novio",
+   "who": "Eusebio Lanuza",
+   "para": "c03p004"
+  },
+  {
+   "name": "el Pardal",
+   "who": "Julián",
+   "para": "c03p005"
+  },
+  {
+   "name": "el hijo del herrero",
+   "who": "Ramiro Ortal",
+   "para": "c03p003"
+  },
+  {
+   "name": "la madre de Candil",
+   "who": "Benita",
+   "para": "c03p009"
+  },
+  {
+   "name": "uno de los Lanuza",
+   "who": "unknown (¿el viejo Lanuza o Eusebio?); el texto dice que «había dos» y que se casó con el que «quedaba»",
+   "para": "c03p002"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c03p009",
+   "what": "Según Candil, Baltasar miraba la puerta de la cocina donde estaba Benita, madre de Candil, que había servido en casa de soltera: deja abierta la posibilidad de que Candil sea hijo de Baltasar, lo que cambiaría la lectura del testamento de c01."
+  },
+  {
+   "para": "c03p003",
+   "what": "Amparo soñó casarse con Ramiro, no con Eusebio: el sueño se usa en el capítulo como deseo, no como hecho."
+  },
+  {
+   "para": "c03p010",
+   "what": "La carta de la boda, con «para cuando Pilar tenga un hijo», sugiere otro destinatario y otra historia distinta a la del narrador."
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c03p001",
+   "who": "narrador",
+   "act": "knows",
+   "what": "Conoce la boda por lo que le contaron, y sabe que la madre callaba mucho."
+  },
+  {
+   "para": "c03p003",
+   "who": "Amparo Cebrián",
+   "act": "knows",
+   "what": "Sabe que soñó con Ramiro y se lo confesó una sola vez al narrador."
+  },
+  {
+   "para": "c03p005",
+   "who": "Julián",
+   "act": "knows",
+   "what": "Sabe que Baltasar lo cambiaría por una yunta si lo cambiaban por un turno de riego; ya lo tenía decidido."
+  },
+  {
+   "para": "c03p010",
+   "who": "Amparo Cebrián",
+   "act": "learns",
+   "what": "Más tarde supo para quién era la carta."
+  },
+  {
+   "para": "c03p010",
+   "who": "narrador",
+   "act": "does not know",
+   "what": "No sabe lo que contiene la carta ni a quién iba, y supone que el sobre fue escrito después de la noche de la boda."
+  }
+ ],
+ "threads": [
+  {
+   "para": "c03p006",
+   "act": "opens",
+   "what": "Julián promete volver con dinero para una campana nueva a la ermita, «que se oyera desde Barbastro»."
+  },
+  {
+   "para": "c03p010",
+   "act": "opens",
+   "what": "La carta cerrada en el costurero, para cuando Pilar tenga un hijo: su contenido queda sin revelar."
+  },
+  {
+   "para": "c03p009",
+   "act": "opens",
+   "what": "La versión de Candil sobre Baltasar y Benita: queda sin confirmar."
+  },
+  {
+   "para": "c03p008",
+   "act": "opens",
+   "what": "Ramiro Ortal se marcha a Monzón y puede volver."
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c03p008",
+   "what": "El cuaderno de cuentas y el turno de riego, que Amparo llevó «sin equivocarse en un cuarto de hora» (descritos como ya hechos)."
+  },
+  {
+   "para": "c03p008",
+   "what": "Las «cosas» que después se han dicho de la madre, de las que el narrador dice que no están escritas."
+  }
+ ],
+ "voice": [
+  {
+   "who": "narrador",
+   "traits": "Escrupuloso sobre sus fuentes: «Lo que sé me lo han contado»; «Cuando no coinciden, me quedo con lo que me conviene»."
+  },
+  {
+   "who": "Candil",
+   "traits": "Cuenta «las cosas enteras», con digresiones y detalles que no pide nadie; registro seco."
+  },
+  {
+   "who": "Julián (el Pardal)",
+   "traits": "Brusco y con ironía: «antes prefería que se lo comieran los tiburones»; habla en exageraciones."
+  },
+  {
+   "who": "Baltasar Cebrián",
+   "traits": "Seco y con humor de campo: «se contentaba con que volviera con los dos zapatos»."
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c03p010",
+   "what": "La carta dice «para cuando Pilar tenga un hijo», y el narrador (mujer, con madre Amparo) no se nombra; si Pilar es el narrador, la carta se escribió para ella antes de existir, y si no, hay un personaje sin nombrar en la familia que no aparece en c01 ni c02."
+  },
+  {
+   "para": "c03p002",
+   "what": "«Había dos» Lanuza, pero en c01 y c02 solo aparece Eusebio Lanuza y el viejo Lanuza no se menciona más; la identidad de «el que quedaba» queda ambigua."
+  },
+  {
+   "para": "c03p001",
+   "what": "«Faltaba casi un año para que yo naciera» sitúa el nacimiento unos once meses después de una boda de octubre (hacia septiembre-octubre del año siguiente); con eso el narrador tendría dieciocho años en febrero, no diecinueve como dice c01p001. Conviene anotarlo."
+  },
+  {
+   "para": "c03p010",
+   "what": "El narrador dice que el sobre «es posterior», pero el texto escribe que la carta se escribió esa misma noche; la fecha del sobre es el punto en discusión, no una contradicción en el texto."
+  }
+ ]
+}

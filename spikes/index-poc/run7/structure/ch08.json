@@ -1,0 +1,73 @@
+{"chapter": "c08", "title": "La mesa",
+ "pov": "first person: la narradora (hija de Amparo, casada con Andrés Soler, embarazada)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c08p001-c08p005", "mode": "real", "note": "primavera: Candil enfermo, la narradora embarazada en secreto, la cuna en mayo, el arca abierta"},
+  {"paras": "c08p006", "mode": "letter", "note": "hoja escrita por Dolores, dentro del misal; empieza con 'Hoy ha nacido'"},
+  {"paras": "c08p007-c08p012", "mode": "real", "note": "lectura de la hoja con la madre, reflexiones de la narradora, subida al cuarto"},
+  {"paras": "c08p013", "mode": "real", "note": "Candil confiesa, en primera persona, lo que sabe desde los quince años"},
+  {"paras": "c08p014", "mode": "real", "note": "la madre y Candil en la cama"},
+  {"paras": "c08p015", "mode": "told", "note": "la madre refiere, de noche, la confesión del tío (en vino) y el hombre del abrigo gris"},
+  {"paras": "c08p016", "mode": "real", "note": "anuncio en la mesa de San Juan y nacimiento de Balta"}
+ ],
+ "when": {"anchor": "'La primavera después de la venta'; 'me había casado con Andrés Soler en enero'; 'En mayo'; 'El día de San Juan... de dos meses'; 'Balta nació en la vendimia del año siguiente'; 'Cuarenta años'; 'quince días antes de morir el abuelo'; 'cuando hice los quince'",
+          "relative": ["La hoja de Dolores es de hace unos cuarenta años (el nacimiento del hijo de la Benita), antes de la muerte del abuelo y del tío que llegó a Barcelona quince días antes de esa muerte.", "El anuncio del embarazo es en San Juan, después de la boda de enero y de la cuna de mayo; el nacimiento de Balta, en la vendimia del año siguiente, no encaja con 'dos meses' en junio (ver oddities)."]},
+ "names": [
+  {"name": "el hijo de la Benita", "who": "Candil (la hoja y la madre lo sitúan así; Candil lo confirma por implicación en c08p013)", "para": "c08p006"},
+  {"name": "mi hermano", "who": "Candil (la madre)", "para": "c08p008"},
+  {"name": "Padre", "who": "el abuelo (en boca de Candil)", "para": "c08p013"},
+  {"name": "su señora madre", "who": "ambiguo: Dolores, según el contexto de Candil; pero la hoja dice que la madre de Candil es Benita", "para": "c08p013"},
+  {"name": "Amapro", "who": "Amparo C. de Ortal (errata en el texto)", "para": "c08p014"},
+  {"name": "la señora Ortal", "who": "Amparo C. de Ortal", "para": "c08p007"},
+  {"name": "la viuda Lanuza", "who": "Amparo C. de Ortal", "para": "c08p012"},
+  {"name": "el del entierro", "who": "el del abrigo gris (implicado: el tío, por la frase de la madre)", "para": "c08p015"},
+  {"name": "mi tío", "who": "el tío, hermano de la madre (implicado)", "para": "c08p015"}
+ ],
+ "reveals": [
+  {"para": "c08p006", "what": "la hoja dice que el hijo de la Benita es del abuelo: Candil es hijo del abuelo, y el nombre y el sitio en la mesa se le negaron; cambia cada escena familiar anterior (la mesa, el reloj, la higuera, la risa del abuelo)"},
+  {"para": "c08p009", "what": "el 'cuento de la coz' de la abolladura del reloj era falso: lo hizo Dolores tirándolo contra la pared el día del nacimiento"},
+  {"para": "c08p015", "what": "el tío había llegado a Barcelona quince días antes de la muerte del abuelo y no se presentó: la historia familiar de su vuelta es falsa"}
+ ],
+ "knowledge": [
+  {"para": "c08p001", "who": "la narradora", "act": "knows", "what": "que está embarazada, y decide ocultarlo a Andrés hasta San Juan"},
+  {"para": "c08p003", "who": "Candil", "act": "knows", "what": "que la narradora espera un hijo (hace la cuna en mayo)"},
+  {"para": "c08p005", "who": "la narradora", "act": "learns", "what": "por la hoja de Dolores: Candil es hijo del abuelo y de la Benita"},
+  {"para": "c08p007", "who": "Amparo C. de Ortal", "act": "learns", "what": "el contenido de la hoja, que la narradora le enseña"},
+  {"para": "c08p013", "who": "Candil", "act": "knows", "what": "que es hijo del abuelo, desde que tenía quince años"},
+  {"para": "c08p015", "who": "Amparo C. de Ortal", "act": "knows", "what": "la confesión del tío sobre su llegada a Barcelona y que el del abrigo gris no era tratante"},
+  {"para": "c08p016", "who": "Candil", "act": "acts on", "what": "finge enterarse del embarazo en San Juan, aunque ya lo sabía por la cuna"},
+  {"para": "c08p010", "who": "el abuelo", "act": "acts on", "what": "consiente la higuera año tras año"}
+ ],
+ "threads": [
+  {"para": "c08p001", "act": "opens", "what": "la venta de la primavera, sin explicar"},
+  {"para": "c08p005", "act": "opens", "what": "las otras cosas guardadas en el arca de nogal"},
+  {"para": "c08p006", "act": "opens", "what": "la condición de que el hijo de la Benita no se siente a la mesa de Dolores"},
+  {"para": "c08p008", "act": "closes", "what": "la condición de la mesa: la madre confirma que lleva cuarenta años poniendo el plato en el poyo"},
+  {"para": "c08p013", "act": "closes", "what": "la paternidad de Candil, que él mismo confirma"},
+  {"para": "c08p015", "act": "opens", "what": "quién es el del abrigo gris del entierro"},
+  {"para": "c08p016", "act": "closes", "what": "el secreto del embarazo, anunciado en la mesa de San Juan"},
+  {"para": "c08p016", "act": "opens", "what": "el nombre Balta, que lleva el del abuelo, y la fecha de nacimiento que no encaja"}
+ ],
+ "unshown": [
+  {"para": "c08p001", "what": "la venta de la primavera, a la que se alude como ya conocida"},
+  {"para": "c08p015", "what": "el entierro del abuelo, con el hombre del abrigo gris, no mostrado"},
+  {"para": "c08p015", "what": "el traje crema para la boda, mencionado como meta del tío, no mostrado"},
+  {"para": "c08p009", "what": "la boda de los padres, contada por la madre de forma ambigua, no mostrada"}
+ ],
+ "voice": [
+  {"who": "la narradora", "traits": "primera persona reflexiva, frases de sentir y de conclusión ('Ya no me pareció una broma de criado'); cuenta lo que los demás dicen sin comentar"},
+  {"who": "Amparo C. de Ortal", "traits": "seca y breve; frases cortas y de cálculo ('Cuarenta años —dijo al fin—')"},
+  {"who": "Candil", "traits": "formal y con giros legales ('Con perdón de ustedes', 'no abrigo resentimiento alguno'); humor seco ('con pulmonía no bajaba ni a heredar'); coloquial en el cobertizo ('¡Ojo al parche!')"},
+  {"who": "la abuela Dolores (en la hoja)", "traits": "dictado imperativo y solemne: condiciones numeradas, 'Lo ha jurado'"}
+ ],
+ "draft": [
+  {"para": "c08p014", "what": "errata: 'Amapro' por 'Amparo', el nombre de la madre"}
+ ],
+ "oddities": [
+  {"para": "c08p016", "what": "imposible con c08p001: anuncia 'dos meses' de embarazo en San Juan (junio), pero el hijo nace en 'la vendimia del año siguiente' (sept.-oct. del año siguiente, unos quince meses después)"},
+  {"para": "c08p016", "what": "Candil 'pone cara de enterarse entonces', pero en c08p003 ya hacía la cuna en mayo: finge o no lo sabe"},
+  {"para": "c08p013", "what": "Candil llama 'su señora madre' a Dolores, pero la hoja dice que su madre es la Benita"},
+  {"para": "c08p014", "what": "'Amapro' en lugar de 'Amparo'"},
+  {"para": "c08p012", "what": "la madre aparece como 'viuda Lanuza' tras ser 'señora Ortal' (c08p007, c08p008) en el mismo capítulo"},
+  {"para": "c08p015", "what": "'el del abrigo gris' y 'mi tío' aparecen juntos sin decir si son la misma persona"}
+ ]}

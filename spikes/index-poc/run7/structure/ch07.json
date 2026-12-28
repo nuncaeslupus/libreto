@@ -1,0 +1,70 @@
+{"chapter": "c07", "title": "La de Ortal",
+ "pov": "first person: la narradora (la hija de Amparo, sin nombre)",
+ "pov_slips": [
+  {"para": "c07p009", "what": "la narradora cuenta lo que piensa y recuerda Ramiro (su cansancio, la iglesia, lo que cree que la muchacha piensa de él) mientras ella se ha ido a la cama (c07p010): no puede saberlo"}
+ ],
+ "segments": [
+  {"paras": "c07p001-c07p002", "mode": "real", "note": "vuelta de Ramiro y arreglos de la casa; la proposición llega al final"},
+  {"paras": "c07p003", "mode": "told", "note": "lo que Candil le insinuó sobre Barbastro: la narradora lo sabe de segunda mano"},
+  {"paras": "c07p004-c07p005", "mode": "real", "note": "diálogo de la petición y la respuesta"},
+  {"paras": "c07p006", "mode": "real", "note": "retrospectiva: la boda en septiembre, más tarde que la petición"},
+  {"paras": "c07p007-c07p008", "mode": "real", "note": "convivencia después de la boda y conversación del agua de aquel otoño"},
+  {"paras": "c07p009", "mode": "real", "note": "pensamientos de Ramiro narrados por la narradora (ver pov_slips)"},
+  {"paras": "c07p010", "mode": "real", "note": "la narradora se acuesta"},
+  {"paras": "c07p011-c07p012", "mode": "real", "note": "misa, escopeta, frase sobre la izquierda; cierre de la escena"}
+ ],
+ "when": {"anchor": "'el invierno en que mi madre se quitó el luto'; 'un año y medio después de morir mi abuelo'; 'Se casaron en septiembre'; 'una noche de aquel otoño'; 'Aquel invierno mi abuelo habría cumplido setenta y ocho'",
+          "relative": ["La vuelta de Ramiro y la petición ocurren en un invierno, después de la muerte del abuelo; la boda es en septiembre, y el episodio del agua en el otoño siguiente a la boda.", "La frase 'Aquel invierno... habría cumplido setenta y ocho' no dice si es el mismo invierno del regreso de Ramiro o el siguiente: el texto no lo fija."]},
+ "names": [
+  {"name": "Ramiro", "who": "Ramiro Ortal", "para": "c07p001"},
+  {"name": "el herrero", "who": "Ramiro Ortal (lo llama así la narradora y Amparo)", "para": "c07p003"},
+  {"name": "la muchacha", "who": "la narradora (así lo nombra Ramiro en su pensamiento)", "para": "c07p009"},
+  {"name": "la de Lanuza", "who": "Amparo C. de Ortal (apodo de soltera)", "para": "c07p006"},
+  {"name": "la viuda Lanuza", "who": "Amparo C. de Ortal, antes de la boda", "para": "c07p006"},
+  {"name": "la señora Ortal", "who": "Amparo C. de Ortal, después de la boda", "para": "c07p006"},
+  {"name": "mi tío", "who": "unknown (testigo de la boda, no nombrado)", "para": "c07p006"},
+  {"name": "mi padre", "who": "ambiguo: en c07p008 el padre de la narradora (los Lanuza); en c07p011 'Esta la cargó mi padre' parece el abuelo, padre de Amparo", "para": "c07p008"},
+  {"name": "mi abuela", "who": "unknown (no mencionada antes)", "para": "c07p012"}
+ ],
+ "reveals": [
+  {"para": "c07p009", "what": "Ramiro reconoce, en su pensamiento, que no había vuelto por las tierras pero que nadie le creería: sugiere que sí ha estado en las tierras o que se le acusa de ello, lo que cambia la lectura de su vuelta y del agua"}
+ ],
+ "knowledge": [
+  {"para": "c07p001", "who": "la narradora", "act": "knows", "what": "sospecha que la vuelta de Ramiro no es casual"},
+  {"para": "c07p003", "who": "la narradora", "act": "learns", "what": "por Candil, que el herrero dijo algo a Amparo en la tarde de Barbastro"},
+  {"para": "c07p008", "who": "Amparo C. de Ortal", "act": "knows", "what": "el estado de las cuentas del agua y del turno de riego"},
+  {"para": "c07p009", "who": "Ramiro Ortal", "act": "knows", "what": "que la muchacha le desprecia"},
+  {"para": "c07p009", "who": "Ramiro Ortal", "act": "knows", "what": "que Amparo salió de la iglesia del brazo de otro hace veinte años"},
+  {"para": "c07p011", "who": "Amparo C. de Ortal", "act": "knows", "what": "que Ramiro no conoce las mañas de la casa"}
+ ],
+ "threads": [
+  {"para": "c07p001", "act": "opens", "what": "por qué vuelve Ramiro justo ahora y si la vuelta es casual"},
+  {"para": "c07p002", "act": "opens", "what": "la 'cosa seria' que Ramiro quiere decir a Amparo"},
+  {"para": "c07p002", "act": "closes", "what": "la cosa seria queda resuelta: Ramiro pide permiso (la respuesta llega en c07p005)"},
+  {"para": "c07p003", "act": "opens", "what": "la tarde de Barbastro y lo que el herrero dijo a Amparo: 'de la que ya hablaré'"},
+  {"para": "c07p006", "act": "closes", "what": "la boda entre Amparo y Ramiro se celebra"},
+  {"para": "c07p008", "act": "opens", "what": "el turno de riego, los Bardají y las cuentas de la libreta"},
+  {"para": "c07p011", "act": "opens", "what": "la escopeta, el peligro que Amparo ve en Ramiro en la casa"},
+  {"para": "c07p012", "act": "opens", "what": "por qué Amparo escribe con la izquierda y a escondidas"}
+ ],
+ "unshown": [
+  {"para": "c07p003", "what": "la tarde de Barbastro, que el texto dice que se contará más adelante"},
+  {"para": "c07p005", "what": "los años de Ramiro en Monzón, de donde vuelve, no mostrados"},
+  {"para": "c07p006", "what": "la boda anterior de Amparo: el hombre de la iglesia, que Ramiro vio hace veinte años, no nombrado"},
+  {"para": "c07p007", "what": "la villa de las horquillas, no presentada"},
+  {"para": "c07p012", "what": "las monjas, que la madre engañaba al escribir, no presentadas"}
+ ],
+ "voice": [
+  {"who": "Ramiro Ortal", "traits": "habla con refranes y frases hechas ('más vale tarde que nunca', 'el hierro se bate cuando está caliente', 'las armas las carga el diablo'); pocas palabras; tono paciente"},
+  {"who": "Amparo C. de Ortal", "traits": "seca e irónica ('Frío está el tuyo, que lleva veinte años al raso'; 'Esta la cargó mi padre, que es peor'); responde con comparaciones de oficio"},
+  {"who": "la narradora", "traits": "narradora sobria y desconfiada en primera persona ('No creo en las casualidades de los herreros'); recuerda lo que oyó de segunda mano"},
+  {"who": "Candil", "traits": "no habla en directo; transmite por insinuación"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c07p009", "what": "pov_slip: la narradora relata pensamientos de Ramiro que no puede conocer, justo después de irse a la cama en c07p010"},
+  {"para": "c07p011", "what": "'mi padre' designa al padre de la narradora en c07p008 y al abuelo (padre de Amparo) en c07p011: ambigüedad de un mismo posesivo en el mismo capítulo"},
+  {"para": "c07p012", "what": "'mi abuela' aparece sin haber sido mencionada antes; y 'las monjas' tampoco se han introducido"},
+  {"para": "c07p002", "what": "Ramiro arregla lo que no está roto (el cerrojo del corral): pretexto, no error"},
+  {"para": "c07p005", "what": "'Frío está el tuyo': el referente de 'el tuyo' (¿el hierro, el corazón, la fragua?) no está fijado en el texto"}
+ ]}

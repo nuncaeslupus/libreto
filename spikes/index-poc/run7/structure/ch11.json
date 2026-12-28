@@ -1,0 +1,61 @@
+{"chapter": "c11", "title": "Si no hubiera subido al barco",
+ "pov": "first person: la narradora",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c11p001-c11p001", "mode": "real", "note": "marco: la narradora de noche, sabe que la otra cuenta no ocurrió"},
+  {"paras": "c11p002-c11p010", "mode": "hypothetical", "note": "'la otra cuenta' / 'en esa vida' / 'en esta cuenta': el tío pierde el barco"},
+  {"paras": "c11p011-c11p012", "mode": "real", "note": "conversación con Nuria; la felicitación a Inés es real"},
+  {"paras": "c11p013", "mode": "real", "note": "'Lo que de verdad pasó es...' marca el desenlace real"}
+ ],
+ "when": {"anchor": "aquel noviembre, en Barcelona (el barco); 'a los dos años', 'durante once años', 'hasta los treinta', 'a los noventa'; 'el invierno pasado' (la felicitación)",
+          "relative": ["El marco (c11p001, c11p011-c11p013) está narrado después del noviembre de Barcelona, porque el barco ya salió con El Pardal dentro (c11p013). Las escenas de 'la otra cuenta' son posteriores a ese noviembre, pero contrafácticas."]},
+ "names": [
+  {"name": "mi tío", "who": "El Pardal", "para": "c11p004"},
+  {"name": "el Pardal", "who": "El Pardal (tío de la narradora)", "para": "c11p002"},
+  {"name": "el hermano", "who": "El Pardal (hermano del padre, en la otra cuenta)", "para": "c11p005"},
+  {"name": "mi padre", "who": "el padre de la narradora", "para": "c11p005"},
+  {"name": "mi madre", "who": "la madre de la narradora", "para": "c11p001"},
+  {"name": "mi abuelo", "who": "el abuelo de la narradora", "para": "c11p002"},
+  {"name": "mi abuela", "who": "unknown (probablemente Dolores)", "para": "c11p005"},
+  {"name": "mi abuela Dolores", "who": "abuela Dolores", "para": "c11p008"},
+  {"name": "Candíl", "who": "Candil", "para": "c11p006"},
+  {"name": "mi prima Inés", "who": "Inés, hija de El Pardal y Celina", "para": "c11p012"},
+  {"name": "una viuda", "who": "unknown", "para": "c11p009"}
+ ],
+ "reveals": [
+  {"para": "c11p013", "what": "El barco salió con El Pardal dentro: la 'otra cuenta' (que lo perdiera) es falsa. Cambia la lectura de todo el capítulo."}
+ ],
+ "knowledge": [
+  {"para": "c11p001", "who": "la narradora", "act": "knows", "what": "la otra cuenta no ocurrió"},
+  {"para": "c11p011", "who": "la narradora", "act": "does not know", "what": "si todo habría sido mejor"},
+  {"para": "c11p013", "who": "la narradora", "act": "knows", "what": "el barco salió con El Pardal dentro"},
+  {"para": "c11p013", "who": "Candil", "act": "knows", "what": "El Pardal lloró hasta Lérida"}
+ ],
+ "threads": [
+  {"para": "c11p001", "act": "opens", "what": "qué habría pasado si el tío hubiera perdido el barco"},
+  {"para": "c11p008", "act": "opens", "what": "si la balsa se limpia en marzo o en octubre"},
+  {"para": "c11p011", "act": "opens", "what": "la pregunta de Nuria: si todo habría sido mejor"},
+  {"para": "c11p012", "act": "opens", "what": "la felicitación enviada a Inés, sin respuesta"},
+  {"para": "c11p013", "act": "closes", "what": "si el tío perdió el barco: el barco salió con él dentro"},
+  {"para": "c11p013", "act": "opens", "what": "la versión de la carbonilla frente a la de Candil sobre las lágrimas"}
+ ],
+ "unshown": [
+  {"para": "c11p005", "what": "la noche del pedrisco (el barreño)"},
+  {"para": "c11p006", "what": "la tarde de Barbastro, a la que la madre fue a pedir algo"},
+  {"para": "c11p011", "what": "el boulevard y las cartas: cómo la narradora lo aprendió"},
+  {"para": "c11p011", "what": "las grabaciones con Nuria, citadas como ya empezadas"}
+ ],
+ "voice": [
+  {"who": "la narradora", "traits": "primera persona, reflexiva y coloquial, castellano de Aragón (Huesca, Barbastro); frases cortas e irónicas; 'en esa vida' / 'en esta cuenta' marcan la hipótesis"},
+  {"who": "El Pardal", "traits": "evasivo y bromista; responde con excusas ligeras ('era la carbonilla')"},
+  {"who": "Candil", "traits": "detalle concreto (la estación, Lérida, la boina arrugada); reporta lo que dicen otros"},
+  {"who": "Nuria", "traits": "pregunta directa y personal ('si de verdad creía que todo habría sido mejor')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c11p012", "what": "'lo único que tiene en contra es no haber nacido' se dice de Inés, que existe en la vida real; la frase sólo encaja con la otra cuenta"},
+  {"para": "c11p007", "what": "'con un Andrés que es el mismo' implica que Andrés es también el marido real, pero el texto no describe esa vida real"},
+  {"para": "c11p005", "what": "'mi abuela ya no está' no dice el nombre; no queda claro si es Dolores"},
+  {"para": "c11p003", "what": "Inés es hermana de la narradora en la otra cuenta y prima en la vida real: la relación cambia entre las dos cuentas"},
+  {"para": "c11p013", "what": "la narradora cuenta lo que dijeron Candil y El Pardal sobre las lágrimas en el tren, sin indicar su fuente"}
+ ]}

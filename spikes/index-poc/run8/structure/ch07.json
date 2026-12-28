@@ -1,0 +1,88 @@
+{
+ "chapter": "c07",
+ "title": "Las bombillas",
+ "pov": "tercera persona, desde Tobías (apuntador)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c07p001", "mode": "dream", "note": "sueño de incendio en la sala (Tobías no puede gritar «fuego»); c07p002 lo despierta la señora Baeza"},
+  {"paras": "c07p002-c07p023", "mode": "real", "note": "jornada del viernes: bombillas, ensayo y prueba de luces; empieza al despertar en c07p002"}
+ ],
+ "when": {
+  "anchor": "«aunque era febrero» (c07p001); «El viernes» (c07p004); «Es viernes» (c07p010); «el domingo» (c07p003, c07p007); «la taquilla del sábado» (c07p013); «desde el jueves por la mañana» (c07p020); «al día siguiente… a las cinco» (c07p023); «Lo tiran en abril» (c07p005)",
+  "relative": [
+   "ocurre un viernes, antes de la función del domingo y de la taquilla del sábado (lo dicen Nieves y Remedios)",
+   "después del jueves, día en que Tobías perdió la llave (c07p020)",
+   "antes de la demolición de abril (c07p005), que es futura para la escena",
+   "el sueño de c07p001 no ocurre en ese tiempo: es anterior al despertar"
+  ]
+ },
+ "names": [
+  {"name": "Tobías", "who": "Tobías, el apuntador", "para": "c07p001"},
+  {"name": "el apuntador", "who": "Tobías", "para": "c07p003"},
+  {"name": "la señora Baeza", "who": "unknown", "para": "c07p002"},
+  {"name": "el alcalde", "who": "el alcalde (aparece en el sueño)", "para": "c07p001"},
+  {"name": "el párroco", "who": "unknown", "para": "c07p004"},
+  {"name": "Evaristo", "who": "Evaristo, el viejo que vendió el teatro", "para": "c07p005"},
+  {"name": "el viejo", "who": "Evaristo", "para": "c07p007"},
+  {"name": "Remedios", "who": "Remedios, la directora", "para": "c07p009"},
+  {"name": "Nieves", "who": "Nieves", "para": "c07p009"},
+  {"name": "Matías", "who": "Matías, el que construye el faro de cartón", "para": "c07p016"},
+  {"name": "Julián", "who": "Julián, actor", "para": "c07p017"},
+  {"name": "Lucía", "who": "Lucía (actriz o espectadora: el texto no lo dice)", "para": "c07p021"},
+  {"name": "Clara", "who": "Clara, que sopla desde la concha", "para": "c07p021"},
+  {"name": "la viuda", "who": "unknown", "para": "c07p021"},
+  {"name": "cierta señora de Burgos", "who": "unknown", "para": "c07p018"}
+ ],
+ "reveals": [
+  {"para": "c07p005", "what": "Evaristo ha vendido el teatro a la conservera y lo tiran en abril; nadie más lo sabe. Cambia cómo se leen las escenas de la compra del material y el montaje."},
+  {"para": "c07p011", "what": "Remedios dice que les han robado; Nieves añade que los roban desde octubre (c07p012): hay robos anteriores al estreno."}
+ ],
+ "knowledge": [
+  {"para": "c07p005", "who": "Tobías", "act": "learns", "what": "que el teatro se vende a la conservera y se tira en abril"},
+  {"para": "c07p005", "who": "Evaristo", "act": "knows", "what": "que ha vendido el teatro y que pide que nadie lo sepa"},
+  {"para": "c07p011", "who": "Remedios", "act": "knows", "what": "que les han robado"},
+  {"para": "c07p012", "who": "Nieves", "act": "knows", "what": "que los roban desde octubre"},
+  {"para": "c07p018", "who": "Julián", "act": "knows", "what": "que una carta de cierta señora de Burgos le preocupa"},
+  {"para": "c07p019", "who": "Nieves", "act": "knows", "what": "dónde está la llave de la caja: debajo de la tabla de la concha del apuntador"},
+  {"para": "c07p019", "who": "Nieves", "act": "knows", "what": "que la policía no va a registrar nada"},
+  {"para": "c07p020", "who": "Tobías", "act": "does not know", "what": "dónde está su llave perdida; supone que es una broma"}
+ ],
+ "threads": [
+  {"para": "c07p003", "act": "opens", "what": "la función del domingo se acerca"},
+  {"para": "c07p005", "act": "opens", "what": "el paseo al faro, que Evaristo aplaza: «del faro hablamos luego»"},
+  {"para": "c07p005", "act": "opens", "what": "la venta del teatro a la conservera y el secreto que Evaristo pide guardar"},
+  {"para": "c07p007", "act": "opens", "what": "el faro queda para el domingo, con la función hecha"},
+  {"para": "c07p013", "act": "opens", "what": "la taquilla del sábado, que Remedios pone en primer lugar frente a lo que Nieves reclama"},
+  {"para": "c07p016", "act": "opens", "what": "las dos tablas sueltas junto a la trampilla, con la silla encima"},
+  {"para": "c07p016", "act": "opens", "what": "la ruptura entre Matías y Tobías, sin causa dicha"},
+  {"para": "c07p018", "act": "opens", "what": "la carta de la señora de Burgos y si registrarán los equipajes cuando se abra el puente"},
+  {"para": "c07p019", "act": "opens", "what": "la llave de la caja: Nieves dice dónde está, sin comprobarlo"},
+  {"para": "c07p023", "act": "opens", "what": "ensayo al día siguiente a las cinco, lavados, peinados y sin vino"},
+  {"para": "c07p004", "act": "closes", "what": "la falta de bombillas de rosca pequeña: se resuelve con las de la sacristía, y las siete candilejas quedan puestas y encendidas"}
+ ],
+ "unshown": [
+  {"para": "c07p005", "what": "el paseo al faro, propuesto antes de esta escena"},
+  {"para": "c07p011", "what": "el robo, ya ocurrido, que no se cuenta"},
+  {"para": "c07p012", "what": "los robos desde octubre"},
+  {"para": "c07p014", "what": "lo dicho en Astorga, una promesa sobre la taquilla"},
+  {"para": "c07p016", "what": "la causa por la que Matías no habla con Tobías"},
+  {"para": "c07p018", "what": "la carta de la señora de Burgos, que Julián teme"}
+ ],
+ "voice": [
+  {"who": "Evaristo", "traits": "tono de viejo de pueblo, con pausas y correcciones («O no. Mire, del faro hablamos luego»); trata de usted a Tobías; frases cortas y sentenciosas («Cumplidor»)"},
+  {"who": "señora Baeza", "traits": "seca y de orden: «Las nueve, apuntador.»; llama al apuntador por su oficio"},
+  {"who": "Nieves", "traits": "mordaz y directa: «A mí me robáis desde octubre»; ironía («ya que estáis tan finos»)"},
+  {"who": "Remedios", "traits": "breve y autoritaria: «Ya sé qué día es. Nos han robado, Nieves.»; sus órdenes llegan en estilo indirecto"}
+ ],
+ "draft": [
+  {"para": "c07p021", "what": "párrafo repetido: c07p022 es idéntico a c07p021"},
+  {"para": "c07p022", "what": "duplicado exacto de c07p021"}
+ ],
+ "oddities": [
+  {"para": "c07p021", "what": "Clara sopla desde la concha, pero el apuntador es Tobías y está entre cajas: dos apuntadores o un error"},
+  {"para": "c07p019", "what": "Nieves dice que la llave está debajo de la tabla de la concha, pero Tobías la lleva perdida desde el jueves: no se aclara quién la dejó allí"},
+  {"para": "c07p005", "what": "«el paseo al faro» habla de un faro real, mientras Matías construye un faro de cartón: puede ser doble sentido o una incoherencia"},
+  {"para": "c07p001", "what": "en el sueño Remedios recoge la frase como actriz, aunque es la directora (puede ser lógica del sueño)"},
+  {"para": "c07p021", "what": "Lucía está en la primera fila y deja de mover los labios: el texto no dice si es actriz o espectadora"}
+ ]
+}

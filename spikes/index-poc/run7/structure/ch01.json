@@ -1,0 +1,56 @@
+{"chapter": "c01", "title": "El testamento",
+ "pov": "first person: narrador (sin nombre propio en el capítulo)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c01p001-c01p014", "mode": "real", "note": "narración en primera persona, retrospectiva; el narrador cuenta la lectura del testamento tras el entierro, sin marcas de sueño ni deseo"}
+ ],
+ "when": {"anchor": "un martes de febrero, el entierro; tres días después, la lectura del testamento; la deuda vence por San Miguel; el sobre fue cerrado «dos veranos atrás»",
+          "relative": ["La lectura ocurre tres días después del entierro, en febrero, y antes de San Miguel, cuando vence la deuda de Los Bardají.", "El sellado del sobre ocurrió dos veranos antes del entierro."]},
+ "names": [
+  {"name": "Candil", "who": "Fermín Oliete", "para": "c01p003"},
+  {"name": "Fermín Oliete", "who": "Fermín Oliete", "para": "c01p006"},
+  {"name": "el difunto", "who": "Baltasar Cebrián", "para": "c01p003"},
+  {"name": "mi abuelo", "who": "Baltasar Cebrián", "para": "c01p001"},
+  {"name": "don Cosme", "who": "notario, nombrado así", "para": "c01p003"},
+  {"name": "el hombre con abrigo gris", "who": "unknown", "para": "c01p002"},
+  {"name": "un tratante de Barbastro", "who": "unknown; hipótesis de Amparo", "para": "c01p002"}
+ ],
+ "reveals": [
+  {"para": "c01p007", "what": "Candil es Fermín Oliete, un nombre que el lector no había visto; el heredero con derecho a la mesa es el mozo de la casa, y no sabía su nombre real."},
+  {"para": "c01p014", "what": "La insistencia en que nunca firmó un papel contra la tierra sugiere que existe un documento o una acusación de que sí lo hizo; esto cambia cómo se lee la herencia."}
+ ],
+ "knowledge": [
+  {"para": "c01p003", "who": "Fermín Oliete", "act": "learns", "what": "Que el difunto pidió que asistiera a la lectura."},
+  {"para": "c01p007", "who": "Fermín Oliete", "act": "does not know", "what": "No reconoce el nombre de Fermín Oliete como suyo en la lectura; no parecía esperarlo."},
+  {"para": "c01p010", "who": "Fermín Oliete", "act": "knows", "what": "Sabe dar cuerda al reloj de bolsillo."},
+  {"para": "c01p010", "who": "narrador", "act": "knows", "what": "Creía que el reloj era suyo antes de saber el testamento."},
+  {"para": "c01p011", "who": "Amparo Cebrián", "act": "knows", "what": "Conoce cada cifra de la deuda con los Bardají."},
+  {"para": "c01p002", "who": "Amparo Cebrián", "act": "knows", "what": "Supone que el hombre del abrigo gris es un tratante a quien Baltasar debía dinero."},
+  {"para": "c01p005", "who": "narrador", "act": "does not know", "what": "Ignora el contenido del sobre lacrado hasta la lectura."}
+ ],
+ "threads": [
+  {"para": "c01p010", "act": "opens", "what": "El reloj de bolsillo queda en manos de Candil hasta que el narrador tenga un primer hijo."},
+  {"para": "c01p011", "act": "opens", "what": "La deuda de Los Bardají vence por San Miguel y las caballerías no alcanzan."},
+  {"para": "c01p006", "act": "opens", "what": "Julián tiene derecho a una legítima en dinero si sigue vivo en la Argentina."},
+  {"para": "c01p002", "act": "opens", "what": "El hombre del abrigo gris aparece en el cementerio sin explicación."},
+  {"para": "c01p014", "act": "opens", "what": "Un supuesto papel firmado contra la Hondonada, que el narrador niega."},
+  {"para": "c01p005", "act": "closes", "what": "El sobre lacrado se abre en presencia de la familia y del notario."}
+ ],
+ "unshown": [
+  {"para": "c01p005", "what": "El sellado del sobre por Baltasar delante de don Cosme, «dos veranos atrás»."},
+  {"para": "c01p010", "what": "Baltasar dejando oír el reloj al narrador «muchas tardes»."},
+  {"para": "c01p014", "what": "Lo que «se ha dicho de todo en el pueblo»."}
+ ],
+ "voice": [
+  {"who": "narrador", "traits": "Primera persona retrospectiva; frase larga y reflexiva; corrige su propia imagen («lo que quiero que quede claro»)."},
+  {"who": "Fermín Oliete (Candil)", "traits": "Registro coloquial y apelativo: «¡Ojo al parche!», «que yo no he pedido venir, ¿eh?»; habla a medias y con interjecciones."},
+  {"who": "Amparo Cebrián", "traits": "Seca y repetitiva: «A la mesa. Eso ha puesto. A la mesa.»; habla por cifras y frases cortas."},
+  {"who": "don Cosme", "traits": "Formal y breve; registro de notario: «A la mesa, señora»."},
+  {"who": "Baltasar Cebrián (citado)", "traits": "Sentencias cortas y con ironía: «No lo sabe ni mi sombra»."}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c01p006", "what": "Julián es «si es que seguía vivo en la Argentina» pero en c01p011 se le trata como presente («contentar a mi tío»); la vida o muerte de Julián queda sin cerrar."},
+  {"para": "c01p007", "what": "Fermín Oliete aparece como «Candil» en todo el capítulo pero recibe su nombre legal solo en el testamento; el narrador dice que nunca había oído ese nombre, pero también que lo llamaban Candil en el pueblo."},
+  {"para": "c01p010", "what": "El narrador da por hecho que el reloj es suyo (c01p010), pero la disposición lo deja al primer hijo que tenga y lo guarda Fermín; la propiedad queda en tensión, no es un error de texto, pero conviene anotarla."}
+ ]}

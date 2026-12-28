@@ -3,8 +3,9 @@
 usage: python3 ix.py <workdir> reading [SECTION...] | search WORDS... | scene cNN | entry NAME | facts NAME [PROPERTY]
                                | paragraphs ID... | book
                                | who NAME | story [timeline|versions|modes|identities|threads|issues [KIND|IMPORTANCE...]|notes cNN...]
+                               | batch "CMD ARGS" "CMD ARGS"...   (several questions in one call)
 """
-import json, re, sys, time
+import json, re, shlex, sys, time
 from pathlib import Path
 
 LIMIT = 4000  # characters per result, as the spec's "every result has a size limit"
@@ -80,9 +81,35 @@ def run(work, cmd, args):
         return "\n\n".join(f"[{p}] {paras.get(p, '(no such paragraph)')}" for p in args[:6]) + more
     return "unknown command"
 
+FAILED = []
+
+
+def answer(work, cmd, args):
+    try:
+        res = run(work, cmd, args)
+    except Exception as e:  # in a batch, one bad question must not lose the others
+        FAILED.append(cmd)
+        res = f"error: {type(e).__name__}: {e}"
+    return res[:LIMIT] + ("\n[cut: result over the size limit]" if len(res) > LIMIT else "")
+
+
 if __name__ == "__main__":
-    work = Path(sys.argv[1]); res = run(work, sys.argv[2], sys.argv[3:])
-    cut = len(res) > LIMIT
-    print(res[:LIMIT] + ("\n[cut: result over the size limit]" if cut else ""))
+    work = Path(sys.argv[1])
+    if sys.argv[2] == "batch":  # one call, one block per question, each under its own limit
+        def words(q):
+            try:
+                lex = shlex.shlex(q, posix=True)
+                lex.whitespace_split, lex.quotes, lex.commenters = True, '"', ""  # O'Brien and #blue stay
+                return list(lex)
+            except ValueError:  # an apostrophe in a name: O'Brien
+                return q.split()
+        parts = [p for p in (words(q) for q in sys.argv[3:]) if p]
+        if not parts:
+            sys.exit('usage: batch "CMD ARGS" "CMD ARGS"...')
+        out = "\n\n".join(f"== {' '.join(p)}\n" + answer(work, p[0], p[1:]) for p in parts)
+    else:
+        out = answer(work, sys.argv[2], sys.argv[3:])
+    print(out)
     with open(work / "ix-log.jsonl", "a", encoding="utf-8") as log:
-        log.write(json.dumps({"t": time.time(), "cmd": sys.argv[2:], "chars": min(len(res), LIMIT)}) + "\n")
+        log.write(json.dumps({"t": time.time(), "cmd": sys.argv[2:], "chars": len(out)}) + "\n")
+    sys.exit(1 if FAILED else 0)

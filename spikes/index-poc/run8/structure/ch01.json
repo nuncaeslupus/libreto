@@ -1,0 +1,73 @@
+{"chapter": "c01", "title": "La llegada",
+ "pov": "tercera persona: mirada de Tobías Ferrán (se desplaza a Matías en c01p005)",
+ "pov_slips": [
+  {"para": "c01p005", "what": "entra en la cabeza de Matías: «Tenía la manía de saber por dónde se salía de los sitios antes de entrar en ellos», algo que Tobías no puede ver"}
+ ],
+ "segments": [
+  {"paras": "c01p001-c01p025", "mode": "real", "note": "escena única en presente de la llegada; no hay marcas de sueño, recuerdo ni cambio de modo"}
+ ],
+ "when": {"anchor": "«un lunes de febrero» (llegada); «el viernes» (pago que promete Remedios, c01p017); «el sábado» (estreno, c01p014)",
+          "relative": ["La llegada ocurre antes del estreno del sábado y del pago del viernes, que Remedios promete y que Nieves no cree (c01p014, c01p017, c01p020)."]},
+ "names": [
+  {"name": "Tobías Ferrán", "who": "Tobías Ferrán", "para": "c01p001"},
+  {"name": "Remedios Alcázar", "who": "Remedios Alcázar", "para": "c01p002"},
+  {"name": "la directora", "who": "Remedios Alcázar", "para": "c01p003"},
+  {"name": "doña Remedios", "who": "Remedios Alcázar", "para": "c01p013"},
+  {"name": "Julián Ossorio", "who": "Julián Ossorio", "para": "c01p004"},
+  {"name": "el galán", "who": "Julián Ossorio", "para": "c01p004"},
+  {"name": "Nieves Arce", "who": "Nieves Arce", "para": "c01p004"},
+  {"name": "la sastra", "who": "Nieves Arce", "para": "c01p004"},
+  {"name": "Clara Vidal", "who": "Clara Vidal", "para": "c01p004"},
+  {"name": "Matías, el carpintero", "who": "Matías", "para": "c01p004"},
+  {"name": "Lucía", "who": "Lucía", "para": "c01p008"},
+  {"name": "la chica con bufanda verde", "who": "Lucía", "para": "c01p007"},
+  {"name": "don Evaristo", "who": "unknown", "para": "c01p008"},
+  {"name": "el regidor anterior", "who": "unknown", "para": "c01p021"}
+ ],
+ "reveals": [
+  {"para": "c01p006", "what": "el revólver de la compañía lleva grabadas bajo el tambor las iniciales R. A., que coinciden con las de Remedios Alcázar; el arma aparece situada encima de todo, a la vista de Tobías"},
+  {"para": "c01p024", "what": "Clara ya tenía una imagen previa del teatro («Que es más pequeño de lo que me imaginaba»)"}
+ ],
+ "knowledge": [
+  {"para": "c01p002", "who": "Remedios Alcázar", "act": "knows", "what": "el olor del lugar: ya ha estado aquí antes («Huele igual»)"},
+  {"para": "c01p005", "who": "Matías", "act": "knows", "what": "las salidas del pueblo: el único puente y el cuartelillo al otro lado del río"},
+  {"para": "c01p006", "who": "Tobías Ferrán", "act": "learns", "what": "el arma de la compañía está en el baúl, con las iniciales R. A."},
+  {"para": "c01p009", "who": "Tobías Ferrán", "act": "learns", "what": "don Evaristo está en el fondo de la sala (lo indica Lucía sin mirarle)"},
+  {"para": "c01p016", "who": "Nieves Arce", "act": "knows", "what": "la compañía le debe cuatro meses de sueldo"},
+  {"para": "c01p017", "who": "Remedios Alcázar", "act": "acts on", "what": "promete pagar el viernes aunque tenga que empeñar el abrigo"},
+  {"para": "c01p020", "who": "Nieves Arce", "act": "does not know", "what": "no cree que vaya a cobrar («asintió sin creerlo del todo»)"},
+  {"para": "c01p024", "who": "Clara Vidal", "act": "knows", "what": "tenía una imagen previa del teatro, más grande de lo que resulta; no lo explica"},
+  {"para": "c01p025", "who": "Tobías Ferrán", "act": "does not know", "what": "cuándo tuvo Clara tiempo de imaginarse el teatro; decide no preguntar"}
+ ],
+ "threads": [
+  {"para": "c01p002", "act": "opens", "what": "pregunta sin responder: qué ha vivido Remedios aquí antes, por qué huele igual"},
+  {"para": "c01p006", "act": "opens", "what": "el revólver de la compañía, con cachas de marfil, grieta en la culata e iniciales; «no disparaba más que ruido»"},
+  {"para": "c01p008", "act": "opens", "what": "Tobías busca a don Evaristo (dato que se cierra en c01p009 sin más explicación)"},
+  {"para": "c01p009", "act": "closes", "what": "Tobías sabe dónde está don Evaristo: al fondo de la sala"},
+  {"para": "c01p011", "act": "opens", "what": "la trampilla central del escenario está floja: «El que pise ahí con ganas acaba en el foso»"},
+  {"para": "c01p013", "act": "opens", "what": "Matías promete arreglar la trampilla antes del estreno"},
+  {"para": "c01p014", "act": "opens", "what": "el estreno es el sábado: «No quiero enterrar a nadie el día que levantamos el telón»"},
+  {"para": "c01p016", "act": "opens", "what": "deuda de cuatro meses de sueldo a Nieves"},
+  {"para": "c01p017", "act": "opens", "what": "pago prometido para el viernes, con el abrigo de Remedios como garantía posible"},
+  {"para": "c01p005", "act": "opens", "what": "el cuartelillo al otro lado del río, sin explicar aún por qué le interesa a Matías"},
+  {"para": "c01p021", "act": "closes", "what": "la lista de utilería está comprobada: cuatro pelucas, seis copas, farol, pipa y el arma, cada una con su cruz"},
+  {"para": "c01p022", "act": "opens", "what": "Tobías no tiene ochenta duros para la pensión"},
+  {"para": "c01p025", "act": "opens", "what": "la extrañeza de Tobías ante lo que Clara sabe del teatro, que deja sin preguntar"}
+ ],
+ "unshown": [
+  {"para": "c01p002", "what": "una visita anterior de Remedios a Puerto Calvo, de la que solo se sabe por el olor"},
+  {"para": "c01p021", "what": "la enseñanza del regidor anterior sobre cómo repasar la lista del baúl"},
+  {"para": "c01p016", "what": "los cuatro meses de sueldo impagados que Nieves reclama, sin mostrar cómo se acumularon"},
+  {"para": "c01p024", "what": "la imagen que Clara se había formado del teatro antes de llegar"}
+ ],
+ "voice": [
+  {"who": "Remedios Alcázar", "traits": "registro afectuoso y de mando; frases cortas e imperativas («Pues arréglala»), «Palabra», promesas en futuro; aparece como «doña Remedios» en boca de Matías"},
+  {"who": "Matías", "traits": "seco y práctico; advertencias en frases breves («Está floja», «acaba en el foso»); tono de jornalero que da su palabra de oficio"},
+  {"who": "Nieves Arce", "traits": "directa y áspera; se queja sin rodeos («Yo no como aplausos»); habla en voz alta a sus compañeros"},
+  {"who": "Clara Vidal", "traits": "parca y reticente; respuestas de una frase con «Nada» y «Que»; no explica lo que siente"},
+  {"who": "Tobías Ferrán", "traits": "cortés en el trato («Buenas tardes, Lucía»); en diálogo, preguntas cortas; más extenso en el pensamiento que en la voz"},
+  {"who": "Lucía", "traits": "no habla; responde con gestos (señala el fondo de la sala sin levantar la vista)"}
+ ],
+ "draft": [],
+ "oddities": []
+}

@@ -1,0 +1,159 @@
+{
+ "chapter": "c02",
+ "title": "La Hondonada en flor",
+ "pov": "first person: narrador (sin nombre propio en el capítulo), de nueve años en la escena",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c02p001-c02p014",
+   "mode": "memory",
+   "note": "recuerdo de la infancia: «Muchos años antes de que hubiera testamento ninguno, cuando yo tenía nueve»; el narrador adulto recuerda la escena de la primavera"
+  }
+ ],
+ "when": {
+  "anchor": "cuando el narrador tenía nueve años; «aquella semana» de flor de almendro; «mientras vivió» Dolores; «desde el año del lobo» (cartucho)",
+  "relative": [
+   "Ocurre muchos años antes del testamento de c01, unos diez años antes del entierro de Baltasar.",
+   "Ocurre en primavera (flor de almendro), antes de la muerte de Baltasar y de la lectura del testamento."
+  ]
+ },
+ "names": [
+  {
+   "name": "Candil",
+   "who": "Fermín Oliete",
+   "para": "c02p002"
+  },
+  {
+   "name": "el abuelo",
+   "who": "Baltasar Cebrián",
+   "para": "c02p008"
+  },
+  {
+   "name": "mi abuela Dolores",
+   "who": "Dolores",
+   "para": "c02p005"
+  },
+  {
+   "name": "mi padre",
+   "who": "Eusebio Lanuza",
+   "para": "c02p007"
+  },
+  {
+   "name": "el otro nombre de Candil",
+   "who": "Fermín Oliete (nombre legal)",
+   "para": "c02p013"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c02p014",
+   "what": "La madre hizo algo con la Hondonada que el narrador lamenta; contradice el énfasis de c01p014 en que la Hondonada nunca se entregó contra la voluntad de nadie: el narrador acusa a la madre, no a sí mismo."
+  },
+  {
+   "para": "c02p013",
+   "what": "El apodo Candil viene de un incendio de pajar de niño; el nombre legal se le «había gastado»."
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c02p005",
+   "who": "Baltasar Cebrián",
+   "act": "acts on",
+   "what": "Trata a Candil con confianza, lo deja reír y lo deja estar con él, contra la costumbre de la casa."
+  },
+  {
+   "para": "c02p008",
+   "who": "Fermín Oliete",
+   "act": "knows",
+   "what": "Sabe que la abolladura del reloj no fue una coz."
+  },
+  {
+   "para": "c02p009",
+   "who": "Baltasar Cebrián",
+   "act": "knows",
+   "what": "Tiene pensado que el reloj pasará a un hijo del narrador."
+  },
+  {
+   "para": "c02p012",
+   "who": "Baltasar Cebrián",
+   "act": "knows",
+   "what": "Sabe que hay un cartucho dentro de la escopeta; el narrador dice que todos lo sabían."
+  },
+  {
+   "para": "c02p006",
+   "who": "narrador",
+   "act": "does not know",
+   "what": "No entiende entonces que el abuelo hablaba de sus padres."
+  }
+ ],
+ "threads": [
+  {
+   "para": "c02p009",
+   "act": "opens",
+   "what": "El reloj de bolsillo pasará al primer hijo del narrador si lo tiene."
+  },
+  {
+   "para": "c02p012",
+   "act": "opens",
+   "what": "La escopeta con cartucho dentro: «Un día habrá que descargarla»."
+  },
+  {
+   "para": "c02p013",
+   "act": "opens",
+   "what": "El nombre legal de Candil, que «se le había gastado»."
+  },
+  {
+   "para": "c02p014",
+   "act": "opens",
+   "what": "Lo que la madre hizo con la Hondonada."
+  },
+  {
+   "para": "c02p008",
+   "act": "opens",
+   "what": "La abolladura del reloj: versiones contrarias de la coz."
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c02p014",
+   "what": "Lo que la madre hizo con la Hondonada (no se dice; el narrador lo da por conocido)."
+  },
+  {
+   "para": "c02p005",
+   "what": "La muerte de la abuela Dolores (dada por pasada en «mientras vivió»)."
+  },
+  {
+   "para": "c02p013",
+   "what": "El incendio del pajar de Candil, contado por él «como quien cuenta una guerra»."
+  }
+ ],
+ "voice": [
+  {
+   "who": "Baltasar Cebrián",
+   "traits": "Dice cosas de doble sentido con imágenes de campo: «lo único importante era que se tocaran por un lado»; autoritario en lo práctico."
+  },
+  {
+   "who": "Fermín Oliete (Candil)",
+   "traits": "Mismo registro que en c01: «¡Ojo al parche!», «animal», «¿no?»; contesta por lo bajo y con ironía."
+  },
+  {
+   "who": "Eusebio Lanuza",
+   "traits": "Escueto y evasivo: pregunta si ha llovido aunque se ve que no."
+  },
+  {
+   "who": "Dolores",
+   "traits": "Sentencias de hogar: «un criado en la mesa era el principio del fin de una casa» (citada por el narrador)."
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c02p002",
+   "what": "Hay cuarenta y dos almendros (Baltasar) o cuarenta y tres si se cuenta la higuera (Candil); el número de árboles de c01p006 es cuarenta y dos, así que la higuera es el único desacuerdo."
+  },
+  {
+   "para": "c02p014",
+   "what": "El narrador dice que la madre «hiciera lo que hizo» con la Hondonada, lo que contradice que el narrador en c01 diga que nadie le hizo firmar nada; hay que anotar qué hizo la madre."
+  }
+ ]
+}

@@ -189,3 +189,50 @@ chapter pairs right; 7 extra issues, 3 of them real problems the key did not lis
 false. Not found in full: a title passing to an heir, an open thread, a reinterpretation and
 one trap (partial); one name typo (missed); one trap flagged as an error (the false
 alarm).
+
+## Runs 6 to 8: second round, held out (2026-12-28)
+
+Between run 5 and run 6 the steps changed only in generic ways, written before any of
+these books was read: structure-step records every time a character shows they know
+something and every thread opened or closed; story-step checks knowledge against those
+records and matches each thread's opening with its closing.
+
+**Run 6, Maximina** (Palacio Valdés 1887, 31 chapters, 2,970 paragraphs; a book never
+used before). 20 contradictions and 3 traps planted by an independent examiner
+(`run6/seeds-planned.json`); claims one chapter per call (pipeline v2). Sweep
+(`run6/sweep-flags.json`): **12 of 20 found, 0 traps flagged, 0 false alarms**; the 2
+unplanted flags are the same real slip of the original (a tally of 61 whose figures add
+up to 71). La Montálvez, the last clean book, was 7 of 20. Of the 8 misses, 3 were
+analysed (`run6/score.json`): 1 planted fact never extracted, and 2 relations held by
+another entity ("the wife of X" and "the mother of X" resolved apart from X, so the
+planted claim never met X's own facts). Rebuild: `prepare.py <source> WORK
+run6/seeds-planned.json`.
+
+**Run 7, trap novel 3** (`run7/book/`, 14 chapters, 9k words, 67 entries; written after
+the generic changes, without reading the steps). Blind grader, the story-order entry
+counted as one: **55 found, 9 partial, 3 missed**; story order 76 of 76 pairs (the key's
+chapter list first put chapter 12 before 13 and 14, against its own text; corrected after
+the run, as the grader had read it). Knowledge
+7 of 11, threads 5 of 10: the records were there, but the story pass did not report them
+as issues (knowledge noted as foreseen or already known) or marked a thread closed when
+it was only mentioned again. The grader also counted 30 per-chapter oddities from
+`structure/` as false alarms; the writer-facing list (`story.json` issues) had 1 extra
+issue, a real one.
+
+After run 7, story-step was told not to explain away knowledge a character cannot have
+yet, to check how a message reaches someone, to close a thread only with a scene
+that shows it done, and to count a greeting, letter or question with no answer as a thread. Run 7's numbers above are from before this change; it is now tuned on.
+
+**Run 8, trap novel 4** (`run8/book/`, 9 chapters, 7k words, 35 scored entries, 4 of
+them traps, plus the story-order entry scored as pairs; written by an independent model that never read the steps, after the change).
+Structure step and story step only (no claims or sweep, so its one planted factual
+contradiction was found from the structure records). Blind grader: **30 found, 1
+partial, 0 missed, 0 traps flagged, 2 false alarms**; story order 36 of 36. Knowledge 9
+of 10 (plus 1 partial), threads 10 of 10. Caveat: the author planted cases on purpose and
+in few words, so they may be easier than a real writer's slips.
+
+**Several questions in one call:** `ix.py WORK batch "who NAME" "story issues knowledge"`
+answers each question in its own block under its own size limit; a failing question
+gives an error in its block and the others still answer. The likely questions
+(who is X, what is wrong, story order, open threads, themes) are answered once at index
+time (portraits, story.json, reading.md) and served by code, with no model call.

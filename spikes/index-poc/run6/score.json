@@ -1,0 +1,27 @@
+{
+ "flags": 19,
+ "planted_found": "12/20",
+ "missed": [
+  "S03",
+  "S08",
+  "S09",
+  "S11",
+  "S12",
+  "S15",
+  "S17",
+  "S19"
+ ],
+ "traps_flagged": [],
+ "unplanted_flags": 2,
+ "unplanted_note": "both unplanted flags are one real slip of the original text (a tally of 61 whose listed figures add up to 71); 'sesenta y un' occurs in the unseeded source",
+ "miss_causes": {
+  "S08": "planted fact not extracted (c15p065 has no hair-colour claim; the original fact at c11p034 is extracted)",
+  "S09": "relation held by another entity: 'la madre de Jacobo' (c27p016) resolved apart from Jacobo, whose dossier holds the early death",
+  "S19": "relation held by another entity: 'la esposa de D. Servando' (c22p025) resolved apart from D. Servando, whose dossier holds 'soltero' (c21p079)",
+  "S03": "not analysed",
+  "S11": "not analysed",
+  "S12": "not analysed",
+  "S15": "not analysed",
+  "S17": "not analysed"
+ }
+}

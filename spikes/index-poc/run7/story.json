@@ -1,0 +1,909 @@
+{
+ "timeline": [
+  {
+   "chapter": "c03",
+   "when": "un sábado de octubre, casi un año antes de nacer Pilar",
+   "why": "c03p001: «faltaba casi un año para que yo naciera»"
+  },
+  {
+   "chapter": "c02",
+   "when": "cuando Pilar tenía nueve años, la semana de la flor del almendro",
+   "why": "c02p001-c02p014"
+  },
+  {
+   "chapter": "c06",
+   "when": "la primavera anterior al granizo, Pilar con quince años",
+   "why": "c06p002"
+  },
+  {
+   "chapter": "c05",
+   "when": "la última noche de junio, y hasta enero, cuando muere Eusebio",
+   "why": "c05p001, c05p008"
+  },
+  {
+   "chapter": "c01",
+   "when": "un martes de febrero, el entierro del abuelo; Pilar tiene diecinueve",
+   "why": "c01p001"
+  },
+  {
+   "chapter": "c04",
+   "when": "la víspera de San Roque (agosto), «desde febrero nadie ocupaba» la cabecera. Versión alternativa a c10",
+   "why": "c04p013"
+  },
+  {
+   "chapter": "c10",
+   "when": "una noche de finales de septiembre. Versión alternativa a c04",
+   "why": "c10p002, c10p013"
+  },
+  {
+   "chapter": "c07",
+   "when": "el invierno en que la madre se quitó el luto; boda en septiembre, un año y medio después del abuelo",
+   "why": "c07p001, c07p006"
+  },
+  {
+   "chapter": "c09",
+   "when": "un viernes de noviembre, dos meses después de la boda (la fecha está en duda)",
+   "why": "c09p001, c09p011"
+  },
+  {
+   "chapter": "c08",
+   "when": "la primavera después de la venta, hasta San Juan y el nacimiento de Balta",
+   "why": "c08p001, c08p016"
+  },
+  {
+   "chapter": "c11",
+   "when": "muchos años después, ya grabando con Nuria; lo central es una cuenta que no ocurrió",
+   "why": "c11p001, c11p011"
+  },
+  {
+   "chapter": "c13",
+   "when": "la última tarde de grabación y la muerte en abril. Final alternativo a c14",
+   "why": "c13p001, c13p009"
+  },
+  {
+   "chapter": "c14",
+   "when": "la última tarde de grabación (marzo) y la muerte en abril. Final alternativo a c13",
+   "why": "c14p001, c14p009-c14p010"
+  },
+  {
+   "chapter": "c12",
+   "when": "el mes después del entierro de Pilar y después; cuenta Nuria",
+   "why": "c12p009"
+  }
+ ],
+ "versions": [
+  {
+   "chapters": [
+    "c04",
+    "c10"
+   ],
+   "what": "Dos regresos del Pardal: con telegrama en agosto, o sin aviso en taxi una noche de septiembre."
+  },
+  {
+   "chapters": [
+    "c13",
+    "c14"
+   ],
+   "what": "Dos finales: Pilar pide apagar el aparato y quema la copia (c13), o pide no apagarlo y dicta que ella vendió (c14). c12p014 anuncia «las dos maneras»."
+  },
+  {
+   "chapters": [
+    "c11"
+   ],
+   "what": "La «otra cuenta»: realidad que se bifurca si el Pardal hubiera perdido el barco."
+  }
+ ],
+ "modes": [
+  {
+   "paras": "c03p001-c03p009",
+   "mode": "told",
+   "what": "La boda, reconstruida por lo que contaron la madre y Candil."
+  },
+  {
+   "paras": "c03p003",
+   "mode": "dream",
+   "what": "Amparo sueña que se casa con Ramiro."
+  },
+  {
+   "paras": "c05p006",
+   "mode": "fear",
+   "what": "Pilar ve un incendio que no ocurre."
+  },
+  {
+   "paras": "c05p009",
+   "mode": "dream",
+   "what": "El abuelo le abre el arca y le da la llave."
+  },
+  {
+   "paras": "c06p003",
+   "mode": "told",
+   "what": "Carta del Pardal; luego el rumor de c09p002 la desmiente."
+  },
+  {
+   "paras": "c06p009",
+   "mode": "imagined",
+   "what": "Pilar se imagina el boulevard y Huesca."
+  },
+  {
+   "paras": "c09p002",
+   "mode": "told",
+   "what": "Rumor de Sebastián Gil en el café."
+  },
+  {
+   "paras": "c09p012",
+   "mode": "told",
+   "what": "El despacho del notario, que Pilar dice saber por su madre (c14p003: estuvo allí)."
+  },
+  {
+   "paras": "c10p010",
+   "mode": "dream",
+   "what": "El Pardal ha soñado que el abuelo le apuntaba con la escopeta."
+  },
+  {
+   "paras": "c11p002-c11p010",
+   "mode": "imagined",
+   "what": "La cuenta en la que el Pardal pierde el barco."
+  },
+  {
+   "paras": "c13p001-c13p014",
+   "mode": "alternate",
+   "what": "Primer final."
+  },
+  {
+   "paras": "c14p001-c14p013",
+   "mode": "alternate",
+   "what": "Segundo final."
+  },
+  {
+   "paras": "c14p002-c14p006",
+   "mode": "told",
+   "what": "La cinta: Pilar dicta su última versión."
+  }
+ ],
+ "identities": [
+  {
+   "entity": "pilar",
+   "names": [
+    {
+     "name": "la narradora",
+     "from": "c01p001"
+    },
+    {
+     "name": "la chica",
+     "from": "c04p016"
+    },
+    {
+     "name": "Pilar",
+     "from": "c03p010"
+    },
+    {
+     "name": "Pilar Lanuza Cebrián",
+     "from": "c12p009"
+    },
+    {
+     "name": "la abuela",
+     "from": "c12p001"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c12p009",
+     "what": "la vendedora de la Hondonada es la propia Pilar"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Amparo (sabe que Pilar vendió)",
+     "from": "c14p006"
+    },
+    {
+     "who": "Nuria",
+     "from": "c12p009"
+    }
+   ]
+  },
+  {
+   "entity": "julian",
+   "names": [
+    {
+     "name": "el hombre del abrigo gris",
+     "from": "c01p002"
+    },
+    {
+     "name": "mi tío Julián",
+     "from": "c01p006"
+    },
+    {
+     "name": "el Pardal",
+     "from": "c03p005"
+    },
+    {
+     "name": "el Marqués de los Mosaicos",
+     "from": "c06p008"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c08p015",
+     "what": "el hombre del abrigo gris del entierro es Julián"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Amparo",
+     "from": "c08p015"
+    },
+    {
+     "who": "Pilar",
+     "from": "c08p015"
+    }
+   ]
+  },
+  {
+   "entity": "candil",
+   "names": [
+    {
+     "name": "Candil",
+     "from": "c01p002"
+    },
+    {
+     "name": "Fermín Oliete",
+     "from": "c01p006"
+    },
+    {
+     "name": "el hijo de la Benita",
+     "from": "c08p006"
+    },
+    {
+     "name": "tío Candil",
+     "from": "c04p012"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c01p007",
+     "what": "Fermín Oliete es Candil"
+    },
+    {
+     "para": "c08p006",
+     "what": "Candil es hijo de Baltasar y hermano de Amparo"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Baltasar y Dolores",
+     "from": "c08p006"
+    },
+    {
+     "who": "Candil (desde los quince)",
+     "from": "c08p013"
+    },
+    {
+     "who": "Pilar",
+     "from": "c08p006"
+    },
+    {
+     "who": "Amparo",
+     "from": "c08p007"
+    }
+   ]
+  },
+  {
+   "entity": "amparo",
+   "names": [
+    {
+     "name": "mi madre",
+     "from": "c01p001"
+    },
+    {
+     "name": "Amparo Cebrián, viuda de Lanuza",
+     "from": "c01p006"
+    },
+    {
+     "name": "la señora Ortal / Amparo C. de Ortal",
+     "from": "c07p006"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "nuria",
+   "names": [
+    {
+     "name": "Nuria",
+     "from": "c10p001"
+    },
+    {
+     "name": "Nuria Soler (narradora, nieta)",
+     "from": "c12p001"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "cosme",
+   "names": [
+    {
+     "name": "don Cosme (padre, notario)",
+     "from": "c01p003"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "cosme-hijo",
+   "names": [
+    {
+     "name": "don Cosme (hijo, notario)",
+     "from": "c09p012"
+    },
+    {
+     "name": "el hijo de don Cosme",
+     "from": "c14p003"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "ines-c11",
+   "names": [
+    {
+     "name": "Inés (hija inventada del Pardal)",
+     "from": "c11p003"
+    },
+    {
+     "name": "mi prima Inés (de Peralta, presentada como real)",
+     "from": "c11p012"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "baltasar",
+   "names": [
+    {
+     "name": "Baltasar Cebrián, el abuelo",
+     "from": "c01p001"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "balta",
+   "names": [
+    {
+     "name": "Balta (lleva el nombre del abuelo Baltasar)",
+     "from": "c08p016"
+    },
+    {
+     "name": "mi padre (cuando cuenta Nuria)",
+     "from": "c12p003"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  }
+ ],
+ "reinterpretations": [
+  {
+   "reveal": "c08p006",
+   "rereads": [
+    "c01p006",
+    "c02p002",
+    "c02p005",
+    "c03p009",
+    "c04p013"
+   ],
+   "what": "Candil no es solo el criado: es hijo del abuelo. El sitio en la mesa, la higuera y las miradas a Benita cambian de sentido."
+  },
+  {
+   "reveal": "c08p005",
+   "rereads": [
+    "c02p008"
+   ],
+   "what": "La abolladura del reloj no fue una coz; según c08p009 la hizo Dolores."
+  },
+  {
+   "reveal": "c08p015",
+   "rereads": [
+    "c01p002",
+    "c10p011"
+   ],
+   "what": "El hombre del abrigo gris era Julián, ya de vuelta y sin dinero."
+  },
+  {
+   "reveal": "c09p002",
+   "rereads": [
+    "c06p003",
+    "c06p007",
+    "c04p009"
+   ],
+   "what": "No hubo fábrica: el Pardal fue sereno y mozo de cuerda."
+  },
+  {
+   "reveal": "c12p010",
+   "rereads": [
+    "c01p014",
+    "c02p014",
+    "c09p010",
+    "c09p012",
+    "c12p013"
+   ],
+   "what": "Pilar firmó la venta ella misma; lo de las anginas y la culpa de la madre no fue así."
+  },
+  {
+   "reveal": "c14p003",
+   "rereads": [
+    "c09p001",
+    "c09p009",
+    "c09p010",
+    "c09p012"
+   ],
+   "what": "Pilar vendió para salvar el cuarto de Candil y pagarse Huesca y el barco (solo en el final c14)."
+  }
+ ],
+ "threads": [
+  {
+   "what": "El hombre del abrigo gris",
+   "opened": "c01p002",
+   "closed": "c08p015"
+  },
+  {
+   "what": "Deuda con los Bardají",
+   "opened": "c01p011",
+   "closed": "c09p010"
+  },
+  {
+   "what": "Reloj para el primer hijo",
+   "opened": "c01p010",
+   "closed": "c12p003"
+  },
+  {
+   "what": "La escopeta cargada",
+   "opened": "c02p012",
+   "closed": null
+  },
+  {
+   "what": "Lo que hizo la madre con la Hondonada",
+   "opened": "c02p014",
+   "closed": "c14p006"
+  },
+  {
+   "what": "La carta cerrada «para cuando Pilar tenga un hijo»",
+   "opened": "c03p010",
+   "closed": null
+  },
+  {
+   "what": "La campana prometida",
+   "opened": "c03p006",
+   "closed": "c12p007"
+  },
+  {
+   "what": "Semillas de ceibo",
+   "opened": "c04p007",
+   "closed": "c12p005"
+  },
+  {
+   "what": "Celina y la nena vendrán en primavera",
+   "opened": "c04p009",
+   "closed": "c12p006"
+  },
+  {
+   "what": "La llave del arca",
+   "opened": "c05p009",
+   "closed": "c13p012"
+  },
+  {
+   "what": "Lo del molino",
+   "opened": "c05p012",
+   "closed": null
+  },
+  {
+   "what": "Lo que dijo el Bardají sobre los réditos",
+   "opened": "c05p011",
+   "closed": null
+  },
+  {
+   "what": "La tarde de Barbastro",
+   "opened": "c07p003",
+   "closed": null
+  },
+  {
+   "what": "La fábrica de mosaicos",
+   "opened": "c06p003",
+   "closed": "c09p002"
+  },
+  {
+   "what": "Lo cosido en el forro de la gabardina",
+   "opened": "c10p015",
+   "closed": "c13p002"
+  },
+  {
+   "what": "El costurero",
+   "opened": "c12p006",
+   "closed": "c14p013"
+  },
+  {
+   "what": "El señor del abrigo oscuro en el entierro de Pilar",
+   "opened": "c14p010",
+   "closed": null
+  },
+  {
+   "what": "Plan de Huesca y de embarcar",
+   "opened": "c06p009",
+   "closed": "c14p004"
+  }
+ ],
+ "chapter_notes": [
+  {
+   "chapter": "c01",
+   "notes": [
+    "Aquí Pilar aún no sabe que Candil es su tío (c08p006).",
+    "«Nunca firmé un papel» (c01p014) resulta falso según c12p010.",
+    "El hombre del abrigo gris es Julián (c08p015), no un tratante."
+   ]
+  },
+  {
+   "chapter": "c02",
+   "notes": [
+    "Ocurre diez años antes de c01.",
+    "Candil es hijo del abuelo; Pilar no lo sabe.",
+    "«Lo que mi madre hizo» con la Hondonada se discute en c12 y c14."
+   ]
+  },
+  {
+   "chapter": "c03",
+   "notes": [
+    "Es lo más antiguo de la historia aunque va tercero.",
+    "La pregunta sobre Benita apunta a que Candil es hijo de Baltasar (c08p006)."
+   ]
+  },
+  {
+   "chapter": "c04",
+   "notes": [
+    "Ocurre tras la muerte del abuelo (c01) y antes de c07.",
+    "Hay otra versión de este regreso (c10); la fábrica es mentira (c09p002)."
+   ]
+  },
+  {
+   "chapter": "c05",
+   "notes": [
+    "Ocurre antes que c01: el abuelo y el padre aún viven.",
+    "La llave es un sueño.",
+    "La narradora tiene unos quince años."
+   ]
+  },
+  {
+   "chapter": "c06",
+   "notes": [
+    "Ocurre antes del granizo (c05): va después en el libro.",
+    "La carta da por muerto a Eusebio, que vive (error).",
+    "La fábrica no existe (c09p002)."
+   ]
+  },
+  {
+   "chapter": "c07",
+   "notes": [
+    "Pilar tiene unos veinte; «mi padre» puede ser Eusebio (c07p008) o el abuelo en boca de Amparo (c07p011)."
+   ]
+  },
+  {
+   "chapter": "c08",
+   "notes": [
+    "Ocurre después de c09, la venta."
+   ]
+  },
+  {
+   "chapter": "c09",
+   "notes": [
+    "Pilar cuenta que no fue al notario; c12 y c14 dicen que fue ella quien firmó."
+   ]
+  },
+  {
+   "chapter": "c10",
+   "notes": [
+    "No sigue a c09: es otra versión de c04, anterior a la boda y la venta."
+   ]
+  },
+  {
+   "chapter": "c11",
+   "notes": [
+    "La cuenta del barco no ocurrió; el barco salió con el Pardal dentro (c11p013)."
+   ]
+  },
+  {
+   "chapter": "c12",
+   "notes": [
+    "La narradora ya no es Pilar sino Nuria, su nieta; «mi abuelo Andrés» es el marido de Pilar."
+   ]
+  },
+  {
+   "chapter": "c13",
+   "notes": [
+    "Narra Nuria; es un final posible, incompatible con c14 en varios detalles."
+   ]
+  },
+  {
+   "chapter": "c14",
+   "notes": [
+    "Narra Nuria; dentro de la cinta habla Pilar. Es el otro final posible."
+   ]
+  }
+ ],
+ "portraits": [
+  {
+   "entity": "pilar",
+   "text": "Pilar Lanuza Cebrián, narradora de c01-c11; hija de Amparo y Eusebio, nieta de Baltasar. La llaman «la chica». Hereda a los diecinueve la Hondonada (c01p006). Cuenta que su madre la vendió; la escritura muestra que firmó ella (c12p010), y en la cinta lo admite (c14p002-c14p006). Descubre que Candil es su tío (c08p006). Se casa con Andrés Soler; madre de Balta y abuela de Nuria. Muere en abril."
+  },
+  {
+   "entity": "amparo",
+   "text": "Amparo Cebrián, madre de Pilar, hija de Baltasar. Boda de conveniencia con Eusebio Lanuza; viuda, se casa con Ramiro Ortal (c07p006) y firma Amparo C. de Ortal. Lleva las cuentas al céntimo. Descubre que Candil es su hermano (c08p007). Cargó sin desmentirla con la versión de que vendió la Hondonada (c12p012, c14p006). Dejó un sobre cerrado para Pilar."
+  },
+  {
+   "entity": "candil",
+   "text": "Fermín Oliete, «Candil», mozo de la casa; lo llaman así por un pajar que quemó de niño (c02p013). El testamento le deja cuarto, leña y sitio en la mesa. Hijo de Baltasar y Benita: hermano de Amparo (c08p006); lo sabía desde los quince y calló (c08p013). Guarda el reloj y lo entrega al hijo de Pilar (c12p003). Su grito: «¡Ojo al parche!»."
+  },
+  {
+   "entity": "julian",
+   "text": "Julián, «el Pardal», hijo de Baltasar y hermano de Amparo. Embarca tres semanas después de la boda de ella (c03p007). Desde Rosario presume de fábrica de mosaicos; fue sereno (c09p002). Es el hombre del abrigo gris (c08p015). Vuelve y empuja a vender para cobrar su legítima (c09p005). Celina y su hija no van con él. Acaba en la residencia (c12p006)."
+  },
+  {
+   "entity": "baltasar",
+   "text": "Baltasar Cebrián, abuelo de Pilar, padre de Amparo, Julián y Candil; marido de Dolores. Pactó la boda de Amparo (c03p002). Enseña a Pilar a injertar y le deja la Hondonada. Juró a Dolores que Candil no llevaría el apellido ni se sentaría a su mesa (c08p006). Muere en febrero (c01)."
+  },
+  {
+   "entity": "eusebio",
+   "text": "Eusebio Lanuza, padre de Pilar, marido de Amparo. Hombre de café; pide un préstamo a los Bardají para una aventadora que no compra (c05p002). Enferma la noche del granizo y muere en enero (c05p008). Su deuda pesa sobre la herencia (c01p011). Ojos verdes en c02p007 y negros en c05p004."
+  },
+  {
+   "entity": "ramiro",
+   "text": "Ramiro Ortal, herrero, habla en refranes. El deseo de juventud de Amparo (c03p003). Se va a Monzón y vuelve cuando ella deja el luto (c07p001); se casan en septiembre (c07p006). Acompaña a la venta y devuelve el dinero de la reja (c09p013)."
+  },
+  {
+   "entity": "nuria",
+   "text": "Nuria Soler, nieta de Pilar, hija de Balta; vive en Zaragoza. Graba a su abuela treinta y una tardes, edita el libro y narra c12-c14. En el archivo de Huesca descubre que Pilar firmó la venta (c12p009-c12p010). Guarda la cinta y el sobre cerrado de Amparo (c14p013)."
+  }
+ ],
+ "issues": [
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c06p002",
+    "c06p003",
+    "c06p004",
+    "c05p008"
+   ],
+   "what": "La carta da el pésame por Eusebio cuando Eusebio aún vive.",
+   "why": "La carta es anterior al granizo; en c06p004 el padre está en la mesa y muere en el enero posterior al granizo."
+  },
+  {
+   "kind": "mode-leak",
+   "importance": "high",
+   "paras": [
+    "c05p009",
+    "c08p005",
+    "c13p012"
+   ],
+   "what": "La llave que el abuelo da en un sueño se usa después como real.",
+   "why": "c05p009: sueño, puño vacío; c08p005: «la llave que me dio el abuelo, la que siempre he llevado»; c13p012: el arca nunca tuvo llave."
+  },
+  {
+   "kind": "mode-leak",
+   "importance": "high",
+   "paras": [
+    "c11p003",
+    "c11p012"
+   ],
+   "what": "Inés nace en la cuenta imaginada («no haber nacido»), pero después es una prima real a la que se manda una felicitación.",
+   "why": "c11p012 dice las dos cosas seguidas; además c12p006 dice que la hija de Julián nunca vino."
+  },
+  {
+   "kind": "time",
+   "importance": "high",
+   "paras": [
+    "c08p001",
+    "c08p016"
+   ],
+   "what": "El embarazo no cabe: de dos meses en San Juan y Balta nace en la vendimia del año siguiente.",
+   "why": "Serían unos quince meses."
+  },
+  {
+   "kind": "missing",
+   "importance": "high",
+   "paras": [
+    "c07p003",
+    "c11p006",
+    "c14p014"
+   ],
+   "what": "La tarde de Barbastro se anuncia y se alude, pero no está contada.",
+   "why": "c07p003 «de la que ya hablaré»; c14p014 es un hueco marcado."
+  },
+  {
+   "kind": "missing",
+   "importance": "medium",
+   "paras": [
+    "c05p012"
+   ],
+   "what": "«Lo del molino... ya he contado cómo acabó», pero no está contado.",
+   "why": "Ningún capítulo lo narra."
+  },
+  {
+   "kind": "version",
+   "importance": "high",
+   "paras": [
+    "c04p001",
+    "c10p001",
+    "c10p002",
+    "c10p013",
+    "c10p014"
+   ],
+   "what": "Conviven dos regresos del Pardal (c04 y c10): decidir cuál queda.",
+   "why": "Telegrama en agosto frente a ningún aviso en septiembre; c10p013 los ordena como dos visitas y choca con «desde febrero» (c04p013)."
+  },
+  {
+   "kind": "ending",
+   "importance": "high",
+   "paras": [
+    "c12p014",
+    "c13p001",
+    "c14p001"
+   ],
+   "what": "Hay dos finales completos (c13 y c14): elegir uno o dejar claro que van los dos.",
+   "why": "En uno se apaga el aparato y en otro no; c13p011 y c14p012 dicen «si este es el final»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c02p007",
+    "c05p004"
+   ],
+   "what": "Eusebio tiene los ojos verdes en un capítulo y negros en otro.",
+   "why": "c02p007 «ojos verdes»; c05p004 «ojos negros, muy negros»."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c02p013",
+    "c08p006",
+    "c08p008"
+   ],
+   "what": "La edad de Candil no cuadra: «treinta años respondiendo» al apodo cuando Pilar tiene nueve.",
+   "why": "Nacido hace cuarenta años en la primavera tras la venta (Pilar unos 22), tendría unos 27 cuando ella tiene 9."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c09p005",
+    "c09p006",
+    "c08p007"
+   ],
+   "what": "El Pardal pide que firme «tu hermano» antes de que Amparo descubra que Candil lo es, y no se sabe cómo lo sabe él.",
+   "why": "La hoja se lee la primavera después de la venta; nunca se muestra que Julián la conozca."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c04p012",
+    "c08p006"
+   ],
+   "what": "Pilar llama «tío Candil» antes de saber que es su tío; decidir si es el tratamiento de pueblo o una pista.",
+   "why": "Lo descubre en c08."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c10p011"
+   ],
+   "what": "El Pardal sabe que los almendros son de Pilar sin que nadie le haya hablado del testamento.",
+   "why": "El propio texto lo señala y no lo explica: estuvo en el entierro (c08p015), no en la lectura."
+  },
+  {
+   "kind": "pov",
+   "importance": "medium",
+   "paras": [
+    "c07p009",
+    "c07p010"
+   ],
+   "what": "Pilar cuenta lo que Ramiro piensa y siente, algo que no puede saber.",
+   "why": "La voz es en primera persona y ella se va a la cama."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c01p006",
+    "c02p002",
+    "c09p015",
+    "c13p007"
+   ],
+   "what": "Los almendros son cuarenta y dos, pero en diciembre hay cuarenta.",
+   "why": "No se explica si cortaron dos tras la venta."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "high",
+   "paras": [
+    "c05p011"
+   ],
+   "what": "Nota de trabajo: falta lo que dijo el hombre de los Bardají y el recibo.",
+   "why": "[TODO] en el texto."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "high",
+   "paras": [
+    "c09p011",
+    "c09p001"
+   ],
+   "what": "Nota de revisión: ¿la venta fue viernes o el día de San Martín, lunes?",
+   "why": "[REVISAR] en el texto; c09p001 dice viernes."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "high",
+   "paras": [
+    "c10p001"
+   ],
+   "what": "Nota para Pilar y Nuria dentro del texto.",
+   "why": "Hay que quitarla y decidir la versión."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "high",
+   "paras": [
+    "c14p014"
+   ],
+   "what": "Marca [XXX]: falta la tarde de Barbastro.",
+   "why": "Texto pendiente."
+  },
+  {
+   "kind": "repeat",
+   "importance": "medium",
+   "paras": [
+    "c06p008",
+    "c06p010"
+   ],
+   "what": "El párrafo de la caja de membrillo está repetido.",
+   "why": "87 % de palabras iguales."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c08p014"
+   ],
+   "what": "«Amapro» por «Amparo».",
+   "why": "Errata."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c09p003"
+   ],
+   "what": "«Ramrio» por «Ramiro».",
+   "why": "Errata."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c11p006"
+   ],
+   "what": "«Candíl» con tilde.",
+   "why": "En el resto es «Candil»."
+  }
+ ]
+}

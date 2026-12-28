@@ -1,0 +1,74 @@
+{"chapter": "c09", "title": "La venta",
+ "pov": "first person: la narradora (hija de Amparo, sin voz en la venta; testigo de la mesa de cocina y de la cama)",
+ "pov_slips": [
+  {"para": "c09p012", "what": "la narradora describe el despacho del notario, la tinta y el borrón, a los que no asistió: admite 'Se lo habré oído contar a mi madre', pero el detalle sensorial va más allá de lo que puede saber"}
+ ],
+ "segments": [
+  {"paras": "c09p001", "mode": "real", "note": "la venta, con la cifra y la fecha"},
+  {"paras": "c09p002-c09p003", "mode": "told", "note": "rumor de Sebastián Gil en el café, contado por otros; la narradora lo transmite"},
+  {"paras": "c09p004-c09p007", "mode": "real", "note": "diálogo con el tío en la cocina"},
+  {"paras": "c09p008-c09p009", "mode": "real", "note": "Candil se corta; la narradora se niega"},
+  {"paras": "c09p010", "mode": "real", "note": "el día de la venta, desde la cama"},
+  {"paras": "c09p011", "mode": "real", "note": "anotación de revisión entre corchetes; no es texto narrativo (ver draft)"},
+  {"paras": "c09p012", "mode": "told", "note": "el notario, referido por la madre; la narradora no estuvo"},
+  {"paras": "c09p013-c09p015", "mode": "real", "note": "después de la venta: el hierro de Ramiro, el tío, la campana, los almendros"}
+ ],
+ "when": {"anchor": "'un viernes de noviembre'; 'dos meses después de la boda de mi madre'; 'Aquel otoño'; 'el día de San Martín, que aquel año cayó en lunes' (nota); 'En diciembre'; 'desde la guerra'",
+          "relative": ["La venta es dos meses después de la boda de la madre, en noviembre; el rumor sobre el tío es del otoño anterior a la venta.", "La anotación de revisión (c09p011) dice que el pago del cuaderno fue el día de San Martín, que aquel año cayó en lunes, y pone en duda el viernes de c09p001: el texto no resuelve cuál de los dos días es."]},
+ "names": [
+  {"name": "Ramrio", "who": "Ramiro (errata en c09p003)", "para": "c09p003"},
+  {"name": "mi tío", "who": "Julián Cebrián (implicado: el rumor y el tío que emigró; la narradora lo llama 'mi tío' y 'el tío')", "para": "c09p002"},
+  {"name": "el de la verja alta", "who": "Julián Cebrián (el almacén de cereales, según el rumor)", "para": "c09p002"},
+  {"name": "tu hermano", "who": "unknown (Candil o el tío: el texto no lo fija)", "para": "c09p005"},
+  {"name": "mi hermano", "who": "el tío (Amparo lo afirma, c09p006)", "para": "c09p006"},
+  {"name": "animal", "who": "el tío (apelativo de Amparo)", "para": "c09p006"},
+  {"name": "Che", "who": "el tío (voz rioplatense)", "para": "c09p007"},
+  {"name": "don Cosme", "who": "don Cosme hijo (notario)", "para": "c09p012"}
+ ],
+ "reveals": [
+  {"para": "c09p002", "what": "según el rumor, en Rosario nunca hubo fábrica de mosaicos y Julián Cebrián fue sereno y mozo de cuerda: la historia de la fábrica del tío podría ser falsa; el texto no lo confirma, solo lo cuenta alguien"},
+  {"para": "c09p006", "what": "Amparo dice que su hermano es el tío, no el otro hermano (c09p005 pedía firma de 'tu hermano'): la hermandad se define por una negativa"}
+ ],
+ "knowledge": [
+  {"para": "c09p002", "who": "Sebastián Gil", "act": "knows", "what": "el pasado del tío en Rosario, según su relato"},
+  {"para": "c09p002", "who": "Amparo", "act": "learns", "what": "el rumor sobre el tío, en la tienda"},
+  {"para": "c09p004", "who": "Julián Cebrián", "act": "does not know", "what": "no niega el rumor; no confirma tampoco"},
+  {"para": "c09p005", "who": "Julián Cebrián", "act": "acts on", "what": "pide a Amparo vender y que firme 'tu hermano', para que nadie reclame después"},
+  {"para": "c09p009", "who": "Amparo", "act": "knows", "what": "que los Bardají tienen puesta la demanda y que Candil duerme en el cuarto de la cuadra"},
+  {"para": "c09p009", "who": "la narradora", "act": "knows", "what": "que la tierra es suya por el papel lacrado (lo cree)"},
+  {"para": "c09p013", "who": "Ramiro", "act": "acts on", "what": "devuelve el dinero del hierro al día siguiente"}
+ ],
+ "threads": [
+  {"para": "c09p001", "act": "closes", "what": "la venta de la Hondonada: se hace por ochenta y cuatro mil pesetas"},
+  {"para": "c09p002", "act": "opens", "what": "la verdad sobre la fábrica de mosaicos del tío, sin confirmar"},
+  {"para": "c09p005", "act": "opens", "what": "si firma 'tu hermano' la venta; el texto no lo resuelve"},
+  {"para": "c09p009", "act": "opens", "what": "la demanda de los Bardají: si ganan, pierden la casa, la era y el cuarto de Candil"},
+  {"para": "c09p010", "act": "closes", "what": "la demanda de los Bardají: pagados hasta el último céntimo"},
+  {"para": "c09p011", "act": "opens", "what": "el día de la venta: viernes o San Martín, sin decidir"},
+  {"para": "c09p014", "act": "opens", "what": "la campana de la ermita, que no sale en la conversación"},
+  {"para": "c09p015", "act": "closes", "what": "los almendros ya no son de la narradora"}
+ ],
+ "unshown": [
+  {"para": "c09p002", "what": "la fábrica de mosaicos, que el rumor niega y que la familia cuenta como cierta"},
+  {"para": "c09p009", "what": "el papel lacrado que da a la narradora la propiedad, no mostrado"},
+  {"para": "c09p009", "what": "la demanda de los Bardají, ya puesta, no mostrada"},
+  {"para": "c09p014", "what": "la guerra en la que se perdió la campana, no narrada"}
+ ],
+ "voice": [
+  {"who": "Julián Cebrián (el tío)", "traits": "voseo rioplatense ('Vendé', 'Che'); frases de papeles y de derecho ('tiene derecho a mejorar su situación por carta', 'legítima entera y al contado')"},
+  {"who": "Amparo", "traits": "seca y directa; insulto corto ('animal'); mira de frente"},
+  {"who": "Ramiro", "traits": "proverbios ('antes se coge a un mentiroso que a un cojo'; 'a caballo regalado no le mires el diente')"},
+  {"who": "la narradora", "traits": "terca y legalista ('la tierra era mía porque lo ponía un papel lacrado'); describe la escena con detalles de oído y olor"},
+  {"who": "Sebastián Gil", "traits": "chismoso de café, cuenta con dos copas"}
+ ],
+ "draft": [
+  {"para": "c09p011", "what": "anotación de revisión entre corchetes dentro del texto: '[REVISAR: ¿fue viernes? ...]'; no es narración; debe quitarse o resolverse antes de publicar"},
+  {"para": "c09p003", "what": "errata: 'Ramrio' por 'Ramiro'"}
+ ],
+ "oddities": [
+  {"para": "c09p001", "what": "'un viernes de noviembre' (c09p001) frente al 'día de San Martín, que aquel año cayó en lunes' de la nota (c09p011): dos fechas incompatibles para la venta"},
+  {"para": "c09p005", "what": "'tu hermano' se dice a Amparo; c09p006 responde 'mi hermano eres tú': no se sabe si el hermano pedido era Candil, y Amparo lo niega"},
+  {"para": "c09p009", "what": "la narradora dice que la tierra es suya ('lo mío') pero el texto no muestra cómo se decidió la propiedad"},
+  {"para": "c09p012", "what": "pov_slip: escena a la que la narradora no asistió, descrita con detalle sensorial"},
+  {"para": "c09p004", "what": "'las caballerías habían dado para la cuarta parte': la frase no dice si se refiere a precio, deuda o herencia"}
+ ]}

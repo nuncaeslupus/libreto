@@ -17,8 +17,9 @@
 ## What remains
 
 1. The owner reviews draft 9 (PR #21, #53) and the Index specification v3.
-2. Index proof: runs 1-5 done (`spikes/index-poc/README.md`, PR #58). Next: knowledge timing and
-   open threads in `story-step.md`, one chapter per claims call, and the owner's verdict on
-   which parts become spec v3.
+2. Index proof: runs 1-8 done (`spikes/index-poc/README.md`). Next: contradiction misses
+   (facts never extracted, relations held by another entity such as "the wife of X"), a
+   held-out run with a writer's real draft, and the owner's verdict on which parts become
+   spec v3.
 3. Fix what the first run found: compare related properties and dates, sturdier merging
    of names.

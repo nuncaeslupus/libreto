@@ -1,0 +1,61 @@
+{"chapter": "c12", "title": "Lo que dejó la abuela (Nuria)",
+ "pov": "first person: Nuria Soler (marco y final); el cuerpo del libro es de Pilar, dicho o escrito por ella",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c12p001-c12p002", "mode": "real", "note": "marco de Nuria: presenta el libro y dice que su parte es el final"},
+  {"paras": "c12p003-c12p007", "mode": "told", "note": "'lo que se cumplió': objetos y gente tal como quedaron, contado por Nuria"},
+  {"paras": "c12p008-c12p013", "mode": "real", "note": "'Y ahora lo que no quería contar': investigación en el archivo, la escritura de venta"},
+  {"paras": "c12p014-c12p014", "mode": "hypothetical", "note": "'He pensado en dos maneras de acabar': dos finales sin escribir"}
+ ],
+ "when": {"anchor": "el día del bautizo (Balta); la primavera de la pulmonía (Candil); el verano en que nació Nuria (floración del ceibo); el mes después del entierro de Pilar (archivo); hace sesenta años (la venta)",
+          "relative": ["La venta ocurrió hace unos sesenta años, cuando Pilar era soltera (c12p009). La investigación (c12p009-c12p013) es posterior al entierro de Pilar. Los 'treinta y una tardes' de grabación son anteriores a la muerte de Pilar."]},
+ "names": [
+  {"name": "mi abuela Pilar", "who": "Pilar Lanuza Cebrián", "para": "c12p001"},
+  {"name": "doña Pilar Lanuza Cebrián", "who": "Pilar Lanuza Cebrián (vendedora en la escritura)", "para": "c12p009"},
+  {"name": "mi padre", "who": "Balta", "para": "c12p003"},
+  {"name": "mi abuelo Andrés", "who": "abuelo Andrés (marido de Pilar)", "para": "c12p003"},
+  {"name": "el viejo", "who": "abuelo Andrés", "para": "c12p003"},
+  {"name": "el tío Julián", "who": "tío Julián", "para": "c12p006"},
+  {"name": "mi bisabuela Amparo", "who": "bisabuela Amparo (madre de Pilar)", "para": "c12p006"},
+  {"name": "mi bisabuelo Eusebio", "who": "bisabuelo Eusebio", "para": "c12p007"}
+ ],
+ "reveals": [
+  {"para": "c12p010", "what": "La escritura de venta tiene la firma de Pilar, dos veces, y Pilar vendió por sí misma: contradice lo que ella contaba (que no firmó). Cambia cómo se lee todo el relato de la venta."}
+ ],
+ "knowledge": [
+  {"para": "c12p009", "who": "Nuria Soler", "act": "learns", "what": "Pilar vendió comparecida por sí misma, sin poder ni representante"},
+  {"para": "c12p009", "who": "Nuria Soler", "act": "learns", "what": "la madre de Pilar no figura en la escritura"},
+  {"para": "c12p010", "who": "Nuria Soler", "act": "knows", "what": "la firma de la escritura es la de Pilar"},
+  {"para": "c12p011", "who": "Nuria Soler", "act": "knows", "what": "lo que contó Pilar sobre la tinta no cuadra con la distancia de once kilómetros"},
+  {"para": "c12p012", "who": "Nuria Soler", "act": "does not know", "what": "si Pilar mentía a sabiendas o ya se había creído su historia"},
+  {"para": "c12p003", "who": "Candil", "act": "knows", "what": "la orden del reloj era del abuelo Andrés"}
+ ],
+ "threads": [
+  {"para": "c12p001", "act": "opens", "what": "el libro: lo que escribió Pilar y el final que escribe Nuria"},
+  {"para": "c12p003", "act": "opens", "what": "el reloj envuelto en un calcetín, sin cuerda hasta que lo da Nuria"},
+  {"para": "c12p007", "act": "opens", "what": "la escopeta encima de la chimenea que nadie sabe descargar"},
+  {"para": "c12p009", "act": "opens", "what": "la fecha exacta de la venta, que no aparece en el relato"},
+  {"para": "c12p010", "act": "closes", "what": "si Pilar firmó la venta: sí, firmó, y volvió a firmar"},
+  {"para": "c12p014", "act": "opens", "what": "las dos maneras de acabar, sin decidir"}
+ ],
+ "unshown": [
+  {"para": "c12p006", "what": "el costurero de la bisabuela Amparo, que se tratará otro día"},
+  {"para": "c12p006", "what": "la fábrica con prensas italianas (lo que contaba el tío Julián)"},
+  {"para": "c12p009", "what": "el entierro de Pilar"},
+  {"para": "c12p011", "what": "las anginas y la mano de la madre en la frente, contadas por Pilar en las grabaciones"}
+ ],
+ "voice": [
+  {"who": "Nuria Soler", "traits": "voz actual, precisa, con cifras (folios, kilómetros, años); frases cortas; escéptica frente a la historia familiar"},
+  {"who": "Pilar", "traits": "detallista en la memoria de la infancia (anginas, vestido azul marino, olor de la tinta); su relato está 'más gastado y más suave' con los años"},
+  {"who": "Candil", "traits": "protesta de todo (la altura de la silla); cita a los muertos para cortar discusiones ('a los muertos no se les discute')"},
+  {"who": "tío Julián", "traits": "cuenta en la residencia una fábrica con prensas italianas; relato grandilocuente"}
+ ],
+ "draft": [
+  {"para": "c12p014", "what": "dos finales alternativos sin decidir: 'las dejo las dos'"}
+ ],
+ "oddities": [
+  {"para": "c12p003", "what": "'mi abuelo Andrés' es el marido de Pilar, pero en el libro anterior Andrés es el marido de la narradora: mismo nombre, otra persona; conviene desambiguar"},
+  {"para": "c12p009", "what": "Pilar aparece 'soltera' en la venta; el texto no dice cuándo se casó con el abuelo Andrés, así que la cronología del matrimonio queda sin fijar"},
+  {"para": "c12p011", "what": "'desde una cama a once kilómetros' no dice a qué lugar se refiere la distancia (¿la notaría? ¿la casa?)"},
+  {"para": "c12p010", "what": "la escritura tiene firma de Pilar, pero el relato oral la niega ('no firmó'): contradicción central del capítulo, no un error de texto"}
+ ]}

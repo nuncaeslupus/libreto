@@ -1,0 +1,627 @@
+[
+ {
+  "id": "K01",
+  "case": 7,
+  "chapters": [
+   2,
+   4
+  ],
+  "quotes": [
+   "Y siento lo de tu madre, hijo.",
+   "A mi madre la han ingresado esta madrugada."
+  ],
+  "what": "Nieves sabe que la madre de Julián está en el hospital antes de la llamada que lo anuncia.",
+  "is_error": true,
+  "paras": [
+   "c02p018",
+   "c04p003"
+  ]
+ },
+ {
+  "id": "K02",
+  "case": 7,
+  "chapters": [
+   3,
+   6
+  ],
+  "quotes": [
+   "cuando desaparezca el dinero, que conste que",
+   "la caja de hojalata no estaba en el armario"
+  ],
+  "what": "Julián habla de la desaparición del dinero antes del robo.",
+  "is_error": true,
+  "paras": [
+   "c03p014",
+   "c06p001"
+  ]
+ },
+ {
+  "id": "K03",
+  "case": 7,
+  "chapters": [
+   6,
+   8
+  ],
+  "quotes": [
+   "Inés, bonita, súbeme ese bajo",
+   "Vidal era el apellido de mi madre"
+  ],
+  "what": "Nieves llama Inés a Clara antes de que se revele su nombre.",
+  "is_error": true,
+  "paras": [
+   "c06p018",
+   "c08p018"
+  ]
+ },
+ {
+  "id": "K04",
+  "case": 7,
+  "chapters": [
+   6,
+   4
+  ],
+  "quotes": [
+   "«Si se levanta el telón, arde el teatro», decía",
+   "decidió no decir nada a nadie"
+  ],
+  "what": "Remedios cita la nota que Tobías guardó sin enseñar a nadie.",
+  "is_error": true,
+  "paras": [
+   "c04p006",
+   "c06p013"
+  ]
+ },
+ {
+  "id": "K05",
+  "case": 7,
+  "chapters": [
+   6,
+   4
+  ],
+  "quotes": [
+   "anoche me llamó mi hermana por teléfono",
+   "el pueblo se había quedado sin teléfono"
+  ],
+  "what": "Llamada telefónica con las líneas cortadas.",
+  "is_error": true,
+  "paras": [
+   "c04p020",
+   "c06p011"
+  ]
+ },
+ {
+  "id": "K06",
+  "case": 7,
+  "chapters": [
+   4,
+   7
+  ],
+  "quotes": [
+   "acababa de vender su propio teatro a los",
+   "he vendido el teatro. A la conservera."
+  ],
+  "what": "Tobías sabe de la venta antes de que Evaristo se la confiese.",
+  "is_error": true,
+  "paras": [
+   "c04p011",
+   "c07p005"
+  ]
+ },
+ {
+  "id": "K07",
+  "case": 7,
+  "chapters": [
+   7,
+   8
+  ],
+  "quotes": [
+   "Buscad la llave de la caja en la concha",
+   "Debajo, entre polvo y programas viejos, había"
+  ],
+  "what": "Nieves sabe dónde está la llave antes de que Clara la encuentre.",
+  "is_error": true,
+  "paras": [
+   "c07p019",
+   "c08p007"
+  ]
+ },
+ {
+  "id": "K08",
+  "case": 7,
+  "chapters": [
+   6,
+   9
+  ],
+  "quotes": [
+   "has pasado cuatro años en la cárcel por",
+   "No se lo he contado a nadie desde"
+  ],
+  "what": "Tobías sabe de la cárcel de Matías antes de que este lo cuente por primera vez.",
+  "is_error": true,
+  "paras": [
+   "c06p007",
+   "c09p008"
+  ]
+ },
+ {
+  "id": "K09",
+  "case": 7,
+  "chapters": [
+   1,
+   2
+  ],
+  "quotes": [
+   "Buenas tardes, Lucía —dijo Tobías al pasar",
+   "Tobías se levantó, le estrechó la mano"
+  ],
+  "what": "Tobías llama Lucía a la taquillera antes de que se la presenten.",
+  "is_error": true,
+  "paras": [
+   "c01p008",
+   "c02p006"
+  ]
+ },
+ {
+  "id": "K10",
+  "case": 7,
+  "chapters": [
+   4,
+   6
+  ],
+  "quotes": [
+   "besuqueando a la Clarita en la punta del",
+   "Nunca la había besado: se le notaba"
+  ],
+  "what": "Nieves comenta un beso que ocurre por primera vez más tarde.",
+  "is_error": true,
+  "paras": [
+   "c04p013",
+   "c06p020"
+  ]
+ },
+ {
+  "id": "K11",
+  "case": 7,
+  "chapters": [
+   2,
+   8
+  ],
+  "quotes": [
+   "metió los dedos bajo el tercer peldaño",
+   "La del hule mirando para fuera."
+  ],
+  "what": "Trampa: Clara sabe dónde está la llave porque se crió allí.",
+  "is_error": false,
+  "paras": [
+   "c02p022",
+   "c08p023"
+  ]
+ },
+ {
+  "id": "K12",
+  "case": 7,
+  "chapters": [
+   4
+  ],
+  "quotes": [
+   "Ya no sale el correo —dijo—. Ni mañana.",
+   "Tres toques es puerto cerrado."
+  ],
+  "what": "Trampa: Matías sabe que el puerto cierra por los toques de sirena.",
+  "is_error": false,
+  "paras": [
+   "c04p017",
+   "c04p019"
+  ]
+ },
+ {
+  "id": "K13",
+  "case": 10,
+  "chapters": [
+   1,
+   6,
+   7
+  ],
+  "quotes": [
+   "El viernes te lo pago todo, hasta la",
+   "Con la taquilla del sábado, lo primero."
+  ],
+  "what": "El sueldo atrasado de Nieves se promete, se aplaza y no se paga.",
+  "is_error": true,
+  "paras": [
+   "c01p017",
+   "c07p013"
+  ]
+ },
+ {
+  "id": "K14",
+  "case": 10,
+  "chapters": [
+   1
+  ],
+  "quotes": [
+   "estaba el revólver de la compañía: cachas de"
+  ],
+  "what": "Revólver descrito con detalle que nunca se usa.",
+  "is_error": true,
+  "paras": [
+   "c01p006"
+  ]
+ },
+ {
+  "id": "K15",
+  "case": 10,
+  "chapters": [
+   4,
+   6,
+   7,
+   9
+  ],
+  "quotes": [
+   "Mañana a las doce, en el faro.",
+   "El domingo, con la función hecha."
+  ],
+  "what": "La cita en el faro se aplaza y nunca ocurre.",
+  "is_error": true,
+  "paras": [
+   "c04p008",
+   "c07p007"
+  ]
+ },
+ {
+  "id": "K16",
+  "case": 10,
+  "chapters": [
+   4,
+   8
+  ],
+  "quotes": [
+   "SI SE LEVANTA EL TELÓN, ARDE EL TEATRO",
+   "Se levantó a las ocho y diez."
+  ],
+  "what": "La amenaza anónima no se cumple ni se aclara.",
+  "is_error": true,
+  "paras": [
+   "c04p006",
+   "c08p027"
+  ]
+ },
+ {
+  "id": "K17",
+  "case": 10,
+  "chapters": [
+   2
+  ],
+  "quotes": [
+   "¿Y ese quién es, Tobías? Tiene mi perfil."
+  ],
+  "what": "La pregunta sobre el hombre de la fotografía queda sin respuesta.",
+  "is_error": true,
+  "paras": [
+   "c02p028"
+  ]
+ },
+ {
+  "id": "K18",
+  "case": 10,
+  "chapters": [
+   1,
+   3,
+   7,
+   9
+  ],
+  "quotes": [
+   "Antes del estreno la tiene como nueva, doña",
+   "Mañana abre el almacén."
+  ],
+  "what": "La trampilla floja nunca se arregla pese a la promesa.",
+  "is_error": true,
+  "paras": [
+   "c01p013",
+   "c09p010"
+  ]
+ },
+ {
+  "id": "K19",
+  "case": 10,
+  "chapters": [
+   2,
+   7,
+   9
+  ],
+  "quotes": [
+   "El domingo, o el baúl se queda conmigo.",
+   "Esta noche el baúl ya puede estar en"
+  ],
+  "what": "La deuda de ochenta duros con la señora Baeza no se salda.",
+  "is_error": true,
+  "paras": [
+   "c02p002",
+   "c09p004"
+  ]
+ },
+ {
+  "id": "K20",
+  "case": 10,
+  "chapters": [
+   6,
+   8
+  ],
+  "quotes": [
+   "Cuatrocientos treinta duros. Todo lo vendido.",
+   "Clara miró otra vez el hueco, metió"
+  ],
+  "what": "El dinero robado no aparece ni se sabe quién lo cogió.",
+  "is_error": true,
+  "paras": [
+   "c06p001",
+   "c08p011"
+  ]
+ },
+ {
+  "id": "K21",
+  "case": 10,
+  "chapters": [
+   2,
+   9
+  ],
+  "quotes": [
+   "El domingo te escucho —dijo Remedios",
+   "El lunes con la cabeza en su sitio."
+  ],
+  "what": "La audición de Lucía se aplaza y no llega.",
+  "is_error": true,
+  "paras": [
+   "c02p007",
+   "c09p015"
+  ]
+ },
+ {
+  "id": "K22",
+  "case": 10,
+  "chapters": [
+   5,
+   6,
+   9
+  ],
+  "quotes": [
+   "No lo abras hasta que vuelvas a este",
+   "volvió a meterlo en el neceser"
+  ],
+  "what": "El sobre lacrado de Amalia sigue sin abrirse.",
+  "is_error": true,
+  "paras": [
+   "c05p011",
+   "c09p027"
+  ]
+ },
+ {
+  "id": "K23",
+  "case": 10,
+  "chapters": [
+   2,
+   8
+  ],
+  "quotes": [
+   "Antes del estreno las tiene usted.",
+   "unas tijeras de ojos dorados"
+  ],
+  "what": "Hilo cerrado: Julián devuelve las tijeras.",
+  "is_error": false,
+  "paras": [
+   "c02p016",
+   "c08p003"
+  ]
+ },
+ {
+  "id": "K24",
+  "case": 10,
+  "chapters": [
+   2,
+   7
+  ],
+  "quotes": [
+   "Antes del viernes tiene usted las siete nuevas",
+   "A las once estaban las siete candilejas puestas"
+  ],
+  "what": "Hilo cerrado: Tobías consigue las bombillas.",
+  "is_error": false,
+  "paras": [
+   "c02p012",
+   "c07p004"
+  ]
+ },
+ {
+  "id": "K25",
+  "case": 1,
+  "chapters": [
+   5
+  ],
+  "quotes": [
+   "Veinte años antes, en el invierno de 1979"
+  ],
+  "what": "Capítulo de analepsis colocado en quinto lugar.",
+  "is_error": false,
+  "paras": [
+   "c05p001"
+  ]
+ },
+ {
+  "id": "K26",
+  "case": 2,
+  "chapters": [
+   7
+  ],
+  "quotes": [
+   "La sala estaba llena. No cabía nadie en",
+   "Lo despertó la señora Baeza golpeando la puerta"
+  ],
+  "what": "Sueño del incendio contado como escena real.",
+  "is_error": false,
+  "paras": [
+   "c07p001",
+   "c07p002"
+  ]
+ },
+ {
+  "id": "K27",
+  "case": 4,
+  "chapters": [
+   5,
+   8
+  ],
+  "quotes": [
+   "Inesita, que te van a oír.",
+   "Vidal era el apellido de mi madre"
+  ],
+  "what": "Clara Vidal es un alias de Inés Pombo.",
+  "is_error": false,
+  "paras": [
+   "c05p005",
+   "c08p018"
+  ]
+ },
+ {
+  "id": "K28",
+  "case": 5,
+  "chapters": [
+   8
+  ],
+  "quotes": [
+   "Madre siempre la ponía hacia dentro."
+  ],
+  "what": "Se revela que Clara es la hija de Evaristo.",
+  "is_error": false,
+  "paras": [
+   "c08p023"
+  ]
+ },
+ {
+  "id": "K29",
+  "case": 9,
+  "chapters": [
+   6
+  ],
+  "quotes": [
+   "lo que Remedios le había gritado a Evaristo"
+  ],
+  "what": "Se alude a una bronca en el ensayo del miércoles que nunca se muestra.",
+  "is_error": true,
+  "paras": [
+   "c06p017"
+  ]
+ },
+ {
+  "id": "K30",
+  "case": 11,
+  "chapters": [
+   4
+  ],
+  "quotes": [
+   "Remdios le ofreció el dinero del billete"
+  ],
+  "what": "Errata en el nombre: «Remdios».",
+  "is_error": true,
+  "paras": [
+   "c04p004"
+  ]
+ },
+ {
+  "id": "K31",
+  "case": 12,
+  "chapters": [
+   3
+  ],
+  "quotes": [
+   "[revisar: ¿el barco correo sale martes o miércoles?"
+  ],
+  "what": "Nota de la autora o el autor olvidada en el texto.",
+  "is_error": true,
+  "paras": [
+   "c03p017"
+  ]
+ },
+ {
+  "id": "K32",
+  "case": 13,
+  "chapters": [
+   7
+  ],
+  "quotes": [
+   "A las siete probaron las luces. La viuda"
+  ],
+  "what": "Párrafo repetido dos veces seguidas.",
+  "is_error": true,
+  "paras": [
+   "c07p021",
+   "c07p022"
+  ]
+ },
+ {
+  "id": "K33",
+  "case": 14,
+  "chapters": [
+   6
+  ],
+  "quotes": [
+   "Yo sabía que aquella temporada acabaría mal"
+  ],
+  "what": "La narración pasa de tercera a primera persona.",
+  "is_error": true,
+  "paras": [
+   "c06p021"
+  ]
+ },
+ {
+  "id": "K34",
+  "case": 15,
+  "chapters": [
+   1,
+   8
+  ],
+  "quotes": [
+   "A los cincuenta y ocho años, Remedios",
+   "A sus cincuenta y un años, dijo"
+  ],
+  "what": "La edad de Remedios se contradice (58 y 51).",
+  "is_error": true,
+  "paras": [
+   "c01p003",
+   "c08p002"
+  ]
+ },
+ {
+  "id": "K35",
+  "case": 16,
+  "chapters": [
+   6
+  ],
+  "quotes": [
+   "Llevaban ya dos semanas largas en Puerto Calvo"
+  ],
+  "what": "Dos semanas en el pueblo cuando solo han pasado cuatro días.",
+  "is_error": true,
+  "paras": [
+   "c06p021"
+  ]
+ },
+ {
+  "id": "K99",
+  "case": "order",
+  "chapters": [
+   5,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9
+  ],
+  "quotes": [],
+  "what": "Orden real de la historia: la analepsis va primero.",
+  "is_error": false,
+  "paras": []
+ }
+]

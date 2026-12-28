@@ -1,0 +1,51 @@
+{"chapter": "c13", "title": "Final: la copia",
+ "pov": "first person: la narradora (nieta de la abuela)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c13p001-c13p010", "mode": "alternate", "note": "capítulo titulado 'Final' (regla: alternate); narrado como hecho, sin marca de sueño. La 'copia' se quema en c13p004"},
+  {"paras": "c13p011-c13p011", "mode": "hypothetical", "note": "'Si este es el final del libro': final propuesto, no ocurrido en el relato"},
+  {"paras": "c13p012-c13p014", "mode": "alternate", "note": "después de la muerte, visita al granero; mismo capítulo 'Final'"}
+ ],
+ "when": {"anchor": "la última tarde que grabaron; 'en abril' (muerte); 'a la mañana siguiente' (gabardina, pasado de la abuela); 'antes de volverme a Zaragoza' (después de la muerte)",
+          "relative": ["c13p001-c13p008 ocurren antes de la muerte en abril (c13p009). c13p010-c13p014 son posteriores a la muerte; la reflexión de c13p010 viene después de la visita al archivo que cuenta el capítulo 12."]},
+ "names": [
+  {"name": "mi abuela", "who": "la abuela (Pilar)", "para": "c13p001"},
+  {"name": "su madre", "who": "Amparo, probablemente (ver cap. 12)", "para": "c13p001"},
+  {"name": "su tío", "who": "tío de la abuela (sin nombre; podría ser el tío Julián del cap. 12, no se dice)", "para": "c13p002"},
+  {"name": "mi padre", "who": "el padre (Balta)", "para": "c13p012"},
+  {"name": "Candil", "who": "Candil", "para": "c13p007"}
+ ],
+ "reveals": [
+  {"para": "c13p004", "what": "La abuela quema la copia de la escritura de venta, la que guardaba la vendedora. Con eso ya no queda copia en casa: sólo el original en Huesca. Cambia cómo se lee la negativa de c12p013."}
+ ],
+ "knowledge": [
+  {"para": "c13p004", "who": "la narradora", "act": "knows", "what": "la abuela quemó el pliego"},
+  {"para": "c13p003", "who": "la abuela", "act": "knows", "what": "una persona puede firmar sin haber hecho lo firmado"},
+  {"para": "c13p010", "who": "la narradora", "act": "does not know", "what": "qué quiso decir la abuela al quemar la copia y dejar el original"},
+  {"para": "c13p002", "who": "el tío de la abuela", "act": "does not know", "what": "qué llevaba cosido en el forro de la gabardina"}
+ ],
+ "threads": [
+  {"para": "c13p001", "act": "opens", "what": "el costurero de la madre, sin abrir"},
+  {"para": "c13p002", "act": "opens", "what": "qué estaba cosido en el forro de la gabardina"},
+  {"para": "c13p003", "act": "opens", "what": "si la narradora va a mirar papeles"},
+  {"para": "c13p004", "act": "closes", "what": "si queda copia de la escritura de venta en casa: se quema"},
+  {"para": "c13p011", "act": "opens", "what": "final alternativo: la abuela muere delante de la lumbre"},
+  {"para": "c13p012", "act": "opens", "what": "la llave del arca, que no aparece"}
+ ],
+ "unshown": [
+  {"para": "c13p007", "what": "la tarde de los injertos, las abejas y los cuarenta y dos árboles"},
+  {"para": "c13p002", "what": "lo que estaba cosido en el forro de la gabardina"},
+  {"para": "c13p010", "what": "el original en Huesca (el archivo de protocolos, c12)"}
+ ],
+ "voice": [
+  {"who": "la abuela", "traits": "frases tajantes y sentenciosas ('los papeles no saben nada'; 'ahora fue como yo digo'); pide cosas con doble sentido; coloquial"},
+  {"who": "la narradora", "traits": "pocas frases; reticente; no pregunta ('no me atreví, o no quise')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c13p010", "what": "la copia quemada era de la vendedora (la abuela), pero en c12p013 la narradora dice que no ha cambiado nada de lo escrito: la quema no aparece en el libro de c12"},
+  {"para": "c13p012", "what": "la narradora busca la llave del arca y el padre dice que el arca nunca la tuvo: el texto no decide si la llave existió"},
+  {"para": "c13p007", "what": "Candil 'suma' una higuera a los cuarenta y dos árboles: la cuenta no cuadra con la del ceibo del cap. 12"},
+  {"para": "c13p001", "what": "el costurero es 'de su madre'; el cap. 12 lo atribuye a la bisabuela Amparo, sin decirlo aquí"},
+  {"para": "c13p011", "what": "el título 'Final' y c13p011 ('si este es el final') marcan que el capítulo es un final entre varios, no el único"}
+ ]}

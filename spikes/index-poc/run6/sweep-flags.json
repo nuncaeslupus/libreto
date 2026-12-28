@@ -1,0 +1,201 @@
+[
+ {
+  "entity": "miguel-rivera",
+  "paras": [
+   "c18p048",
+   "c16p171",
+   "c28p025"
+  ],
+  "what": "Miguel teme por «las tres casas que había heredado de su padre», pero en los demás pasajes su fortuna son «las dos casas», y son dos las que se subastan.",
+  "confidence": "high",
+  "batch": "b0"
+ },
+ {
+  "entity": "maximina",
+  "paras": [
+   "c01p012",
+   "c29p082"
+  ],
+  "what": "Los ojos de Maximina son «garzos» y más adelante «grandes ojos negros».",
+  "confidence": "high",
+  "batch": "b1"
+ },
+ {
+  "entity": "maximina",
+  "paras": [
+   "c07p055",
+   "c22p004",
+   "c29p086"
+  ],
+  "what": "Maximina fue colegiala en el convento de Vergara, pero después se dice que se educó en el convento de Azcoitia.",
+  "confidence": "high",
+  "batch": "b1"
+ },
+ {
+  "entity": "maximina",
+  "paras": [
+   "c02p083",
+   "c21p008",
+   "c29p065"
+  ],
+  "what": "Se dice que Maximina ya había cumplido veintidós años al llegar a la casa de Madrid, pero mucho después tiene diecisiete y va a cumplir dieciocho.",
+  "confidence": "high",
+  "batch": "b1"
+ },
+ {
+  "entity": "maximina",
+  "paras": [
+   "c02p040",
+   "c28p030"
+  ],
+  "what": "La noche del viaje de bodas es de enero, pero después Maximina recuerda que se casó una mañana de verano.",
+  "confidence": "high",
+  "batch": "b1"
+ },
+ {
+  "entity": "maximina",
+  "paras": [
+   "c16p001",
+   "c28p029"
+  ],
+  "what": "El parto empieza tras un paseo una noche de febrero, pero después se recuerda que el hijo nació una madrugada de noviembre.",
+  "confidence": "high",
+  "batch": "b1"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c02p083",
+   "c11p034",
+   "c21p008",
+   "c29p065"
+  ],
+  "what": "Maximina habría cumplido ya veintidós años al llegar a la casa, pero después tiene diecisiete y aún va a cumplir dieciocho.",
+  "confidence": "high",
+  "batch": "b2"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c28p030",
+   "c02p040"
+  ],
+  "what": "Maximina recuerda una mañana de verano como la de su boda, pero el viaje de recién casados es una noche de enero.",
+  "confidence": "high",
+  "batch": "b2"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c28p029",
+   "c16p001",
+   "c18p046"
+  ],
+  "what": "El hijo nace en una madrugada de noviembre, pero el parto ocurre a partir de un paseo nocturno de febrero.",
+  "confidence": "high",
+  "batch": "b2"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c28p069",
+   "c10p054",
+   "c18p004"
+  ],
+  "what": "El matrimonio de D. Bernardo duró veinte años según el narrador; antes él y Martina hablan de cuarenta.",
+  "confidence": "high",
+  "batch": "b2"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c19p002",
+   "c06p031",
+   "c26p058"
+  ],
+  "what": "Saavedra no había tenido más que dos lances de honor, pero se había batido más de una docena de veces (él dice catorce).",
+  "confidence": "high",
+  "batch": "b2"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c13p034"
+  ],
+  "what": "Saavedra suma sesenta y una injurias, pero las cifras que enumera dan setenta y una.",
+  "confidence": "medium",
+  "batch": "b2"
+ },
+ {
+  "entity": "alfonso-saavedra",
+  "paras": [
+   "c19p002",
+   "c06p031",
+   "c26p058"
+  ],
+  "what": "Saavedra no había tenido en toda su vida más que dos lances de honor, pero antes se dice que se había batido más de una docena de veces (él dice catorce).",
+  "confidence": "high",
+  "batch": "b3"
+ },
+ {
+  "entity": "julia-rivera",
+  "paras": [
+   "c22p065",
+   "c22p066",
+   "c25p071"
+  ],
+  "what": "En el viaje a Madrid, Miguel cavila sobre la fuga de Julia con D. Alfonso, pero el parte no la menciona y la fuga no ocurre hasta más adelante",
+  "confidence": "high",
+  "batch": "b4"
+ },
+ {
+  "entity": "julia-rivera",
+  "paras": [
+   "c13p034"
+  ],
+  "what": "Alfonso da un total de sesenta y un injurias, pero las cifras que enumera suman setenta y una",
+  "confidence": "high",
+  "batch": "b4"
+ },
+ {
+  "entity": "d-bernardo-rivera",
+  "paras": [
+   "c10p054",
+   "c28p069"
+  ],
+  "what": "D. Bernardo dice que se casó hace cuarenta años; al final el narrador habla de sus «veinte años de matrimonio».",
+  "confidence": "high",
+  "batch": "b6"
+ },
+ {
+  "entity": "juana",
+  "paras": [
+   "c07p029",
+   "c25p070"
+  ],
+  "what": "Juana «leía de corrido» y descifraba cartas y periódicos a sus compañeras; después, preguntada si sabe leer, responde que no.",
+  "confidence": "high",
+  "batch": "b7"
+ },
+ {
+  "entity": "el-nino-de-miguel-y-maximina",
+  "paras": [
+   "c18p046",
+   "c29p039"
+  ],
+  "what": "Los padrinos del niño fueron Enrique y Julita; más tarde se dice que sus padrinos son Mendoza y la señorita Filomena.",
+  "confidence": "high",
+  "batch": "b7"
+ },
+ {
+  "entity": "facundo-hojeda",
+  "paras": [
+   "c18p003",
+   "c10p067",
+   "c30p058"
+  ],
+  "what": "El boticario Hojeda se llama D. Fermín en c18p003, pero Facundo (D. Facundo) en el resto del libro",
+  "confidence": "high",
+  "batch": "b8"
+ }
+]

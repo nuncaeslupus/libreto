@@ -1,0 +1,85 @@
+{
+ "chapter": "c08",
+ "title": "Estreno",
+ "pov": "tercera persona, cambiante: Tobías en c08p009, c08p021 y c08p027-c08p028; el resto desde Remedios, Nieves, Julián, Evaristo o Matías",
+ "pov_slips": [
+  {"para": "c08p012", "what": "entra en la intención de Evaristo («Venía a desear suerte, que en el teatro se desea de otra manera»), algo que nadie en escena puede ver"},
+  {"para": "c08p006", "what": "resume la regla del teatro y el carácter de Matías («que no creía en nada») desde fuera de cualquier personaje"}
+ ],
+ "segments": [
+  {"paras": "c08p001-c08p029", "mode": "real", "note": "sábado del estreno, de las cinco a la función a las ocho y diez; sin marca de sueño o recuerdo"}
+ ],
+ "when": {
+  "anchor": "«El sábado» (c08p001); «A las cinco» (c08p001); «sin decir nada del viernes» (c08p002); «Quedaba media hora» (c08p007); «Se levantó a las ocho y diez» (c08p027)",
+  "relative": [
+   "ocurre el sábado, después del viernes de c07 y antes de cualquier domingo; la función del domingo prometida en c07 ya es este estreno",
+   "el puente sigue bajo el agua, como en c07p018 cuando se esperaba que se abriera"
+  ]
+ },
+ "names": [
+  {"name": "Lucía", "who": "Lucía, vendedora de entradas", "para": "c08p001"},
+  {"name": "Remedios", "who": "Remedios, actriz (viuda joven en la obra)", "para": "c08p002"},
+  {"name": "Nieves", "who": "Nieves, la sastra", "para": "c08p002"},
+  {"name": "la sastra", "who": "Nieves", "para": "c08p003"},
+  {"name": "Julián", "who": "Julián, actor (de marinero)", "para": "c08p003"},
+  {"name": "Matías", "who": "Matías, el que construye el faro de cartón", "para": "c08p006"},
+  {"name": "Clara", "who": "la muchacha que vuelve a la concha; Evaristo la llama Inés (¿nombre de pila?)", "para": "c08p007"},
+  {"name": "Inés", "who": "Clara (la misma muchacha que Evaristo llama así)", "para": "c08p013"},
+  {"name": "Tobías", "who": "Tobías, el apuntador", "para": "c08p009"},
+  {"name": "el viejo", "who": "Evaristo", "para": "c08p012"},
+  {"name": "padre", "who": "Evaristo, padre de la muchacha", "para": "c08p015"},
+  {"name": "Vidal", "who": "apellido de la madre de la muchacha en los carteles", "para": "c08p018"},
+  {"name": "la madre", "who": "unknown (madre de la muchacha, sin nombre dado)", "para": "c08p023"},
+  {"name": "el alcalde", "who": "el alcalde de c07", "para": "c08p029"}
+ ],
+ "reveals": [
+  {"para": "c08p015", "what": "la muchacha que el pueblo conoce como Clara es hija de Evaristo: «Buenas noches, padre». Cambia la escena de c07p005, donde Evaristo dice que nadie sabe nada de la familia."},
+  {"para": "c08p022", "what": "la llave hallada en la concha (c08p007) no es la de la caja, como creía Tobías, sino la de la puerta lateral que Evaristo guarda; la muchacha la ha usado para entrar."},
+  {"para": "c08p017", "what": "la muchacha estuvo fuera (en Barcelona, según se dijo) y ha vuelto, y su nombre de cartel es Vidal por la madre."}
+ ],
+ "knowledge": [
+  {"para": "c08p009", "who": "Tobías", "act": "learns", "what": "que la llave hallada en el hueco de la concha es la de su caja, por el cordel azul"},
+  {"para": "c08p011", "who": "Tobías", "act": "does not know", "what": "dónde está el dinero: en el hueco solo hay un programa de 1979 y un botón"},
+  {"para": "c08p015", "who": "Tobías", "act": "learns", "what": "que la muchacha es la hija de Evaristo"},
+  {"para": "c08p017", "who": "Evaristo", "act": "knows", "what": "que ella estaba en Barcelona y ha vuelto"},
+  {"para": "c08p021", "who": "Evaristo", "act": "knows", "what": "que Tobías tiene que ver con la llave (la mira acusador)"},
+  {"para": "c08p022", "who": "Evaristo", "act": "knows", "what": "que alguien ha tocado la llave de la puerta lateral y no estaba en su sitio"},
+  {"para": "c08p024", "who": "Remedios", "act": "knows", "what": "quién es la muchacha: lo oyó todo desde la puerta del camerino"},
+  {"para": "c08p025", "who": "Remedios", "act": "knows", "what": "que debía haber reconocido a la muchacha por sus manos"}
+ ],
+ "threads": [
+  {"para": "c08p004", "act": "opens", "what": "«Antes del estreno, lo dicho»: Julián trae algo prometido"},
+  {"para": "c08p005", "act": "closes", "what": "lo prometido por Julián: unas tijeras de ojos dorados, que Nieves prueba y se cuelga del cuello (no se dice que sea lo debido)"},
+  {"para": "c08p010", "act": "opens", "what": "el dinero robado: «¿Y el dinero?» sin respuesta"},
+  {"para": "c08p013", "act": "opens", "what": "la relación entre Evaristo y la muchacha, sin explicar"},
+  {"para": "c08p020", "act": "opens", "what": "la vuelta de la muchacha «antes de que se caiga» el teatro"},
+  {"para": "c08p022", "act": "opens", "what": "quién ha usado la llave de la puerta lateral y para qué"},
+  {"para": "c08p025", "act": "opens", "what": "el juicio de Remedios sobre la muchacha, «Debí mirarte las manos»"},
+  {"para": "c08p027", "act": "opens", "what": "la voz que sopló desde abajo a Remedios en el monólogo final, que no era la de Tobías"},
+  {"para": "c08p027", "act": "closes", "what": "la trampilla: aguantó porque Julián dio un rodeo cada vez"},
+  {"para": "c08p027", "act": "closes", "what": "el miedo al fuego de c07p001: no ardió nada"}
+ ],
+ "unshown": [
+  {"para": "c08p017", "what": "la estancia en Barcelona que se menciona"},
+  {"para": "c08p018", "what": "los muchos sitios en que estuvo la muchacha, sin contar"},
+  {"para": "c08p020", "what": "la visita anterior a la sala, que ella dice haber hecho"},
+  {"para": "c08p023", "what": "la costumbre de la madre con la llave, ya vista antes"},
+  {"para": "c08p025", "what": "un primer encuentro con la muchacha en que Remedios debió reconocerla"},
+  {"para": "c08p011", "what": "el programa de 1979, hallado en el hueco de la concha"}
+ ],
+ "voice": [
+  {"who": "Remedios", "traits": "vanidosa y seca («todavía podía hacer de viuda joven siempre que las candilejas no fueran demasiado sinceras»); frases cortas en la escena final («—Las manos —dijo—»)"},
+  {"who": "Julián", "traits": "tajante y de oficio: «—Antes del estreno, lo dicho.»; entra como si estuviera en escena («ya de marinero»)"},
+  {"who": "Evaristo", "traits": "lento y reprochador: «—Me dijeron que estabas en Barcelona.»; al hablar de la llave, da rodeos («—La llave de la puerta lateral —dijo al cabo—»)"},
+  {"who": "Clara / Inés", "traits": "evasiva, con respuestas cortas y punzantes («—Estaba en muchos sitios.»; «—He vuelto a ver esto antes de que se caiga.»); saluda con formalidad fría («—Buenas noches, padre.»)"},
+  {"who": "Nieves", "traits": "casi no habla: su silencio es el tono («sin decir nada del viernes»)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c08p007", "what": "la muchacha es Clara (así la llaman en c07 y aquí), pero Evaristo la llama Inés (c08p013): dos nombres para la misma persona, sin explicar"},
+  {"para": "c08p009", "what": "Tobías identifica la llave como la de su caja (cordel azul), y c08p022 dice que es la de la puerta lateral: la misma llave con dos identidades"},
+  {"para": "c08p021", "what": "Evaristo mira a Tobías como acusador por la llave, pero antes nadie ha dicho que Tobías la tuviera"},
+  {"para": "c08p027", "what": "la voz que rescató a Remedios desde abajo no tiene nombre: el texto no dice quién sopló"},
+  {"para": "c08p021", "what": "«Estos días» (c08p022): el texto no aclara desde cuándo la llave no está en su sitio, ni cuánto tiempo lleva la muchacha en el teatro"}
+ ]
+}

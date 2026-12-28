@@ -1,0 +1,61 @@
+{"chapter": "c14", "title": "Otro final: la voz",
+ "pov": "first person: la narradora (transcribe la cinta); dentro de la cinta, Pilar habla en primera persona",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c14p001-c14p001", "mode": "alternate", "note": "título 'Otro final' (regla: alternate); marco de la narradora"},
+  {"paras": "c14p002-c14p008", "mode": "told", "note": "la cinta: voz de Pilar entre comillas, en 'pon que...' (dictado)"},
+  {"paras": "c14p009-c14p011", "mode": "alternate", "note": "marzo, muerte, entierro y escucha de la cinta; narrado como hecho"},
+  {"paras": "c14p012-c14p012", "mode": "hypothetical", "note": "'Si este es el final del libro, se acaba con su voz...': final propuesto"},
+  {"paras": "c14p013-c14p014", "mode": "alternate", "note": "sobre de Amparo; c14p014 es un marcador de texto incompleto"}
+ ],
+ "when": {"anchor": "la última tarde que grabaron; 'a las siete' (la mañana de la firma); 'hace sesenta años' (el hijo); 'era marzo' (el ceibo); 'murió en abril'",
+          "relative": ["La firma de la venta ocurre antes de que Pilar conozca a Andrés (c14p004), es decir, cuando ella era soltera (cf. c12p009). La cinta es de la última tarde, anterior a la muerte en abril (c14p010)."]},
+ "names": [
+  {"name": "mi abuela", "who": "Pilar", "para": "c14p001"},
+  {"name": "mi madre", "who": "Amparo", "para": "c14p002"},
+  {"name": "el hijo de don Cosme", "who": "unknown (hijo de don Cosme, sin más datos)", "para": "c14p003"},
+  {"name": "De Julián", "who": "Julián", "para": "c14p005"},
+  {"name": "mi padre", "who": "el padre (Balta)", "para": "c14p010"},
+  {"name": "alguien de la residencia", "who": "unknown", "para": "c14p010"}
+ ],
+ "reveals": [
+  {"para": "c14p002", "what": "Pilar pide que se ponga que no tuvo anginas aquel día: el relato de las anginas (c12p011) era una invención suya."},
+  {"para": "c14p003", "what": "Pilar firmó la venta a sabiendas y por dinero: para Huesca, la pensión, el título y el barco; y para que Candil no acabara en la calle."},
+  {"para": "c14p006", "what": "Pilar le dijo a su madre que la había vendido ella; Amparo cerró el asunto con 'bueno'."}
+ ],
+ "knowledge": [
+  {"para": "c14p003", "who": "Pilar", "act": "knows", "what": "la cifra exacta de la venta"},
+  {"para": "c14p006", "who": "Amparo", "act": "learns", "what": "que Pilar había firmado la venta"},
+  {"para": "c14p010", "who": "el padre", "act": "does not know", "what": "quién era el señor del abrigo oscuro"},
+  {"para": "c14p011", "who": "la narradora", "act": "learns", "what": "que la versión de la cinta no coincide con la que Pilar contaba antes"}
+ ],
+ "threads": [
+  {"para": "c14p001", "act": "opens", "what": "la cinta: lo que Pilar pide que no se borre"},
+  {"para": "c14p006", "act": "opens", "what": "qué quiere decir 'desde aquella noche fue ella'"},
+  {"para": "c14p010", "act": "opens", "what": "el señor mayor del abrigo oscuro en el entierro"},
+  {"para": "c14p012", "act": "opens", "what": "el sentido de la frase: aquello era la verdad (cuadernos, corregidos)"},
+  {"para": "c14p013", "act": "opens", "what": "el sobre de Amparo, cerrado"}
+ ],
+ "unshown": [
+  {"para": "c14p014", "what": "la tarde de Barbastro, que Pilar nombró dos veces sin explicar"},
+  {"para": "c14p004", "what": "cómo conoció Pilar a Andrés en la ventanilla del banco"},
+  {"para": "c14p012", "what": "los cuadernos de Pilar, que no se muestran"}
+ ],
+ "voice": [
+  {"who": "Pilar (en la cinta)", "traits": "oral y dictada ('pon que...'); directa y sin titubeos, con cifras exactas; dura consigo misma y sin repetir las frases de versiones anteriores"},
+  {"who": "Amparo", "traits": "pregunta tres veces antes de dejar ir; corrige hasta los céntimos; sentencia con 'bueno'"},
+  {"who": "Julián", "traits": "grita un poco y pide lo suyo (según Pilar)"},
+  {"who": "la narradora", "traits": "transcribe 'como suena' quitando toses; pregunta si quiere agua; escueta"}
+ ],
+ "draft": [
+  {"para": "c14p014", "what": "marcador '[XXX aquí falta contar lo de la tarde de Barbastro]': texto pendiente"},
+  {"para": "c14p012", "what": "'Si este es el final del libro': el propio texto propone este final como opción entre varios"}
+ ],
+ "oddities": [
+  {"para": "c14p002", "what": "la cinta niega las anginas que la narradora 'apuntó todo' en c12p011: contradicción central entre dos fuentes del mismo libro"},
+  {"para": "c14p009", "what": "el ceibo 'colorado' en marzo; en c12p005 es rojo en junio y en c13p013 sin hojas en primavera: fecha inconsistente"},
+  {"para": "c14p006", "what": "'desde aquella noche fue ella': el sujeto (¿Amparo? ¿Pilar?) no queda claro"},
+  {"para": "c14p008", "what": "'No pidas que la perdone nadie, porque no hizo nada': el 'la' no tiene antecedente claro"},
+  {"para": "c14p003", "what": "'para el barco': no se dice si es el barco de El Pardal (cap. 11) u otro"},
+  {"para": "c14p013", "what": "'Mi abuela tuvo un hijo hace sesenta años' no nombra al hijo; se deduce Balta, pero el texto no lo dice"}
+ ]}

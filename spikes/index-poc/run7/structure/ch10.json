@@ -1,0 +1,70 @@
+{"chapter": "c10", "title": "Vuelve el Pardal (otra manera)",
+ "pov": "first person: la narradora (en la cocina y el cuarto de la casa; no ve el taxi desde dentro)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c10p001", "mode": "alternate", "note": "anotación de autor entre corchetes ('repasar... no sé si va esta o la de las fiestas'); no es narración"},
+  {"paras": "c10p002-c10p009", "mode": "alternate", "note": "el título marca versión alternativa ('otra manera'); la llegada nocturna del tío"},
+  {"paras": "c10p010", "mode": "alternate", "note": "escena de la cocina; contiene un sueño del tío (ver segmento siguiente)"},
+  {"paras": "c10p010", "mode": "dream", "note": "el tío cuenta que ha soñado muchas veces con la escopeta y el abuelo en el día de la boda de la madre"},
+  {"paras": "c10p011-c10p012", "mode": "alternate", "note": "reparto y testamento no dichos; primer contacto con la narradora"},
+  {"paras": "c10p013", "mode": "alternate", "note": "salto a la visita siguiente: 'Volvió la víspera de las fiestas del año siguiente'; la narradora avisa de que mezclaría las cosas"},
+  {"paras": "c10p014", "mode": "alternate", "note": "comentario de la narradora sobre las dos versiones del regreso"},
+  {"paras": "c10p015", "mode": "alternate", "note": "la promesa del forro de la gabardina"}
+ ],
+ "when": {"anchor": "'una noche de finales de septiembre'; 'la víspera de las fiestas del año siguiente'; 'antes de que acabara el año'; 'llevaba seis años muerta'; 'veinte años'",
+          "relative": ["El regreso ocurre en otoño, tras la muerte de la abuela (hace seis años) y con el abuelo ya muerto.", "El texto anuncia un segundo regreso en las fiestas del año siguiente, que la narradora llama 'mezclar las cosas': el orden de los regresos no está fijado.", "La promesa de enseñar algo antes de que acabe el año es el plazo de la escena."]},
+ "names": [
+  {"name": "Pilar", "who": "no es personaje: nombre en la anotación del autor (c10p001)", "para": "c10p001"},
+  {"name": "Nuria", "who": "no es personaje: nombre en la anotación del autor (c10p001)", "para": "c10p001"},
+  {"name": "Che, Candil", "who": "el tío (Candil es el destinatario)", "para": "c10p006"},
+  {"name": "la piba", "who": "la narradora (en boca del tío)", "para": "c10p011"},
+  {"name": "una mujer", "who": "la narradora (en boca del tío)", "para": "c10p012"},
+  {"name": "hermana recién casada", "who": "la madre (implicado por el tío)", "para": "c10p012"},
+  {"name": "la niña", "who": "unknown (hija de Celina, implicado)", "para": "c10p010"},
+  {"name": "el Pardal", "who": "el tío (mi tío, el regresado)", "para": "c10p002"}
+ ],
+ "reveals": [
+  {"para": "c10p013", "what": "la narradora dice que hay una segunda vuelta del tío, en las fiestas del año siguiente, y que contar las dos mezcla las cosas: el regreso de septiembre no es el único, y lo que parecía la primera vuelta puede ser la segunda"}
+ ],
+ "knowledge": [
+  {"para": "c10p005", "who": "Candil", "act": "does not know", "what": "al principio no reconoce al hombre del portal"},
+  {"para": "c10p008", "who": "Candil", "act": "learns", "what": "que el visitante es el Pardal"},
+  {"para": "c10p010", "who": "el Pardal", "act": "acts on", "what": "pregunta por la abuela como si no supiera que ha muerto"},
+  {"para": "c10p010", "who": "el Pardal", "act": "knows", "what": "que el abuelo ha muerto"},
+  {"para": "c10p011", "who": "el Pardal", "act": "knows", "what": "que los almendros son de la narradora, aunque nadie le ha hablado del testamento"},
+  {"para": "c10p014", "who": "la madre", "act": "knows", "what": "que el tío vuelve cuantas veces haga falta"},
+  {"para": "c10p014", "who": "la narradora", "act": "does not know", "what": "cuál de las dos vueltas es la que cuenta"}
+ ],
+ "threads": [
+  {"para": "c10p002", "act": "closes", "what": "la espera del regreso del tío: llega sin aviso"},
+  {"para": "c10p011", "act": "opens", "what": "el reparto y el testamento, que la madre quiere explicar y el tío no deja"},
+  {"para": "c10p010", "act": "opens", "what": "el sueño de la escopeta: el abuelo y la boda de la madre"},
+  {"para": "c10p012", "act": "opens", "what": "el pañuelo anudado con semillas, sin explicación"},
+  {"para": "c10p013", "act": "opens", "what": "la segunda vuelta, en las fiestas del año siguiente"},
+  {"para": "c10p015", "act": "opens", "what": "lo cosido en el forro de la gabardina, que hará la vida de la narradora más fácil"}
+ ],
+ "unshown": [
+  {"para": "c10p010", "what": "las fábricas y Celina, de las que no habla el tío, no mostradas"},
+  {"para": "c10p010", "what": "la boda de la madre, en el sueño del tío, no mostrada"},
+  {"para": "c10p011", "what": "el reparto y el testamento, de los que la madre quería hablar, no mostrados"},
+  {"para": "c10p013", "what": "la visita a la villa y el traje, no mostrados"},
+  {"para": "c10p014", "what": "la primera versión del regreso, escrita antes, no presente"}
+ ],
+ "voice": [
+  {"who": "el Pardal", "traits": "voseo rioplatense ('Che, Candil, ¿no me conocés?', 'Dejame comer', 'contés'); habla de sí en modo fanfarrón; 'la piba' como apodo"},
+  {"who": "Candil", "traits": "catchphrase 'Ojo al parche!'; humor seco; el candil y el nombre como juego ('por una vez le cuadraba el nombre')"},
+  {"who": "la madre", "traits": "parca: pocas palabras, gestos ('no lo abrazó', 'le preguntó si había cenado')"},
+  {"who": "la narradora", "traits": "reflexiva y metanarrativa ('más verdad de zapatos', 'eso ya sería mezclar las cosas'); compara versiones de su propio relato"}
+ ],
+ "draft": [
+  {"para": "c10p001", "what": "anotación del autor entre corchetes con nombres de personas reales ('Pilar, repasar', 'Preguntar a Nuria'): debe quitarse antes de publicar"},
+  {"para": "c10p014", "what": "comentario dentro del relato sobre las dos versiones del regreso: no sabe cuál es la canónica; el título ('otra manera') lo confirma como versión alternativa"},
+  {"para": "c10p013", "what": "la narradora anota que contar la segunda vuelta 'sería mezclar las cosas': la frase sirve de aviso de versión, no de error"}
+ ],
+ "oddities": [
+  {"para": "c10p011", "what": "'Son de la piba, ya sé' y, en la misma frase, 'Nadie le había dicho todavía una palabra del testamento': el tío sabe del reparto de los almendros sin que nadie se lo haya dicho"},
+  {"para": "c10p002", "what": "el regreso de finales de septiembre se describe como único; c10p013 añade otra llegada en las fiestas del año siguiente"},
+  {"para": "c10p010", "what": "el tío pregunta por la abuela como si no supiera que murió, pero nombra al abuelo sabiendo que murió; la actuación de ignorancia no queda explicada"},
+  {"para": "c10p014", "what": "la narradora dice que la primera versión tenía 'más gente y más sol': el texto no dice cuál de las dos es la canónica"},
+  {"para": "c10p012", "what": "el tío dice que dejó una 'hermana recién casada' hace veinte años: la fecha del matrimonio de la madre no está en el capítulo para comprobarlo"}
+ ]}

@@ -1,0 +1,69 @@
+{"chapter": "c02", "title": "La pensión Baeza",
+ "pov": "tercera persona: mirada de Tobías Ferrán, con cambios de foco puntuales a Clara, Julián y Nieves",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c02p001-c02p030", "mode": "real", "note": "continuidad de la llegada: la misma noche del lunes (cena, pensión y teatro); no hay marcas de sueño, recuerdo ni cambio de modo"}
+ ],
+ "when": {"anchor": "«hasta final de semana» (c02p001); «El domingo» (c02p002, pago de la deuda y escucha de Remedios); «Antes del viernes» (c02p012, bombillas); «A las once» (c02p020, la noche)",
+          "relative": ["La escena ocurre la noche de la llegada, después de c01p025 y antes del estreno del sábado; el pago del domingo y la escucha de Remedios quedan después del estreno (c02p007)."]},
+ "names": [
+  {"name": "la señora Baeza", "who": "la dueña de la pensión (nombre: señora Baeza)", "para": "c02p001"},
+  {"name": "don Evaristo Pombo", "who": "Evaristo Pombo, dueño del teatro", "para": "c02p004"},
+  {"name": "el dueño", "who": "Evaristo Pombo", "para": "c02p014"},
+  {"name": "Lucía, la de la taquilla", "who": "Lucía", "para": "c02p005"},
+  {"name": "el viejo", "who": "unknown", "para": "c02p021"},
+  {"name": "el hombre joven con frac y sombrero de copa", "who": "unknown", "para": "c02p027"},
+  {"name": "la conservera", "who": "unknown", "para": "c02p013"},
+  {"name": "la madre de Julián", "who": "madre de Julián (en el hospital; sin nombre)", "para": "c02p018"}
+ ],
+ "reveals": [
+  {"para": "c02p027", "what": "en el camerino principal hay una fotografía de un hombre que «no era de la compañía», y Julián dice que «tiene mi perfil»: el galán se parece al retratado"},
+  {"para": "c02p022", "what": "Clara sabe dónde está una llave oculta bajo el tercer peldaño de la escalinata lateral: conocía el teatro antes de llegar"}
+ ],
+ "knowledge": [
+  {"para": "c02p005", "who": "Evaristo Pombo", "act": "knows", "what": "que Lucía lo sabe todo de la sala"},
+  {"para": "c02p006", "who": "Lucía", "act": "knows", "what": "el monólogo de la viuda, del segundo acto, de memoria; nadie se lo ha escuchado entero"},
+  {"para": "c02p013", "who": "Evaristo Pombo", "act": "knows", "what": "que el turno de noche de la conservera ha vaciado los bailes del pueblo"},
+  {"para": "c02p018", "who": "Nieves Arce", "act": "knows", "what": "que la madre de Julián está en el hospital"},
+  {"para": "c02p020", "who": "Tobías Ferrán", "act": "learns", "what": "que Evaristo se llevó puesta la llave de la puerta lateral"},
+  {"para": "c02p022", "who": "Clara Vidal", "act": "acts on", "what": "saca la llave escondida bajo el tercer peldaño sin consultar a nadie"},
+  {"para": "c02p024", "who": "Tobías Ferrán", "act": "does not know", "what": "cómo sabe Clara que la llave está ahí"},
+  {"para": "c02p025", "who": "Clara Vidal", "act": "does not know", "what": "(no explica) — responde con una norma general, «En los teatros siempre hay una»"},
+  {"para": "c02p027", "who": "Julián Ossorio", "act": "knows", "what": "que se parece al hombre de la fotografía («Tiene mi perfil»)"},
+  {"para": "c02p029", "who": "Tobías Ferrán", "act": "knows", "what": "quién es el hombre de la fotografía, o cree reconocerlo: se queda mirándola largo rato y no lo dice"}
+ ],
+ "threads": [
+  {"para": "c02p001", "act": "opens", "what": "deuda de ochenta duros de Tobías con la pensión, fiada hasta final de semana"},
+  {"para": "c02p002", "act": "opens", "what": "amenaza: «o el baúl se queda conmigo» si no paga el domingo"},
+  {"para": "c02p007", "act": "opens", "what": "Remedios escuchará el monólogo de Lucía el domingo, después de la primera función"},
+  {"para": "c02p010", "act": "opens", "what": "de las doce candilejas funcionan cinco; el teatro necesita siete bombillas"},
+  {"para": "c02p012", "act": "opens", "what": "Tobías promete las siete bombillas antes del viernes"},
+  {"para": "c02p014", "act": "opens", "what": "las tijeras de ojos dorados de la madre de Nieves: «Me las devuelves», que Julián promete antes del estreno"},
+  {"para": "c02p018", "act": "opens", "what": "Julián necesita irse unos días por su madre; Nieves ofrece hablar con Remedios y él lo aparta"},
+  {"para": "c02p020", "act": "opens", "what": "Tobías ha dejado el libreto en el teatro y no tiene la llave de la puerta lateral"},
+  {"para": "c02p022", "act": "opens", "what": "la llave escondida bajo el tercer peldaño: quién la puso ahí y cómo lo sabe Clara"},
+  {"para": "c02p027", "act": "opens", "what": "la fotografía del hombre de frac y sombrero de copa en el camerino: quién es y por qué está allí"},
+  {"para": "c02p027", "act": "closes", "what": "el libreto está en la concha del apuntador, con las páginas onduladas"}
+ ],
+ "unshown": [
+  {"para": "c02p026", "what": "Matías ha tropezado dos veces en el escalón del pasillo por la tarde, «ese en el que Matías había tropezado dos veces por la tarde»"},
+  {"para": "c02p018", "what": "el ingreso de la madre de Julián en el hospital, que solo se conoce por la frase de Nieves"},
+  {"para": "c02p013", "what": "la llegada del turno de noche de la conservera, que cerró los bailes de Puerto Calvo"},
+  {"para": "c02p002", "what": "las otras cuentas que Tobías y otros cómicos han apuntado antes en la pared de la cocina"}
+ ],
+ "voice": [
+  {"who": "la señora Baeza", "traits": "seca y comercial; frases cortas con amenaza de embargo («o el baúl se queda conmigo»)"},
+  {"who": "Evaristo Pombo", "traits": "lento, medido, con economía de palabras («hablaba como si cada frase le costara dinero»); dice cosas sin gracia"},
+  {"who": "Lucía", "traits": "entusiasta y atropellada; se pone colorada y habla de su monólogo sin pausa"},
+  {"who": "Remedios Alcázar", "traits": "tajante y breve; cierra las conversaciones con normas («Yo no digo las cosas dos veces»)"},
+  {"who": "Julián Ossorio", "traits": "evasivo y frívolo; responde con desgana («ya se arreglaría») y preguntas ligeras («¿Y ese quién es, Tobías?»)"},
+  {"who": "Nieves Arce", "traits": "cálida pero directa; llama «hijo» a Julián y advierte de sus cosas («Me las devuelves»)"},
+  {"who": "Tobías Ferrán", "traits": "formal con los patronos (usted), con frases de promesa («Yo me encargo»); cortante al final («Vámonos, que es tarde»)"},
+  {"who": "Clara Vidal", "traits": "reticente; responde con frases generales que no dan datos («En los teatros siempre hay una»)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c02p021", "what": "Tobías propone «despertar al viejo» para entrar en el teatro, pero Evaristo acaba de salir del comedor (c02p013) y no se describe a ningún «viejo» en el teatro; no está claro a quién se refiere"},
+  {"para": "c02p013", "what": "Evaristo paga un café que nadie le ha cobrado; es una acción sin explicar"}
+ ]
+}
