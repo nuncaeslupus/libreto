@@ -1,0 +1,88 @@
+{"chapter": "c09", "title": "IX",
+ "pov": "first person: Margarida",
+ "pov_slips": [
+  {"para": "c09p049", "what": "o narrador diz o que o burriqueiro sente (não se julgando já em segurança), o que quem está na cozinha não pode saber"},
+  {"para": "c09p062", "what": "dentro do conto de Quiteria, o narrador descreve o receio interior de João (continha o receio involuntario): quem conta não estava lá"},
+  {"para": "c09p064", "what": "dentro do conto, o pensamento de João (sentiu um calafrio, tomou animo) é contado por quem não o podia ver"}
+ ],
+ "segments": [
+  {"paras": "c09p001-c09p055", "mode": "real", "note": "cena presente à chegada: Maria do Rosario, D. Antonia, a cozinha e o lume; nenhuma marca de sonho ou de relato"},
+  {"paras": "c09p056", "mode": "told", "note": "Quiteria começa a contar a história do pai de fr. João: 'Pois o pae de fr. João era aqui um lavrador...'"},
+  {"paras": "c09p057-c09p064", "mode": "told", "note": "o conto de Quiteria, com aspas de abertura « em cada parágrafo e sem fecho; corta em 'Abriu-se a porta e...»'"},
+  {"paras": "c09p065-c09p066", "mode": "real", "note": "a porta da cozinha abre-se com estrondo: volta o presente"}
+ ],
+ "when": {"anchor": "'Era no verão' (c09p061, no conto); 'chegou o tempo das sementeiras' (c09p057); 'Morreu, ha pouco, em Bellas' (c09p051); 'noite de temporal' e 'noite como esta de hoje' (c09p061), a noite presente",
+  "relative": ["A cena presente é a noite da chegada, depois de passarem o fundo da escada (c09p009) e antes de a porta se abrir (c09p065); a tempestade já está em curso.",
+   "O conto passa-se antes, numa noite de verão, quando João ainda vivia na casinha das fazendas; fr. João morreu há pouco (c09p051), logo o conto é anterior ao presente."]},
+ "names": [
+  {"name": "Margarida", "who": "a narradora, a 'Lisboeta'", "para": "c09p009"},
+  {"name": "D. Margarida, Castellã de Solar de ***", "who": "a narradora, apresentada pelos guias como a nova senhora", "para": "c09p028"},
+  {"name": "D. Antonia / D. Antoninha", "who": "tia de Claudio, a senhora que viaja com a narradora", "para": "c09p002"},
+  {"name": "Maria do Rosario", "who": "criada antiga de D. Antonia, que as recebe", "para": "c09p002"},
+  {"name": "Claudiosinho / o sobrinho", "who": "Claudio, sobrinho de D. Antonia e marido da narradora", "para": "c09p006"},
+  {"name": "a boa velha / tia Quiteria", "who": "Quiteria, a oráculo da aldeia, que conta a história", "para": "c09p041"},
+  {"name": "Annica", "who": "criada que fala em voz baixa com a narradora", "para": "c09p040"},
+  {"name": "o burriqueiro", "who": "o arrieiro que come na cozinha", "para": "c09p027"},
+  {"name": "padre fr. João", "who": "o filho do usurário, depois frade; morreu há pouco em Bellas", "para": "c09p050"},
+  {"name": "o nosso João", "who": "fr. João quando era jovem, no conto", "para": "c09p057"},
+  {"name": "o pae de fr. João / o usurario", "who": "o pai de fr. João, que foi engordando as suas terras à custa dos vizinhos", "para": "c09p056"},
+  {"name": "o finado", "who": "unknown", "para": "c09p058"},
+  {"name": "o conde de Pombeiro", "who": "dono da capela de Bellas onde aparece uma alma", "para": "c09p043"}
+ ],
+ "reveals": [
+  {"para": "c09p028", "what": "os guias apresentam a narradora como a nova senhora, D. Margarida, Castellã de Solar; isto não bate com a 'mulher do sobrinho' de c09p004, e relê a cena da chegada"},
+  {"para": "c09p056", "what": "fr. João é filho de um usurário que enriqueceu à custa dos vizinhos; isto dá a razão de ele se ter feito frade (c09p052) e relê a sua figura"}
+ ],
+ "knowledge": [
+  {"para": "c09p012", "who": "Maria do Rosario", "act": "does not know", "what": "que as senhoras viessem nesse dia"},
+  {"para": "c09p028", "who": "os guias (os criados que trouxeram a narradora)", "act": "knows", "what": "que a narradora é a nova senhora, D. Margarida, Castellã de Solar"},
+  {"para": "c09p043", "who": "Quiteria", "act": "knows", "what": "que aparece uma alma do outro mundo na capela do conde de Pombeiro, em Bellas"},
+  {"para": "c09p051", "who": "os aldeãos", "act": "knows", "what": "que fr. João morreu há pouco em Bellas"},
+  {"para": "c09p052", "who": "Quiteria", "act": "knows", "what": "o motivo por que fr. João se fez frade, por tê-lo conhecido de pequeno"},
+  {"para": "c09p056", "who": "João", "act": "does not know", "what": "a verdade sobre as fazendas do pai; sempre suspeitara que eram calumnias e invejas"},
+  {"para": "c09p058", "who": "os trabalhadores", "act": "learns", "what": "que de noite se ouve arrastar de cadeias e que o finado arrasta o marco pelo campo"},
+  {"para": "c09p060", "who": "João", "act": "acts on", "what": "decide passar a noite sozinho em casa para provar que as histórias são mentiras"}
+ ],
+ "secrets": [
+  {"para": "c09p058", "what": "o finado que arrasta o marco de noite pelo campo, visto por um trabalhador que espreitou", "seen_by": ["um dos trabalhadores"]},
+  {"para": "c09p056", "what": "o pai de fr. João vai alargando o marco das suas terras, ano após ano, sem que os vizinhos o possam demandar", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c09p051", "who": "fr. João", "change": "dies"},
+  {"para": "c09p056", "who": "o pai de fr. João (o usurário)", "change": "dies"},
+  {"para": "c09p056", "who": "o vizinho que foi roubado nas terras", "change": "is ruined"}
+ ],
+ "recalls": [
+  {"para": "c09p006", "who": "Maria do Rosario", "of": "a infância de Claudio, que ela carregava ao colo", "says": "ela andava com Claudio ao colo quando ele era pequeno"},
+  {"para": "c09p007", "who": "D. Antonia", "of": "a mesma infância de Claudio", "says": "nesse tempo quem era criança era ela, não Maria"},
+  {"para": "c09p046", "who": "um trabalhador velho", "of": "a crença sobre os mortos em noites de temporal", "says": "os finados saem do túmulo quando o trovão os acorda; o gemer do vento é o suspirar dos mortos"},
+  {"para": "c09p052", "who": "Quiteria", "of": "a juventude de fr. João, que foi pequeno da sua criação", "says": "fez muitas travessuras quando o pai ainda era vivo"}
+ ],
+ "threads": [
+  {"para": "c09p013", "act": "opens", "what": "as bagagens ainda não chegaram: 'E o que havemos de fazer?'"},
+  {"para": "c09p028", "act": "opens", "what": "a identidade atribuída à narradora (D. Margarida, Castellã de Solar) fica por explicar"},
+  {"para": "c09p043", "act": "opens", "what": "a alma que aparece na capela do conde de Pombeiro, em Bellas"},
+  {"para": "c09p058", "act": "opens", "what": "o finado que arrasta o marco e as correntes à noite"},
+  {"para": "c09p060", "act": "opens", "what": "João vai passar a noite sozinho em casa: a aposta ainda não foi cumprida"},
+  {"para": "c09p064", "act": "opens", "what": "a porta que João ia abrir: o conto corta antes de se saber o que está do outro lado"}
+ ],
+ "unshown": [
+  {"para": "c09p002", "what": "a viagem e a cavalgadura que trouxeram as senhoras, de que D. Antonia se apeia; não é mostrada"},
+  {"para": "c09p033", "what": "os 'maus agoiros' da viagem e da chegada, que a narradora menciona sem os mostrar"}
+ ],
+ "voice": [
+  {"who": "Margarida (narradora)", "traits": "prosa romântica e ornamentada, de século XIX, com exclamações e comparações ('uma imagem', 'auréola sobrenatural'); fala cortês e sorridente, com respostas curtas"},
+  {"who": "D. Antonia", "traits": "altiva e seca ('Faça o que quizer', 'seccamente'); trata a criada por 'você' e corta-a com ordens"},
+  {"who": "Maria do Rosario", "traits": "lisonjeira e servil: 'Ai! minha senhora', 'Senhor!', 'Deus a fade bem'; emenda-se depressa e pensa pouco antes de falar"},
+  {"who": "Quiteria", "traits": "voz de autoridade e de conto: 'Mas és uma tola', 'gente de sabedoria'; invoca Nosso Senhor e pára para trabalhar o fuso com 'continuou'"},
+  {"who": "Annica", "traits": "travessa e sussurrante: fala de olhos baixos, com um sorriso malicioso"},
+  {"who": "o burriqueiro", "traits": "tosco e comilão; fala de boca cheia"}
+ ],
+ "draft": [
+  {"para": "c09p014", "what": "fala interrompida no meio: 'Mas isso não é...' (frase cortada)"},
+  {"para": "c09p064", "what": "o conto corta a meio: 'Abriu-se a porta e...»' (corte intencional, mas a frase não acaba)"}
+ ],
+ "oddities": [
+  {"para": "c09p004", "what": "a narradora é 'a mulher de meu sobrinho' (Claudio), mas em c09p028 os guias a apresentam como 'D. Margarida, Castellã de Solar': duas identidades que não batem"},
+  {"para": "c09p007", "what": "D. Antonia diz que era criança quando Maria já carregava Claudio ao colo: a idade de tia e sobrinho não fica clara"}
+ ]}

@@ -1,0 +1,237 @@
+{
+ "chapter": "c21",
+ "title": "# XXI",
+ "pov": "third person: Guy (the table scene is given from outside, then from Guy's view from c21p056)",
+ "pov_slips": [
+  {
+   "para": "c21p005-c21p043",
+   "what": "the table dialogue, which Guy cannot have heard, is given in full"
+  }
+ ],
+ "segments": [
+  {
+   "paras": "c21p001-c21p002",
+   "mode": "told",
+   "note": "general description of the restaurant in the narrator's present"
+  },
+  {
+   "paras": "c21p003-c21p044",
+   "mode": "real",
+   "note": "the quarrel at the table; no one in the chapter witnesses it except the two"
+  },
+  {
+   "paras": "c21p045-c21p055",
+   "mode": "real",
+   "note": "Guy and the waiter in the common room; the waiter tells of Mawbray"
+  },
+  {
+   "paras": "c21p056-c21p059",
+   "mode": "real",
+   "note": "Guy waits on the quay, then sees the couple leave"
+  }
+ ],
+ "when": {
+  "anchor": "'à partir de sept heures' (c21p003); 'tout à l'heure' (c21p005); 'vous ne vous marierez pas demain' (c21p015); 'Au bout d'une heure' (c21p057)",
+  "relative": [
+   "The quarrel happens after the couple have dined and before they leave, so the same evening as the dinner.",
+   "The waiter says Mawbray's marriage is near (c21p052), so this scene comes before the wedding."
+  ]
+ },
+ "names": [
+  {
+   "name": "l'Anglais",
+   "who": "lord Mawbray",
+   "para": "c21p044"
+  },
+  {
+   "name": "milord",
+   "who": "lord Mawbray",
+   "para": "c21p050"
+  },
+  {
+   "name": "la dame",
+   "who": "madame Hémery",
+   "para": "c21p004"
+  },
+  {
+   "name": "la petite dame",
+   "who": "madame Hémery",
+   "para": "c21p050"
+  },
+  {
+   "name": "cet ami d'enfance",
+   "who": "Guy",
+   "para": "c21p037"
+  },
+  {
+   "name": "M. Guy",
+   "who": "Guy",
+   "para": "c21p038"
+  },
+  {
+   "name": "un mendiant qui n'a que son nom",
+   "who": "Guy",
+   "para": "c21p038"
+  },
+  {
+   "name": "monsieur",
+   "who": "Vieuvicq",
+   "para": "c21p054"
+  },
+  {
+   "name": "elle (la femme convoitée)",
+   "who": "unknown",
+   "para": "c21p038"
+  },
+  {
+   "name": "sa future",
+   "who": "unknown",
+   "para": "c21p054"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c21p059",
+   "what": "Guy's 'Pauvre Jeanne' implies that the woman Mawbray wants ('elle', 'cette femme') is Jeanne"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c21p053",
+   "who": "Vieuvicq",
+   "act": "learns",
+   "what": "that Mawbray is about to marry"
+  },
+  {
+   "para": "c21p047",
+   "who": "le garçon",
+   "act": "knows",
+   "what": "Guy, from past visits"
+  },
+  {
+   "para": "c21p041",
+   "who": "madame Hémery",
+   "act": "acts on",
+   "what": "her hold over Mawbray through his letters"
+  },
+  {
+   "para": "c21p042",
+   "who": "lord Mawbray",
+   "act": "learns",
+   "what": "that madame Hémery may show his letters"
+  },
+  {
+   "para": "c21p056",
+   "who": "Guy",
+   "act": "acts on",
+   "what": "spies on Mawbray at the restaurant stairs"
+  },
+  {
+   "para": "c21p058",
+   "who": "Guy",
+   "act": "learns",
+   "what": "that the couple are Mawbray and madame Hémery"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c21p056",
+   "what": "Guy hides near the cabinets' stairs to watch Mawbray",
+   "seen_by": []
+  }
+ ],
+ "states": [
+  {
+   "para": "c21p042",
+   "who": "lord Mawbray",
+   "change": "passes from red to pale"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c21p047",
+   "who": "le garçon",
+   "of": "an earlier evening when Mawbray made a scene",
+   "says": "the waiter once asked for quiet, and will not do it again"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c21p040",
+   "act": "opens",
+   "what": "Mawbray's vow to have 'cette femme'"
+  },
+  {
+   "para": "c21p041",
+   "act": "opens",
+   "what": "madame Hémery's offer, with the letters as the threat"
+  },
+  {
+   "para": "c21p042",
+   "act": "opens",
+   "what": "madame Hémery's threat to show Mawbray's letters"
+  },
+  {
+   "para": "c21p052",
+   "act": "opens",
+   "what": "Mawbray's marriage, which the waiter says is coming"
+  },
+  {
+   "para": "c21p056",
+   "act": "opens",
+   "what": "Guy's watch on the quay: what he will do about Jeanne"
+  },
+  {
+   "para": "c21p058",
+   "act": "closes",
+   "what": "Guy's doubt about who the couple are: Mawbray and madame Hémery"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c21p057",
+   "what": "an earlier quarrel between Mawbray and madame Hémery, implied by 'la réconciliation avait été complète'"
+  },
+  {
+   "para": "c21p050",
+   "what": "the regular visits of Mawbray and madame Hémery, which the waiter describes but the chapter does not show"
+  }
+ ],
+ "voice": [
+  {
+   "who": "lord Mawbray",
+   "traits": "blunt and coarse, English-accented oaths ('Dieu me damne', 'Le diable confonde'), mocking; speech breaks off when drunk"
+  },
+  {
+   "who": "madame Hémery",
+   "traits": "cool and ironic, speaks in riddles and legal turns ('comme disent les avocats', 'faire mes réserves')"
+  },
+  {
+   "who": "le garçon",
+   "traits": "popular, familiar register ('Nenni pas, monsieur!', 'faut croire', 'pour sûr')"
+  },
+  {
+   "who": "Vieuvicq",
+   "traits": "curt and irritable ('Peste soit des ivrognes!')"
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c21p038",
+   "what": "'elle', the woman Mawbray wants, is not named here; Jeanne is named only later, so the link is implied"
+  },
+  {
+   "para": "c21p045",
+   "what": "Vieuvicq and one comrade hold the only table, yet Guy later pays and leaves his 'compagnon' (c21p056); who that companion is stays unclear"
+  },
+  {
+   "para": "c21p035",
+   "what": "'actions' and 'la Bourse de la rue de Varenne' are figurative for standing, not money"
+  },
+  {
+   "para": "c21p023",
+   "what": "the four pearls are a hypothetical ('supposons') priced in francs; no real offer is made"
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "chapter": "c02",
+ "title": "II",
+ "pov": "third person, mainly Jeanne and Guy seen from outside; the narrator also reports the parents' talk and gazes",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c02p001-c02p007",
+   "mode": "real",
+   "note": "summary of the yearly visits and the parents' reproaches; general past"
+  },
+  {
+   "paras": "c02p008-c02p016",
+   "mode": "real",
+   "note": "the blind-man game and the meeting with the two mothers, one afternoon, after «le jour de la prison»"
+  },
+  {
+   "paras": "c02p017-c02p030",
+   "mode": "real",
+   "note": "the last evening and the departure at dawn; c02p019 'Demain' fixes the next day"
+  }
+ ],
+ "when": {
+  "anchor": "'Quelque temps après «le jour de la prison»'; 'notre dernière soirée'; 'Le lendemain matin, à cinq heures'",
+  "relative": [
+   "the game and the mothers' meeting come after «le jour de la prison» (not shown), which the text treats as already known",
+   "the departure comes the morning after the last evening, which is the evening of this chapter",
+   "the marriage talk (c02p025) comes from something Jeanne overheard the day before the last evening ('Hier')"
+  ]
+ },
+ "names": [
+  {
+   "name": "vieux Guy",
+   "who": "Guy",
+   "para": "c02p018"
+  },
+  {
+   "name": "l'aveugle",
+   "who": "Guy",
+   "para": "c02p010"
+  },
+  {
+   "name": "mon pauvre homme",
+   "who": "Guy",
+   "para": "c02p014"
+  },
+  {
+   "name": "ce gamin-là",
+   "who": "Guy",
+   "para": "c02p006"
+  },
+  {
+   "name": "la petite",
+   "who": "Jeanne",
+   "para": "c02p013"
+  },
+  {
+   "name": "la jeune Antigone",
+   "who": "Jeanne",
+   "para": "c02p010"
+  },
+  {
+   "name": "la jeune fiancée",
+   "who": "Jeanne",
+   "para": "c02p026"
+  },
+  {
+   "name": "l'homme d'écurie",
+   "who": "Claude",
+   "para": "c02p025"
+  },
+  {
+   "name": "la femme du vieux Simon",
+   "who": "la Simonne",
+   "para": "c02p009"
+  },
+  {
+   "name": "ta femme",
+   "who": "madame de Vieuvicq",
+   "para": "c02p005"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c02p025",
+   "what": "Jeanne calls the friend 'ton papa': Guy's father is the marquis's friend (the Vieuvicq head), so Guy belongs to the Vieuvicq house, not to the Cormeuilles"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c02p006",
+   "who": "Guy",
+   "act": "knows",
+   "what": "he can get anything from the marquis, and uses it"
+  },
+  {
+   "para": "c02p009",
+   "who": "Jeanne",
+   "act": "knows",
+   "what": "how the old Simon's wife leads her blind husband"
+  },
+  {
+   "para": "c02p013",
+   "who": "Jeanne",
+   "act": "knows",
+   "what": "the begging formula she heard often from la Simonne"
+  },
+  {
+   "para": "c02p023",
+   "who": "Guy",
+   "act": "knows",
+   "what": "he has thought of marrying Jeanne for a long time"
+  },
+  {
+   "para": "c02p025",
+   "who": "Jeanne",
+   "act": "learns",
+   "what": "that Claude married before drawing lots, and how (overheard the day before)"
+  },
+  {
+   "para": "c02p025",
+   "who": "Jeanne",
+   "act": "does not know",
+   "what": "how marriage is done ('Je ne sais pas comment on fait')"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c02p025",
+   "what": "Jeanne overhears her father and Guy's father talking about Claude, out of sight of the adults' talk",
+   "seen_by": [
+    "Jeanne"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "para": "c02p008",
+   "who": "Guy",
+   "change": "loses his sight for a time (mal d'yeux)"
+  },
+  {
+   "para": "c02p027",
+   "who": "Jeanne",
+   "change": "leaves Vieuvicq until the next year"
+  },
+  {
+   "para": "c02p027",
+   "who": "le marquis de Cormeuilles",
+   "change": "leaves Vieuvicq for his home in the neighbouring département"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c02p013",
+   "who": "Jeanne",
+   "of": "la Simonne asking for charity for her blind husband",
+   "says": "la Simonne often asks passers-by for charity for her blind husband; Jeanne copies the words"
+  },
+  {
+   "para": "c02p025",
+   "who": "Jeanne",
+   "of": "a conversation between her father and Guy's father about Claude",
+   "says": "Claude, the stable-man, married before drawing lots; his fiancée and he arranged it so it was necessary; her father answered that"
+  },
+  {
+   "para": "c02p001",
+   "who": "narrator",
+   "of": "earlier alliances between the two families and their studies at Fribourg",
+   "says": "the two families had alliances in the past; the two heads were classmates at Fribourg"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c02p019",
+   "act": "opens",
+   "what": "Guy's 'notre dernière soirée': Jeanne leaves the next day"
+  },
+  {
+   "para": "c02p020",
+   "act": "opens",
+   "what": "the promise to meet again next year at Cormeuilles"
+  },
+  {
+   "para": "c02p022",
+   "act": "opens",
+   "what": "the marriage plan ('quand tu seras grand'), with 'il faudra attendre beaucoup'"
+  },
+  {
+   "para": "c02p025",
+   "act": "opens",
+   "what": "how Claude's marriage was arranged 'pour rendre la chose indispensable' (a question Jeanne cannot answer)"
+  },
+  {
+   "para": "c02p030",
+   "act": "opens",
+   "what": "'L'année prochaine...!' as the closing line of the meeting"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c02p008",
+   "what": "«le jour de la prison», the event that comes before Guy's eye illness"
+  },
+  {
+   "para": "c02p001",
+   "what": "the alliances between the two families and the two heads' studies at Fribourg, told only as background"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Jeanne",
+   "traits": "a child who acts out adult phrases ('La charité pour mon pauvre homme'); bossy, theatrical; calls him 'vieux Guy'"
+  },
+  {
+   "who": "Guy",
+   "traits": "short replies; tries to look manly, sentimental in private ('Le temps me paraît si long')"
+  },
+  {
+   "who": "le marquis de Cormeuilles",
+   "traits": "blunt and stern; 'Eh! mon cher'; 'Comment veux-tu que...'"
+  },
+  {
+   "who": "l'ami du marquis (Vieuvicq head)",
+   "traits": "'Parbleu!'; teasing and frank"
+  },
+  {
+   "who": "madame de Vieuvicq",
+   "traits": "few words, tender and melancholy; a blessing ('chéris', 'Dieu écoute la prière')"
+  }
+ ],
+ "draft": [],
+ "oddities": [
+  {
+   "para": "c02p005",
+   "what": "'Ta femme lui passe ses caprices' is said to the friend, so the friend's wife spoils Jeanne; the text never names the friend, so the link to Guy's parents is only implied"
+  },
+  {
+   "para": "c02p007",
+   "what": "the marquis says he has no son, yet the friend's son Guy is treated as 'ceux des autres': the relation holds, but only by inference"
+  },
+  {
+   "para": "c02p027",
+   "what": "'deux postières hollandaises' is an unusual term for the horses; check the word"
+  }
+ ]
+}

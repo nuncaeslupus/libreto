@@ -1,0 +1,93 @@
+{"chapter": "c22", "title": "# XXII",
+ "pov": "first person: Margarida",
+ "pov_slips": [
+  {"para": "c22p043", "what": "Names the four women's aim ('Era preciso sairem d'ella a todo o custo') and calls them 'conspiradores', as if she knew their purpose; she only watches them"},
+  {"para": "c22p061", "what": "Says Alberto was called back by the remorse he felt ('chamado pelos remorsos que sentia'), which she cannot have seen"}
+ ],
+ "segments": [
+  {"paras": "c22p001-c22p011", "mode": "real", "note": "the garden scene straight after the scene with Alberto ('ha um instante apenas', c22p008); Margarida stunned"},
+  {"paras": "c22p012", "mode": "told", "note": "Claudio tells his own past (marriage, aunt's calumnies, suspicion) as a long speech inside the scene"},
+  {"paras": "c22p013-c22p054", "mode": "real", "note": "the rest of the garden scene: Claudio's answer, the ladies' ambush with lanterns, the walk home"},
+  {"paras": "c22p056-c22p066", "mode": "told", "note": "after the break marked '* * * * *' (c22p055): retrospective account of the trip and return; 'Passado um mez', 'durante os dois primeiros annos'"}
+ ],
+ "when": {"anchor": "'Duas!' (c22p026, two in the morning, the night of the garden scene); 'Passado um mez' (c22p056); 'durante os dois primeiros annos' (c22p057); 'havia tres annos' (c22p059, the sacrifice began three years earlier)",
+          "relative": ["The garden scene (c22p001-c22p054) happens right after the scene with Alberto (c22p008, 'ha um instante apenas') and after Claudio's warning from his aunt (c22p010).",
+                       "c22p056-c22p066 happen after it: a month later the couple leave on a trip (Italy, then Germany, then Cologne, where the daughter is born), then they return to Portugal. Alberto had already left for West Africa before that return (c22p063)."]},
+ "names": [
+  {"name": "Margarida", "who": "Margarida (the narrator, 'eu')", "para": "c22p004"},
+  {"name": "meu marido", "who": "Claudio", "para": "c22p012"},
+  {"name": "Claudio", "who": "Claudio", "para": "c22p009"},
+  {"name": "Alberto", "who": "Alberto", "para": "c22p001"},
+  {"name": "outro homem", "who": "Alberto (strongly implied: 'esse homem que m'a colheu n'um beijo')", "para": "c22p008"},
+  {"name": "minha tia", "who": "D. Antonia", "para": "c22p010"},
+  {"name": "D. Antonia", "who": "D. Antonia", "para": "c22p012"},
+  {"name": "a vibora", "who": "D. Antonia (strongly implied by the calumnies, c22p012 and c22p065)", "para": "c22p016"},
+  {"name": "a pomba", "who": "Margarida (strongly implied)", "para": "c22p012"},
+  {"name": "a condessa", "who": "a condessa (the countess; no other name given here)", "para": "c22p026"},
+  {"name": "D. Carolina", "who": "D. Carolina", "para": "c22p026"},
+  {"name": "Maria do Rozario", "who": "Maria do Rozario", "para": "c22p030"},
+  {"name": "Theodoro Leite", "who": "Theodoro Leite", "para": "c22p063"},
+  {"name": "a filha", "who": "the daughter of Claudio and Margarida (not named in this chapter)", "para": "c22p058"}
+ ],
+ "reveals": [
+  {"para": "c22p010", "what": "Claudio came to watch the meeting from hiding, warned by his aunt beforehand: the garden meeting was known in advance, not chance"},
+  {"para": "c22p012", "what": "Claudio's coldness came from suspicion of another love, fed by D. Antonia's calumnies; his silence was the cause of the marriage's distance"},
+  {"para": "c22p026", "what": "The countess and D. Carolina went out openly, came back in secret, and planned a sudden appearance to force a separation: the women set the night up"},
+  {"para": "c22p063", "what": "Alberto went to the West African possessions with a government job; the earlier scene was not the end of him"}
+ ],
+ "knowledge": [
+  {"para": "c22p010", "who": "Claudio", "act": "knows", "what": "that the meeting would happen, warned by his aunt D. Antonia"},
+  {"para": "c22p010", "who": "Claudio", "act": "learns", "what": "the whole scene between Margarida and Alberto, which he watched from hiding ('Sei tudo')"},
+  {"para": "c22p008", "who": "Claudio", "act": "learns", "what": "that Margarida loves another man, who kissed her"},
+  {"para": "c22p012", "who": "Claudio", "act": "learns", "what": "that his suspicion of another love was true ('Transformou-se em realidade esta minha suspeita')"},
+  {"para": "c22p022", "who": "Claudio", "act": "knows", "what": "that Margarida keeps a dried flower, memory of the other love"},
+  {"para": "c22p026", "who": "Claudio", "act": "knows", "what": "from overheard words, that the countess and D. Carolina plan to appear suddenly in the garden to cause a scandal"},
+  {"para": "c22p043", "who": "D. Carolina", "act": "acts on", "what": "improvises a story of thieves who frightened the four on the way home, to explain why they came back into the garden"},
+  {"para": "c22p063", "who": "Margarida", "act": "learns", "what": "through Theodoro Leite that Alberto left for the West African possessions with a post in the administration"}
+ ],
+ "secrets": [
+  {"para": "c22p010", "what": "Claudio came to spy on the meeting in the garden, unseen by the lovers, after his aunt's warning", "seen_by": ["Claudio"]},
+  {"para": "c22p026", "what": "the countess and D. Carolina went back secretly after leaving openly, and crept into the garden with lanterns", "seen_by": ["Claudio"]},
+  {"para": "c22p008", "what": "the kiss between Margarida and Alberto, out of Claudio's sight", "seen_by": ["Margarida", "Alberto"]}
+ ],
+ "states": [
+  {"para": "c22p012", "who": "Claudio's parents", "change": "dies"},
+  {"para": "c22p063", "who": "Alberto", "change": "leaves for West Africa with a post in the administration; the narrator fears the climate will kill him"},
+  {"para": "c22p066", "who": "Margarida", "change": "is fading toward death (the narrator's own forecast: 'a victima vae definhando')"}
+ ],
+ "recalls": [
+  {"para": "c22p012", "who": "Claudio", "of": "his marriage and the years of silence that followed", "says": "he married against his aunt's will; she sowed calumnies and insinuations; he hid his feelings, suspected another love, and grew cold, which she took for indifference"},
+  {"para": "c22p026", "who": "Claudio", "of": "the earlier moves of the countess, D. Carolina and D. Antonia that night", "says": "they went out openly, came back in secret, and his aunt warned him; they planned a sudden appearance to cause a scandal that forces a separation"},
+  {"para": "c22p043", "who": "D. Carolina", "of": "the four women's walk into the garden at night", "says": "thieves frightened them on their way home, so they came back to search the garden for men hidden in a corner"},
+  {"para": "c22p063", "who": "Margarida", "of": "Alberto's fate, as Theodoro Leite told her", "says": "he left for the West African possessions with a post in the administration"}
+ ],
+ "threads": [
+  {"para": "c22p016", "act": "opens", "what": "Margarida's offer of a sister's alliance, and the question whether Claudio accepts"},
+  {"para": "c22p017", "act": "closes", "what": "Claudio accepts the alliance"},
+  {"para": "c22p022", "act": "opens", "what": "the dried flower (flor secca), which Claudio asks to receive the day Margarida feels a warmer affection"},
+  {"para": "c22p026", "act": "opens", "what": "the countess and D. Carolina's planned scandal in the garden"},
+  {"para": "c22p053", "act": "closes", "what": "the four women go home; the scandal ends without a separation"},
+  {"para": "c22p026", "act": "opens", "what": "D. Antonia's vague threat to Claudio if he does not fulfil her great wish (the wish is not named)"},
+  {"para": "c22p060", "act": "closes", "what": "the dried flower is dropped into the daughter's cradle, not handed to Claudio, which settles the promise of c22p022"},
+  {"para": "c22p063", "act": "opens", "what": "Alberto's fate in West Africa: 'Resistirá a sua organisação tão delicada áquelle mortifero clima?' is asked, not answered"}
+ ],
+ "unshown": [
+  {"para": "c22p001", "what": "'Esta apparição' and 'a terrivel scena, que houvera entre mim e Alberto': an earlier apparition and an earlier scene, not shown in this chapter"},
+  {"para": "c22p010", "what": "'esta entrevista' and the aunt's warning, both arranged before this chapter"},
+  {"para": "c22p022", "what": "the dried flower, given as already known ('sei que possue uma flor secca')"},
+  {"para": "c22p026", "what": "'o ultimo aviso' that D. Antonia gave Claudio, and the earlier 'vagas ameaças'"},
+  {"para": "c22p031", "what": "'a estatua' in the garden street, which the lanterns light; not introduced here"},
+  {"para": "c22p062", "what": "'a nossa casa da Cruz das Almas' and 'a nossa quinta de Bellas', already known to the reader"}
+ ],
+ "voice": [
+  {"who": "Claudio", "traits": "long, florid, self-accusing speeches with exclamations ('Oh!'), tears and rhetorical questions; in jest he uses melodrama images ('Temos scena final de melodrama? ... o tyranno')"},
+  {"who": "Margarida", "traits": "ironic and bitter ('dolorosa ironia', 'Sempre a supposição mais injuriosa!'), exclamations ('Ai!'), rhetorical 'devo confessal-o?', nature images (pomba, serpente, flor); retrospective first person"},
+  {"who": "D. Antonia", "traits": "pretentious and theatrical: prepared speeches ('Minha sobrinha... aqui... a estas horas...'), trailing ellipses, lifts her eyes to the sky and threatens a nervous fit"},
+  {"who": "a condessa", "traits": "light and careless: a short, blunt question ('E estão sós?')"},
+  {"who": "D. Carolina", "traits": "bitter, clipped answers ('É possivel, respondeu ella amargamente')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c22p026", "what": "Claudio says he deduces the women's plan from overheard words, yet c22p010 says his aunt had warned him in advance; the two sources of what he knows are not linked"}
+ ]
+}

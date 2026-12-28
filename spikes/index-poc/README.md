@@ -369,3 +369,29 @@ had in the rows. Not yet: a delta resolve call for new names (they stay unresolv
 delta story pass (it reruns whole, one call), and chapters whose paragraphs were renumbered.
 The added sentence itself was not found: the chapter call gave it to the wrong character,
 the known extraction weakness, not a chain-update loss.
+
+## Runs 13–15: Portuguese, French (and Italian prepared)
+
+Books chosen by a separate agent that first quizzed itself on details (at most 1 of 5
+right): *A flor secca* (Pinheiro Chagas, Portuguese, 1866; 22 chapters, 44k words),
+*La meilleure part* (Tinseau, French, 1880s; 31 chapters, 43k words), *Capelli biondi*
+(Farina, Italian, 1876; 39 chapters): seeded (`run14/`) but not run, to save calls. Each
+seeded blind by an independent examiner: 20 errors, 3 traps, with the new kind mix.
+Prompts unchanged since run 12 (held out).
+
+| Book | Sweep | Full path v1 | Full path v2 | Traps | Extras v2 (real / arguable / false) |
+|------|-------|--------------|--------------|-------|-------------------------------------|
+| Portuguese (`run13/`) | 13/20 | 14/20 | 15/20 | 0 | 7 / 3 / 2 |
+| French (`run15/`) | 12/20 | 12/20 | 11/20 | 0 | 6 / 2 / 1 |
+
+Found while running them (generic fixes, not held out):
+- The small model wrote structure summaries in English for books in other languages (64%
+  of knowledge records in the French book), so code could not find their words in the
+  text. Pairs now take the rare words of the record's own paragraph as well (any language),
+  and structure-step asks for the book's language and words in every value. Re-run of the
+  Portuguese structure still came out about half in English: the paragraph words are what
+  makes the pairs work.
+- Pairs now include `knows` / `acts on` records: the earlier passages about that fact.
+- v2 = these pairs. The change is within one run's variance (+1, −1): knowledge (who knows
+  what) is still the most missed kind (1 of 5 and 3 of 9 misses), then objects and places.
+Cost: 94 and 172 entities, 10 and 14 sweep batches (336k and 529k characters).

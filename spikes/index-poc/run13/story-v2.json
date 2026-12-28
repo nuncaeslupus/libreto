@@ -1,0 +1,703 @@
+{
+ "timeline": [
+  {
+   "chapter": "c01",
+   "when": "aos dezoito annos, a noite do baile do conde de C...",
+   "why": "'Tinha eu dezoito annos' (c01p001)"
+  },
+  {
+   "chapter": "c02",
+   "when": "pouco depois, ao receber a notícia do casamento",
+   "why": "c02p013; reflexão sobre a vida anterior"
+  },
+  {
+   "chapter": "c03",
+   "when": "os três ou quatro meses antes e a manhã do casamento, pelo S. João",
+   "why": "c03p001, c03p004"
+  },
+  {
+   "chapter": "c04",
+   "when": "pouco depois do casamento",
+   "why": "c04p008, c04p013"
+  },
+  {
+   "chapter": "c05",
+   "when": "primeiro ano de casada, noite de inverno, chegada de Alberto",
+   "why": "c05p001-c05p012"
+  },
+  {
+   "chapter": "c06",
+   "when": "a mesma noite, depois de Alberto sair",
+   "why": "c06p004"
+  },
+  {
+   "chapter": "c07",
+   "when": "retrospectiva sobre os tempos em casa com D. Antonia, à volta da chegada de Alberto",
+   "why": "c07p010"
+  },
+  {
+   "chapter": "c08",
+   "when": "resto do inverno; princípio da primavera, viagem para Bellas",
+   "why": "c08p001, c08p004"
+  },
+  {
+   "chapter": "c09",
+   "when": "a noite da chegada, temporal",
+   "why": "c09p009; o conto de Quiteria é de um verão anterior"
+  },
+  {
+   "chapter": "c10",
+   "when": "a mesma noite",
+   "why": "começa na cozinha com a entrada de D. Antonia (c10p001)"
+  },
+  {
+   "chapter": "c11",
+   "when": "o dia seguinte, fins de março, sexta-feira",
+   "why": "c11p009, c11p061"
+  },
+  {
+   "chapter": "c12",
+   "when": "os serões seguintes de voltarete",
+   "why": "c12p001"
+  },
+  {
+   "chapter": "c13",
+   "when": "o dia seguinte à subscrição, tarde de primavera",
+   "why": "c13p001"
+  },
+  {
+   "chapter": "c14",
+   "when": "à noite, logo após a chegada de Alberto",
+   "why": "continua c13p049"
+  },
+  {
+   "chapter": "c15",
+   "when": "a noite em que o piano chegou de Lisboa",
+   "why": "c15p014"
+  },
+  {
+   "chapter": "c16",
+   "when": "o dia seguinte e as semanas seguintes, noites de maio",
+   "why": "c16p001, c16p039"
+  },
+  {
+   "chapter": "c17",
+   "when": "um dos primeiros de junho",
+   "why": "c17p028"
+  },
+  {
+   "chapter": "c18",
+   "when": "o mesmo dia, depois do passeio a cavalo",
+   "why": "c18p001"
+  },
+  {
+   "chapter": "c19",
+   "when": "a seguir, na sala com D. Antonia",
+   "why": "c19p001 (lugar na ordem inferido)"
+  },
+  {
+   "chapter": "c20",
+   "when": "semanas de estio; uma semana depois do sonho; o dia da entrevista",
+   "why": "c20p008, c20p040"
+  },
+  {
+   "chapter": "c21",
+   "when": "a noite da entrevista, à meia-noite",
+   "why": "c21p005"
+  },
+  {
+   "chapter": "c22",
+   "when": "a mesma noite até às duas; depois mais de dois anos de viagem e o regresso",
+   "why": "c22p026, c22p056-c22p063"
+  }
+ ],
+ "versions": [],
+ "modes": [
+  {
+   "paras": "c02p004-c02p008",
+   "mode": "imagined",
+   "what": "o mundo de devaneios e andorinhas de Margarida"
+  },
+  {
+   "paras": "c03p005-c03p008",
+   "mode": "imagined",
+   "what": "a fada Margarita e a despedida do cavaleiro"
+  },
+  {
+   "paras": "c05p070-c05p072",
+   "mode": "imagined",
+   "what": "Margarida vê-se em Veneza numa gôndola"
+  },
+  {
+   "paras": "c08p008-c08p012",
+   "mode": "imagined",
+   "what": "devaneio na carruagem, com a imagem de Alberto"
+  },
+  {
+   "paras": "c09p056-c09p064",
+   "mode": "told",
+   "what": "Quiteria conta a história do pai de fr. João"
+  },
+  {
+   "paras": "c10p023",
+   "mode": "dream",
+   "what": "a voz que diz 'O amor!' e a tempestade que se acalma"
+  },
+  {
+   "paras": "c10p031",
+   "mode": "dream",
+   "what": "adormece entre sílfides e fadas"
+  },
+  {
+   "paras": "c15p028-c15p040",
+   "mode": "memory",
+   "what": "Alberto conta o primeiro amor e a rosa"
+  },
+  {
+   "paras": "c16p024",
+   "mode": "told",
+   "what": "a fábula de Alberto sobre a alma transmigrada"
+  },
+  {
+   "paras": "c17p014",
+   "mode": "wish",
+   "what": "viver num amor casto com a sombra de Alberto"
+  },
+  {
+   "paras": "c20p007",
+   "mode": "dream",
+   "what": "fr. João, já morto, vem dar-lhe a bênção"
+  },
+  {
+   "paras": "c20p056-c20p057",
+   "mode": "wish",
+   "what": "fugir com Alberto para um eremitério"
+  }
+ ],
+ "identities": [
+  {
+   "entity": "margarida",
+   "names": [
+    {
+     "name": "D. Margarida da Silveira",
+     "from": "c01p009"
+    },
+    {
+     "name": "fada Margarita",
+     "from": "c03p005"
+    },
+    {
+     "name": "Margaridinha",
+     "from": "c17p055"
+    },
+    {
+     "name": "Philis",
+     "from": "c19p012"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c19p012",
+     "what": "'minha Philis' é o modo irónico como D. Antonia trata Margarida"
+    }
+   ],
+   "knowers": []
+  },
+  {
+   "entity": "alberto",
+   "names": [
+    {
+     "name": "Alberto Mascarenhas Corte-Real",
+     "from": "c05p010"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c15p024",
+     "what": "o primeiro amor de Alberto é a própria Margarida"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Margarida",
+     "from": "c15p024"
+    }
+   ]
+  },
+  {
+   "entity": "theodoro",
+   "names": [
+    {
+     "name": "Theodoro Leite, o mestre de meninos",
+     "from": "c11p091"
+    },
+    {
+     "name": "Theodoro, o saloio que a guia (outra pessoa)",
+     "from": "c13p004"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "josephina",
+   "names": [
+    {
+     "name": "Josephina",
+     "from": "c13p009"
+    },
+    {
+     "name": "D. Carlota",
+     "from": "c17p019"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "jeronymo",
+   "names": [
+    {
+     "name": "Jeronymo Freitas",
+     "from": "c11p107"
+    },
+    {
+     "name": "Anselmo Freitas",
+     "from": "c20p037"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  }
+ ],
+ "reinterpretations": [
+  {
+   "reveal": "c15p024",
+   "rereads": [
+    "c05p009",
+    "c05p065"
+   ],
+   "what": "as visitas e conversas de Alberto vinham já de um amor anterior por Margarida"
+  },
+  {
+   "reveal": "c18p018",
+   "rereads": [
+    "c17p001",
+    "c17p055"
+   ],
+   "what": "Alberto diz que fingiu a corte a Carolina para ficar junto de Margarida"
+  },
+  {
+   "reveal": "c22p012",
+   "rereads": [
+    "c04p011",
+    "c05p001",
+    "c16p004"
+   ],
+   "what": "a frieza de Claudio era timidez e ciúme alimentado pela tia, não indiferença"
+  },
+  {
+   "reveal": "c22p026",
+   "rereads": [
+    "c21p002",
+    "c21p007"
+   ],
+   "what": "a condessa e Carolina voltaram em segredo para armar um escândalo"
+  }
+ ],
+ "threads": [
+  {
+   "what": "casamento com Claudio",
+   "opened": "c01p023",
+   "closed": "c03p012"
+  },
+  {
+   "what": "o amor de Alberto e a sua confissão",
+   "opened": "c15p026",
+   "closed": "c15p040"
+  },
+  {
+   "what": "a rosa / flor seca e a promessa a Claudio",
+   "opened": "c15p040",
+   "closed": "c22p060"
+  },
+  {
+   "what": "a sorte da irmã e o sustento de Theodoro Leite",
+   "opened": "c12p024",
+   "closed": "c22p063"
+  },
+  {
+   "what": "a intriga de D. Antonia para separar o casal",
+   "opened": "c16p028",
+   "closed": "c22p053"
+  },
+  {
+   "what": "a entrevista no jardim",
+   "opened": "c20p040",
+   "closed": "c21p013"
+  },
+  {
+   "what": "a história de fr. João",
+   "opened": "c09p056",
+   "closed": "c20p085"
+  },
+  {
+   "what": "se Alberto resiste ao clima de África",
+   "opened": "c22p063",
+   "closed": null
+  }
+ ],
+ "chapter_notes": [
+  {
+   "chapter": "c07",
+   "notes": [
+    "é um balanço retrospectivo, não um episódio da infância"
+   ]
+  },
+  {
+   "chapter": "c09",
+   "notes": [
+    "o conto de Quiteria passa-se antes; fr. João já morreu nesta altura"
+   ]
+  },
+  {
+   "chapter": "c13",
+   "notes": [
+    "'D. Carolina' é a mulher de Freitas e afilhada da condessa"
+   ]
+  },
+  {
+   "chapter": "c14",
+   "notes": [
+    "Margarida ainda não sabe que Alberto a ama (só em c15p024)"
+   ]
+  },
+  {
+   "chapter": "c17",
+   "notes": [
+    "Margarida julga que Alberto ama Carolina; c18p018 diz que era fingimento"
+   ]
+  },
+  {
+   "chapter": "c20",
+   "notes": [
+    "D. Antonia já sabe da entrevista; a hora é depois mudada para a meia-noite"
+   ]
+  },
+  {
+   "chapter": "c21",
+   "notes": [
+    "Claudio escuta escondido; só se mostra em c21p063"
+   ]
+  }
+ ],
+ "portraits": [
+  {
+   "entity": "margarida",
+   "text": "Margarida da Silveira (Margaridinha, 'fada Margarita', 'Philis' na boca de D. Antonia) é a narradora. Jovem sonhadora e pianista, casa com Claudio da Cunha sem amor, vive sob a perseguição de D. Antonia e apaixona-se por Alberto (confissão dele em c15p024). Afasta-o no jardim (c21), reconcilia-se com Claudio (c22p017), tem uma filha e entrega-lhe a flor seca (c22p060), embora se veja a definhar."
+  },
+  {
+   "entity": "claudio",
+   "text": "Claudio da Cunha, marido de Margarida, sobrinho de D. Antonia. Parece frio, fraco e submisso à tia (c04p003). Desconfia de Margarida e espia a entrevista; em c22p010-c22p012 revela que a amava e que a frieza vinha de timidez e das calúnias. Aceita a aliança proposta por ela."
+  },
+  {
+   "entity": "alberto",
+   "text": "Alberto Mascarenhas Corte-Real, velho condiscípulo de Claudio, viajado e brilhante. Ama Margarida desde que a viu anos antes e guardou a rosa que ela deixou cair (c15). Corteja Carolina, o que depois diz ter sido fingimento (c18p018). Despede-se no jardim (c21) e parte para a África ocidental (c22p063)."
+  },
+  {
+   "entity": "antonia",
+   "text": "D. Antonia, tia de Claudio, solteira, vaidosa e beata. Domina a casa, intriga contra Margarida, espia-a através de Maria do Rosario e tenta provocar um escândalo que separe o casal (c22p026). O plano falha."
+  },
+  {
+   "entity": "carolina",
+   "text": "D. Carolina de Freitas, afilhada e tutelada da condessa, casada com o senhor Freitas. Hipócrita assumida (c11p140), oferece aliança a Margarida, torna-se amante e rival por Alberto (c17p055) e junta-se aos inimigos."
+  },
+  {
+   "entity": "theodoro",
+   "text": "Theodoro Leite, velho mestre de meninos, erudito e perseguido, cuida da irmã entrevada (Josephina). Perde o lugar na escola, torna-se confidente de Margarida e avisa-a da intriga (c16). No fim tem posição assegurada por Claudio."
+  }
+ ],
+ "issues": [
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c01p001",
+    "c02p002",
+    "c04p013",
+    "c10p020"
+   ],
+   "what": "A idade de Margarida não bate: 18 anos quando conhece Claudio, 24 ao casar, 20 já casada.",
+   "why": "c04p013 'vinte e quatro annos, que tantos contava quando casei'; c10p020 'vinte annos'; o casamento é meses depois dos 18."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c04p001",
+    "c16p004"
+   ],
+   "what": "D. Antonia é tia de Claudio, mas é chamada 'a irmã'.",
+   "why": "c04p001 'uma tia d'elle'; c16p004 'A irmã conservava sobre elle todo o antigo ascendente'."
+  },
+  {
+   "kind": "time",
+   "importance": "high",
+   "paras": [
+    "c05p044",
+    "c07p010"
+   ],
+   "what": "Alberto esteve ausente dois anos ou sete?",
+   "why": "c05p044 'ha dois annos ausente'; c07p010 'sete annos passados longe de Portugal'."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c07p010",
+    "c15p028"
+   ],
+   "what": "Com sete anos fora, Alberto não podia ter visto Margarida em Bemfica há três ou quatro anos.",
+   "why": "c15p028 'ha tres ou quatro annos'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c05p012",
+    "c05p020",
+    "c08p002"
+   ],
+   "what": "Alberto regressa de Itália, mas depois acaba de regressar da Rússia.",
+   "why": "c05p012 'Saí de Napoles'; c08p002 'longa viagem pela Russia, de que acabava de regressar'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c15p037",
+    "c18p018"
+   ],
+   "what": "A cena no jardim do visconde foi num pôr do sol de junho, mas é recordada como 'tarde gelada de dezembro'.",
+   "why": "c15p037 'Era em junho'; c18p018 'tarde gelada de dezembro, no jardim do visconde'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c01p010",
+    "c22p002"
+   ],
+   "what": "Os olhos de Claudio são azuis no início e negros no fim.",
+   "why": "c01p010 'olhos ... azues'; c22p002 'aquelles olhos negros'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c01p015",
+    "c07p008",
+    "c22p057"
+   ],
+   "what": "Claudio não dança, depois dança toda a noite, e no fim 'nunca dançara'.",
+   "why": "c01p015; c07p008 'dançava toda a noite sem descanço'; c22p057."
+  },
+  {
+   "kind": "identity",
+   "importance": "high",
+   "paras": [
+    "c13p009",
+    "c17p019"
+   ],
+   "what": "A irmã de Theodoro chama-se Josephina e depois D. Carlota.",
+   "why": "c13p009 'Josephina ... sua irmã'; c17p019 'D. Carlota, irmã de Theodoro'."
+  },
+  {
+   "kind": "identity",
+   "importance": "high",
+   "paras": [
+    "c11p107",
+    "c20p009",
+    "c20p037"
+   ],
+   "what": "O marido de Carolina é Jeronymo Freitas e depois Anselmo Freitas.",
+   "why": "c11p107 'Jeronymo Freitas, seu esposo'; c20p037 'o marido, o senhor Anselmo Freitas'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c13p015",
+    "c16p027"
+   ],
+   "what": "Theodoro diz que nunca fez rimas, mas compõe versos rimados todas as noites.",
+   "why": "c13p015 'rima nenhuma'; c16p027 'como era seu costume'. Se for gracejo, convém deixá-lo claro."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c11p138",
+    "c17p029"
+   ],
+   "what": "A condessa é madrinha e tutora de Carolina (pais mortos), mas é chamada 'sua mãe'.",
+   "why": "c11p138 'tutora desde a morte de meus paes'; c17p029 'a condessa, sua mãe' (também não é claro a quem 'sua' se refere)."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c09p051",
+    "c12p001",
+    "c20p007"
+   ],
+   "what": "Fr. João é dado como morto e depois joga voltarete no serão.",
+   "why": "c09p051 'Morreu, ha pouco, em Bellas'; c12p001 'veiu até o padre fr. João ... ganhou duas partidas'; c20p007 volta a ser defunto."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c15p040",
+    "c16p018",
+    "c17p032",
+    "c21p053"
+   ],
+   "what": "A flor que Alberto devolve a Margarida é uma rosa, mas depois é um cravo.",
+   "why": "c15p040 'uma rosa murcha'; c21p053 'Esse cravo murcho que me déste'."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c15p037",
+    "c15p040",
+    "c20p036"
+   ],
+   "what": "A condessa sabe da rosa do jardim do visconde, que só Alberto contou, em privado, a Margarida.",
+   "why": "c20p036 'restituira ao senhor Alberto aquella rosa que deixara cair no jardim do visconde'; nenhuma cena mostra quem lho contou. Carolina só viu uma flor seca (c17p032), sem origem."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c11p121",
+    "c13p035"
+   ],
+   "what": "Theodoro pergunta pela 'alliança' que Carolina ofereceu no banco do jardim, sem que se mostre Margarida a contar-lha.",
+   "why": "c13p035; a oferta foi a sós entre as duas."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c08p004",
+    "c14p002"
+   ],
+   "what": "Alberto diz que Claudio lhe falou em passar a primavera em Bellas, mas Claudio só o propõe depois de Alberto partir.",
+   "why": "c08p004 'Alberto partira antes de terminar o inverno ... Claudio propoz-me'; falta carta ou conversa anterior."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c19p012",
+    "c19p015"
+   ],
+   "what": "D. Antonia diz que Margarida lhe confessou a ligação, sem cena de confissão antes.",
+   "why": "c19p012 'que me confessou tão descaradamente'; Margarida só admite um sentimento depois (c19p015). Pode ser exagero de D. Antonia."
+  },
+  {
+   "kind": "time",
+   "importance": "low",
+   "paras": [
+    "c05p081",
+    "c06p004",
+    "c06p006"
+   ],
+   "what": "Alberto sai depois da uma da manhã, mas logo a seguir sopra o 'vento da meia noite'.",
+   "why": "c05p081 'até á uma hora da manhã ... Alberto despediu-se'; c06p006."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c15p033"
+   ],
+   "what": "'Aberto' em vez de 'Alberto'.",
+   "why": "c15p033"
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c12p027"
+   ],
+   "what": "Palavra repetida: 'a a paisagem'.",
+   "why": "c12p027"
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c12p024"
+   ],
+   "what": "'adimadversão' em vez de 'animadversão'.",
+   "why": "c12p024"
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c17p012"
+   ],
+   "what": "'fatalilade' em vez de 'fatalidade'.",
+   "why": "c17p012"
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c20p055"
+   ],
+   "what": "'crusar' onde parece ser 'causar' (ou fala popular de Quiteria).",
+   "why": "'desgraças que póde crusar'"
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c21p054"
+   ],
+   "what": "'ama a céu': falta ou troca de letra ('ama o céu').",
+   "why": "c21p054"
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c11p088"
+   ],
+   "what": "'megoasse' em vez de 'magoasse' (a não ser que seja fala do padre).",
+   "why": "c11p088"
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c14p004"
+   ],
+   "what": "'Jeronimo' aqui, 'Jeronymo' no resto.",
+   "why": "grafia do mesmo nome"
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c09p032"
+   ],
+   "what": "'Cristo' aqui, 'Christo' no resto.",
+   "why": "grafia do mesmo nome"
+  }
+ ]
+}

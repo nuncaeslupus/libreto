@@ -1,0 +1,85 @@
+{"chapter": "c16", "title": "XVI",
+ "pov": "first person: the narrator (Claudio's wife, not named in this chapter)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c16p001-c16p023", "mode": "real", "note": "narrated as it happened, the day after the night scene; 'na vespera' marks the day before"},
+  {"paras": "c16p024", "mode": "told", "note": "Alberto's tale of a past life, offered as a riddle in answer to her question"},
+  {"paras": "c16p025-c16p027", "mode": "real", "note": "her reaction, then she goes to Theodoro's house"},
+  {"paras": "c16p028-c16p032", "mode": "told", "note": "Theodoro retells Quiteria's warning and his own reading of the marriage"},
+  {"paras": "c16p033-c16p041", "mode": "real", "note": "her reply and reflection, ends with 'Ia ser feliz emfim!'"},
+  {"paras": "c16p042-c16p043", "mode": "real", "note": "she opens the door of the sala and finds Alberto and Carolina at a window"}
+ ],
+ "when": {"anchor": "'na vespera' (c16p001); 'no dia seguinte' (c16p001); 'no outro dia' (c16p002); 'D'ahi a pouco' (c16p006); 'Á noite' (c16p007); 'Um dia' (c16p020, c16p026); 'Havia alguns dias' (c16p039); 'noites de maio' (c16p039)",
+          "relative": ["c16p001: happens the day after the night scene that she recalls (c16p018), when D. Antonia did not return to the sala",
+                       "c16p015-c16p019: after the visits, during a run of walks with Alberto",
+                       "c16p039: in May, after Theodoro's advice, and before the door scene c16p042"]},
+ "names": [
+  {"name": "a irmã", "who": "D. Antonia (Claudio's sister)", "para": "c16p004"},
+  {"name": "D. Antonia", "who": "D. Antonia (Claudio's sister)", "para": "c16p002"},
+  {"name": "meu marido", "who": "Claudio", "para": "c16p004"},
+  {"name": "Claudio", "who": "Claudio", "para": "c16p010"},
+  {"name": "Alberto", "who": "Alberto Mascarenhas", "para": "c16p010"},
+  {"name": "um homem", "who": "Alberto Mascarenhas", "para": "c16p042"},
+  {"name": "Carolina", "who": "Carolina", "para": "c16p010"},
+  {"name": "a senhora", "who": "Carolina", "para": "c16p042"},
+  {"name": "a condessa", "who": "unknown", "para": "c16p008"},
+  {"name": "Theodoro Leite", "who": "Theodoro Leite, the narrator's old friend", "para": "c16p026"},
+  {"name": "meu velho amigo", "who": "Theodoro Leite", "para": "c16p040"},
+  {"name": "a entrevadinha", "who": "unknown (Theodoro's companion at home)", "para": "c16p027"},
+  {"name": "a Quiteria", "who": "Quiteria, an old woman of the household, called 'a boa Quiteria' and 'a pobre velha'", "para": "c16p028"},
+  {"name": "a tia de seu marido", "who": "unknown; the text seems to name Quiteria in apposition", "para": "c16p028"},
+  {"name": "a Maria do Rosario", "who": "Maria do Rosario, a servant who spies on the narrator", "para": "c16p028"},
+  {"name": "a minha querida filha", "who": "the narrator (Theodoro's name for her)", "para": "c16p028"}
+ ],
+ "reveals": [
+  {"para": "c16p024", "what": "Alberto's 'history' is a tale that his soul transmigrated from an earlier Alberto of Noah's time, whose memory drowned in the flood"},
+  {"para": "c16p032", "what": "Theodoro explains that D. Antonia has turned Claudio's jealousy against the narrator, and that the sisters' circle plans a scandal to separate the couple"}
+ ],
+ "knowledge": [
+  {"para": "c16p028", "who": "the narrator", "act": "learns", "what": "that Maria do Rosario spies on her and that a separation plot is being prepared"},
+  {"para": "c16p028", "who": "Quiteria", "act": "knows", "what": "of the intrigue, and tells Theodoro so that he can warn the narrator"},
+  {"para": "c16p032", "who": "Theodoro Leite", "act": "knows", "what": "how D. Antonia works on Claudio, and that Claudio is suspicious and searching for proof"},
+  {"para": "c16p032", "who": "Quiteria", "act": "acts on", "what": "listens at the doors to Claudio's and D. Antonia's talks as a counter-spy"},
+  {"para": "c16p040", "who": "the narrator", "act": "acts on", "what": "Theodoro's advice to speak frankly with Claudio and win his love"},
+  {"para": "c16p042", "who": "the narrator", "act": "learns", "what": "that Alberto and Carolina are in close conversation at a window"}
+ ],
+ "secrets": [
+  {"para": "c16p032", "what": "Quiteria listens at the doors to Claudio and D. Antonia, unseen", "seen_by": []},
+  {"para": "c16p042", "what": "Alberto and Carolina talk intimately at a window, unnoticed until the narrator arrives", "seen_by": ["the narrator"]}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c16p024", "who": "Alberto", "of": "his earlier life as a soul in Noah's time", "says": "he was an Alberto who lived before the flood, whose body and memory drowned; the soul moved into his present body in the 19th century"},
+  {"para": "c16p028", "who": "Theodoro Leite (quoting Quiteria)", "of": "the first evening the narrator was seen", "says": "the narrator was kind to the servants, sat with them in the kitchen and listened to their stories"},
+  {"para": "c16p032", "who": "Theodoro Leite", "of": "the marriage of Claudio and the narrator", "says": "Claudio loved her for a long time and the marriage came unexpectedly; neither took the first step to intimacy, and D. Antonia then sowed doubt"}
+ ],
+ "threads": [
+  {"para": "c16p001", "act": "opens", "what": "question: why D. Antonia did not come back to the sala, and whether it hides an 'infernal trap'"},
+  {"para": "c16p015", "act": "opens", "what": "D. Antonia leaves the walks with Alberto on pretexts, and Claudio appears at the end of them"},
+  {"para": "c16p025", "act": "opens", "what": "Alberto's riddle of the transmigrated soul, which the narrator leaves unresolved"},
+  {"para": "c16p028", "act": "opens", "what": "the separation plot and the planned scandal that Theodoro warns of"},
+  {"para": "c16p032", "act": "opens", "what": "Theodoro's advice that the narrator be frank with Claudio and confront D. Antonia"},
+  {"para": "c16p036", "act": "opens", "what": "an unspoken thought that flushes the narrator's face"},
+  {"para": "c16p039", "act": "opens", "what": "the narrator's strange longings and the withered rose she keeps, which she fears to name"},
+  {"para": "c16p042", "act": "opens", "what": "what Alberto and Carolina were discussing at the window"},
+  {"para": "c16p028", "act": "closes", "what": "the reason for Theodoro's urgent summons (c16p026)"}
+ ],
+ "unshown": [
+  {"para": "c16p001", "what": "the scene of the night before, referred to as already told (c16p018: 'a scena que se passara n'essa noite')"},
+  {"para": "c16p018", "what": "the withered rose she carries at her breast, referred to as already shown"},
+  {"para": "c16p020", "what": "'a historia do seu passado' of Alberto, referred to as already known to the reader"},
+  {"para": "c16p015", "what": "the earlier excursions with Alberto, referred to as a repeated habit"}
+ ],
+ "voice": [
+  {"who": "the narrator", "traits": "formal, reflective, sentimental Portuguese of the 19th century; frank self-observation; aside-like exclamations ('Ia ser feliz emfim!'); long periodic sentences"},
+  {"who": "Alberto", "traits": "witty, light and ironic; speaks in riddles and jokes; mocks with a 'frivolous' grace"},
+  {"who": "Theodoro Leite", "traits": "florid and moralising; sententious; animal and natural imagery (the rose and the snail, bats and butterflies, Satan and the sun); diminutives and terms of endearment ('minha filha'); recites rhymed verses every night"},
+  {"who": "Carolina", "traits": "sarcastic, with fine and cutting remarks (reported only in c16p011)"},
+  {"who": "D. Antonia", "traits": "sly, mocking and insinuating (reported only in c16p011)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c16p028", "what": "'a tia de seu marido, a Quiteria' reads as if Quiteria is Claudio's aunt, yet later she is an old servant ('a boa Quiteria', 'a pobre velha'); the apposition is unclear"},
+  {"para": "c16p028", "what": "Theodoro is said to be relaying what Quiteria told him, but the paragraph mixes Quiteria's words with his own voice without a clear break"},
+  {"para": "c16p032", "what": "Theodoro says Claudio is 'a espirito fraco' and then describes Claudio's jealousy; no contradiction, but the narrator's own reaction to his advice is left unspoken (c16p036)"}
+ ]}

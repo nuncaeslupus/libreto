@@ -1,0 +1,53 @@
+{"chapter": "c02", "title": "II",
+ "pov": "first person: a young woman, eighteen years old (unnamed in this chapter), looking back",
+ "pov_slips": [],
+ "segments": [
+   {"paras": "c02p001-c02p002", "mode": "real", "note": "retrospective narrator addressing readers ('perguntam-me', 'Não se esqueçam os leitores'), explaining her 'Ah' and her age at eighteen"},
+   {"paras": "c02p003", "mode": "told", "note": "the mother's advice, quoted in long direct speech from the narrator's childhood ('Filha, é preciso resignares-te...')"},
+   {"paras": "c02p004-c02p008", "mode": "imagined", "note": "her habitual inner world of phantasy: the swallows, the piano as a sister soul, the waltz; a state of reverie, not a dated scene"},
+   {"paras": "c02p009-c02p013", "mode": "real", "note": "reasoning about love, marriage and her double life; ends with the news of Claudio da Cunha as an event she is told of"}
+ ],
+ "when": {"anchor": "'aos dezoito annos' (at eighteen); no date or day count given",
+          "relative": ["happens after the news of the intended marriage to Claudio da Cunha is brought (c02p001 'uma noticia tão importante'; c02p013 'Ouvi a noticia'), so the narrator is already engaged or promised; before the wedding, which is not yet described; the childhood advice of c02p003 is retrospective"]},
+ "names": [
+   {"name": "Claudio da Cunha", "who": "the man the narrator is to marry", "para": "c02p013"},
+   {"name": "o meu pae", "who": "the narrator's father, who frowns at her imagination and orders the match", "para": "c02p003"},
+   {"name": "minha mãe", "who": "the narrator's mother, who gives the advice and says marriage needs friendship", "para": "c02p003"},
+   {"name": "a fadasinha do piano", "who": "the piano's spirit, as the narrator imagines it", "para": "c02p007"},
+   {"name": "meu par", "who": "unknown", "para": "c02p008"}
+ ],
+ "reveals": [
+   {"para": "c02p011", "what": "the narrator's double existence: a life wholly subject to social laws, and an inner life outside reality with borders that never cross, which changes how her distracted 'Ah' reads"},
+   {"para": "c02p013", "what": "she is to marry Claudio da Cunha, and she accepts it as one more social law, indifferent to her"}
+ ],
+ "knowledge": [
+   {"para": "c02p012", "who": "narrator", "act": "knows", "what": "her mother said friendship is indispensable in marriage"},
+   {"para": "c02p013", "who": "narrator", "act": "learns", "what": "the news of her marriage to Claudio da Cunha, which her parents have arranged ('obedecer ás ordens de meus paes')"}
+ ],
+ "secrets": [
+   {"para": "c02p005", "what": "a private vow never to expose her dreams to reality, but to keep them in a hidden corner of her heart", "seen_by": []},
+   {"para": "c02p011", "what": "she keeps her inner life of phantasy hidden from society and never meant to reveal her ideas", "seen_by": []}
+ ],
+ "states": [],
+ "recalls": [
+   {"para": "c02p003", "who": "narrator", "of": "her mother's advice in her childhood, when her father frowned at her imagination", "says": "the dreams are swallows that live only in an eternal spring; she must let them fly away before the cold of society kills them"},
+   {"para": "c02p007", "who": "narrator", "of": "playing the piano for guests at home", "says": "everyone applauded and said she would outshine the most celebrated pianists if she appeared in public; she barely heard them"},
+   {"para": "c02p012", "who": "narrator", "of": "her mother's view of marriage", "says": "friendship is indispensable in marriage, as her mother told her"}
+ ],
+ "threads": [
+   {"para": "c02p001", "act": "opens", "what": "a promised explanation of her distracted 'Ah' at the news"},
+   {"para": "c02p006", "act": "opens", "what": "the piano, described with care as a sister soul asleep until she plays it, and which she is forbidden to touch"},
+   {"para": "c02p012", "act": "closes", "what": "the explanation promised in c02p001: her inner life is apart from marriage, so a husband is indifferent to her"},
+   {"para": "c02p013", "act": "opens", "what": "the question whether the news deserved more than her distracted 'Ah'"}
+ ],
+ "unshown": [
+   {"para": "c02p001", "what": "the 'noticia tão importante' she received, referred to as known to the reader but not stated in this chapter"},
+   {"para": "c02p011", "what": "her 'dupla existencia' and its fixed borders, which the text says readers must not forget, as already established"}
+ ],
+ "voice": [
+   {"who": "narrator", "traits": "retrospective first person, ornate Romantic prose; exclamations, rhetorical questions, mythological and oriental images (Mephistopheles, Mahomet, Ali-Baba, Themis, huri, Charmettes); addresses readers directly"},
+   {"who": "the narrator's mother", "traits": "formal and didactic; long moral speech through the swallow metaphor; calls her daughter 'filha'"}
+ ],
+ "draft": [],
+ "oddities": []
+}

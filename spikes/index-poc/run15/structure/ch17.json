@@ -1,0 +1,203 @@
+{
+ "chapter": "c17",
+ "title": "XVII",
+ "pov": "third person, mostly Vieuvicq (Guy); opens and closes with Jeanne's thoughts",
+ "pov_slips": [
+  {
+   "para": "c17p003",
+   "what": "narrator gives Jeanne's inner thoughts alone at night, after Vieuvicq has left"
+  },
+  {
+   "para": "c17p049",
+   "what": "narrator reports what the Bois habitués knew of Jeanne, beyond Vieuvicq's sight"
+  }
+ ],
+ "segments": [
+  {
+   "paras": "c17p001-c17p075",
+   "mode": "real",
+   "note": "continuous present-time narration; no dream or memory markers"
+  },
+  {
+   "paras": "c17p074-c17p075",
+   "mode": "fear",
+   "note": "Vieuvicq anticipates a sleepless night, 'la désespérante épreuve de l'insomnie'"
+  }
+ ],
+ "when": {
+  "anchor": "'Le lendemain et les jours suivants'; 'Deux fois Guy était venu'; 'Demain matin, à neuf heures'; 'Le lendemain, à neuf heures'",
+  "relative": [
+   "Happens after the preceding scene, which the chapter refers to (c17p001) and which is not in this chapter",
+   "The chapter spans several days: a lunch, a ride the next morning at nine, then a ball at an embassy"
+  ]
+ },
+ "names": [
+  {
+   "name": "petit homme",
+   "who": "marquis de Monguilhem",
+   "para": "c17p041"
+  },
+  {
+   "name": "le vicomte de la Tourtelière",
+   "who": "le vicomte de la Tourtelière",
+   "para": "c17p002"
+  },
+  {
+   "name": "écuyer d'honneur",
+   "who": "unknown",
+   "para": "c17p044"
+  },
+  {
+   "name": "le professeur",
+   "who": "le professeur de piano",
+   "para": "c17p006"
+  },
+  {
+   "name": "le pianiste",
+   "who": "le professeur de piano",
+   "para": "c17p011"
+  },
+  {
+   "name": "un célèbre médecin",
+   "who": "unknown",
+   "para": "c17p071"
+  },
+  {
+   "name": "une voix",
+   "who": "unknown",
+   "para": "c17p040"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c17p072",
+   "what": "a famous doctor tells madame de Rambure that Vieuvicq's cough is serious and that he is killing himself"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c17p008",
+   "who": "Vieuvicq",
+   "act": "knows",
+   "what": "Jeanne has progressed since he last heard her play"
+  },
+  {
+   "para": "c17p033",
+   "who": "Jeanne",
+   "act": "knows",
+   "what": "Vieuvicq has only seen locomotives from the platform and never driven one"
+  },
+  {
+   "para": "c17p071",
+   "who": "Jeanne",
+   "act": "learns",
+   "what": "the doctor's warning about Vieuvicq's cough"
+  },
+  {
+   "para": "c17p072",
+   "who": "un célèbre médecin",
+   "act": "knows",
+   "what": "Vieuvicq has a bad cough and is ill"
+  },
+  {
+   "para": "c17p073",
+   "who": "Jeanne",
+   "act": "acts on",
+   "what": "sends Vieuvicq home in her coupé after the doctor's remark"
+  },
+  {
+   "para": "c17p044",
+   "who": "Vieuvicq",
+   "act": "acts on",
+   "what": "recognises Jeanne from afar by her equerry's white sideburns"
+  }
+ ],
+ "secrets": [],
+ "states": [
+  {
+   "para": "c17p031",
+   "who": "Froufrou",
+   "change": "is bought (by Jeanne)"
+  },
+  {
+   "para": "c17p065",
+   "who": "Vieuvicq",
+   "change": "his health weakens"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c17p010",
+   "who": "Vieuvicq",
+   "of": "childhood duet with Jeanne",
+   "says": "they played Le Carnaval de Venise for four hands; a sharp note tormented them and turned him off Venice and carnival"
+  },
+  {
+   "para": "c17p003",
+   "who": "Jeanne",
+   "of": "the morning scene before this chapter",
+   "says": "she thinks back to it as she falls asleep"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c17p005",
+   "act": "opens",
+   "what": "Jeanne wants to talk with Vieuvicq; invitation to lunch"
+  },
+  {
+   "para": "c17p016",
+   "act": "opens",
+   "what": "Jeanne's mare purchase from d'Avricourt, to be seen by her father"
+  },
+  {
+   "para": "c17p037",
+   "act": "opens",
+   "what": "meeting at the Bois the next morning at nine, with a promised long stay"
+  },
+  {
+   "para": "c17p043",
+   "act": "closes",
+   "what": "Vieuvicq keeps the Bois appointment"
+  },
+  {
+   "para": "c17p072",
+   "act": "opens",
+   "what": "Vieuvicq's cough and his health, raised by the doctor"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c17p001",
+   "what": "'la scène qui précède': Jeanne's emotion, shown only in the preceding scene"
+  },
+  {
+   "para": "c17p003",
+   "what": "'les souvenirs du matin': the morning scene is not shown here"
+  },
+  {
+   "para": "c17p009",
+   "what": "the last time Vieuvicq heard Jeanne play, when she was seven, is not shown"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Jeanne",
+   "traits": "playful, teasing, direct; calls Vieuvicq 'Guy' and 'Cher Guy', uses 'vous'; asks 'Comment me trouvez-vous, ce soir?' each night"
+  },
+  {
+   "who": "Vieuvicq",
+   "traits": "dry, formal, ironic; refuses compliments; reluctant with flattery"
+  },
+  {
+   "who": "le professeur de piano",
+   "traits": "colloquial, boastful about his past career"
+  },
+  {
+   "who": "d'Avricourt",
+   "traits": "gossipy, speaks in hints ('à mots couverts')"
+  }
+ ],
+ "draft": [],
+ "oddities": []
+}

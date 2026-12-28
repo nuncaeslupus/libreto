@@ -1,0 +1,83 @@
+{"chapter": "ch29", "title": "XXIX",
+ "pov": "third person, close to Jeanne (narration follows her perceptions and feelings)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c29p001-c29p070", "mode": "real", "note": "scène continue au présent du récit, sans rêve ni souvenir; seul souvenir raconté dans les paroles de Jeanne (c29p066) et de Guy (c29p059)"}
+ ],
+ "when": {"anchor": "lundi de Pâques, soleil d’avril; « depuis deux semaines » (c29p052)",
+          "relative": ["La scène a lieu le lundi de Pâques, après le déjeuner, donc après la période de séparation de deux semaines évoquée par Jeanne (c29p052)", "Guy dit travailler à son invention « depuis plusieurs semaines » (c29p059), donc avant la visite"]},
+ "names": [
+  {"name": "M. Guy", "who": "Guy", "para": "c29p023"},
+  {"name": "vieux Guy", "who": "Guy", "para": "c29p064"},
+  {"name": "Jeannette", "who": "Jeanne", "para": "c29p063"},
+  {"name": "la concierge", "who": "concierge de la rue Delambre", "para": "c29p022"},
+  {"name": "la bonne femme", "who": "concierge de la rue Delambre", "para": "c29p034"},
+  {"name": "le cocher Tom", "who": "Tom", "para": "c29p010"},
+  {"name": "l’homme pour accompagner", "who": "François", "para": "c29p010"},
+  {"name": "le vieux Parisien", "who": "concierge de l’hôtel", "para": "c29p013"},
+  {"name": "votre Vieuvicq", "who": "comte de Vieuvicq", "para": "c29p006"},
+  {"name": "cet homme si habile à feindre", "who": "comte de Vieuvicq (implicite: il suit la mention de Vieuvicq)", "para": "c29p006"},
+  {"name": "la femme (« odieuse femme »)", "who": "unknown", "para": "c29p006"},
+  {"name": "votre mari", "who": "unknown (le mari de Jeanne)", "para": "c29p065"},
+  {"name": "le père Morel", "who": "unknown", "para": "c29p059"}
+ ],
+ "reveals": [
+  {"para": "c29p035", "what": "Le portrait que Jeanne voit dans l’atelier est le sien, donné à Guy: Guy garde son image."},
+  {"para": "c29p046", "what": "Jeanne a été informée que Guy passait ses journées avec une autre femme; Guy répond que c’était avec le portrait de Jeanne (c29p047)."},
+  {"para": "c29p064", "what": "Guy est marié depuis quinze ans, ce que le récit ne montrait pas jusque-là."}
+ ],
+ "knowledge": [
+  {"para": "c29p003", "who": "Jeanne", "act": "does not know", "what": "où se trouve la rue Delambre"},
+  {"para": "c29p004", "who": "Madame de Rambure", "act": "does not know", "what": "où se trouve la rue Delambre"},
+  {"para": "c29p010", "who": "Tom", "act": "does not know", "what": "la rue Delambre"},
+  {"para": "c29p010", "who": "François", "act": "does not know", "what": "la rue Delambre"},
+  {"para": "c29p013", "who": "concierge de l’hôtel", "act": "knows", "what": "où se trouve la rue Delambre"},
+  {"para": "c29p022", "who": "concierge de la rue Delambre", "act": "knows", "what": "qu’aucun comte ne loge dans la maison"},
+  {"para": "c29p025", "who": "concierge de la rue Delambre", "act": "does not know", "what": "si Guy est bien chez lui (elle en doute, Jeanne lui fait une offre)"},
+  {"para": "c29p035", "who": "Jeanne", "act": "learns", "what": "que Guy travaille dans cet atelier, et qu’il garde son portrait"},
+  {"para": "c29p041", "who": "Guy", "act": "learns", "what": "que Jeanne est venue le voir"},
+  {"para": "c29p059", "who": "Guy", "act": "knows", "what": "le résultat de son invention, qu’il juge certain"},
+  {"para": "c29p061", "who": "Guy", "act": "does not know", "what": "comment Jeanne l’a retrouvé rue Delambre (il le demande, elle le lui remet à plus tard)"},
+  {"para": "c29p066", "who": "Jeanne", "act": "knows", "what": "que Rochetorte a vu Guy sortir un soir"}
+ ],
+ "secrets": [
+  {"para": "c29p007", "what": "Jeanne note que, dans ce temps, bien des gens se cachent (Guy comme les autres); Guy se cache rue Delambre", "seen_by": []},
+  {"para": "c29p059", "what": "Travail mystérieux de Guy à l’atelier depuis plusieurs semaines, sans rien dire à Jeanne", "seen_by": ["Jeanne (c29p038-c29p040, quand elle le surprend)"]}
+ ],
+ "states": [
+  {"para": "c29p005", "who": "Jeanne", "change": "perd ses biens pour quelque temps (ils ne seront pas à elle)"},
+  {"para": "c29p066", "who": "Jeanne", "change": "s’attache à son mari depuis le Gleisker"}
+ ],
+ "recalls": [
+  {"para": "c29p007", "who": "Jeanne", "of": "la guerre, au grand salon de Cormeuilles, où elle aidait les chirurgiens", "says": "elle y entrait avec une énergie fiévreuse, pour soigner les blessés"},
+  {"para": "c29p035", "who": "Jeanne", "of": "le portrait donné à Guy le 1er janvier", "says": "un souvenir de cadeau du 1er janvier"},
+  {"para": "c29p046", "who": "Jeanne", "of": "ce qu’on lui a dit sur les journées de Guy avec une autre femme", "says": "on lui a dit où il passait ses journées avec une autre femme"},
+  {"para": "c29p059", "who": "Guy", "of": "la découverte faite grâce au bout de corde du père Morel", "says": "le hasard lui a ménagé une découverte; il a fait des démarches et est certain du résultat"}
+ ],
+ "threads": [
+  {"para": "c29p016", "act": "closes", "what": "la question de Jeanne sur l’emplacement de la rue Delambre: elle y arrive"},
+  {"para": "c29p035", "act": "closes", "what": "la question de savoir où est Guy: il est dans l’atelier de la maison"},
+  {"para": "c29p054", "act": "opens", "what": "la fortune de Guy, promise par son modèle presque achevé (c29p058)"},
+  {"para": "c29p061", "act": "opens", "what": "comment Jeanne l’a traqué rue Delambre, à révéler « plus tard »"},
+  {"para": "c29p066", "act": "opens", "what": "le « fameux soir où Rochetorte a vu Guy sortir »"},
+  {"para": "c29p067", "act": "opens", "what": "« les iniquités des autres », mises de côté pour l’instant"}
+ ],
+ "unshown": [
+  {"para": "c29p006", "what": "lord Mawbray, déjà chez Jeanne, n’est pas montré dans la scène qui précède"},
+  {"para": "c29p007", "what": "la guerre et le château de Cormeuilles, évoqués sans scène"},
+  {"para": "c29p035", "what": "le don du portrait à Guy le 1er janvier, qui n’est pas raconté"},
+  {"para": "c29p059", "what": "la découverte de Guy et les démarches déjà faites, que l’on n’a pas vues"},
+  {"para": "c29p066", "what": "« le Gleisker » et « le fameux soir » où Rochetorte a vu Guy sortir, évoqués sans scène"}
+ ],
+ "voice": [
+  {"who": "Jeanne", "traits": "registre soutenu et passionné; appelle Guy « mon fidèle », « mon bien-aimé », « vieux Guy »; parle avec une franchise qui s’attendrit"},
+  {"who": "Guy", "traits": "familier et tendre; appelle Jeanne « Jeannette », taquine avec « vilaine jalouse »; réponses courtes et ironiques"},
+  {"who": "Madame de Rambure", "traits": "vieille dame polie et protectrice; conseils de santé et formules d’au revoir (« que Dieu vous rende la gaieté »)"},
+  {"who": "concierge de la rue Delambre", "traits": "parole inquiète et exclamative (« Ah! Seigneur! »); se fâche à demi quand on lui offre peu d’argent"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c29p006", "what": "lord Mawbray apparaît sans présentation et sans rôle clair dans la scène"},
+  {"para": "c29p029", "what": "Jeanne dit connaître Guy depuis vingt ans; en c29p064 elle parle de quinze ans de mariage de Guy: durées différentes, à vérifier avec d’autres chapitres"},
+  {"para": "c29p006", "what": "la « femme » qui dit être l’amante de Vieuvicq n’est jamais nommée"}
+ ]}

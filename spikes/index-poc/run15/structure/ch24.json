@@ -1,0 +1,60 @@
+{"chapter": "c24", "title": "# XXIV",
+ "pov": "third person: Jeanne",
+ "pov_slips": [
+  {"para": "c24p003", "what": "states that Guy was too troubled to notice Jeanne's cold welcome, a view of Guy's state that Jeanne cannot see"},
+  {"para": "c24p021", "what": "tells Guy's inner state: he looks at her confused, no longer recognising her"}
+ ],
+ "segments": [
+  {"paras": "c24p001-c24p040", "mode": "real", "note": "one continuous scene: Guy's visit, the quarrel and his parting words; no dream, memory or letter marker"}
+ ],
+ "when": {"anchor": "vers deux heures (the same day); ce matin (Madame Hémery's visit); hier au soir and hier (Guy's visit to Madame Hémery); depuis trois mois (the affair)",
+          "relative": ["happens after Madame Hémery's confession that morning (c24p027), so the same day; Guy's first visit to her door was the day before (c24p032)"]},
+ "names": [
+  {"name": "madame Hémery", "who": "madame Hémery", "para": "c24p003"},
+  {"name": "une odieuse créature", "who": "madame Hémery", "para": "c24p003"},
+  {"name": "cette vile créature", "who": "madame Hémery", "para": "c24p032"},
+  {"name": "cette misérable", "who": "madame Hémery", "para": "c24p034"},
+  {"name": "une coquine", "who": "madame Hémery", "para": "c24p040"},
+  {"name": "cet homme", "who": "lord Mawbray", "para": "c24p016"},
+  {"name": "le jeune homme", "who": "Guy de Vieuvicq", "para": "c24p019"}
+ ],
+ "reveals": [
+  {"para": "c24p029", "what": "Madame Hémery's confession, relayed by Jeanne: Guy has been in a close relationship with her for three months, which contradicts Guy's claim to have entered her door only the day before"}
+ ],
+ "knowledge": [
+  {"para": "c24p003", "who": "Guy de Vieuvicq", "act": "does not know", "what": "that Jeanne has cooled towards him"},
+  {"para": "c24p014", "who": "Guy de Vieuvicq", "act": "knows", "what": "that madame Hémery is lord Mawbray's mistress (as he says)"},
+  {"para": "c24p027", "who": "Jeanne", "act": "learns", "what": "from madame Hémery's confession that morning, that Guy is involved with her"},
+  {"para": "c24p032", "who": "Guy de Vieuvicq", "act": "knows", "what": "that madame Hémery is deceiving Jeanne (as he says)"},
+  {"para": "c24p036", "who": "Guy de Vieuvicq", "act": "knows", "what": "that madame Hémery acts out of revenge"}
+ ],
+ "secrets": [
+  {"para": "c24p032", "what": "Guy crossed madame Hémery's threshold for the first time the day before, alone and unseen by Jeanne", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c24p033", "who": "Jeanne", "change": "trust in Guy is destroyed (her faith in him is gone)"}
+ ],
+ "recalls": [
+  {"para": "c24p002", "who": "Jeanne", "of": "Guy's earlier promise of friendship", "says": "Guy swore only much friendship, yet she had taken him for more than a friend"},
+  {"para": "c24p033", "who": "Jeanne", "of": "her trust in Guy until now", "says": "she always believed him with her eyes closed and counted on him whatever happened"}
+ ],
+ "threads": [
+  {"para": "c24p016", "act": "opens", "what": "Jeanne's declared decision to marry lord Mawbray"},
+  {"para": "c24p040", "act": "opens", "what": "Guy's threat to die a murderer rather than let Jeanne go to Mawbray"},
+  {"para": "c24p040", "act": "opens", "what": "Guy's promise that she will see him again once the insult no longer threatens him"}
+ ],
+ "unshown": [
+  {"para": "c24p015", "what": "Guy's behaviour towards Jeanne the day before, which caused her suffering"},
+  {"para": "c24p037", "what": "an earlier conversation about Sénégal that the chapter does not show"}
+ ],
+ "voice": [
+  {"who": "Guy de Vieuvicq", "traits": "formal, emotional register; swears oaths ('je vous jure', 'sur le repos de nos chers morts'); pleads and then threatens"},
+  {"who": "Jeanne", "traits": "clipped, sharp and ironic; short demands ('Expliquez-vous', 'Allez-vous-en'); cruel jibes ('Vous ne parlez plus du Sénégal')"},
+  {"who": "madame Hémery", "traits": "not heard directly; reported by others only"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c24p032", "what": "Guy says he entered madame Hémery's house for the first time the day before, while Jeanne says she 'often' visited Jeanne's own house (c24p006) and the affair with Guy lasts three months (c24p029)"},
+  {"para": "c24p023", "what": "Jeanne calls madame Hémery Guy's mistress, while Guy says she is Mawbray's mistress (c24p014): the two accounts contradict each other"},
+  {"para": "c24p037", "what": "Jeanne refers to Sénégal as a past topic; the chapter never says what it refers to"}
+ ]}

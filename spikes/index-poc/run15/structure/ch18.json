@@ -1,0 +1,59 @@
+{"chapter": "c18", "title": "XVIII",
+ "pov": "omniscient third-person narrator, mostly inside Jeanne's circle; no first person",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c18p001-c18p029", "mode": "real", "note": "continuous scene narration in the past tense; no dream, letter or memory marker"}
+ ],
+ "when": {"anchor": "elle était veuve depuis un mois à peine (c18p023, the crape-visit scene, told back as past)",
+          "relative": ["happens after Jeanne's widowhood and after her first, unsuccessful talk with Vieuvicq about Louise (c18p010)", "the Hémery visit in c18p023-c18p027 is told as earlier background, placed after the widowhood month"]},
+ "names": [
+  {"name": "la belle veuve", "who": "Jeanne", "para": "c18p019"},
+  {"name": "la jeune veuve", "who": "Madame Hémery", "para": "c18p027"},
+  {"name": "la mère du meilleur ami d'Alfred", "who": "Madame de Rambure", "para": "c18p026"},
+  {"name": "l'auditeur au Conseil d'État", "who": "Monsieur Hémery", "para": "c18p023"},
+  {"name": "le jeune ingénieur", "who": "M. de Vieuvicq", "para": "c18p020"},
+  {"name": "le lord", "who": "lord Mawbray", "para": "c18p028"},
+  {"name": "Guy", "who": "M. de Vieuvicq", "para": "c18p019"},
+  {"name": "Alfred", "who": "unknown", "para": "c18p025"}
+ ],
+ "reveals": [
+  {"para": "c18p014", "what": "Louise says Vieuvicq's refusal is because he is dying of love for Jeanne (her claim, not confirmed here)"}
+ ],
+ "knowledge": [
+  {"para": "c18p010", "who": "Jeanne", "act": "acts on", "what": "lies to Louise about further talks with Vieuvicq"},
+  {"para": "c18p012", "who": "Louise de Champberteux", "act": "knows", "what": "believes Vieuvicq refuses her for another reason than her wealth"},
+  {"para": "c18p019", "who": "everyone in the salon", "act": "knows", "what": "Guy loves Jeanne"},
+  {"para": "c18p019", "who": "everyone in the salon", "act": "does not know", "what": "whether Jeanne would accept Guy, and whether he would speak"},
+  {"para": "c18p023", "who": "Jeanne", "act": "knows", "what": "she met the young Hémery couple before her marriage"},
+  {"para": "c18p029", "who": "Vieuvicq", "act": "knows", "what": "Jeanne's undecided state, as her only confidant"}
+ ],
+ "secrets": [
+  {"para": "c18p010", "what": "Jeanne's one talk with Vieuvicq about Louise, which she hides from Louise by claiming more talks", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c18p023", "who": "Monsieur Hémery", "change": "dies (past: de son vivant)"},
+  {"para": "c18p023", "who": "Jeanne's husband", "change": "dies (about a month before the scene, Jeanne now widowed)"}
+ ],
+ "recalls": [
+  {"para": "c18p023", "who": "Jeanne", "of": "the weeks before her marriage", "says": "she met the young Hémery couple then, and recalls this only vaguely"}
+ ],
+ "threads": [
+  {"para": "c18p006", "act": "opens", "what": "Jeanne promises Louise to speak again to Vieuvicq"},
+  {"para": "c18p029", "act": "opens", "what": "Jeanne has not yet said yes to Vieuvicq; the answer stays open"},
+  {"para": "c18p028", "act": "opens", "what": "Mawbray's conversion, which he plays as a role"}
+ ],
+ "unshown": [
+  {"para": "c18p010", "what": "Jeanne's single earlier talk with Vieuvicq about Louise, referred to as already happened"},
+  {"para": "c18p023", "what": "the earlier meetings with the Hémery couple before Jeanne's marriage, mentioned as past"}
+ ],
+ "voice": [
+  {"who": "Louise de Champberteux", "traits": "direct, emotional, plaintive; asks blunt questions and makes sharp remarks"},
+  {"who": "Jeanne", "traits": "short, evasive replies; tells lies to Louise; calls herself practical"},
+  {"who": "Javerlhac", "traits": "aphoristic, ironic political comparison (republicans and the Marshal)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c18p023", "what": "Madame de Rambure is called Jeanne's belle-mère here, yet c18p026 calls her the mother of Alfred's best friend (Monsieur Hémery); the family links do not fit"},
+  {"para": "c18p025", "what": "Madame Hémery is called the widow of Alfred's best friend, but c18p026 calls her Alfred's companion ('la compagne d'Alfred'); who Alfred is is unclear"},
+  {"para": "c18p019", "what": "the narrator says 'tout le monde' knows Guy's love but also that nobody knows what Jeanne feels; this sits oddly with Louise's sure reading at c18p014"}
+ ]}

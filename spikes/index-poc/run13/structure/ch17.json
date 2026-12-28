@@ -1,0 +1,71 @@
+{"chapter": "c17", "title": "XVII",
+ "pov": "first person: Margaridinha",
+ "pov_slips": [{"para": "c17p041", "what": "a narradora relata a intenção de Claudio (quizera aproveitar esse estado da minha alma) sem a ver, como se soubesse o que ele pensava"}],
+ "segments": [
+  {"paras": "c17p001-c17p013", "mode": "real", "note": "cena da sala e monólogo da narradora no quarto ('murmurava eu comigo mesma')"},
+  {"paras": "c17p014", "mode": "wish", "note": "fantasia de viver 'n'um casto amor com a sombra pura de Alberto' nas 'regiões da phantasia'"},
+  {"paras": "c17p015-c17p034", "mode": "real", "note": "dias seguintes, passeios solitários, a lameda e o encontro com Carolina"},
+  {"paras": "c17p035-c17p054", "mode": "real", "note": "passeio a cavalo de regresso e diálogo com Carolina"},
+  {"paras": "c17p055", "mode": "told", "note": "Carolina conta a sua relação com Alberto ('Era por uma tarde tão linda como esta...')"},
+  {"paras": "c17p056-c17p058", "mode": "real", "note": "a narradora interrompe Carolina e parte a galope; fica a pergunta 'E não o amava?'"}
+ ],
+ "when": {"anchor": "'uma tarde' (c17p024); 'um dos primeiros de junho' (c17p028); 'Desde então' (c17p017); 'uma tarde tão linda como esta' (c17p055, passado)",
+          "relative": ["Passa-se em junho, depois de Alberto se ter aproximado de Carolina (c17p017, 'Desde então') e das visitas da narradora à casa de Theodoro (c17p019); a confissão de Carolina remete para uma tarde anterior, já passada."]},
+ "names": [
+  {"name": "Margaridinha", "who": "a narradora (primeira pessoa)", "para": "c17p055"},
+  {"name": "Alberto", "who": "Alberto Mascarenhas", "para": "c17p001"},
+  {"name": "Alberto Mascarenhas", "who": "Alberto Mascarenhas", "para": "c17p036"},
+  {"name": "Carolina", "who": "D. Carolina de Freitas", "para": "c17p001"},
+  {"name": "Claudio", "who": "Claudio da Cunha", "para": "c17p015"},
+  {"name": "Jeronymo", "who": "Jeronymo Freitas, marido da narradora", "para": "c17p011"},
+  {"name": "D. Antonia", "who": "D. Antonia, tia de Jeronymo", "para": "c17p011"},
+  {"name": "a condessa", "who": "mãe de Carolina", "para": "c17p011"},
+  {"name": "Theodoro Leite", "who": "Theodoro Leite", "para": "c17p019"},
+  {"name": "D. Carlota", "who": "irmã de Theodoro", "para": "c17p019"},
+  {"name": "a entrevadinha", "who": "unknown", "para": "c17p019"},
+  {"name": "Armida", "who": "Carolina (metáfora)", "para": "c17p014"},
+  {"name": "o Senhor da Serra", "who": "dono da quinta onde param", "para": "c17p028"},
+  {"name": "conde de Pombeiro", "who": "dono da quinta em Bellas", "para": "c17p051"}
+ ],
+ "reveals": [{"para": "c17p055", "what": "Carolina conta que cedeu aos protestos de amor de Alberto numa sala, a sós, e que Alberto lhe disse que não se amavam a narradora e ele; a relação entre os dois passa a ser concreta e não só suspeita, e as negativas de Alberto ficam desmentidas"}],
+ "knowledge": [
+  {"para": "c17p010", "who": "Margaridinha", "act": "knows", "what": "Alberto ama Carolina; a paixão nota-se na sala"},
+  {"para": "c17p015", "who": "Claudio", "act": "knows", "what": "Alberto está enlevado nos novos amores com Carolina"},
+  {"para": "c17p034", "who": "Carolina", "act": "knows", "what": "a narradora guarda uma flor secca e um segredo amoroso"},
+  {"para": "c17p036", "who": "Margaridinha", "act": "learns", "what": "Carolina afirma que as suposições sobre Alberto Mascarenhas eram erradas e as suas negativas verdadeiras"},
+  {"para": "c17p038", "who": "Carolina", "act": "knows", "what": "tem ótimas razões para saber o que se passa com Alberto"},
+  {"para": "c17p041", "who": "Claudio", "act": "does not know", "what": "o estado da narradora, que ele adivinha sem o saber definir"},
+  {"para": "c17p055", "who": "Margaridinha", "act": "learns", "what": "a relação de Carolina com Alberto, numa tarde passada"}
+ ],
+ "secrets": [
+  {"para": "c17p032", "what": "a narradora beija a flor secca de Alberto, sozinha na lameda", "seen_by": ["Carolina"]},
+  {"para": "c17p055", "what": "a relação íntima de Carolina com Alberto numa tarde, a sós na sala", "seen_by": []}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c17p013", "who": "Margaridinha", "of": "as calúnias de D. Antonia e da condessa sobre ela e Alberto", "says": "foi acusada de um adultério que lhe calunniavam, e agora sente-se culpada no pensamento"},
+  {"para": "c17p025", "who": "Margaridinha", "of": "a entrada de Alberto em sua casa", "says": "ela o recebeu sem o distinguir dos outros homens e foi-se afeiçoando sem dar por isso"},
+  {"para": "c17p055", "who": "Carolina", "of": "a tarde em que ficou a sós com Alberto na sala", "says": "Alberto murmurava palavras de amor ao ouvido, e ela cedeu; ele disse que não se amavam a narradora e ele"}
+ ],
+ "threads": [
+  {"para": "c17p027", "act": "closes", "what": "o encontro que Carolina planeou com Alberto no passeio, que falha"},
+  {"para": "c17p029", "act": "opens", "what": "a flor secca, símbolo da poética existência de Alberto, guardada pela narradora"},
+  {"para": "c17p041", "act": "opens", "what": "Claudio quer aproximar-se da narradora e libertar-se de D. Antonia"},
+  {"para": "c17p058", "act": "opens", "what": "a pergunta de Carolina, 'E não o amava?', fica sem resposta"},
+  {"para": "c17p055", "act": "opens", "what": "o arrependimento que Carolina promete: ir a Roma, fundar um convento e asilos"}
+ ],
+ "unshown": [
+  {"para": "c17p019", "what": "a vinda da cidade para o campo, em que as paixões mundanas foram levadas consigo (referida como já vista)"},
+  {"para": "c17p025", "what": "a entrada de Alberto em casa da narradora, referida como já sucedida"},
+  {"para": "c17p055", "what": "a tarde em que Carolina e Alberto ficaram a sós na sala, contada como já ocorrida"}
+ ],
+ "voice": [
+  {"who": "Margaridinha", "traits": "monólogo interior em português arcaico e retórico, com exclamações ('Oh!'), perguntas sem resposta e autoacusação; fala de si como 'pobre louquinha'"},
+  {"who": "Carolina", "traits": "franca e irónica, com metáforas de teatro ('bastidores', 'mascara', 'scena', 'diplomacia'); diz 'Oh!', 'Ora se é!', 'filha' e 'minha querida'; trata a narradora por Margaridinha"},
+  {"who": "D. Antonia", "traits": "fala breve e autoritária, de ordens curtas ('bom será que voltemos para casa')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c17p012", "what": "'fatalilade' parece erro tipográfico de 'fatalidade'"},
+  {"para": "c17p019", "what": "'a entrevadinha' é referida sem nome nem explicação"}
+ ]}

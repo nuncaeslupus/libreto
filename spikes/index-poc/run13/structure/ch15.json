@@ -1,0 +1,72 @@
+{"chapter": "c15", "title": "XV",
+ "pov": "primeira pessoa: a narradora, esposa do amigo de Alberto (não nomeada neste capítulo)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c15p001-c15p016", "mode": "real", "note": "cena da noite: as visitas saem, ficam sós a narradora e Alberto, ela vai ao piano"},
+  {"paras": "c15p017-c15p021", "mode": "real", "note": "a serenata do Marino Faliero tocada ao piano; termina sem motivo"},
+  {"paras": "c15p022-c15p027", "mode": "real", "note": "Alberto anuncia a confissão ('Foi vossa excellencia')"},
+  {"paras": "c15p028-c15p034", "mode": "memory", "note": "Alberto recorda o primeiro amor, 'ha tres ou quatro annos', contado por ele em discurso direto"},
+  {"paras": "c15p035-c15p036", "mode": "real", "note": "a noite continua; a narradora ouve, dividida entre doçura e amargura"},
+  {"paras": "c15p037-c15p040", "mode": "memory", "note": "o fim de tarde de junho no jardim do visconde e a rosa, contados por Alberto ('Lembro-me, como se fôra hoje')"},
+  {"paras": "c15p041-c15p056", "mode": "real", "note": "reação da narradora à rosa, Alberto parte; de volta ao presente da cena, 'Dava meia noite' em c15p056"}
+ ],
+ "when": {"anchor": "'ha tres ou quatro annos' (c15p028); 'Era em junho, e ao pôr do sol' (c15p037); 'n'esse mesmo dia' (c15p014, o piano chegou de Lisboa hoje); 'Dava meia noite' (c15p056)",
+          "relative": ["passa-se na mesma noite em que chegou de Lisboa o piano (c15p014), depois das visitas que saem (c15p001-c15p003), e depois do primeiro amor de Alberto, há três ou quatro anos (c15p028), e da cena de junho no jardim do visconde (c15p037), antes de Alberto se ausentar de Lisboa; o presente da cena está portanto pelo menos três ou quatro anos depois"]},
+ "names": [
+  {"name": "Alberto", "who": "Alberto Mascarenhas", "para": "c15p029"},
+  {"name": "amigo de meu marido", "who": "Alberto Mascarenhas", "para": "c15p046"},
+  {"name": "vossa excellencia", "who": "a narradora (não nomeada neste capítulo)", "para": "c15p026"},
+  {"name": "Margarida", "who": "a narradora (o nome que Alberto lhe dava em pensamento; implícito)", "para": "c15p034"},
+  {"name": "D. Antonia", "who": "D. Antonia", "para": "c15p005"},
+  {"name": "a condessa", "who": "unknown", "para": "c15p002"},
+  {"name": "Carolina", "who": "Carolina", "para": "c15p002"},
+  {"name": "o padre prior", "who": "o padre prior (visita)", "para": "c15p002"},
+  {"name": "o visconde de ***", "who": "um velho amigo do pai de Alberto (antigo visconde)", "para": "c15p037"}
+ ],
+ "reveals": [
+  {"para": "c15p024", "what": "Alberto diz que o objeto do seu primeiro amor foi a própria narradora; até aqui a narradora não sabia, e isto muda a leitura das visitas a casa e das insinuações"},
+  {"para": "c15p040", "what": "a rosa que a narradora deixou cair em junho foi guardada por Alberto durante anos e agora passa para as mãos dela"}
+ ],
+ "knowledge": [
+  {"para": "c15p012", "who": "a narradora", "act": "knows", "what": "as absurdas insinuações de D. Antonia contra ela"},
+  {"para": "c15p023", "who": "a narradora", "act": "does not know", "what": "quem foi o primeiro amor de Alberto"},
+  {"para": "c15p025", "who": "a narradora", "act": "learns", "what": "que ela foi o objeto do primeiro amor de Alberto"},
+  {"para": "c15p026", "who": "Alberto", "act": "knows", "what": "que se arma em casa uma intriga contra a narradora, em que ele tem um papel"},
+  {"para": "c15p034", "who": "Alberto", "act": "knows", "what": "o nome da narradora, que soube logo no início"},
+  {"para": "c15p039", "who": "Alberto", "act": "acts on", "what": "apanha a rosa que ela deixara cair e a guarda no peito"}
+ ],
+ "secrets": [
+  {"para": "c15p032", "what": "o amor misterioso de Alberto: cultivado em silêncio, à janela fechada dela, sem que ela o soubesse", "seen_by": []},
+  {"para": "c15p039", "what": "Alberto beija a rosa e guarda-a no peito, às escondidas", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c15p039", "who": "a rosa", "change": "fica com Alberto, murcha e guardada como talismã"},
+  {"para": "c15p039", "who": "o primeiro amor de Alberto", "change": "extingue-se, segundo ele próprio"},
+  {"para": "c15p040", "who": "a rosa", "change": "passa para as mãos da narradora"}
+ ],
+ "recalls": [
+  {"para": "c15p028", "who": "Alberto", "of": "o primeiro encontro com a narradora numa quinta de Bemfica, e como a seguiu com os olhos", "says": "viu-a, ficou fascinado, e passou a segui-la e a olhá-la de longe"},
+  {"para": "c15p032", "who": "Alberto", "of": "os meses de amor silencioso depois desse encontro", "says": "a janela fechada dela era motivo de emoção, e ele sonhava com ela no quarto dele"},
+  {"para": "c15p037", "who": "Alberto", "of": "a última vez que a viu em Lisboa, no jardim do visconde, em junho, ao pôr do sol", "says": "ela passeava de cabeça descoberta, debruçou-se na balaustrada, deixou cair uma rosa e entrou; ele não se aproximou, e os pais e o visconde estavam no café"},
+  {"para": "c15p039", "who": "Alberto", "of": "o momento em que apanhou a rosa", "says": "apanhou-a num relance, beijou-a e guardou-a no peito, e nunca mais se separou dela"}
+ ],
+ "threads": [
+  {"para": "c15p012", "act": "opens", "what": "as insinuações de D. Antonia, sem explicação no capítulo"},
+  {"para": "c15p026", "act": "opens", "what": "a confissão prometida por Alberto e a pergunta de se deve ou não voltar a casa, para a narradora decidir"},
+  {"para": "c15p040", "act": "opens", "what": "a rosa seca, com o valor de talismã, entregue à narradora"},
+  {"para": "c15p046", "act": "closes", "what": "a pergunta de se Alberto pode voltar a casa: a narradora responde que a casa está sempre aberta"},
+  {"para": "c15p051", "act": "closes", "what": "a confissão prometida em c15p026, dada e depois encerrada ('fechamos o livro')"}
+ ],
+ "unshown": [
+  {"para": "c15p016", "what": "a cena antecedente que deixou impressões desagradáveis na narradora, não mostrada neste capítulo"},
+  {"para": "c15p009", "what": "a 'lucta mesquinha' e as suas peripécias, já ocorridas antes deste capítulo, não mostradas"}
+ ],
+ "voice": [
+  {"who": "Alberto", "traits": "registo ornamentado e romântico do século XIX; frases longas, exclamações, imagens de fadas, óperas e poetas; trata a narradora por 'vossa excellencia' e 'minha senhora'; pede desculpa repetidamente; fala de si em termos de 'loucura' e 'sonho'"},
+  {"who": "a narradora", "traits": "registo formal e contido, de senhora do século XIX; responde com ironia breve ('Que memoria a sua!', 'Não era necessario'); não se deixa levar pela emoção e fala de 'realidade' e de 'livro fechado' para pôr limite"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c15p033", "what": "'Aberto' em vez de 'Alberto' (erro de grafia)"},
+  {"para": "c15p034", "what": "Alberto diz 'Margarida, amo-te' como se fosse o nome da narradora; o capítulo não o confirma diretamente, só o sugere"}
+ ]}

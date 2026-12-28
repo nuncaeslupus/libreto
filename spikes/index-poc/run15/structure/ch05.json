@@ -1,0 +1,62 @@
+{"chapter": "c05", "title": "V",
+ "pov": "third person: Guy de Vieuvicq",
+ "pov_slips": [],
+ "segments": [{"paras": "c05p001-c05p033", "mode": "real", "note": "continuous scene in the present of the story, Guy's point of view; opens with 'Deux ans plus tard'"}],
+ "when": {"anchor": "'Deux ans plus tard' (c05p001); 'Il y a six mois' (c05p028); 'Dans moins d’un an' (c05p030); 'dans deux heures' (c05p022); 'Un quart d’heure après' (c05p033)",
+          "relative": ["Happens two years after the earlier chapters, on one day at the station, at lunch and before an express run", "Happens after the Brétigny incident, which Guy places six months earlier (c05p028)"]},
+ "names": [
+  {"name": "Guy", "who": "Guy de Vieuvicq", "para": "c05p001"},
+  {"name": "le mécanicien Guy", "who": "Guy de Vieuvicq", "para": "c05p001"},
+  {"name": "monsieur le comte", "who": "Guy de Vieuvicq", "para": "c05p031"},
+  {"name": "le dernier des Vieuvicq", "who": "Guy de Vieuvicq", "para": "c05p033"},
+  {"name": "le poète", "who": "Guy de Vieuvicq", "para": "c05p025"},
+  {"name": "un gros garçon de joviale apparence", "who": "Manet", "para": "c05p005"},
+  {"name": "le gros Manet", "who": "Manet", "para": "c05p033"},
+  {"name": "l’ingénieur de la compagnie argentifère", "who": "Manet", "para": "c05p016"},
+  {"name": "Pipo", "who": "unknown", "para": "c05p005"},
+  {"name": "mon chauffeur", "who": "unknown (Guy's fireman)", "para": "c05p028"}
+ ],
+ "reveals": [{"para": "c05p031", "what": "Manet calls Guy 'monsieur le comte' and says he descends from crusaders; so the mechanic in worker's dress is of noble birth, which the earlier descriptions did not say"}],
+ "knowledge": [
+  {"para": "c05p008", "who": "Manet", "act": "does not know", "what": "who Guy is; he recognises him only by voice and face, not by name"},
+  {"para": "c05p009", "who": "Guy de Vieuvicq", "act": "knows", "what": "Manet was his neighbour in the lecture hall"},
+  {"para": "c05p010", "who": "Manet", "act": "does not know", "what": "what Guy has done in the two years since they last met"},
+  {"para": "c05p010", "who": "Manet", "act": "acts on", "what": "has asked several classmates for news of Guy"},
+  {"para": "c05p010", "who": "Manet", "act": "does not know", "what": "believes Guy may be dead"},
+  {"para": "c05p015", "who": "Guy de Vieuvicq", "act": "learns", "what": "Manet's question 'qu’est-ce que tu fais?' is answered: he is a first-class engine driver of the Orléans line"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c05p010", "who": "Guy de Vieuvicq", "change": "is lost"},
+  {"para": "c05p017", "who": "Manet", "change": "leaves for abroad (goes to a fever-ridden place, instead of emigrating)"}
+ ],
+ "recalls": [
+  {"para": "c05p020", "who": "Guy de Vieuvicq", "of": "his apprenticeship as a chauffeur", "says": "he became a good chauffeur in a year, having great aptitude; he no longer handles coal and now drives express trains"},
+  {"para": "c05p028", "who": "Guy de Vieuvicq", "of": "the incident near Brétigny six months ago", "says": "a goods train delayed by ice stood on his line; his chauffeur jumped from the tender, Guy stayed and avoided a collision by reversing steam"}
+ ],
+ "threads": [
+  {"para": "c05p001", "act": "opens", "what": "Guy has a service that calls him to the station; the day's duty is not shown"},
+  {"para": "c05p005", "act": "opens", "what": "Guy is expected to work in the trenches of the rampe d’Étampes shortly"},
+  {"para": "c05p010", "act": "opens", "what": "Manet's question 'Qu’es-tu devenu, depuis deux ans?' and Guy's two-year absence"},
+  {"para": "c05p024", "act": "opens", "what": "Guy invites Manet to ride along on the locomotive one day"},
+  {"para": "c05p030", "act": "opens", "what": "Guy will become ingénieur au matériel in less than a year"},
+  {"para": "c05p032", "act": "opens", "what": "Guy invites Manet to see the locomotive la Ville de Blois"},
+  {"para": "c05p009", "act": "closes", "what": "Manet's belief that Guy is dead or lost: Guy is alive and speaking to him"},
+  {"para": "c05p015", "act": "closes", "what": "Manet's question at c05p014 about what Guy does: answered, engine driver"}
+ ],
+ "unshown": [
+  {"para": "c05p009", "what": "the school years at the lecture hall, when Guy and Manet were neighbours; not shown"},
+  {"para": "c05p010", "what": "the two years since Guy and Manet last met, which Manet asks about; not shown"},
+  {"para": "c05p003", "what": "Guy's former vanity about his white hands; referred to as past (jadis), not shown"}
+ ],
+ "voice": [
+  {"who": "Manet", "traits": "familiar, rough register with slang and oaths ('Bagasse', 'troun de l’air', 'Té'), a strong regional accent, 'mon cher' and 'mon bon'"},
+  {"who": "Guy de Vieuvicq", "traits": "precise and technical about the job (steam, gauges, rails), then lyrical about the locomotive ('démon', 'ailes'); ironic and short with Manet's teasing; says 'mon cher'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c05p001", "what": "Guy is described as a mécanicien, but c05p031 calls him 'monsieur le comte' and a descendant of crusaders; the chapter does not say how this fits, and Manet's words may be irony"},
+  {"para": "c05p005", "what": "Pipo is named as the link between Manet and his school; it is not clear whether Pipo is Guy or someone else"},
+  {"para": "c05p009", "what": "Manet says he lived eight days in the same room as Guy (c05p010), while Guy says they were neighbours in the lecture hall (c05p009); both can be true, but the text does not say"}
+ ]
+}

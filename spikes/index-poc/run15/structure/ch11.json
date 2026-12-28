@@ -1,0 +1,63 @@
+{"chapter": "c11", "title": "XI",
+ "pov": "third person; shifts between madame de Rambure (c11p001-c11p017, c11p037) and Guy Vieuvicq (c11p011, c11p024, c11p031-c11p034)",
+ "pov_slips": [
+  {"para": "c11p005", "what": "narrator enters Jeanne's motives ('son bon sens remarquable lui fit comprendre') while in madame de Rambure's view"},
+  {"para": "c11p023", "what": "narrator's aside on Jeanne's tactics ('Mais quelle femme admit jamais que la ligne droite...') that neither Guy nor madame de Rambure could state"}
+ ],
+ "segments": [
+  {"paras": "c11p001-c11p010", "mode": "real", "note": "introduction of madame de Rambure, her grief and her wariness of Guy"},
+  {"paras": "c11p011-c11p017", "mode": "real", "note": "Guy's portrait, then the conversation with madame de Rambure"},
+  {"paras": "c11p018-c11p050", "mode": "real", "note": "afternoon shopping outing and return to the hôtel; no dream or memory marks"},
+  {"paras": "c11p004", "mode": "real", "note": "single general reflection ('Qui n'a vu...'); narrator aside, not a scene"}
+ ],
+ "when": {"anchor": "'trois années entières de mariage'; 'quelque trente ans plus tôt'; 'après-demain... c'est jeudi'; 'à sept heures moins un quart'",
+          "relative": ["the afternoon of the outing happens after Guy's first meeting with Jeanne (c11p024 refers to 'au Gleisker'), and before the Thursday visit Jeanne arranges in c11p041"]},
+ "names": [
+  {"name": "la belle-mère de Jeanne", "who": "madame de Rambure", "para": "c11p001"},
+  {"name": "la vieille dame", "who": "madame de Rambure", "para": "c11p021"},
+  {"name": "le jeune homme", "who": "Guy Vieuvicq", "para": "c11p007"},
+  {"name": "la jeune femme", "who": "Jeanne", "para": "c11p009"},
+  {"name": "le conducteur du phaéton", "who": "lord Mawbray", "para": "c11p026"},
+  {"name": "le fameux lord Mawbray", "who": "lord Mawbray", "para": "c11p027"}
+ ],
+ "reveals": [
+  {"para": "c11p007", "what": "madame de Rambure fears Guy may be a rival for her late son, and Jeanne told her the whole story of Guy"},
+  {"para": "c11p023", "what": "Jeanne knows Guy lives in the rue Monge and gives the coachman a different address, so the outing is deliberately extended"}
+ ],
+ "knowledge": [
+  {"para": "c11p007", "who": "madame de Rambure", "act": "knows", "what": "the history of Guy, told to her by Jeanne"},
+  {"para": "c11p008", "who": "madame de Rambure", "act": "learns", "what": "that the friendship between Jeanne and Guy has no romance in it"},
+  {"para": "c11p023", "who": "Jeanne", "act": "knows", "what": "Guy lives rue Monge, at the other end of Paris"},
+  {"para": "c11p029", "who": "Jeanne", "act": "knows", "what": "the victories of Nice-Girl and that she owns the horse's hair cut at Chantilly"}
+ ],
+ "secrets": [
+  {"para": "c11p037", "what": "madame de Rambure's pained memory of her son during the shopping outings, shown only in her face", "seen_by": ["Guy Vieuvicq", "Jeanne"]}
+ ],
+ "states": [
+  {"para": "c11p002", "who": "le mari de madame de Rambure", "change": "dies"},
+  {"para": "c11p003", "who": "le fils de madame de Rambure", "change": "dies"},
+  {"para": "c11p015", "who": "les parents de Guy", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c11p037", "who": "madame de Rambure", "of": "the time of the 'corbeille', when her son went on shopping tours", "says": "such tours tortured her son; the comparison with Guy shows the advantage belongs to another"},
+  {"para": "c11p003", "who": "madame de Rambure", "of": "her son's marriage to Jeanne", "says": "three whole years of marriage were all that fate allowed the young couple"}
+ ],
+ "threads": [
+  {"para": "c11p015", "act": "opens", "what": "Guy has promised Jeanne 'une petite part' of his time, and will come to the hôtel"},
+  {"para": "c11p030", "act": "opens", "what": "the medallions of Nice-Girl's hair pendant from Jeanne's wrist, described with care"},
+  {"para": "c11p041", "act": "opens", "what": "Thursday visit: Jeanne invites Guy to come the day after tomorrow in the evening"}
+ ],
+ "unshown": [
+  {"para": "c11p024", "what": "the first meeting at the Gleisker, referred to as already happened ('plus charmante encore qu'au Gleisker')"},
+  {"para": "c11p029", "what": "Nice-Girl's victory at Chantilly and the Derby, referred to as already past"}
+ ],
+ "voice": [
+  {"who": "Jeanne", "traits": "short, decisive sentences and orders ('Allons! montez'); teasing, tactful; ends with 'Je ne veux pas de mais'"},
+  {"who": "madame de Rambure", "traits": "slow, sparing speech; hesitant, interrupted sentences ('Monsieur, commença-t-elle...'); formal"},
+  {"who": "Guy Vieuvicq", "traits": "courteous and brief; short answers ('Moi? vraiment non.'; 'Eh bien, vous l'avez.')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c11p011", "what": "'la grande barbe qu'il portait sur sa machine' — 'sur sa machine' reads oddly, possibly a typo"},
+  {"para": "c11p020", "what": "the landau is called 'équipage' and the horses are 'bêtes' without names; no other horse is named here"}
+ ]}

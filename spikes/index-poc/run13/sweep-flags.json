@@ -1,0 +1,219 @@
+[
+{
+"entity": "margarida",
+"paras": [
+"c01p001",
+"c02p002",
+"c04p013",
+"c10p020",
+"c16p030"
+],
+"what": "Margarida tem dezoito anos quando conhece Claudio, poucos meses antes do casamento, e vinte já depois de casada, mas diz que contava vinte e quatro anos quando casou.",
+"confidence": "high"
+},
+{
+"entity": "margarida",
+"paras": [
+"c15p040",
+"c16p018",
+"c17p032",
+"c21p053"
+],
+"what": "A flor que Alberto deu a Margarida e que ela guarda no seio é uma rosa murcha, mas depois chama-lhe cravo murcho.",
+"confidence": "high"
+},
+{
+"entity": "mismo-detalle",
+"paras": [
+"c15p037",
+"c18p018"
+],
+"what": "Alberto situa em junho, ao pôr do sol, o encontro com Margarida no jardim do visconde antes de partir, mas depois pede-lhe que se lembre de uma «tarde gelada de dezembro» nesse jardim.",
+"confidence": "medium"
+},
+{
+"entity": "antonia",
+"paras": [
+"c04p001",
+"c16p004"
+],
+"what": "D. Antonia é tia de Claudio («uma tia d’elle»), mas em c16p004 é chamada sua irmã («A irmã conservava sobre elle todo o antigo ascendente»).",
+"confidence": "high"
+},
+{
+"entity": "alberto",
+"paras": [
+"c05p044",
+"c07p010"
+],
+"what": "Claudio diz que Alberto esteve dois annos ausente, mas a narradora fala de sete annos passados longe de Portugal",
+"confidence": "high"
+},
+{
+"entity": "alberto",
+"paras": [
+"c07p010",
+"c15p028"
+],
+"what": "Alberto passou sete annos longe de Portugal, mas diz ter conhecido Margarida numa quinta de Bemfica ha tres ou quatro annos",
+"confidence": "high"
+},
+{
+"entity": "alberto",
+"paras": [
+"c05p012",
+"c05p020",
+"c08p002"
+],
+"what": "Alberto acaba de chegar de Napoles/Italia, mas depois diz-se que acabava de regressar de uma longa viagem pela Russia",
+"confidence": "high"
+},
+{
+"entity": "alberto",
+"paras": [
+"c15p037",
+"c18p018"
+],
+"what": "A scena no jardim do visconde foi em junho, ao pôr do sol, mas Alberto recorda-a como uma tarde gelada de dezembro",
+"confidence": "medium"
+},
+{
+"entity": "claudio",
+"paras": [
+"c01p010",
+"c22p002"
+],
+"what": "Os olhos de Claudio são azuis (de um azul frio) no primeiro capítulo, mas no último a narradora fala em «aquelles olhos negros».",
+"confidence": "high"
+},
+{
+"entity": "claudio",
+"paras": [
+"c07p008",
+"c22p057",
+"c01p015"
+],
+"what": "Claudio «dançava toda a noite sem descanço» (e antes dissera que não dançava), mas em Florença, «que nunca dançara», tomou lições para acompanhar a mulher numa valsa.",
+"confidence": "high"
+},
+{
+"entity": "theodoro",
+"paras": [
+"c13p009",
+"c13p014",
+"c17p019"
+],
+"what": "A irmã entrevada de Theodoro chama-se Josephina, mas depois é chamada D. Carlota.",
+"confidence": "high"
+},
+{
+"entity": "theodoro",
+"paras": [
+"c13p015",
+"c16p027"
+],
+"what": "Theodoro afirma que nunca fez rimas, mas depois compõe todas as noites versos rimados, como era seu costume.",
+"confidence": "medium"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c01p001",
+"c02p002",
+"c04p013"
+],
+"what": "Margarida tinha dezoito anos quando conheceu Claudio (casou poucos meses depois), mas diz que contava vinte e quatro quando casou.",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c05p044",
+"c07p010"
+],
+"what": "Alberto esteve dois anos ausente segundo Claudio, mas a narradora fala de sete anos passados longe de Portugal.",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c15p037",
+"c18p018"
+],
+"what": "Alberto situa a lembrança de Margarida no jardim do visconde numa tarde de junho e depois numa tarde gelada de dezembro.",
+"confidence": "medium"
+},
+{
+"entity": "condessa",
+"paras": [
+"c11p037",
+"c17p011"
+],
+"what": "A condessa diz que este ano só fez oito casamentos; mais tarde gaba-se de ter feito este ano vinte e três.",
+"confidence": "medium"
+},
+{
+"entity": "condessa",
+"paras": [
+"c11p138",
+"c17p029"
+],
+"what": "Carolina é afilhada e tutelada da condessa, com os pais mortos, mas depois a condessa é chamada «sua mãe».",
+"confidence": "high"
+},
+{
+"entity": "carolina",
+"paras": [
+"c11p103",
+"c11p129"
+],
+"what": "Carolina tem olhos negros, mas ela própria fala dos seus olhos de um azul profundo.",
+"confidence": "high"
+},
+{
+"entity": "fr-joao",
+"paras": [
+"c09p051",
+"c12p001"
+],
+"what": "Fr. João, de Bellas, é dado como morto há pouco, mas depois aparece num serão e ganha duas partidas de voltarete ao prior.",
+"confidence": "high"
+},
+{
+"entity": "josephina",
+"paras": [
+"c13p009",
+"c13p014",
+"c17p019"
+],
+"what": "A irmã entrevada de Theodoro Leite chama-se Josephina, mas mais tarde é chamada D. Carlota.",
+"confidence": "high"
+},
+{
+"entity": "d-carlota",
+"paras": [
+"c13p009",
+"c17p019"
+],
+"what": "A irmã entrevada de Theodoro Leite é Josephina, mas depois chama-se D. Carlota.",
+"confidence": "high"
+},
+{
+"entity": "jardim-visconde",
+"paras": [
+"c15p037",
+"c18p018"
+],
+"what": "O encontro no jardim do visconde foi em junho, num pôr do sol abrasador, mas Alberto recorda-o como uma tarde gelada de dezembro.",
+"confidence": "high"
+},
+{
+"entity": "o-cravo-murcho",
+"paras": [
+"c15p040",
+"c21p053"
+],
+"what": "A flor murcha que Alberto deu a Margarida é uma rosa, mas depois ela chama-lhe cravo.",
+"confidence": "high"
+}
+]

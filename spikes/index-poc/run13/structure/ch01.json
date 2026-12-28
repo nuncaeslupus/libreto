@@ -1,0 +1,45 @@
+{"chapter": "c01", "title": "# I",
+ "pov": "first person: Margarida",
+ "pov_slips": [],
+ "segments": [{"paras": "c01p001-c01p025", "mode": "real", "note": "narrado no passado, em primeira pessoa, já depois do casamento ('meu marido', c01p025); o baile e a apresentação são relatados como sucederam, sem marca de sonho ou recordação"}],
+ "when": {"anchor": "'Tinha eu dezoito annos' (c01p001); 'ás tres horas da manhã' (c01p020); 'no dia seguinte' (c01p020)",
+          "relative": ["passa na noite do baile, antes da visita de Claudio no dia seguinte (c01p020) e antes do casamento, que a narradora recorda como já feito (c01p025)"]},
+ "names": [
+  {"name": "Claudio da Cunha", "who": "Claudio da Cunha", "para": "c01p002"},
+  {"name": "D. Margarida da Silveira", "who": "a narradora", "para": "c01p009"},
+  {"name": "meu pae", "who": "o pai da narradora", "para": "c01p002"},
+  {"name": "mamã", "who": "a mãe da narradora", "para": "c01p020"},
+  {"name": "o conde de C...", "who": "anfitrião do baile", "para": "c01p001"},
+  {"name": "meu visinho", "who": "Claudio da Cunha", "para": "c01p008"},
+  {"name": "meu marido", "who": "Claudio da Cunha", "para": "c01p025"},
+  {"name": "um dos mais infatigaveis dançadores do baile", "who": "unknown", "para": "c01p017"}
+ ],
+ "reveals": [
+  {"para": "c01p023", "what": "a mãe revela que Claudio é o noivo destinado à filha, o que dá outro sentido ao sorriso misterioso do pai (c01p007) e ao convite para a visita (c01p020)"},
+  {"para": "c01p025", "what": "a narradora diz que travou conhecimento com 'meu marido' entre uma polka e uma valsa, o que confirma o casamento"}
+ ],
+ "knowledge": [
+  {"para": "c01p007", "who": "pai", "act": "acts on", "what": "pressente que a filha deve conhecer Claudio mais de perto e promove o encontro"},
+  {"para": "c01p023", "who": "mãe", "act": "knows", "what": "que Claudio é o noivo destinado à filha"},
+  {"para": "c01p023", "who": "Margarida", "act": "learns", "what": "que Claudio é o noivo que lhe destinam"},
+  {"para": "c01p019", "who": "Margarida", "act": "does not know", "what": "não sabe ainda que Claudio é o noivo destinado; esquece-o durante o baile"}
+ ],
+ "secrets": [
+  {"para": "c01p023", "what": "a mãe confidencia à filha, em voz baixa na escada, que Claudio é o noivo destinado", "seen_by": ["Margarida"]}
+ ],
+ "states": [],
+ "recalls": [],
+ "threads": [
+  {"para": "c01p007", "act": "opens", "what": "o pai sugere que os dois travem conhecimento mais íntimo"},
+  {"para": "c01p020", "act": "opens", "what": "Claudio pede licença para visitar a casa no dia seguinte"},
+  {"para": "c01p023", "act": "opens", "what": "noivado destinado entre Margarida e Claudio"}
+ ],
+ "unshown": [],
+ "voice": [
+  {"who": "Margarida (narradora)", "traits": "primeira pessoa, retrospectiva, register formal e ornado, com comentários irónicos e de opinião ('estou convencida', 'monstruosidades incomprehensiveis'); ortografia oitocentista"},
+  {"who": "Claudio da Cunha", "traits": "fala pouco e com gravidade; respostas curtas e formais ('Não, minha senhora', 'respondeu elle gravemente')"},
+  {"who": "pai", "traits": "tratamento formal ('Margarida', 'senhor Claudio da Cunha'); frases de apresentação e falas enigmáticas ('acudiu meu pae, sorrindo-se mysteriosamente')"},
+  {"who": "mãe", "traits": "tom sorridente e confidencial, sussurrado ao ouvido na escada"}
+ ],
+ "draft": [],
+ "oddities": []}

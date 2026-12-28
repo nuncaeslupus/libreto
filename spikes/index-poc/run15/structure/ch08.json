@@ -1,0 +1,77 @@
+{"chapter": "c08", "title": "VIII",
+ "pov": "third person; mostly Guy's eyes (c08p004, c08p043), with an outside narrator for Jeanne's looks",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c08p001-c08p024", "mode": "real", "note": "dinner at the Falgouët house, present-time conversation"},
+  {"paras": "c08p025-c08p028", "mode": "memory", "note": "Guy recalls a childhood dinner 'il y a bien près de vingt ans'"},
+  {"paras": "c08p029-c08p039", "mode": "told", "note": "Guy tells his story: Jeanne's departure, his mother's death, the Prussians, his time as mécanicien, the gare des Aubrays"},
+  {"paras": "c08p040-c08p055", "mode": "real", "note": "back in the present: recognition, uncle's reaction, plans for tomorrow ('Je vous verrai encore demain soir')"}
+ ],
+ "when": {"anchor": "soir du jour d'arrivée de Guy (« J'y étais encore ce matin », c08p006); « A sept heures, demain matin » (c08p053); « Je ne pourrai partir qu'après-demain » (c08p054); « il y a bien près de vingt ans » (c08p025); « il y a cinq ans » (c08p031); « pendant trois ans » (c08p035)",
+  "relative": ["happens the evening of the day Guy arrives from Paris, so after Guy's arrival and before the next morning's railway visit", "the childhood dinner at Vieuvicq is about twenty years earlier; Jeanne's marriage was announced about five years earlier; the mécanicien years and the gare des Aubrays encounter come before this evening, since Guy tells them as past events"]},
+ "names": [
+  {"name": "la jeune femme", "who": "Jeanne", "para": "c08p001"},
+  {"name": "cette inconnue", "who": "Jeanne", "para": "c08p004"},
+  {"name": "la nièce des Falgouët", "who": "Jeanne", "para": "c08p017"},
+  {"name": "ma petite amie / la petite fille de sept ans / ma petite Jeanne", "who": "Jeanne", "para": "c08p027"},
+  {"name": "l'ingénieur", "who": "Guy de Vieuvicq", "para": "c08p028"},
+  {"name": "le délégué du ministère des travaux publics", "who": "Guy de Vieuvicq", "para": "c08p046"},
+  {"name": "vieux Guy", "who": "Guy de Vieuvicq", "para": "c08p027"},
+  {"name": "le mécanicien", "who": "Guy de Vieuvicq", "para": "c08p035"},
+  {"name": "mon bon oncle", "who": "M. du Falgouët", "para": "c08p047"},
+  {"name": "ma tante", "who": "madame du Falgouët", "para": "c08p018"},
+  {"name": "le conseiller général", "who": "unknown", "para": "c08p016"},
+  {"name": "la fillette d'autrefois", "who": "Jeanne", "para": "c08p037"}
+ ],
+ "reveals": [
+  {"para": "c08p035", "what": "Guy a été mécanicien de locomotive pendant trois ans; c'est lui, l'homme du train, que Jeanne a croisé à la gare des Aubrays"},
+  {"para": "c08p040", "what": "Jeanne est la femme voilée de la gare des Aubrays; elle a reconnu Guy sous son masque de suie"}
+ ],
+ "knowledge": [
+  {"para": "c08p004", "who": "Guy de Vieuvicq", "act": "does not know", "what": "il ne reconnaît pas Jeanne, « cette inconnue »"},
+  {"para": "c08p043", "who": "Guy de Vieuvicq", "act": "learns", "what": "il comprend que la femme est Jeanne, son amie d'enfance"},
+  {"para": "c08p049", "who": "Jeanne", "act": "knows", "what": "elle sait qu'il a été le mécanicien; elle l'a mis à l'épreuve (« diplomate ») pour voir s'il avait changé"},
+  {"para": "c08p046", "who": "M. du Falgouët", "act": "learns", "what": "il voit le délégué couvrir de baisers les mains de sa nièce (stupéfaction)"},
+  {"para": "c08p048", "who": "M. du Falgouët", "act": "learns", "what": "Guy est le fils de la comtesse de Vieuvicq"},
+  {"para": "c08p051", "who": "madame du Falgouët", "act": "learns", "what": "elle est mise au courant de l'histoire de Guy, à commencer par la scène du dîner"}
+ ],
+ "secrets": [
+  {"para": "c08p039", "what": "à la gare des Aubrays, Guy n'a rien dit à Jeanne; il s'est contenté de la regarder et de remonter sur sa machine", "seen_by": []},
+  {"para": "c08p044", "what": "Guy s'incline et pose son front sur les mains de Jeanne", "seen_by": ["M. de la Hunaudaye", "son ami", "M. du Falgouët"]}
+ ],
+ "states": [
+  {"para": "c08p014", "who": "les parents de Guy", "change": "dies"},
+  {"para": "c08p029", "who": "la comtesse de Vieuvicq (mère de Guy)", "change": "dies"},
+  {"para": "c08p029", "who": "le père de Guy", "change": "leaves for good (le château de Vieuvicq)"},
+  {"para": "c08p029", "who": "Jeanne", "change": "leaves (part avec ses parents, le lendemain du dîner d'enfance)"},
+  {"para": "c08p031", "who": "Jeanne", "change": "marries"}
+ ],
+ "recalls": [
+  {"para": "c08p025", "who": "Guy de Vieuvicq", "of": "un dîner d'enfance au château, avec ses parents et Jeanne, près de vingt ans plus tôt", "says": "son père et sa mère étaient en face l'un de l'autre; Jeanne, sept ans, n'a pas mangé; elle l'appelait vieux Guy"},
+  {"para": "c08p037", "who": "Guy de Vieuvicq", "of": "la rencontre à la gare des Aubrays, en costume de mécanicien", "says": "Jeanne était voilée; il l'a vue de tout près sans être reconnu, et n'a rien dit"},
+  {"para": "c08p047", "who": "Jeanne", "of": "l'affection entre sa mère et la mère de Guy", "says": "sa mère parlait souvent de la mère de Guy, qu'elle aimait tendrement"}
+ ],
+ "threads": [
+  {"para": "c08p042", "act": "opens", "what": "Jeanne demande à Guy s'il devine qui elle est (« Mais vous ne devinez donc pas? »)"},
+  {"para": "c08p043", "act": "closes", "what": "Guy devine qui est Jeanne"},
+  {"para": "c08p053", "act": "opens", "what": "visite de l'emplacement du pont, demain à sept heures"},
+  {"para": "c08p054", "act": "opens", "what": "Guy ne pourra partir que dans deux jours"},
+  {"para": "c08p055", "act": "opens", "what": "Jeanne promet une surprise pour le lendemain"}
+ ],
+ "unshown": [
+  {"para": "c08p016", "what": "la discussion sur le chemin de fer, déjà engagée avant le dîner, à laquelle M. du Falgouët revient au c08p053"},
+  {"para": "c08p051", "what": "« la scène de la version »: Guy raconte son histoire, à commencer par une scène que ce chapitre ne montre pas"}
+ ],
+ "voice": [
+  {"who": "Jeanne", "traits": "vouvoie Guy dans le dîner, tutoyait enfant (« tu ne manges pas? »); ton taquin et diplomate (« Fi! le vilain qui parle déjà de partir! »), émotion franche"},
+  {"who": "Guy de Vieuvicq", "traits": "registre soutenu, courtois et ironique (« je vais me perdre dans votre estime »); se dit 'ingénieur'; phrases longues quand il se souvient"},
+  {"who": "M. du Falgouët", "traits": "autoritaire, décide pour tous (« d'autorité »); parle de son chemin de fer; « C'est fort bien »"}
+ ],
+ "draft": [
+  {"para": "c08p051", "what": "le mot « version » est isolé et sans sens dans « la scène de la version »: possible reste de brouillon ou coquille"}
+ ],
+ "oddities": [
+  {"para": "c08p051", "what": "« la scène de la version »: mot sans référent dans le texte"},
+  {"para": "c08p031", "what": "Jeanne s'est mariée il y a cinq ans, mais le texte ne dit pas si elle l'est toujours ni son nom de femme mariée; elle voyage avec son oncle et sa tante, et Guy parle de 'la revoir'"},
+  {"para": "c08p027", "what": "l'âge: Jeanne avait sept ans « il y a bien près de vingt ans » (env. dix-sept ans), et elle a environ vingt-quatre ans au présent (c08p001): les chiffres sont à peu près cohérents mais non exacts"}
+ ]}

@@ -1,0 +1,71 @@
+{"chapter": "c26", "title": "# XXVI",
+ "pov": "third person: Mawbray",
+ "pov_slips": [
+  {"para": "c26p045", "what": "narrator knows the bruises on Hémery's shoulders and her private confidence in Vieuvicq, which no report could show"}
+ ],
+ "segments": [
+  {"paras": "c26p001-c26p015", "mode": "real", "note": "morning dialogue between Mawbray and Hopkins"},
+  {"paras": "c26p016-c26p041", "mode": "real", "note": "Guérin visits Mawbray and sets the prices; ends with Guérin leaving without answering"},
+  {"paras": "c26p042-c26p059", "mode": "letter", "note": "the daily written reports from the agency, quoted in full, marked by the feuilles and red-pencil notes"},
+  {"paras": "c26p060-c26p065", "mode": "real", "note": "Mawbray's telegram, his reflection, and his decision to visit Hémery that evening"}
+ ],
+ "when": {"anchor": "'l'année dernière' (last year); 'trois semaines' (Guérin's watch on Mawbray); 'huit jours' of daily reports; 'le lendemain' for the first feuilles",
+          "relative": ["happens after Guérin's three-week watch on Mawbray, which Hopkins describes in c26p010", "happens after the eight days of reports, since the telegram ends the case in c26p062", "Hopkins's account of last year's theft is a past event told in the chapter's opening"]},
+ "names": [
+  {"name": "milord / Votre Honneur", "who": "Mawbray", "para": "c26p002"},
+  {"name": "ce pendard de Sadler", "who": "Sadler", "para": "c26p002"},
+  {"name": "le lad", "who": "unknown (the stable boy who sold tips)", "para": "c26p001"},
+  {"name": "le dix-huitième", "who": "Mawbray", "para": "c26p006"},
+  {"name": "le chef de la maison Guérin et Cie", "who": "Guérin", "para": "c26p016"},
+  {"name": "le jeune homme", "who": "Vieuvicq", "para": "c26p046"},
+  {"name": "la veuve Hémery", "who": "madame Hémery", "para": "c26p043"},
+  {"name": "monsieur (on the feuilles)", "who": "Vieuvicq", "para": "c26p042"},
+  {"name": "M. Guy", "who": "unknown; the report supposes it is the visitor, Vieuvicq", "para": "c26p057"},
+  {"name": "une belle dédaigneuse", "who": "unknown", "para": "c26p063"}
+ ],
+ "reveals": [
+  {"para": "c26p006", "what": "Mawbray was himself the eighteenth person Guérin had watched, so the reports were also about him"},
+  {"para": "c26p057", "what": "the agency suspects the alias M. Guy is Vieuvicq himself, so his secret visits are a cover"}
+ ],
+ "knowledge": [
+  {"para": "c26p002", "who": "Hopkins", "act": "knows", "what": "how the stable lad passed tips through a dancer's maid to Sadler"},
+  {"para": "c26p006", "who": "Hopkins", "act": "does not know", "what": "that Mawbray was being watched"},
+  {"para": "c26p007", "who": "Guérin", "act": "knows", "what": "suspects Mawbray could sell tips on his own horses"},
+  {"para": "c26p049", "who": "Mawbray", "act": "learns", "what": "Hémery and Vieuvicq seem unaware of each other"},
+  {"para": "c26p057", "who": "Mawbray", "act": "learns", "what": "the report supposes M. Guy is the visitor himself"},
+  {"para": "c26p065", "who": "Mawbray", "act": "acts on", "what": "goes to Hémery to learn whether she gave Jeanne the letters"}
+ ],
+ "secrets": [
+  {"para": "c26p047", "what": "Vieuvicq's afternoon visits to 28 rue Delambre", "seen_by": ["Guérin's agents"]},
+  {"para": "c26p057", "what": "Vieuvicq's visits to M. Guy, a probable alias", "seen_by": ["Guérin's agents"]}
+ ],
+ "states": [
+  {"para": "c26p062", "who": "the dossier on Hémery and Vieuvicq", "change": "is closed by Mawbray's telegram"}
+ ],
+ "recalls": [
+  {"para": "c26p002", "who": "Hopkins", "of": "the stable lad's sale of tips last year", "says": "the lad gave tips to a dancer's maid, who passed them to Sadler the same evening"},
+  {"para": "c26p010", "who": "Hopkins", "of": "Guérin's surveillance", "says": "Guérin followed Mawbray for three weeks"},
+  {"para": "c26p028", "who": "Mawbray", "of": "last year's dossier", "says": "Mawbray had been in the second category of the agency's services"}
+ ],
+ "threads": [
+  {"para": "c26p013", "act": "opens", "what": "Mawbray wants to see Guérin the same day"},
+  {"para": "c26p039", "act": "opens", "what": "daily reports will continue until instructed otherwise"},
+  {"para": "c26p053", "act": "opens", "what": "whom Vieuvicq visits daily on rue Delambre"},
+  {"para": "c26p065", "act": "opens", "what": "whether Hémery delivered the letters to Jeanne"},
+  {"para": "c26p062", "act": "closes", "what": "the case, by Mawbray's 'Affaire terminée'"}
+ ],
+ "unshown": [
+  {"para": "c26p001", "what": "the lad's sale of tips to a bookmaker in the rue de Hanovre, referred to as already happened last year"},
+  {"para": "c26p012", "what": "Mawbray's visits to the dancer, referred to as already known to the stable"},
+  {"para": "c26p065", "what": "the famous letters, referred to as already known to Mawbray"}
+ ],
+ "voice": [
+  {"who": "Mawbray", "traits": "short, clipped, impatient ('Halte-là', 'Je suis pressé'); dry sarcasm; formal address with 'Votre Honneur'"},
+  {"who": "Hopkins", "traits": "deferential and talkative; 'milord', 'Votre Honneur', 'Dame'; stable slang such as 'tuyaux' and 'lad'"},
+  {"who": "Guérin", "traits": "laconic and cold in short sentences; becomes talkative when proud of the trade"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c26p004", "what": "Guérin promised 'dans huit jours, vous serez fixé' but the watch took three weeks"},
+  {"para": "c26p042", "what": "the feuilles are labelled 'monsieur' and 'madame', and 'monsieur' is also Mawbray's title elsewhere"}
+ ]}

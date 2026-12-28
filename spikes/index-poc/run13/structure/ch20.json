@@ -1,0 +1,114 @@
+{"chapter": "c20", "title": "XX",
+ "pov": "primeira pessoa: D. Margarida",
+ "pov_slips": [
+  {"para": "c20p001", "what": "Narra o que Alberto sente (sentia-o elle) e o que Claudio sente, sem que a narradora tenha forma de o saber por outra via"},
+  {"para": "c20p005", "what": "Narra os pensamentos de D. Antonia (cuidou talvez que...) como se os conhecesse"}
+ ],
+ "segments": [
+  {"paras": "c20p001-c20p006", "mode": "real", "note": "cena presente, depois de uma reflexão retrospectiva sobre a situação"},
+  {"paras": "c20p007", "mode": "dream", "note": "adormece à janela e sonha que o defunto fr. João lhe vem dar a benção"},
+  {"paras": "c20p008-c20p050", "mode": "real", "note": "passa uma semana; jantar, serão ao piano, pedido da chave, conversa com a Quiteria"},
+  {"paras": "c20p051-c20p053", "mode": "told", "note": "a Quiteria conta, em digressão, a história de fr. João e do pai dele"},
+  {"paras": "c20p054", "mode": "real", "note": "a narradora tenta fazer a Quiteria voltar ao assunto"},
+  {"paras": "c20p055", "mode": "told", "note": "a Quiteria conta o que ouviu da Maria do Rosario e de D. Antonia, 'com estes ouvidos'"},
+  {"paras": "c20p056-c20p057", "mode": "wish", "note": "fantasia de fugir com Alberto para um eremitério; exemplos de D. Branca e Aben-Afan"},
+  {"paras": "c20p058-c20p084", "mode": "real", "note": "decisão de manter o encontro e de o adiar para meia-noite; despedida da Quiteria"},
+  {"paras": "c20p085", "mode": "told", "note": "a Quiteria conclui a história de fr. João: restitui as terras e entra num convento"},
+  {"paras": "c20p086", "mode": "real", "note": "a Quiteria sai"}
+ ],
+ "when": {"anchor": "'Assim passou uma semana.' (c20p008); 'ámanhã, ás duas horas da noite' (c20p040); 'no dia seguinte' (c20p048); 'á meia-noite' (c20p071); 'd'aqui a duas horas' (c20p077)",
+          "relative": [
+           "Passa-se uma semana depois das cenas anteriores (c20p008).",
+           "O serão do piano (c20p009-c20p034) é a véspera do encontro que a narradora marca para as duas da noite do dia seguinte (c20p040).",
+           "A conversa com a Quiteria (c20p048-c20p086) é o dia seguinte ao serão do piano, e o próprio dia do encontro marcado.",
+           "O capítulo acaba antes do encontro, que ainda não acontece."
+          ]},
+ "names": [
+  {"name": "Alberto", "who": "Alberto Mascarenhas", "para": "c20p013"},
+  {"name": "senhor Alberto Mascarenhas", "who": "Alberto Mascarenhas", "para": "c20p013"},
+  {"name": "Claudio", "who": "o marido de D. Margarida (meu marido)", "para": "c20p001"},
+  {"name": "meu marido", "who": "Claudio", "para": "c20p024"},
+  {"name": "D. Antonia", "who": "D. Antonia, tia de Claudio (sobrinho dela: meu sobrinho)", "para": "c20p004"},
+  {"name": "meu sobrinho", "who": "Claudio", "para": "c20p055"},
+  {"name": "Carolina", "who": "Carolina, a amiga que se junta aos inimigos", "para": "c20p002"},
+  {"name": "o senhor Anselmo Freitas", "who": "marido de Carolina", "para": "c20p037"},
+  {"name": "Jeronymo", "who": "companheiro de Carolina no jantar (relação não esclarecida)", "para": "c20p009"},
+  {"name": "o padre prior", "who": "o padre prior", "para": "c20p003"},
+  {"name": "a condessa", "who": "a condessa (sem nome neste capítulo)", "para": "c20p036"},
+  {"name": "a baroneza", "who": "a baroneza (sem nome neste capítulo)", "para": "c20p036"},
+  {"name": "o visconde", "who": "dono do jardim onde caiu a rosa (sem outra referência)", "para": "c20p036"},
+  {"name": "Theodoro Leite", "who": "o proscripto Theodoro Leite", "para": "c20p003"},
+  {"name": "Maria do Rosario", "who": "criada que escuta à porta e informa D. Antonia", "para": "c20p042"},
+  {"name": "tia Quiteria", "who": "Quiteria, a criada velha amiga de D. Margarida", "para": "c20p048"},
+  {"name": "a pobre velha", "who": "Quiteria", "para": "c20p047"},
+  {"name": "o meu Simão", "who": "marido ou companheiro de Quiteria (não identificado)", "para": "c20p049"},
+  {"name": "fr. João", "who": "frade da história que Quiteria conta; o defunto do sonho", "para": "c20p051"},
+  {"name": "o defunto fr. João", "who": "fr. João (o da história de Quiteria)", "para": "c20p007"},
+  {"name": "o pae de João", "who": "pai de fr. João, que mudou marcos de terras", "para": "c20p053"},
+  {"name": "o moiro wali", "who": "Aben-Afan, mencionado como exemplo", "para": "c20p056"},
+  {"name": "a gentil abbadessa", "who": "D. Branca, exemplo literário", "para": "c20p057"}
+ ],
+ "reveals": [
+  {"para": "c20p055", "what": "D. Antonia sabe o dia, a hora e o sítio do encontro (duas horas, jardim) porque Maria do Rosario o ouviu e lhe contou; quer apanhar Alberto e a narradora em flagrante, e os criados são informadores"},
+  {"para": "c20p043", "what": "A criada encontrada à porta da sala escutava; Maria do Rosario é a espiã (confirmado em c20p055)"}
+ ],
+ "knowledge": [
+  {"para": "c20p040", "who": "Alberto", "act": "learns", "what": "o encontro no jardim, amanhã às duas da noite, e que a chave virá"},
+  {"para": "c20p042", "who": "Maria do Rosario", "act": "knows", "what": "que a narradora vai falar com Alberto (ouviu à porta da saleta)"},
+  {"para": "c20p048", "who": "Quiteria", "act": "learns", "what": "a história das relações de D. Margarida com Alberto, contada pela narradora 'pela rama'"},
+  {"para": "c20p049", "who": "Quiteria", "act": "knows", "what": "que a narradora é inocente e que Maria do Rosario espiona e denuncia a D. Antonia"},
+  {"para": "c20p055", "who": "D. Antonia", "act": "knows", "what": "o encontro das duas horas no jardim, por informação de Maria do Rosario"},
+  {"para": "c20p055", "who": "D. Antonia", "act": "acts on", "what": "decide que Alberto não terá saída, e prepara a armadilha"},
+  {"para": "c20p055", "who": "Quiteria", "act": "learns", "what": "o plano de D. Antonia e a informação de Maria do Rosario, por ter estado à porta"},
+  {"para": "c20p063", "who": "Quiteria", "act": "knows", "what": "o estado de desespero da narradora (não lhe dá nome)"},
+  {"para": "c20p071", "who": "D. Margarida", "act": "acts on", "what": "adia o encontro para meia-noite, por sugestão de Quiteria, para escapar à armadilha"},
+  {"para": "c20p077", "who": "Quiteria", "act": "acts on", "what": "vai avisar Alberto em duas horas"}
+ ],
+ "secrets": [
+  {"para": "c20p040", "what": "marcação do encontro com Alberto no jardim, às duas da noite, feita a sós na saleta", "seen_by": ["Maria do Rosario (à porta, ouve)"]},
+  {"para": "c20p055", "what": "Maria do Rosario conta a D. Antonia o encontro marcado, e D. Antonia prepara a armadilha", "seen_by": ["Quiteria (à porta, ouve parte)", "D. Antonia", "Maria do Rosario"]}
+ ],
+ "states": [
+  {"para": "c20p085", "who": "fr. João (personagem da história de Quiteria)", "change": "entra num convento (deixa o mundo para sempre)"},
+  {"para": "c20p085", "who": "as terras furtadas (pelo pai de fr. João)", "change": "são restituídas aos donos; as outras são vendidas"}
+ ],
+ "recalls": [
+  {"para": "c20p051", "who": "Quiteria", "of": "a noite em que a menina chegou à cozinha", "says": "entrou tão enxuta que nem uma gota de chuva apanhou pelo caminho"},
+  {"para": "c20p053", "who": "Quiteria", "of": "a confissão do pai de João", "says": "mudou aos poucos os marcos das terras dos vizinhos, e a sua alma não teria descanso até a justiça ser reparada"},
+  {"para": "c20p055", "who": "Quiteria", "of": "a conversa de Maria do Rosario com D. Antonia", "says": "Maria disse que Alberto ia ao jardim às duas, e D. Antonia respondeu que agora veriam se o sobrinho se esquivava, e que não lhe deixariam outra saída"},
+  {"para": "c20p085", "who": "Quiteria", "of": "o fim da história de fr. João", "says": "no dia seguinte restituiu as terras furtadas, vendeu as outras e foi meter-se num convento"}
+ ],
+ "threads": [
+  {"para": "c20p040", "act": "opens", "what": "encontro no jardim, amanhã às duas da noite"},
+  {"para": "c20p040", "act": "opens", "what": "a chave do jardim, que a narradora diz que enviará a Alberto"},
+  {"para": "c20p043", "act": "opens", "what": "quem era o vulto à porta e o que fazia Maria do Rosario ali"},
+  {"para": "c20p049", "act": "opens", "what": "o que Quiteria ia dizer antes de se perder em digressões"},
+  {"para": "c20p051", "act": "opens", "what": "a história de fr. João, interrompida várias vezes"},
+  {"para": "c20p055", "act": "closes", "what": "Maria do Rosario estava à porta a espiar e denunciou o encontro"},
+  {"para": "c20p071", "act": "opens", "what": "o encontro passa para meia-noite"},
+  {"para": "c20p077", "act": "opens", "what": "Alberto será avisado da mudança em duas horas"},
+  {"para": "c20p085", "act": "closes", "what": "o destino de fr. João, contado até ao fim"}
+ ],
+ "unshown": [
+  {"para": "c20p036", "what": "a rosa que a narradora deixou cair no jardim do visconde e que Alberto apanhou (referida como já sucedida)"},
+  {"para": "c20p051", "what": "a noite em que a menina chegou à cozinha, já contada pela Quiteria noutra ocasião"},
+  {"para": "c20p049", "what": "Simão a surpreender Maria do Rosario a espiar, e a quase lhe partir os ossos (referido como acontecido)"}
+ ],
+ "voice": [
+  {"who": "D. Margarida (narradora)", "traits": "registo formal e romântico, de século XIX; frases longas e antitéticas; perguntas retóricas; alusões literárias (Eva e o Éden, Aben-Afan, a Providência, o Divino Piloto); fala curta e contida com os outros"},
+  {"who": "Alberto", "traits": "cortesia exagerada e floreada: 'teria eu remorso eterno', 'Continue vossa excellencia'; fala de cantor, com imagem"},
+  {"who": "Quiteria", "traits": "tagarela e digressiva, sem fio; 'Ah! é verdade'; 'vossemecê', 'minha menina', 'minha boa senhora'; exclamações religiosas ('santo nome de Jesus', 'Deus me perdôe'); provérbios e dicas populares; mistura de alhos com bugalhos"},
+  {"who": "D. Antonia", "traits": "fala com fingida ingenuidade ('No coração?'), insinuante e irónica"},
+  {"who": "Carolina", "traits": "tom caridoso e cariciosamente falso ('Vá, vá... Desabafe'); desfeita e sarcástica nos aparteados"},
+  {"who": "Maria do Rosario", "traits": "dizem que fala com toda a naturalidade e com voz de falsete (relato de Quiteria)"}
+ ],
+ "draft": [
+  {"para": "c20p001", "what": "a versão tem como título apenas 'XX', um marcador de capítulo ainda sem título"},
+  {"para": "c20p055", "what": "palavra mal escrita: 'crusar' (por 'cruzar')"}
+ ],
+ "oddities": [
+  {"para": "c20p009", "what": "Carolina jantou com Jeronymo, mas em c20p037 o marido de Carolina é Anselmo Freitas; a relação de Jeronymo com Carolina não se explica neste capítulo"},
+  {"para": "c20p055", "what": "Quiteria diz que ouviu Maria do Rosario dizer a Alberto 'hontem' que fosse ao jardim; mas a marcação foi feita na véspera do serão do piano, e a conversa com Quiteria é no dia seguinte, o que deixa a data pouco clara"},
+  {"para": "c20p007", "what": "o sonho com fr. João aparece sem marca clara, dentro de um parágrafo de reflexão real; a transição é brusca"}
+ ]
+}

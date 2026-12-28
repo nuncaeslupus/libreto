@@ -1,0 +1,71 @@
+{"chapter": "c19", "title": "XIX",
+ "pov": "third person: Vieuvicq",
+ "pov_slips": [
+  {"para": "c19p001", "what": "the narrator foretells that the incident will change the young engineer's whole existence ('qui devait la changer tout entière')"},
+  {"para": "c19p035", "what": "the narrator gives the director's expectation ('s’attendant à y trouver une étude de matériel')"},
+  {"para": "c19p057", "what": "the narrator says what the people on the stairs could not suspect ('ne pouvaient guère se douter qu’il portait des millions')"}
+ ],
+ "segments": [
+  {"paras": "c19p001-c19p057", "mode": "real", "note": "one continuous scene: the rope at the switch, then the next morning at the director's; no dream, memory or letter marker; c19p030 opens with 'Le lendemain' and stays in the same mode"}
+ ],
+ "when": {"anchor": "'un soir, la nuit presque tombée' (c19p002); 'Le lendemain, de bonne heure' (c19p030); 'vers ce temps-là' (c19p001)",
+          "relative": ["the rope incident happens at dusk on one evening, before the next morning's visit to the director (c19p030); 'vers ce temps-là' (c19p001) places the opening only loosely, in a period this chapter does not give"]},
+ "names": [
+  {"name": "le jeune ingénieur", "who": "Vieuvicq", "para": "c19p001"},
+  {"name": "Guy", "who": "Vieuvicq", "para": "c19p007"},
+  {"name": "monsieur l’inspecteur", "who": "Vieuvicq", "para": "c19p004"},
+  {"name": "le vieil aiguilleur", "who": "Jean-Pierre Morel", "para": "c19p003"},
+  {"name": "le bonhomme", "who": "Jean-Pierre Morel", "para": "c19p025"},
+  {"name": "mon vieux père Morel", "who": "Jean-Pierre Morel", "para": "c19p018"},
+  {"name": "le directeur de la Compagnie", "who": "le directeur de la Compagnie", "para": "c19p030"},
+  {"name": "mon cher protecteur", "who": "le directeur de la Compagnie", "para": "c19p031"}
+ ],
+ "reveals": [
+  {"para": "c19p037", "what": "Vieuvicq admits that the whole idea belongs to Morel, the aiguilleur; the invention he brings to the director (c19p030) is therefore Morel's, which changes how his visit reads"}
+ ],
+ "knowledge": [
+  {"para": "c19p003", "who": "Jean-Pierre Morel", "act": "learns", "what": "who the man who fell is: he recognises Vieuvicq"},
+  {"para": "c19p021", "who": "Vieuvicq", "act": "learns", "what": "how the rope works: lowering the signal slackens the tie and frees the switch"},
+  {"para": "c19p029", "who": "Vieuvicq", "act": "learns", "what": "the rope was used only in the evenings, and he is the first person to have seen it"},
+  {"para": "c19p030", "who": "Vieuvicq", "act": "acts on", "what": "the rope system: works through the night on drawings and calculations, then takes them to the director"},
+  {"para": "c19p037", "who": "le directeur de la Compagnie", "act": "learns", "what": "that the system has worked for months in front of Morel's guérite and that the idea is Morel's"},
+  {"para": "c19p038", "who": "le directeur de la Compagnie", "act": "does not know", "what": "that anyone had seen the rope before Vieuvicq"},
+  {"para": "c19p045", "who": "Vieuvicq", "act": "knows", "what": "that the director is the only person he has told"},
+  {"para": "c19p047", "who": "Vieuvicq", "act": "knows", "what": "that Morel will not speak, out of fear of dismissal"},
+  {"para": "c19p048", "who": "le directeur de la Compagnie", "act": "knows", "what": "that a patent can be stolen easily and that the idea fits in three or four words"}
+ ],
+ "secrets": [
+  {"para": "c19p029", "what": "the rope tied from the switch lever to the signal arm, put on only in the evenings", "seen_by": ["Jean-Pierre Morel", "Vieuvicq"]},
+  {"para": "c19p030", "what": "Vieuvicq works all night at home on sketches and calculations for the invention", "seen_by": []},
+  {"para": "c19p050", "what": "the director tells Vieuvicq to lock the papers away and to order the parts from several different workers, so that no one holds the whole", "seen_by": ["le directeur de la Compagnie", "Vieuvicq"]}
+ ],
+ "states": [
+  {"para": "c19p023", "who": "Jean-Pierre Morel", "change": "is about to retire ('touche à sa retraite')"},
+  {"para": "c19p029", "who": "la corde", "change": "is destroyed (cut with a knife)"},
+  {"para": "c19p050", "who": "Vieuvicq", "change": "goes on sick leave"},
+  {"para": "c19p053", "who": "Vieuvicq", "change": "leaves the company (expected, not yet done)"}
+ ],
+ "recalls": [
+  {"para": "c19p037", "who": "Vieuvicq", "of": "Morel's rope system at the switch", "says": "Morel had worked it for months in front of his guérite, with an old bit of rope"},
+  {"para": "c19p039", "who": "Vieuvicq", "of": "his own fall over the rope on the track", "says": "he saw the rope only because it nearly got him killed when he fell"}
+ ],
+ "threads": [
+  {"para": "c19p003", "act": "opens", "what": "the mystery of the rope that tripped Vieuvicq ('Il y a là un mystère que je veux savoir')"},
+  {"para": "c19p018", "act": "closes", "what": "the mystery of the rope: Morel tied it so the switch and signal could not be misused"},
+  {"para": "c19p026", "act": "opens", "what": "Morel's dismissal within twenty-four hours if he talks about the incident"},
+  {"para": "c19p030", "act": "opens", "what": "the drawings and note to be taken to the patent office"},
+  {"para": "c19p050", "act": "opens", "what": "the model to be built by Vieuvicq and filed at the patent office; he must not return until it is finished"},
+  {"para": "c19p053", "act": "opens", "what": "the director must find a successor for Vieuvicq"},
+  {"para": "c19p056", "act": "opens", "what": "why Vieuvicq wants 'l’oubli' through work"}
+ ],
+ "unshown": [
+  {"para": "c19p044", "what": "an earlier event in which the director prevented Vieuvicq from going to Senegal"},
+  {"para": "c19p052", "what": "the director replacing Vieuvicq's dead father, as if already shown"}
+ ],
+ "voice": [
+  {"who": "Vieuvicq", "traits": "formal and clipped; short commands and questions ('Voyons!', 'Pas tant de paroles.'), rarely long speeches"},
+  {"who": "Jean-Pierre Morel", "traits": "popular, rambling register with dialect and oral markers ('Faites excuse', 'Pour lors', 'Dame!', 'faut pas dire le contraire'), self-pity and frequent apologies"},
+  {"who": "le directeur de la Compagnie", "traits": "lively and exclamatory, ironic and teasing ('Peste!', 'Que diable!', 'le diable sait ce que cache ce sourire')"}
+ ],
+ "draft": [],
+ "oddities": []}

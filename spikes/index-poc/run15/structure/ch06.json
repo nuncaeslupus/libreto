@@ -1,0 +1,57 @@
+{"chapter": "c06", "title": "VI",
+ "pov": "third person, close to Guy de Vieuvicq (the narration follows his eyes and body)",
+ "pov_slips": [
+  {"para": "c06p014", "what": "Jeanne speaks with the chef de gare while the train leaves; Guy on the footplate cannot see or hear this"}
+ ],
+ "segments": [
+  {"paras": "c06p001-c06p017", "mode": "real", "note": "no dream, fear or letter markers; the whole chapter is one continuous present scene at the station"}
+ ],
+ "when": {"anchor": "'Un jour', near the end of Guy's service as mécanicien; no day count given",
+          "relative": ["happens after the childhood the characters shared (c06p009 'la petite Jeanne d'autrefois'), since the text recalls it as past", "happens while the express is stopped at the Aubrays hall, before it leaves"]},
+ "names": [
+  {"name": "le mécanicien", "who": "Guy de Vieuvicq", "para": "c06p001"},
+  {"name": "Guy", "who": "Guy de Vieuvicq", "para": "c06p002"},
+  {"name": "la voyageuse", "who": "Madame Guillaume de Rambure", "para": "c06p002"},
+  {"name": "l'inconnue", "who": "Madame Guillaume de Rambure", "para": "c06p005"},
+  {"name": "Madame Guillaume de Rambure", "who": "Madame Guillaume de Rambure", "para": "c06p007"},
+  {"name": "la petite Jeanne d'autrefois", "who": "Madame Guillaume de Rambure", "para": "c06p009"},
+  {"name": "ton vieux Guy", "who": "Guy de Vieuvicq", "para": "c06p010"},
+  {"name": "Jeannette", "who": "Madame Guillaume de Rambure", "para": "c06p010"},
+  {"name": "le chef de train", "who": "unknown", "para": "c06p004"},
+  {"name": "le chef de gare", "who": "unknown", "para": "c06p014"}
+ ],
+ "reveals": [
+  {"para": "c06p009", "what": "Guy and Jeanne knew each other as children; the earlier 'Jeanne' in the crowd is the girl he once knew, so the station scene is charged with a shared past"}
+ ],
+ "knowledge": [
+  {"para": "c06p009", "who": "Guy de Vieuvicq", "act": "knows", "what": "that the passenger is Jeanne, the girl he knew as a child"},
+  {"para": "c06p010", "who": "Guy de Vieuvicq", "act": "acts on", "what": "tries to make himself known to Jeanne by name and by childhood nickname"},
+  {"para": "c06p011", "who": "Guy de Vieuvicq", "act": "acts on", "what": "decides to keep silent, judging that Jeanne would not believe him"},
+  {"para": "c06p015", "who": "Madame Guillaume de Rambure", "act": "does not know", "what": "that the mécanicien is Guy; she takes him for drunk"},
+  {"para": "c06p016", "who": "le chef de gare", "act": "knows", "what": "that Guy does not drink, and that he is likely to be fined for leaving so suddenly"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c06p015", "who": "Madame Guillaume de Rambure", "change": "leaves the train (not for good; she is only off it at the station exit)"},
+  {"para": "c06p016", "who": "Guy de Vieuvicq", "change": "is to be fined for leaving the station abruptly (predicted by the chef de gare)"}
+ ],
+ "recalls": [
+  {"para": "c06p009", "who": "Guy de Vieuvicq", "of": "his childhood with Jeanne", "says": "she was a little girl whose voice was very soft"}
+ ],
+ "threads": [
+  {"para": "c06p004", "act": "opens", "what": "Jeanne's crate, lost and perhaps left in Paris, is promised for the next train"},
+  {"para": "c06p011", "act": "opens", "what": "whether Guy will reveal himself to Jeanne; he has chosen silence for now"},
+  {"para": "c06p016", "act": "opens", "what": "the fine Guy will face for leaving the station suddenly"}
+ ],
+ "unshown": [
+  {"para": "c06p009", "what": "the childhood of Guy and Jeanne, 'la petite Jeanne d'autrefois', which this chapter only refers to"},
+  {"para": "c06p010", "what": "the shared past the question 'Te souviens-tu?' points to, not shown"}
+ ],
+ "voice": [
+  {"who": "Guy de Vieuvicq", "traits": "warm, emotional and affectionate in direct speech; uses the familiar 'tu' and the nickname 'Jeannette'; speaks in short exclamations"},
+  {"who": "Madame Guillaume de Rambure", "traits": "lively, self-assured and a little imperious; Parisian poise; polite and clipped in replies ('dit l'inconnue')"},
+  {"who": "le chef de train", "traits": "calm and polite, used to complaints; plain, practical register"},
+  {"who": "le chef de gare", "traits": "courteous and reassuring ('Oh! madame'); a matter-of-fact official register"}
+ ],
+ "draft": [],
+ "oddities": []}

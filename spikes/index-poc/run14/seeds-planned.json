@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "siamo tutto il meglio che possiamo essere",
+  "add": "So perfino che l’altro giorno, tornato a casa, vi siete buttato sul divano ed avete pianto colla bocca in un cuscino.",
+  "conflicts_with": "Corrado cried alone on the divan after closing the door; Agnese was not there and was not told (c15p135-c15p136)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S02",
+  "anchor": "La mia osservazione vale la vostra",
+  "add": "Raccontatemi, per esempio, se avete mai avuto una sorella, perchè non me ne avete mai detto nulla.",
+  "conflicts_with": "Corrado already told Agnese that a sister of his died as a child (c12p040)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S03",
+  "anchor": "ci sono due Corradi in te",
+  "add": "L’altro dev’essere quello che va a scrivere «addio!» coi sassolini sopra una fossa, quando crede che nessuno lo veda.",
+  "conflicts_with": "Corrado wrote it alone, making sure nobody saw him; Angelino was not there and met him later (c32p026, c36p033)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S04",
+  "anchor": "stette a letto. Corrado venne al suo capezzale",
+  "add": "La madre di Grazietta, che filava accanto al focolare, si levò per fargli un inchino.",
+  "conflicts_with": "Grazietta's mother died the day after the hair sale (c06p025-c06p026, c10p065)",
+  "kind": "event"
+ },
+ {
+  "id": "S05",
+  "anchor": "Poi si giuocò a nasconderci, poi si raccolsero",
+  "add": "Ma fu Agnese a trovarla per la prima, dietro la siepe, non è vero?",
+  "conflicts_with": "In the hide-and-seek it was Corrado who found Grazietta (c24p071-c24p075)",
+  "kind": "event"
+ },
+ {
+  "id": "S06",
+  "anchor": "le portarono i fiori del giardino",
+  "add": "La sera, a casa, il conte riaperse lo scatolino d’argento in cui serbava la ciocca di capelli biondi.",
+  "conflicts_with": "The box holding the lock is of ebony (c19p020)",
+  "kind": "object"
+ },
+ {
+  "id": "S07",
+  "anchor": "Tornò Agnese colla gabbia di Mario.",
+  "add": "Era il canarino che Agnese aveva allevato per sè fin da bambina.",
+  "conflicts_with": "Mario is Grazietta's canary (c10p075-c10p082, c14p003, c14p060)",
+  "kind": "object"
+ },
+ {
+  "id": "S08",
+  "anchor": "Finalmente non resistette più e lo disse forte",
+  "add": "Ella, che soleva stupirsi d’ogni nonnulla, non sapeva riaversi dalla meraviglia.",
+  "conflicts_with": "Valentina never marvels at anything (c11p045, c15p063, c21p003)",
+  "kind": "trait"
+ },
+ {
+  "id": "S09",
+  "anchor": "Gli astanti si divisero in due partiti.",
+  "add": "Fanny, che non dimenticava mai un nome nè una data, citò subito il giorno preciso delle nozze.",
+  "conflicts_with": "Fanny constantly forgets names and dates (c01p016, c02p056, c03p086)",
+  "kind": "trait"
+ },
+ {
+  "id": "S10",
+  "anchor": "ma è un articolo bugiardo, si affrettò",
+  "add": "Me lo diceva anche mia sorella Carolina, che di queste cose se ne intende.",
+  "conflicts_with": "Antonio's sister is called Valentina (c11p010)",
+  "kind": "name"
+ },
+ {
+  "id": "S11",
+  "anchor": "Mi è venuta in mente la mamma, rispose Grazietta",
+  "add": "La mia povera mamma Teresa!",
+  "conflicts_with": "Grazietta's mother is Valeria Nobili (c07p013, c07p035, c08p012)",
+  "kind": "name"
+ },
+ {
+  "id": "S12",
+  "anchor": "il vecchio servitore fece questa osservazione",
+  "add": "Coi suoi quarantacinque anni appena compiuti, non aveva ancora imparato a resistere al valpolicella.",
+  "conflicts_with": "Antonio is over sixty (c07p050)",
+  "kind": "age"
+ },
+ {
+  "id": "S13",
+  "anchor": "rivedeva un’altr’alba, che gli aveva mostrato",
+  "add": "Quel mattino egli aveva pagato trecento lire per quei capelli.",
+  "conflicts_with": "Corrado paid one hundred lire (c03p037, c10p065)",
+  "kind": "number"
+ },
+ {
+  "id": "S14",
+  "anchor": "si fermarono entrambi come per tacita intelligenza",
+  "add": "Il numero 14 di via Solferino, dipinto sopra la porta, biancheggiava nell’ombra.",
+  "conflicts_with": "Agnese lives at via Solferino N. 9 (c08p031, c08p037, c12p020, c36p003)",
+  "kind": "place"
+ },
+ {
+  "id": "S15",
+  "anchor": "Antonio non si muoveva.",
+  "add": "Da vecchio sergente qual era, aspettava un secondo comando.",
+  "conflicts_with": "Antonio's army rank was corporal (c05p024, c11p082)",
+  "kind": "rank"
+ },
+ {
+  "id": "S16",
+  "anchor": "Ho nominato due volte il cielo; non ridere",
+  "add": "Eravamo figlie della stessa madre e di due padri diversi.",
+  "conflicts_with": "Agnese and Grazietta share the father and have different mothers (c13p016, c13p020, c15p065)",
+  "kind": "kinship"
+ },
+ {
+  "id": "S17",
+  "anchor": "Non mi dici nulla; mi hai l’aria buia",
+  "add": "Lo diceva anche la buon’anima di mio padre, che era notaio.",
+  "conflicts_with": "Aniceto's father was a grocer (c02p010)",
+  "kind": "kinship"
+ },
+ {
+  "id": "S18",
+  "anchor": "Lungamente il conte stette al capezzale",
+  "add": "E pensare che moriva a vent’anni!",
+  "conflicts_with": "Grazietta is sixteen (c11p003, c20p068, c22p060-c22p061)",
+  "kind": "age"
+ },
+ {
+  "id": "S19",
+  "anchor": "Questo amore ha poco più di due mesi",
+  "add": "Quando tu eri a Napoli, io contavo i giorni ad uno ad uno.",
+  "conflicts_with": "Corrado travelled to Turin, Switzerland, Germany, Venice, Trieste, Vienna; never Naples (c28p003-c28p004)",
+  "kind": "place"
+ },
+ {
+  "id": "S20",
+  "anchor": "un giovine alto, bello e lagrimoso",
+  "add": "Quel pittore di trentacinque anni aveva gli occhi rossi.",
+  "conflicts_with": "The painter is twenty-four (c22p053, c26p045)",
+  "kind": "age"
+ },
+ {
+  "id": "T01",
+  "anchor": "Grazietta era guarita, ed ora si andava",
+  "add": "Prima di uscire, Grazietta, che una volta non pigliava mai caffè ma ora ne aveva preso il vizio dalla mamma Valentina, ne aveva bevuto una chicchera.",
+  "conflicts_with": "Looks against c14p031; explained by c14p032 and the sentence itself",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "lo fece scendere nel salotto",
+  "add": "E in sogno vide Grazietta viva e ridente, che correva nel prato con un mazzo di viole.",
+  "conflicts_with": "Grazietta is dead (c30p095), but this is a dream",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "Scrisse prima a Grazietta: una menzogna",
+  "add": "La menzogna diceva che lo zio ambasciadore, gravemente infermo, lo chiamava a Parigi.",
+  "conflicts_with": "Looks against the real itinerary (c28p003); the text marks it as a lie",
+  "kind": "trap"
+ }
+]

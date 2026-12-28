@@ -1,0 +1,85 @@
+{"chapter": "c12", "title": "XII",
+ "pov": "first person: D. Margarida",
+ "pov_slips": [
+  {"para": "c12p004", "what": "narrates Theodoro's petition and the countess's private calculation ('A verdade era que estavam em grandes embaraços') in scenes she did not witness"},
+  {"para": "c12p016", "what": "gives Theodoro's inner vision ('viu a imagem de sua pobre irmã supplicando-lhe') that the narrator can only guess at"},
+  {"para": "c12p024", "what": "gives Theodoro's thoughts ('Que sinistras visões lhe povoariam a mente?') and his full loss-by-loss reckoning"}
+ ],
+ "segments": [
+  {"paras": "c12p001-c12p002", "mode": "real", "note": "habitual evenings of voltarete, the narrator watches Theodoro"},
+  {"paras": "c12p003-c12p004", "mode": "told", "note": "Theodoro's past, told to the narrator; 'Na casa paterna encontrou sua velha irmã' is reported, not seen"},
+  {"paras": "c12p005-c12p029", "mode": "real", "note": "the subscription scene at the card table, the narrator present throughout; c12p024 and c12p027 are the narrator's guesses at what others feel or plan"}
+ ],
+ "when": {"anchor": "no date given; 'estes serões do voltarete' (these evenings of voltarete), 'a primeira noite' (the first night)",
+          "relative": ["happens during the series of card evenings that began on the first night (c12p001), so after the narrator's first visits; the subscription night is a single evening within that series; no later date is given"]},
+ "names": [
+  {"name": "Theodoro Leite", "who": "Theodoro Leite", "para": "c12p002"},
+  {"name": "o despresado, o tolerado apenas", "who": "Theodoro Leite", "para": "c12p002"},
+  {"name": "o velho", "who": "Theodoro Leite", "para": "c12p024"},
+  {"name": "o pobre homem", "who": "Theodoro Leite", "para": "c12p012"},
+  {"name": "o naufrago", "who": "Theodoro Leite", "para": "c12p019"},
+  {"name": "a condessa", "who": "the countess", "para": "c12p004"},
+  {"name": "o tigre", "who": "the countess", "para": "c12p022"},
+  {"name": "o padre prior", "who": "the prior", "para": "c12p002"},
+  {"name": "padre fr. João, de Bellas", "who": "the friar priest from Bellas", "para": "c12p001"},
+  {"name": "a baroneza", "who": "unknown", "para": "c12p006"},
+  {"name": "a senhora D. Margarida", "who": "D. Margarida (the narrator)", "para": "c12p007"},
+  {"name": "eu", "who": "D. Margarida (the narrator)", "para": "c12p010"},
+  {"name": "a devota senhora", "who": "unknown (one of D. Antonia or D. Carolina)", "para": "c12p053"},
+  {"name": "D. Antonia", "who": "D. Antonia", "para": "c12p026"},
+  {"name": "D. Carolina", "who": "D. Carolina", "para": "c12p026"},
+  {"name": "sua velha irmã entrevada", "who": "Theodoro's sister", "para": "c12p004"},
+  {"name": "o Summo Pontifice", "who": "the Pope", "para": "c12p010"},
+  {"name": "a serpente", "who": "the clerical faction", "para": "c12p003"}
+ ],
+ "reveals": [
+  {"para": "c12p014", "what": "the countess's school is Theodoro's post and she holds it over him; the humble petition of c12p004 was made to a patron who could dismiss him, so the countess's 'caridade christã' reads as a standing threat"}
+ ],
+ "knowledge": [
+  {"para": "c12p005", "who": "D. Margarida", "act": "learns", "what": "Theodoro's vast erudition and angelic goodness, from their brief talks"},
+  {"para": "c12p014", "who": "the countess", "act": "knows", "what": "that Theodoro professes impious and sacrilegous doctrines"},
+  {"para": "c12p023", "who": "D. Margarida", "act": "does not know", "what": "the words the countess whispered to Theodoro; she only suspects he was dismissed"},
+  {"para": "c12p024", "who": "Theodoro Leite", "act": "learns", "what": "that his post and his sister's bread are now lost"},
+  {"para": "c12p026", "who": "D. Margarida", "act": "acts on", "what": "knowledge of Theodoro's plight: she pleads for him with the countess"},
+  {"para": "c12p026", "who": "the devout lady", "act": "learns", "what": "the narrator's views and becomes her declared enemy"},
+  {"para": "c12p027", "who": "D. Margarida", "act": "does not know", "what": "the aim of Theodoro's manoeuvres toward the window and the table"},
+  {"para": "c12p028", "who": "Theodoro Leite", "act": "acts on", "what": "a plan to thank or move the narrator: he grips her hand while the others are distracted"}
+ ],
+ "secrets": [
+  {"para": "c12p023", "what": "the countess's whispered words to Theodoro, said in a low voice", "seen_by": ["Theodoro Leite", "D. Margarida (sees the tears, not the words)"]},
+  {"para": "c12p028", "what": "Theodoro grips the narrator's hand when everyone is distracted", "seen_by": ["D. Margarida"]}
+ ],
+ "states": [
+  {"para": "c12p024", "who": "Theodoro Leite", "change": "loses the teaching post (suspected from c12p023, not confirmed in the chapter)"},
+  {"para": "c12p010", "who": "the subscription for S. Pedro's money", "change": "is declined by the narrator, who gives her share to the poor instead"}
+ ],
+ "recalls": [
+  {"para": "c12p004", "who": "D. Margarida", "of": "Theodoro's petition to the countess and her school for the teaching post", "says": "he knelt before the implacable adversaries; the countess made him feel the humiliation, then granted it out of 'caridade christã'"},
+  {"para": "c12p003", "who": "D. Margarida", "of": "Theodoro's earlier years and return to Bellas", "says": "he was refused everywhere for refusing to falsify history; he fought the clerical faction, was defeated, and came home poor"},
+  {"para": "c12p005", "who": "D. Margarida", "of": "their earlier brief talks", "says": "he showed vast learning and a near angelic character"}
+ ],
+ "threads": [
+  {"para": "c12p007", "act": "opens", "what": "the subscription list for S. Pedro's money, which the countess opens with the narrator's name"},
+  {"para": "c12p010", "act": "closes", "what": "the subscription request, answered by the narrator's refusal"},
+  {"para": "c12p010", "act": "opens", "what": "the narrator's own gift of her share to the poor"},
+  {"para": "c12p026", "act": "opens", "what": "the hostility of the 'triumfeminato' (the countess, D. Antonia, D. Carolina) toward the narrator"},
+  {"para": "c12p027", "act": "opens", "what": "Theodoro's unexplained manoeuvres toward the window and the narrator's table"}
+ ],
+ "unshown": [
+  {"para": "c12p001", "what": "the first-night gathering ('o congresso da primeira noite') that settled the evenings in the room, referred to as already happened"},
+  {"para": "c12p005", "what": "the earlier 'rapidas palestras' between the narrator and Theodoro, not shown"}
+ ],
+ "voice": [
+  {"who": "D. Margarida", "traits": "formal 19th-century Portuguese (European spelling: 'veiu', 'principiar', 'caracter'), long periods, ironic and sentimental; she comments and moralises on what she sees"},
+  {"who": "the countess", "traits": "hypocritical sweetness with cold firmness; formal address 'v. ex.ª', 'senhor Theodoro'; mocking, cat-and-mouse phrasing ('A syntaxe o que?', 'Ah! o estylo!')"},
+  {"who": "Theodoro Leite", "traits": "timid, deferential, stammering under pressure ('a... a... a disposição grammatical'), apologetic formal address 'minha senhora'"}
+ ],
+ "draft": [
+  {"para": "c12p027", "what": "typo: 'mirava a a paisagem' (doubled 'a')"},
+  {"para": "c12p024", "what": "typo: 'adimadversão' for 'animadversão'"}
+ ],
+ "oddities": [
+  {"para": "c12p006", "what": "'a baroneza' sits at the table, but in c12p007 and c12p013 the countess is the one who opens the subscription; the baroness is never heard from again in this chapter, and it is unclear whether she is the same woman as the countess"},
+  {"para": "c12p053", "what": "the 'triumfeminato' is defined as three women (the countess, D. Antonia, D. Carolina), yet 'a devota senhora' is singled out as the declared enemy; which one she is is not stated"},
+  {"para": "c12p016", "what": "narrator reports Theodoro's inner vision of his sister, a voice the POV cannot know (see pov_slips)"}
+ ]}

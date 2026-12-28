@@ -1,0 +1,76 @@
+{"chapter": "c28",
+ "title": "XXVIII",
+ "pov": "third person: Jeanne (close to her perception; slips into lord Mawbray's thoughts at c28p019, c28p025 and c28p035)",
+ "pov_slips": [
+  {"para": "c28p019", "what": "Mawbray's thoughts on his own scheme and on Jeanne's feelings for Guy"},
+  {"para": "c28p025", "what": "Mawbray's inner view of his own lack of information and of Guérin et Cie"},
+  {"para": "c28p035", "what": "Mawbray's thoughts while leaving Jeanne's apartment"}
+ ],
+ "segments": [
+  {"paras": "c28p001-c28p013", "mode": "real", "note": "Jeanne's inner doubt and her Easter prayer at Saint-Sulpice; the meeting with Guy at the holy-water basin ends with 'A bientôt, Jeanne!' and his disappearance"},
+  {"paras": "c28p014-c28p014", "mode": "real", "note": "Mawbray's letter is introduced: 'Le courrier du lendemain lui apporta'"},
+  {"paras": "c28p015-c28p017", "mode": "letter", "note": "marked by the opening quotation marks and by 'Voici un an que je vous aime' in lord Mawbray's letter"},
+  {"paras": "c28p018-c28p035", "mode": "real", "note": "Jeanne's reply 'Venez!' and the interview with Mawbray; he tells her about the flat under a false name and then leaves her room"}
+ ],
+ "when": {"anchor": "dix jours depuis que la confiance en Guy a été détruite; le jour de Pâques; le courrier du lendemain",
+          "relative": ["happens after the ten days since Jeanne's trust in Guy broke (that break is not shown in this chapter), on Easter day (c28p005) and on the following day, when Mawbray's letter arrives (c28p014)", "the 'l'autre jour' remark of Vieuvicq (c28p004) is earlier than this chapter"]},
+ "names": [
+  {"name": "Guy", "who": "Guy", "para": "c28p002"},
+  {"name": "M. Guy", "who": "Guy, as Mawbray names him in the flat at rue Delambre; Mawbray's account implies Vieuvicq uses this name there", "para": "c28p028"},
+  {"name": "M. de Vieuvicq", "who": "Vieuvicq", "para": "c28p026"},
+  {"name": "Vieuvicq", "who": "Vieuvicq", "para": "c28p004"},
+  {"name": "lord Mawbray", "who": "lord Mawbray", "para": "c28p014"},
+  {"name": "Mawbray", "who": "lord Mawbray", "para": "c28p019"},
+  {"name": "un autre homme", "who": "Guy, strongly implied by the childhood-friend detail", "para": "c28p016"},
+  {"name": "compagnon de colin-maillard", "who": "Guy, strongly implied", "para": "c28p019"},
+  {"name": "Hémery", "who": "unknown (a woman Mawbray calls a thief; not on stage)", "para": "c28p035"}
+ ],
+ "reveals": [
+  {"para": "c28p026", "what": "Mawbray says the man Jeanne trusts spends his afternoons in a flat rented under a false name, and that he is known there only as M. Guy; this revelation is Mawbray's claim, not shown"}
+ ],
+ "knowledge": [
+  {"para": "c28p016", "who": "lord Mawbray", "act": "knows", "what": "Guy was Jeanne's childhood friend and is poor"},
+  {"para": "c28p018", "who": "Jeanne", "act": "acts on", "what": "she answers Mawbray's warning with 'Venez!' and sends for him"},
+  {"para": "c28p024", "who": "Jeanne", "act": "does not know", "what": "what Guy has done; she asks Mawbray what he knows about a man who had her trust"},
+  {"para": "c28p025", "who": "lord Mawbray", "act": "learns", "what": "information from Guérin et Cie, which he regrets not having used earlier"},
+  {"para": "c28p026", "who": "lord Mawbray", "act": "knows", "what": "Vieuvicq spends half his days in a flat rented under a false name"},
+  {"para": "c28p027", "who": "Jeanne", "act": "does not know", "what": "where the flat is and under which name"},
+  {"para": "c28p028", "who": "lord Mawbray", "act": "knows", "what": "the flat is at rue Delambre, nº 28, and Vieuvicq is known there only as M. Guy"},
+  {"para": "c28p033", "who": "lord Mawbray", "act": "knows", "what": "the flat is occupied every afternoon"}
+ ],
+ "secrets": [
+  {"para": "c28p026", "what": "Vieuvicq's afternoons in a flat rented under a false name at rue Delambre, nº 28", "seen_by": ["unnamed informants paid by lord Mawbray"]}
+ ],
+ "states": [
+  {"para": "c28p002", "who": "Jeanne", "change": "trust in Guy is lost (the break is referred to, not shown)"}
+ ],
+ "recalls": [
+  {"para": "c28p026", "who": "lord Mawbray", "of": "Vieuvicq's afternoons at the flat rented under a false name", "says": "Vieuvicq uses a false name there and is known only as M. Guy"}
+ ],
+ "threads": [
+  {"para": "c28p003", "act": "opens", "what": "Guy's promise to return and justify himself, and the mysterious word he is to say to Jeanne"},
+  {"para": "c28p009", "act": "opens", "what": "Guy's 'A bientôt, Jeanne!', an appointment with no date"},
+  {"para": "c28p017", "act": "opens", "what": "Mawbray's warning 'Prenez garde qu'on ne vous trompe!' and his offer to say more by mouth"},
+  {"para": "c28p031", "act": "opens", "what": "Mawbray's offer to say more about Guy if Jeanne wants to know"},
+  {"para": "c28p032", "act": "opens", "what": "the hour at which the flat is occupied, which Jeanne asks"},
+  {"para": "c28p033", "act": "closes", "what": "the question of the hour: the flat is occupied every afternoon"}
+ ],
+ "unshown": [
+  {"para": "c28p002", "what": "the sudden destruction of Jeanne's trust in Guy, referred to as already happened ('sa confiance en Guy avait été soudainement détruite')"},
+  {"para": "c28p003", "what": "Guy's earlier promise to come back and justify himself ('comme il l'avait promis')"},
+  {"para": "c28p004", "what": "Vieuvicq's earlier warning 'Ne soyez pas sa femme!', said 'l'autre jour'"},
+  {"para": "c28p013", "what": "Guy's earlier exchange with Jeanne at the basin"},
+  {"para": "c28p033", "what": "Guy's earlier act of delicacy towards Mawbray, which Mawbray refers to but this chapter does not show"}
+ ],
+ "voice": [
+  {"who": "lord Mawbray", "traits": "ironic, worldly, witty; short exclamations ('Ma foi', 'Oh! les femmes!', 'Au diable l'amour!'); writes a letter that is formal and insistent"},
+  {"who": "Jeanne", "traits": "measured and formal in speech, quick and cutting when pressed ('Assez!', 'Oh! Guy! pas bientôt; tout de suite.'); in prayer, passionate and lyrical"},
+  {"who": "Guy", "traits": "brief and tender; only 'A bientôt, Jeanne!' in this chapter"},
+  {"who": "M. de Vieuvicq", "traits": "urgent and commanding; only the quoted warning 'Ne soyez pas sa femme!' appears, with a voice and look Jeanne remembers"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c28p002", "what": "Jeanne is said to have ignored Guy's existence for fifteen years, yet c28p016 makes Guy her childhood friend; the two statements do not sit together unless the childhood friendship was forgotten or never mentioned"},
+  {"para": "c28p026", "what": "Guy and Vieuvicq are treated as one man only through Mawbray's account; the chapter never shows them as the same person, so the identification is a claim to check"},
+  {"para": "c28p028", "what": "the name 'M. Guy' is given as the false name used at the flat, which makes Guy a pseudonym; this can be read as Vieuvicq's alias, and the chapter does not settle it"}
+ ]}

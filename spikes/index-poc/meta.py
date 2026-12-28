@@ -200,7 +200,7 @@ def pairs(work, most=4):
     def near(ref, keys, later, need=2):
         cand = [(len(keys & pst[p]), p) for p in paras if (p > ref if later else p < ref)]
         return [p for n, p in sorted(cand, key=lambda x: (-x[0], x[1])) if n >= need][:most]
-    out = {"state": [], "secret": [], "recall": []}
+    out = {"state": [], "secret": [], "recall": [], "knows": []}
     for f in sorted((work / "structure").glob("ch*.json")):
         s = json.loads(f.read_text(encoding="utf-8"))
         for x in s.get("states", []):
@@ -211,17 +211,25 @@ def pairs(work, most=4):
                 out["state"].append(f"{x['para']} {x['who']}: {x['change']}\n" + "\n".join(f"  {p} {short(p, [w])}" for p in later))
         for x in s.get("secrets", []):
             if x.get("para") not in paras: continue
-            keys = stems(x["what"]) & rare
+            keys = (stems(x["what"]) | pst[x["para"]]) & rare  # the paragraph's own words: any language
             later = near(x["para"], keys, True)
             if later:
                 out["secret"].append(f"{x['para']} {x['what']} (seen by: {', '.join(x.get('seen_by', [])) or 'nobody'})\n" + "\n".join(f"  {p} {short(p, keys)}" for p in later))
         for x in s.get("recalls", []):
             if x.get("para") not in paras: continue
-            keys = stems(x.get("of", "") + " " + x.get("says", "")) & rare
+            keys = (stems(x.get("of", "") + " " + x.get("says", "")) | pst[x["para"]]) & rare
             earlier = near(x["para"], keys, False)
             if earlier:
                 out["recall"].append(f"{x['para']} {x['who']} retells {x['of']}: {x['says']}\n" + "\n".join(f"  {p} {short(p, keys)}" for p in earlier))
-    head = {"state": "After a change (does a later passage ignore it?)", "secret": "A secret shows up again (does someone know it who was not there and was not told?)",
+    # a fact someone knows or acts on: where did the book put it before? (did they see it, or were told?)
+    for f in sorted((work / "structure").glob("ch*.json")):
+        for x in json.loads(f.read_text(encoding="utf-8")).get("knowledge", []):
+            if x.get("act") not in ("knows", "acts on") or x.get("para") not in paras: continue
+            keys = (stems(x.get("what", "")) | pst[x["para"]]) & rare
+            earlier = near(x["para"], keys, False)
+            if earlier:
+                out["knows"].append(f"{x['para']} {x['who']} {x['act']}: {x['what']}\n" + "\n".join(f"  {p} {short(p, keys)}" for p in earlier))
+    head = {"knows": "Someone knows a fact: the earlier passages about it (was that person there, or told?)", "state": "After a change (does a later passage ignore it?)", "secret": "A secret shows up again (does someone know it who was not there and was not told?)",
             "recall": "A retelling and the scene it retells (do they agree?)"}
     text = "".join(f"## {head[k]}\n\n" + "\n\n".join(v) + "\n\n" for k, v in out.items() if v)
     (work / "pairs.md").write_text(text, encoding="utf-8")

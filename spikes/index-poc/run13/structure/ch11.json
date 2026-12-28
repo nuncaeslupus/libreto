@@ -1,0 +1,359 @@
+{
+ "chapter": "ch11",
+ "title": "XI",
+ "pov": "first person: Margarida",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c11p001-c11p133",
+   "mode": "real",
+   "note": "continuous narration from waking (c11p001) through the evening visits and the garden talk; no dream or memory marker"
+  },
+  {
+   "paras": "c11p134-c11p137",
+   "mode": "told",
+   "note": "Carolina tells Margarida the condessa's youth and the preachers' affairs ('Ah! se tu soubesses tudo quanto me revelou a chronica familiar')"
+  },
+  {
+   "paras": "c11p138-c11p154",
+   "mode": "real",
+   "note": "Carolina's account of her husband and her own double face, then the visitors leave (c11p154)"
+  }
+ ],
+ "when": {
+  "anchor": "'o ridente sol dos fins de março' (c11p009); 'hoje é sexta-feira' (c11p061); 'hontem' and 'ontem à noite' (c11p086, c11p092); 'As bagagens já chegaram' (c11p007)",
+  "relative": [
+   "happens on a Friday evening in late March, the day after Margarida's arrival at the house (bags arrived, c11p007), because the baroneza says it is Friday (c11p061) and the storm was 'ontem à noite' (c11p086)"
+  ]
+ },
+ "names": [
+  {
+   "name": "Margarida (D. Margarida, Margaridinha)",
+   "who": "the narrator, Margarida, Claudio's wife",
+   "para": "c11p003"
+  },
+  {
+   "name": "Maria do Rosario",
+   "who": "a servant of the house who cleans and serves",
+   "para": "c11p003"
+  },
+  {
+   "name": "D. Antonia",
+   "who": "Claudio's aunt, the house's elder, Margarida's enemy",
+   "para": "c11p011"
+  },
+  {
+   "name": "Anna, a creadita d'olhos pretos",
+   "who": "a servant girl who shows Margarida the dining room",
+   "para": "c11p011"
+  },
+  {
+   "name": "a senhora condessa de ***",
+   "who": "the condessa, a pious visitor, Antonia's ally",
+   "para": "c11p005"
+  },
+  {
+   "name": "a senhora baroneza de ***",
+   "who": "the baroneza, a pious visitor who has visions",
+   "para": "c11p018"
+  },
+  {
+   "name": "a senhora condessa",
+   "who": "the condessa",
+   "para": "c11p025"
+  },
+  {
+   "name": "a baroneza",
+   "who": "the baroneza",
+   "para": "c11p029"
+  },
+  {
+   "name": "o padre prior / senhor padre José",
+   "who": "the parish priest (prior), called José by the condessa",
+   "para": "c11p066"
+  },
+  {
+   "name": "Theodoro Leite",
+   "who": "an old, thin man, the prior's target for being a heretic; plays voltarete",
+   "para": "c11p091"
+  },
+  {
+   "name": "Claudio / o meu sobrinho / o marido",
+   "who": "Claudio, Antonia's nephew and Margarida's husband, away from home",
+   "para": "c11p079"
+  },
+  {
+   "name": "Carolina / D. Carolina / a afilhada",
+   "who": "the condessa's goddaughter, Jeronymo's wife, Margarida's new friend",
+   "para": "c11p104"
+  },
+  {
+   "name": "Jeronymo Freitas / o senhor Freitas / seu esposo",
+   "who": "Carolina's husband, a talker full of titles",
+   "para": "c11p107"
+  },
+  {
+   "name": "a senhora marqueza (prima)",
+   "who": "the condessa's cousin, now in Rome",
+   "para": "c11p038"
+  },
+  {
+   "name": "Alberto",
+   "who": "unknown; Antonia speaks of him to Carolina and Margarida; never introduced here",
+   "para": "c11p140"
+  },
+  {
+   "name": "a filha de um dos meus caseiros",
+   "who": "unknown; a farmhand's daughter who grew rich, rival of the condessa in gifts to the saints",
+   "para": "c11p094"
+  },
+  {
+   "name": "a mulher do administrador",
+   "who": "unknown; gave a rich mantle to Nossa Senhora das Dores",
+   "para": "c11p092"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c11p134",
+   "what": "the condessa, who is austere now, had a licentious youth among monks and was one of the heroines of that scandal; she still judges the sinners of the present"
+  },
+  {
+   "para": "c11p138",
+   "what": "Jeronymo became devout only when Carolina's dowry appeared as a conquest; the condessa was Carolina's guardian since her parents died"
+  },
+  {
+   "para": "c11p140",
+   "what": "Carolina is a dissembler by principle ('Gosar foi a minha divisa'): her public face is complacent, her private face revolt"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c11p014",
+   "who": "Antonia",
+   "act": "knows",
+   "what": "that the servants have been dragged into Margarida's affairs"
+  },
+  {
+   "para": "c11p034",
+   "who": "Antonia",
+   "act": "acts on",
+   "what": "wants the condessa's help to keep Margarida from straying from the flock"
+  },
+  {
+   "para": "c11p076",
+   "who": "the padre prior",
+   "act": "learns",
+   "what": "that the wife of his nephew is Margarida, in an unprompted introduction"
+  },
+  {
+   "para": "c11p140",
+   "who": "Carolina",
+   "act": "knows",
+   "what": "that Antonia talks to Margarida about a man called Alberto"
+  },
+  {
+   "para": "c11p142",
+   "who": "Margarida",
+   "act": "learns",
+   "what": "that Antonia has been slandering her to others, through Carolina"
+  },
+  {
+   "para": "c11p134",
+   "who": "Carolina",
+   "act": "knows",
+   "what": "the condessa's youth, from the family chronicle and the servants' talk"
+  },
+  {
+   "para": "c11p138",
+   "who": "Carolina",
+   "act": "knows",
+   "what": "that her husband married her for the dowry"
+  },
+  {
+   "para": "c11p094",
+   "who": "the condessa",
+   "act": "knows",
+   "what": "that the farmhand's daughter is racing her in pious gifts"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c11p073",
+   "what": "the baroneza confesses a sin to the prior in a whisper at his ear",
+   "seen_by": [
+    "the baroneza",
+    "the padre prior"
+   ]
+  },
+  {
+   "para": "c11p134",
+   "what": "the condessa's youthful affairs with the monks, known only through the family chronicle",
+   "seen_by": [
+    "Carolina"
+   ]
+  },
+  {
+   "para": "c11p138",
+   "what": "Jeronymo's marriage motive, hidden behind his devotion",
+   "seen_by": [
+    "Carolina"
+   ]
+  },
+  {
+   "para": "c11p140",
+   "what": "Carolina's concealed contempt and revolt, shown only to Margarida",
+   "seen_by": [
+    "Carolina",
+    "Margarida"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "para": "c11p037",
+   "who": "a servant woman of the condessa's household who refused to marry",
+   "change": "leaves for good (sent out of the house, lives on charity)"
+  },
+  {
+   "para": "c11p057",
+   "who": "the baroneza's cup of broth",
+   "change": "is spilled over the servant's feet"
+  },
+  {
+   "para": "c11p099",
+   "who": "Theodoro Leite",
+   "change": "is drawn into the card table against his will"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c11p037",
+   "who": "the condessa",
+   "of": "her matchmaking with her servants and the one who refused",
+   "says": "four servants were made to marry their suitors; one who refused was put out and starved until she gave in"
+  },
+  {
+   "para": "c11p134",
+   "who": "Carolina",
+   "of": "the condessa's youth",
+   "says": "she was a worldly, lustful woman in the convent and the sacristy, who now judges others"
+  },
+  {
+   "para": "c11p138",
+   "who": "Carolina",
+   "of": "her own marriage",
+   "says": "Jeronymo fed his vanity on her dowry and on the condessa's salons, and became devout for that"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c11p013",
+   "act": "opens",
+   "what": "Antonia's threatened 'tempestade' against Margarida"
+  },
+  {
+   "para": "c11p018",
+   "act": "opens",
+   "what": "the visit of the condessa and the baroneza, announced by Antonia"
+  },
+  {
+   "para": "c11p021",
+   "act": "closes",
+   "what": "the visit has come: the two ladies arrive"
+  },
+  {
+   "para": "c11p034",
+   "act": "opens",
+   "what": "Antonia's wish for the condessa's help with Margarida"
+  },
+  {
+   "para": "c11p121",
+   "act": "opens",
+   "what": "Carolina's offer of an alliance, with the cards put on the table"
+  },
+  {
+   "para": "c11p123",
+   "act": "closes",
+   "what": "the alliance is sealed; they begin using 'tu' with each other"
+  },
+  {
+   "para": "c11p140",
+   "act": "opens",
+   "what": "the question of who Alberto is"
+  },
+  {
+   "para": "c11p151",
+   "act": "opens",
+   "what": "Carolina's warning that Margarida will one day fall into the swamp she despises"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c11p014",
+   "what": "an earlier scandal with the servants, which Antonia refers to as already known"
+  },
+  {
+   "para": "c11p031",
+   "what": "the servants' interference in Margarida's acts, already shown to her before this scene"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Margarida",
+   "traits": "formal, ironic in reply, long periods; narrates with a distant, satirical eye"
+  },
+  {
+   "who": "Antonia",
+   "traits": "hypocritically sweet, pious formulae ('Minha sobrinha', 'Amen'), sharp when offended"
+  },
+  {
+   "who": "the condessa",
+   "traits": "dry, vibrant voice; austere register; moral pronouncements; speaks of 'a santa obra'"
+  },
+  {
+   "who": "the baroneza",
+   "traits": "exclamations and visions ('Arreda-te, inimigo'), wild shifts, broken rhythm"
+  },
+  {
+   "who": "the padre prior",
+   "traits": "jovial, loud, colloquial ('Guapa moça', 'Hum! hum!', 'Pois aqui onde me vêem')"
+  },
+  {
+   "who": "Maria do Rosario",
+   "traits": "popular speech, exclamations ('Ai! credo!', 'Má raios'), mixes prayer and insult"
+  },
+  {
+   "who": "Carolina",
+   "traits": "witty, ironic, quick; French quotes; switches to 'tu' with Margarida; theatrical images"
+  },
+  {
+   "who": "Jeronymo Freitas",
+   "traits": "torrent of titles and names, verbose, name-dropping"
+  }
+ ],
+ "draft": [
+  {
+   "para": "c11p215",
+   "what": "old spellings 'inexgotavel' and 'incançavel' (likely typos for inexhaurível, incansável)"
+  },
+  {
+   "para": "c11p207",
+   "what": "'indisivel' looks like a typo for 'indizivel' (indizível)"
+  },
+  {
+   "para": "c11p088",
+   "what": "'megoasse' is a typo for 'magoasse' in the padre's speech"
+  }
+ ],
+ "oddities": [
+  {
+   "para": "c11p140",
+   "what": "Alberto is named as if known to Margarida, but the chapter never introduces him"
+  },
+  {
+   "para": "c11p142",
+   "what": "Margarida knows of Antonia's slander without any earlier scene in which Antonia says it"
+  }
+ ]
+}
