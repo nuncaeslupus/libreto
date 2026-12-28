@@ -60,6 +60,8 @@ def dossiers(work):
             if c.get("kind") in ("time", "count"):
                 lines["tiempo-y-cifras"].append(f"{row} ({c['subject']})")
     d = work / "dossiers"; d.mkdir(exist_ok=True)
+    for old in d.glob("*.md"):
+        old.unlink()  # an entity gone from resolution.json must not keep its dossier
     names = {e["id"]: e["name"] for e in res["entities"]}
     count = defaultdict(int)  # words in more than 1% of all claims carry no topic
     allrows = [r for k, rs in lines.items() if k != "tiempo-y-cifras" for r in rs]

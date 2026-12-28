@@ -39,9 +39,13 @@ def run(work, cmd, args):
                 return json.dumps(st[part], ensure_ascii=False, indent=0)
             return "parts: " + " ".join(st)
         n = norm(" ".join(args))
+        if not n:
+            return "usage: who NAME"
         ids = [i for i in st["identities"] if any(n in norm(m["name"]) for m in i["names"]) or n in norm(i["entity"])]
         keys = {norm(m["name"]) for i in ids for m in i["names"]} | {n}
-        hit = lambda x: any(k in norm(json.dumps(x, ensure_ascii=False)) for k in keys)
+        def hit(x):  # whole words only: "sara" must not match "necesaria"
+            t = f" {norm(json.dumps(x, ensure_ascii=False))} "
+            return any(f" {k} " in t for k in keys if k)
         own = {i["entity"] for i in ids}
         out = {"portrait": [p for p in st["portraits"] if p["entity"] in own] or [p for p in st["portraits"] if hit(p)][:1], "identity": ids,
                "revealed_in": [r for r in st["reinterpretations"] if hit(r)],
