@@ -2,6 +2,7 @@
 
 Input, in the work dir: `structure/chNN.json` (how each chapter works, from the structure
 step), `checks.json` (what plain code found), `sweep/*.json` (contradicting facts),
+`knowledge/*.json` (who knows what they could not know, from the per-person ledgers),
 `pairs.md` (passages code set side by side for checks 6 to 8),
 `resolution.json` (one cast). You do not read the book; when a point needs the text, read
 the paragraphs with `python3 <repo>/spikes/index-poc/ix.py <work> paragraphs
@@ -66,8 +67,8 @@ index-poc/ix.py <work> search <name> <para>` (the paragraphs after <para> that n
 Two versions or two endings are recorded in `versions`; they are an issue only once, of
 kind `version`, asking the writer which to keep.
 
-Include every item of `checks.json`, and every sweep flag as an issue of its own: the
-sweep already compared the facts, so drop a flag only when the paragraphs, quoted in
+Include every item of `checks.json`, and every sweep or knowledge flag as an issue of its own (kind `knowledge` for the
+latter): those steps already compared the facts, so drop a flag only when the paragraphs, quoted in
 your notes, show that the two facts agree. Precision first: check the paragraphs when in
 doubt. An item you checked and found consistent is not an issue: leave it out. A real person (an author, a historical figure) or a word in another language is
 not a misspelt name. Two characters may share a name: check in `resolution.json` and the

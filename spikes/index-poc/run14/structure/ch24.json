@@ -1,0 +1,86 @@
+{"chapter": "c24", "title": "XXIV.",
+ "pov": "terza persona, narratore onnisciente che segue soprattutto Corrado",
+ "pov_slips": [
+  {"para": "c24p056", "what": "il narratore descrive i sentimenti di Corrado e di Agnese insieme, entrando nella loro coscienza"},
+  {"para": "c24p096", "what": "il narratore riferisce il sonno e il sorriso di Valentina, che nessuno dei personaggi vede da dentro"},
+  {"para": "c24p127", "what": "il narratore sa che Antonio ha immaginato di centuplicare la sorpresa, mentre Corrado vede solo il mazzo"}
+ ],
+ "segments": [
+  {"paras": "c24p001-c24p141", "mode": "real", "note": "gita di fine aprile, poi il ritorno e il compleanno di Corrado; nessun sogno o ricordo marcato"}
+ ],
+ "when": {"anchor": "fine aprile, un lunedì; 'Domani è l'ultimo del mese'; Corrado compie quarantun anni il giorno stesso; Grazietta 'era guarita' prima della gita", "relative": ["Il capitolo avviene dopo la guarigione di Grazietta, di cui non si racconta nulla qui", "Il giorno dopo la gita (il 30 aprile) è l'ultimo del mese; la risposta alla petizione è promessa 'in maggio', e il capitolo successivo si intitola 'Maggio'"]},
+ "names": [
+  {"name": "l'oste", "who": "unknown", "para": "c24p016"},
+  {"name": "il Piccione", "who": "All'insegna del Piccione", "para": "c24p014"},
+  {"name": "quel pittore", "who": "il pittore (non nominato)", "para": "c24p086"},
+  {"name": "quel bravo giovine", "who": "il pittore (non nominato)", "para": "c24p088"},
+  {"name": "un brav'uomo", "who": "il pittore (non nominato)", "para": "c24p107"},
+  {"name": "il conte", "who": "il conte Germinati", "para": "c24p069"},
+  {"name": "signor conte", "who": "il conte Germinati", "para": "c24p112"},
+  {"name": "il signorino", "who": "il conte Germinati", "para": "c24p026"},
+  {"name": "la signora Valentina", "who": "Valentina", "para": "c24p026"},
+  {"name": "la fanciulla", "who": "Grazietta", "para": "c24p036"},
+  {"name": "il vecchio Antonio", "who": "Antonio", "para": "c24p126"},
+  {"name": "lor signori", "who": "la brigata", "para": "c24p019"}
+ ],
+ "reveals": [
+  {"para": "c24p112", "what": "Grazietta mostra di sapere che l'uomo che la vuole in moglie è Corrado, e che lui le deve la felicità"},
+  {"para": "c24p137", "what": "Corrado compie quarantun anni, cioè molto più giovane di quanto la sua età faccia pensare; il dato cambia il senso del discorso sull'età sposa-sposo"}
+ ],
+ "knowledge": [
+  {"para": "c24p026", "who": "Valentina", "act": "learns", "what": "che Corrado ha un'intenzione verso Grazietta"},
+  {"para": "c24p042", "who": "Agnese", "act": "does not know", "what": "quale uccello stia cantando"},
+  {"para": "c24p043", "who": "Valentina", "act": "knows", "what": "che l'uccello è un tordo"},
+  {"para": "c24p049", "who": "il conte Germinati", "act": "knows", "what": "che i due uccelli sono ghiandaie"},
+  {"para": "c24p086", "who": "Agnese", "act": "knows", "what": "che il pittore vuole sposare Grazietta, e agisce dando a Corrado la penitenza"},
+  {"para": "c24p091", "who": "il conte Germinati", "act": "knows", "what": "di dover dire a Grazietta una cosa seria"},
+  {"para": "c24p105", "who": "Grazietta", "act": "knows", "what": "che Corrado deve dirle qualcosa di serio"},
+  {"para": "c24p110", "who": "Grazietta", "act": "knows", "what": "chi sia l'uomo di cui Corrado parla"},
+  {"para": "c24p111", "who": "il conte Germinati", "act": "does not know", "what": "se Grazietta abbia già visto il pretendente"},
+  {"para": "c24p112", "who": "Grazietta", "act": "knows", "what": "che il pretendente è Corrado"},
+  {"para": "c24p116", "who": "Agnese", "act": "learns", "what": "la data corretta: Corrado ha ragione, il mese finisce domani"},
+  {"para": "c24p135", "who": "Antonio", "act": "knows", "what": "che oggi è il compleanno di Corrado"},
+  {"para": "c24p140", "who": "il conte Germinati", "act": "learns", "what": "la propria età, quarantun anni, come detto da Antonio"}
+ ],
+ "secrets": [
+  {"para": "c24p127", "what": "Antonio mette sul tavolo del salotto un mazzo di viole, facendolo più grande per la sorpresa", "seen_by": ["il conte Germinati, al ritorno"]},
+  {"para": "c24p102", "what": "Agnese e Corrado restano soli un istante tra i fiori, lontano dagli altri", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c24p024", "who": "il cappone", "change": "è morto il giorno prima"},
+  {"para": "c24p006", "who": "Grazietta", "change": "è guarita (già avvenuto, non mostrato)"}
+ ],
+ "recalls": [
+  {"para": "c24p114", "who": "Grazietta", "of": "la gita della mattina", "says": "furono molto allegri"},
+  {"para": "c24p123", "who": "il conte Germinati", "of": "la passeggiata lungo i canali", "says": "sentì un merlo, vide due ghiandaie, un picchio e due martin-pescatori; giocò a nascondersi e ricevette un bacio"}
+ ],
+ "threads": [
+  {"para": "c24p086", "act": "opens", "what": "la penitenza: Corrado deve parlare a Grazietta del pittore"},
+  {"para": "c24p091", "act": "opens", "what": "la 'cosa seria' che Corrado deve dire a Grazietta"},
+  {"para": "c24p117", "act": "opens", "what": "la petizione di Corrado, cui Agnese risponderà in maggio"},
+  {"para": "c24p033", "act": "opens", "what": "la meridiana con il motto Stat sol, hora fugit, citata più volte"},
+  {"para": "c24p113", "act": "closes", "what": "Corrado rinuncia a dire la cosa seria: 'non ne parliamo più' (solo per oggi)"}
+ ],
+ "unshown": [
+  {"para": "c24p006", "what": "la malattia di Grazietta, che il testo dà per passata come già nota"},
+  {"para": "c24p086", "what": "il pittore che vuole sposare Grazietta, presentato come già noto"},
+  {"para": "c24p116", "what": "la petizione di Corrado ad Agnese, come già avanzata altrove"}
+ ],
+ "voice": [
+  {"who": "il conte Germinati", "traits": "registro cortese e impacciato, frasi spezzate, risa forzate, esitazioni ('Ma!', 'Sicuro')"},
+  {"who": "Grazietta", "traits": "vivace, esclamativa, con diminutivi e domande dirette ('perchè batte?'), alterna il tono allegro a quello affettuoso"},
+  {"who": "Agnese", "traits": "risposte brevi e ironiche ('Diggià!'), con sottintesi"},
+  {"who": "Valentina", "traits": "semplice, ironica nei commenti sul cibo e sul ritardo ('Ho capito, signorino!')"},
+  {"who": "l'oste", "traits": "burlesco, con termini dotti e latinismi ('repulisti'), registro da padrone di osteria che si compiace"},
+  {"who": "Antonio", "traits": "ruvido e malizioso, con frasi brevi e lodi familiari ('Ottimo ragazzo')"}
+ ],
+ "draft": [
+  {"para": "c24p141", "what": "l'intestazione del capitolo successivo 'XXV.' è in coda al file, senza testo"}
+ ],
+ "oddities": [
+  {"para": "c24p115", "what": "Corrado dice che domani è l'ultimo del mese; Agnese risponde prima 'v'ingannate' e poi 'avete ragione' (il 30 aprile è l'ultimo giorno)"},
+  {"para": "c24p127", "what": "il mazzo è per l'onomastico di Corrado, ma Antonio parla poi di compleanno ('ha compito gli anni')"},
+  {"para": "c24p058", "what": "le braciole sono attese alle dieci e mezza, ma a p063 si dice 'dopo colazione: è mezzodì', con la colazione del mattino già finita"},
+  {"para": "c24p139", "what": "l'anno di nascita è troncato ('18....') e non si può verificare"},
+  {"para": "c24p063", "what": "Grazietta dice che nel paesello non si sente nessuna campana, ma subito dopo ne sente una"}
+ ]}

@@ -1,0 +1,65 @@
+{"chapter": "c29", "title": "# XXIX.",
+ "pov": "terza persona: Corrado",
+ "pov_slips": [
+  {"para": "c29p016", "what": "commento del narratore sulla bellezza di Grazietta e sull'effetto della febbre, più che ciò che Corrado vede"}
+ ],
+ "segments": [
+  {"paras": "c29p001-c29p015", "mode": "real", "note": "al capezzale: Grazietta si sveglia, chiama 'Signor Corrado!' e torna a dormire"},
+  {"paras": "c29p016-c29p017", "mode": "real", "note": "Corrado guarda Grazietta, poi esce dalla camera"},
+  {"paras": "c29p018-c29p033", "mode": "real", "note": "dialogo con Agnese sul pianerottolo, poi ritorno a casa"}
+ ],
+ "when": {"anchor": "'tutta la storia di due mesi'; Grazietta ha vent'anni; 'Un'ora dopo' l'uscita di Corrado",
+          "relative": ["subito dopo il ritorno di Corrado a Milano (c28p015): la scena continua", "il capitolo si chiude con Grazietta ancora viva e in fin di vita"]},
+ "names": [
+  {"name": "la fanciulla", "who": "Grazietta", "para": "c29p007"},
+  {"name": "signor Corrado", "who": "Corrado", "para": "c29p008"},
+  {"name": "lo sciagurato", "who": "Corrado", "para": "c29p009"},
+  {"name": "la mamma Valentina", "who": "mamma Valentina", "para": "c29p004"},
+  {"name": "il dottor B.", "who": "il medico di Grazietta", "para": "c29p024"},
+  {"name": "tre creature desolate", "who": "mamma Valentina, Agnese e Grazietta", "para": "c29p006"}
+ ],
+ "reveals": [
+  {"para": "c29p027", "what": "Agnese ama Corrado: sarebbe morta con gioia per renderlo felice"},
+  {"para": "c29p028", "what": "Agnese vorrebbe che Grazietta morisse"}
+ ],
+ "knowledge": [
+  {"para": "c29p003", "who": "Corrado", "act": "does not know", "what": "come stia Grazietta: sa solo 'Non ancora!'"},
+  {"para": "c29p011", "who": "Corrado", "act": "does not know", "what": "che Grazietta fosse malata durante la sua assenza"},
+  {"para": "c29p018", "who": "Corrado", "act": "knows", "what": "la crocetta nera era al collo di Grazietta"},
+  {"para": "c29p026", "who": "Corrado", "act": "learns", "what": "il medico, il dottor B., dice che non c'è rimedio"},
+  {"para": "c29p027", "who": "Agnese", "act": "knows", "what": "Grazietta muore e ormai è troppo tardi"},
+  {"para": "c29p029", "who": "Corrado", "act": "does not know", "what": "perché Agnese parli così"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c29p026", "who": "Grazietta", "change": "is dying (not yet dead)"},
+  {"para": "c29p018", "who": "la crocetta nera", "change": "is broken (infranta sulla soglia)"}
+ ],
+ "recalls": [
+  {"para": "c29p018", "who": "Corrado", "of": "la crocetta al collo di Grazietta, vista prima", "says": "la crocetta nera era al collo della fanciulla"}
+ ],
+ "threads": [
+  {"para": "c29p014", "act": "opens", "what": "Grazietta vuole guarire e chiederà di guarire (non risolto)"},
+  {"para": "c29p018", "act": "opens", "what": "la crocetta nera infranta sulla soglia"},
+  {"para": "c29p026", "act": "opens", "what": "il medico dice che non c'è rimedio: Grazietta muore"},
+  {"para": "c29p027", "act": "opens", "what": "Agnese: 'ora è troppo tardi!', un amore non detto per Corrado"}
+ ],
+ "unshown": [
+  {"para": "c29p003", "what": "la storia dei due mesi di assenza e della malattia di Grazietta, riassunta solo da 'Non ancora!'"},
+  {"para": "c29p011", "what": "il tempo in cui Grazietta si è ammalata, di cui Corrado non è stato informato, non è mostrato"}
+ ],
+ "voice": [
+  {"who": "Grazietta", "traits": "voce sonora all'inizio, poi bassa e confidenziale; frasi brevi, parla di guarigione"},
+  {"who": "Corrado", "traits": "assottiglia la voce e la modula come una carezza; esclamazioni ('Ah!'), domande insistenti"},
+  {"who": "Agnese", "traits": "accento tenero e dolce 'come una musica'; frasi brevi e taglienti, domande ('Mi credi pazza?')"},
+  {"who": "mamma Valentina", "traits": "voce spenta, presente solo per gesti e silenzi"}
+ ],
+ "draft": [
+  {"para": "c29p002", "what": "'Non ancora!' riprende la battuta del capitolo precedente, come apertura di scena"}
+ ],
+ "oddities": [
+  {"para": "c29p007", "what": "'le fanciulla aveva aperto gli occhi': accordo errato (la fanciulla)"},
+  {"para": "c29p016", "what": "Grazietta ha vent'anni: verificare l'età nei capitoli precedenti"},
+  {"para": "c29p028", "what": "Agnese dice che sarebbe meglio che Grazietta morisse, dopo aver detto (c29p027) che sarebbe morta lei per Corrado: contraddizione o ambivalenza da verificare"},
+  {"para": "c29p033", "what": "'un nido degno della felicità' riferito alla sciagura: frase ambigua"}
+ ]}

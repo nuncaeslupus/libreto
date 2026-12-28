@@ -1,0 +1,62 @@
+{"chapter": "c34", "title": "XXXIV.",
+ "pov": "third person: Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c34p001-c34p046", "mode": "real", "note": "no dream, memory or letter markers; the whole chapter is narrated in the present scene"}
+ ],
+ "when": {"anchor": "no explicit date; 'non fosse l’ora' (not yet the hour for the Circolo); 'da alcuni giorni' (for some days, Aniceto has not left the house)",
+          "relative": ["before Agnese's second letter (ch35): Corrado predicts it for tomorrow in c34p046 ('domani scriverà una lettera commovente')", "during the same day as Corrado's visit to the friends, which precedes his walk under Agnese's windows (c34p045)"]},
+ "names": [
+  {"name": "il conte", "who": "Corrado", "para": "c34p028"},
+  {"name": "Domenichino", "who": "Domenico", "para": "c34p016"},
+  {"name": "la fantesca", "who": "Martina", "para": "c34p043"},
+  {"name": "il suo caro, il suo migliore amico", "who": "Corrado", "para": "c34p032"},
+  {"name": "la biondina", "who": "unknown", "para": "c34p019"},
+  {"name": "quell’innocentina", "who": "unknown", "para": "c34p023"},
+  {"name": "la ragazza", "who": "unknown", "para": "c34p013"},
+  {"name": "la vecchia decrepita", "who": "unknown", "para": "c34p042"},
+  {"name": "un gran pezzo di donna", "who": "Martina", "para": "c34p034"}
+ ],
+ "reveals": [
+  {"para": "c34p026", "what": "Corrado says 'è morta!' about the blonde girl, cutting off Filiberto's talk; the 'rete della biondina' of c34p019 now ends in her death, not in a courtship"}
+ ],
+ "knowledge": [
+  {"para": "c34p023", "who": "Aniceto", "act": "knows", "what": "that the 'innocentina' could ensnare Corrado"},
+  {"para": "c34p033", "who": "Aniceto", "act": "learns", "what": "that his foot pain was gout, not rheumatism, as he was not told at the time"},
+  {"para": "c34p031", "who": "Corrado", "act": "knows", "what": "that Agnese must not be forgotten"},
+  {"para": "c34p036", "who": "Corrado", "act": "does not know", "what": "whether gout and Martina are one and the same thing (only a passing thought)"},
+  {"para": "c34p046", "who": "Corrado", "act": "knows", "what": "that Agnese will write a moving letter tomorrow (a prediction)"}
+ ],
+ "secrets": [
+  {"para": "c34p031", "what": "Corrado resolves inwardly to remember Agnese by a knot in his handkerchief", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c34p026", "who": "la biondina", "change": "dies"},
+  {"para": "c34p007", "who": "Aniceto", "change": "moves (has left his former lodging for via Castelfidardo)"}
+ ],
+ "recalls": [
+  {"para": "c34p033", "who": "Aniceto", "of": "his earlier foot pain while living in this same house", "says": "he had pain in a foot, thought it rheumatism, and it was gout; Martina's household knew and did not tell him"},
+  {"para": "c34p035", "who": "Aniceto", "of": "his first illness, the gout, treated by Martina", "says": "Martina cured him marvellously the first time"}
+ ],
+ "threads": [
+  {"para": "c34p013", "act": "opens", "what": "Felicino's banns (pubblicazioni) yet to be made, which he is about to do with the girl"},
+  {"para": "c34p031", "act": "opens", "what": "Corrado's promise to remember Agnese (the knot in the handkerchief)"},
+  {"para": "c34p046", "act": "opens", "what": "Agnese's expected letter tomorrow, which Corrado says is not the end of the play"}
+ ],
+ "unshown": [
+  {"para": "c34p019", "what": "Corrado's entanglement with the blonde girl ('la rete della biondina'), referred to as already known"},
+  {"para": "c34p033", "what": "Aniceto's earlier illness in this same house, when he lived there before"},
+  {"para": "c34p035", "what": "Martina's first cure of Aniceto's gout, referred to as already done"}
+ ],
+ "voice": [
+  {"who": "Aniceto", "traits": "jocular, fond of puns ('bisticci') and Latin tags ('gutta cavat lapidem'), quotes his late father the notary"},
+  {"who": "Filiberto", "traits": "lively, quick questions in a chain, ironic and teasing"},
+  {"who": "Corrado", "traits": "sharp, sarcastic, short replies; his voice turns hoarse and low when hurt ('voce sorda')"},
+  {"who": "Corrado (to Aniceto's servant)", "traits": "blunt, calls Martina 'la fantesca' outright"},
+  {"who": "Martina", "traits": "does not speak; answers only with a movement of the head"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c34p019", "what": "the girl is called 'la biondina' here and 'quell’innocentina' by Aniceto (c34p023); the chapter never names her, so the link is inferred from context"},
+  {"para": "c34p042", "what": "the landlady is described as 'una vecchia decrepita' while Martina is called 'la fantesca': the household roles are only half explained"}
+ ]}

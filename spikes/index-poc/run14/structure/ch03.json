@@ -1,0 +1,60 @@
+{"chapter": "c03",
+ "title": "# III.",
+ "pov": "terza persona per la cornice; il sogno di Domenico è raccontato da Corrado in seconda persona",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c03p001-c03p002", "mode": "real", "note": "titolo del sogno e apertura di Corrado"},
+  {"paras": "c03p003-c03p040", "mode": "dream", "note": "il sogno di Domenico, raccontato da Corrado: il veglione, il parrucchiere, Grazietta"},
+  {"paras": "c03p041-c03p066", "mode": "real", "note": "gli amici commentano il sogno e propongono finali"},
+  {"paras": "c03p067-c03p088", "mode": "real", "note": "la partenza degli amici; Fanny resta, poi va via con Domenico"}
+ ],
+ "when": {"anchor": "notte in cui nevica, fino alle due; il sogno si svolge di notte, prima dell'alba; 'la festa di San Corrado è passata'",
+          "relative": ["Il capitolo segue la cena dei capitoli I-II, nella stessa notte, e finisce alle due, con gli amici che se ne vanno."]},
+ "names": [
+  {"name": "la fata", "who": "Grazietta", "para": "c03p039"},
+  {"name": "la bionda", "who": "Grazietta", "para": "c03p035"},
+  {"name": "la giovinetta", "who": "Grazietta", "para": "c03p037"},
+  {"name": "il sonnambulo", "who": "Domenico", "para": "c03p012"},
+  {"name": "il novelliere", "who": "Corrado", "para": "c03p058"},
+  {"name": "come si chiama", "who": "il parrucchiere famoso", "para": "c03p021"},
+  {"name": "il cocchiere", "who": "unknown", "para": "c03p004"}
+ ],
+ "reveals": [
+  {"para": "c03p086", "what": "Fanny dice che Corrado sapeva dell'interesse di Domenico e che la loro storia è durata solo poche settimane"}
+ ],
+ "knowledge": [
+  {"para": "c03p086", "who": "Corrado", "act": "knows", "what": "ha capito che Domenico corteggiava Fanny"},
+  {"para": "c03p047", "who": "Barbara", "act": "knows", "what": "sa per sentito dire che i sonnambuli non ricordano i sogni"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c03p038", "who": "la mamma di Grazietta", "change": "dies (predetto per quella notte)"},
+  {"para": "c03p059", "who": "la mamma di Grazietta", "change": "recovers (nel finale proposto da Aniceto)"}
+ ],
+ "recalls": [
+  {"para": "c03p086", "who": "Fanny", "of": "la relazione con Corrado", "says": "è durata alcune settimane; lei gli voleva bene; Corrado lo ha indovinato"}
+ ],
+ "threads": [
+  {"para": "c03p020", "act": "opens", "what": "la treccia di capelli chiesta da Fanny, nel sogno di Domenico"},
+  {"para": "c03p037", "act": "opens", "what": "la ciocca di capelli biondi che Domenico ha recisa a Grazietta"},
+  {"para": "c03p038", "act": "opens", "what": "la mamma di Grazietta che muore quella notte"},
+  {"para": "c03p086", "act": "closes", "what": "la relazione di Fanny con Corrado, che finisce"}
+ ],
+ "unshown": [
+  {"para": "c03p021", "what": "la richiesta di Fanny di una treccia, già raccontata nel capitolo I"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "narra il sogno con periodi lunghi e ornati, in seconda persona; ironia; riso nervoso"},
+  {"who": "Aniceto", "traits": "parla come un relatore: mozione d'ordine, chi approva alzi le mani"},
+  {"who": "Filiberto", "traits": "beffardo; non gli importa un fico"},
+  {"who": "Felice", "traits": "consiglia di lasciar morire la madre; tono cinico"},
+  {"who": "Barbara", "traits": "breve; chiede spiegazioni"},
+  {"who": "Fanny", "traits": "voce leggera, poi malinconica; frasi spezzate"},
+  {"who": "Domenico", "traits": "dichiara di essere un uomo positivo"},
+  {"who": "Grazietta", "traits": "frasi brevi e mestissime; nel sogno"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c03p020", "what": "nel sogno Fanny chiede la treccia a Domenico; in c01p016 la stessa richiesta è rivolta a Corrado"},
+  {"para": "c03p086", "what": "Fanny dice che la relazione con Corrado è durata alcune settimane, mentre c01p016 parla di una richiesta fatta tre settimane o un mese prima"}
+ ]}

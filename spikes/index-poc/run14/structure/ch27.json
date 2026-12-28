@@ -1,0 +1,74 @@
+{"chapter": "c27", "title": "XXVII.",
+ "pov": "third person: Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c27p001-c27p002", "mode": "real", "note": "narrator's reflection on Corrado's feelings towards Grazietta after Agnese's words; no dream or memory marks"},
+  {"paras": "c27p003-c27p076", "mode": "real", "note": "present-tense scenes: visit to the house, the stairs, Agnese's carriage, the dark salon, the morning after"}
+ ],
+ "when": {"anchor": "'Il giorno successivo' (c27p008); 'domani all'alba partirò' (c27p057); 'Il giorno successivo, quando credeva Corrado partito' (c27p067)",
+          "relative": ["Happens after the ch26 scenes (c26p035 gives the wedding one week away) and before Corrado leaves; the chapter covers several days, with the departure announced at c27p057 and cancelled at c27p069, and the final departure at c27p075."]},
+ "names": [
+  {"name": "la cortigiana", "who": "Agnese", "para": "c27p032"},
+  {"name": "la bella", "who": "Agnese", "para": "c27p043"},
+  {"name": "tua sorella", "who": "Grazietta", "para": "c27p057"},
+  {"name": "la piccina", "who": "Grazietta", "para": "c27p006"},
+  {"name": "la cara fanciulla", "who": "Grazietta", "para": "c27p008"},
+  {"name": "mamma Valentina", "who": "Valentina", "para": "c27p006"},
+  {"name": "quel povero giovane", "who": "il giovine pittore (the suitor of ch26, who is not named in this chapter)", "para": "c27p006"},
+  {"name": "la contessa Germinati", "who": "Grazietta, as she would be after marrying Corrado", "para": "c27p071"},
+  {"name": "la casetta biancheggiante", "who": "Grazietta's house (la casetta)", "para": "c27p039"},
+  {"name": "la veste nera", "who": "unknown; a figure who listens on the landing", "para": "c27p011"},
+  {"name": "gli amici del circolo", "who": "the Circolo, including Filiberto", "para": "c27p072"}
+ ],
+ "reveals": [
+  {"para": "c27p071", "what": "Corrado's family name is Germinati (la contessa Germinati), so Grazietta is to take that title on marriage"},
+  {"para": "c27p072", "what": "Filiberto and the Circolo know of the affair between Corrado and Agnese, not only Agnese and Corrado"}
+ ],
+ "knowledge": [
+  {"para": "c27p009", "who": "Agnese", "act": "learns", "what": "that Corrado keeps visiting Grazietta"},
+  {"para": "c27p013", "who": "Corrado", "act": "does not know", "what": "whether Grazietta overheard him and Agnese on the landing"},
+  {"para": "c27p016", "who": "Agnese", "act": "acts on", "what": "plans to tell Grazietta that she and Corrado are engaged"},
+  {"para": "c27p069", "who": "Corrado", "act": "knows", "what": "that Grazietta loves him, which he says he is sure of"},
+  {"para": "c27p071", "who": "Agnese", "act": "acts on", "what": "her knowledge that Grazietta loves Corrado: she gives him up so he can marry her"},
+  {"para": "c27p072", "who": "Corrado", "act": "knows", "what": "that Filiberto and the Circolo know of the affair"}
+ ],
+ "secrets": [
+  {"para": "c27p037", "what": "Agnese comes to Corrado at dusk, away from the house, and takes him into her carriage", "seen_by": ["Agnese", "Corrado"]},
+  {"para": "c27p040", "what": "Corrado and Agnese talk alone in her salon, in the dark", "seen_by": ["Corrado", "Agnese"]},
+  {"para": "c27p011", "what": "someone in a black dress listens on the landing and leaves unseen", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c27p002", "who": "Grazietta", "change": "is lost (dead for Corrado: 'Grazietta per Corrado era morta')"},
+  {"para": "c27p075", "who": "Corrado", "change": "leaves (for now; he returns once Grazietta's marriage is done)"}
+ ],
+ "recalls": [
+  {"para": "c27p072", "who": "Corrado", "of": "Filiberto's remarks about Agnese and the affair in the ch26 scenes", "says": "that everyone knows: 'Lo sa Filiberto, lo sanno gli amici del circolo'"}
+ ],
+ "threads": [
+  {"para": "c27p003", "act": "opens", "what": "Corrado must see Grazietta again, a meeting he dreads"},
+  {"para": "c27p006", "act": "opens", "what": "Grazietta has not answered the young painter's proposal"},
+  {"para": "c27p016", "act": "opens", "what": "Agnese's plan to tell Grazietta that she and Corrado are engaged"},
+  {"para": "c27p057", "act": "opens", "what": "Corrado's departure at dawn, and his return once Grazietta is married"},
+  {"para": "c27p069", "act": "closes", "what": "the departure announced at c27p057 is dropped: Corrado says he stays"},
+  {"para": "c27p071", "act": "closes", "what": "Agnese releases Corrado so that he can marry Grazietta"}
+ ],
+ "unshown": [
+  {"para": "c27p002", "what": "Agnese's earlier remark that accepting her love means giving up Grazietta, not shown in ch26"},
+  {"para": "c27p008", "what": "'la prima prova', the first trial of Corrado's visits, which is not described"},
+  {"para": "c27p050", "what": "Corrado's earlier declaration of love to Agnese, not shown"},
+  {"para": "c27p055", "what": "Corrado's having become Agnese's lover (c27p055: 'Hai scelto d'essere mio amante'), not shown"},
+  {"para": "c27p069", "what": "Corrado's farewell visit to Grazietta, which he says he made, not shown"}
+ ],
+ "voice": [
+  {"who": "Agnese", "traits": "ironic, cutting and self-mocking; questions that answer themselves ('Leggo io bene nel tuo cuore?'); uses 'tu' with Corrado"},
+  {"who": "Corrado", "traits": "short, emphatic replies, 'Ah!', exclamations; in anger, bitter ('Come sei gelosa!')"},
+  {"who": "Grazietta", "traits": "formal address 'signor conte'; cheerful and evasive; 'Benino', 'non mi voglio più ammalare'"},
+  {"who": "Valentina", "traits": "folksy and maternal; metaphors from the kitchen and the hearth ('sospirando come un mantice', 'pigli fuoco'); 'dico bene?'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c27p032", "what": "Agnese's house is at 'il numero 14 di via Solferino', but at c27p036 her carriage stops in via Lesmi 'dinanzi alla nota casa'"},
+  {"para": "c27p069", "what": "Corrado says he will not leave (c27p069), then announces 'Parto' at c27p075 with no reason given"},
+  {"para": "c27p011", "what": "the black dress that vanishes is not tied to any named character, yet c27p019 has Grazietta appear 'un istante dopo'"}
+ ]
+}

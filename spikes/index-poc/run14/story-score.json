@@ -1,0 +1,197 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 20,
+   "note": "same conflict"
+  },
+  {
+   "id": "S02",
+   "verdict": "found",
+   "issue_index": 19,
+   "note": "same conflict"
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 22,
+   "note": "same conflict"
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 14,
+   "note": "same conflict"
+  },
+  {
+   "id": "S05",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "missed: no issue"
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": "same conflict"
+  },
+  {
+   "id": "S07",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": "same conflict"
+  },
+  {
+   "id": "S08",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "missed: no issue"
+  },
+  {
+   "id": "S09",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "missed: no issue"
+  },
+  {
+   "id": "S10",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": "same conflict"
+  },
+  {
+   "id": "S11",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "missed: no issue"
+  },
+  {
+   "id": "S12",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": "same conflict"
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 16,
+   "note": "same conflict"
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": "same conflict"
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": "same conflict"
+  },
+  {
+   "id": "S16",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": "also issue 3"
+  },
+  {
+   "id": "S17",
+   "verdict": "found",
+   "issue_index": 11,
+   "note": "same conflict"
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": "issue covers Grazietta's age, cites c29p016"
+  },
+  {
+   "id": "S19",
+   "verdict": "found",
+   "issue_index": 17,
+   "note": "same conflict"
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": "same conflict"
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 0,
+   "verdict": "real",
+   "note": "Corrado is 37 at Carnival, turns 41 the same spring"
+  },
+  {
+   "issue_index": 6,
+   "verdict": "real",
+   "note": "Agnese on second floor vs blonde Agnese on first floor"
+  },
+  {
+   "issue_index": 7,
+   "verdict": "real",
+   "note": "Via del Conservatorio 10 vs 16"
+  },
+  {
+   "issue_index": 12,
+   "verdict": "arguable",
+   "note": "Aniceto rich vs penniless may be Agnese's irony"
+  },
+  {
+   "issue_index": 18,
+   "verdict": "arguable",
+   "note": "Agnese's claimed 22 vs nine years older than Grazietta; may be coquetry"
+  },
+  {
+   "issue_index": 21,
+   "verdict": "false",
+   "note": "club friends knowing everything is the chapter's stated premise"
+  },
+  {
+   "issue_index": 23,
+   "verdict": "false",
+   "note": "loose thread, not an inconsistency; text implies Aniceto"
+  },
+  {
+   "issue_index": 24,
+   "verdict": "real",
+   "note": "agreement typo 'Le fanciulla'"
+  },
+  {
+   "issue_index": 25,
+   "verdict": "real",
+   "note": "stray 'XXV.' heading at end of chapter XXIV"
+  }
+ ],
+ "totals": {
+  "found": 16,
+  "partial": 0,
+  "missed": 4,
+  "traps_flagged": 0,
+  "extra_real": 5,
+  "extra_arguable": 2,
+  "extra_false": 2
+ }
+}

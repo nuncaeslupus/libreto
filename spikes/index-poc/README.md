@@ -375,7 +375,7 @@ the known extraction weakness, not a chain-update loss.
 Books chosen by a separate agent that first quizzed itself on details (at most 1 of 5
 right): *A flor secca* (Pinheiro Chagas, Portuguese, 1866; 22 chapters, 44k words),
 *La meilleure part* (Tinseau, French, 1880s; 31 chapters, 43k words), *Capelli biondi*
-(Farina, Italian, 1876; 39 chapters): seeded (`run14/`) but not run, to save calls. Each
+(Farina, Italian, 1876; 39 chapters, 2,561 paragraphs): run after the knowledge fix below. Each
 seeded blind by an independent examiner: 20 errors, 3 traps, with the new kind mix.
 Prompts unchanged since run 12 (held out).
 
@@ -395,3 +395,34 @@ Found while running them (generic fixes, not held out):
 - v2 = these pairs. The change is within one run's variance (+1, −1): knowledge (who knows
   what) is still the most missed kind (1 of 5 and 3 of 9 misses), then objects and places.
 Cost: 94 and 172 entities, 10 and 14 sweep batches (336k and 529k characters).
+
+## Knowledge ledgers: who knows what, and how they learnt it
+
+The most missed kind was knowledge: a character asks for, refers to or denies a fact told
+in a scene where they were not, or told to them earlier. Code cannot judge that, but it
+can lay out each person's track. `meta.py WORK ledgers` writes one ledger per person
+(`ledgers/<id>.md`, in book order: chapters where present, what they say with its quote,
+what they learn / know / act on, secrets they saw), skipping walk-on parts, and batches
+them (`ledger-batches.json`). `knowledge-step.md` (one Sonnet call per batch,
+`launch/knowledge-call.txt`) checks each line: could they know it, do they ignore what
+they were told, do they know it too early; it searches the book for where the fact first
+appears. Flags go to `knowledge/kN.json`; the story step takes them like sweep flags.
+Language-proof: ledgers are built from the ids and quotes, never from matched words.
+
+A code-only attempt first (pair each spoken paragraph with earlier ones that share rare
+words, with the names near each) found 1 of 6 knowledge seeds in the Portuguese and
+French books and made 130+ pairs a book: dropped.
+
+| Book | Knowledge seeds missed before | Found by ledgers | False flags | Cost |
+|------|------|------|------|------|
+| Portuguese (`run13/knowledge/`) | 1 of 3 (v2) | 2 of 3 (the missed one not) | 0 | 4 calls, 109k chars |
+| French (`run15/knowledge/`) | 3 of 3 (v2) | 2 of 3 (+1 object seed) | 0 | 5 calls, 132k chars |
+
+Not re-run through the story step: pt/fr totals with ledger flags added would be 15 and
+14 of 20 (sweep and story flags unchanged).
+
+**Italian (`run14/`), held out, full path with ledgers**: sweep 12/20 (missed all 3
+knowledge seeds); ledgers found 2 of them (+1 kinship seed), 0 false; full path
+(story step with sweep and ledger flags, blind grader `run14/story-score.json`):
+**16/20, 0 traps**, extras 5 real / 2 arguable / 2 false. Knowledge 3/3; missed: one
+event, two traits, one name. Cost: 160 entities, 11 sweep + 5 ledger batches.

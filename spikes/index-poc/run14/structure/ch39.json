@@ -1,0 +1,70 @@
+{"chapter": "c39", "title": "XXXIX.",
+ "pov": "terza persona: Corrado",
+ "pov_slips": [
+  {"para": "c39p005", "what": "Il narratore riferisce il proposito interiore di Antonio ('ha promesso a sè stesso di non morire')"},
+  {"para": "c39p006", "what": "Il narratore riferisce il pensiero di Valentina su Mario ('ci deve essere una bella gabbietta anche per lui')"}
+ ],
+ "segments": [
+  {"paras": "c39p001-c39p030", "mode": "real", "note": "scene reali nel tempo: il viaggio, poi il bambino e il padre; il salto di un anno è dichiarato in c39p004"}
+ ],
+ "when": {"anchor": "'un bel giorno, nell'ora del tramonto' (c39p003); 'È passato un anno' (c39p004); 'Altri anni volano e passano' (c39p005)", "relative": ["la scena della Varaita (c39p003) segue la morte di Agnese in c38 e precede il salto di un anno; le scene successive sono anni dopo"]},
+ "names": [
+  {"name": "il babbo", "who": "Corrado", "para": "c39p010"},
+  {"name": "il padrone", "who": "Corrado", "para": "c39p005"},
+  {"name": "il tiranno", "who": "Corrado", "para": "c39p005"},
+  {"name": "il povero padre", "who": "Corrado", "para": "c39p010"},
+  {"name": "il bambinello", "who": "Corraduccio", "para": "c39p003"},
+  {"name": "la creaturina", "who": "Corraduccio", "para": "c39p010"},
+  {"name": "la buona donna", "who": "Valentina", "para": "c39p006"},
+  {"name": "la mamma", "who": "Valentina", "para": "c39p006"},
+  {"name": "la tua povera mamma", "who": "Agnese", "para": "c39p029"},
+  {"name": "la mamma", "who": "Agnese", "para": "c39p024"},
+  {"name": "il fanciullo scamiciato", "who": "unknown", "para": "c39p017"}
+ ],
+ "reveals": [
+  {"para": "c39p029", "what": "Le parole che Corrado dà al figlio sono della madre, 'la tua povera mamma': la madre non c'è più, e il padre è Corrado"},
+  {"para": "c39p015", "what": "Antonio afferma che il bambino è figlio di Corrado: la somiglianza è il fatto che chiude il dubbio in casa"}
+ ],
+ "knowledge": [
+  {"para": "c39p005", "who": "Antonio", "act": "knows", "what": "serve Corrado, il suo padrone"},
+  {"para": "c39p010", "who": "Corrado", "act": "does not know", "what": "se il bambino è davvero suo ('ah! se invece!')"},
+  {"para": "c39p015", "who": "Antonio", "act": "knows", "what": "il bambino è figlio di Corrado, per somiglianza"},
+  {"para": "c39p025", "who": "Corraduccio", "act": "does not know", "what": "dove sia la madre e se la rivedrà"},
+  {"para": "c39p029", "who": "Corrado", "act": "acts on", "what": "trasmette al figlio le parole della madre come un'eredità morale"}
+ ],
+ "secrets": [
+  {"para": "c39p010", "what": "Corrado pensa in silenzio, 'dice dentro di sè', il suo dubbio sul figlio", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c39p006", "who": "Mario", "change": "dies"},
+  {"para": "c39p025", "who": "Agnese", "change": "leaves for good"},
+  {"para": "c39p005", "who": "Antonio", "change": "stops ageing"}
+ ],
+ "recalls": [
+  {"para": "c39p010", "who": "Corrado", "of": "i tratti della madre nel viso del bambino", "says": "il bambino ha il viso di Agnese nella fronte e negli occhi, ma Corrado dubita"},
+  {"para": "c39p029", "who": "Corrado", "of": "le parole di Agnese sul bene e sulla dignità", "says": "per fare il bene non basta volerlo, bisogna essere degni di farlo"}
+ ],
+ "threads": [
+  {"para": "c39p025", "act": "opens", "what": "il bambino chiede dove sia la madre e se la rivedrà"},
+  {"para": "c39p029", "act": "opens", "what": "la frase della madre da ricordare, 'ricordale', che il bambino non può ancora capire"},
+  {"para": "c39p030", "act": "closes", "what": "la storia finisce con 'FINE'"}
+ ],
+ "unshown": [
+  {"para": "c39p003", "what": "il momento in cui Corrado prende il figlio dalla Narcisa, dopo la morte di Agnese (non mostrato in c38)"},
+  {"para": "c39p029", "what": "le parole di Agnese sul bene e la dignità, citate come sue: non mostrate in c38"}
+ ],
+ "voice": [
+  {"who": "Antonio", "traits": "solenne e pomposo, con formule ('Sfido a dubitarne io', 'se l'ho da dire')"},
+  {"who": "Corraduccio", "traits": "bambino curioso e ostinato, domande dirette ('Perchè?', 'E perchè è povero?', 'E se fossi stato cattivo?')"},
+  {"who": "Corrado", "traits": "tenero e didattico con il figlio; frasi brevi e sentenziose ('Queste parole, ora non le puoi capire')"}
+ ],
+ "draft": [
+  {"para": "c39p030", "what": "'FINE.' chiude il capitolo e il libro"}
+ ],
+ "oddities": [
+  {"para": "c39p003", "what": "Il bambino ha la testina bionda (c39p003) ma riccia (c39p009): non è un errore, ma la descrizione dei capelli cambia"},
+  {"para": "c39p005", "what": "La casa e il paesello sono 'svizzeri' (c39p005), mentre la scena iniziale è sulla Varaita, in Piemonte: il passaggio di luogo non è spiegato"},
+  {"para": "c39p006", "what": "Nel paragrafo sulla Valentina compaiono 'la mamma' e 'la buona donna' senza nome: il riferimento è implicito e va confermato"},
+  {"para": "c39p016", "what": "Corrado dice che i capelli del figlio non somigliano ai suoi, ma non si dice il colore dei capelli del padre in questo capitolo (solo 'fili d'argento' in c39p007)"}
+ ]
+}

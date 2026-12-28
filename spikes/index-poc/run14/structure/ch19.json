@@ -1,0 +1,75 @@
+{"chapter": "c19", "title": "XIX.",
+ "pov": "third person: il conte Germinati (Corrado)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c19p002-c19p025", "mode": "real", "note": "Corrado's inner reflections, then his visits to via Lesmi, the garden and Grazietta; no dream marker"},
+  {"paras": "c19p026-c19p035", "mode": "real", "note": "dialogue with Grazietta in the garden, reported as ongoing: 'Una sera Grazietta gli disse'"},
+  {"paras": "c19p036-c19p058", "mode": "real", "note": "next day, Corrado visits Agnese and meets Aniceto on the stairs; 'Si separarono.'"}
+ ],
+ "when": {"anchor": "Una sera (Grazietta's talk with Corrado); Il domani (the day after the discovery); da parecchi giorni (Agnese not seen); da un mese (the blonde moved in); al sabato (Antonio's alms)",
+          "relative": ["the chapter follows chapter 18: Corrado's love for Grazietta is now clear to him; the visits to via Lesmi and the next-day visit to Agnese come after the Circolo night of ch18"]},
+ "names": [
+  {"name": "il signor conte", "who": "il conte Germinati", "para": "c19p010"},
+  {"name": "il virtuoso", "who": "Mario", "para": "c19p009"},
+  {"name": "la savia educatrice", "who": "signora Valentina", "para": "c19p009"},
+  {"name": "la signora Valentina", "who": "signora Valentina", "para": "c19p017"},
+  {"name": "la sorella di Grazietta", "who": "Agnese", "para": "c19p046"},
+  {"name": "la cortigiana", "who": "Agnese", "para": "c19p025"},
+  {"name": "la bionda del primo piano", "who": "Agnese", "para": "c19p054"},
+  {"name": "il vecchio Antonio", "who": "Antonio", "para": "c19p022"},
+  {"name": "quel benedetto ortolano", "who": "l'ortolano", "para": "c19p012"},
+  {"name": "il dentista", "who": "il dentista del secondo piano", "para": "c19p049"}
+ ],
+ "reveals": [
+  {"para": "c19p046", "what": "Corrado hides from his friends his visits to Agnese, whom he treats as separate from the Circolo, while the friends know nothing of Grazietta; the 'innocent' garden visits are not what they seem to Aniceto"},
+  {"para": "c19p054", "what": "Aniceto guesses that the blonde on the first floor is Agnese, though he has never seen her; the blonde in the building may not be who Corrado thinks"}
+ ],
+ "knowledge": [
+  {"para": "c19p009", "who": "il conte Germinati", "act": "learns", "what": "the secret of Valentina's private lessons to Mario"},
+  {"para": "c19p009", "who": "Grazietta", "act": "does not know", "what": "about Valentina's private lessons to Mario"},
+  {"para": "c19p013", "who": "Grazietta", "act": "does not know", "what": "that she has stirred Corrado's passion"},
+  {"para": "c19p029", "who": "Grazietta", "act": "knows", "what": "her sister asked about Corrado"},
+  {"para": "c19p031", "who": "Grazietta", "act": "knows", "what": "Corrado comes often to the garden"},
+  {"para": "c19p053", "who": "il conte Germinati", "act": "does not know", "what": "that there is a blonde on the first floor"},
+  {"para": "c19p054", "who": "Aniceto", "act": "does not know", "what": "the face of the blonde on the first floor"},
+  {"para": "c19p046", "who": "il conte Germinati", "act": "acts on", "what": "keeps Agnese secret from the friends of the Circolo"}
+ ],
+ "secrets": [
+  {"para": "c19p009", "what": "Valentina gives private lessons to Mario behind the others' backs", "seen_by": []},
+  {"para": "c19p017", "what": "Corrado cuts a lock of Grazietta's hair while she is unaware", "seen_by": []},
+  {"para": "c19p020", "what": "Corrado keeps in a box of ebony a lock of blonde hair and withered mammole", "seen_by": []},
+  {"para": "c19p024", "what": "Corrado's happiness rests on a hidden desire he does not notice", "seen_by": []}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c19p002", "who": "il conte Germinati", "of": "a gentle young woman in his spring, whose heart was in bloom", "says": "Grazietta reminds him of an earlier gentle girl, who is now the mother of another man's children; he came to her too early and Grazietta comes too late"},
+  {"para": "c19p003", "who": "il conte Germinati", "of": "the hundred women he desired for a moment and threw away", "says": "his many loves were fleeting and bitter, and the first love was never kept"},
+  {"para": "c19p053", "who": "il conte Germinati", "of": "Aniceto's talk about a blonde on the first floor", "says": "Corrado asks, as if he does not know, whether there is a blonde there"}
+ ],
+ "threads": [
+  {"para": "c19p009", "act": "opens", "what": "Valentina's lessons to Mario, kept secret from Grazietta"},
+  {"para": "c19p017", "act": "opens", "what": "the lock of Grazietta's hair Corrado has cut, and her unaware reaction"},
+  {"para": "c19p021", "act": "opens", "what": "Corrado's plan to go to the Circolo and make Aniceto look pale"},
+  {"para": "c19p025", "act": "opens", "what": "Agnese, whom Corrado has not seen for days and must visit"},
+  {"para": "c19p027", "act": "opens", "what": "Grazietta's sister, who asked whether Corrado came often"},
+  {"para": "c19p054", "act": "opens", "what": "the blonde on the first floor, whom Aniceto has not seen in the face"}
+ ],
+ "unshown": [
+  {"para": "c19p002", "what": "Corrado's earlier loves over twenty years, as the chapter recalls them"},
+  {"para": "c19p009", "what": "the visits to via Lesmi that Corrado has been making since the previous chapter"},
+  {"para": "c19p022", "what": "Corrado's earlier habit of giving no coins in the street, as the friends know it"}
+ ],
+ "voice": [
+  {"who": "il conte Germinati", "traits": "courtly and ironic toward others; with Grazietta, stilted and compliments that he cannot finish ('le assicuro....')"},
+  {"who": "Grazietta", "traits": "simple, direct, curious; short replies; asks questions about her sister; says 'mia sorella'"},
+  {"who": "Aniceto", "traits": "chatty, teasing, tells things in half-finished phrases ('....'), quick to suspect"},
+  {"who": "signora Valentina", "traits": "gossipy with Corrado, confides secrets in him"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c19p029", "what": "the sister's name is not given where she is first mentioned"},
+  {"para": "c19p025", "what": "Agnese is called 'la cortigiana' in one paragraph and in c19p046 'la sorella di Grazietta'; the text does not explain how Grazietta's sister is the courtesan Corrado visits"},
+  {"para": "c19p054", "what": "Aniceto's blonde on the first floor who is called Agnese may or may not be the Agnese Corrado visits; the text leaves it open"},
+  {"para": "c19p009", "what": "the phrase 'il _virtuoso_' is not stated to be Mario; the identification is inferred from the sentence"},
+  {"para": "c19p002", "what": "the earlier girl who became a mother is not named, and the text does not say whether it is Grazietta's sister"}
+ ]}

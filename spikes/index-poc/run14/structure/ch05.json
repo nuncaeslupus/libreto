@@ -1,0 +1,41 @@
+{"chapter": "c05",
+ "title": "# V.",
+ "pov": "terza persona, alternando Antonio e Corrado; prevalentemente dal punto di vista di Antonio",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c05p001-c05p049", "mode": "real", "note": "il giorno dopo, a mezzogiorno: Corrado si sveglia, fa colazione e esce; Antonio e Proto"}
+ ],
+ "when": {"anchor": "dopo il mezzodì, il giorno successivo alla notte del mazzolino ('il mezzodì è suonato da poco')",
+          "relative": ["Il capitolo segue la notte di c04: Corrado ha dormito in poltrona fino a mezzogiorno, il giorno dopo."]},
+ "names": [
+  {"name": "il tiranno", "who": "Corrado", "para": "c05p001"},
+  {"name": "il signore", "who": "Corrado", "para": "c05p041"},
+  {"name": "il giovinetto smilzo", "who": "Proto", "para": "c05p032"},
+  {"name": "il caporale", "who": "Antonio", "para": "c05p024"}
+ ],
+ "reveals": [
+  {"para": "c05p024", "what": "Antonio è un ex caporale al servizio del generale padre di Corrado: il servizio di Antonio ha una storia militare e un legame di fedeltà"}
+ ],
+ "knowledge": [
+  {"para": "c05p026", "who": "Antonio", "act": "knows", "what": "ha fiutato un pericolo nella mossa di Corrado"}
+ ],
+ "secrets": [],
+ "states": [],
+ "recalls": [
+  {"para": "c05p024", "who": "Antonio", "of": "il suo servizio come caporale sotto il generale", "says": "gli pare ancora di avere i galloni cuciti alle braccia"}
+ ],
+ "threads": [
+  {"para": "c05p017", "act": "opens", "what": "Corrado chiede a Proto di prepararsi i rasoi per farsi radere"},
+  {"para": "c05p035", "act": "closes", "what": "Corrado rifiuta di farsi radere e se ne va"}
+ ],
+ "unshown": [
+  {"para": "c05p024", "what": "il servizio militare di Antonio sotto il generale, citato ma non mostrato"}
+ ],
+ "voice": [
+  {"who": "Antonio", "traits": "militare: sissignore, galloni, guard'avoi; cerca di imporsi con solennità"},
+  {"who": "Corrado", "traits": "breve e ironico; chiama Antonio vecchio mio"},
+  {"who": "Proto", "traits": "non parla in questo capitolo; sorride sempre"}
+ ],
+ "draft": [],
+ "oddities": []
+}

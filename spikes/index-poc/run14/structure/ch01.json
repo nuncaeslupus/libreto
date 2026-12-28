@@ -1,0 +1,60 @@
+{"chapter": "c01",
+ "title": "# I.",
+ "pov": "terza persona; narratore esterno che passa tra gli ospiti, senza entrare in una sola testa",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c01p001-c01p001", "mode": "real", "note": "apertura: sette eretici festeggiano un Santo"},
+  {"paras": "c01p002-c01p002", "mode": "told", "note": "monologo di Aniceto, discorso riferito, interrotto"},
+  {"paras": "c01p003-c01p015", "mode": "real", "note": "la cena si raffredda; Corrado silenzioso davanti al focolare"},
+  {"paras": "c01p016-c01p018", "mode": "told", "note": "Fanny racconta il colloquio con Corrado sulla treccia"},
+  {"paras": "c01p019-c01p067", "mode": "real", "note": "la scena prosegue; il capitolo finisce con Udite! udite! a c01p067"}
+ ],
+ "when": {"anchor": "sera d'inverno nel periodo di Carnevale ('settimana grassa'); 'stamattina' per la visita del Santo; 'sarà un mese, no, tre settimane' per la richiesta della treccia",
+          "relative": ["La cena è la sera stessa, dopo la visita mattutina del Santo; la richiesta della treccia risale a circa tre settimane o un mese prima, alla vigilia di una festa non nominata."]},
+ "names": [
+  {"name": "l'anfitrione", "who": "Corrado", "para": "c01p007"},
+  {"name": "il melanconico anfitrione", "who": "Corrado", "para": "c01p007"},
+  {"name": "il Domenichino", "who": "Domenico", "para": "c01p007"},
+  {"name": "un Santo", "who": "San Corrado", "para": "c01p001"},
+  {"name": "la bionda Bice", "who": "Bice", "para": "c01p018"},
+  {"name": "il parrucchiere famoso", "who": "unknown", "para": "c01p016"},
+  {"name": "una fanciulla morta all'ospedale", "who": "unknown", "para": "c01p026"},
+  {"name": "il predicatore", "who": "unknown", "para": "c01p019"}
+ ],
+ "reveals": [
+  {"para": "c01p026", "what": "i capelli che Fanny porta sono quelli di una fanciulla morta di tubercolosi: la treccia chiesta a Corrado diventa un argomento di scherno"}
+ ],
+ "knowledge": [
+  {"para": "c01p011", "who": "Aniceto", "act": "knows", "what": "dice di sapere che cosa ha Corrado"},
+  {"para": "c01p014", "who": "Filiberto", "act": "learns", "what": "sente la proposta dell'enigma di Aniceto"},
+  {"para": "c01p060", "who": "Aniceto", "act": "knows", "what": "Corrado è innamorato"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c01p026", "who": "la fanciulla morta", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c01p016", "who": "Fanny", "of": "il colloquio con Corrado sulla treccia", "says": "Corrado non le regala nulla da un pezzo; lei chiede una treccia; lui risponde che ne ha già tanti"}
+ ],
+ "threads": [
+  {"para": "c01p013", "act": "opens", "what": "l'enigma di Aniceto: che cosa ha Corrado"},
+  {"para": "c01p016", "act": "opens", "what": "la treccia di capelli chiesta da Fanny, in vetrina dal parrucchiere"},
+  {"para": "c01p028", "act": "opens", "what": "promessa di Corrado: Avrai la treccia"},
+  {"para": "c01p032", "act": "opens", "what": "il timore di Fanny di essere piantata: da chi?"},
+  {"para": "c01p056", "act": "closes", "what": "l'enigma dell'erre risolto: Cor... ardo"}
+ ],
+ "unshown": [
+  {"para": "c01p015", "what": "un momento già passato in cui i commensali si accorgono della propria musoneria e tentano di uscirne"}
+ ],
+ "voice": [
+  {"who": "Aniceto", "traits": "registro ironico e solenne; giochi di parole, bisticci, brindisi a sorpresa"},
+  {"who": "Filiberto", "traits": "ironia lirica; imita la voce nasale di un predicatore"},
+  {"who": "Fanny", "traits": "frasi spezzate da puntini e trattini; digressioni; leggerezza che sfiora il cinismo"},
+  {"who": "Corrado", "traits": "poche parole, cupe; reagisce col silenzio e col bere"},
+  {"who": "Barbara", "traits": "pacata, pietosa; tono breve"},
+  {"who": "Domenico", "traits": "battute brevi, sbadigliando"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c01p024", "what": "Aniceto dice che Fanny porta capelli di una vergine, ma a c01p030 la treccia non le è ancora stata data"}
+ ]}

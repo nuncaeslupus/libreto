@@ -1,0 +1,76 @@
+{"chapter": "c30", "title": "# XXX.",
+ "pov": "third person, close to Grazietta; the narrator also follows Corrado, Agnese and the doctor when she sleeps",
+ "pov_slips": [
+  {"para": "c30p044", "what": "while Grazietta sleeps, the narrator follows Corrado's glance and Agnese's gaze, which Grazietta cannot see"}
+ ],
+ "segments": [
+  {"paras": "c30p001-c30p033", "mode": "real", "note": "the day after: Grazietta rises, sits at the open window, talks with Corrado and the women"},
+  {"paras": "c30p034-c30p041", "mode": "memory", "note": "Grazietta and Corrado recall the day at the osteria del Piccione ('Che bel giorno quello!', 'Se ne ricorda')"},
+  {"paras": "c30p042-c30p095", "mode": "real", "note": "afternoon into night: cherries and bread wished for, the spider, Mario the canary, the doctor's visit, the death"}
+ ],
+ "when": {"anchor": "'Il giorno successivo' (the day after the previous chapter); 'Verso il mezzodì'; 'Alcune ore dopo'; 'Stassera'; 'Incominciò il silenzio del tramonto'",
+          "relative": ["happens the day after the previous chapter (c30p002), and ends the same night with Grazietta's death (c30p093-c30p095)"]},
+ "names": [
+  {"name": "la mamma Valentina", "who": "Valentina", "para": "c30p014"},
+  {"name": "signora Agnese", "who": "Agnese", "para": "c30p014"},
+  {"name": "la fanciulla", "who": "Grazietta", "para": "c30p021"},
+  {"name": "la poveretta", "who": "Grazietta", "para": "c30p024"},
+  {"name": "il conte", "who": "Corrado", "para": "c30p023"},
+  {"name": "signor Corrado", "who": "Corrado", "para": "c30p030"},
+  {"name": "la signora Valentina", "who": "Valentina", "para": "c30p085"},
+  {"name": "il medico", "who": "unknown", "para": "c30p050"},
+  {"name": "il canarino", "who": "Mario", "para": "c30p087"},
+  {"name": "i dozzinanti", "who": "unknown", "para": "c30p020"},
+  {"name": "le due donne", "who": "Agnese and Valentina", "para": "c30p012"}
+ ],
+ "reveals": [
+  {"para": "c30p044", "what": "Agnese watches Corrado with a gaze that is now tender, now ferocious, and obeys him like a sleepwalker: her feeling for him, and her silence, become visible"}
+ ],
+ "knowledge": [
+  {"para": "c30p012", "who": "Agnese", "act": "knows", "what": "Grazietta is not getting better"},
+  {"para": "c30p012", "who": "Valentina", "act": "knows", "what": "Grazietta is not getting better"},
+  {"para": "c30p034", "who": "Grazietta", "act": "knows", "what": "details of the day at the osteria del Piccione"},
+  {"para": "c30p037", "who": "Grazietta", "act": "knows", "what": "Corrado misremembers the walk to the Piccione"},
+  {"para": "c30p048", "who": "Corrado", "act": "does not know", "what": "what Agnese is hiding; he suspects it"},
+  {"para": "c30p050", "who": "il medico", "act": "knows", "what": "Grazietta is dying"},
+  {"para": "c30p051", "who": "Corrado", "act": "acts on", "what": "he stops the doctor from telling what he knows, to avoid hearing it"},
+  {"para": "c30p053", "who": "il medico", "act": "learns", "what": "Corrado does not want to hear the news"},
+  {"para": "c30p089", "who": "Grazietta", "act": "knows", "what": "Mario does not recognise her any more"}
+ ],
+ "secrets": [
+  {"para": "c30p044", "what": "Corrado draws Agnese aside into a corner of the room and speaks to her in a low voice while Grazietta sleeps", "seen_by": ["Grazietta (asleep)"]}
+ ],
+ "states": [
+  {"para": "c30p094", "who": "Grazietta", "change": "dies"},
+  {"para": "c30p095", "who": "Grazietta", "change": "dies"},
+  {"para": "c30p026", "who": "la farfalla", "change": "leaves for good"}
+ ],
+ "recalls": [
+  {"para": "c30p034", "who": "Grazietta", "of": "the day at the osteria del Piccione, by the canals, with the wind and the sign", "says": "a good day: the walk, the two jays, the kingfisher, the woodpecker, the blackbird, the hide-and-seek, the flowers, Agnese finding her first behind the hedge, the return, the bastion chestnuts"},
+  {"para": "c30p036", "who": "Corrado", "of": "the same day at the Piccione", "says": "the morning walk, chatting to forget hunger, then breakfast"},
+  {"para": "c30p040", "who": "Corrado", "of": "the hide-and-seek game on that day", "says": "they played hide-and-seek and picked flowers, and Agnese found Grazietta first, behind the hedge"}
+ ],
+ "threads": [
+  {"para": "c30p020", "act": "opens", "what": "Valentina's boarders are told that they will not keep Grazietta (the fever broke once, but not this time)"},
+  {"para": "c30p034", "act": "opens", "what": "the osteria del Piccione and the sign on its rusty pole, remembered"},
+  {"para": "c30p050", "act": "opens", "what": "the doctor's confidence, which Corrado cuts off"},
+  {"para": "c30p055", "act": "opens", "what": "the doctor will return that evening"},
+  {"para": "c30p065", "act": "opens", "what": "Grazietta's wish for cherries; none left, she says it does not matter"},
+  {"para": "c30p082", "act": "opens", "what": "Grazietta asks where Mario is; Agnese leaves without a word"},
+  {"para": "c30p089", "act": "opens", "what": "Mario will not sing, and Grazietta says he no longer knows her"},
+  {"para": "c30p095", "act": "closes", "what": "the doctor's last word, 'Coraggio', confirms the death"}
+ ],
+ "unshown": [
+  {"para": "c30p034", "what": "the day at the osteria del Piccione, referred to as already told or shown ('Se ne ricorda, signor Corrado?')"},
+  {"para": "c30p040", "what": "the hide-and-seek game and the picking of flowers, referred to as known to Corrado and Grazietta"},
+  {"para": "c30p041", "what": "the visit to the bastion chestnuts 'l'altro giorno', referred to as already done"}
+ ],
+ "voice": [
+  {"who": "Grazietta", "traits": "lyrical, sentimental, short broken sentences with ellipses ('guarisco....', 'indovini a che cosa?....'); strong accent noted by the narrator; calls Corrado 'signor Corrado' and speaks of 'la mia cara Agnese'"},
+  {"who": "Corrado", "traits": "affectionate, brief, with a tremor in his voice; reassures ('Sicuro che me ne ricordo'); calls Grazietta 'Alzata!'"},
+  {"who": "Agnese", "traits": "terse and blunt ('Nulla, Corrado, nulla.', 'Ora no'); speaks little and gives only short replies"},
+  {"who": "Valentina", "traits": "formal and gentle ('Signora Agnese', 'Poveri noi!'); keeps mentioning food to the women"},
+  {"who": "il medico", "traits": "grave and laconic ('Non le farà male, disse melanconicamente'; 'Stassera.'; 'Coraggio')"}
+ ],
+ "draft": [],
+ "oddities": []}

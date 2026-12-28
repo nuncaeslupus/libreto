@@ -1,0 +1,93 @@
+{"chapter": "c14", "title": "XIV.",
+ "pov": "third person, mainly Grazietta’s eyes; the narrator steps into Antonio’s reasoning (c14p002) and comments on Grazietta’s thoughts",
+ "pov_slips": [
+  {"para": "c14p002", "what": "narrator explains Antonio’s private reasoning, which no one in this chapter sees"},
+  {"para": "c14p060", "what": "narrator’s ironic aside on Mario (‘povero ignorantello’) from outside the canaries’ and Grazietta’s view"}
+ ],
+ "segments": [
+  {"paras": "c14p001-c14p003", "mode": "real", "note": "opens with Antonio’s remark and a narrator aside, then the move into the house the next day toward sunset"},
+  {"paras": "c14p004-c14p026", "mode": "real", "note": "evening in the house in via Lesmi; Valentina shows the rooms, says goodnight, Arturo falls asleep and tumbles"},
+  {"paras": "c14p027-c14p029", "mode": "real", "note": "Grazietta alone at the window, lost in gratitude and reverie; she wonders whether it is a dream (c14p028) but nothing marks it as one"},
+  {"paras": "c14p030-c14p064", "mode": "real", "note": "next morning: the canaries wake the house, coffee, Valentina’s lesson on the canaries and the cat, Mario sings; Grazietta goes out to the garden door"}
+ ],
+ "when": {"anchor": "‘il giorno dopo verso il tramonto’ (c14p003), then ‘La festa ricominciò all’alba’ (c14p030) and ‘Non sono ancora le sei’ (c14p033)",
+  "relative": ["after Antonio’s remark about the house (c14p002-003): the furnishing is done on the day after it, and this chapter covers that evening and the following morning"]},
+ "names": [
+  {"name": "Antonio", "who": "Antonio, the servant of the count", "para": "c14p002"},
+  {"name": "il buon Antonio", "who": "Antonio", "para": "c14p002"},
+  {"name": "un servitore", "who": "Antonio (described generically in the narrator’s comment)", "para": "c14p002"},
+  {"name": "il signor conte", "who": "the count, Antonio’s master", "para": "c14p002"},
+  {"name": "il padrone", "who": "the count", "para": "c14p002"},
+  {"name": "la signora Valentina", "who": "Valentina", "para": "c14p004"},
+  {"name": "la buona donna", "who": "Valentina", "para": "c14p020"},
+  {"name": "la mamma", "who": "Valentina (inferred from c14p005 and the kitchen scene); Grazietta’s own mother is called ‘sua madre’ in c14p027, so this may not be the same person", "para": "c14p064"},
+  {"name": "la dispensatrice del miglio", "who": "Valentina", "para": "c14p054"},
+  {"name": "l’educatrice", "who": "Valentina", "para": "c14p059"},
+  {"name": "la signorina", "who": "Grazietta", "para": "c14p004"},
+  {"name": "la fanciulla", "who": "Grazietta", "para": "c14p019"},
+  {"name": "Grazietta", "who": "Grazietta", "para": "c14p003"},
+  {"name": "la casetta in via Lesmi", "who": "the house, Grazietta’s new home", "para": "c14p003"},
+  {"name": "Agnese", "who": "Agnese", "para": "c14p027"},
+  {"name": "il signor Corrado", "who": "Corrado", "para": "c14p027"},
+  {"name": "sua madre", "who": "unknown; Grazietta’s mother, not named here", "para": "c14p027"},
+  {"name": "Arturo", "who": "a canary, Valentina’s", "para": "c14p025"},
+  {"name": "Edmondo", "who": "a canary", "para": "c14p041"},
+  {"name": "Eugenio", "who": "a canary", "para": "c14p043"},
+  {"name": "Viola", "who": "a canary", "para": "c14p053"},
+  {"name": "il tuo Mario", "who": "Mario, Grazietta’s canary", "para": "c14p025"},
+  {"name": "micio", "who": "the black cat", "para": "c14p058"},
+  {"name": "signor poltrone", "who": "the black cat", "para": "c14p057"},
+  {"name": "il gatto nero", "who": "the black cat, Valentina’s", "para": "c14p058"}
+ ],
+ "reveals": [
+  {"para": "c14p002", "what": "Antonio’s praise of the count’s generous heart is self-serving: he claims for himself the good deeds he only intends, which reframes his earlier remarks"},
+  {"para": "c14p003", "what": "the furnishing of the house in via Lesmi, which Antonio calls ‘una delle sue’, was Antonio’s own work, not the count’s"}
+ ],
+ "knowledge": [
+  {"para": "c14p002", "who": "Antonio", "act": "knows", "what": "the count’s habit of starting things, which he claims as his own"},
+  {"para": "c14p005", "who": "signora Valentina", "act": "knows", "what": "that she has never had children"},
+  {"para": "c14p006", "who": "Grazietta", "act": "knows", "what": "what it is to have a mother"},
+  {"para": "c14p015", "who": "Grazietta", "act": "knows", "what": "that the house has four rooms"},
+  {"para": "c14p027", "who": "Grazietta", "act": "knows", "what": "that Agnese, Corrado and her mother are kind to her"},
+  {"para": "c14p041", "who": "Grazietta", "act": "learns", "what": "that Valentina’s canaries come when called by name"},
+  {"para": "c14p056", "who": "Grazietta", "act": "does not know", "what": "whether Valentina’s reasoning with animals works; she is not convinced"},
+  {"para": "c14p060", "who": "Mario", "act": "does not know", "what": "what Valentina’s canaries can do; he stays in the cage and pecks millet from Grazietta’s hand"}
+ ],
+ "secrets": [
+  {"para": "c14p003", "what": "Antonio rubs his hands and repeats ‘l’ha fatta!’ three times, pleased with himself; the text does not say anyone hears", "seen_by": []},
+  {"para": "c14p027", "what": "Grazietta at the dark window, forehead on the glass, thanking God alone", "seen_by": []},
+  {"para": "c14p029", "what": "Grazietta puts out the lamp to save oil, alone in her room", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c14p003", "who": "the house in via Lesmi", "change": "is furnished and receives Grazietta’s canary"},
+  {"para": "c14p025", "who": "Arturo", "change": "falls from the top of the cage while asleep and does not wake"},
+  {"para": "c14p030", "who": "signora Valentina", "change": "looks more serene and rounder than the day before, to Grazietta’s eyes"}
+ ],
+ "recalls": [
+  {"para": "c14p028", "who": "Grazietta", "of": "her life before the move, in small rooms of her own", "says": "lonely, empty and melancholy, with nothing around her"}
+ ],
+ "threads": [
+  {"para": "c14p003", "act": "opens", "what": "the house that Antonio has been working on is ready"},
+  {"para": "c14p012", "act": "opens", "what": "where the second small table will go, since it does not fit in Grazietta’s room"},
+  {"para": "c14p018", "act": "closes", "what": "the second table goes into Valentina’s room, as agreed"},
+  {"para": "c14p020", "act": "opens", "what": "Valentina promises to dust the furniture and sweep the floors and stairs in the morning, when the sun comes in"},
+  {"para": "c14p020", "act": "opens", "what": "Grazietta must wait for Valentina to rise before getting up"},
+  {"para": "c14p004", "act": "opens", "what": "Grazietta is learning to say ‘tu’ to Valentina and keeps failing"},
+  {"para": "c14p055", "act": "opens", "what": "whether the canaries really understand Valentina’s reasoned speech, which Grazietta doubts"}
+ ],
+ "unshown": [
+  {"para": "c14p003", "what": "the move and furnishing of the house in via Lesmi, described only as already done"},
+  {"para": "c14p002", "what": "the count’s earlier deeds (‘tutte quelle che il signor conte era solito fare’), referred to but not shown"},
+  {"para": "c14p064", "what": "Valentina’s earlier instruction not to get up before she does, which Grazietta is said to forget; this is shown in c14p020 and only half-echoed here"}
+ ],
+ "voice": [
+  {"who": "signora Valentina", "traits": "affectionate, formal and deliberate; addresses Grazietta as ‘tu’; speaks to animals in a ‘serious, clear, calm and logical’ manner (her own phrase), with imperatives and questions"},
+  {"who": "Grazietta", "traits": "hesitant and careful; avoids personal pronouns and uses indirect questions; says ‘Mi provo!’ and often gets the ‘tu’ forms wrong"},
+  {"who": "Antonio", "traits": "exclamatory and self-satisfied in his one spoken line (‘Ne vuol fare una delle sue’)"},
+  {"who": "Mario", "traits": "a canary whose one line is a boast: ‘Io so cantare!’"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c14p064", "what": "‘la mamma’ can mean Valentina (as in c14p005) or Grazietta’s own mother (‘sua madre’, c14p027); the chapter does not say which"},
+  {"para": "c14p003", "what": "‘il giorno dopo’ (c14p003) means the furnishing is done the day after Antonio’s remark, but c14p019 and c14p030 place the chapter on the move day and the next morning; the link between the two days is not stated"}
+ ]}

@@ -1,0 +1,57 @@
+{"chapter": "c11",
+ "title": "# XI.",
+ "pov": "terza persona, dal punto di vista di Corrado nella prima parte, poi di Antonio",
+ "pov_slips": [
+  {"para": "c11p016", "what": "il narratore spiega perché Antonio sorride, come se ne conoscesse le ragioni"}
+ ],
+ "segments": [
+  {"paras": "c11p001-c11p041", "mode": "real", "note": "Corrado cerca una famiglia per Grazietta; interrogatorio di Antonio sulla sorella"},
+  {"paras": "c11p042-c11p080", "mode": "real", "note": "visita a Valentina: la casetta di via Lesmi e il piano di Corrado"},
+  {"paras": "c11p081-c11p092", "mode": "real", "note": "Antonio va alla casa di Grazietta e trova la porta chiusa; Grazietta è partita all'alba"}
+ ],
+ "when": {"anchor": "'Oggi è sabato' (c11p031); 'Il giorno dopo' la casetta è pronta; Grazietta ha sloggiato 'stamane all'alba'",
+          "relative": ["Il capitolo segue c10 di un giorno: Corrado organizza il trasferimento; il giorno dopo Antonio va da Grazietta ma lei è già partita."]},
+ "names": [
+  {"name": "la sorella", "who": "la signora Valentina", "para": "c11p005"},
+  {"name": "la signora Valentina", "who": "la signora Valentina", "para": "c11p001"},
+  {"name": "una canuta e rugosa", "who": "la vicina", "para": "c11p083"},
+  {"name": "il signor conte", "who": "Corrado", "para": "c11p060"},
+  {"name": "il gatto nero", "who": "gatto", "para": "c11p050"}
+ ],
+ "reveals": [
+  {"para": "c11p005", "what": "Valentina è la sorella di Antonio: il servitore ha una famiglia, e la casa per Grazietta sarà la sua"}
+ ],
+ "knowledge": [
+  {"para": "c11p074", "who": "la signora Valentina", "act": "knows", "what": "è certa che Corrado ha intenzioni oneste"},
+  {"para": "c11p085", "who": "Antonio", "act": "learns", "what": "apprende dalla vicina che Grazietta abitava dall'altra porta"},
+  {"para": "c11p087", "who": "Antonio", "act": "learns", "what": "apprende che Grazietta ha lasciato la casa all'alba"},
+  {"para": "c11p091", "who": "Antonio", "act": "does not know", "what": "non sa dove sia andata Grazietta"}
+ ],
+ "secrets": [
+  {"para": "c11p073", "what": "Corrado fa credere a Grazietta di lavorare per vivere, mentre pagherà tutto lui", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c11p087", "who": "Grazietta", "change": "leaves for good"}
+ ],
+ "recalls": [
+  {"para": "c11p005", "who": "Corrado", "of": "la sorella di Antonio", "says": "Antonio ne aveva una, e Corrado la ricorda da un tempo passato"}
+ ],
+ "threads": [
+  {"para": "c11p002", "act": "opens", "what": "collocare Grazietta in una buona famiglia, il più presto possibile"},
+  {"para": "c11p073", "act": "opens", "what": "la casetta di via Lesmi per Valentina e Grazietta"},
+  {"para": "c11p091", "act": "opens", "what": "dove è andata Grazietta?"},
+  {"para": "c11p092", "act": "opens", "what": "la porta chiusa della camera di Grazietta"}
+ ],
+ "unshown": [
+  {"para": "c11p003", "what": "Corrado cerca famiglie: la sua ricerca è citata ma le famiglie non sono mostrate"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "ilare, paternalistico; chiama Antonio fanciullone e dice tu al servitore"},
+  {"who": "Antonio", "traits": "diffidente, sbigottito; ripete Sissignore; sbuffa in silenzio"},
+  {"who": "la signora Valentina", "traits": "placida e solenne; rimprovera con dolcezza il fratello; parla con proverbi e metafore"},
+  {"who": "la vicina", "traits": "brusca; risposte brevi e secche"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c11p092", "what": "Antonio picchia alla porta dirimpetto; la vicina diceva che Grazietta abitava 'dall'altra porta': la porta è la stessa? il testo non lo dice con sicurezza"}
+ ]}

@@ -1,0 +1,62 @@
+{"chapter": "c37", "title": "XXXVII. Terza lettera di Agnese al signor conte.",
+ "pov": "first person: Agnese",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c37p001", "mode": "real", "note": "titolo e intestazione del capitolo, narrato fuori dalla lettera"},
+  {"paras": "c37p002-c37p016", "mode": "letter", "note": "lettera di Agnese a Corrado, scritta a marzo ('V*** marzo....')"}
+ ],
+ "when": {"anchor": "V*** marzo (c37p002); Da venti giorni sei padre (c37p003); in questi giorni che la campagna si sveglia (c37p007); ieri e ieri l'altro (c37p008)",
+          "relative": ["La lettera è scritta circa venti giorni dopo la nascita del figlio, in marzo, mentre la campagna si sveglia; è la terza lettera di Agnese, quindi le due precedenti non sono mostrate"]},
+ "names": [
+  {"name": "il signor conte", "who": "Corrado", "para": "c37p001"},
+  {"name": "la sciagurata", "who": "Agnese", "para": "c37p003"},
+  {"name": "la povera morta", "who": "Grazietta", "para": "c37p003"},
+  {"name": "la mugnaia", "who": "Narcisa", "para": "c37p004"},
+  {"name": "la Narcisa", "who": "Narcisa", "para": "c37p004"},
+  {"name": "il curato di questi monti", "who": "unknown", "para": "c37p003"},
+  {"name": "nostro figlio", "who": "il figlio di Corrado e Agnese", "para": "c37p004"},
+  {"name": "il bimbo", "who": "il figlio di Corrado e Agnese", "para": "c37p016"},
+  {"name": "la creaturina", "who": "il figlio di Corrado e Agnese", "para": "c37p003"}
+ ],
+ "reveals": [
+  {"para": "c37p003", "what": "Corrado ha un figlio nato da venti giorni, che Agnese ha tenuto segreto per tutto il tempo (il figlio porta il nome Corrado)"},
+  {"para": "c37p007", "what": "Agnese dichiara di voler morire volontariamente, il che cambia la lettura delle sue precedenti parole sulla febbre e sulla sua 'colpa'"}
+ ],
+ "knowledge": [
+  {"para": "c37p005", "who": "Corrado", "act": "knows", "what": "Corrado dubita di aver respinto un figlio (secondo Agnese, che dice di conoscere il suo dubbio)"},
+  {"para": "c37p004", "who": "Agnese", "act": "knows", "what": "il figlio è allattato dalla Narcisa nella valle della Varaita e Corrado può trovarlo al mulino"},
+  {"para": "c37p005", "who": "Agnese", "act": "knows", "what": "Corrado potrebbe dubitare della sua sincerità"},
+  {"para": "c37p008", "who": "Agnese", "act": "knows", "what": "che la febbre le ha impedito di scrivere prima"}
+ ],
+ "secrets": [
+  {"para": "c37p003", "what": "Agnese non ha scritto a Corrado per tutto questo tempo, nonostante la nascita del figlio", "seen_by": []},
+  {"para": "c37p008", "what": "Agnese ha avuto una febbre che non ha detto a nessuno", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c37p007", "who": "Agnese", "change": "dies"},
+  {"para": "c37p004", "who": "il figlio", "change": "is given to a wet nurse"}
+ ],
+ "recalls": [
+  {"para": "c37p003", "who": "Agnese", "of": "la morte di Grazietta", "says": "la povera morta, che abbiamo amato tanto, abbiamo sofferto insieme"},
+  {"para": "c37p008", "who": "Agnese", "of": "i giorni di febbre della settimana", "says": "guardava le nevi, sentiva il tepore di marzo e voleva vedere il figlio"}
+ ],
+ "threads": [
+  {"para": "c37p004", "act": "opens", "what": "il mulino a piedi della Narcisa nella valle della Varaita, dove Corrado può trovare il figlio"},
+  {"para": "c37p009", "act": "opens", "what": "Corrado dovrà insegnare al figlio a pregare e a ricordare la madre"},
+  {"para": "c37p016", "act": "opens", "what": "il figlio chiede il primo bacio di Corrado; Corrado è atteso"},
+  {"para": "c37p015", "act": "closes", "what": "l'amore tra Agnese e Corrado è chiuso con l'addio"}
+ ],
+ "unshown": [
+  {"para": "c37p001", "what": "due lettere precedenti di Agnese, non mostrate in questo capitolo"},
+  {"para": "c37p003", "what": "la morte di Grazietta, già raccontata nei capitoli precedenti"}
+ ],
+ "voice": [
+  {"who": "Agnese", "traits": "lirica, febbrile, autoaccusatoria; usa molti punti di sospensione e frasi esclamative; dà del tu a Corrado e chiama il figlio 'nostro figlio'"}
+ ],
+ "draft": [
+  {"para": "c37p002", "what": "intestazione con data incompleta: 'V*** marzo....' (luogo cancellato con asterischi)"}
+ ],
+ "oddities": [
+  {"para": "c37p008", "what": "Agnese dice 'Ora sono guarita' ma poco prima dichiara di voler morire (c37p007): la guarigione e la morte annunciata non si combinano del tutto"},
+  {"para": "c37p003", "what": "Il figlio è nato da venti giorni, ma Agnese dice di non aver scritto prima perché era in pericolo di vita: il tempo non è chiaro, perché 'da venti giorni' e 'ieri e ieri l'altro' in febbre devono collocarsi insieme"}
+ ]}

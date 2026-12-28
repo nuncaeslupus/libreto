@@ -1,0 +1,41 @@
+{"chapter": "c16", "title": "XVI.",
+ "pov": "terza persona: Corrado",
+ "pov_slips": [],
+ "segments": [{"paras": "c16p001-c16p041", "mode": "real", "note": "scena reale, senza sogno né ricordo: pranzo, poi strada e Circolo, con la strada verso via Solferino"}],
+ "when": {"anchor": "giorno del pranzo; «Suonarono le 8» (c16p035); «da otto giorni» (c16p032)",
+          "relative": ["avviene prima di c17, che si apre con «Il giorno successivo» (c17p002)", "avviene dopo le visite precedenti a Agnese e agli amici («l’altra volta», c16p034)"]},
+ "names": [
+  {"name": "il signor conte", "who": "Corrado", "para": "c16p001"},
+  {"name": "il padrone", "who": "Corrado", "para": "c16p008"},
+  {"name": "il vecchio servitore", "who": "Antonio", "para": "c16p005"},
+  {"name": "quel melenso di Proto", "who": "Proto", "para": "c16p030"},
+  {"name": "la vezzosa Agnese", "who": "Agnese", "para": "c16p032"},
+  {"name": "uomo elegante", "who": "Corrado", "para": "c16p033"},
+  {"name": "quel vecchio avaro", "who": "unknown", "para": "c16p039"},
+  {"name": "Felicino", "who": "Felice", "para": "c16p034"}
+ ],
+ "reveals": [{"para": "c16p039", "what": "Agnese ha un protettore anziano e avaro («quel vecchio avaro»), che Corrado vuole rivaleggiare"}],
+ "knowledge": [
+  {"para": "c16p038", "who": "Corrado", "act": "knows", "what": "Agnese abita al secondo piano di via Solferino numero 9"},
+  {"para": "c16p030", "who": "Antonio", "act": "does not know", "what": "dove sia Corrado: lo cerca per il caffè e non lo trova"}
+ ],
+ "secrets": [
+  {"para": "c16p036", "what": "Corrado esce dal Circolo da un usciolino per evitare gli amici", "seen_by": []},
+  {"para": "c16p038", "what": "Corrado guarda da solo le finestre illuminate di Agnese", "seen_by": []}
+ ],
+ "states": [],
+ "recalls": [{"para": "c16p022", "who": "Antonio", "of": "la promozione a caporale, con i galloni appiccicati davanti alla compagnia nel campo", "says": "gioia, ma senza pianto"}],
+ "threads": [
+  {"para": "c16p037", "act": "opens", "what": "dove trovare una nuova innamorata da raccontare agli amici («E dove la piglio io l’innamorata?»)"},
+  {"para": "c16p039", "act": "opens", "what": "il proposito di rapire Agnese al vecchio avaro"}
+ ],
+ "unshown": [
+  {"para": "c16p034", "what": "la visita precedente al Circolo in cui Corrado ha annoiato gli amici («l’altra volta»)"},
+  {"para": "c16p032", "what": "le otto giornate in cui Corrado non si è fatto vedere dagli amici"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "frasi spezzate e ironiche, esclamazioni, monologhi ad alta voce con puntini di sospensione; passa dallo scherzo alla gravità"},
+  {"who": "Antonio", "traits": "registro formale e rispettoso, dà del Lei al padrone, «sissignore», parla per obbedienza"}
+ ],
+ "draft": [],
+ "oddities": [{"para": "c16p020", "what": "la battuta di Antonio si interrompe a metà: «Lei è nato....»"}]}

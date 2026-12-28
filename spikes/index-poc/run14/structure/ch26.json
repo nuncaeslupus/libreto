@@ -1,0 +1,68 @@
+{"chapter": "c26", "title": "XXVI.",
+ "pov": "third person: Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c26p001-c26p053", "mode": "real", "note": "continuous scene sequence in the present; no dream, memory or letter marks"}
+ ],
+ "when": {"anchor": "'il giorno successivo' (c26p014); 'Fra una settimana' (c26p035); 'quel giorno' (c26p002)",
+          "relative": ["Happens after Corrado's first talk with Grazietta and before the wedding, which Corrado says is one week away (c26p035); the next day Filiberto confronts Corrado (c26p014), and the chapter ends the same afternoon with Corrado at Agnese's door (c26p052-c26p053)."]},
+ "names": [
+  {"name": "il conte", "who": "Corrado", "para": "c26p003"},
+  {"name": "la fanciulla", "who": "Grazietta", "para": "c26p006"},
+  {"name": "la poveretta", "who": "Grazietta", "para": "c26p009"},
+  {"name": "il giovinotto", "who": "Filiberto", "para": "c26p015"},
+  {"name": "l'amico", "who": "Filiberto", "para": "c26p040"},
+  {"name": "la bella", "who": "Agnese", "para": "c26p053"},
+  {"name": "la signora Valentina", "who": "Valentina", "para": "c26p010"},
+  {"name": "un giovine", "who": "il giovine ignoto (the young man seen on the road)", "para": "c26p005"},
+  {"name": "il rivale", "who": "il giovine ignoto", "para": "c26p003"},
+  {"name": "un uomo, un po' maturo", "who": "unknown; Corrado, by implication, describing himself", "para": "c26p008"}
+ ],
+ "reveals": [
+  {"para": "c26p032", "what": "Grazietta has a sister, a blonde 'bionda meravigliosa' who is madly in love with Corrado, hates Grazietta and has caused jealous scenes; this changes the earlier visits, which had shown only Grazietta and Valentina"},
+  {"para": "c26p029", "what": "Corrado's life in Milan depends on the sister, so the affair is already known to Filiberto's circle"}
+ ],
+ "knowledge": [
+  {"para": "c26p003", "who": "Corrado", "act": "learns", "what": "the young man on the road is his rival for Grazietta"},
+  {"para": "c26p018", "who": "Filiberto", "act": "knows", "what": "that Corrado is in love"},
+  {"para": "c26p027", "who": "Filiberto", "act": "knows", "what": "that Felicino went twice to the Municipio for the banns"},
+  {"para": "c26p032", "who": "Filiberto", "act": "knows", "what": "the sister's jealousy and her love for Corrado"},
+  {"para": "c26p033", "who": "Corrado", "act": "knows", "what": "that Agnese's jealousy and love are true, confirmed by his own words"},
+  {"para": "c26p045", "who": "Corrado", "act": "acts on", "what": "the young man's love for Grazietta, by delivering his proposal"},
+  {"para": "c26p052", "who": "Corrado", "act": "learns", "what": "that Grazietta is grieving at his message"}
+ ],
+ "secrets": [
+  {"para": "c26p013", "what": "Grazietta keeps a secret that she does not share even with Valentina", "seen_by": []},
+  {"para": "c26p003", "what": "Corrado watches the young man on the road while pretending not to look", "seen_by": ["Corrado"]},
+  {"para": "c26p052", "what": "Corrado wipes Grazietta's tears with his lips, alone, after she has fled", "seen_by": []}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c26p041", "who": "Corrado", "of": "yesterday's conversation with Grazietta (c26p005-c26p008)", "says": "the talk was cut off just before a revelation"}
+ ],
+ "threads": [
+  {"para": "c26p005", "act": "opens", "what": "Corrado's message to Grazietta about a young man who loves her, broken off before it is finished"},
+  {"para": "c26p013", "act": "opens", "what": "Grazietta's secret, which the chapter leaves unexplained"},
+  {"para": "c26p027", "act": "opens", "what": "the marriage banns for Grazietta, not yet posted"},
+  {"para": "c26p035", "act": "opens", "what": "Corrado's wedding in one week"},
+  {"para": "c26p037", "act": "opens", "what": "the restored castle with its drawbridge and trumpeter, and Filiberto's invitation"},
+  {"para": "c26p041", "act": "opens", "what": "the young man's proposal to Grazietta, which she does not answer (c26p046)"},
+  {"para": "c26p047", "act": "closes", "what": "the message Corrado set out to deliver (the young man's proposal) is delivered"},
+  {"para": "c26p053", "act": "opens", "what": "Agnese's 'Peccato!', whose meaning the chapter leaves open"}
+ ],
+ "unshown": [
+  {"para": "c26p032", "what": "the jealous scenes between the sisters, told by Filiberto but not shown"},
+  {"para": "c26p041", "what": "yesterday's interrupted revelation, shown only in part in c26p005-c26p008"}
+ ],
+ "voice": [
+  {"who": "Filiberto", "traits": "ironic and teasing; Milanese salon talk; proverbs and phrases like 'sassate', 'ripeto quel che si dice', 'scusa sai'"},
+  {"who": "Corrado", "traits": "trails off in broken sentences with ellipses; a mocking tone when on guard; short replies when moved"},
+  {"who": "Grazietta", "traits": "very few words, blushing, stammering; 'non so', 'balbettò'"},
+  {"who": "Valentina", "traits": "not spoken in this chapter; reported only"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c26p030", "what": "Corrado is surprised to learn that Grazietta has a sister (c26p031), yet at c26p033 he confirms the sister's jealousy without any sign that he knew of it"},
+  {"para": "c26p027", "what": "Felicino has been twice to the Municipio for the banns, but the banns are 'not yet' posted; the text does not say why"}
+ ]
+}

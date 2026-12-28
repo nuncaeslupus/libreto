@@ -1,0 +1,2951 @@
+{
+ "entities": [
+  {
+   "id": "corrado",
+   "name": "Corrado, conte Germinati",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Corrado"
+    ],
+    [
+     "c02",
+     "Corrado"
+    ],
+    [
+     "c03",
+     "Corrado"
+    ],
+    [
+     "c04",
+     "Corrado"
+    ],
+    [
+     "c05",
+     "Corrado"
+    ],
+    [
+     "c06",
+     "Corrado"
+    ],
+    [
+     "c07",
+     "Corrado"
+    ],
+    [
+     "c08",
+     "Corrado"
+    ],
+    [
+     "c09",
+     "Corrado"
+    ],
+    [
+     "c10",
+     "Corrado"
+    ],
+    [
+     "c11",
+     "Corrado"
+    ],
+    [
+     "c12",
+     "Corrado"
+    ],
+    [
+     "c13",
+     "Corrado"
+    ],
+    [
+     "c14",
+     "il signor conte"
+    ],
+    [
+     "c14",
+     "signor Corrado"
+    ],
+    [
+     "c15",
+     "signor Corrado"
+    ],
+    [
+     "c16",
+     "Corrado"
+    ],
+    [
+     "c17",
+     "Corrado"
+    ],
+    [
+     "c18",
+     "il conte Germinati"
+    ],
+    [
+     "c19",
+     "il conte Germinati"
+    ],
+    [
+     "c20",
+     "il conte Germinati"
+    ],
+    [
+     "c21",
+     "il conte Germinati"
+    ],
+    [
+     "c21",
+     "l'uomo alla cancellata"
+    ],
+    [
+     "c22",
+     "Corrado"
+    ],
+    [
+     "c23",
+     "Corrado"
+    ],
+    [
+     "c24",
+     "il conte Germinati"
+    ],
+    [
+     "c25",
+     "Corrado"
+    ],
+    [
+     "c26",
+     "Corrado"
+    ],
+    [
+     "c27",
+     "Corrado"
+    ],
+    [
+     "c28",
+     "Corrado"
+    ],
+    [
+     "c29",
+     "Corrado"
+    ],
+    [
+     "c30",
+     "Corrado"
+    ],
+    [
+     "c31",
+     "Corrado"
+    ],
+    [
+     "c32",
+     "Corrado"
+    ],
+    [
+     "c33",
+     "Corrado"
+    ],
+    [
+     "c34",
+     "Corrado"
+    ],
+    [
+     "c35",
+     "Corrado"
+    ],
+    [
+     "c36",
+     "Corrado"
+    ],
+    [
+     "c37",
+     "Corrado"
+    ],
+    [
+     "c38",
+     "Corrado"
+    ],
+    [
+     "c39",
+     "Corrado"
+    ]
+   ]
+  },
+  {
+   "id": "grazietta",
+   "name": "Grazietta Nobili",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Grazietta"
+    ],
+    [
+     "c06",
+     "Grazietta"
+    ],
+    [
+     "c07",
+     "la figlia di Valeria Nobili"
+    ],
+    [
+     "c08",
+     "Grazietta"
+    ],
+    [
+     "c09",
+     "Grazietta"
+    ],
+    [
+     "c10",
+     "Grazietta"
+    ],
+    [
+     "c11",
+     "Grazietta"
+    ],
+    [
+     "c12",
+     "Grazietta"
+    ],
+    [
+     "c13",
+     "Grazietta"
+    ],
+    [
+     "c14",
+     "Grazietta"
+    ],
+    [
+     "c15",
+     "Grazietta"
+    ],
+    [
+     "c16",
+     "Grazietta"
+    ],
+    [
+     "c17",
+     "Grazietta"
+    ],
+    [
+     "c18",
+     "Grazietta"
+    ],
+    [
+     "c19",
+     "Grazietta"
+    ],
+    [
+     "c20",
+     "Grazietta"
+    ],
+    [
+     "c21",
+     "Grazietta"
+    ],
+    [
+     "c22",
+     "Grazietta"
+    ],
+    [
+     "c23",
+     "Grazietta"
+    ],
+    [
+     "c24",
+     "Grazietta"
+    ],
+    [
+     "c25",
+     "Grazietta"
+    ],
+    [
+     "c26",
+     "Grazietta"
+    ],
+    [
+     "c27",
+     "Grazietta"
+    ],
+    [
+     "c28",
+     "Grazietta"
+    ],
+    [
+     "c29",
+     "Grazietta"
+    ],
+    [
+     "c30",
+     "Grazietta"
+    ],
+    [
+     "c31",
+     "Grazietta"
+    ],
+    [
+     "c32",
+     "Grazietta"
+    ],
+    [
+     "c33",
+     "Grazietta"
+    ],
+    [
+     "c34",
+     "la biondina"
+    ],
+    [
+     "c35",
+     "Grazietta"
+    ],
+    [
+     "c36",
+     "Grazietta"
+    ],
+    [
+     "c37",
+     "Grazietta"
+    ]
+   ]
+  },
+  {
+   "id": "madre-grazietta",
+   "name": "Valeria Nobili, madre di Grazietta (anche 'mamma Teresa')",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "la mamma di Grazietta"
+    ],
+    [
+     "c06",
+     "la mamma di Grazietta"
+    ],
+    [
+     "c07",
+     "Valeria Nobili"
+    ],
+    [
+     "c08",
+     "Valeria Nobili"
+    ],
+    [
+     "c10",
+     "la mamma di Grazietta"
+    ],
+    [
+     "c12",
+     "la mamma di Grazietta"
+    ],
+    [
+     "c13",
+     "la madre di Grazietta"
+    ],
+    [
+     "c14",
+     "madre di Grazietta"
+    ],
+    [
+     "c15",
+     "madre di Grazietta"
+    ],
+    [
+     "c20",
+     "Teresa"
+    ],
+    [
+     "c22",
+     "la madre di Grazietta"
+    ]
+   ]
+  },
+  {
+   "id": "agnese",
+   "name": "Agnese",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "la signora Agnese"
+    ],
+    [
+     "c09",
+     "la signora Agnese"
+    ],
+    [
+     "c10",
+     "la signora Agnese"
+    ],
+    [
+     "c12",
+     "la signora Agnese"
+    ],
+    [
+     "c13",
+     "Agnese"
+    ],
+    [
+     "c14",
+     "Agnese"
+    ],
+    [
+     "c15",
+     "Agnese"
+    ],
+    [
+     "c16",
+     "Agnese"
+    ],
+    [
+     "c17",
+     "Agnese"
+    ],
+    [
+     "c19",
+     "Agnese"
+    ],
+    [
+     "c20",
+     "Agnese"
+    ],
+    [
+     "c21",
+     "Agnese"
+    ],
+    [
+     "c22",
+     "Agnese"
+    ],
+    [
+     "c23",
+     "Agnese"
+    ],
+    [
+     "c24",
+     "Agnese"
+    ],
+    [
+     "c25",
+     "Agnese"
+    ],
+    [
+     "c26",
+     "Agnese"
+    ],
+    [
+     "c27",
+     "Agnese"
+    ],
+    [
+     "c28",
+     "Agnese"
+    ],
+    [
+     "c29",
+     "Agnese"
+    ],
+    [
+     "c30",
+     "Agnese"
+    ],
+    [
+     "c31",
+     "Agnese"
+    ],
+    [
+     "c32",
+     "Agnese"
+    ],
+    [
+     "c33",
+     "Agnese"
+    ],
+    [
+     "c34",
+     "Agnese"
+    ],
+    [
+     "c35",
+     "Agnese"
+    ],
+    [
+     "c36",
+     "Agnese"
+    ],
+    [
+     "c37",
+     "Agnese"
+    ],
+    [
+     "c38",
+     "Agnese"
+    ],
+    [
+     "c39",
+     "Agnese"
+    ]
+   ]
+  },
+  {
+   "id": "antonio",
+   "name": "Antonio",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Antonio"
+    ],
+    [
+     "c04",
+     "Antonio"
+    ],
+    [
+     "c05",
+     "Antonio"
+    ],
+    [
+     "c07",
+     "Antonio"
+    ],
+    [
+     "c08",
+     "Antonio"
+    ],
+    [
+     "c11",
+     "Antonio"
+    ],
+    [
+     "c12",
+     "Antonio"
+    ],
+    [
+     "c14",
+     "Antonio"
+    ],
+    [
+     "c15",
+     "Antonio"
+    ],
+    [
+     "c16",
+     "Antonio"
+    ],
+    [
+     "c17",
+     "Antonio"
+    ],
+    [
+     "c19",
+     "Antonio"
+    ],
+    [
+     "c23",
+     "Antonio"
+    ],
+    [
+     "c24",
+     "Antonio"
+    ],
+    [
+     "c29",
+     "Antonio"
+    ],
+    [
+     "c32",
+     "Antonio"
+    ],
+    [
+     "c34",
+     "Antonio"
+    ],
+    [
+     "c36",
+     "Antonio"
+    ],
+    [
+     "c39",
+     "Antonio"
+    ]
+   ]
+  },
+  {
+   "id": "valentina",
+   "name": "la signora Valentina",
+   "kind": "person",
+   "members": [
+    [
+     "c11",
+     "la signora Valentina"
+    ],
+    [
+     "c12",
+     "la signora Valentina"
+    ],
+    [
+     "c14",
+     "signora Valentina"
+    ],
+    [
+     "c15",
+     "signora Valentina"
+    ],
+    [
+     "c19",
+     "signora Valentina"
+    ],
+    [
+     "c20",
+     "signora Valentina"
+    ],
+    [
+     "c21",
+     "signora Valentina"
+    ],
+    [
+     "c22",
+     "Valentina"
+    ],
+    [
+     "c24",
+     "Valentina"
+    ],
+    [
+     "c26",
+     "Valentina"
+    ],
+    [
+     "c27",
+     "Valentina"
+    ],
+    [
+     "c28",
+     "mamma Valentina"
+    ],
+    [
+     "c29",
+     "mamma Valentina"
+    ],
+    [
+     "c30",
+     "Valentina"
+    ],
+    [
+     "c31",
+     "Valentina"
+    ],
+    [
+     "c32",
+     "Valentina"
+    ],
+    [
+     "c36",
+     "Valentina"
+    ],
+    [
+     "c39",
+     "Valentina"
+    ]
+   ]
+  },
+  {
+   "id": "aniceto",
+   "name": "Aniceto L.",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Aniceto"
+    ],
+    [
+     "c02",
+     "Aniceto"
+    ],
+    [
+     "c03",
+     "Aniceto"
+    ],
+    [
+     "c16",
+     "Aniceto"
+    ],
+    [
+     "c18",
+     "Aniceto"
+    ],
+    [
+     "c19",
+     "Aniceto"
+    ],
+    [
+     "c21",
+     "Aniceto L...."
+    ],
+    [
+     "c22",
+     "Aniceto L."
+    ],
+    [
+     "c23",
+     "Aniceto L."
+    ],
+    [
+     "c34",
+     "Aniceto"
+    ],
+    [
+     "c36",
+     "Aniceto"
+    ]
+   ]
+  },
+  {
+   "id": "filiberto",
+   "name": "Filiberto",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Filiberto"
+    ],
+    [
+     "c02",
+     "Filiberto"
+    ],
+    [
+     "c03",
+     "Filiberto"
+    ],
+    [
+     "c16",
+     "Filiberto"
+    ],
+    [
+     "c18",
+     "Filiberto"
+    ],
+    [
+     "c23",
+     "Filiberto"
+    ],
+    [
+     "c26",
+     "Filiberto"
+    ],
+    [
+     "c27",
+     "Filiberto"
+    ],
+    [
+     "c34",
+     "Filiberto"
+    ],
+    [
+     "c36",
+     "Filiberto"
+    ]
+   ]
+  },
+  {
+   "id": "felice",
+   "name": "Felice (Felicino)",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Felice"
+    ],
+    [
+     "c02",
+     "Felice"
+    ],
+    [
+     "c03",
+     "Felice"
+    ],
+    [
+     "c16",
+     "Felice"
+    ],
+    [
+     "c18",
+     "Felicino"
+    ],
+    [
+     "c23",
+     "Felicino"
+    ],
+    [
+     "c26",
+     "Felicino"
+    ],
+    [
+     "c34",
+     "Felicino"
+    ],
+    [
+     "c36",
+     "Felice"
+    ]
+   ]
+  },
+  {
+   "id": "domenico",
+   "name": "Domenico (il Domenichino)",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Domenico"
+    ],
+    [
+     "c02",
+     "Domenico"
+    ],
+    [
+     "c03",
+     "Domenico"
+    ],
+    [
+     "c16",
+     "Domenico"
+    ],
+    [
+     "c18",
+     "Domenichino"
+    ],
+    [
+     "c23",
+     "Domenico"
+    ],
+    [
+     "c34",
+     "Domenico"
+    ],
+    [
+     "c36",
+     "Domenico"
+    ]
+   ]
+  },
+  {
+   "id": "barbara",
+   "name": "Barbara",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Barbara"
+    ],
+    [
+     "c02",
+     "Barbara"
+    ],
+    [
+     "c03",
+     "Barbara"
+    ],
+    [
+     "c34",
+     "Barbara"
+    ],
+    [
+     "c36",
+     "Barbara"
+    ]
+   ]
+  },
+  {
+   "id": "fanny",
+   "name": "Fanny",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Fanny"
+    ],
+    [
+     "c02",
+     "Fanny"
+    ],
+    [
+     "c03",
+     "Fanny"
+    ],
+    [
+     "c04",
+     "Fanny"
+    ],
+    [
+     "c17",
+     "Fanny"
+    ],
+    [
+     "c18",
+     "Fanny"
+    ],
+    [
+     "c23",
+     "Fanny"
+    ],
+    [
+     "c34",
+     "Fanny"
+    ],
+    [
+     "c36",
+     "Fanny"
+    ]
+   ]
+  },
+  {
+   "id": "bice",
+   "name": "Bice",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Bice"
+    ],
+    [
+     "c04",
+     "Bice"
+    ]
+   ]
+  },
+  {
+   "id": "san-corrado",
+   "name": "San Corrado",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "San Corrado"
+    ],
+    [
+     "c03",
+     "San Corrado"
+    ]
+   ]
+  },
+  {
+   "id": "parrucchiere",
+   "name": "il parrucchiere famoso",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "il parrucchiere"
+    ],
+    [
+     "c03",
+     "il parrucchiere"
+    ],
+    [
+     "c06",
+     "il parrucchiere"
+    ],
+    [
+     "c10",
+     "il parrucchiere"
+    ]
+   ]
+  },
+  {
+   "id": "amici",
+   "name": "gli amici di Corrado (la comitiva del Circolo)",
+   "kind": "group",
+   "members": [
+    [
+     "c01",
+     "gli amici"
+    ],
+    [
+     "c02",
+     "gli amici"
+    ],
+    [
+     "c03",
+     "gli amici"
+    ],
+    [
+     "c23",
+     "Circolo"
+    ],
+    [
+     "c26",
+     "il Circolo"
+    ],
+    [
+     "c27",
+     "il Circolo"
+    ]
+   ]
+  },
+  {
+   "id": "mazzolino",
+   "name": "il mazzolino di viole",
+   "kind": "object",
+   "members": [
+    [
+     "c04",
+     "il mazzolino di viole"
+    ],
+    [
+     "c08",
+     "il mazzolino di viole"
+    ]
+   ]
+  },
+  {
+   "id": "ciocca",
+   "name": "la ciocca di capelli biondi",
+   "kind": "object",
+   "members": [
+    [
+     "c04",
+     "la ciocca di capelli biondi"
+    ],
+    [
+     "c19",
+     "la ciocca di capelli"
+    ]
+   ]
+  },
+  {
+   "id": "proto",
+   "name": "Proto",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "Proto"
+    ],
+    [
+     "c05",
+     "Proto"
+    ],
+    [
+     "c07",
+     "Proto"
+    ],
+    [
+     "c08",
+     "Proto"
+    ],
+    [
+     "c16",
+     "Proto"
+    ],
+    [
+     "c17",
+     "Proto"
+    ]
+   ]
+  },
+  {
+   "id": "portinaio-corrado",
+   "name": "il portinaio di Corrado",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "il portinaio"
+    ],
+    [
+     "c04",
+     "il portinaio"
+    ]
+   ]
+  },
+  {
+   "id": "felicita-garulli",
+   "name": "Felicita Garulli",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "Felicita Garulli"
+    ],
+    [
+     "c08",
+     "Felicita Garulli"
+    ]
+   ]
+  },
+  {
+   "id": "cameriera-agnese",
+   "name": "la cameriera di Agnese",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "la cameriera"
+    ],
+    [
+     "c09",
+     "la cameriera"
+    ],
+    [
+     "c13",
+     "la cameriera"
+    ]
+   ]
+  },
+  {
+   "id": "zio-agnese",
+   "name": "lo zio di Agnese (il protettore)",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "lo zio"
+    ],
+    [
+     "c15",
+     "zio di Agnese"
+    ],
+    [
+     "c16",
+     "il vecchio avaro"
+    ],
+    [
+     "c17",
+     "il protettore di Agnese"
+    ]
+   ]
+  },
+  {
+   "id": "padre-sorelle",
+   "name": "il padre di Agnese e Grazietta, pittore",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "il padre di Agnese"
+    ],
+    [
+     "c15",
+     "padre delle sorelle"
+    ],
+    [
+     "c22",
+     "il padre di Grazietta"
+    ]
+   ]
+  },
+  {
+   "id": "madre-agnese",
+   "name": "la madre di Agnese",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "la madre di Agnese"
+    ],
+    [
+     "c15",
+     "madre di Agnese"
+    ]
+   ]
+  },
+  {
+   "id": "pittore",
+   "name": "il giovine pittore",
+   "kind": "person",
+   "members": [
+    [
+     "c22",
+     "il giovine pittore"
+    ],
+    [
+     "c23",
+     "il pittore"
+    ],
+    [
+     "c24",
+     "il pittore"
+    ],
+    [
+     "c26",
+     "il giovine ignoto"
+    ],
+    [
+     "c27",
+     "il giovine pittore"
+    ],
+    [
+     "c28",
+     "il giovine"
+    ],
+    [
+     "c32",
+     "il pittore sconosciuto"
+    ]
+   ]
+  },
+  {
+   "id": "figlio",
+   "name": "Corraduccio, figlio di Corrado e Agnese",
+   "kind": "person",
+   "members": [
+    [
+     "c33",
+     "il figlio di Corrado"
+    ],
+    [
+     "c35",
+     "il figlio"
+    ],
+    [
+     "c37",
+     "il figlio"
+    ],
+    [
+     "c38",
+     "il bimbo"
+    ],
+    [
+     "c39",
+     "Corraduccio"
+    ]
+   ]
+  },
+  {
+   "id": "mario",
+   "name": "Mario (il canarino)",
+   "kind": "object",
+   "members": [
+    [
+     "c10",
+     "Mario"
+    ],
+    [
+     "c14",
+     "Mario"
+    ],
+    [
+     "c19",
+     "Mario"
+    ],
+    [
+     "c20",
+     "Mario"
+    ],
+    [
+     "c25",
+     "Mario"
+    ],
+    [
+     "c28",
+     "Mario"
+    ],
+    [
+     "c30",
+     "Mario"
+    ],
+    [
+     "c31",
+     "Mario"
+    ],
+    [
+     "c39",
+     "Mario"
+    ]
+   ]
+  },
+  {
+   "id": "gatto",
+   "name": "il gatto nero",
+   "kind": "object",
+   "members": [
+    [
+     "c11",
+     "il gatto nero"
+    ],
+    [
+     "c14",
+     "il gatto nero"
+    ],
+    [
+     "c21",
+     "il gattone nero"
+    ]
+   ]
+  },
+  {
+   "id": "canarini",
+   "name": "i canarini di Valentina",
+   "kind": "group",
+   "members": [
+    [
+     "c14",
+     "i canarini"
+    ],
+    [
+     "c15",
+     "i canarini"
+    ],
+    [
+     "c21",
+     "i canarini"
+    ],
+    [
+     "c30",
+     "i canarini"
+    ]
+   ]
+  },
+  {
+   "id": "arturo",
+   "name": "Arturo",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "Arturo"
+    ],
+    [
+     "c15",
+     "Arturo"
+    ]
+   ]
+  },
+  {
+   "id": "edmondo",
+   "name": "Edmondo",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "Edmondo"
+    ],
+    [
+     "c15",
+     "Edmondo"
+    ]
+   ]
+  },
+  {
+   "id": "eugenio",
+   "name": "Eugenio",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "Eugenio"
+    ],
+    [
+     "c15",
+     "Eugenio"
+    ]
+   ]
+  },
+  {
+   "id": "viola",
+   "name": "Viola",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "Viola"
+    ],
+    [
+     "c15",
+     "Viola"
+    ]
+   ]
+  },
+  {
+   "id": "ortolano",
+   "name": "l'ortolano",
+   "kind": "person",
+   "members": [
+    [
+     "c15",
+     "l’ortolano"
+    ],
+    [
+     "c19",
+     "l'ortolano"
+    ],
+    [
+     "c20",
+     "l'ortolano"
+    ]
+   ]
+  },
+  {
+   "id": "narcisa",
+   "name": "Narcisa",
+   "kind": "person",
+   "members": [
+    [
+     "c37",
+     "Narcisa"
+    ],
+    [
+     "c38",
+     "Narcisa"
+    ],
+    [
+     "c39",
+     "Narcisa"
+    ]
+   ]
+  },
+  {
+   "id": "gianni",
+   "name": "Gianni",
+   "kind": "person",
+   "members": [
+    [
+     "c38",
+     "Gianni"
+    ],
+    [
+     "c39",
+     "Gianni"
+    ]
+   ]
+  },
+  {
+   "id": "giovanna",
+   "name": "Giovanna",
+   "kind": "person",
+   "members": [
+    [
+     "c31",
+     "Giovanna"
+    ],
+    [
+     "c32",
+     "Giovanna"
+    ]
+   ]
+  },
+  {
+   "id": "martina",
+   "name": "Martina",
+   "kind": "person",
+   "members": [
+    [
+     "c34",
+     "Martina"
+    ],
+    [
+     "c36",
+     "Martina"
+    ]
+   ]
+  },
+  {
+   "id": "medico",
+   "name": "il dottor B.",
+   "kind": "person",
+   "members": [
+    [
+     "c29",
+     "il dottor B."
+    ],
+    [
+     "c30",
+     "il medico"
+    ]
+   ]
+  },
+  {
+   "id": "zio-ambasciatore",
+   "name": "lo zio ambasciatore di Corrado",
+   "kind": "person",
+   "members": [
+    [
+     "c23",
+     "lo zio ambasciadore"
+    ],
+    [
+     "c28",
+     "lo zio ambasciadore"
+    ]
+   ]
+  },
+  {
+   "id": "milano",
+   "name": "Milano",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "Milano"
+    ],
+    [
+     "c06",
+     "Milano"
+    ],
+    [
+     "c12",
+     "Milano"
+    ],
+    [
+     "c28",
+     "Milano"
+    ],
+    [
+     "c35",
+     "Milano"
+    ]
+   ]
+  },
+  {
+   "id": "via-solferino",
+   "name": "via Solferino N. 9",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "via Solferino"
+    ],
+    [
+     "c08",
+     "via Solferino"
+    ],
+    [
+     "c12",
+     "via Solferino"
+    ],
+    [
+     "c16",
+     "via Solferino"
+    ],
+    [
+     "c17",
+     "via Solferino"
+    ],
+    [
+     "c27",
+     "via Solferino"
+    ],
+    [
+     "c34",
+     "via Solferino"
+    ],
+    [
+     "c36",
+     "Via Solferino"
+    ]
+   ]
+  },
+  {
+   "id": "via-fiori-chiari",
+   "name": "via dei Fiori Chiari",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "via dei Fiori Chiari"
+    ],
+    [
+     "c08",
+     "via dei Fiori Chiari"
+    ]
+   ]
+  },
+  {
+   "id": "via-conservatorio",
+   "name": "via del Conservatorio",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "via del Conservatorio"
+    ],
+    [
+     "c08",
+     "via del Conservatorio"
+    ]
+   ]
+  },
+  {
+   "id": "casa-corrado",
+   "name": "la casa di Corrado",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "la casa di Corrado"
+    ],
+    [
+     "c29",
+     "casa di Corrado"
+    ]
+   ]
+  },
+  {
+   "id": "casetta-lesmi",
+   "name": "la casetta di via Lesmi",
+   "kind": "place",
+   "members": [
+    [
+     "c11",
+     "via Lesmi"
+    ],
+    [
+     "c14",
+     "casetta in via Lesmi"
+    ],
+    [
+     "c15",
+     "casetta in via Lesmi"
+    ],
+    [
+     "c18",
+     "la casa biancheggiante"
+    ],
+    [
+     "c19",
+     "via Lesmi"
+    ],
+    [
+     "c22",
+     "la casetta"
+    ],
+    [
+     "c26",
+     "la casetta"
+    ],
+    [
+     "c27",
+     "la casetta"
+    ],
+    [
+     "c30",
+     "la casetta bianca"
+    ],
+    [
+     "c31",
+     "la casetta bianca"
+    ],
+    [
+     "c32",
+     "via Lesmi"
+    ]
+   ]
+  },
+  {
+   "id": "via-lesmi",
+   "name": "via Lesmi",
+   "kind": "place",
+   "members": [
+    [
+     "c18",
+     "via Lesmi"
+    ],
+    [
+     "c27",
+     "via Lesmi"
+    ],
+    [
+     "c28",
+     "via Lesmi"
+    ]
+   ]
+  },
+  {
+   "id": "cameruccia",
+   "name": "la cameruccia di Grazietta",
+   "kind": "place",
+   "members": [
+    [
+     "c10",
+     "la cameruccia di Grazietta"
+    ],
+    [
+     "c11",
+     "la cameruccia di Grazietta"
+    ]
+   ]
+  },
+  {
+   "id": "circolo",
+   "name": "il Circolo",
+   "kind": "place",
+   "members": [
+    [
+     "c16",
+     "il Circolo"
+    ],
+    [
+     "c18",
+     "Circolo"
+    ],
+    [
+     "c19",
+     "Circolo"
+    ],
+    [
+     "c34",
+     "il Circolo"
+    ],
+    [
+     "c36",
+     "Circolo"
+    ]
+   ]
+  },
+  {
+   "id": "giardino",
+   "name": "il giardino della casetta",
+   "kind": "place",
+   "members": [
+    [
+     "c20",
+     "il giardino"
+    ],
+    [
+     "c21",
+     "il giardino"
+    ],
+    [
+     "c22",
+     "il giardino"
+    ]
+   ]
+  },
+  {
+   "id": "padiglione",
+   "name": "il padiglione",
+   "kind": "place",
+   "members": [
+    [
+     "c19",
+     "il padiglione"
+    ],
+    [
+     "c30",
+     "il padiglione"
+    ]
+   ]
+  },
+  {
+   "id": "piccione",
+   "name": "osteria All'insegna del Piccione",
+   "kind": "place",
+   "members": [
+    [
+     "c24",
+     "All'insegna del Piccione"
+    ],
+    [
+     "c30",
+     "osteria del Piccione"
+    ]
+   ]
+  },
+  {
+   "id": "ippocastani",
+   "name": "gl'ippocastani del bastione",
+   "kind": "object",
+   "members": [
+    [
+     "c24",
+     "gl'ippocastani del bastione"
+    ],
+    [
+     "c30",
+     "ippocastani del bastione"
+    ]
+   ]
+  },
+  {
+   "id": "vdoc",
+   "name": "V***",
+   "kind": "place",
+   "members": [
+    [
+     "c38",
+     "V***"
+    ],
+    [
+     "c39",
+     "V***"
+    ]
+   ]
+  },
+  {
+   "id": "varaita",
+   "name": "la Varaita (torrente e valle)",
+   "kind": "place",
+   "members": [
+    [
+     "c37",
+     "Varaita"
+    ],
+    [
+     "c38",
+     "la Varaita"
+    ],
+    [
+     "c39",
+     "la Varaita"
+    ]
+   ]
+  },
+  {
+   "id": "sant-ambrogio-c01",
+   "name": "Sant'Ambrogio",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Sant'Ambrogio"
+    ]
+   ]
+  },
+  {
+   "id": "la-fanciulla-morta-c01",
+   "name": "la fanciulla morta",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la fanciulla morta"
+    ]
+   ]
+  },
+  {
+   "id": "le-donne-c01",
+   "name": "le donne",
+   "kind": "group",
+   "members": [
+    [
+     "c01",
+     "le donne"
+    ]
+   ]
+  },
+  {
+   "id": "la-sala-c01",
+   "name": "la sala",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "la sala"
+    ]
+   ]
+  },
+  {
+   "id": "l-idra-di-bronzo-c01",
+   "name": "l'idra di bronzo",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "l'idra di bronzo"
+    ]
+   ]
+  },
+  {
+   "id": "la-treccia-c01",
+   "name": "la treccia",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "la treccia"
+    ]
+   ]
+  },
+  {
+   "id": "il-droghiere-c02",
+   "name": "il droghiere",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "il droghiere"
+    ]
+   ]
+  },
+  {
+   "id": "la-moglie-del-parrucchiere-c03",
+   "name": "la moglie del parrucchiere",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "la moglie del parrucchiere"
+    ]
+   ]
+  },
+  {
+   "id": "il-cocchiere-c03",
+   "name": "il cocchiere",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "il cocchiere"
+    ]
+   ]
+  },
+  {
+   "id": "il-servitore-di-domenico-c03",
+   "name": "il servitore di Domenico",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "il servitore di Domenico"
+    ]
+   ]
+  },
+  {
+   "id": "la-scala-c03",
+   "name": "la Scala",
+   "kind": "place",
+   "members": [
+    [
+     "c03",
+     "la Scala"
+    ]
+   ]
+  },
+  {
+   "id": "nina-c04",
+   "name": "Nina",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "Nina"
+    ]
+   ]
+  },
+  {
+   "id": "candida-c04",
+   "name": "Candida",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "Candida"
+    ]
+   ]
+  },
+  {
+   "id": "angelica-c04",
+   "name": "Angelica",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "Angelica"
+    ]
+   ]
+  },
+  {
+   "id": "la-carrozza-c04",
+   "name": "la carrozza",
+   "kind": "object",
+   "members": [
+    [
+     "c04",
+     "la carrozza"
+    ]
+   ]
+  },
+  {
+   "id": "il-generale-c05",
+   "name": "il generale",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "il generale"
+    ]
+   ]
+  },
+  {
+   "id": "gli-apennini-c06",
+   "name": "gli Apennini",
+   "kind": "place",
+   "members": [
+    [
+     "c06",
+     "gli Apennini"
+    ]
+   ]
+  },
+  {
+   "id": "il-giornale-c07",
+   "name": "il giornale",
+   "kind": "object",
+   "members": [
+    [
+     "c07",
+     "il giornale"
+    ]
+   ]
+  },
+  {
+   "id": "la-carrozza-c07",
+   "name": "la carrozza",
+   "kind": "object",
+   "members": [
+    [
+     "c07",
+     "la carrozza"
+    ]
+   ]
+  },
+  {
+   "id": "la-portinaia-di-via-del-conservatorio-c08",
+   "name": "la portinaia di via del Conservatorio",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "la portinaia di via del Conservatorio"
+    ]
+   ]
+  },
+  {
+   "id": "il-figlio-di-felicita-garulli-c08",
+   "name": "il figlio di Felicita Garulli",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "il figlio di Felicita Garulli"
+    ]
+   ]
+  },
+  {
+   "id": "la-sorella-di-felicita-garulli-c08",
+   "name": "la sorella di Felicita Garulli",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "la sorella di Felicita Garulli"
+    ]
+   ]
+  },
+  {
+   "id": "il-gobbetto-c08",
+   "name": "il gobbetto",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "il gobbetto"
+    ]
+   ]
+  },
+  {
+   "id": "la-portinaia-di-via-dell-orso-c08",
+   "name": "la portinaia di via dell'Orso",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "la portinaia di via dell'Orso"
+    ]
+   ]
+  },
+  {
+   "id": "un-signore-vecchiotto-c08",
+   "name": "un signore vecchiotto",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "un signore vecchiotto"
+    ]
+   ]
+  },
+  {
+   "id": "il-cassone-c08",
+   "name": "il cassone",
+   "kind": "object",
+   "members": [
+    [
+     "c08",
+     "il cassone"
+    ]
+   ]
+  },
+  {
+   "id": "via-dell-orso-c08",
+   "name": "via dell'Orso",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "via dell'Orso"
+    ]
+   ]
+  },
+  {
+   "id": "corso-garibaldi-c08",
+   "name": "Corso Garibaldi",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "Corso Garibaldi"
+    ]
+   ]
+  },
+  {
+   "id": "lucca-c08",
+   "name": "Lucca",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "Lucca"
+    ]
+   ]
+  },
+  {
+   "id": "la-pendola-c09",
+   "name": "la pendola",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "la pendola"
+    ]
+   ]
+  },
+  {
+   "id": "la-vicina-c11",
+   "name": "la vicina",
+   "kind": "person",
+   "members": [
+    [
+     "c11",
+     "la vicina"
+    ]
+   ]
+  },
+  {
+   "id": "porta-vittoria-c11",
+   "name": "Porta Vittoria",
+   "kind": "place",
+   "members": [
+    [
+     "c11",
+     "Porta Vittoria"
+    ]
+   ]
+  },
+  {
+   "id": "i-due-scatolini-c11",
+   "name": "i due scatolini",
+   "kind": "place",
+   "members": [
+    [
+     "c11",
+     "i due scatolini"
+    ]
+   ]
+  },
+  {
+   "id": "la-sorella-di-corrado-c12",
+   "name": "la sorella di Corrado",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "la sorella di Corrado"
+    ]
+   ]
+  },
+  {
+   "id": "il-cocchiere-di-cittadina-c12",
+   "name": "il cocchiere di cittadina",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "il cocchiere di cittadina"
+    ]
+   ]
+  },
+  {
+   "id": "canterano-c14",
+   "name": "canterano",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "canterano"
+    ]
+   ]
+  },
+  {
+   "id": "tavolino-c14",
+   "name": "tavolino",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "tavolino"
+    ]
+   ]
+  },
+  {
+   "id": "orto-c15",
+   "name": "orto",
+   "kind": "place",
+   "members": [
+    [
+     "c15",
+     "orto"
+    ]
+   ]
+  },
+  {
+   "id": "bozzolo-c15",
+   "name": "bozzolo",
+   "kind": "object",
+   "members": [
+    [
+     "c15",
+     "bozzolo"
+    ]
+   ]
+  },
+  {
+   "id": "giacinti-c15",
+   "name": "giacinti",
+   "kind": "object",
+   "members": [
+    [
+     "c15",
+     "giacinti"
+    ]
+   ]
+  },
+  {
+   "id": "riccardo-c15",
+   "name": "Riccardo",
+   "kind": "object",
+   "members": [
+    [
+     "c15",
+     "Riccardo"
+    ]
+   ]
+  },
+  {
+   "id": "rosa-c15",
+   "name": "Rosa",
+   "kind": "object",
+   "members": [
+    [
+     "c15",
+     "Rosa"
+    ]
+   ]
+  },
+  {
+   "id": "carolina-c16",
+   "name": "Carolina",
+   "kind": "person",
+   "members": [
+    [
+     "c16",
+     "Carolina"
+    ]
+   ]
+  },
+  {
+   "id": "il-cuoco-c16",
+   "name": "il cuoco",
+   "kind": "person",
+   "members": [
+    [
+     "c16",
+     "il cuoco"
+    ]
+   ]
+  },
+  {
+   "id": "valpolicella-c16",
+   "name": "valpolicella",
+   "kind": "object",
+   "members": [
+    [
+     "c16",
+     "valpolicella"
+    ]
+   ]
+  },
+  {
+   "id": "il-tappeto-c16",
+   "name": "il tappeto",
+   "kind": "object",
+   "members": [
+    [
+     "c16",
+     "il tappeto"
+    ]
+   ]
+  },
+  {
+   "id": "nina-c17",
+   "name": "Nina",
+   "kind": "person",
+   "members": [
+    [
+     "c17",
+     "Nina"
+    ]
+   ]
+  },
+  {
+   "id": "candida-c17",
+   "name": "Candida",
+   "kind": "person",
+   "members": [
+    [
+     "c17",
+     "Candida"
+    ]
+   ]
+  },
+  {
+   "id": "il-portinaio-c17",
+   "name": "il portinaio",
+   "kind": "person",
+   "members": [
+    [
+     "c17",
+     "il portinaio"
+    ]
+   ]
+  },
+  {
+   "id": "i-giacinti-c17",
+   "name": "i giacinti",
+   "kind": "object",
+   "members": [
+    [
+     "c17",
+     "i giacinti"
+    ]
+   ]
+  },
+  {
+   "id": "le-camelie-c17",
+   "name": "le camelie",
+   "kind": "object",
+   "members": [
+    [
+     "c17",
+     "le camelie"
+    ]
+   ]
+  },
+  {
+   "id": "le-viole-mammole-c17",
+   "name": "le viole mammole",
+   "kind": "object",
+   "members": [
+    [
+     "c17",
+     "le viole mammole"
+    ]
+   ]
+  },
+  {
+   "id": "la-figura-alla-finestra-c18",
+   "name": "la figura alla finestra",
+   "kind": "person",
+   "members": [
+    [
+     "c18",
+     "la figura alla finestra"
+    ]
+   ]
+  },
+  {
+   "id": "gli-alberi-c18",
+   "name": "gli alberi",
+   "kind": "object",
+   "members": [
+    [
+     "c18",
+     "gli alberi"
+    ]
+   ]
+  },
+  {
+   "id": "la-prima-fanciulla-c19",
+   "name": "la prima fanciulla",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "la prima fanciulla"
+    ]
+   ]
+  },
+  {
+   "id": "il-dentista-del-secondo-piano-c19",
+   "name": "il dentista del secondo piano",
+   "kind": "person",
+   "members": [
+    [
+     "c19",
+     "il dentista del secondo piano"
+    ]
+   ]
+  },
+  {
+   "id": "scatolino-d-ebano-c19",
+   "name": "scatolino d'ebano",
+   "kind": "object",
+   "members": [
+    [
+     "c19",
+     "scatolino d'ebano"
+    ]
+   ]
+  },
+  {
+   "id": "l-aiuola-c20",
+   "name": "l'aiuola",
+   "kind": "object",
+   "members": [
+    [
+     "c20",
+     "l'aiuola"
+    ]
+   ]
+  },
+  {
+   "id": "marchesa-felicita-c23",
+   "name": "marchesa Felicita",
+   "kind": "person",
+   "members": [
+    [
+     "c23",
+     "marchesa Felicita"
+    ]
+   ]
+  },
+  {
+   "id": "conti-germinati-c23",
+   "name": "conti Germinati",
+   "kind": "group",
+   "members": [
+    [
+     "c23",
+     "conti Germinati"
+    ]
+   ]
+  },
+  {
+   "id": "l-oste-c24",
+   "name": "l'oste",
+   "kind": "person",
+   "members": [
+    [
+     "c24",
+     "l'oste"
+    ]
+   ]
+  },
+  {
+   "id": "il-paesello-c24",
+   "name": "il paesello",
+   "kind": "place",
+   "members": [
+    [
+     "c24",
+     "il paesello"
+    ]
+   ]
+  },
+  {
+   "id": "il-praticello-c24",
+   "name": "il praticello",
+   "kind": "place",
+   "members": [
+    [
+     "c24",
+     "il praticello"
+    ]
+   ]
+  },
+  {
+   "id": "la-brigata-c24",
+   "name": "la brigata",
+   "kind": "group",
+   "members": [
+    [
+     "c24",
+     "la brigata"
+    ]
+   ]
+  },
+  {
+   "id": "la-carrozza-c24",
+   "name": "la carrozza",
+   "kind": "object",
+   "members": [
+    [
+     "c24",
+     "la carrozza"
+    ]
+   ]
+  },
+  {
+   "id": "la-meridiana-c24",
+   "name": "la meridiana",
+   "kind": "object",
+   "members": [
+    [
+     "c24",
+     "la meridiana"
+    ]
+   ]
+  },
+  {
+   "id": "il-cappone-c24",
+   "name": "il cappone",
+   "kind": "object",
+   "members": [
+    [
+     "c24",
+     "il cappone"
+    ]
+   ]
+  },
+  {
+   "id": "le-braciole-c24",
+   "name": "le braciole",
+   "kind": "object",
+   "members": [
+    [
+     "c24",
+     "le braciole"
+    ]
+   ]
+  },
+  {
+   "id": "le-ghiandaie-c24",
+   "name": "le ghiandaie",
+   "kind": "group",
+   "members": [
+    [
+     "c24",
+     "le ghiandaie"
+    ]
+   ]
+  },
+  {
+   "id": "il-picchio-verde-c24",
+   "name": "il picchio verde",
+   "kind": "object",
+   "members": [
+    [
+     "c24",
+     "il picchio verde"
+    ]
+   ]
+  },
+  {
+   "id": "il-tordo-c24",
+   "name": "il tordo",
+   "kind": "object",
+   "members": [
+    [
+     "c24",
+     "il tordo"
+    ]
+   ]
+  },
+  {
+   "id": "la-voce-interiore-c25",
+   "name": "la voce interiore",
+   "kind": "person",
+   "members": [
+    [
+     "c25",
+     "la voce interiore"
+    ]
+   ]
+  },
+  {
+   "id": "biglietto-da-visita-c25",
+   "name": "biglietto da visita",
+   "kind": "object",
+   "members": [
+    [
+     "c25",
+     "biglietto da visita"
+    ]
+   ]
+  },
+  {
+   "id": "cappello-a-tubo-c25",
+   "name": "cappello a tubo",
+   "kind": "object",
+   "members": [
+    [
+     "c25",
+     "cappello a tubo"
+    ]
+   ]
+  },
+  {
+   "id": "il-castello-c26",
+   "name": "il castello",
+   "kind": "place",
+   "members": [
+    [
+     "c26",
+     "il castello"
+    ]
+   ]
+  },
+  {
+   "id": "biglietti-da-mille-franchi-c28",
+   "name": "biglietti da mille franchi",
+   "kind": "object",
+   "members": [
+    [
+     "c28",
+     "biglietti da mille franchi"
+    ]
+   ]
+  },
+  {
+   "id": "la-casa-dirimpetto-c28",
+   "name": "la casa dirimpetto",
+   "kind": "object",
+   "members": [
+    [
+     "c28",
+     "la casa dirimpetto"
+    ]
+   ]
+  },
+  {
+   "id": "torino-c28",
+   "name": "Torino",
+   "kind": "place",
+   "members": [
+    [
+     "c28",
+     "Torino"
+    ]
+   ]
+  },
+  {
+   "id": "svizzera-c28",
+   "name": "Svizzera",
+   "kind": "place",
+   "members": [
+    [
+     "c28",
+     "Svizzera"
+    ]
+   ]
+  },
+  {
+   "id": "germania-c28",
+   "name": "Germania",
+   "kind": "place",
+   "members": [
+    [
+     "c28",
+     "Germania"
+    ]
+   ]
+  },
+  {
+   "id": "venezia-c28",
+   "name": "Venezia",
+   "kind": "place",
+   "members": [
+    [
+     "c28",
+     "Venezia"
+    ]
+   ]
+  },
+  {
+   "id": "trieste-c28",
+   "name": "Trieste",
+   "kind": "place",
+   "members": [
+    [
+     "c28",
+     "Trieste"
+    ]
+   ]
+  },
+  {
+   "id": "vienna-c28",
+   "name": "Vienna",
+   "kind": "place",
+   "members": [
+    [
+     "c28",
+     "Vienna"
+    ]
+   ]
+  },
+  {
+   "id": "parigi-c28",
+   "name": "Parigi",
+   "kind": "place",
+   "members": [
+    [
+     "c28",
+     "Parigi"
+    ]
+   ]
+  },
+  {
+   "id": "la-crocetta-nera-c29",
+   "name": "la crocetta nera",
+   "kind": "object",
+   "members": [
+    [
+     "c29",
+     "la crocetta nera"
+    ]
+   ]
+  },
+  {
+   "id": "insegna-del-piccione-c30",
+   "name": "insegna del Piccione",
+   "kind": "object",
+   "members": [
+    [
+     "c30",
+     "insegna del Piccione"
+    ]
+   ]
+  },
+  {
+   "id": "il-cimitero-c32",
+   "name": "il cimitero",
+   "kind": "place",
+   "members": [
+    [
+     "c32",
+     "il cimitero"
+    ]
+   ]
+  },
+  {
+   "id": "la-carrozza-da-nolo-c32",
+   "name": "la carrozza da nolo",
+   "kind": "object",
+   "members": [
+    [
+     "c32",
+     "la carrozza da nolo"
+    ]
+   ]
+  },
+  {
+   "id": "il-ragno-c32",
+   "name": "il ragno",
+   "kind": "object",
+   "members": [
+    [
+     "c32",
+     "il ragno"
+    ]
+   ]
+  },
+  {
+   "id": "napoli-c33",
+   "name": "Napoli",
+   "kind": "place",
+   "members": [
+    [
+     "c33",
+     "Napoli"
+    ]
+   ]
+  },
+  {
+   "id": "la-ragazza-di-felicino-c34",
+   "name": "la ragazza di Felicino",
+   "kind": "person",
+   "members": [
+    [
+     "c34",
+     "la ragazza di Felicino"
+    ]
+   ]
+  },
+  {
+   "id": "la-padrona-di-casa-c34",
+   "name": "la padrona di casa",
+   "kind": "person",
+   "members": [
+    [
+     "c34",
+     "la padrona di casa"
+    ]
+   ]
+  },
+  {
+   "id": "il-caffe-c34",
+   "name": "il caffè",
+   "kind": "place",
+   "members": [
+    [
+     "c34",
+     "il caffè"
+    ]
+   ]
+  },
+  {
+   "id": "via-castelfidardo-c34",
+   "name": "via Castelfidardo",
+   "kind": "place",
+   "members": [
+    [
+     "c34",
+     "via Castelfidardo"
+    ]
+   ]
+  },
+  {
+   "id": "tomba-di-grazietta-c35",
+   "name": "tomba di Grazietta",
+   "kind": "place",
+   "members": [
+    [
+     "c35",
+     "tomba di Grazietta"
+    ]
+   ]
+  },
+  {
+   "id": "salotto-di-corrado-c35",
+   "name": "salotto di Corrado",
+   "kind": "place",
+   "members": [
+    [
+     "c35",
+     "salotto di Corrado"
+    ]
+   ]
+  },
+  {
+   "id": "ritratto-c35",
+   "name": "ritratto",
+   "kind": "object",
+   "members": [
+    [
+     "c35",
+     "ritratto"
+    ]
+   ]
+  },
+  {
+   "id": "nina-c36",
+   "name": "Nina",
+   "kind": "person",
+   "members": [
+    [
+     "c36",
+     "Nina"
+    ]
+   ]
+  },
+  {
+   "id": "angelino-c36",
+   "name": "Angelino",
+   "kind": "person",
+   "members": [
+    [
+     "c36",
+     "Angelino"
+    ]
+   ]
+  },
+  {
+   "id": "il-portinaio-c36",
+   "name": "il portinaio",
+   "kind": "person",
+   "members": [
+    [
+     "c36",
+     "il portinaio"
+    ]
+   ]
+  },
+  {
+   "id": "il-curato-c37",
+   "name": "il curato",
+   "kind": "person",
+   "members": [
+    [
+     "c37",
+     "il curato"
+    ]
+   ]
+  },
+  {
+   "id": "il-mulino-della-narcisa-c38",
+   "name": "il mulino della Narcisa",
+   "kind": "place",
+   "members": [
+    [
+     "c38",
+     "il mulino della Narcisa"
+    ]
+   ]
+  },
+  {
+   "id": "il-monviso-c38",
+   "name": "il Monviso",
+   "kind": "place",
+   "members": [
+    [
+     "c38",
+     "il Monviso"
+    ]
+   ]
+  },
+  {
+   "id": "il-telegramma-c38",
+   "name": "il telegramma",
+   "kind": "object",
+   "members": [
+    [
+     "c38",
+     "il telegramma"
+    ]
+   ]
+  },
+  {
+   "id": "il-paesello-svizzero-c39",
+   "name": "il paesello svizzero",
+   "kind": "place",
+   "members": [
+    [
+     "c39",
+     "il paesello svizzero"
+    ]
+   ]
+  }
+ ]
+}

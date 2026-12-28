@@ -1,0 +1,48 @@
+{"chapter": "c32", "title": "XXXII.",
+ "pov": "third person: Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c32p001-c32p013", "mode": "real", "note": "la mattina dopo la morte, nella camera mortuaria"},
+  {"paras": "c32p014", "mode": "dream", "note": "'in sogno vide Grazietta viva e ridente'"},
+  {"paras": "c32p015-c32p039", "mode": "real", "note": "risveglio al tramonto, funerale il giorno dopo, ritorno in via Lesmi"}
+ ],
+ "when": {"anchor": "'si svegliò ad ora tarda' (c32p002); 'Venne il domani' (c32p022) per il funerale; 'Era il mezzodì' (c32p035)",
+          "relative": ["la scena avviene dopo la morte di Grazietta e dopo il funerale (c32p022), lo stesso giorno a mezzogiorno (c32p035)"]},
+ "names": [
+  {"name": "la fanciulla", "who": "Grazietta", "para": "c32p011"},
+  {"name": "il conte", "who": "Corrado", "para": "c32p020"},
+  {"name": "la mamma Valentina", "who": "Valentina", "para": "c32p036"},
+  {"name": "un giovine alto, bello e lagrimoso", "who": "il pittore sconosciuto", "para": "c32p023"},
+  {"name": "una donna", "who": "Agnese", "para": "c32p037"}
+ ],
+ "reveals": [
+  {"para": "c32p025", "what": "Corrado dichiara alla tomba di aver amato Grazietta più del pittore: un rivale in amore, che piangeva al funerale"}
+ ],
+ "knowledge": [
+  {"para": "c32p023", "who": "Corrado", "act": "knows", "what": "riconosce il pittore sconosciuto al funerale"}
+ ],
+ "secrets": [
+  {"para": "c32p025", "what": "Corrado finge di allontanarsi, poi torna da solo alla fossa, s’inginocchia e bacia il suolo", "seen_by": []},
+  {"para": "c32p026", "what": "Corrado dispone i ciottoli a formare «addio!» controllando che nessuno lo veda", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c32p004", "who": "Grazietta", "change": "dies"},
+  {"para": "c32p022", "who": "Grazietta", "change": "is buried"}
+ ],
+ "recalls": [
+  {"para": "c32p029", "who": "Corrado", "of": "Grazietta com’era prima della morte, nella sua cameretta", "says": "Grazietta gli riappare bella, palpitante, innamorata e sorridente"}
+ ],
+ "threads": [
+  {"para": "c32p027", "act": "opens", "what": "Qual parte di Grazietta era rimasta nella casicciola bianca?"},
+  {"para": "c32p031", "act": "opens", "what": "Dov’era Agnese?"}
+ ],
+ "unshown": [
+  {"para": "c32p002", "what": "le veglie notturne accanto alla salma, già passate prima di questo capitolo ('Le molte veglie')"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "frasi spezzate e sospese (Sì.... no....), ironia amara, esclamazioni brevi"},
+  {"who": "Agnese", "traits": "tono carezzevole, domande, poche parole, sospiri"}
+ ],
+ "draft": [],
+ "oddities": []
+}

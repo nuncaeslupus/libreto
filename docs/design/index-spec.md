@@ -886,6 +886,14 @@ points per 100 pages and fact accuracy were not measured, and the gold index was
 (v3) **Weak kinds**: knowledge timing (who knows what, and when), retellings, trait
 reversals, names of minor relatives, and two characters with one name.
 
+(v3) **Knowledge ledgers.** Plain code lays out, per person and in book order, where they
+are, what they say (with the quote), learn, know and witness; one large-model call per
+batch of ledgers checks whether each person could know what they say or act on, and
+searches the book for where the fact first appears. In the POC this found 6 of 9
+knowledge errors in three books (Portuguese, French, Italian) that the sweep had missed,
+with no false flag; the held-out Italian book went to 16 of 20 with all 3 knowledge
+errors found.
+
 (v3) **Variance.** One large-model call varies by about 2 of 20 either way, so a quality
 claim needs repeated runs; one run per book cannot tell 15 from 17.
 

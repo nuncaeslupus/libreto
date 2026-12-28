@@ -1,0 +1,267 @@
+{
+ "chapter": "c13",
+ "title": "# XIII.",
+ "pov": "terza persona, dagli occhi di Corrado; la storia di Agnese è in prima persona, riportata nel discorso di lei",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c13p001-c13p017",
+   "mode": "real",
+   "note": "Agnese e Corrado nella stanza; la rivelazione e il dialogo"
+  },
+  {
+   "paras": "c13p018-c13p023",
+   "mode": "told",
+   "note": "la 'storiella' di Agnese, in prima persona: 'Una volta ci era....' (c13p018)"
+  },
+  {
+   "paras": "c13p024-c13p042",
+   "mode": "real",
+   "note": "Agnese spiega la menzogna dello zio; Grazietta entra e esce; la cameriera"
+  }
+ ],
+ "when": {
+  "anchor": "'Venne il 59'; Grazietta 'ha 14 anni'; 'nove anni più di essa'",
+  "relative": [
+   "Il capitolo segue c12: Corrado è ora in casa di Agnese, nello stesso giorno, dopo la confessione di c12p094."
+  ]
+ },
+ "names": [
+  {
+   "name": "la cortigiana",
+   "who": "Agnese",
+   "para": "c13p005"
+  },
+  {
+   "name": "la bella",
+   "who": "Agnese",
+   "para": "c13p034"
+  },
+  {
+   "name": "la povera vedova",
+   "who": "la madre di Grazietta",
+   "para": "c13p023"
+  },
+  {
+   "name": "il povero pittore di figurine",
+   "who": "il padre di Agnese",
+   "para": "c13p020"
+  },
+  {
+   "name": "il parente di mia madre",
+   "who": "lo zio",
+   "para": "c13p025"
+  },
+  {
+   "name": "il brontolone",
+   "who": "lo zio",
+   "para": "c13p039"
+  },
+  {
+   "name": "la mamma buona e bella",
+   "who": "la madre di Agnese",
+   "para": "c13p020"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c13p022",
+   "what": "Agnese è la figlia maggiore dello stesso padre di Grazietta, e ha abbandonato la madre per vivere come cortigiana; la sua vita onesta era una menzogna"
+  },
+  {
+   "para": "c13p023",
+   "what": "il denaro con cui Grazietta ha comprato la medicina viene dai capelli venduti, e la morte della madre è legata alle visite e alle menzogne di Agnese"
+  },
+  {
+   "para": "c13p025",
+   "what": "lo zio è una invenzione di Agnese: Grazietta crede a una storia falsa sul suo impiego e sulla famiglia"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c13p002",
+   "who": "Corrado",
+   "act": "learns",
+   "what": "Agnese è sorella di Grazietta"
+  },
+  {
+   "para": "c13p006",
+   "who": "Corrado",
+   "act": "knows",
+   "what": "il segreto di Agnese, da tenere sepolto"
+  },
+  {
+   "para": "c13p007",
+   "who": "Grazietta",
+   "act": "knows",
+   "what": "è sorella di Agnese"
+  },
+  {
+   "para": "c13p007",
+   "who": "Grazietta",
+   "act": "does not know",
+   "what": "la vera natura del lavoro di Agnese"
+  },
+  {
+   "para": "c13p025",
+   "who": "Grazietta",
+   "act": "does not know",
+   "what": "che lo zio è inventato"
+  },
+  {
+   "para": "c13p031",
+   "who": "la cameriera",
+   "act": "does not know",
+   "what": "il segreto di Agnese (la sua vita)"
+  },
+  {
+   "para": "c13p038",
+   "who": "Grazietta",
+   "act": "does not know",
+   "what": "che Corrado conosce lo zio"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c13p025",
+   "what": "la vita di Agnese (la cortigiana) tenuta nascosta a Grazietta",
+   "seen_by": [
+    "Agnese",
+    "Corrado"
+   ]
+  },
+  {
+   "para": "c13p034",
+   "what": "la cameriera osserva di nascosto dalla porta di fronte",
+   "seen_by": [
+    "la cameriera"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "para": "c13p020",
+   "who": "la madre di Agnese",
+   "change": "dies"
+  },
+  {
+   "para": "c13p020",
+   "who": "il padre di Agnese",
+   "change": "dies"
+  },
+  {
+   "para": "c13p022",
+   "who": "il padre di Agnese",
+   "change": "dies"
+  },
+  {
+   "para": "c13p023",
+   "who": "la madre di Grazietta",
+   "change": "dies"
+  },
+  {
+   "para": "c13p023",
+   "who": "le vesti e i gioielli di Agnese",
+   "change": "is sold"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c13p020",
+   "who": "Agnese",
+   "of": "la morte del padre e la sua malattia dopo la guerra del 1859",
+   "says": "il padre si avvelenò bevendo la tinta, dopo essersi visto in una rete di debiti"
+  },
+  {
+   "para": "c13p022",
+   "who": "Agnese",
+   "of": "le ultime parole del padre",
+   "says": "gli disse di dire alla mamma di perdonarlo, e di pensare qualche volta a lui"
+  },
+  {
+   "para": "c13p023",
+   "who": "Agnese",
+   "of": "la malattia e la morte della madre di Grazietta",
+   "says": "Grazietta andò a vendere i capelli per la medicina, e la madre morì poche ore dopo"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c13p005",
+   "act": "opens",
+   "what": "Agnese dirà a Grazietta di accettare la casa trovata da Corrado"
+  },
+  {
+   "para": "c13p006",
+   "act": "opens",
+   "what": "il segreto di Agnese, sepolto fra Corrado e Agnese"
+  },
+  {
+   "para": "c13p033",
+   "act": "opens",
+   "what": "il campanello che chiama Grazietta nella stanza"
+  },
+  {
+   "para": "c13p034",
+   "act": "closes",
+   "what": "Corrado chiede di vedere Grazietta: lei arriva"
+  },
+  {
+   "para": "c13p035",
+   "act": "opens",
+   "what": "lo zio, che arriva e spaventa Agnese"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c13p023",
+   "what": "la vedova che 'venne in traccia' di Agnese, e le visite di Agnese alla famiglia, raccontate ma non mostrate"
+  },
+  {
+   "para": "c13p023",
+   "what": "la vendita dei capelli da parte di Grazietta, raccontata da Agnese ma non mostrata"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Agnese",
+   "traits": "racconta con ironia e cinismo, con la formula da fiaba 'Una volta ci era....'; frasi brusche, puntini di sospensione; si rivolge a Corrado con 'voi'; chiama Grazietta 'mia sorella'"
+  },
+  {
+   "who": "Corrado",
+   "traits": "risposte brevi, formali, con 'signora'; domande sospese ('Che pensate?')"
+  },
+  {
+   "who": "Grazietta",
+   "traits": "affettuosa e ironica con la sorella; scherza con 'Oh! bella!'; tono di bambina viziata ('E me lo fai un bacio?')"
+  },
+  {
+   "who": "lo zio",
+   "traits": "descritto solo da Agnese: un brontolone"
+  }
+ ],
+ "draft": [
+  {
+   "para": "c13p018",
+   "what": "la formula 'Una volta ci era....' compare anche in c13p001, come titolo del racconto, e viene ripetuta in c13p020"
+  }
+ ],
+ "oddities": [
+  {
+   "para": "c13p005",
+   "what": "Agnese dice che Grazietta non deve sapere ('purchè ella non sappia'), ma in c13p007 Grazietta sa di essere sorella di Agnese"
+  },
+  {
+   "para": "c13p023",
+   "what": "Agnese dice che Grazietta ha 14 anni, e che 'il prossimo aspetta che ne abbia 16': la cifra è di Agnese e va confrontata con le età dette in altri capitoli"
+  },
+  {
+   "para": "c13p023",
+   "what": "Grazietta avrebbe ricevuto venti lire per i capelli; in c12 la vendita è descritta come pochi scudi: da controllare"
+  },
+  {
+   "para": "c13p011",
+   "what": "Grazietta è bionda con gli occhi azzurri in questo capitolo; in c09p039 Agnese la dice 'bruna': contraddizione da controllare"
+  }
+ ]
+}

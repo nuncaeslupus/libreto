@@ -1,0 +1,66 @@
+{"chapter": "c10",
+ "title": "# X.",
+ "pov": "terza persona, dal punto di vista di Corrado",
+ "pov_slips": [
+  {"para": "c10p125", "what": "il narratore dà le parole dello sguardo di Grazietta (A sedici anni l'avvenire è un bel sogno), che Corrado non sa leggere"}
+ ],
+ "segments": [
+  {"paras": "c10p001-c10p018", "mode": "real", "note": "Corrado segue Grazietta per la via"},
+  {"paras": "c10p019-c10p064", "mode": "real", "note": "Corrado sale nella casa di Grazietta; discorso del voto"},
+  {"paras": "c10p065-c10p073", "mode": "told", "note": "Grazietta racconta la morte della madre e mostra il ritratto"},
+  {"paras": "c10p074-c10p140", "mode": "real", "note": "Mario il canarino; la stanzetta; le viole e la ciocca; il bacio"}
+ ],
+ "when": {"anchor": "'un bel giorno di febbraio'; la madre è morta 'in quello stesso giorno' della prima visita di Corrado; 'a primavera le porterò i fiori'",
+          "relative": ["Il capitolo segue la visita di c09 a Agnese: Corrado segue Grazietta fuori da casa di Agnese e la trova nella sua stanzetta."]},
+ "names": [
+  {"name": "Mario", "who": "il canarino", "para": "c10p075"},
+  {"name": "il piccolo virtuoso", "who": "il canarino", "para": "c10p108"},
+  {"name": "un famoso tenore", "who": "il canarino (scherzo di Grazietta)", "para": "c10p078"},
+  {"name": "la cortigiana", "who": "la signora Agnese", "para": "c10p007"},
+  {"name": "la morta", "who": "la mamma di Grazietta", "para": "c10p069"},
+  {"name": "il conte", "who": "Corrado", "para": "c10p018"},
+  {"name": "la cameruccia", "who": "la cameruccia di Grazietta", "para": "c10p024"}
+ ],
+ "reveals": [
+  {"para": "c10p138", "what": "la ciocca bionda trovata nel mazzolino era di Grazietta, che l'ha legata alle viole per farsi riconoscere: il mazzolino non era un caso"},
+  {"para": "c10p065", "what": "la madre è morta lo stesso giorno della prima visita di Corrado, e Grazietta aveva cento lire: come nel sogno di Domenico"}
+ ],
+ "knowledge": [
+  {"para": "c10p038", "who": "Grazietta", "act": "knows", "what": "sa che il visitatore si chiama Corrado"},
+  {"para": "c10p088", "who": "Corrado", "act": "learns", "what": "apprende che Grazietta conosce Agnese"},
+  {"para": "c10p136", "who": "Corrado", "act": "knows", "what": "riconosce i capelli di Grazietta nel mazzolino"},
+  {"para": "c10p138", "who": "Grazietta", "act": "acts on", "what": "lega la ciocca alle viole per farsi conoscere"}
+ ],
+ "secrets": [
+  {"para": "c10p087", "what": "Agnese ha chiesto a Grazietta di non dire a nessuno che la conosce", "seen_by": ["Grazietta"]}
+ ],
+ "states": [
+  {"para": "c10p065", "who": "la mamma di Grazietta", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c10p065", "who": "Grazietta", "of": "la morte della madre, il giorno della prima visita", "says": "la madre è morta ripetendo il suo nome, benedicendola; Grazietta le ha fatto porre una corona e scrivere mamma sulla tomba"},
+  {"para": "c10p054", "who": "Corrado", "of": "la vista di Grazietta afflitta, disposta a sacrificare i capelli", "says": "quel giorno Corrado si è sentito migliore e ha fatto un voto"}
+ ],
+ "threads": [
+  {"para": "c10p118", "act": "opens", "what": "la proposta di Corrado: Grazietta deve andare ad abitare in casa di buona gente"},
+  {"para": "c10p132", "act": "opens", "what": "Ma penserò a lei"},
+  {"para": "c10p065", "act": "opens", "what": "a primavera le porterò i fiori alla madre"},
+  {"para": "c10p138", "act": "closes", "what": "chi ha mandato il mazzolino di viole: era Grazietta, con la ciocca legata"}
+ ],
+ "unshown": [
+  {"para": "c10p054", "what": "il giorno in cui Corrado ha visto Grazietta afflitta in bottega, già raccontato nel sogno di c03 e non mostrato"},
+  {"para": "c10p121", "what": "la notte orribile che precede il primo giorno, citata ma non mostrata"}
+ ],
+ "voice": [
+  {"who": "Grazietta", "traits": "voce d'argento; parla in frasi brevi e gentili; dà del lei; ride con allegria; tono di fede ingenua"},
+  {"who": "Corrado", "traits": "sentenzioso; si vergogna di sé; ripete Senta, Mi permetta, Dubita forse di me?"},
+  {"who": "Mario", "traits": "il canarino canta con trilli e fioriture"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c10p065", "what": "a 10 anni: la frase è ambigua; non dice se la madre sia stata sepolta a dieci anni, dieci lire o dieci giorni"},
+  {"para": "c10p125", "what": "sedici anni: c10p125 dà a Grazietta sedici anni, mentre c07p049 ne dà diciassette e c08p039 diciotto"},
+  {"para": "c10p101", "what": "Corrado ha quarant'anni: contraddice c02p035 (trentasette) e c09p024 (trentadue)"},
+  {"para": "c10p065", "what": "la madre è sepolta in un giardinetto all'aperto: c08p012 la dice sepolta fuori mura, nel cimitero"},
+  {"para": "c10p044", "what": "il giorno è in febbraio: c07p013 e c07p011 collocano la lettura dei necrologi in gennaio"}
+ ]}

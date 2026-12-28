@@ -1,0 +1,79 @@
+{"chapter": "c38", "title": "XXXVIII.",
+ "pov": "terza persona: Corrado",
+ "pov_slips": [
+  {"para": "c38p112", "what": "Il narratore dice che Agnese si è gettata nel torrente, mentre Corrado non vede il gesto: sente solo il grido e il 'addio'"}
+ ],
+ "segments": [
+  {"paras": "c38p001-c38p008", "mode": "real", "note": "il telegramma e la partenza, con la lettera di Corrado ad Agnese"},
+  {"paras": "c38p009-c38p012", "mode": "fear", "note": "la voce beffarda 'ancora non è morta' che Corrado sente nel viaggio"},
+  {"paras": "c38p013-c38p119", "mode": "real", "note": "arrivo a V***, incontro con la Narcisa, il bimbo, la notte e la morte di Agnese"}
+ ],
+ "when": {"anchor": "due ore dopo il telegramma; crepuscolo (c38p042); 'il mese di marzo' e notte fitta (c38p097)", "relative": ["avviene dopo il telegramma di Corrado e prima di c39 ('È passato un anno'); la scena è la stessa sera di marzo"]},
+ "names": [
+  {"name": "il conte", "who": "Corrado", "para": "c38p010"},
+  {"name": "il signor conte", "who": "Corrado", "para": "c38p015"},
+  {"name": "il padre snaturato", "who": "Corrado", "para": "c38p002"},
+  {"name": "lo sciagurato", "who": "Corrado", "para": "c38p084"},
+  {"name": "il marito della signora", "who": "Corrado", "para": "c38p030"},
+  {"name": "la signora contessa", "who": "Agnese", "para": "c38p061"},
+  {"name": "la signora", "who": "Agnese", "para": "c38p018"},
+  {"name": "la madre muta", "who": "Agnese", "para": "c38p002"},
+  {"name": "la disgraziata donna", "who": "Agnese", "para": "c38p066"},
+  {"name": "la balia", "who": "Narcisa", "para": "c38p091"},
+  {"name": "un uomo infarinato", "who": "Gianni", "para": "c38p044"},
+  {"name": "il povero innocente", "who": "Gianni", "para": "c38p049"},
+  {"name": "la contadina", "who": "unknown", "para": "c38p016"},
+  {"name": "il piccino", "who": "il bimbo", "para": "c38p018"},
+  {"name": "quest'angelo", "who": "il bimbo", "para": "c38p091"}
+ ],
+ "reveals": [
+  {"para": "c38p052", "what": "La Narcisa dà al bimbo un padre 'di Milano' (una copertura): il lettore apprende più tardi che il padre è Corrado"},
+  {"para": "c38p061", "what": "Narcisa sa che l'uomo è il conte perché Agnese glielo ha detto: Agnese è la contessa, moglie di Corrado"},
+  {"para": "c38p083", "what": "Agnese dice che Corrado sarà il padre del bimbo: il bimbo è suo figlio, e la sua morte è prevista"}
+ ],
+ "knowledge": [
+  {"para": "c38p006", "who": "Corrado", "act": "acts on", "what": "accetta la versione di Agnese ('Credo tutto') e parte per raggiungerla"},
+  {"para": "c38p018", "who": "Corrado", "act": "learns", "what": "Agnese non è in casa, è uscita la mattina"},
+  {"para": "c38p061", "who": "Narcisa", "act": "knows", "what": "il visitatore è il conte, marito di Agnese"},
+  {"para": "c38p076", "who": "Corrado", "act": "acts on", "what": "promette di adottare il bimbo e di essere il suo padre"},
+  {"para": "c38p079", "who": "Agnese", "act": "acts on", "what": "decide di morire dopo aver visto il figlio nelle braccia del padre"},
+  {"para": "c38p086", "who": "Corrado", "act": "acts on", "what": "promette di riconoscere il figlio"},
+  {"para": "c38p111", "who": "Agnese", "act": "acts on", "what": "si getta nel torrente dopo il 'addio'"},
+  {"para": "c38p117", "who": "Corrado", "act": "learns", "what": "Agnese, morendo, lo chiama 'tuo figlio'"}
+ ],
+ "secrets": [
+  {"para": "c38p112", "what": "Agnese si getta nel torrente mentre Corrado è sul ciglio della via", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c38p112", "who": "Agnese", "change": "dies"},
+  {"para": "c38p119", "who": "Agnese", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c38p076", "who": "Corrado", "of": "il suo rifiuto passato di Agnese e del bimbo", "says": "ammette di essere stato cattivo e crudele, chiede perdono"},
+  {"para": "c38p100", "who": "Agnese", "of": "il tempo passato tra lei e Corrado", "says": "lei ha patito; Corrado non le chiede nulla del dolore"}
+ ],
+ "threads": [
+  {"para": "c38p005", "act": "opens", "what": "il telegramma in cui Corrado promette di venire"},
+  {"para": "c38p009", "act": "opens", "what": "l'intenzione di Agnese di uccidersi, che il telegramma potrebbe affrettare"},
+  {"para": "c38p052", "act": "opens", "what": "di chi è figlio il bimbo: la Narcisa dice che è di un conte di Milano chiamato Corrado"},
+  {"para": "c38p086", "act": "opens", "what": "il riconoscimento del figlio da parte di Corrado"},
+  {"para": "c38p058", "act": "closes", "what": "la ricerca di Agnese: la si trova al mulino"},
+  {"para": "c38p119", "act": "closes", "what": "la vita di Agnese finisce, senza che la promessa di Corrado sia verificata"}
+ ],
+ "unshown": [
+  {"para": "c38p079", "what": "la lettera o il discorso precedente in cui Corrado ha offerto a Agnese un pretesto per differire la morte (non mostrato)"},
+  {"para": "c38p100", "what": "il passato tra Corrado e Agnese ('questo tempo passato'): non mostrato in questo capitolo"}
+ ],
+ "voice": [
+  {"who": "Agnese", "traits": "linguaggio lirico e spezzato: esclamazioni, puntini di sospensione, domande retoriche, massime ('la morte soltanto non è bugiarda')"},
+  {"who": "Corrado", "traits": "brusco e laconico ('Sì, è bello; disse brusco'), poi commosso; risposte brevi, domande ironiche"},
+  {"who": "Narcisa", "traits": "parlato di contadina: 'sa', 'non è vero?', frasi interrotte da imbarazzo"},
+  {"who": "la contadina", "traits": "cortese e curiosa, con domande di cortesia ('non è così?', 'ha buona vista lei?')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c38p052", "what": "La Narcisa dice che il padre del bimbo è 'un conte che non mi ricordo', ma c38p061 mostra che Agnese le ha detto chi è il conte: contraddizione o copertura"},
+  {"para": "c38p009", "what": "La voce beffarda è detta 'un'idea vecchia' e 'una voce' (c38p011): il narratore la presenta come pensiero di Corrado, non come personaggio"},
+  {"para": "c38p097", "what": "La scena è notturna e marzo; c38p042 indica il crepuscolo come ora dell'arrivo: coerente ma da tenere d'occhio nelle date"}
+ ]
+}

@@ -1,0 +1,50 @@
+{"chapter": "c33", "title": "XXXIII.",
+ "pov": "third person: Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c33p001-c33p054", "mode": "real", "note": "scena diretta nel salotto di Corrado, subito dopo c32p038"}
+ ],
+ "when": {"anchor": "'Questo amore ha poco più di due mesi' (c33p014); 'Quando tu eri a Napoli' (c33p014)",
+          "relative": ["subito dopo il ritorno di Corrado a casa e l’arrivo di Agnese (c32p037-c32p038), lo stesso giorno del funerale"]},
+ "names": [
+  {"name": "la bella", "who": "Agnese", "para": "c33p016"},
+  {"name": "la povera donna", "who": "Agnese", "para": "c33p038"},
+  {"name": "la tapina", "who": "Agnese", "para": "c33p048"},
+  {"name": "tuo figlio", "who": "figlio di Corrado", "para": "c33p019"}
+ ],
+ "reveals": [
+  {"para": "c33p014", "what": "l’amore di Agnese per Corrado è nato da due mesi, e lei lo incoraggiava a sposare Grazietta: la sua indifferenza di allora cambia il senso delle scene precedenti"},
+  {"para": "c33p019", "what": "Agnese è incinta: è la madre del figlio di Corrado"}
+ ],
+ "knowledge": [
+  {"para": "c33p019", "who": "Agnese", "act": "knows", "what": "di essere incinta del figlio di Corrado"},
+  {"para": "c33p019", "who": "Corrado", "act": "learns", "what": "che Agnese è la madre di suo figlio"},
+  {"para": "c33p047", "who": "Corrado", "act": "does not know", "what": "se il figlio sia davvero suo"}
+ ],
+ "secrets": [
+  {"para": "c33p014", "what": "l’amore fra Agnese e Corrado, nato da due mesi e tenuto nascosto a Grazietta", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c33p012", "who": "Grazietta", "change": "is buried"},
+  {"para": "c33p054", "who": "Agnese", "change": "leaves"}
+ ],
+ "recalls": [
+  {"para": "c33p014", "who": "Agnese", "of": "l’agonia di Grazietta e il consiglio dato a Corrado di sposarla", "says": "lei lo spinse a sposare Grazietta pur amandolo, e ne soffrì"}
+ ],
+ "threads": [
+  {"para": "c33p019", "act": "opens", "what": "la gravidanza di Agnese e il figlio atteso"},
+  {"para": "c33p043", "act": "opens", "what": "la promessa di Agnese di andarsene lontano e dare il figlio a Corrado"},
+  {"para": "c33p047", "act": "opens", "what": "chi assicura che il figlio sia di Corrado"}
+ ],
+ "unshown": [
+  {"para": "c33p014", "what": "il viaggio di Corrado a Napoli, citato ma mai mostrato"}
+ ],
+ "voice": [
+  {"who": "Agnese", "traits": "passionale, esclamazioni e domande, frasi lunghe e patetiche, cambi d’umore rapidi"},
+  {"who": "Corrado", "traits": "freddo e ironico, frasi brevi, vocativi duri ('Pazza!'), risposte evasive"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c33p027", "what": "Agnese parla di un «lui» che la fa soffrire senza nominarlo: il referente non è chiaro (il figlio, o un terzo?)"}
+ ]
+}

@@ -1,0 +1,62 @@
+{"chapter": "c17", "title": "XVII.",
+ "pov": "terza persona: Corrado",
+ "pov_slips": [
+  {"para": "c17p036", "what": "«determinata evidentemente a non aprir bocca»: il narratore dice l'intenzione di Agnese, che Corrado non può vedere"},
+  {"para": "c17p111", "what": "il punto di vista passa ad Agnese, sola davanti allo specchio, dopo che Corrado se ne è andato"}
+ ],
+ "segments": [
+  {"paras": "c17p002-c17p110", "mode": "real", "note": "scena reale: la rasatura al mattino, poi la visita in via Solferino 9 e il dialogo con Agnese"},
+  {"paras": "c17p111", "mode": "real", "note": "passa ad Agnese dopo l'uscita di Corrado"}
+ ],
+ "when": {"anchor": "«Il giorno successivo, verso il mezzodì» (c17p002); «da otto giorni almeno» (c17p009)",
+          "relative": ["avviene dopo c16: è il giorno dopo la sera in cui Corrado diceva «Agnese è più bella» (c16p041)", "Agnese ricorda «l’altro giorno» la prima visita di Corrado (c17p077), e Corrado ha fatto tre visite in pochi giorni (c17p082)"]},
+ "names": [
+  {"name": "il signor conte Germinati", "who": "Corrado", "para": "c17p012"},
+  {"name": "il vecchio", "who": "Antonio", "para": "c17p002"},
+  {"name": "quel ragazzaccio melenso", "who": "Proto", "para": "c17p002"},
+  {"name": "l'impertinente", "who": "Proto", "para": "c17p009"},
+  {"name": "la bella", "who": "Agnese", "para": "c17p011"},
+  {"name": "la signora", "who": "Agnese", "para": "c17p012"},
+  {"name": "la cameriera", "who": "Nina", "para": "c17p012"},
+  {"name": "la bruna Fanny", "who": "Fanny", "para": "c17p009"},
+  {"name": "lui", "who": "il protettore di Agnese", "para": "c17p100"},
+  {"name": "il mio innamorato", "who": "Corrado", "para": "c17p082"}
+ ],
+ "reveals": [{"para": "c17p104", "what": "Il protettore ha preso tutto l'amore di Agnese: è il «vecchio avaro» di c16p039, e lo conferma il suo modo di mantenerla"}],
+ "knowledge": [
+  {"para": "c17p077", "who": "Agnese", "act": "knows", "what": "Corrado ha pianto con la bocca in un cuscino dopo la prima visita"},
+  {"para": "c17p082", "who": "Agnese", "act": "knows", "what": "il portinaio vede Corrado come l'innamorato di Agnese"},
+  {"para": "c17p100", "who": "Corrado", "act": "does not know", "what": "il nome del protettore di Agnese"},
+  {"para": "c17p072", "who": "Corrado", "act": "learns", "what": "Agnese non è innamorata di lui, come ha creduto per un momento"}
+ ],
+ "secrets": [
+  {"para": "c17p030", "what": "Agnese manda via la cameriera e bacia Corrado", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c17p009", "who": "Fanny", "change": "lascia il posto di innamorata: quel posto è vuoto da almeno otto giorni"}
+ ],
+ "recalls": [
+  {"para": "c17p077", "who": "Agnese", "of": "la prima visita di Corrado: tornato a casa, si è buttato sul divano", "says": "ha pianto colla bocca in un cuscino"},
+  {"para": "c17p073", "who": "Agnese", "of": "il bacio dato da lei a Corrado poco prima", "says": "Corrado ha impallidito a uno dei suoi baci"}
+ ],
+ "threads": [
+  {"para": "c17p100", "act": "opens", "what": "il nome del protettore, non detto"},
+  {"para": "c17p110", "act": "opens", "what": "se Agnese amerà Corrado: «Non mi ama ancora!»"},
+  {"para": "c17p079", "act": "opens", "what": "che cosa penserà Grazietta della frequentazione di Corrado e Agnese"},
+  {"para": "c17p077", "act": "opens", "what": "la proposta di amicizia di Agnese, con le stagioni «marzo porterà le primule…»"}
+ ],
+ "unshown": [
+  {"para": "c17p073", "what": "il bacio che Agnese ha dato alla sua Grazietta, nell'ora in cui si è creduta un'altra donna"},
+  {"para": "c17p082", "what": "le tre visite precedenti di Corrado in via Solferino"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "esclamazioni, frasi a metà, ironia impacciata; si ripete e ripete le parole di Agnese come un'eco"},
+  {"who": "Agnese", "traits": "ironia leggera, frasi brevi e spiritose, civetteria e sfida; dà del voi a Corrado"},
+  {"who": "Proto", "traits": "battute colloquiali e beffarde, insolenti verso Antonio"},
+  {"who": "Antonio", "traits": "severo e formale; «Canaglia, tu finirai male»"},
+  {"who": "Nina", "traits": "poche parole, per lo più risate"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c17p077", "what": "giacinti già in fiore nella stanza (c17p011), ma Agnese promette giacinti primaticci solo a dicembre: la stagione del racconto non è chiara"}
+ ]}

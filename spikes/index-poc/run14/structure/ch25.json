@@ -1,0 +1,66 @@
+{"chapter": "c25", "title": "1. Maggio.",
+ "pov": "terza persona, narratore che segue Corrado (con commenti diretti al lettore, 'noi')",
+ "pov_slips": [
+  {"para": "c25p014", "what": "il narratore riferisce il pensiero di Agnese ('Agnese aveva pensato'), che Corrado non può conoscere"},
+  {"para": "c25p015", "what": "i pensieri di Agnese, sulla rinuncia all'amore di Grazietta, sono riportati dall'interno"}
+ ],
+ "segments": [
+  {"paras": "c25p001-c25p002", "mode": "real", "note": "la notte insonne di Corrado e le riflessioni sull'età"},
+  {"paras": "c25p003", "mode": "imagined", "note": "la voce interiore di Corrado che parla come una persona"},
+  {"paras": "c25p004-c25p009", "mode": "real", "note": "il biglietto MAGGIO I e la risposta FORSE"},
+  {"paras": "c25p010", "mode": "imagined", "note": "la voce interiore torna, quasi con le stesse parole di c25p003"},
+  {"paras": "c25p011-c25p013", "mode": "real", "note": "la passeggiata e la visita a Grazietta"},
+  {"paras": "c25p014-c25p015", "mode": "imagined", "note": "pensieri di Agnese riferiti dal narratore"},
+  {"paras": "c25p016", "mode": "real", "note": "il giorno dopo, Corrado non viene"}
+ ],
+ "when": {"anchor": "il primo di maggio ('Benvenuto Maggio', 'MAGGIO I'); il giorno seguente ('venne il domani'); il giorno dopo ancora ('anche il domani non venne')", "relative": ["Il capitolo viene dopo la gita di fine aprile (c24), quando Corrado aveva promesso di parlare a Grazietta e di dare una risposta 'in maggio'", "Corrado passa il pomeriggio dalla casa di Agnese e da Grazietta, prima di essere rifiutato o accolto (FORSE)"]},
+ "names": [
+  {"name": "la voce interiore", "who": "unknown", "para": "c25p003"},
+  {"name": "una voce", "who": "la voce interiore", "para": "c25p002"},
+  {"name": "il suo Mario", "who": "Mario", "para": "c25p011"},
+  {"name": "mia sorella", "who": "Grazietta", "para": "c25p015"},
+  {"name": "signorina", "who": "Grazietta", "para": "c25p012"},
+  {"name": "fattorino", "who": "unknown", "para": "c25p006"}
+ ],
+ "reveals": [
+  {"para": "c25p015", "what": "Agnese ammette il proprio amore per Corrado e che Grazietta è sua sorella; la rinuncia è già decisa da lei, il che cambia la lettura delle scene di c24 in cui arrossisce"},
+  {"para": "c25p011", "what": "Mario, il 'suo Mario' di cui Grazietta parla, è con ogni probabilità il pittore che vuole sposarla"}
+ ],
+ "knowledge": [
+  {"para": "c25p003", "who": "la voce interiore", "act": "knows", "what": "il passato di Corrado, le sue tentazioni e i frutti bacati"},
+  {"para": "c25p011", "who": "Corrado", "act": "learns", "what": "i progressi di Mario, di cui Grazietta gli parla"},
+  {"para": "c25p013", "who": "Corrado", "act": "does not know", "what": "che cosa pensi Agnese"},
+  {"para": "c25p015", "who": "Agnese", "act": "knows", "what": "che il suo amore comporta la rinuncia a quello di Grazietta"},
+  {"para": "c25p015", "who": "Agnese", "act": "acts on", "what": "aspetta che Corrado venga il giorno dopo, invece di scegliere ora"}
+ ],
+ "secrets": [
+  {"para": "c25p006", "what": "Corrado scrive MAGGIO I e lo manda ad Agnese per mezzo di un fattorino", "seen_by": ["fattorino"]}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c25p003", "who": "la voce interiore", "of": "la vita passata di Corrado", "says": "non ha mai resistito alla seduzione; ha ceduto a tentazioni volgari riluttante"}
+ ],
+ "threads": [
+  {"para": "c25p006", "act": "opens", "what": "il biglietto MAGGIO I, cui Agnese deve rispondere"},
+  {"para": "c25p007", "act": "closes", "what": "il biglietto MAGGIO I ha ricevuto la risposta 'FORSE', che però non decide nulla"},
+  {"para": "c25p015", "act": "opens", "what": "Agnese attende che Corrado venga il giorno dopo a chiarire"},
+  {"para": "c25p016", "act": "opens", "what": "la visita attesa da Agnese non avviene"}
+ ],
+ "unshown": [
+  {"para": "c25p013", "what": "l'incontro tra Corrado e Agnese, cui si allude come già avvenuto (il biglietto e la passeggiata di c24)"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "pensieri lunghi e tormentati, con sofismi e riferimenti statistici; in dialogo interiore cerca giustificazioni"},
+  {"who": "la voce interiore", "traits": "tono severo e aforistico, con allusioni letterarie ('A, B, C') e domande retoriche"},
+  {"who": "Agnese", "traits": "risposte minime, quasi un'unica parola ('FORSE')"},
+  {"who": "narratore", "traits": "ironico, con interventi diretti al lettore ('noi') e riflessioni sulla statistica"}
+ ],
+ "draft": [
+  {"para": "c25p010", "what": "passo quasi identico a c25p003, ripetuto come se fosse una nuova voce"}
+ ],
+ "oddities": [
+  {"para": "c25p001", "what": "il capitolo si intitola '1. Maggio.' mentre il precedente usa numeri romani ('XXV.'): la numerazione non è coerente"},
+  {"para": "c25p001", "what": "il narratore dice che 'tutti ve ne danno trentasette' (Corrado dimostra trentasette anni): il rapporto con l'età reale è ambiguo"},
+  {"para": "c25p011", "what": "Corrado si dirige alla casa di Agnese, ma si ferma davanti a Grazietta; la visita alla sorella è voluta o no?"},
+  {"para": "c25p016", "what": "Agnese dice 'Non viene, oggi non verrà', mentre c25p011 mostra Corrado passare davanti a casa sua quello stesso giorno"}
+ ]}

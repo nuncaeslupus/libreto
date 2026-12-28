@@ -1,0 +1,60 @@
+{"chapter": "c02",
+ "title": "# II.",
+ "pov": "terza persona; narratore esterno, con sguardo più vicino a Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c02p001-c02p026", "mode": "real", "note": "dialogo di cena: Corrado si annoia e Aniceto offre la sua casa"},
+  {"paras": "c02p027-c02p027", "mode": "told", "note": "racconto di Corrado del ritorno a casa una notte, con la fantasia che gli ritorna"},
+  {"paras": "c02p028-c02p102", "mode": "real", "note": "discussione sul matrimonio, sul romanzo e sull'età"},
+  {"paras": "c02p103-c02p103", "mode": "imagined", "note": "il sogno di Domenico, immaginato da Corrado ad occhi aperti"},
+  {"paras": "c02p104-c02p106", "mode": "real", "note": "gli amici chiedono il sogno di Domenico; il capitolo finisce lì"}
+ ],
+ "when": {"anchor": "la stessa sera della cena del capitolo I; 'sette anni, nove mesi e diciannove giorni' dal pericolo di Corrado",
+          "relative": ["Il capitolo segue direttamente la cena del capitolo I, nella stessa sera."]},
+ "names": [
+  {"name": "il vecchio Antonio", "who": "Antonio", "para": "c02p027"},
+  {"name": "il portinaio", "who": "unknown", "para": "c02p027"},
+  {"name": "la buon'anima del droghiere", "who": "il padre di Aniceto", "para": "c02p010"},
+  {"name": "il Domenichino", "who": "Domenico", "para": "c02p005"},
+  {"name": "l'anfitrione", "who": "Corrado", "para": "c02p003"},
+  {"name": "il signorino", "who": "Felice", "para": "c02p074"},
+  {"name": "Felicino", "who": "Felice", "para": "c02p077"}
+ ],
+ "reveals": [
+  {"para": "c02p020", "what": "Corrado dice che la casa e i mobili non gli costano nulla e non sono suoi: la sua ricchezza si rivela dipendente da altri"}
+ ],
+ "knowledge": [
+  {"para": "c02p031", "who": "Aniceto", "act": "knows", "what": "sospetta che Corrado nasconda qualcosa, realtà o fantasima"},
+  {"para": "c02p103", "who": "Corrado", "act": "knows", "what": "dice di conoscere il sogno di Domenico, che in realtà sta immaginando"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c02p093", "who": "Corrado", "change": "supera un pericolo di morte"}
+ ],
+ "recalls": [
+  {"para": "c02p007", "who": "Corrado", "of": "le volte in cui ha offerto la sua casa ad Aniceto", "says": "Aniceto lo ha lasciato dire cento volte: la mia casa è la tua"},
+  {"para": "c02p027", "who": "Corrado", "of": "il ritorno a casa una notte, dopo aver dimenticato la chiave", "says": "il portinaio si scusa, trema di freddo e gli dà la buona notte; le stanze gli sembrano ostili"}
+ ],
+ "threads": [
+  {"para": "c02p094", "act": "opens", "what": "la proposta di Aniceto: Corrado dovrebbe scrivere un romanzo"},
+  {"para": "c02p101", "act": "opens", "what": "il romanzo di Corrado, già a buon punto nella sua testa"},
+  {"para": "c02p103", "act": "opens", "what": "il sogno di Domenico, immaginato da Corrado e chiesto dagli amici"},
+  {"para": "c02p042", "act": "closes", "what": "la domanda di Felice: C'è un ma? Aniceto risponde con il matrimonio per paura"},
+  {"para": "c02p076", "act": "closes", "what": "la domanda di Felice sul perché Corrado non ride: Corrado risponde"}
+ ],
+ "unshown": [
+  {"para": "c02p093", "what": "un pericolo di morte passato sette anni fa, che il testo non mostra"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "parla strascicando, con ironia cupa; frasi lunghe e sospese; dice spesso mi annoio"},
+  {"who": "Aniceto", "traits": "solenne e pomposo; bisticci; si rivolge agli amici come vecchio mio"},
+  {"who": "Felice", "traits": "petulante; si alza in piedi per parlare; chiamato Felicino"},
+  {"who": "Filiberto", "traits": "beffardo; esclamazioni come Baje!"},
+  {"who": "Barbara", "traits": "sarcastica e breve"},
+  {"who": "Fanny", "traits": "frasi spezzate da puntini; cerca parole che non trova"},
+  {"who": "Domenico", "traits": "laconico, sbadiglia, risponde con poche parole"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c02p072", "what": "la battuta Ventidue non sono venti segue la replica di Felice, ma non è chiaro chi parli: la voce non è marcata"}
+ ]}

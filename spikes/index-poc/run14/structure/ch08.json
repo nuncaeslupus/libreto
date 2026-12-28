@@ -1,0 +1,61 @@
+{"chapter": "c08",
+ "title": "# VIII.",
+ "pov": "terza persona, dal punto di vista di Corrado",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c08p001-c08p021", "mode": "real", "note": "Antonio riferisce le visite ai portinai: via del Conservatorio, via dei Fiori Chiari, via dell'Orso"},
+  {"paras": "c08p022-c08p037", "mode": "real", "note": "Corrado ragiona da solo dopo la visita a via dell'Orso"},
+  {"paras": "c08p038-c08p041", "mode": "imagined", "note": "visione di Grazietta con i capelli sciolti; voce interiore che parla del mazzolino"},
+  {"paras": "c08p042-c08p056", "mode": "real", "note": "Corrado in via Solferino 9; la donna che appare non è Grazietta"}
+ ],
+ "when": {"anchor": "Felicita Garulli morta 'da più d'un mese'; Grazietta in via dell'Orso 'da poco più d'un mese', lì 'otto giorni'; la madre morta il giorno 9",
+          "relative": ["Il capitolo segue direttamente c07 nella stessa giornata: Antonio torna con le informazioni e Corrado va a via Solferino."]},
+ "names": [
+  {"name": "il gobbetto", "who": "il portinaio di via dei Fiori Chiari", "para": "c08p012"},
+  {"name": "la biondina", "who": "Grazietta", "para": "c08p012"},
+  {"name": "la Biondina", "who": "Grazietta", "para": "c08p033"},
+  {"name": "Agnese", "who": "unknown", "para": "c08p033"},
+  {"name": "la signora Agnese", "who": "unknown", "para": "c08p043"},
+  {"name": "un signore vecchiotto", "who": "unknown", "para": "c08p029"},
+  {"name": "il portinaio gobbo", "who": "il gobbetto", "para": "c08p012"}
+ ],
+ "reveals": [
+  {"para": "c08p029", "what": "Grazietta ha avuto qualcuno che ha pagato per lei: un signore vecchiotto ha pagato il mese in via dell'Orso"},
+  {"para": "c08p033", "what": "Grazietta forse era chiamata Agnese, e le sue cose sono ora in via Solferino N. 9"}
+ ],
+ "knowledge": [
+  {"para": "c08p037", "who": "Corrado", "act": "does not know", "what": "non sa se Agnese sia Grazietta"},
+  {"para": "c08p041", "who": "Corrado", "act": "acts on", "what": "decide di andare in via Solferino N. 9, credendo che le viole siano un invito di Grazietta"},
+  {"para": "c08p012", "who": "Antonio", "act": "learns", "what": "apprende dal gobbetto che Valeria Nobili è sepolta fuori mura"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c08p008", "who": "Felicita Garulli", "change": "dies"},
+  {"para": "c08p012", "who": "Valeria Nobili", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c08p029", "who": "la portinaia di via dell'Orso", "of": "il soggiorno di Grazietta in via dell'Orso", "says": "è stata otto giorni, poi se n'è andata; un signore vecchiotto ha pagato il mese"}
+ ],
+ "threads": [
+  {"para": "c08p029", "act": "opens", "what": "chi è il signore vecchiotto che ha pagato?"},
+  {"para": "c08p031", "act": "opens", "what": "il cassone con la roba di Grazietta, ora in via Solferino N. 9"},
+  {"para": "c08p033", "act": "opens", "what": "il nome Agnese: Grazietta o un'altra?"},
+  {"para": "c08p041", "act": "opens", "what": "la visita a via Solferino N. 9"},
+  {"para": "c08p056", "act": "closes", "what": "la donna di via Solferino non è Grazietta"},
+  {"para": "c08p008", "act": "closes", "what": "l'indagine su Felicita Garulli: è morta"}
+ ],
+ "unshown": [
+  {"para": "c08p022", "what": "il sacrificio dei capelli di Grazietta, visto solo nel sogno raccontato in c03"}
+ ],
+ "voice": [
+  {"who": "Antonio", "traits": "passivo, da caporale; riferisce con brevità; si offende in silenzio"},
+  {"who": "la portinaia di via del Conservatorio", "traits": "brusca; risposte asciutte, non accompagnate da gesti"},
+  {"who": "il gobbetto", "traits": "beffardo e pungente; allusioni alla biondina"},
+  {"who": "la portinaia di via dell'Orso", "traits": "voce di toro; sorriso malizioso; ironia"},
+  {"who": "Corrado", "traits": "agitato; monologo interiore con domande e risposte; fino a trovarsi davanti a una sconosciuta"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c08p008", "what": "il numero di via del Conservatorio è N. 16 qui, mentre c07p031 e c07p071 indicano N. 10 per Felicita Garulli"},
+  {"para": "c08p033", "what": "il nome Agnese compare per Grazietta, mentre una donna di via Solferino si chiama anche Agnese: il testo non chiarisce"}
+ ]}

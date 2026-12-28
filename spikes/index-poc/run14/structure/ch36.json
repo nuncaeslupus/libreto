@@ -1,0 +1,79 @@
+{"chapter": "c36", "title": "XXXVI. Vita nuova.",
+ "pov": "terza persona: Corrado",
+ "pov_slips": [],
+ "segments": [{"paras": "c36p001-c36p068", "mode": "real", "note": "narrazione al presente storico, nessun segno di sogno o lettera"}],
+ "when": {"anchor": "Dopo il tramonto (c36p021); una settimana, due, tre (c36p029); Corrado a quarantun'anno (c36p030); Grazietta già morta (c36p043-c36p044)",
+          "relative": ["Il capitolo accade dopo la partenza di Agnese (c36p023) e dopo la morte di Grazietta (c36p060), durante i mesi in cui Corrado frequenta gli amici; i matrimoni di Aniceto e Felice sono i fatti più recenti"]},
+ "names": [
+  {"name": "il conte", "who": "Corrado", "para": "c36p004"},
+  {"name": "signor conte", "who": "Corrado", "para": "c36p004"},
+  {"name": "signor Corrado", "who": "Corrado", "para": "c36p057"},
+  {"name": "Domenichino", "who": "Domenico", "para": "c36p062"},
+  {"name": "la sventatella", "who": "Fanny", "para": "c36p031"},
+  {"name": "Angiolino", "who": "Angelino", "para": "c36p067"},
+  {"name": "il nuovo amico", "who": "Angelino", "para": "c36p034"},
+  {"name": "la signora Valentina", "who": "Valentina", "para": "c36p046"},
+  {"name": "mamma Valentina", "who": "Valentina", "para": "c36p044"},
+  {"name": "la severa Martina", "who": "Martina", "para": "c36p063"},
+  {"name": "la bella", "who": "Agnese", "para": "c36p029"},
+  {"name": "la fanciulla", "who": "Grazietta", "para": "c36p044"},
+  {"name": "la Nina", "who": "Nina", "para": "c36p026"},
+  {"name": "una giovinetta", "who": "Nina", "para": "c36p026"},
+  {"name": "il vecchio sergente", "who": "Antonio", "para": "c36p008"}
+ ],
+ "reveals": [
+  {"para": "c36p060", "what": "Corrado ammette di aver causato la morte di Grazietta («ho fatto morire Grazietta più presto»), mentre il resto del capitolo lo mostra come vittima della sciagura"}
+ ],
+ "knowledge": [
+  {"para": "c36p019", "who": "Corrado", "act": "acts on", "what": "Corrado non crede alle parole di Agnese e decide di andare da lei il giorno dopo"},
+  {"para": "c36p023", "who": "Corrado", "act": "learns", "what": "Agnese è partita con il treno delle 7 e 35"},
+  {"para": "c36p025", "who": "Corrado", "act": "does not know", "what": "la destinazione di Agnese"},
+  {"para": "c36p027", "who": "Corrado", "act": "knows", "what": "chi è Nina"},
+  {"para": "c36p029", "who": "Corrado", "act": "does not know", "what": "dove sia Agnese e perché non scriva"},
+  {"para": "c36p043", "who": "Filiberto", "act": "learns", "what": "la sciagura di Corrado e Grazietta è nota a tutti"},
+  {"para": "c36p052", "who": "Corrado", "act": "knows", "what": "Agnese sta bene"},
+  {"para": "c36p056", "who": "Corrado", "act": "does not know", "what": "perché Agnese non viaggi"},
+  {"para": "c36p064", "who": "Fanny", "act": "knows", "what": "la data delle nozze di Aniceto e Martina"}
+ ],
+ "secrets": [
+  {"para": "c36p044", "what": "Corrado va da solo alla tomba di Grazietta e vi scrive il suo nome con i ciottoli", "seen_by": []},
+  {"para": "c36p044", "what": "Corrado riapre a casa, da solo, lo scatolino d'argento con la ciocca di capelli di Grazietta", "seen_by": []},
+  {"para": "c36p021", "what": "Corrado passa di notte sotto le finestre di Agnese, senza farsi vedere", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c36p023", "who": "Agnese", "change": "leaves for good"},
+  {"para": "c36p033", "who": "Angelino", "change": "is wounded"},
+  {"para": "c36p063", "who": "Aniceto", "change": "marries"},
+  {"para": "c36p066", "who": "Felice", "change": "marries"},
+  {"para": "c36p044", "who": "Grazietta", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c36p044", "who": "Corrado", "of": "l'addio scritto sulla tomba di Grazietta", "says": "la prima lettera dell'addio era ancora intatta, poi i ciottoli sono stati disposti a mosaico per scrivere il nome"},
+  {"para": "c36p060", "who": "Corrado", "of": "la morte di Grazietta", "says": "lui l'ha fatta morire prima"},
+  {"para": "c36p043", "who": "il narratore", "of": "l'episodio di Grazietta", "says": "ha fatto male alle chiacchiere e nessuno osava scherzarci davanti al conte"}
+ ],
+ "threads": [
+  {"para": "c36p019", "act": "opens", "what": "Corrado promette a sé stesso di andare da Agnese il giorno dopo"},
+  {"para": "c36p029", "act": "closes", "what": "Corrado smette di aspettare una lettera da Agnese e mette il cuore in pace"},
+  {"para": "c36p039", "act": "opens", "what": "la frase di Angelino sul «Corrado» che va a scrivere «addio!» coi sassolini sopra una fossa"},
+  {"para": "c36p051", "act": "opens", "what": "la domanda di Valentina su dove si trova Agnese, rimasta senza risposta"},
+  {"para": "c36p064", "act": "closes", "what": "il matrimonio di Aniceto e Martina è avvenuto"},
+  {"para": "c36p066", "act": "closes", "what": "Felice ha dato la notizia del suo matrimonio"}
+ ],
+ "unshown": [
+  {"para": "c36p043", "what": "l'episodio di Grazietta, già raccontato altrove"},
+  {"para": "c36p044", "what": "l'addio scritto da Corrado sulla tomba di Grazietta, già mostrato in precedenza"},
+  {"para": "c36p023", "what": "la partenza di Agnese e la sua lettera d'addio, già raccontate nei capitoli precedenti"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "ironico e sarcastico con gli amici; sentenzioso e dolente quando parla di Grazietta; dà del tu ad Angelino e del signor conte ai sottoposti"},
+  {"who": "Antonio", "traits": "parla in modo semplice e diretto, da ex sergente che riferisce con precisione"},
+  {"who": "Valentina", "traits": "malinconica e rassegnata; dà del lei a Corrado e usa frasi pacate e sentenziose"},
+  {"who": "Angelino", "traits": "giovane e sincero, con battute ironiche; dà del tu a Corrado"},
+  {"who": "Agnese", "traits": "parole brevi e dirette nel biglietto e nei saluti; dà del tu e del lei con freddezza"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c36p023", "what": "Il portinaio dice che Agnese partirà «mezz'ora al più», ma poi parte; la frase è ambigua tra partenza imminente e attesa"},
+  {"para": "c36p064", "what": "Fanny cita il giorno delle nozze di Aniceto, ma il testo non dà la data"}
+ ]}

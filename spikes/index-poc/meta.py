@@ -2,6 +2,8 @@
 
 usage: python3 meta.py <workdir> cast        -> cast-input.json
        python3 meta.py <workdir> dossiers    -> dossiers/*.md, sweep-batches.json (needs resolution.json)
+       python3 meta.py <workdir> ledgers     -> ledgers/*.md, ledger-batches.json: per person, in book order,
+                                            where they are, what they learn, know, see and say
        python3 meta.py <workdir> pairs       -> pairs.md: passages to set side by side (needs structure/)
 """
 import json, re, sys
@@ -235,5 +237,50 @@ def pairs(work, most=4):
     (work / "pairs.md").write_text(text, encoding="utf-8")
     print("pairs", {k: len(v) for k, v in out.items()}, "chars", len(text))
 
+def ledgers(work, size=BATCH):
+    """Who knows what, per person (code): the knowledge step reads these instead of the book."""
+    res = json.loads((work / "resolution.json").read_text(encoding="utf-8"))
+    who = {}
+    for e in res["entities"]:
+        if e.get("kind") == "person":
+            for ch, n in e["members"]:
+                who[(ch, n.lower())] = e["id"]
+    names = {e["id"]: e["name"] for e in res["entities"]}
+    rows = defaultdict(list)
+    def pid(ch, name):
+        return who.get((ch, (name or "").lower())) or next((v for (c, n), v in who.items() if c == ch and name and name.lower() in n), None)
+    for ch in chapters(work):
+        sc = ch["scene"]
+        for e in ch.get("cast", []):
+            i = pid(sc, e["name"])
+            if i: rows[i].append(f"{sc} | present")
+        for c in ch["claims"]:
+            i = pid(sc, c.get("said_by"))
+            if i and c.get("said_by") not in ("narrator", "narrador"):
+                rows[i].append(f"{c['para']} | says: {c['text']} «{c.get('quote', '')}»")
+        f = work / "structure" / f"ch{sc[1:]}.json"
+        s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+        for k in s.get("knowledge", []):
+            i = pid(sc, k.get("who"))
+            if i: rows[i].append(f"{k.get('para')} | {k.get('act')}: {k.get('what')}")
+        for k in s.get("secrets", []):
+            for n in k.get("seen_by", []):
+                i = pid(sc, n)
+                if i: rows[i].append(f"{k.get('para')} | sees (secret): {k.get('what')}")
+    d = work / "ledgers"; d.mkdir(exist_ok=True)
+    for old in d.glob("*.md"): old.unlink()
+    sizes = {}
+    for i, rs in rows.items():
+        if sum(r.endswith("present") for r in rs) < 2 and len(rs) < 6: continue  # walk-on parts
+        text = f"# {names[i]}\n\n" + "\n".join(rs) + "\n"
+        (d / f"{i}.md").write_text(text, encoding="utf-8"); sizes[i] = len(text)
+    batches, cur, n = [], [], 0
+    for i in sorted(sizes, key=sizes.get, reverse=True):
+        if cur and n + sizes[i] > size: batches.append(cur); cur, n = [], 0
+        cur.append(i); n += sizes[i]
+    if cur: batches.append(cur)
+    (work / "ledger-batches.json").write_text(json.dumps(batches, indent=0), encoding="utf-8")
+    print("ledgers", len(sizes), "batches", len(batches), "chars", sum(sizes.values()))
+
 if __name__ == "__main__":
-    {"cast": cast, "dossiers": dossiers, "pairs": pairs}[sys.argv[2]](Path(sys.argv[1]))
+    {"cast": cast, "dossiers": dossiers, "pairs": pairs, "ledgers": ledgers}[sys.argv[2]](Path(sys.argv[1]))

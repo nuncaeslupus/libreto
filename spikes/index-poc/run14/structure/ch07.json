@@ -1,0 +1,53 @@
+{"chapter": "c07",
+ "title": "# VII.",
+ "pov": "terza persona, dal punto di vista di Corrado; nell'ultima parte di Antonio e Proto in carrozza",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c07p001-c07p018", "mode": "real", "note": "Corrado legge i necrologi e trova una possibile madre"},
+  {"paras": "c07p013-c07p028", "mode": "told", "note": "testo dei necrologi, letto da Corrado e Antonio"},
+  {"paras": "c07p019-c07p059", "mode": "real", "note": "Corrado istruisce Antonio: andare dal portinaio, chiedere della figlia"},
+  {"paras": "c07p060-c07p071", "mode": "real", "note": "Antonio e Proto in carrozza verso via del Conservatorio"}
+ ],
+ "when": {"anchor": "Morti del giorno 9; numeri dal 10 al 15 gennaio letti da Corrado",
+          "relative": ["Il capitolo cerca la madre di Grazietta nei necrologi del giorno 9, data indicata da c06p026 ('il giorno successivo')."]},
+ "names": [
+  {"name": "la figliuola", "who": "la figlia di Valeria Nobili", "para": "c07p046"},
+  {"name": "il tiranno", "who": "Corrado", "para": "c07p062"},
+  {"name": "lo sbarbatello Proto", "who": "Proto", "para": "c07p063"},
+  {"name": "il padrone", "who": "Corrado", "para": "c07p015"}
+ ],
+ "reveals": [
+  {"para": "c07p015", "what": "Corrado crede che la madre della bionda sia Valeria Nobili, morta il giorno 9 in via dei Fiori Chiari: la figura della madre prende un nome e un indirizzo"}
+ ],
+ "knowledge": [
+  {"para": "c07p013", "who": "Corrado", "act": "learns", "what": "legge che Valeria Nobili è morta il giorno 9 in via dei Fiori Chiari"},
+  {"para": "c07p019", "who": "Corrado", "act": "acts on", "what": "manda Antonio a informarsi sulle defunte"},
+  {"para": "c07p049", "who": "Antonio", "act": "knows", "what": "sa che la figlia ha 17 anni"}
+ ],
+ "secrets": [
+  {"para": "c07p019", "what": "Corrado sceglie di non andare di persona e manda Antonio, con una scusa", "seen_by": ["Antonio"]}
+ ],
+ "states": [
+  {"para": "c07p013", "who": "Valeria Nobili", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c07p068", "who": "Proto", "of": "il rifiuto di Antonio di fare il cocchiere", "says": "avrebbe dovuto radersi i mustacchi per accettare la carica; non ha avuto il coraggio"}
+ ],
+ "threads": [
+  {"para": "c07p019", "act": "opens", "what": "l'indagine di Antonio su Valeria Nobili e sua figlia"},
+  {"para": "c07p035", "act": "opens", "what": "chiedere al portinaio di via dei Fiori Chiari se Valeria Nobili vi abita"},
+  {"para": "c07p046", "act": "opens", "what": "La figliuola c'è proprio?"},
+  {"para": "c07p028", "act": "closes", "what": "la ricerca nei necrologi del giorno 9: manco male, è finito"}
+ ],
+ "unshown": [
+  {"para": "c07p002", "what": "la cantonata dove Corrado si è fermato, già mostrata in c06p051 e non rivista qui"}
+ ],
+ "voice": [
+  {"who": "Corrado", "traits": "imperioso e laconico; chiama Antonio vecchio mio; usa il tono del padrone che fa un favore"},
+  {"who": "Antonio", "traits": "deferente con formule (sissignore); ironico nei sospiri; parla di sé come vecchio con capelli bianchi"},
+  {"who": "Proto", "traits": "vanitoso; si compiace della guida; chiama Antonio con affetto ironico; battute sul vestito"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c07p049", "what": "Antonio sa che la figlia ha 17 anni, ma il testo non dice da dove: il necrologio non ne parla"}
+ ]}

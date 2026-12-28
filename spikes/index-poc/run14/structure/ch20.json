@@ -1,0 +1,82 @@
+{"chapter": "c20", "title": "XX.",
+ "pov": "third person, close to il conte Germinati (Corrado)",
+ "pov_slips": [
+  {"para": "c20p024", "what": "Non credendosi osservata, ella canticchiava fra sè: the narrator knows Grazietta believes herself unobserved, which Corrado, watching from hiding, cannot know"}
+ ],
+ "segments": [
+  {"paras": "c20p001-c20p130", "mode": "real", "note": "one continuous scene: a Sunday morning in March, the garden bed, then the midday meal; no dream, memory or letter marker"},
+  {"paras": "c20p107-c20p109", "mode": "told", "note": "Grazietta reports what the canary Mario says and does each morning"}
+ ],
+ "when": {"anchor": "'è domenica' (c20p006); 'Una domenica' (c20p004); 'una tepida brezzolina di marzo' (c20p004); 'Sono le dodici' at the twelfth stroke (c20p080); Grazietta 'Hai sedici anni' (c20p068)",
+          "relative": ["happens on a Sunday in March, morning to midday; Valentina misses mass that morning (c20p081), so the scene falls during the hour the mass would have been said", "after the bed is laid out earlier (c20p002, c20p130 'dopo di aver piantato la magnifica aiuola'), and before the meal with Agnese"]},
+ "names": [
+  {"name": "il signor conte", "who": "il conte Germinati", "para": "c20p001"},
+  {"name": "Corrado", "who": "il conte Germinati", "para": "c20p003"},
+  {"name": "il cavaliere", "who": "il conte Germinati", "para": "c20p118"},
+  {"name": "il conte Germinati", "who": "il conte Germinati", "para": "c20p118"},
+  {"name": "la signora Valentina", "who": "signora Valentina", "para": "c20p004"},
+  {"name": "mamma Valentina", "who": "signora Valentina", "para": "c20p049"},
+  {"name": "la buona donna", "who": "signora Valentina", "para": "c20p020"},
+  {"name": "la mamma", "who": "signora Valentina", "para": "c20p110"},
+  {"name": "Grazietta", "who": "Grazietta", "para": "c20p014"},
+  {"name": "la fanciulla", "who": "Grazietta", "para": "c20p018"},
+  {"name": "la signorina", "who": "Grazietta", "para": "c20p083"},
+  {"name": "la sorella", "who": "Agnese", "para": "c20p127"},
+  {"name": "la bella donna", "who": "Agnese", "para": "c20p128"},
+  {"name": "Agnese", "who": "Agnese", "para": "c20p127"},
+  {"name": "mamma Teresa", "who": "Teresa", "para": "c20p067"},
+  {"name": "Mario", "who": "a canary belonging to signora Valentina", "para": "c20p104"},
+  {"name": "l'ortolano", "who": "a gardener, not named", "para": "c20p002"},
+  {"name": "il Padre Eterno", "who": "figure of speech, not a character", "para": "c20p006"}
+ ],
+ "reveals": [
+  {"para": "c20p117", "what": "Grazietta knows that signora Valentina gives secret lessons to Mario, and pretends not to know; the bird's speech in c20p105-c20p109 is therefore not only the bird's own"}
+ ],
+ "knowledge": [
+  {"para": "c20p117", "who": "Grazietta", "act": "knows", "what": "Valentina's secret lessons to Mario (Mario told her everything)"},
+  {"para": "c20p117", "who": "Grazietta", "act": "knows", "what": "Valentina is preparing a surprise for her (she pretends not to know)"},
+  {"para": "c20p006", "who": "il conte Germinati", "act": "acts on", "what": "plans a story for the gardener: the bed was made by the Padre Eterno"},
+  {"para": "c20p037", "who": "il conte Germinati", "act": "does not know", "what": "what flower elisium odoratum is"},
+  {"para": "c20p085", "who": "il conte Germinati", "act": "acts on", "what": "asks Grazietta to invite him to lunch"},
+  {"para": "c20p074", "who": "Grazietta", "act": "does not know", "what": "she can no longer picture her dead mother's face"}
+ ],
+ "secrets": [
+  {"para": "c20p025", "what": "Corrado hides and changes his voice to watch Grazietta leap the path", "seen_by": ["Grazietta"]},
+  {"para": "c20p063", "what": "Grazietta weeps alone in her room, face in her hands", "seen_by": ["signora Valentina", "il conte Germinati"]},
+  {"para": "c20p115", "what": "signora Valentina gives secret lessons to Mario, the canary", "seen_by": ["Mario", "Grazietta"]}
+ ],
+ "states": [
+  {"para": "c20p048", "who": "il rododendro", "change": "is moved from its pot into the bed"},
+  {"para": "c20p068", "who": "Teresa", "change": "dies (already dead, referred to by Valentina)"},
+  {"para": "c20p129", "who": "il conte Germinati", "change": "loses his appetite for a moment (contrast with c20p124, 'Sempre')"}
+ ],
+ "recalls": [
+  {"para": "c20p109", "who": "Grazietta", "of": "Mario's morning calls", "says": "Mario calls her every morning: 'Grazietta! buone nuove! il buio è scomparso... svegliati Grazietta, ecco il sole!' until she wakes"},
+  {"para": "c20p074", "who": "Grazietta", "of": "her mother Teresa", "says": "when she laughs and plays, her mother's smiling face appears before her, and she cannot picture her mother when she tries"}
+ ],
+ "threads": [
+  {"para": "c20p006", "act": "opens", "what": "the surprise for the gardener: tomorrow he will be told the Padre Eterno made the bed"},
+  {"para": "c20p036", "act": "opens", "what": "question: which flower is the elisium odoratum (left unanswered)"},
+  {"para": "c20p083", "act": "opens", "what": "Corrado asks Grazietta to invite him to lunch"},
+  {"para": "c20p092", "act": "closes", "what": "the lunch invitation is accepted"},
+  {"para": "c20p103", "act": "opens", "what": "Grazietta promises to confide a secret and asks Corrado to remind her"},
+  {"para": "c20p113", "act": "closes", "what": "the secret is revealed: it belongs to signora Valentina (lessons to Mario)"},
+  {"para": "c20p117", "act": "opens", "what": "Valentina's planned surprise for Grazietta, which Grazietta pretends not to know about"},
+  {"para": "c20p126", "act": "opens", "what": "Agnese's unexpected arrival at the table, not yet explained"},
+  {"para": "c20p052", "act": "closes", "what": "the planting of the bed is finished"}
+ ],
+ "unshown": [
+  {"para": "c20p002", "what": "the pavilion and the walk were already built before this scene, as the gardener had laid them out"},
+  {"para": "c20p068", "what": "Teresa's death, which Valentina refers to as already past"},
+  {"para": "c20p130", "what": "the planting of the 'magnifica aiuola', told to Agnese as already done"}
+ ],
+ "voice": [
+  {"who": "il conte Germinati", "traits": "formal 'lei' to Valentina and Grazietta; teasing and theatrical; jokes with exaggerated terms ('sussiego', 'tutti e due'); quick to change tone to elegy and back"},
+  {"who": "signora Valentina", "traits": "plain, proverbial, dry humour ('non si fa così', 'bisogna spezzare il vaso'); calls Grazietta 'figliuola mia'; refers to the mass and to food practically"},
+  {"who": "Grazietta", "traits": "playful and childlike, quick changes of mood, short direct sentences; calls Valentina 'mamma Valentina' and asks questions of the garden ('Quanti giri fanno?')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c20p124", "what": "Corrado says he always has an appetite ('Sempre'), then c20p129 says he has lost it: a contradiction within the chapter"},
+  {"para": "c20p055", "what": "the narrator says the colour contrast Corrado describes exists only in his imagination, and the flower heights are given as inches (petunie three inches, tageti just over two); the contrast is an intended exaggeration, not an error"}
+ ]}
