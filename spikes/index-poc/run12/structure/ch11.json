@@ -1,0 +1,91 @@
+{"chapter": "c11", "title": "Después del entierro",
+ "pov": "third person, close on Inés",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c11p001-c11p007", "mode": "real", "note": "wake at La Garza after the Wednesday burial"},
+  {"paras": "c11p008-c11p016", "mode": "told", "note": "Chelo retells the afternoon of the Pazos; Bruno retells the fall into the caño"},
+  {"paras": "c11p017-c11p026", "mode": "real", "note": "Tomás and Rosa talk outside, Inés listens from the door"},
+  {"paras": "c11p029", "mode": "dream", "note": "Inés says the collapse and the water from the sky were only a dream; the grandmother swimming with gills is wished, not real"},
+  {"paras": "c11p031-c11p032", "mode": "memory", "note": "Inés in the back room tries to recall the grandmother's last words; then unanchored memories come back"},
+  {"paras": "c11p033-c11p038", "mode": "real", "note": "night in the house, dishes, Rosa and Tomás drinking, the stopped clock"}
+ ],
+ "when": {"anchor": "el miércoles (entierro); 'a media tarde' y 'al anochecer' del mismo día; 'a las nueve y diez' en el reloj parado",
+          "relative": ["after the burial of Remedios Quiroga and the wake that follows, the same day; the next day is not shown", "the Pazos afternoon is earlier, told only by Chelo; the caño fall is earlier, told only by Bruno"]},
+ "names": [
+  {"name": "la difunta", "who": "Remedios Quiroga", "para": "c11p002"},
+  {"name": "la abuela", "who": "Remedios Quiroga (strongly implied: the chapter links the funeral, the house and the grandmother; never stated outright)", "para": "c11p029"},
+  {"name": "Lema", "who": "Tomás Lema", "para": "c11p002"},
+  {"name": "tu hermano", "who": "Tomás Lema (said by Chelo; Rosa's 'tu hermano' in c11p035 confirms it)", "para": "c11p010"},
+  {"name": "la tía", "who": "Rosa", "para": "c11p019"},
+  {"name": "el párroco", "who": "el cura", "para": "c11p002"},
+  {"name": "el niño", "who": "Bruno", "para": "c11p015"},
+  {"name": "el Pazos", "who": "Pazos", "para": "c11p008"},
+  {"name": "la gansa", "who": "Capitana", "para": "c11p027"},
+  {"name": "esa bicha", "who": "Capitana", "para": "c11p028"},
+  {"name": "los primos de tierra firme", "who": "unknown", "para": "c11p013"}
+ ],
+ "reveals": [
+  {"para": "c11p021", "what": "Rosa hid a sealed brown envelope behind San Telmo; Tomás knows it, and Inés did not know of it"},
+  {"para": "c11p010", "what": "Inés's behaviour at the Pazos afternoon: she showed the plan was upside down, said no, and Tomás walked out"},
+  {"para": "c11p031", "what": "Inés's last words to the grandmother were small and unremembered; the grandmother's last sentence to Inés is lost to her"}
+ ],
+ "knowledge": [
+  {"para": "c11p021", "who": "Tomás Lema", "act": "knows", "what": "the sealed brown envelope Rosa hid behind San Telmo"},
+  {"para": "c11p022", "who": "Rosa", "act": "learns", "what": "that Inés overheard the talk at the door"},
+  {"para": "c11p023", "who": "Inés", "act": "does not know", "what": "what envelope is meant"},
+  {"para": "c11p024", "who": "Inés", "act": "does not know", "what": "what envelope is meant (Rosa's reply: ask her)"},
+  {"para": "c11p026", "who": "Tomás Lema", "act": "acts on", "what": "deflects with 'cosas de la casa' to hide the envelope"},
+  {"para": "c11p010", "who": "Chelo", "act": "knows", "what": "what Inés did at the Pazos afternoon"},
+  {"para": "c11p035", "who": "Rosa", "act": "knows", "what": "that Tomás has drunk"}
+ ],
+ "secrets": [
+  {"para": "c11p021", "what": "sealed brown envelope hidden behind San Telmo", "seen_by": ["Rosa (hid it)", "Tomás Lema (knows of it)"]},
+  {"para": "c11p018", "what": "Tomás and Rosa talk privately outside at the door", "seen_by": ["Tomás Lema", "Rosa", "Inés (listening from behind, unseen by them at first)"]},
+  {"para": "c11p031", "what": "Inés alone in the back room, without light", "seen_by": ["Inés"]}
+ ],
+ "states": [
+  {"para": "c11p001", "who": "Remedios Quiroga", "change": "is buried (her death is before the chapter)"},
+  {"para": "c11p033", "who": "fuelle", "change": "stops; the breathing sound in the house is gone"},
+  {"para": "c11p038", "who": "reloj del rellano", "change": "is stopped at nine-ten; nobody has wound it"}
+ ],
+ "recalls": [
+  {"para": "c11p010", "who": "Chelo", "of": "the Pazos afternoon", "says": "Inés said the plan was upside down, then said no; Tomás left slamming the door; Pazos drank the wine alone with her"},
+  {"para": "c11p014", "who": "Bruno", "of": "the fall into the caño", "says": "he fell and sank to the bottom; Inés jumped in with her coat and pulled him out"},
+  {"para": "c11p015", "who": "Inés", "of": "the rescue at the caño", "says": "the cold water up her arms; the weight of the child she lifted onto the boards"},
+  {"para": "c11p029", "who": "Inés", "of": "a dream: the collapse, water from the sky, the grandmother swimming with gills", "says": "she takes them as dream"},
+  {"para": "c11p032", "who": "Inés", "of": "the grandmother at home", "says": "biting thread, saying milk must be watched, eating olives at three in the morning and ordering silence"}
+ ],
+ "threads": [
+  {"para": "c11p006", "act": "opens", "what": "the thread of cotton bought in a storm, still unused in the sewing basket; Rosa offers to take it on account"},
+  {"para": "c11p021", "act": "opens", "what": "the sealed brown envelope behind San Telmo"},
+  {"para": "c11p010", "act": "opens", "what": "the Pazos afternoon and what Inés did; Chelo's recall is partial"},
+  {"para": "c11p029", "act": "opens", "what": "the torre de la ermita with its new rope, described with care"},
+  {"para": "c11p030", "act": "opens", "what": "fourteen notches on the arm of the silla de enea, cut with a sharp blade; their count is unknown"},
+  {"para": "c11p031", "act": "opens", "what": "the grandmother's last sentence to Inés, which she cannot recall"},
+  {"para": "c11p031", "act": "opens", "what": "the chain (cadena) in Inés's fingers"},
+  {"para": "c11p038", "act": "opens", "what": "the stopped clock nobody wants to wind"}
+ ],
+ "unshown": [
+  {"para": "c11p021", "what": "the time Rosa was made to kneel at the reclinatorio in front of everyone"},
+  {"para": "c11p005", "what": "the year Remedios hid a deserter (or traveller) in the pantry, told only by the guests"},
+  {"para": "c11p006", "what": "the storm crossing to buy sewing thread, which Remedios made Lema row"},
+  {"para": "c11p031", "what": "the grandmother's last words to Inés, which Inés cannot recall"}
+ ],
+ "voice": [
+  {"who": "Chelo", "traits": "warm, teasing, a little drunk; short clipped lines; wry remarks ('the same wine in both cases')"},
+  {"who": "Tomás Lema", "traits": "terse; few words; 'Te lo digo en serio, tía'; plays the storyteller at the wake"},
+  {"who": "Lema", "traits": "storyteller at the table: loud, fond, mocking the dead woman affectionately"},
+  {"who": "Rosa", "traits": "evasive and curt; 'No sé de qué me hablas'; 'Cosas de la casa'; short orders"},
+  {"who": "Inés", "traits": "few words, direct and flat; 'No me puse de ninguna manera'; 'Todavía oigo el portazo'"},
+  {"who": "Bruno", "traits": "boastful child; ordered and proud; 'Digo, al revés'"},
+  {"who": "el cura", "traits": "no lines in this chapter"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c11p005", "what": "the guests' stories give two versions (deserter vs traveller) of the same pantry guest; the chapter does not settle it"},
+  {"para": "c11p031", "what": "the chapter calls the same woman both 'la difunta' and 'la abuela'; identity is implied, not stated"},
+  {"para": "c11p033", "what": "'el fuelle' (the bellows) is said to have stopped; whose breathing it is, is not stated, and the sick-room context is only implied"},
+  {"para": "c11p014", "what": "Bruno says he would have been eaten by the crabs 'digo, al revés', a deliberate garble from a boastful child, not an error to fix"},
+  {"para": "c11p006", "what": "'cruces' is used as a unit of fare money; the chapter does not explain it"}
+ ]
+}

@@ -1,0 +1,110 @@
+{"chapter": "c10", "title": "CHAPTER X.",
+ "pov": "third person: Marion McGregor (close to Marion's thoughts, with narrator comment on her faults)",
+ "pov_slips": [
+  {"para": "c10p006", "what": "narrator reports Christian's judgement of Marion's self-regard"},
+  {"para": "c10p014", "what": "narrator explains Marion's unstated motives ('It was not that Marion meant to be ungrateful')"},
+  {"para": "c10p046", "what": "narrator judges that Marion has not seen her faults as sins"},
+  {"para": "c10p051", "what": "narrator explains what Marion's schemes 'were at the bottom of'"}
+ ],
+ "segments": [
+  {"paras": "c10p001-c10p003", "mode": "real", "note": "waking; the room is described as it is"},
+  {"paras": "c10p004-c10p005", "mode": "wish", "note": "Marion's plans for a future house and picture galleries: 'Perhaps some day I shall have a fine house'"},
+  {"paras": "c10p006-c10p016", "mode": "real", "note": "breakfast, the clothes, the garret, the tears over the books"},
+  {"paras": "c10p017-c10p043", "mode": "real", "note": "east garret scene and Aunt Baby's talk; closes with 'let us put the books and pictures away'"},
+  {"paras": "c10p044-c10p046", "mode": "real", "note": "Marion's resolutions; narrator judgement"},
+  {"paras": "c10p047-c10p051", "mode": "imagined", "note": "day-dreams of being the model daughter, Sunday schools and a church she will build: 'once more the model daughter'"},
+  {"paras": "c10p052-c10p076", "mode": "real", "note": "journey arrangements, village visit, Kitty and Therese; ends 'The next morning she set out on her journey'"}
+ ],
+ "when": {"anchor": "the morning of c10p002 ('waked in the morning'); 'next day after doctor and Mrs. Campbell had gone' (c10p017); 'The day before her departure arrived' (c10p053); 'by the early express' the next morning (c10p056); 'The next morning she set out on her journey' (c10p076)",
+  "relative": ["happens after Marion's first morning and breakfast (c10p002-c10p016), since the clothes are decided at that breakfast",
+               "the garret scene is the day after Doctor and Mrs. Campbell leave (c10p017), so before the village visit",
+               "the village visit and Therese's news fall on the day before departure (c10p053-c10p074), so this chapter ends the evening before Marion leaves for good",
+               "Kitty says 'We go to New York in two weeks' (c10p057): a future event relative to the chapter"]},
+ "names": [
+  {"name": "Marie", "who": "Marion McGregor", "para": "c10p007"},
+  {"name": "Miss Baby", "who": "Aunt Baby", "para": "c10p009"},
+  {"name": "grandfather", "who": "Hector McGregor", "para": "c10p008"},
+  {"name": "Mr. Van Alstine", "who": "Ezra Van Alstine", "para": "c10p008"},
+  {"name": "Christian", "who": "Aunt Christian", "para": "c10p006"},
+  {"name": "Doctor", "who": "Doctor Campbell", "para": "c10p052"},
+  {"name": "Cousin Tilly", "who": "Miss Tilly", "para": "c10p069"},
+  {"name": "Grand-mère Duval", "who": "Grandmother Duval", "para": "c10p063"},
+  {"name": "the boys", "who": "unknown", "para": "c10p052"},
+  {"name": "the little boys", "who": "unknown", "para": "c10p005"},
+  {"name": "Eiley", "who": "unknown (this chapter does not say whether Eiley is Marion's mother)", "para": "c10p038"},
+  {"name": "the doited haverel", "who": "Marion's late father", "para": "c10p040"},
+  {"name": "poor dear father", "who": "Marion's late father", "para": "c10p004"},
+  {"name": "the heiress of the McGregors", "who": "unknown", "para": "c10p045"}
+ ],
+ "reveals": [
+  {"para": "c10p026", "what": "the father's pictures are wretched daubs, so the 'posthumous fame' Marion imagined in c10p004 is not available"},
+  {"para": "c10p038", "what": "the father's printing cost the family money and the mother suffered; this reads the father's 'trials of genius' differently"},
+  {"para": "c10p067", "what": "Therese is to take 'your shoes', so Marion held or was expected to hold the Crocker scholarship, which is now given to Therese"}
+ ],
+ "knowledge": [
+  {"para": "c10p019", "who": "Aunt Baby", "act": "knows", "what": "the father's pictures give no pleasure, so she advises against looking at them"},
+  {"para": "c10p027", "who": "Marion McGregor", "act": "learns", "what": "the father's books are bad verse and the pictures are bad painting"},
+  {"para": "c10p038", "who": "Aunt Baby", "act": "learns", "what": "'From what I have learned since' about Eiley's first child dying of want"},
+  {"para": "c10p042", "who": "Aunt Baby", "act": "knows", "what": "the books and pictures would vex Marion"},
+  {"para": "c10p044", "who": "Marion McGregor", "act": "learns", "what": "Aunt Baby has been thinking of the father when Marion talks of being misunderstood"},
+  {"para": "c10p057", "who": "Marion McGregor", "act": "learns", "what": "Therese is not going to Paris after all"},
+  {"para": "c10p058", "who": "Marion McGregor", "act": "does not know", "what": "that Therese's trip had been unsettled again"},
+  {"para": "c10p061", "who": "Marion McGregor", "act": "learns", "what": "Grandmother Duval has no relation but Therese"},
+  {"para": "c10p067", "who": "Therese", "act": "knows", "what": "Miss Tilly has given her the scholarship"}
+ ],
+ "secrets": [
+  {"para": "c10p026", "what": "Marion alone in the garret turns the father's canvases round and looks at them", "seen_by": ["Marion McGregor"]},
+  {"para": "c10p051", "what": "Marion's private devotions are spent dreaming about the church she means to build", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c10p002", "who": "Marion McGregor", "change": "leaves home for a new place"},
+  {"para": "c10p031", "who": "Marion's late father", "change": "dies (already dead before this chapter)"},
+  {"para": "c10p038", "who": "Eiley's first child", "change": "dies"},
+  {"para": "c10p057", "who": "Therese", "change": "is no longer going to Paris (the plan is cancelled)"},
+  {"para": "c10p065", "who": "Grandmother Duval", "change": "is changed and broken (weakened)"}
+ ],
+ "recalls": [
+  {"para": "c10p037", "who": "Aunt Baby", "of": "the father's attempts to publish his poems", "says": "no publisher would take them, so he paid to print them himself"},
+  {"para": "c10p038", "who": "Aunt Baby", "of": "the father's publishing and the family's money", "says": "the mother's earnings went on the printing and she suffered; a child died of want"},
+  {"para": "c10p040", "who": "Aunt Baby", "of": "the marriage, as she saw it", "says": "the husband complained of his hard fate and the mother rarely spoke"},
+  {"para": "c10p065", "who": "Therese", "of": "Therese's illness and her grandmother's care", "says": "the grandmother did all she could when Therese was sick"}
+ ],
+ "threads": [
+  {"para": "c10p005", "act": "opens", "what": "Marion's plan to get the boys to family worship"},
+  {"para": "c10p022", "act": "opens", "what": "the rest of the father's pictures stay in the garret until Marion has a house"},
+  {"para": "c10p041", "act": "opens", "what": "Marion's proposal to have Uncle Alick burn the books in a log heap"},
+  {"para": "c10p045", "act": "opens", "what": "Marion's resolution to forgo the heiress of the McGregors' society"},
+  {"para": "c10p053", "act": "opens", "what": "Marion may never see her grandfather again"},
+  {"para": "c10p057", "act": "opens", "what": "whether Therese will go to Paris"},
+  {"para": "c10p061", "act": "opens", "what": "Grandmother Duval's care and whether Therese will stay"},
+  {"para": "c10p067", "act": "closes", "what": "Therese's place at the Crocker school, from Miss Tilly's scholarship"},
+  {"para": "c10p069", "act": "closes", "what": "the vacant second scholarship has gone to Therese"},
+  {"para": "c10p074", "act": "opens", "what": "whether Aunt Baby thinks Marion should stay and help"},
+  {"para": "c10p076", "act": "closes", "what": "Marion's departure is set for the next morning"}
+ ],
+ "unshown": [
+  {"para": "c10p017", "what": "'after doctor and Mrs. Campbell had gone', a visit not shown"},
+  {"para": "c10p044", "what": "'the way she had received and recompensed that love', as Marion's earlier conduct, not shown"},
+  {"para": "c10p067", "what": "Marion's own scholarship at the Crocker school, which Therese is to 'step into' (not shown earlier)"},
+  {"para": "c10p052", "what": "'The circumstances of Marion's journey were all arranged', not shown"}
+ ],
+ "voice": [
+  {"who": "Marion McGregor", "traits": "exclamatory and self-regarding; 'of course', 'I mean to', dashes; speaks of herself as misunderstood"},
+  {"who": "Aunt Baby", "traits": "quiet, mild and dry; Scots-tinged ('lassie', 'e'en', 'doited haverel'); 'my dear'"},
+  {"who": "Therese", "traits": "warm and measured; 'Grand-mère'; plain speech that shows feeling ('winking her long lashes pretty hard')"},
+  {"who": "Kitty", "traits": "brief and reporting; 'Isn't it too bad?'"},
+  {"who": "Hector McGregor", "traits": "plain and practical; speaks of clothes and what Marion needs"}
+ ],
+ "draft": [
+  {"para": "c10p014", "what": "sentence cut off: 'Her heart was never—'"},
+  {"para": "c10p015", "what": "a quoted fragment on its own line ('At leisure from itself') finished in c10p016: a split sentence"},
+  {"para": "c10p030", "what": "'and so on for many verses': summarised, not quoted in full"}
+ ],
+ "oddities": [
+  {"para": "c10p021", "what": "typo: 'take ell own way' for 'take your own way'"},
+  {"para": "c10p008", "what": "Marion calls Mr. Van Alstine 'father', which conflicts with her 'father' for the dead painter elsewhere; the text corrects it, but names are easy to mix"},
+  {"para": "c10p038", "what": "Eiley is named but never identified; her child's mother may be Marion's mother, which the chapter does not settle"},
+  {"para": "c10p067", "what": "Therese says 'step into your shoes, Marion', but c10p069 says the other scholarship was vacant for some time; it is unclear whether Marion held a scholarship"},
+  {"para": "c10p017", "what": "Doctor and Mrs. Campbell 'had gone' the day before the journey, yet c10p052 has them travelling with Marion the next day; the 'gone' may mean out of the house"}
+ ]
+}

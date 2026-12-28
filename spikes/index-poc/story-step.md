@@ -2,6 +2,7 @@
 
 Input, in the work dir: `structure/chNN.json` (how each chapter works, from the structure
 step), `checks.json` (what plain code found), `sweep/*.json` (contradicting facts),
+`pairs.md` (passages code set side by side for checks 6 to 8),
 `resolution.json` (one cast). You do not read the book; when a point needs the text, read
 the paragraphs with `python3 <repo>/spikes/index-poc/ix.py <work> paragraphs
 <ids>` (at most 6 ids a call). Write in the language of the book. The manuscript may be
@@ -51,8 +52,24 @@ point of view that slips. Before writing issues, run these checks one by one:
    that shows it done (the promise kept, the secret told, the object used); name that
    scene. Mentioned again, remembered or postponed is not closed. A greeting, a letter or
    a question that gets no answer is a thread too.
+6. Secrets: for each `secrets` act, everyone who later knows or mentions it must be in
+   `seen_by` or be told it in a scene you can name. Otherwise: an issue of kind `knowledge`.
+   Also a character who asks for, or ignores, what an earlier scene already told them.
+7. States: after each `states` change, a later passage where that person, animal or
+   object still acts, appears or is used as before, not explained, is an issue.
+8. Recalls: a retelling that changes what the earlier scene showed (who said what, what
+   was done, how) is an issue, unless the text marks the teller as lying or misremembering.
+For 6 to 8, read every entry of `pairs.md`: code already found the passages to compare
+(by name and rare words), so judge each pair; read a whole paragraph with `ix.py
+paragraphs` when the excerpt is cut. Then look for more with `python3 <repo>/spikes/
+index-poc/ix.py <work> search <name> <para>` (the paragraphs after <para> that name it).
 Two versions or two endings are recorded in `versions`; they are an issue only once, of
 kind `version`, asking the writer which to keep.
 
-Include every item of `checks.json` and every sweep flag you
-confirm. Precision first: check the paragraphs when in doubt.
+Include every item of `checks.json`, and every sweep flag as an issue of its own: the
+sweep already compared the facts, so drop a flag only when the paragraphs, quoted in
+your notes, show that the two facts agree. Precision first: check the paragraphs when in
+doubt. An item you checked and found consistent is not an issue: leave it out. A real person (an author, a historical figure) or a word in another language is
+not a misspelt name. Two characters may share a name: check in `resolution.json` and the
+paragraphs (surname, role, family) before calling it one person's error. A request or promise said in passing in a minor scene, which the
+story does not lean on, is not an open thread.

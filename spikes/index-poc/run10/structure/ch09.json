@@ -1,0 +1,84 @@
+{"chapter": "c09",
+ "title": "IX",
+ "pov": "first person: Octavio (diario); marco en tercera persona en c09p001-c09p004 y c09p017",
+ "pov_slips": [
+  {"para": "c09p002", "what": "el marco habla desde fuera del diario: «Los héroes de novela tienen ciertas obligaciones», y llama «señorito Octavio» al narrador del diario"},
+  {"para": "c09p017", "what": "nota del editor que llama «héroe» a Octavio y remite a «la escena que se ha descrito al final del capítulo séptimo»; no es el diario"}
+ ],
+ "segments": [
+  {"paras": "c09p001-c09p004", "mode": "told", "note": "presentación del diario por el narrador de marco"},
+  {"paras": "c09p005-c09p016", "mode": "real", "note": "entradas fechadas del 26 de julio al 2 de agosto; c09p009-c09p011 son separadores"},
+  {"paras": "c09p017", "mode": "told", "note": "nota del editor entre paréntesis: «Aquí apunta el héroe la escena...»"},
+  {"paras": "c09p018-c09p036", "mode": "real", "note": "entradas del 5 al 9 de agosto, con separadores en c09p018-c09p019 y c09p022-c09p023; diálogo con la condesa en c09p025-c09p036"},
+  {"paras": "c09p037-c09p042", "mode": "real", "note": "entrada del 15 de agosto: la caza y la declaración a los pies de la condesa junto al lago"},
+  {"paras": "c09p043", "mode": "memory", "note": "ante la muerte en el lago ve de golpe «todo mi pasado»: infancia, madre, padre"},
+  {"paras": "c09p044-c09p048", "mode": "real", "note": "llanto, regreso a casa, beso a Emilia; entrada del 16 de agosto: «Salgo de la cama en este instante»"},
+  {"paras": "c09p049", "mode": "dream", "note": "«Soñé que me hallaba en medio de un salón de baile»; termina con unas manos de hierro y el rostro pálido del conde"},
+  {"paras": "c09p050", "mode": "real", "note": "despertar agitado: «Desperté muy agitado»"}
+ ],
+ "when": {"anchor": "entradas fechadas «Julio 26», «Julio 27», «Agosto 1.º», «Agosto 2», «Agosto 3», «Agosto 5», «Agosto 9», «Agosto 15», «Agosto 16»; no hay año",
+          "relative": ["ocurre en pleno verano, en agosto; es posterior a la escena del final del capítulo séptimo que c09p017 remite («se ha descrito al final del capítulo séptimo»), porque el diario la apunta como ya contada",
+                       "la caza del 15 de agosto es anterior al sueño y al despertar del 16 (c09p048-c09p050), que cierran el diario"]},
+ "names": [
+  {"name": "señorito Octavio / el héroe", "who": "Octavio, autor del diario", "para": "c09p002"},
+  {"name": "el conde", "who": "el conde de Trevia, marido de la condesa", "para": "c09p021"},
+  {"name": "el señor conde de Trevia", "who": "el conde de Trevia", "para": "c09p039"},
+  {"name": "su marido", "who": "el conde de Trevia (Octavio lo llama «ese hombre»)", "para": "c09p015"},
+  {"name": "la condesa / ella", "who": "la condesa, esposa del conde de Trevia; el nombre de pila no aparece en este capítulo", "para": "c09p025"},
+  {"name": "Carmen", "who": "mujer que ama a Octavio y a la que él descuida; no está en escena", "para": "c09p015"},
+  {"name": "D. Primitivo", "who": "unknown", "para": "c09p025"},
+  {"name": "Pedro el mayordomo", "who": "Pedro, mayordomo de la casa", "para": "c09p039"},
+  {"name": "la monísima Emilia / la niña", "who": "hija de la condesa, de nueve años", "para": "c09p045"},
+  {"name": "su hijo", "who": "hijo de la condesa; sin nombre", "para": "c09p008"},
+  {"name": "el cura de la Segada", "who": "unknown", "para": "c09p040"},
+  {"name": "mi padre / papá", "who": "padre de Octavio, afiliado a un partido político avanzado", "para": "c09p021"}
+ ],
+ "reveals": [
+  {"para": "c09p013", "what": "Octavio miente sobre su familia: dice a la condesa que su abuelo fue gentilhombre de cámara y que él pasó dos inviernos en Madrid; sus pretensiones de linaje son embustes"},
+  {"para": "c09p021", "what": "el padre de Octavio milita en un partido avanzado y es contrario a las ideas que Octavio defiende; Octavio confiesa que él mismo quiso también la destrucción de ese orden"},
+  {"para": "c09p015", "what": "Octavio tuvo una relación previa con Carmen, que le ama y a la que él descuida"},
+  {"para": "c09p039", "what": "Octavio afirma que la condesa tiene miedo del conde y que el conde no la quiere; cambia cómo se leen la caza y el sueño del 16"}
+ ],
+ "knowledge": [
+  {"para": "c09p013", "who": "Octavio", "act": "does not know", "what": "si la condesa notó sus mentiras sobre su familia"},
+  {"para": "c09p015", "who": "Octavio", "act": "knows", "what": "que Carmen le ama"},
+  {"para": "c09p021", "who": "el conde", "act": "knows", "what": "que puede contar con el apoyo de Octavio y de su padre en las elecciones"},
+  {"para": "c09p021", "who": "Octavio", "act": "does not know", "what": "si el conde sospecha su pasión por la condesa"},
+  {"para": "c09p035", "who": "la condesa", "act": "knows", "what": "que Octavio está enamorado de ella (ella le aconseja guardar la pasión «como una joya»)"},
+  {"para": "c09p036", "who": "Octavio", "act": "learns", "what": "que la condesa ha entendido su declaración: lo cree por su mirada y su voz, sin prueba"},
+  {"para": "c09p039", "who": "Octavio", "act": "knows", "what": "que la condesa teme al conde"},
+  {"para": "c09p039", "who": "Octavio", "act": "does not know", "what": "si el conde quiere a la condesa; lo sospecha que no"},
+  {"para": "c09p041", "who": "la condesa", "act": "learns", "what": "que Octavio la ama: se lo dice a sus pies, junto al lago"}
+ ],
+ "threads": [
+  {"para": "c09p013", "act": "opens", "what": "las mentiras sobre el linaje: si la condesa las descubre"},
+  {"para": "c09p015", "act": "opens", "what": "la invitación de la condesa a comer de mediodía en su casa"},
+  {"para": "c09p021", "act": "opens", "what": "las elecciones a diputados: el conde cuenta con el apoyo de Octavio y de su padre, que tiene compromisos contrarios"},
+  {"para": "c09p025", "act": "opens", "what": "la piedra que tropezó la condesa, y el brazalete y el medallón de esmeraldas que se describen con cuidado"},
+  {"para": "c09p025", "act": "closes", "what": "la piedra: Octavio decide no arrojarla al río y llevarla a su jardín"},
+  {"para": "c09p033", "act": "opens", "what": "«Una pasión imposible»: quién es la persona amada y si es correspondido"},
+  {"para": "c09p036", "act": "opens", "what": "si la condesa corresponde; Octavio lo cree sin confirmarlo"},
+  {"para": "c09p039", "act": "opens", "what": "el temor de la condesa al conde, y la sospecha de que el conde no la quiere"},
+  {"para": "c09p041", "act": "opens", "what": "la amenaza de Octavio de arrojarse al lago si ella no responde con «una palabra o una mirada»"},
+  {"para": "c09p049", "act": "opens", "what": "las manos de hierro del conde que sujetan a Octavio en el sueño"},
+  {"para": "c09p050", "act": "opens", "what": "si Octavio volverá a la Segada: «No sé si llegaré á presentarme otra vez»"}
+ ],
+ "unshown": [
+  {"para": "c09p017", "what": "«la escena que se ha descrito al final del capítulo séptimo», que el diario apunta sin repetir"},
+  {"para": "c09p041", "what": "«Hace un mes que tengo un infierno en el corazón»: la pasión de Octavio desde antes del diario"},
+  {"para": "c09p015", "what": "la invitación de la condesa a comer de mediodía, dicha el día anterior y referida sin mostrarse"}
+ ],
+ "voice": [
+  {"who": "Octavio (diario)", "traits": "registro literario y enfático, exclamaciones y puntos suspensivos; «usted» a la condesa; ironía contra la chusma y los liberales; se reprocha y se disculpa a sí mismo"},
+  {"who": "la condesa", "traits": "habla de «usted» a Octavio, frase breve y amable; moraliza con una sonrisa («Las flores no crecen en los parajes infectos»); cambia de risueña a grave sin motivo que el diario explique; ordena a la niña con un «¡Ahí!» imperioso"},
+  {"who": "el conde", "traits": "no tiene diálogo directo; su discurso aparece referido («con aparato de misterio», «la amable sonrisa»)"}
+ ],
+ "draft": [
+  {"para": "c09p009", "what": "separadores «* * * * *» en c09p009-c09p011, c09p018-c09p019 y c09p022-c09p023: pueden marcar entradas suprimidas entre los trozos"},
+  {"para": "c09p017", "what": "nota de editor entre paréntesis, con la referencia a otro capítulo, dentro del diario"}
+ ],
+ "oddities": [
+  {"para": "c09p041", "what": "«Hace un mes que tengo un infierno en el corazón», pero el diario empieza el 26 de julio, unas tres semanas antes del 15 de agosto; la cifra no encaja del todo con las entradas"},
+  {"para": "c09p017", "what": "un editor llama «héroe» a Octavio dentro de su propio diario, lo que indica otro narrador que recorta el texto"}
+ ]
+}

@@ -1,0 +1,93 @@
+{"chapter": "c12", "title": "Del cuaderno de Rosa",
+ "pov": "first person: Rosa",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c12p001-c12p002", "mode": "real", "note": "entradas del diario, 'Cuatro de noviembre' (c12p001)"},
+  {"paras": "c12p003", "mode": "memory", "note": "'Ella me lo dijo en septiembre': recuerdo de una conversación con la madre"},
+  {"paras": "c12p004-c12p011", "mode": "real", "note": "entradas del 4 y 5 de noviembre ('Cinco de noviembre', c12p007)"},
+  {"paras": "c12p012", "mode": "dream", "note": "'He soñado que me subía al reclinatorio': el nido detrás del santo; 'He ido a misa de ocho' ya es real"},
+  {"paras": "c12p013-c12p018", "mode": "real", "note": "entradas del 7 al 10 de noviembre ('Siete.', 'Ocho.', 'Nueve.', 'Diez.')"},
+  {"paras": "c12p019", "mode": "memory", "note": "'He pensado en la noche que se llevaron a mi hermano del faro': recuerdo; el 'Once.' inicial es real"},
+  {"paras": "c12p020-c12p022", "mode": "real", "note": "entradas del 11 de noviembre y cierre ('Mañana, pan.')"}
+ ],
+ "when": {"anchor": "'Cuatro de noviembre' (c12p001); 'Cinco de noviembre' (c12p007); 'Siete', 'Ocho', 'Nueve', 'Diez', 'Once' (c12p012-c12p019); 'Mañana' (c12p022); 'la noche del lunes' (c12p002); 'Ella me lo dijo en septiembre' (c12p003); 'veinte años' (c12p007)",
+          "relative": ["Las entradas son posteriores al entierro de Remedios, el 4 de noviembre (c12p001, c12p004).",
+                       "La noche del lunes en que Rosa escondió los papeles (c12p002) es anterior al entierro y a las entradas.",
+                       "La conversación de septiembre (c12p003) es anterior a la muerte de Remedios.",
+                       "La muerte del hermano (c12p007, c12p019) es anterior a todo el capítulo, unos veinte años antes."]},
+ "names": [
+  {"name": "mi madre", "who": "Remedios", "para": "c12p002"},
+  {"name": "la difunta", "who": "Remedios", "para": "c12p004"},
+  {"name": "Remedios del Carmen", "who": "Remedios (lo dice el cura; Rosa replica que su madre no tenía Carmen)", "para": "c12p004"},
+  {"name": "la otra", "who": "Inés", "para": "c12p003"},
+  {"name": "una muerta", "who": "Remedios", "para": "c12p018"},
+  {"name": "mi hermano", "who": "el hermano de Rosa, sin nombre en el capítulo", "para": "c12p007"},
+  {"name": "el niño", "who": "unknown", "para": "c12p002"},
+  {"name": "el pequeño", "who": "unknown", "para": "c12p007"},
+  {"name": "el otro", "who": "unknown", "para": "c12p016"},
+  {"name": "la chica", "who": "unknown (el texto no la nombra; puede ser Inés, pero no se dice)", "para": "c12p014"},
+  {"name": "el de los albornoces", "who": "unknown", "para": "c12p003"},
+  {"name": "la del estanco", "who": "unknown", "para": "c12p013"},
+  {"name": "el calvo", "who": "unknown", "para": "c12p001"},
+  {"name": "el cura", "who": "unknown", "para": "c12p004"}
+ ],
+ "reveals": [
+  {"para": "c12p019", "what": "El hermano de Rosa no murió en casa: se lo llevaron del faro de noche, envuelto en una lona, y la madre bajó sola al embarcadero con un farol; lo que vio no lo contó nunca."}
+ ],
+ "knowledge": [
+  {"para": "c12p002", "who": "Rosa", "act": "knows", "what": "dónde están las escrituras y el papel firmado (detrás del santo); que no lo sabe nadie más"},
+  {"para": "c12p003", "who": "Remedios", "act": "knows", "what": "que hay papeles escondidos y que Tomás o Inés reaccionarían si los vieran antes de tiempo"},
+  {"para": "c12p007", "who": "Rosa", "act": "does not know", "what": "dice que no sabe de qué habla el pequeño (puede estar fingiendo)"},
+  {"para": "c12p010", "who": "Remedios", "act": "knows", "what": "que el dinero no alcanza para el tejado ni el muro (según Rosa)"},
+  {"para": "c12p016", "who": "el otro", "act": "knows", "what": "algo que Rosa va a contar a la chica; Rosa no sabe cómo lo sabe"},
+  {"para": "c12p016", "who": "la chica", "act": "does not know", "what": "el secreto que Rosa piensa contarle el sábado"},
+  {"para": "c12p019", "who": "Remedios", "act": "knows", "what": "lo que vio la noche en el embarcadero; no lo contó a Rosa"}
+ ],
+ "secrets": [
+  {"para": "c12p002", "what": "Rosa escondió las escrituras y el papel firmado detrás del santo, sola, la noche del lunes", "seen_by": []},
+  {"para": "c12p019", "what": "Remedios bajó sola al embarcadero con un farol la noche en que se llevaron a su hijo", "seen_by": ["los que se llevaron el cuerpo (sin nombrar)"]},
+  {"para": "c12p021", "what": "Rosa guarda deprisa la segunda taza, como si la hubieran visto", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c12p001", "who": "Remedios", "change": "dies (enterrada el 4 de noviembre)"},
+  {"para": "c12p007", "who": "el hermano de Rosa", "change": "dies (hace veinte años; llevado del faro)"},
+  {"para": "c12p006", "who": "las salinas", "change": "is sold (solo con las dos firmas; no antes de cinco años); aún no ocurre"}
+ ],
+ "recalls": [
+  {"para": "c12p003", "who": "Rosa", "of": "una conversación de septiembre con la madre", "says": "la madre le pidió que guardara el papel, para que no lo viera Tomás ni la otra"},
+  {"para": "c12p019", "who": "Rosa", "of": "la noche en que se llevaron a su hermano del faro", "says": "lo llevaron envuelto en una lona; la madre bajó sola al embarcadero con un farol y volvió al mediodía; no contó nada"},
+  {"para": "c12p015", "who": "Rosa", "of": "su hermano dibujando", "says": "hacía barcos en los márgenes de todo lo que pillaba"}
+ ],
+ "threads": [
+  {"para": "c12p002", "act": "opens", "what": "las escrituras detrás del santo, hasta que Rosa sepa lo que hace el niño"},
+  {"para": "c12p006", "act": "opens", "what": "las salinas: no se pueden vender en cinco años sin las dos firmas"},
+  {"para": "c12p008", "act": "opens", "what": "la corona de don Ernesto Pazos, escondida en el cobertizo"},
+  {"para": "c12p009", "act": "opens", "what": "el reloj que Julián ya no quiso cuerdar"},
+  {"para": "c12p010", "act": "opens", "what": "falta dinero para el tejado y el muro; 'si el niño vende'"},
+  {"para": "c12p011", "act": "opens", "what": "la hoja del almanaque que no se va a pasar"},
+  {"para": "c12p012", "act": "opens", "what": "el santo con el barquito torcido, sin enderezar; el nido del sueño"},
+  {"para": "c12p013", "act": "opens", "what": "la del estanco pregunta por la venta; Rosa dice que sí, a ella, y pregunta cuánto ofrece"},
+  {"para": "c12p014", "act": "opens", "what": "la maleta de la chica encima del armario: ¿se queda?"},
+  {"para": "c12p016", "act": "opens", "what": "Rosa contará el secreto a la chica el sábado, cuando vaya por el pan"},
+  {"para": "c12p019", "act": "opens", "what": "el sobre queda escondido hasta que se derrumbe la ermita; 'lo del santo no puede esperar mucho'"},
+  {"para": "c12p022", "act": "opens", "what": "'Mañana, pan. Y la chica.'"},
+  {"para": "c12p004", "act": "closes", "what": "el entierro de Remedios"}
+ ],
+ "unshown": [
+  {"para": "c12p013", "what": "el pésame que la del estanco ya dio en el cementerio (ocurrido, no mostrado)"},
+  {"para": "c12p003", "what": "la conversación de septiembre con la madre (contada solo como recuerdo)"}
+ ],
+ "voice": [
+  {"who": "Rosa", "traits": "Castellano coloquial de costa, sobrio: frases cortas, ironía seca, quejas de paso; cada entrada empieza con la fecha o el número del día ('Siete.', 'Ocho.')"},
+  {"who": "Remedios", "traits": "Solo aparece en cita: 'Rosa, guárdalo tú'; frase corta, de mando; refrán de madre ('con cinco años se le pasa a uno la prisa')"},
+  {"who": "Julián", "traits": "Solo en estilo indirecto, según Rosa: directo, con enumeraciones ('cuarenta años, me ha dicho, cuarenta años')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c12p004", "what": "El cura dice 'Remedios del Carmen' y Rosa dice que su madre no tenía Carmen: error del cura, deliberado o no."},
+  {"para": "c12p006", "what": "Las salinas son 'para los dos hermanos' y exigen las dos firmas, pero Rosa tiene un hermano muerto desde hace veinte años (c12p007); no queda claro quiénes son los dos hermanos del papel."},
+  {"para": "c12p010", "what": "'Si el niño vende, hay para todo': el niño parece poder vender algo, pero la escritura exige las dos firmas (c12p006). Contradicción o falta de información."},
+  {"para": "c12p016", "what": "'ya lo sabe el otro, que no sé cómo lo sabe': el otro sabe algo que Rosa no entiende; no se identifica."},
+  {"para": "c12p014", "what": "La chica no tiene nombre en el capítulo; puede ser Inés (dibuja, como Inés, c12p003), pero el texto no lo dice."}
+ ]
+}

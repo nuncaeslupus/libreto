@@ -1,0 +1,79 @@
+{"chapter": "c17", "title": "CHAPTER XVII.",
+ "pov": "third person, mostly through Marion",
+ "pov_slips": [
+  {"para": "c17p005", "what": "Shows Gerty and Bram talking in the parlour, a scene Marion is not in."},
+  {"para": "c17p016", "what": "Shows Mr. Van Alstine's eye and temper in the parlour, out of Marion's sight."},
+  {"para": "c17p029", "what": "Reports the doctor's private conference with Marion's mother."}
+ ],
+ "segments": [
+  {"paras": "c17p001-c17p004", "mode": "real", "note": "Marion in her mother's bed after the accident; the accident itself is only reported."},
+  {"paras": "c17p005-c17p017", "mode": "real", "note": "parlour quarrel between Gerty, Frank, Stanley, Bram and Mr. Van Alstine; Marion absent."},
+  {"paras": "c17p018-c17p021", "mode": "told", "note": "Bram tells his father how the fall happened."},
+  {"paras": "c17p022-c17p036", "mode": "real", "note": "doctor's visits and the household's talk about Marion's state."},
+  {"paras": "c17p037-c17p045", "mode": "real", "note": "afternoon at the window; Marion and the doctor, colt-pasture in view."},
+  {"paras": "c17p051-c17p059", "mode": "told", "note": "Marion recounts to the doctor her past dreams and the prayer meeting; 'then Bram and I got talking coming home'."},
+  {"paras": "c17p060-c17p093", "mode": "real", "note": "the doctor's advice on faith and repentance, in dialogue."},
+  {"paras": "c17p094-c17p095", "mode": "real", "note": "Marion alone at the window, then her mother returns."}
+ ],
+ "when": {"anchor": "'single misfortunes never come alone'; the day after Marion's accident Mr. Van Alstine is scalded; 'six weeks or so in bed'; 'one of the most beautiful of November Indian summer days'; the accident was on a Sunday evening (c17p012).",
+          "relative": ["Happens after the fall on Sunday evening, during Marion's convalescence in November.", "Happens after the prayer meeting Marion and Bram attended, which is told only in retrospect (c17p059).", "Happens the day after the accident (scald) and during Harry's fever, so during the same weeks."]},
+ "names": [
+  {"name": "Marie", "who": "Marion", "para": "c17p018"},
+  {"name": "Sissy", "who": "Marion", "para": "c17p048"},
+  {"name": "Eileen", "who": "Mrs. Van Alstine", "para": "c17p030"},
+  {"name": "Bessy", "who": "Betsy", "para": "c17p043"},
+  {"name": "Miss Stanley", "who": "Stanley", "para": "c17p012"},
+  {"name": "the doctor", "who": "Doctor Fenn", "para": "c17p033"},
+  {"name": "the heiress of the McGregors", "who": "unknown: a fictional heroine Marion has followed in her day-dreams", "para": "c17p094"}
+ ],
+ "reveals": [
+  {"para": "c17p059", "what": "Marion admits she never really wished to be a Christian, only to be thought so; her earlier piety was vanity."},
+  {"para": "c17p053", "what": "Marion's earlier confidence in her own goodness was a self-deception, with wasted time and day-dreams."}
+ ],
+ "knowledge": [
+  {"para": "c17p051", "who": "Doctor Fenn", "act": "learns", "what": "Marion's spiritual trouble, after she tells him about the meeting."},
+  {"para": "c17p029", "who": "Doctor Fenn", "act": "knows", "what": "Marion has something on her mind (not yet named)."},
+  {"para": "c17p035", "who": "Mrs. Van Alstine", "act": "does not know", "what": "the cause of Marion's low spirits; she says she does not know."},
+  {"para": "c17p094", "who": "Marion", "act": "knows", "what": "that her day-dreams and wasted time have been a temptation and snare."}
+ ],
+ "secrets": [
+  {"para": "c17p037", "what": "Marion, alone in her room, is struggling inwardly and has not yet spoken of it.", "seen_by": []},
+  {"para": "c17p094", "what": "Marion alone at the window, struggling to give up her day-dreams.", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c17p017", "who": "Gerty", "change": "leaves the parlour in anger for her own apartment"},
+  {"para": "c17p093", "who": "Doctor Fenn", "change": "leaves Marion's room"},
+  {"para": "c17p095", "who": "Marion", "change": "gives up the heiress of the McGregors; says a long farewell to her day-dreams"}
+ ],
+ "recalls": [
+  {"para": "c17p018", "who": "Bram", "of": "the fall at the bank on Sunday evening", "says": "Marie leaned over to see the fall, held on to the tree, and the bank crumbled; neither was careless."},
+  {"para": "c17p059", "who": "Marion", "of": "the prayer meeting and the walk home", "says": "Bram said the Pharisees could not enter the kingdom; that showed Marion she had sought praise, not God."}
+ ],
+ "threads": [
+  {"para": "c17p025", "act": "opens", "what": "Marion's six weeks in bed."},
+  {"para": "c17p066", "act": "opens", "what": "Marion's question: how can she know she is saved?"},
+  {"para": "c17p090", "act": "opens", "what": "Marion's question: what to do when she is conscious of sin but unwilling to give it up."},
+  {"para": "c17p089", "act": "closes", "what": "the doctor gives his test of real repentance, answering how to know it."},
+  {"para": "c17p095", "act": "closes", "what": "Marion's farewell to the heiress of the McGregors."}
+ ],
+ "unshown": [
+  {"para": "c17p059", "what": "the prayer meeting that Marion and Bram attended on the Sunday night, told only in retrospect"},
+  {"para": "c17p003", "what": "the accident in the woods, told only through others' accounts"},
+  {"para": "c17p007", "what": "Henry's sitting up at Clarke's, which Frank reports but which is not shown"}
+ ],
+ "voice": [
+  {"who": "Doctor Fenn", "traits": "dry and blunt, New England idiom, drawn-out 'W-a-ll', calls Marion 'my girl' and 'Sissy'"},
+  {"who": "Gerty", "traits": "prim, sarcastic, 'judicial tone', grievance-minded; complains and asks pointed questions"},
+  {"who": "Frank", "traits": "clipped and measured tones when angry; temper near the boil"},
+  {"who": "Marion", "traits": "earnest and self-accusing; long sentences with dashes; 'I am sure'"},
+  {"who": "Mr. Van Alstine", "traits": "deep, grave, short commands ('be quiet instantly')"},
+  {"who": "Bram", "traits": "half-choked, earnest, defends Marion"},
+  {"who": "Mrs. Van Alstine", "traits": "brief and measured; fond, but quiet"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c17p038", "what": "The firm is written 'Van Alstine Overbeck' here, but 'Van Alstine & Overbeck' elsewhere in the chapter."},
+  {"para": "c17p012", "what": "The speaker and addressee are hard to tell apart: Gerty answers 'Miss Stanley' and asks to be called by her right name, while Stanley is the whisperer."},
+  {"para": "c17p043", "what": "The same child is spelled 'Bessy' in the narration and 'Betsy' in the doctor's speech."},
+  {"para": "c17p021", "what": "The speaker of the reply to Bram is not named."}
+ ]}

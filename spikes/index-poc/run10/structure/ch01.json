@@ -1,0 +1,65 @@
+{"chapter": "c01", "title": "# I",
+ "pov": "third person narrator; camera-like at first, then close to Octavio; the narrator speaks to the reader ('nos parece', 'Esperemos')",
+ "pov_slips": [{"para": "c01p034", "what": "narrator states what the sleeper dreams ('los gratos sueños y los bellos fantasmas de la poesía'); framed as a guess ('es fácil sospechar') but no view of the sleeper shows it"}],
+ "segments": [
+  {"paras": "c01p001-c01p015", "mode": "real", "note": "morning in the room; the alarm at seven; the maid's first call and Octavio's 'vuelve dentro de un cuarto de hora'"},
+  {"paras": "c01p016-c01p033", "mode": "real", "note": "Octavio described asleep; sunlight fills the room ('El sol no se contenta ya')"},
+  {"paras": "c01p034-c01p034", "mode": "dream", "note": "'los gratos sueños y los bellos fantasmas de la poesía': sleep and dreams are suggested, no dream content shown"},
+  {"paras": "c01p035-c01p053", "mode": "real", "note": "the mother enters ('Hijo de mi alma'); talk of the count's arrival; Octavio's rule for addressing the count; the text ends at c01p053"}
+ ],
+ "when": {"anchor": "no day given; clock times only: alarm at seven, 'las siete y media', 'las ocho y media', and 'á las nueve' for the carriage (c01p043)",
+          "relative": ["happens the morning the count and countess arrive at about nine (c01p043 says so, and the mother says they 'acaban de pasar' at c01p037); before the lunch in c02, which is the same day"]},
+ "names": [
+  {"name": "Octavio / el señorito Octavio", "who": "Octavio, the young man in the bed", "para": "c01p008"},
+  {"name": "el héroe / el blondo caballero / el mancebo / el joven", "who": "Octavio", "para": "c01p013"},
+  {"name": "la criada / Ramona", "who": "Ramona, the maid (named at c01p030)", "para": "c01p007"},
+  {"name": "la mamá del héroe / D.ª Rosario", "who": "Octavio's mother, Rosario", "para": "c01p050"},
+  {"name": "tu padre", "who": "Octavio's father, not named here", "para": "c01p041"},
+  {"name": "la señora Rafaela", "who": "unknown neighbour woman who brings gossip; not identified further", "para": "c01p043"},
+  {"name": "el señor conde / la señora condesa", "who": "the count and countess, not named in this chapter", "para": "c01p043"},
+  {"name": "D.ª Feliciana", "who": "unknown; serves sweets at the shop", "para": "c01p043"},
+  {"name": "D. Marcelino", "who": "unknown; shopkeeper", "para": "c01p043"},
+  {"name": "Pedro el del Palacio", "who": "Pedro, a rider from the palace; rides with the count's eldest boy", "para": "c01p043"},
+  {"name": "el niño mayor", "who": "the count's eldest child", "para": "c01p043"},
+  {"name": "D. Primitivo / D. Juan Crisóstomo / el juez", "who": "unknown local men who greet the count", "para": "c01p045"},
+  {"name": "el señor conde (de hace once años)", "who": "the count; c01p047 says he is the same as eleven years ago", "para": "c01p047"},
+  {"name": "su padre, en paz descanse", "who": "the count's late father", "para": "c01p047"}
+ ],
+ "reveals": [
+  {"para": "c01p047", "what": "the count returns from Madrid looking the same as eleven years ago ('igual que hace once años'), and the countess is 'de peor color': the family has been away and comes back changed"},
+  {"para": "c01p049", "what": "the count's late father died within a few days ('en qué pocos días se escapó al otro mundo'): a recent death lies behind the house"}
+ ],
+ "knowledge": [
+  {"para": "c01p043", "who": "Rosario (mother)", "act": "learns", "what": "from Rafaela's gossip: the count and countess arrived at nine; Pedro rode out with the eldest boy"},
+  {"para": "c01p012", "who": "Ramona", "act": "knows", "what": "Octavio told her to say it was nine o'clock, which is why he overslept"},
+  {"para": "c01p053", "who": "Octavio", "act": "knows", "what": "the rule: only servants and inferiors say 'señor' before the count's title; equals do not"},
+  {"para": "c01p047", "who": "Rosario (mother)", "act": "knows", "what": "the count and countess have come from Madrid; she thinks the capital unhealthy"}
+ ],
+ "threads": [
+  {"para": "c01p004", "act": "opens", "what": "where they are: 'Tal vez nos hallemos en el campo. Sin embargo, que no se anticipe juicio alguno'"},
+  {"para": "c01p005", "act": "opens", "what": "the prints on the walls: 'No percibimos bien lo que representan: ya lo sabremos'"},
+  {"para": "c01p005", "act": "opens", "what": "the rifle with two barrels, two foils, the fencing mask and glove under the stag's head, described with care"},
+  {"para": "c01p006", "act": "opens", "what": "the alarm clock set for seven, 'no faltan más que cuatro minutos'"},
+  {"para": "c01p015", "act": "opens", "what": "Ramona is to come back in a quarter hour"},
+  {"para": "c01p043", "act": "opens", "what": "the count's arrival at the shop, and Octavio not having gone out to greet them"},
+  {"para": "c01p045", "act": "opens", "what": "the mother's complaint: 'Lo que siento es que tú no hayas ido á darles la bienvenida'"},
+  {"para": "c01p053", "act": "opens", "what": "how Octavio wants his mother to address the count and countess"},
+  {"para": "c01p004", "act": "closes", "what": "setting: 'Indudablemente no estamos en el campo, pero tampoco en la ciudad' (c01p032): a small village"},
+  {"para": "c01p026", "act": "closes", "what": "the prints: Romeo and Juliet, Francesca and Paolo, Fausto and Margarita, the Circassian girl"},
+  {"para": "c01p013", "act": "closes", "what": "the alarm sounds: 'Suena al fin con el ruido agrio y estridente'"},
+  {"para": "c01p023", "act": "closes", "what": "Ramona returns to the room, as promised at c01p015"}
+ ],
+ "unshown": [
+  {"para": "c01p047", "what": "the count and countess's eleven years in Madrid, referred to as already happened"},
+  {"para": "c01p049", "what": "the late count's sudden death ('se escapó al otro mundo'), told only as a past event"}
+ ],
+ "voice": [
+  {"who": "Octavio", "traits": "sharp and petulant on waking ('¡Por vida de!', '¿Quién va?', 'Márchate, Ramona'); pedantic and sententious ('Lo difícil, mamá, no es despertar, es levantarse'); prescriptive about forms of address; uses 'tú' to the maid"},
+  {"who": "Ramona", "traits": "deferential and plain: 'Señorito... señorito Octavio', 'Soy yo, señorito'; short answers, uses 'usted' in reported speech"},
+  {"who": "Rosario (mother)", "traits": "chatty, gossipy, exclamatory ('¡Jesús, qué mujer!', '¡ay qué pesada es esa mujer!'); affectionate ('Hijo de mi alma', 'criatura'); reports at length"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c01p011", "what": "Octavio asks why he was not called at half past seven and says he never ordered nine; c01p012 has the maid say he told her to say nine. Octavio's own order is not remembered; it may be a slip the text means to show"},
+  {"para": "c01p034", "what": "the narrator's guess about the sleeper's dreams, see pov_slips"}
+ ]}

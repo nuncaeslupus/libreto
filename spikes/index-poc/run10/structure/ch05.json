@@ -1,0 +1,74 @@
+{"chapter": "c05", "title": "# V",
+ "pov": "omniscient narrator who speaks as 'nosotros' and enters private thoughts (c05p132), outside the characters",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c05p001-c05p063", "mode": "real", "note": "the evening in the shop of D. Marcelino, narrated as it happens; 'Ya sabemos' and 'No diremos' are narrator asides, not a change of mode"},
+  {"paras": "c05p064-c05p066", "mode": "dream", "note": "Octavio tells Carmen his dream ('Esta noche he soñado... que te habías muerto'); reported in speech, not shown"},
+  {"paras": "c05p067-c05p082", "mode": "real", "note": "the lottery game and the courtship talk continue"},
+  {"paras": "c05p083-c05p085", "mode": "told", "note": "Paco mimics Laura's arrival, a scene from earlier that the room acts out; it is retold, not shown"},
+  {"paras": "c05p086-c05p131", "mode": "real", "note": "the game ends, the guests leave, Homobono arrives, Octavio goes home"},
+  {"paras": "c05p132", "mode": "real", "note": "Octavio alone in bed; his murmured words are reported; what he thinks of is withheld by the narrator"}
+ ],
+ "when": {"anchor": "the same evening, 'Esta noche' (c05p064), 'Á las diez' (c05p122), 'hace pocas horas' (c05p063, Octavio with the condesa earlier that day); 'por la mañana' in c05p132 points back to an earlier chapter",
+  "relative": ["during the evening after Octavio's earlier day with the condesa de Trevia (c05p063 'hace pocas horas'); the 'mañana' of c05p132 is the earlier scene that the chapter refers back to"]},
+ "names": [
+  {"name": "D. Marcelino", "who": "shopkeeper, husband of D.ª Feliciana, father of Carmen", "para": "c05p001"},
+  {"name": "D.ª Feliciana", "who": "D. Marcelino's wife, mother of Carmen", "para": "c05p004"},
+  {"name": "Carmen / Carmelita / el angelito / la niña", "who": "daughter of D. Marcelino and D.ª Feliciana; Octavio's fiancée", "para": "c05p014"},
+  {"name": "Paco Ruiz / el jugador", "who": "Paco Ruiz, a republican gambler and the lottery caller", "para": "c05p012"},
+  {"name": "Octavio / el señorito Octavio / nuestro señorito", "who": "only son of D. Baltasar Rodríguez; Carmen's suitor", "para": "c05p063"},
+  {"name": "D. Lino", "who": "conservative, father of Homobono; 'el caballero de las patillas blancas'", "para": "c05p031"},
+  {"name": "Homobono Pereda / el Feto", "who": "D. Lino's son, a young philosopher", "para": "c05p124"},
+  {"name": "D. Ignacio Valcárcel", "who": "a magistrate's companion, a talker about his own habits", "para": "c05p042"},
+  {"name": "D.ª Demetria / la señora de cara de lagartija", "who": "one of the card players, teased by Paco", "para": "c05p053"},
+  {"name": "D.ª Faustina / la señora de la verruga", "who": "card player who shouts '¡alto!'", "para": "c05p091"},
+  {"name": "la condesa de Trevia / Laura", "who": "wife of the conde de Trevia; the tertulia calls her Laura", "para": "c05p083"},
+  {"name": "el conde (de Trevia)", "who": "the count, Laura's husband, the subject of gossip", "para": "c05p016"},
+  {"name": "D.ª Rosario", "who": "Octavio's mother, wife of D. Baltasar", "para": "c05p131"},
+  {"name": "D. Baltasar Rodríguez", "who": "Octavio's father, a rich lawyer and mine investor", "para": "c05p063"},
+  {"name": "Dolores, la doncella", "who": "former servant of the Trevia household, source of D.ª Feliciana's gossip", "para": "c05p022"}
+ ],
+ "reveals": [
+  {"para": "c05p063", "what": "Octavio's courtship of Carmen is an official, parent-approved match, and his fortune is part of its logic: D. Baltasar's money against D. Marcelino's many children; earlier that day Octavio was close to the condesa de Trevia"},
+  {"para": "c05p132", "what": "Octavio's thoughts at night are on someone else: 'Muy linda: tiene un tipo ideal, pero ¡es tan cursi la pobre!' (who is meant is not named)"}
+ ],
+ "knowledge": [
+  {"para": "c05p018", "who": "Paco Ruiz", "act": "knows", "what": "gossip about the count's baths in many waters and his wife's worth, told to him by others"},
+  {"para": "c05p021", "who": "Paco Ruiz", "act": "knows", "what": "he saw the count shoot a mare that reared near the new bridge"},
+  {"para": "c05p022", "who": "D.ª Feliciana", "act": "knows", "what": "from Dolores, the former maid, that the count made Laura sit in a rocking chair while he watched her for hours"},
+  {"para": "c05p063", "who": "the villa (the town)", "act": "knows", "what": "Octavio is an official suitor of Carmen, accepted by the parents"},
+  {"para": "c05p083", "who": "Paco Ruiz", "act": "acts on", "what": "he imitates Laura's arrival and the servile gift of sweets from D.ª Feliciana, to the room's amusement"},
+  {"para": "c05p121", "who": "D.ª Feliciana", "act": "learns", "what": "from the lips and the smile of Paco and of her companion that she has been the subject of a joke, and she says nothing"}
+ ],
+ "threads": [
+  {"para": "c05p063", "act": "opens", "what": "the engagement of Octavio and Carmen, with the parents' consent; whether it will go ahead, and whether the money behind it matters, is left open"},
+  {"para": "c05p080", "act": "opens", "what": "Paco's promise to describe the arrival of the condes, postponed until after the game"},
+  {"para": "c05p083", "act": "closes", "what": "Paco gives the promised description by mimicking Laura"},
+  {"para": "c05p094", "act": "opens", "what": "Octavio asks Carmen for a favour he will not name"},
+  {"para": "c05p109", "act": "closes", "what": "Carmen refuses the favour: 'Porque es una suciedad'"},
+  {"para": "c05p122", "act": "opens", "what": "Octavio's card 'Adiós, dueño mío; voy á pensar en ti' is written and then erased by Carmen; what she keeps of it is left open"},
+  {"para": "c05p131", "act": "opens", "what": "the mother and son's dinner talk is not reported ('No diremos lo que hablaron')"},
+  {"para": "c05p132", "act": "opens", "what": "the question of whom Octavio is thinking of ('¿En quién, en quién pensaba?')"}
+ ],
+ "unshown": [
+  {"para": "c05p005", "what": "the visit to the Trevia family at La Segada, referred to as already made ('venimos de la Segada')"},
+  {"para": "c05p063", "what": "Octavio's earlier time with the condesa de Trevia, 'hace pocas horas', not shown in this chapter"},
+  {"para": "c05p078", "what": "the arrival of the condes, a scene of the earlier chapters that Paco performs in mimicry"},
+  {"para": "c05p131", "what": "the mother and son's dinner conversation, referred to as told but not given"},
+  {"para": "c05p132", "what": "the morning scene in Octavio's room, 'donde por la mañana le encontramos'"}
+ ],
+ "voice": [
+  {"who": "Paco Ruiz", "traits": "witty, mocking, theatrical; quick sarcasm, Latin and French tags ('Nosce te ipsum', 'trousseau', 'fermatas'), teases the women and mimics people"},
+  {"who": "D.ª Feliciana", "traits": "gossipy, plays along with Paco's jokes, scolds with a laugh ('¡Cállese usted, hombre!')"},
+  {"who": "D. Lino", "traits": "pompous, slow, grave; long pauses marked as coughs and sentences cut by pauses; moralises ('el que corre mucho... cae')"},
+  {"who": "Carmen", "traits": "very few words, shy, blushes; short replies ('No.', '¡Calla, calla!', '¡Qué tonto eres!')"},
+  {"who": "Octavio", "traits": "tender, lyrical, romantic in private speech; repeats endearments ('Díme', 'hermosa', 'querido') and tells a dream"},
+  {"who": "Homobono Pereda", "traits": "nervous, polite, blushing; overwhelmed by his mother's praise, speaks in short denials ('No lo crean ustedes')"},
+  {"who": "D. Ignacio Valcárcel", "traits": "self-centred; speaks about his own habits, not about learned topics; the narrator mocks him"},
+  {"who": "D. Marcelino", "traits": "conciliatory; gives everyone reason; a little annoyed when pushed ('¡Siempre ha de ser usted el mismo!')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c05p132", "what": "the 'tan cursi' woman Octavio thinks of is not named, and it is unclear whether it is Carmen; it sits oddly beside his courtship in c05p063 and c05p122"},
+  {"para": "c05p131", "what": "the mother and son talk is said to be told at length, but then 'No diremos lo que hablaron' withholds it; the chapter leaves it open whether this is a narrative choice or a gap"}
+ ]}

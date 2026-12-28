@@ -1,0 +1,106 @@
+{"chapter": "c08",
+ "title": "CHAPTER VIII.",
+ "pov": "third person, close on Marion (c08p001-c08p077), then close on Therese (c08p078 onward); the narrator also comments in its own voice",
+ "pov_slips": [
+  {"para": "c08p017", "what": "narrator judges Marion's state of mind ('she was thinking more of herself than her patient') in its own voice"},
+  {"para": "c08p032", "what": "narrator's intrusion, 'tell it not of a heroine!', addressed to the reader"}
+ ],
+ "segments": [
+  {"paras": "c08p001-c08p016", "mode": "real", "note": "evening work in the milk-room, then Marion at Therese's bedside; Aunt Baby's instructions"},
+  {"paras": "c08p017-c08p031", "mode": "real", "note": "Therese wakes and asks where her mother is; Marion calls Doctor Duncan (c08p027)"},
+  {"paras": "c08p032-c08p070", "mode": "real", "note": "Marion's tears and night-time talk with Aunt Christian; ends 'Marion at last fell asleep' (c08p070)"},
+  {"paras": "c08p071-c08p077", "mode": "real", "note": "next morning; breakfast ready; Mrs. Tremaine and Fanchette Beaubien come to stay"},
+  {"paras": "c08p078-c08p119", "mode": "real", "note": "about a week later; Therese in the sitting-room talks with Hector McGregor; the Marischal College motto; Mrs. Campbell's speculation about Therese's mother (c08p103-c08p105) is spoken in a later scene, not a separate segment"},
+  {"paras": "c08p120-c08p121", "mode": "real", "note": "that evening; Doctor Duncan sees Therese is better"}
+ ],
+ "when": {"anchor": "'to-morrow' (c08p069); 'when she came down' next morning (c08p071); 'in the course of the week' (c08p078); 'yesterday' (c08p092, Miss Perkins's visit); 'this evening' (c08p120); 'at two o'clock' (c08p064, the night watch)",
+          "relative": ["The night of Therese's waking happens after Marion's afternoon out (c08p010-c08p011) and after Therese's sudden illness and her mother's disappearance (c08p024-c08p031).", "The sitting-room talk with Hector (c08p078-c08p119) happens about a week after that night, once Therese can sit up, and after Miss Perkins's visit 'yesterday' (c08p092).", "The chapter ends the same evening (c08p120-c08p121) and so is before any later recovery or news of Therese's mother."]},
+ "names": [
+  {"name": "Aunt Christian", "who": "Mrs. Campbell", "para": "c08p002"},
+  {"name": "Aunt Baby", "who": "Aunt Baby (Barbara), Mrs. Campbell's sister", "para": "c08p014"},
+  {"name": "Miss Baby", "who": "Aunt Baby (Barbara)", "para": "c08p007"},
+  {"name": "Uncle Duncan", "who": "Doctor Duncan", "para": "c08p016"},
+  {"name": "the doctor", "who": "Doctor Duncan (strongly implied)", "para": "c08p117"},
+  {"name": "Doctor Campbell", "who": "Doctor Duncan (strongly implied; same doctor as c08p015)", "para": "c08p120"},
+  {"name": "Marie", "who": "Marion", "para": "c08p039"},
+  {"name": "lassie", "who": "Therese", "para": "c08p080"},
+  {"name": "old Hector", "who": "Hector McGregor", "para": "c08p080"},
+  {"name": "Mr. McGregor", "who": "Hector McGregor (Therese's form of address)", "para": "c08p087"},
+  {"name": "Tone Beaubien's wife", "who": "Therese's mother", "para": "c08p097"},
+  {"name": "Tone Beaubien's daughter", "who": "Therese", "para": "c08p097"},
+  {"name": "the heiress of McGregor", "who": "unknown: a heroine in a story Marion is absorbed in, not established as anyone in the book", "para": "c08p017"},
+  {"name": "the auld earls Marischal", "who": "unknown: a line of earls in Hector's story", "para": "c08p100"},
+  {"name": "poor thing", "who": "Therese's mother (Mrs. Campbell's speculation)", "para": "c08p103"}
+ ],
+ "reveals": [
+  {"para": "c08p024", "what": "Therese herself fears her mother may have been burned up in a house: an unexplained fire or disaster is hinted, and the household has kept it from her"},
+  {"para": "c08p031", "what": "Marion's report that Therese's mother is in the house is false; Doctor Duncan says she is not here, and Therese has been very sick"},
+  {"para": "c08p091", "what": "Therese's mother left Therese for Tone Beaubien, the man Therese calls the source of all harm"},
+  {"para": "c08p097", "what": "Therese is Tone Beaubien's daughter and her mother is his wife, stated only in Therese's account of local gossip"}
+ ],
+ "knowledge": [
+  {"para": "c08p022", "who": "Therese", "act": "does not know", "what": "where she is, and what has happened to her and her mother"},
+  {"para": "c08p024", "who": "Therese", "act": "knows", "what": "that her mother has gone away, or may be burned in the house"},
+  {"para": "c08p025", "who": "Marion", "act": "does not know", "what": "that Therese's mother is in the house; she says so anyway, and it is false (c08p031)"},
+  {"para": "c08p029", "who": "Doctor Duncan", "act": "knows", "what": "Therese's mother is not in the house"},
+  {"para": "c08p031", "who": "Therese", "act": "does not know", "what": "the full account of what happened; Doctor Duncan will tell her when she is better"},
+  {"para": "c08p033", "who": "Marion", "act": "learns", "what": "that Therese has gone back to sleep, from Mrs. Campbell"},
+  {"para": "c08p048", "who": "Marion", "act": "knows", "what": "that she did not notice Therese was awake until Therese spoke"},
+  {"para": "c08p075", "who": "Aunt Baby", "act": "knows", "what": "Therese has no fever and is rational; Mrs. Tremaine and Fanchette Beaubien are coming"},
+  {"para": "c08p077", "who": "Therese", "act": "knows", "what": "that Mrs. Tremaine is known to her and is glad to see her"},
+  {"para": "c08p088", "who": "Hector McGregor", "act": "knows", "what": "that Therese's mother has been her chief object and is now gone"},
+  {"para": "c08p092", "who": "Therese", "act": "learns", "what": "by overhearing, that Miss Perkins thinks Mrs. Tremaine will not keep her and the poorhouse is good enough"},
+  {"para": "c08p097", "who": "Therese", "act": "knows", "what": "that her mother avoided church and village because of local gossip"},
+  {"para": "c08p103", "who": "Mrs. Campbell", "act": "knows", "what": "Therese's mother's reasons (speculation only, which she says she does not endorse)"},
+  {"para": "c08p109", "who": "Hector McGregor", "act": "knows", "what": "that Therese is a Christian who loves her Saviour"},
+  {"para": "c08p120", "who": "Doctor Duncan", "act": "knows", "what": "that Therese looks better this evening"}
+ ],
+ "secrets": [
+  {"para": "c08p032", "what": "Marion cries alone in her room", "seen_by": []},
+  {"para": "c08p079", "what": "Therese cries alone in the sitting-room with her eyes closed", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c08p024", "who": "Therese's mother", "change": "may be destroyed (Therese's fear only; not confirmed in this chapter)"},
+  {"para": "c08p031", "who": "Therese's mother", "change": "leaves for good (Doctor Duncan says she is not in the house; Therese has been told she is gone)"},
+  {"para": "c08p078", "who": "Therese", "change": "recovers"}
+ ],
+ "recalls": [
+  {"para": "c08p024", "who": "Therese", "of": "the event that sent her mother away, which the chapter does not show", "says": "her mother had gone away, or was burned up in the house"},
+  {"para": "c08p089", "who": "Therese", "of": "her years of earning and learning", "says": "she earned money and learned for her mother, and planned a home together with her"},
+  {"para": "c08p091", "who": "Therese", "of": "her mother's leaving", "says": "her mother left her for Tone Beaubien"},
+  {"para": "c08p092", "who": "Therese", "of": "Miss Perkins's remark to Aunt Baby in the garden", "says": "Mrs. Tremaine will not want Therese; the poorhouse is good enough for her"},
+  {"para": "c08p097", "who": "Therese", "of": "her mother's life in the village", "says": "her mother would not go to church or to the village because everybody looked down on her"}
+ ],
+ "threads": [
+  {"para": "c08p014", "act": "opens", "what": "Aunt Baby asks Marion to call her the moment Therese wakes"},
+  {"para": "c08p027", "act": "closes", "what": "Marion calls her uncle, as the instruction required"},
+  {"para": "c08p026", "act": "opens", "what": "Therese's question: where is her mother, and why has she not come"},
+  {"para": "c08p031", "act": "opens", "what": "Doctor Duncan promises Therese will hear all that there is to tell once she is better"},
+  {"para": "c08p069", "act": "opens", "what": "Marion's resolution to show the family she can be of use"},
+  {"para": "c08p075", "act": "opens", "what": "Mrs. Tremaine's visit to Therese"},
+  {"para": "c08p092", "act": "opens", "what": "Therese's fear of disgrace, which Hector answers in c08p095-c08p100"},
+  {"para": "c08p102", "act": "opens", "what": "Therese's new resolve to make a character for herself"}
+ ],
+ "unshown": [
+  {"para": "c08p010", "what": "the 'pleasant afternoon' Marion spent away from the house, which the chapter refers to but does not show"},
+  {"para": "c08p024", "what": "the event that sent Therese's mother away, referred to as 'burned up in the house' but never told"},
+  {"para": "c08p031", "what": "Therese's illness and the events of the day she fell sick, which Doctor Duncan says she will hear about later"},
+  {"para": "c08p017", "what": "the heiress of McGregor's danger, referred to as already told in a story Marion is reading"},
+  {"para": "c08p092", "what": "Miss Perkins's visit 'yesterday' and her remark in the garden, reported only through Therese"},
+  {"para": "c08p103", "what": "the mother's departure to join her husband, reported only as Mrs. Campbell's speculation"}
+ ],
+ "voice": [
+  {"who": "Marion", "traits": "proud and sulky; short, clipped replies ('Well enough'); tearful when pressed; self-pitying ('nobody feels for me'); addresses Mrs. Campbell as Aunt Christian and Doctor Duncan as Uncle Duncan"},
+  {"who": "Mrs. Campbell", "traits": "plain, blunt and moralising; Scots-tinged ('lassies'); quotes her own father's sayings ('sinning your mercies'); calls Marion 'Marie' and 'my dear'"},
+  {"who": "Aunt Baby", "traits": "warm, brisk and kind; 'Marie dear', 'my dear'; reports what others said"},
+  {"who": "Doctor Duncan", "traits": "calm, authoritative and a little sharp; 'Hush, my dear child!'; gives orders; speaks as the physician"},
+  {"who": "Hector McGregor", "traits": "broad Scots dialect ('lassie', 'lammie', 'yon', 'langsyne', 'auld'); long pious speeches; quotes scripture; calls Therese 'my lass' and 'my lamb'"},
+  {"who": "Therese", "traits": "gentle and dutiful; plain, serious speech; 'Mr. McGregor' to Hector; when low, short answers ('I am willing to get well')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c08p025", "what": "Marion says Therese's mother is 'here all right', which Doctor Duncan later contradicts (c08p031)"},
+  {"para": "c08p054", "what": "Marion says 'My mother has deserted me for a stranger'; the rest of the chapter speaks of Therese's mother deserting Therese, so the speaker or the referent may be a slip, or the line may be Marion's own confusion"},
+  {"para": "c08p017", "what": "'the heiress of McGregor' appears as an unexplained reference, possibly a book Marion is reading, and is never named again"}
+ ]
+}

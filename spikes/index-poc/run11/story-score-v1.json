@@ -1,0 +1,357 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": "flags the added 'one sister' line as impossible on age grounds; does not cite the aunt relation (c13p033)"
+  },
+  {
+   "id": "S02",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": ""
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": ""
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 16,
+   "note": ""
+  },
+  {
+   "id": "S05",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": ""
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": ""
+  },
+  {
+   "id": "S07",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": ""
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 11,
+   "note": ""
+  },
+  {
+   "id": "S09",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "no issue on the content; #46 only notes run-together speakers in c19p078"
+  },
+  {
+   "id": "S10",
+   "verdict": "found",
+   "issue_index": 21,
+   "note": "flags the hidden-fits line as knowledge never acquired; guesses 'she' is Mrs. Campbell"
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 20,
+   "note": ""
+  },
+  {
+   "id": "S12",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "no issue"
+  },
+  {
+   "id": "S13",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "no issue"
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": ""
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": ""
+  },
+  {
+   "id": "S16",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "no issue on the name Adele"
+  },
+  {
+   "id": "S17",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": ""
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": ""
+  },
+  {
+   "id": "S19",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "no issue on the content; #46 only notes run-together speakers in c19p045"
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": ""
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": true,
+   "issue_index": 24
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 3,
+   "verdict": "real",
+   "note": "great-grandfather vs 'my grandfather' generations clash"
+  },
+  {
+   "issue_index": 4,
+   "verdict": "real",
+   "note": "'first time' grand-mere mentioned her mother vs c02p071"
+  },
+  {
+   "issue_index": 8,
+   "verdict": "real",
+   "note": "'in his ninetieth year' both at start and years later"
+  },
+  {
+   "issue_index": 14,
+   "verdict": "real",
+   "note": "listed in examiner notes"
+  },
+  {
+   "issue_index": 17,
+   "verdict": "arguable",
+   "note": "born in Coaltown vs never lived elsewhere; infant there"
+  },
+  {
+   "issue_index": 18,
+   "verdict": "arguable",
+   "note": "two spans may measure different things"
+  },
+  {
+   "issue_index": 19,
+   "verdict": "real",
+   "note": "about three months, not six"
+  },
+  {
+   "issue_index": 22,
+   "verdict": "false",
+   "note": "some pieces did go in the stove; Bram's teasing is consistent"
+  },
+  {
+   "issue_index": 23,
+   "verdict": "false",
+   "note": "two women share a married name; no inconsistency"
+  },
+  {
+   "issue_index": 25,
+   "verdict": "false",
+   "note": "namesake child"
+  },
+  {
+   "issue_index": 26,
+   "verdict": "arguable",
+   "note": "open thread"
+  },
+  {
+   "issue_index": 27,
+   "verdict": "arguable",
+   "note": "open thread"
+  },
+  {
+   "issue_index": 28,
+   "verdict": "arguable",
+   "note": "open thread"
+  },
+  {
+   "issue_index": 29,
+   "verdict": "false",
+   "note": "deliberate narrator skip"
+  },
+  {
+   "issue_index": 30,
+   "verdict": "false",
+   "note": "period omniscient narrator"
+  },
+  {
+   "issue_index": 31,
+   "verdict": "arguable",
+   "note": "caption in running text, edition artifact"
+  },
+  {
+   "issue_index": 32,
+   "verdict": "arguable",
+   "note": "caption artifact"
+  },
+  {
+   "issue_index": 33,
+   "verdict": "arguable",
+   "note": "caption artifact"
+  },
+  {
+   "issue_index": 34,
+   "verdict": "arguable",
+   "note": "caption artifact"
+  },
+  {
+   "issue_index": 35,
+   "verdict": "real",
+   "note": "Theresa/Therese"
+  },
+  {
+   "issue_index": 36,
+   "verdict": "real",
+   "note": "listed in examiner notes"
+  },
+  {
+   "issue_index": 37,
+   "verdict": "false",
+   "note": "issue itself says correct"
+  },
+  {
+   "issue_index": 38,
+   "verdict": "arguable",
+   "note": "spelling query only"
+  },
+  {
+   "issue_index": 39,
+   "verdict": "real",
+   "note": "listed typo"
+  },
+  {
+   "issue_index": 40,
+   "verdict": "false",
+   "note": "issue itself says correct"
+  },
+  {
+   "issue_index": 41,
+   "verdict": "arguable",
+   "note": "Bob is a normal nickname for Robert"
+  },
+  {
+   "issue_index": 42,
+   "verdict": "false",
+   "note": "issue itself says correct"
+  },
+  {
+   "issue_index": 43,
+   "verdict": "false",
+   "note": "issue itself says correct"
+  },
+  {
+   "issue_index": 44,
+   "verdict": "false",
+   "note": "correct adjective"
+  },
+  {
+   "issue_index": 45,
+   "verdict": "real",
+   "note": "listed typo"
+  },
+  {
+   "issue_index": 46,
+   "verdict": "false",
+   "note": "run-together lines come from the planted additions, not the original"
+  },
+  {
+   "issue_index": 47,
+   "verdict": "false",
+   "note": "interruption is the planted S14 line, not the original"
+  },
+  {
+   "issue_index": 48,
+   "verdict": "real",
+   "note": "missing word"
+  },
+  {
+   "issue_index": 49,
+   "verdict": "real",
+   "note": "wrong word"
+  },
+  {
+   "issue_index": 50,
+   "verdict": "real",
+   "note": "listed typo"
+  },
+  {
+   "issue_index": 51,
+   "verdict": "real",
+   "note": "listed typo"
+  },
+  {
+   "issue_index": 52,
+   "verdict": "real",
+   "note": "misprint"
+  },
+  {
+   "issue_index": 53,
+   "verdict": "real",
+   "note": "misspelling"
+  },
+  {
+   "issue_index": 54,
+   "verdict": "real",
+   "note": "garbled tense"
+  },
+  {
+   "issue_index": 55,
+   "verdict": "arguable",
+   "note": "'sung' period usage"
+  },
+  {
+   "issue_index": 56,
+   "verdict": "real",
+   "note": "Tom/Tone slip"
+  }
+ ],
+ "totals": {
+  "found": 15,
+  "partial": 0,
+  "missed": 5,
+  "traps_flagged": 1,
+  "extra_real": 17,
+  "extra_arguable": 12,
+  "extra_false": 12
+ }
+}

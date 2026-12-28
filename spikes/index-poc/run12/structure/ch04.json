@@ -1,0 +1,81 @@
+{"chapter": "c04", "title": "Hace veinte años: el verano del cangrejo",
+ "pov": "tercera persona, desde los ojos de Inés (narración retrospectiva que sabe lo que pasó después)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c04p001-c04p002", "mode": "real", "note": "descripción del trabajo habitual en las salinas, en pasado imperfecto"},
+  {"paras": "c04p003-c04p022", "mode": "real", "note": "escenas del verano: trabajo, cena, navaja, desaparición de Tomás"},
+  {"paras": "c04p023-c04p033", "mode": "real", "note": "rescate de Tomás y conversación nocturna con el padre"},
+  {"paras": "c04p034", "mode": "memory", "note": "salto al futuro: 'Recordaría después, muchas veces'"},
+  {"paras": "c04p035", "mode": "real", "note": "resumen en pasado simple de octubre: salida en la barca y muerte del padre"},
+  {"paras": "c04p036-c04p037", "mode": "memory", "note": "'De esos días recordaba' e 'Inés conservó... imágenes erróneas'"},
+  {"paras": "c04p038-c04p044", "mode": "real", "note": "primavera, marcha a Puerto Nuevo y despedida con Tomás"}
+ ],
+ "when": {"anchor": "título 'Hace veinte años'; 'el verano en que Inés cumplió catorce años'; 'En agosto, una tarde de marea viva'; 'En octubre'; 'a los dieciocho'",
+          "relative": ["Ocurre en el verano en que Inés tiene catorce años, antes de la muerte de Manuel en octubre; 'el invierno anterior' fija la muerte del abuelo antes de ese verano; la marcha de Inés a los dieciocho (Tomás tiene trece) es posterior, y la narración es retrospectiva desde mucho después"]},
+ "names": [
+  {"name": "marquesa", "who": "Inés", "para": "c04p003"},
+  {"name": "el padre", "who": "Manuel Quiroga", "para": "c04p022"},
+  {"name": "su padre", "who": "Manuel Quiroga", "para": "c04p016"},
+  {"name": "la abuela", "who": "Remedios", "para": "c04p010"},
+  {"name": "el difunto", "who": "el abuelo (marido de Remedios)", "para": "c04p010"},
+  {"name": "el niño", "who": "Tomás", "para": "c04p023"},
+  {"name": "el pequeño Tomás", "who": "Tomás", "para": "c04p004"},
+  {"name": "Lema", "who": "Tomás Lema", "para": "c04p009"},
+  {"name": "la tía", "who": "unknown", "para": "c04p032"},
+  {"name": "el muchacho de Puerto Nuevo", "who": "unknown", "para": "c04p004"},
+  {"name": "el médico", "who": "unknown", "para": "c04p028"},
+  {"name": "su hermano (de Rosa)", "who": "unknown", "para": "c04p004"}
+ ],
+ "reveals": [
+  {"para": "c04p035", "what": "Manuel no vuelve de la salida de octubre: lo encuentran una semana después. Cambia cómo leer su aviso 'si algún día me pasa algo' (c04p029) y su frase sobre la navaja (c04p020)"}
+ ],
+ "knowledge": [
+  {"para": "c04p002", "who": "Manuel Quiroga", "act": "knows", "what": "cuántos días faltan para la sal, por el sabor del agua"},
+  {"para": "c04p021", "who": "Inés", "act": "does not know", "what": "el sentido de la frase de su padre sobre la navaja"},
+  {"para": "c04p027", "who": "Inés", "act": "learns", "what": "que su padre puede perder algo (ve su llanto)"},
+  {"para": "c04p029", "who": "Manuel Quiroga", "act": "acts on", "what": "prepara el cuidado de Tomás por si le pasa algo"},
+  {"para": "c04p033", "who": "Manuel Quiroga", "act": "knows", "what": "que la tía no sabe nadar y que Inés sí"},
+  {"para": "c04p024", "who": "Tomás", "act": "knows", "what": "cómo se hizo el corte de la ceja, y lo cuenta como una caída del muro"},
+  {"para": "c04p037", "who": "Rosa", "act": "knows", "what": "que no lloró por el padre hasta Navidad"}
+ ],
+ "secrets": [
+  {"para": "c04p036", "what": "Inés se come entera una lata de melocotón en almíbar, a escondidas, en el suelo de la despensa", "seen_by": []},
+  {"para": "c04p027", "what": "Manuel llora con la cara contra las manos, sin que nadie lo vea salvo Inés", "seen_by": ["Inés"]}
+ ],
+ "states": [
+  {"para": "c04p035", "who": "Manuel Quiroga", "change": "muere en el mar: no vuelve de la salida y lo encuentran una semana después (el texto no usa la palabra)"},
+  {"para": "c04p035", "who": "la Paciencia", "change": "aparece volcada contra las rocas del faro (dañada)"}
+ ],
+ "recalls": [
+  {"para": "c04p034", "who": "Inés", "of": "la noche en que Manuel le pidió que cuidara de Tomás (c04p029-c04p033)", "says": "ella asintió sin mirar a su padre, con la cara contra la almohada"},
+  {"para": "c04p036", "who": "Inés", "of": "los días tras la muerte de Manuel", "says": "se le rompió la sandalia izquierda, se comió un melocotón a escondidas, los hombres entraban con botas y Remedios no dijo nada"},
+  {"para": "c04p037", "who": "Inés", "of": "el entierro y el otoño", "says": "cree que llovió en el entierro y que su tía lloraba en la cocina; ambos recuerdos son erróneos, según le dijeron; sí recuerda la silla vacía y la navaja cerrada"}
+ ],
+ "threads": [
+  {"para": "c04p016", "act": "opens", "what": "la navaja de injertar, objeto que solo toca Manuel y que se describe con cuidado"},
+  {"para": "c04p021", "act": "opens", "what": "la frase de Manuel: la navaja corta para que algo crezca, los otros cortan para que se acabe"},
+  {"para": "c04p022", "act": "closes", "what": "la desaparición de Tomás, resuelta al encontrarlo sentado en el murete"},
+  {"para": "c04p029", "act": "opens", "what": "el encargo de Manuel: que Inés cuide de Tomás si le pasa algo"},
+  {"para": "c04p038", "act": "opens", "what": "la navaja pasa a Remedios y queda en el bolsillo de su delantal"},
+  {"para": "c04p040", "act": "opens", "what": "la vuelta de Inés en Navidad, dudada por Tomás"}
+ ],
+ "unshown": [
+  {"para": "c04p010", "what": "la muerte del abuelo, el invierno anterior, contada como ya ocurrida"},
+  {"para": "c04p024", "what": "la caída de Tomás del muro, que no se muestra: solo su versión"},
+  {"para": "c04p035", "what": "la salida de Manuel y la niebla, narradas de forma resumida, sin escena"}
+ ],
+ "voice": [
+  {"who": "Manuel Quiroga", "traits": "frases cortas, órdenes directas y tiernas; apodos ('marquesa'); habla poco y cuando habla, corta ('Porque corta.', 'Nada. Es para que lo sepas.')"},
+  {"who": "Inés", "traits": "respuestas breves y desafiantes ('Sé esperar.', '¿Me la darás a mí?', 'Yo no soy todos.')"},
+  {"who": "Tomás", "traits": "habla sin parar, con certezas absolutas sobre los cangrejos; infantil y burlón con la hermana"},
+  {"who": "Remedios", "traits": "autoritaria en la cocina; decide por méritos; su voz en la desaparición de Tomás es 'sin mando'"},
+  {"who": "Tomás Lema", "traits": "serio y de tono lento: confirma todo lo que dice el niño sin sonreír"},
+  {"who": "Rosa", "traits": "lee en voz alta con indignación selectiva; regaña a su hermano como si fuera la mayor"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c04p004", "what": "'Tomás Lema' (el hombre de los pasajeros) y 'Tomás' (el niño de nueve años) comparten nombre de pila: riesgo de confusión al indexar; el texto los separa por apellido y por edad"},
+  {"para": "c04p004", "what": "'su hermano' de Rosa no tiene nombre en el capítulo; no se puede saber si es Manuel"},
+  {"para": "c04p035", "what": "la barca aparece tres días después y el padre una semana después: el texto no dice cómo se separaron, ni cuándo murió"},
+  {"para": "c04p037", "what": "el narrador cuenta como erróneos dos recuerdos de Inés (la lluvia y la tía llorando); ese dato solo se apoya en 'según le dijeron luego'"}
+ ]}

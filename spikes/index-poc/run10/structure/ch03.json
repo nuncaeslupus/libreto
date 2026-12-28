@@ -1,0 +1,82 @@
+{"chapter": "c03", "title": "# III",
+ "pov": "tercera persona, narrador omnisciente que sigue sobre todo a Octavio («nuestro héroe»)",
+ "pov_slips": [
+  {"para": "c03p092", "what": "retrato y pasado de D. Marcelino (llegada de Castilla, cargos, fortuna) que ningún personaje de la escena puede conocer"},
+  {"para": "c03p093", "what": "historia de D. Primitivo y su dieta según el médico de Vegalora"},
+  {"para": "c03p094", "what": "firma y cortesía de D. Juan Crisóstomo y la parodia del promotor fiscal en la tienda, contada desde fuera"}
+ ],
+ "segments": [
+  {"paras": "c03p001-c03p150", "mode": "real", "note": "escena presente en el comedor de la casa de los condes, tarde del mismo día; sin marcas de sueño, recuerdo ni deseo; el narrador vuelve a «ahora» en c03p017 («digamos ahora cómo era el señorito»)"}
+ ],
+ "when": {"anchor": "«por la mañana le vimos acostado» (c03p017); «hace lo menos quince» días de mal tiempo (c03p032); «hace ya tres meses» la muerte del guardamontes (c03p114); «a principios del otoño» la muerte de Antuña (c03p116); «después de once años de abandono» (c03p014); «Dentro de dos meses» cantará misa el estudiante (c03p080)",
+  "relative": ["ocurre la misma tarde en que los condes llegan a la Segada: el narrador dice que la llegada de D. Marcelino a la carretera fue «cuatro horas antes» (c03p092), y la visita se prolonga hasta el paseo por la pomarada que cierra el capítulo; por tanto después del episodio de la mañana (c03p017) y antes del paseo de la siguiente parte (c03p143-c03p150)"]},
+ "names": [
+  {"name": "el joven rubio / nuestro héroe / el señorito Octavio", "who": "Octavio Rodríguez, hijo de D. Baltasar Rodríguez, 22 o 23 años", "para": "c03p003"},
+  {"name": "el conde", "who": "el conde de Trevia (marido de la condesa)", "para": "c03p001"},
+  {"name": "la condesa", "who": "la condesa, esposa del conde", "para": "c03p002"},
+  {"name": "la institutriz / el aya", "who": "miss Florencia (nombrada por primera vez en c04p008; aquí sin nombre)", "para": "c03p031"},
+  {"name": "Emilia", "who": "hija de los condes (la niña)", "para": "c03p037"},
+  {"name": "el señor cura de la Segada", "who": "cura de la Segada; anciano, con un estudiante a su cargo", "para": "c03p054"},
+  {"name": "el chico / el pobre estudiante", "who": "el sobrino o protegido del cura, becado por el conde; futuro sacerdote", "para": "c03p071"},
+  {"name": "D. Marcelino", "who": "tendero y hombre de todos los cargos de Vegalora", "para": "c03p092"},
+  {"name": "D. Primitivo", "who": "procurador del juzgado, aficionado a la horticultura", "para": "c03p093"},
+  {"name": "el licenciado D. Juan Crisóstomo Álvarez Velasco de la Cueva", "who": "letrado de Vegalora que contesta «¡Perfectamente!»", "para": "c03p094"},
+  {"name": "el criado", "who": "criado de la casa, sin nombre", "para": "c03p052"},
+  {"name": "D. Baltasar Rodríguez / su papá", "who": "D. Baltasar Rodríguez, padre de Octavio, abogado y ex alcalde", "para": "c03p024"},
+  {"name": "Antuña", "who": "el pagador de la carretera, muerto por estrangulamiento", "para": "c03p116"},
+  {"name": "el guardamontes", "who": "guardamontes muerto hace tres meses; sin nombre", "para": "c03p114"}
+ ],
+ "reveals": [
+  {"para": "c03p026", "what": "el conde reacciona con frialdad al nombre de Baltasar Rodríguez: hay una enemistad o un asunto previo entre el conde y el padre de Octavio"},
+  {"para": "c03p137", "what": "el cura dice que la única persona capaz de ganar unas elecciones es D. Baltasar, y que es «el enemigo temible»; el conde y el cura planean algo contra él"},
+  {"para": "c03p121", "what": "el conde susurra al cura un plan; el cura responde «Usted es la persona más á propósito», y el narrador no revela el contenido"}
+ ],
+ "knowledge": [
+  {"para": "c03p025", "who": "el conde", "act": "knows", "what": "conoce a D. Baltasar Rodríguez y sabe que Octavio es su hijo"},
+  {"para": "c03p043", "who": "el conde", "act": "knows", "what": "sabe que D. Baltasar fue presidente de la junta revolucionaria y alcalde"},
+  {"para": "c03p050", "who": "el conde", "act": "learns", "what": "por otros, sabe que D. Baltasar es un progresista «honrado y sincero»"},
+  {"para": "c03p064", "who": "el cura", "act": "knows", "what": "conoce a Octavio y a sus padres"},
+  {"para": "c03p080", "who": "el cura", "act": "knows", "what": "el estudiante vive de una beca que el conde ha conseguido"},
+  {"para": "c03p083", "who": "el cura", "act": "acts on", "what": "tiene una petición al conde y la aplaza"},
+  {"para": "c03p138", "who": "el conde", "act": "knows", "what": "ya sabía antes de llegar que D. Baltasar es hombre acaudalado y popular"},
+  {"para": "c03p076", "who": "Octavio", "act": "does not know", "what": "al ser preguntado por Madrid, niega haber estado allí, con turbación"},
+  {"para": "c03p122", "who": "Octavio", "act": "does not know", "what": "no sabe lo que el conde y el cura tratan en voz baja (c03p121-c03p127)"},
+  {"para": "c03p142", "who": "Octavio", "act": "learns", "what": "siente que el conde y los demás le miran a causa del comentario sobre su padre"}
+ ],
+ "threads": [
+  {"para": "c03p008", "act": "opens", "what": "el junquillo que Octavio sacude contra los pantalones (objeto descrito con cuidado, reaparece en c03p133)"},
+  {"para": "c03p014", "act": "opens", "what": "la familia piensa pasar «quizá todo el verano» en la Segada"},
+  {"para": "c03p083", "act": "opens", "what": "el cura tiene una recomendación o favor que pedir al conde, y lo deja para «más tarde»"},
+  {"para": "c03p115", "act": "opens", "what": "¿quién mató a Antuña, estrangulado con 24.000 reales en el bolsillo, y por qué salió de noche?"},
+  {"para": "c03p120", "act": "opens", "what": "el conde habla de «los excesos de la libertad» y de un plan político que el cura promete ayudar a lograr"},
+  {"para": "c03p135", "act": "opens", "what": "Octavio quiere marcharse pero no se atreve a despedirse"},
+  {"para": "c03p135", "act": "opens", "what": "la copa de cristal con la que Octavio hace experimentos acústicos (objeto descrito con cuidado)"},
+  {"para": "c03p146", "act": "opens", "what": "el conde detiene a Octavio y le pide que vaya con ellos al paseo"},
+  {"para": "c03p080", "act": "closes", "what": "se explica la beca del estudiante, que el conde ha conseguido"},
+  {"para": "c03p116", "act": "closes", "what": "se aclara que el hombre hallado estrangulado en un maizal era Antuña y no el guardamontes"}
+ ],
+ "unshown": [
+  {"para": "c03p008", "what": "el carruaje detenido frente a la tienda de D. Marcelino, al que Octavio llegó tarde"},
+  {"para": "c03p017", "what": "Octavio «acostado en su lecho del siglo XVII» por la mañana (escena anterior)"},
+  {"para": "c03p031", "what": "«la escena violenta que acabamos de presenciar» (escena anterior no mostrada en este capítulo)"},
+  {"para": "c03p073", "what": "la tarde en que el conde dejó al cura solo en su carruaje y lo llevó a la Castellana, en Madrid"},
+  {"para": "c03p092", "what": "D. Marcelino había detenido los caballos del carruaje cuatro horas antes para ofrecer jerez y rosquillas"},
+  {"para": "c03p014", "what": "los once años de abandono de la casa y la breve estancia del conde en Vegalora"}
+ ],
+ "voice": [
+  {"who": "el conde", "traits": "frase breve, fría y pausada; pregunta y calla; ironía cortés («Usted me dispensará, amigo mío»); casi no ríe por su cuenta"},
+  {"who": "la condesa", "traits": "respuestas breves y amables («Con permiso», «Mil gracias»)"},
+  {"who": "Octavio", "traits": "palabrería entrecortada con puntos suspensivos y galicismos (_tour de promenade_, _chaquet_); se turba, se sonroja y se excusa («Servidor de usted»)"},
+  {"who": "el cura de la Segada", "traits": "repite la misma frase dos, tres o cuatro veces; vocativos afectivos («criatura», «señorito», «tunante»); alarga las sílabas finales («caiiida»); ríe a carcajadas y deja ver la boca; insinúa con doble sentido"},
+  {"who": "D. Marcelino", "traits": "tono complaciente y repetitivo («es verdad, es verdad»); muletillas «¿eh? ¿eh?»; ofrece con cortesía y deja ver orgullo de vecino"},
+  {"who": "D. Primitivo", "traits": "voz que intenta bajar al falsete y se le quiebra en un gallo; asuntos de huerta y frutales; vehemencia física"},
+  {"who": "el licenciado Velasco de la Cueva", "traits": "casi no habla: asiente con «¡Perfectamente!», alargando o acortando la sílaba según el interlocutor"},
+  {"who": "el aya / la institutriz", "traits": "silenciosa y severa; sólo dirige a los niños con advertencias en voz baja"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c03p031", "what": "la misma mujer aparece como «institutriz» (c03p031), «aya» (c03p053, c03p056) y «la blonda extranjera» (c03p150); su nombre, miss Florencia, sólo aparece en c04p008"},
+  {"para": "c03p115", "what": "el conde mezcla al estrangulado (Antuña) con el guardamontes; el narrador lo corrige en c03p116, pero la pregunta del conde (c03p115) sugiere que confunde dos muertes"},
+  {"para": "c03p145", "what": "la frase de Octavio queda cortada («he tenido mucho gusto en ver á ustedes tan buenos y...»); es recurso de diálogo, no falta de texto, pero conviene marcarlo"},
+  {"para": "c03p122", "what": "el cura habla de «un plan» que el conde le confía en voz baja (c03p121), pero el contenido nunca se dice en el capítulo"}
+ ]}

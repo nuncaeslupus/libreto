@@ -1,0 +1,106 @@
+{"chapter": "c13", "title": "CHAPTER XIII.",
+ "pov": "third person, limited to Marion",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c13p001-c13p121", "mode": "real", "note": "one continuous past-tense scene: Marion's first full day (a Saturday) at Hemlock Valley, from waking (c13p002) to falling asleep (c13p121); no dream, memory or letter marks"}
+ ],
+ "when": {"anchor": "Saturday (c13p040); school begins again Monday (c13p019); hides to be ready by Monday (c13p064); Stannie due next week (c13p112); church service 'to-morrow' (c13p104)",
+          "relative": ["happens the day after Marion's arrival: Gertrude 'came down with me yesterday' (c13p025), so the chapter is set on the Saturday after the journey", "happens before the Sunday chapel service Bessy promises (c13p104)"]},
+ "names": [
+  {"name": "Amity", "who": "Amity Overbeck (Marion's sister, called 'the lady' and 'the stranger' in c13p007 and c13p009)", "para": "c13p012"},
+  {"name": "Ma", "who": "Mrs. Van Alstine", "para": "c13p012"},
+  {"name": "Marie", "who": "Marion (Mrs. Van Alstine's form of her name)", "para": "c13p015"},
+  {"name": "Eiley", "who": "Mrs. Van Alstine (name used by Aunt Eugenia)", "para": "c13p035"},
+  {"name": "aunty / the old lady", "who": "Aunt Eugenia", "para": "c13p034"},
+  {"name": "the tall fellow at mother's left hand / the collegian", "who": "Harry", "para": "c13p053"},
+  {"name": "Bram / Abram / Abe", "who": "Abraham", "para": "c13p055"},
+  {"name": "Rob Roy", "who": "Robert Campbell", "para": "c13p055"},
+  {"name": "Betsy / Bessie", "who": "Bessy", "para": "c13p112"},
+  {"name": "Cousin Helen", "who": "Mrs. Andrews", "para": "c13p044"},
+  {"name": "Stannie / Stanley Andrews", "who": "Mrs. Andrews's daughter (Stanley Andrews)", "para": "c13p091"},
+  {"name": "Gerty", "who": "Gertrude", "para": "c13p050"},
+  {"name": "the Scotchman", "who": "unknown: Hector or Rob", "para": "c13p062"},
+  {"name": "the doctor", "who": "unknown (addressed alongside Harry in c13p066)", "para": "c13p066"},
+  {"name": "the conductor", "who": "unknown railway conductor who introduced Marion to Gertrude", "para": "c13p025"},
+  {"name": "Mr. Randall", "who": "unknown man who escorted Marion on the journey", "para": "c13p025"},
+  {"name": "Asahel's overseer", "who": "unknown", "para": "c13p023"},
+  {"name": "Miss Oliver", "who": "unknown; part of Marion's past at home", "para": "c13p043"},
+  {"name": "Aunt Baby", "who": "unknown; not present in this chapter", "para": "c13p032"},
+  {"name": "the little boy of five", "who": "unknown child of Amity", "para": "c13p083"},
+  {"name": "the little boys", "who": "unknown younger Van Alstine boys (sent to the saw-mill)", "para": "c13p020"}
+ ],
+ "reveals": [
+  {"para": "c13p035", "what": "Aunt Eugenia is blind; Marion learns this only when the old lady speaks, so her 'knitting' and 'the look of her' are read differently"},
+  {"para": "c13p050", "what": "Asahel left the Hemlock Valley tannery and moved to Rock Bottom after marrying; Gertrude was 'not contented here'"},
+  {"para": "c13p091", "what": "Stannie is Mrs. Andrews's daughter, named Stanley Andrews after her father because there was no boy"},
+  {"para": "c13p102", "what": "the firm of Van Alstine & Overbeck is shown as planning a church, linking Mr. Overbeck to the family business"}
+ ],
+ "knowledge": [
+  {"para": "c13p025", "who": "Marion", "act": "learns", "what": "Gertrude has come home and talked with the conductor's introduction on the journey"},
+  {"para": "c13p026", "who": "Amity Overbeck", "act": "knows", "what": "Gertrude has probably told Marion about the family, which Amity hints at"},
+  {"para": "c13p043", "who": "Marion", "act": "acts on", "what": "gives her mother a one-sided account of her aunt and Miss Oliver, without saying untruths"},
+  {"para": "c13p049", "who": "Marion", "act": "does not know", "what": "believes Asahel is in business with her father; Mrs. Van Alstine corrects her (c13p050)"},
+  {"para": "c13p050", "who": "Mrs. Van Alstine", "act": "knows", "what": "the history of Asahel's marriage, the house built for him, and his move to Rock Bottom"},
+  {"para": "c13p089", "who": "Marion", "act": "does not know", "what": "where Stuttgart is, and hides it"},
+  {"para": "c13p107", "who": "Marion", "act": "learns", "what": "the family has a Sunday school and a church, which she had not expected"},
+  {"para": "c13p119", "who": "Marion", "act": "learns", "what": "Nobody has asked her to take a class, and the Sunday school plan she imagined is already in place"},
+  {"para": "c13p120", "who": "Marion", "act": "learns", "what": "Bessy expects her to join Cousin Helen's Bible class"},
+  {"para": "c13p121", "who": "Marion", "act": "acts on", "what": "resolves to make the children use the title 'aunt' for her"}
+ ],
+ "secrets": [
+  {"para": "c13p072", "what": "Frank keeps live snakes in his room, out of sight, and they get loose in the house", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c13p025", "who": "Gertrude", "change": "returns home"},
+  {"para": "c13p050", "who": "Asahel", "change": "moves to Rock Bottom"},
+  {"para": "c13p110", "who": "Mrs. Andrews", "change": "arrives in Hemlock Valley (the cousin the family has been waiting for)"}
+ ],
+ "recalls": [
+  {"para": "c13p025", "who": "Marion", "of": "the journey, when Gertrude met her through the conductor", "says": "Gertrude came down with her and they talked at length"},
+  {"para": "c13p050", "who": "Mrs. Van Alstine", "of": "Asahel's marriage and move", "says": "a house was built for him at Hemlock Valley, Gerty was unhappy there, so he moved to Rock Bottom"},
+  {"para": "c13p110", "who": "Marion", "of": "Gertrude's description of Mrs. Andrews", "says": "she is in deep widow's mourning, as Gerty had described"}
+ ],
+ "threads": [
+  {"para": "c13p019", "act": "opens", "what": "school begins again on Monday"},
+  {"para": "c13p031", "act": "opens", "what": "Mrs. Van Alstine wants to hear all the news from home"},
+  {"para": "c13p084", "act": "opens", "what": "Marion is to begin music lessons, which Bessy thinks too late"},
+  {"para": "c13p075", "act": "opens", "what": "Frank threatens Abraham: 'just wait till I catch you down-stairs'"},
+  {"para": "c13p098", "act": "opens", "what": "Grandpa will take Marion over the tannery some day"},
+  {"para": "c13p102", "act": "opens", "what": "Van Alstine & Overbeck plan a stone church on the hill"},
+  {"para": "c13p104", "act": "opens", "what": "a service 'to-morrow' (Sunday) at the chapel, which Marion is to see"},
+  {"para": "c13p112", "act": "opens", "what": "Stannie is due next week"},
+  {"para": "c13p119", "act": "opens", "what": "Marion's castle-in-the-air plan: a Sunday school and a log school-house"},
+  {"para": "c13p120", "act": "opens", "what": "Marion is expected in Cousin Helen's Bible class"},
+  {"para": "c13p121", "act": "opens", "what": "Marion's plan to make the children call her 'aunt'"},
+  {"para": "c13p062", "act": "closes", "what": "the question of who goes over to meet Cousin Helen (c13p061) is settled by Bram and the Scotchman going"},
+  {"para": "c13p110", "act": "closes", "what": "Mrs. Andrews arrives in the carriage, so the wait for her ends (Stannie does not come)"}
+ ],
+ "unshown": [
+  {"para": "c13p002", "what": "the old McGregor house at Holford and Kitty Tremaine's floor, both shown in an earlier chapter"},
+  {"para": "c13p025", "what": "Mr. Randall's escort on the journey, as in the earlier chapters"},
+  {"para": "c13p032", "what": "Aunt Baby's remark, a saying that refers to a character not present here"},
+  {"para": "c13p043", "what": "Marion's aunt and Miss Oliver, as shown in earlier chapters"},
+  {"para": "c13p110", "what": "Gertrude's earlier description of Mrs. Andrews, as told on the journey"},
+  {"para": "c13p119", "what": "Marion's castle-in-the-air plan about influencing her father, shown earlier"}
+ ],
+ "voice": [
+  {"who": "Mrs. Van Alstine", "traits": "warm, motherly and mildly reproving ('Amity, my dear!'), with pet words ('dear', 'Marie dear'), and dry remarks ('Poor old lady!')"},
+  {"who": "Amity Overbeck", "traits": "brisk, chatty, a little bossy and affectionate, with 'I dare say', 'Ma!' and 'Come this way, dear'"},
+  {"who": "Bessy", "traits": "cool, precocious, teasing and self-assured, quick to put Marion through questions; exclamations like 'Oh!' and 'I assure you'"},
+  {"who": "Frank", "traits": "playful and wordy, with mock-learned phrases ('Professor of roots and yarbs') and banter with Abraham"},
+  {"who": "Abraham (Bram)", "traits": "jokey and mock-tragic ('tanned into leather'), with singing ('Follow, follow, clansmen all')"},
+  {"who": "Aunt Eugenia", "traits": "blunt, pleasant and old-fashioned, with a fondness for snuff"},
+  {"who": "Mrs. Andrews", "traits": "bright, witty and good-humoured ('I think I shall delegate Bram to answer the question henceforth')"},
+  {"who": "Marion", "traits": "formal, proper and self-conscious ('Yes, ma'am'), stiff in company and quick to take offence"},
+  {"who": "Mr. Van Alstine", "traits": "kind, composed and a little commanding in manner, in short speeches"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c13p015", "what": "the same person is called 'Marion' in most of the chapter but 'Marie' by Mrs. Van Alstine here (also 'Marie dear' in c13p015)"},
+  {"para": "c13p050", "what": "Asahel is said to be married ('when he was married') to Gerty, yet Amity is called 'Mrs. Overbeck' (c13p121) and Mr. Overbeck is a partner; the marriage links among Asahel, Gertrude, Amity and Mr. Overbeck are not stated"},
+  {"para": "c13p055", "what": "Robert is named 'Robert Campbell' (commonly 'Rob Roy') by Frank, but Marion calls him 'a real McGregor' (c13p060) and Hector is 'Hector McGregor'"},
+  {"para": "c13p066", "what": "'the doctor' is mentioned as going bug-hunting with Harry, but no character is named doctor elsewhere in this chapter"},
+  {"para": "c13p083", "what": "the 'tall girl of fourteen' is not named outright; the chapter implies it is Bessy, which the reader has to infer from the catechism that follows"},
+  {"para": "c13p024", "what": "the speaker of 'And made Asahel go down to the station...' is not marked, so attribution of that line to Mrs. Van Alstine is uncertain"}
+ ]
+}

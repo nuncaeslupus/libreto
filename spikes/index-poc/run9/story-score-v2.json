@@ -1,0 +1,210 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": "Señala el yerno en c22p006 frente a las cuatro hijas solteras."
+  },
+  {
+   "id": "S02",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": "Señala el hermano mayor inexistente en c26p038."
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": "Tío materno frente a «hermano de su padre» (c24p032)."
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": "Cinco hijas frente a cuatro (c22p014)."
+  },
+  {
+   "id": "S05",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": "Cuatro barrios frente a tres (c30p005)."
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 11,
+   "note": "Veinte duros frente a cuarenta (c24p022)."
+  },
+  {
+   "id": "S07",
+   "verdict": "found",
+   "issue_index": 16,
+   "note": "Lunes del casorio frente a boda en sábado (c29p049)."
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": "Veinticinco años de párroco frente a cuarenta (c31p002)."
+  },
+  {
+   "id": "S09",
+   "verdict": "found",
+   "issue_index": 19,
+   "note": "Bigote negro frente a castaño (c27p005)."
+  },
+  {
+   "id": "S10",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Ningún aviso sobre los ojos azules de Inés (son negros)."
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": "Don Elías sabe de la fuga y luego es el único que no (c30p036)."
+  },
+  {
+   "id": "S12",
+   "verdict": "found",
+   "issue_index": 20,
+   "note": "Marcones conoce la pobreza de Quicanes antes de que se la cuenten (c23p092)."
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": "Doña Rosa frente a Cruz (c29p028)."
+  },
+  {
+   "id": "S14",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Ningún aviso sobre «Gertrudis» (la hermana se llama Dorotea)."
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": "Guerra de África frente a Cochinchina (c26p008)."
+  },
+  {
+   "id": "S16",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": "Polizón frente a embarcado por su tío (c24p016); admite que puede ser habladuría."
+  },
+  {
+   "id": "S17",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": "Treinta años frente a unos veinticuatro de Pilara."
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": "«Piñales, su pueblo» frente a Lumiacos (c30p024)."
+  },
+  {
+   "id": "S19",
+   "verdict": "found",
+   "issue_index": 17,
+   "note": "Cartagena y Melilla frente a Ceuta y Santoña (c30p033)."
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": "Bota de vino compañera inseparable frente a abstemio (c31p013)."
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null,
+   "note": "Ningún aviso sobre Quilino remando en la barquía."
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null,
+   "note": "Ningún aviso sobre la mentira de Marcones acerca de las novelas."
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null,
+   "note": "Ningún aviso sobre el otro Quilino de Campizas."
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 2,
+   "verdict": "false",
+   "note": "«Razonamientos como éste» remite solo al hallazgo del novillo, anterior al recado; la visita del médico va «al día siguiente» y «antes de anoche» cuadra."
+  },
+  {
+   "issue_index": 14,
+   "verdict": "real",
+   "note": "La Galusa llega ya nacida Inés (c04p023), así que no puede llevar más de veinticinco años; coincide con las notas del examinador."
+  },
+  {
+   "issue_index": 18,
+   "verdict": "false",
+   "note": "Es chunga del Berrugo con el «¿No son cuatro mil?», y el médico le corrige la cifra acto seguido (c21p117)."
+  },
+  {
+   "issue_index": 21,
+   "verdict": "false",
+   "note": "El texto presenta la confesión como imaginada por don Elías; repetirla como real es sátira deliberada del chismoso."
+  },
+  {
+   "issue_index": 22,
+   "verdict": "false",
+   "note": "No es un fallo: el amo muere poco después y la amenaza de demanda no necesita resolución."
+  },
+  {
+   "issue_index": 23,
+   "verdict": "false",
+   "note": "«XXX.» es la entrada del capítulo 30 en el índice, no una marca de borrador."
+  },
+  {
+   "issue_index": 24,
+   "verdict": "false",
+   "note": "«Hosco» es la nota al pie que explica «Josco»."
+  },
+  {
+   "issue_index": 25,
+   "verdict": "arguable",
+   "note": "«Parrenques» por «Perrenques»: posible errata, pero es un mote y no se han comprobado las otras grafías."
+  },
+  {
+   "issue_index": 26,
+   "verdict": "real",
+   "note": "«Isodoro» por «Isidoro» es errata (c18p014)."
+  },
+  {
+   "issue_index": 27,
+   "verdict": "real",
+   "note": "«ea el asunto» y «pon una visión» son erratas (c08p053, c08p055)."
+  },
+  {
+   "issue_index": 28,
+   "verdict": "real",
+   "note": "«celebrabra» es errata (c13p018)."
+  }
+ ],
+ "totals": {
+  "found": 18,
+  "partial": 0,
+  "missed": 2,
+  "traps_flagged": 0,
+  "extra_real": 4,
+  "extra_arguable": 1,
+  "extra_false": 6
+ }
+}

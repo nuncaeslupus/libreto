@@ -1,0 +1,102 @@
+{"chapter": "c22",
+ "title": "CHAPTER XXII.",
+ "pov": "third-person narrator, mostly close to Marion",
+ "pov_slips": [
+  {"para": "c22p015", "what": "narrator generalises about the Campbells' household and Marion's inner wish to be a missionary, which Marion herself does not voice"},
+  {"para": "c22p062", "what": "narrator reports Marion's inner struggle and where she 'knew where to look for help'"}
+ ],
+ "segments": [
+  {"paras": "c22p001-c22p066", "mode": "real", "note": "scene-by-scene present narration; opens with the doctor's verdict in c22p002 and then steps back to summarise three years of change"},
+  {"paras": "c22p067", "mode": "letter", "note": "Doctor Campbell's letter, quoted in full inside c22p066 ('the following paragraph')"},
+  {"paras": "c22p068-c22p091", "mode": "real", "note": "Van Alstine's ride and the Brown children's arrival, then a closing summary of later years"}
+ ],
+ "when": {
+  "anchor": "three years of training for the mission field; a fall into the old hemlock; a teaching post with a month to decide and at least six months before leaving; a letter 'two or three years ago'; a McGregor who died 'not long after' the find in California",
+  "relative": [
+   "The doctor's verdict (c22p002, c22p033) comes after the three-week teaching trial and a week in bed, so the chapter's main scene follows the failed ride.",
+   "Marion's stay at home and her school (c22p066-c22p090) happen after the verdict and after the letter 'two or three years ago'.",
+   "The chapter closes with the McGregor inheritance (c22p091), which happens 'a year or two ago' from the telling, so it is later than the school scenes."
+  ]
+ },
+ "names": [
+  {"name": "Marie", "who": "Marion", "para": "c22p012"},
+  {"name": "Miss McGregor", "who": "Marion", "para": "c22p088"},
+  {"name": "our heroine", "who": "Marion", "para": "c22p091"},
+  {"name": "Auntie Baby", "who": "Barbara (Aunt Barbara), Marion's aunt", "para": "c22p009"},
+  {"name": "Aunt Baby", "who": "Barbara (Aunt Barbara)", "para": "c22p011"},
+  {"name": "Uncle Duncan", "who": "Doctor Campbell", "para": "c22p040"},
+  {"name": "the doctor", "who": "Doctor Campbell", "para": "c22p032"},
+  {"name": "grandfather", "who": "Mr. Van Alstine (as Asa uses it)", "para": "c22p072"},
+  {"name": "Christian", "who": "unknown", "para": "c22p021"},
+  {"name": "the lady at the springs", "who": "unknown", "para": "c22p051"}
+ ],
+ "reveals": [
+  {"para": "c22p091", "what": "Marion is the heiress of the McGregor family: her poor father was a McGregor, and David McGregor, her father's elder brother, leaves her a fortune. Earlier chapters use 'Marion' and 'Miss McGregor' without this being explained."}
+ ],
+ "knowledge": [
+  {"para": "c22p020", "who": "Doctor Campbell", "act": "knows", "what": "Marion was the last person he would have picked for the work when he first knew her"},
+  {"para": "c22p019", "who": "Amity", "act": "knows", "what": "Marion will never be well enough to endure the journey"},
+  {"para": "c22p032", "who": "Doctor Campbell", "act": "learns", "what": "all Marion's desires and hindrances, told by Marion herself"},
+  {"para": "c22p068", "who": "Mr. Van Alstine", "act": "learns", "what": "the offer of the Brown children, read to him by Marion from the doctor's letter"},
+  {"para": "c22p078", "who": "Mr. Van Alstine", "act": "knows", "what": "Marion has always longed for missionary work"},
+  {"para": "c22p091", "who": "David McGregor", "act": "learns", "what": "that he has a niece, Marion"},
+  {"para": "c22p023", "who": "Christian", "act": "knows", "what": "Marion was trained into selfishness at home by Auntie Baby"},
+  {"para": "c22p041", "who": "Doctor Campbell", "act": "does not know", "what": "nothing new: he states the view that health must be kept on the altar, which he takes from Father Hollenbeck"}
+ ],
+ "secrets": [
+  {"para": "c22p019", "what": "Marion hid Gerty's drunken fits by sitting up behind closed blinds", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c22p003", "who": "Marion", "change": "gives up the plan to go to Tabriz"},
+  {"para": "c22p007", "who": "Hector McGregor", "change": "dies in his ninetieth year; the lease expires with him"},
+  {"para": "c22p012", "who": "Gerty", "change": "is dead (implied by 'poor Gerty')"},
+  {"para": "c22p065", "who": "Mrs. Tremaine", "change": "is crippled for the rest of her life after an accident"},
+  {"para": "c22p065", "who": "Madam Duval", "change": "dies"},
+  {"para": "c22p065", "who": "Therese", "change": "joins the family permanently, instead of going abroad"},
+  {"para": "c22p067", "who": "Mrs. Brown", "change": "dies"},
+  {"para": "c22p087", "who": "the two little Browns", "change": "are settled in the valley to stay"},
+  {"para": "c22p091", "who": "David McGregor", "change": "dies not long after finding his niece"}
+ ],
+ "recalls": [
+  {"para": "c22p023", "who": "Christian", "of": "Marion's childhood with Auntie Baby", "says": "Barbara made herself Marion's slave and Marion was trained into selfishness"},
+  {"para": "c22p040", "who": "Marion", "of": "Mrs. Wheelwright, matron at Round Springs", "says": "health is everybody's first duty and sick people are cumberers of the ground"},
+  {"para": "c22p044", "who": "Marion", "of": "an argument between Mr. Hausen and Mrs. Wheelwright", "says": "Hausen said it is sometimes a duty to disregard one's health; Wheelwright said it could be nobody's duty to be sick"},
+  {"para": "c22p057", "who": "Doctor Campbell", "of": "Marion's childhood refusal to let Auntie Baby sit with Therese", "says": "Marion was offended when given the work herself and made an affair of it"},
+  {"para": "c22p091", "who": "David McGregor", "of": "his brother's family", "says": "Marion's poor father was his younger brother; Alick and David were found to be related"}
+ ],
+ "threads": [
+  {"para": "c22p007", "act": "opens", "what": "Alick's move to California and Aunt Barbara's future"},
+  {"para": "c22p011", "act": "opens", "what": "who will keep house for Asahel"},
+  {"para": "c22p012", "act": "closes", "what": "Aunt Baby moves to Rock Bottom to keep house for Asahel"},
+  {"para": "c22p018", "act": "opens", "what": "Marion's decision on the Persian school post, with a month to decide"},
+  {"para": "c22p026", "act": "opens", "what": "whether Marion can stand the three-mile ride, and 'if she stands that, she may think of the other thing'"},
+  {"para": "c22p033", "act": "closes", "what": "the Persian post is refused: 'It won't do, Marion'"},
+  {"para": "c22p067", "act": "opens", "what": "whether anyone will take the Brown girls and give them a home and education"},
+  {"para": "c22p087", "act": "closes", "what": "the Brown girls are settled in the valley"},
+  {"para": "c22p088", "act": "opens", "what": "further petitions for pupils, from the daughter of an American missionary in Persia"},
+  {"para": "c22p089", "act": "closes", "what": "the school is now a flourishing institution"},
+  {"para": "c22p091", "act": "closes", "what": "Marion's relation to the McGregors and her fortune are settled"}
+ ],
+ "unshown": [
+  {"para": "c22p015", "what": "'It has been said once in this story that tanning runs in families' (an earlier chapter's remark, referred to as already told)"},
+  {"para": "c22p085", "what": "'How natural it would seem!' as the back parlour was the school-room 'as it used to be' (an earlier arrangement, not shown here)"}
+ ],
+ "voice": [
+  {"who": "Doctor Campbell", "traits": "measured, moralising, quotes sayings and scripture ('Try to take up the cross honestly'), 'my dear', gruff when he disagrees ('with some heat'), affectionate Scots 'Uncle Duncan' tone"},
+  {"who": "Marion", "traits": "earnest, honest, short replies, 'Why, Uncle Duncan!', self-critical ('I hope I am not self-willed')"},
+  {"who": "Auntie Baby", "traits": "homely, proud of Marion's household skills, 'my dear', plain self-description ('I can't be visiting all that time')"},
+  {"who": "Mr. Van Alstine", "traits": "plain and practical; asks direct questions ('Do you feel able to undertake it?'), dry humour ('When did you ever know either of us troubled with children')"},
+  {"who": "Asa", "traits": "childish and direct ('Can't I go, grandfather?')"},
+  {"who": "Christian", "traits": "blunt, judgemental ('She was badly spoiled')"},
+  {"who": "Eileen", "traits": "tender and anxious about her only girl ('I did feel as if I wanted my daughter at home')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c22p019", "what": "Eileen is Marion's mother here ('parting with their only girl'), but in c22p070 'Eileen and Asa' are children upstairs whom Marion looks after, and c22p013 gives an Eileen who names a baby. Either two people share the name or the text is inconsistent."},
+  {"para": "c22p007", "what": "The relation between Hector McGregor, Alick and Marion's 'poor father' is ambiguous: 'his father's attachment' could mean Alick's father (Hector) or another man. c22p091 says David is the elder brother of Marion's poor father, but does not state whose son Alick is."},
+  {"para": "c22p002", "what": "The speaker of the opening verdict is not named; the content (Marion, 'my dear') suggests Doctor Campbell, but the text does not say so."},
+  {"para": "c22p021", "what": "'Christian' answers Uncle Duncan, but no Christian is named elsewhere in this chapter and it is unclear who he is."},
+  {"para": "c22p063", "what": "The speaker of 'I can't help being thankful, Marion' is not named; c22p064 is said to be Marion's mother, but no name is given there."},
+  {"para": "c22p065", "what": "'Kitty sent at once for Therese' and 'the family' do not say which family; Mrs. Tremaine is the only one named before it."},
+  {"para": "c22p091", "what": "The chapter says Marion's name ('our heroine') is McGregor only at the end, while earlier passages call her 'Miss McGregor' (c22p088) and her father 'poor'. The reader learns the surname before the inheritance explains it."}
+ ]}

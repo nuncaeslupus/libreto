@@ -1,0 +1,86 @@
+{"chapter": "c08", "title": "La noche de la gansa",
+ "pov": "tercera persona, sobre todo desde Inés",
+ "pov_slips": [
+  {"para": "c08p038", "what": "describe el miedo de Tomás ('asustado de sus propias palabras') desde fuera, sin que Inés pueda verlo"},
+  {"para": "c08p048", "what": "describe lo que la abuela esperaba ('como si fuera exactamente la respuesta que esperaba')"}
+ ],
+ "segments": [
+  {"paras": "c08p001-c08p007", "mode": "real", "note": "búsqueda nocturna de la gansa, sale la barca"},
+  {"paras": "c08p008-c08p014", "mode": "told", "note": "Lema cuenta el cruce de Tomás ('Anteayer noche tu hermano me sacó de la cama')"},
+  {"paras": "c08p015-c08p018", "mode": "real", "note": "hallazgo de Capitana muerta en la orilla"},
+  {"paras": "c08p019", "mode": "memory", "note": "'Se acordó del primer mordisco, en la puerta, la tarde que llegó'"},
+  {"paras": "c08p020-c08p048", "mode": "real", "note": "farol perdido, entierro, conversación con Tomás y la abuela"}
+ ],
+ "when": {"anchor": "'El domingo, al anochecer' (noche de búsqueda); 'Anteayer noche' y 'la una y media' (cruce de Tomás); 'antes del amanecer' (aviso al médico)",
+          "relative": ["La noche del domingo es posterior al cruce de Tomás, que Lema sitúa dos noches antes; el entierro es esa misma noche y la escena del médico ocurre antes del amanecer."]},
+ "names": [
+  {"name": "la gansa", "who": "Capitana", "para": "c08p016"},
+  {"name": "tu hermano", "who": "Tomás", "para": "c08p008"},
+  {"name": "un notario de Pazos", "who": "notario de Pazos", "para": "c08p035"},
+  {"name": "su nieta", "who": "Inés", "para": "c08p048"},
+  {"name": "el niño / el mío, el grande", "who": "Tomás", "para": "c08p044"},
+  {"name": "el farol", "who": "farol de latón", "para": "c08p005"},
+  {"name": "un coche claro", "who": "unknown", "para": "c08p014"}
+ ],
+ "reveals": [
+  {"para": "c08p008", "what": "Tomás salió de noche a cruzar el caño con Lema, cuando había dicho que no salió de casa"},
+  {"para": "c08p014", "what": "En la otra orilla esperaba un coche claro, ligado a la salida nocturna de Tomás"},
+  {"para": "c08p035", "what": "Tomás ha escuchado una oferta de un notario de Pazos por su parte de la casa"}
+ ],
+ "knowledge": [
+  {"para": "c08p008", "who": "Inés", "act": "learns", "what": "que Tomás cruzó de noche, aunque él dijo que no salió"},
+  {"para": "c08p008", "who": "Lema", "act": "knows", "what": "que Tomás cruzó con él de noche"},
+  {"para": "c08p029", "who": "Inés", "act": "knows", "what": "que Tomás cruzó a la una y media"},
+  {"para": "c08p033", "who": "Tomás", "act": "knows", "what": "que mintió a Inés sobre salir de casa"},
+  {"para": "c08p035", "who": "Tomás", "act": "acts on", "what": "escucha la oferta del notario, sin firmar"},
+  {"para": "c08p044", "who": "la abuela", "act": "knows", "what": "que el niño ha salido de casa"}
+ ],
+ "secrets": [
+  {"para": "c08p008", "what": "Tomás sale de casa de noche, a la una y media, para cruzar el caño", "seen_by": ["Lema"]},
+  {"para": "c08p014", "what": "Un coche claro espera en la otra orilla", "seen_by": ["Lema"]},
+  {"para": "c08p035", "what": "Tomás escucha una oferta del notario de Pazos por su parte de la casa, sin firmar", "seen_by": ["notario de Pazos"]}
+ ],
+ "states": [
+  {"para": "c08p016", "who": "Capitana", "change": "muere"},
+  {"para": "c08p020", "who": "farol de latón", "change": "se hunde en el caño hondo y se pierde"},
+  {"para": "c08p026", "who": "Capitana", "change": "es enterrada junto al pozo"},
+  {"para": "c08p043", "who": "la abuela", "change": "vuelve a ahogarse al tumbarse"}
+ ],
+ "recalls": [
+  {"para": "c08p002", "who": "narrador", "of": "las escapadas anteriores de Capitana", "says": "pasó una noche entera en el cobertizo de las redes y la encontraron en la misa de ocho"},
+  {"para": "c08p010", "who": "Lema", "of": "el cruce de Tomás a la una y media, dos noches antes", "says": "Tomás le ofreció el doble; Lema esperó una hora en la otra orilla y lo trajo de vuelta"},
+  {"para": "c08p019", "who": "Inés", "of": "la tarde en que llegó Capitana", "says": "Capitana la mordió por primera vez en la puerta; le quedó una sombra amarillenta en la rodilla"},
+  {"para": "c08p041", "who": "narrador", "of": "Tomás de niño", "says": "el niño del murete, con un cubo entre las rodillas y el agua subiendo (imagen, sin hecho explícito)"}
+ ],
+ "threads": [
+  {"para": "c08p001", "act": "opens", "what": "la gansa no vuelve al anochecer"},
+  {"para": "c08p008", "act": "opens", "what": "por qué Tomás cruzó de noche y para qué"},
+  {"para": "c08p010", "act": "closes", "what": "si Tomás cruzó de verdad: Lema lo confirma"},
+  {"para": "c08p014", "act": "opens", "what": "quién esperaba en el coche claro de la otra orilla"},
+  {"para": "c08p016", "act": "closes", "what": "la búsqueda de Capitana: aparece muerta"},
+  {"para": "c08p020", "act": "opens", "what": "el farol de latón perdido en el caño hondo"},
+  {"para": "c08p026", "act": "closes", "what": "Capitana enterrada junto al pozo"},
+  {"para": "c08p027", "act": "opens", "what": "la tablilla con el nombre de la gansa, escrita con un rotulador que se acaba"},
+  {"para": "c08p035", "act": "opens", "what": "la oferta del notario de Pazos por la casa; Tomás no ha firmado"},
+  {"para": "c08p037", "act": "opens", "what": "la parte de Tomás en la casa: 'La tendré'"},
+  {"para": "c08p043", "act": "opens", "what": "el médico avisado por Lema antes del amanecer"}
+ ],
+ "unshown": [
+  {"para": "c08p002", "what": "las escapadas anteriores de Capitana (cobertizo de las redes, misa de ocho)"},
+  {"para": "c08p019", "what": "la tarde en que llegó Capitana y su primer mordisco en la puerta"},
+  {"para": "c08p041", "what": "el niño del murete, a quien se parece Tomás"}
+ ],
+ "voice": [
+  {"who": "Lema", "traits": "frases cortas, secas y con humor negro; se niega a cotillear ('yo llevo gente, no la escucho')"},
+  {"who": "Tomás", "traits": "respuestas evasivas; ataca al otro ('Lema no sabe guardar nada') y se defiende con cansancio"},
+  {"who": "Inés", "traits": "preguntas directas y cortantes ('¿Qué parte, Tomás? No tienes parte.')"},
+  {"who": "la abuela", "traits": "habla poco, con órdenes prácticas y frases de sentencia ('la única de la casa que decía lo que pensaba')"},
+  {"who": "Bruno", "traits": "solemne y grandilocuente ('rastreador oficial', 'unas palabras')"},
+  {"who": "Rosa", "traits": "práctica y directa ('Las gansas van hacia el pan')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c08p043", "what": "Inés manda a Bruno a buscar a Lema para avisar al médico; Lema es barquero y no aparece como enlace natural con el médico"},
+  {"para": "c08p020", "what": "el farol aparece descrito como encendido y visible bajo el agua al hundirse; imagen dudosa"},
+  {"para": "c08p044", "what": "'el niño' y 'el mío, el grande' no se identifican por nombre; la identificación con Tomás es inferencia del contexto"}
+ ]}

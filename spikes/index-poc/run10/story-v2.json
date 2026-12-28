@@ -1,0 +1,798 @@
+{
+ "timeline": [
+  {
+   "chapter": "c01",
+   "when": "Una mañana de principios de verano (junio), el día en que llegan los condes",
+   "why": "«acaban de pasar» a las nueve (c01p043); c04p003 da el mes"
+  },
+  {
+   "chapter": "c02",
+   "when": "El mismo día, a la hora del almuerzo",
+   "why": "sigue a la llegada de los condes"
+  },
+  {
+   "chapter": "c03",
+   "when": "El mismo día, después del almuerzo",
+   "why": "D. Marcelino detuvo el carruaje «cuatro horas antes» (c03p092)"
+  },
+  {
+   "chapter": "c04",
+   "when": "El mismo día, a las cuatro de una tarde de junio, hasta la noche",
+   "why": "c04p003"
+  },
+  {
+   "chapter": "c05",
+   "when": "Esa misma noche, en la tienda",
+   "why": "«hace pocas horas» (c05p063)"
+  },
+  {
+   "chapter": "c06",
+   "when": "A la mañana siguiente de una noche de visiones; finales de mayo o junio",
+   "why": "c06p002, c06p007, c06p041"
+  },
+  {
+   "chapter": "c07",
+   "when": "«Trascurrieron bastantes días»; la escena del balcón cae, según el diario, entre el 2 y el 5 de agosto",
+   "why": "c07p002 y c09p017"
+  },
+  {
+   "chapter": "c08",
+   "when": "Una tarde de romería, ya en verano (fecha no dada)",
+   "why": "colocado en orden del libro; c10p007 lo da por ocurrido"
+  },
+  {
+   "chapter": "c09",
+   "when": "Diario del 26 de julio al 16 de agosto; se solapa con c07",
+   "why": "fechas de las entradas"
+  },
+  {
+   "chapter": "c10",
+   "when": "En lo más fuerte del calor, después de la romería",
+   "why": "c10p002, c10p007; posición respecto al diario no fijada"
+  },
+  {
+   "chapter": "c11",
+   "when": "Una mañana de los últimos días de agosto, y esa noche",
+   "why": "c11p008, c11p018"
+  },
+  {
+   "chapter": "c12",
+   "when": "Septiembre a 3 de octubre de 187…",
+   "why": "fechas de las cartas (dos no llevan fecha)"
+  },
+  {
+   "chapter": "c13",
+   "when": "Una noche, víspera de la cacería, en otoño",
+   "why": "c13p038, c13p052"
+  },
+  {
+   "chapter": "c14",
+   "when": "A medianoche, esa misma noche",
+   "why": "el conde acaba de recibir el anónimo (c14p023)"
+  },
+  {
+   "chapter": "c15",
+   "when": "A la mañana siguiente, hacia las ocho",
+   "why": "c15p002-c15p008"
+  },
+  {
+   "chapter": "c16",
+   "when": "Ese mismo día, hasta la noche",
+   "why": "c16p004: el anónimo se envió «aquella misma noche»"
+  },
+  {
+   "chapter": "c17",
+   "when": "3 de noviembre de 187…, «hace algunos días» de las muertes",
+   "why": "c17p003, c17p012"
+  }
+ ],
+ "versions": [],
+ "modes": [
+  {
+   "paras": "c01p034",
+   "mode": "dream",
+   "what": "Los sueños que se suponen al durmiente"
+  },
+  {
+   "paras": "c02p009-c02p016",
+   "mode": "memory",
+   "what": "Juventud y boda de Laura"
+  },
+  {
+   "paras": "c05p064-c05p066",
+   "mode": "dream",
+   "what": "Octavio cuenta que soñó que Carmen había muerto"
+  },
+  {
+   "paras": "c06p003-c06p004",
+   "mode": "fear",
+   "what": "La «procesión de fantasmas» nocturna de Laura"
+  },
+  {
+   "paras": "c06p098",
+   "mode": "wish",
+   "what": "Laura desea ser hombre"
+  },
+  {
+   "paras": "c07p015",
+   "mode": "imagined",
+   "what": "Escenas novelescas que Octavio se imagina"
+  },
+  {
+   "paras": "c09p049",
+   "mode": "dream",
+   "what": "Sueño del baile y las manos del conde"
+  },
+  {
+   "paras": "c10p009",
+   "mode": "dream",
+   "what": "Pedro en el río, medio soñando"
+  },
+  {
+   "paras": "c13p008",
+   "mode": "memory",
+   "what": "Primeros días con Carmen"
+  },
+  {
+   "paras": "c13p011",
+   "mode": "memory",
+   "what": "Primer beso y enfermedad de Carmen"
+  },
+  {
+   "paras": "c13p036",
+   "mode": "imagined",
+   "what": "Octavio sueña despierto con el amor de la condesa y una fuga; no ocurre"
+  },
+  {
+   "paras": "c13p047",
+   "mode": "told",
+   "what": "El ladrón con puñal es una historia inventada por Octavio"
+  },
+  {
+   "paras": "c14p006-c14p007",
+   "mode": "fear",
+   "what": "El gabinete vacío visto por una fantasía asustada"
+  },
+  {
+   "paras": "c16p049-c16p051",
+   "mode": "imagined",
+   "what": "Ensueño de Laura y temor al infierno"
+  },
+  {
+   "paras": "c16p102",
+   "mode": "memory",
+   "what": "Pedro recuerda un sueño con el Canelo"
+  },
+  {
+   "paras": "c17p003",
+   "mode": "told",
+   "what": "Versión del pueblo sobre las muertes: rumor, con los papeles cambiados"
+  }
+ ],
+ "identities": [
+  {
+   "entity": "laura",
+   "names": [
+    {
+     "name": "la condesa de Trevia",
+     "from": "c01p043"
+    },
+    {
+     "name": "Laura",
+     "from": "c02p009"
+    },
+    {
+     "name": "la figura blanca / señorita",
+     "from": "c11p019"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c11p027",
+     "what": "la figura blanca que entra de noche en el cuarto de Pedro es, por el contexto, la condesa"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Pedro",
+     "from": "c11p027"
+    }
+   ]
+  },
+  {
+   "entity": "miss-florencia",
+   "names": [
+    {
+     "name": "el aya / la institutriz",
+     "from": "c02p004"
+    },
+    {
+     "name": "miss Florencia",
+     "from": "c04p008"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c14p054",
+     "what": "la institutriz es la amante del conde"
+    }
+   ],
+   "knowers": []
+  },
+  {
+   "entity": "octavio",
+   "names": [
+    {
+     "name": "el señorito Octavio / Octavio Rodríguez",
+     "from": "c01p008"
+    },
+    {
+     "name": "UN AMIGO (firma del anónimo)",
+     "from": "c13p053"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c13p053",
+     "what": "el autor del anónimo es Octavio"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Pedro",
+     "from": "c16p004"
+    }
+   ]
+  },
+  {
+   "entity": "octavio-alonso",
+   "names": [
+    {
+     "name": "Octavio (primo, siete años)",
+     "from": "c12p022"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "baltasar-rodriguez",
+   "names": [
+    {
+     "name": "D. Baltasar Rodríguez",
+     "from": "c03p024"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "baltasar-alonso",
+   "names": [
+    {
+     "name": "Baltasar Alonso (sobrino de D. Primitivo, en París)",
+     "from": "c12p018"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "pedro",
+   "names": [
+    {
+     "name": "Pedro el del Palacio",
+     "from": "c01p043"
+    },
+    {
+     "name": "el mayordomo",
+     "from": "c08p004"
+    },
+    {
+     "name": "Periquillo",
+     "from": "c06p015"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c13p041",
+     "what": "el hombre del cenador, amante de la condesa, es Pedro"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Octavio",
+     "from": "c13p041"
+    }
+   ]
+  }
+ ],
+ "reinterpretations": [
+  {
+   "reveal": "c13p041",
+   "rereads": [
+    "c11p019",
+    "c11p028",
+    "c10p040"
+   ],
+   "what": "La condesa y Pedro son amantes: la visita nocturna y el rechazo anterior se leen como el comienzo de la relación"
+  },
+  {
+   "reveal": "c15p003",
+   "rereads": [
+    "c13p051",
+    "c14p023",
+    "c14p068"
+   ],
+   "what": "Octavio comprende que su anónimo pone en peligro la vida de la condesa"
+  },
+  {
+   "reveal": "c16p050",
+   "rereads": [
+    "c11p028"
+   ],
+   "what": "La «venganza» pedida contra el conde fue el adulterio con Pedro"
+  },
+  {
+   "reveal": "c12p005",
+   "rereads": [
+    "c05p064",
+    "c07p038",
+    "c09p015"
+   ],
+   "what": "Octavio confiesa que nunca llegó a amar a Carmen"
+  },
+  {
+   "reveal": "c17p003",
+   "rereads": [
+    "c16p061",
+    "c16p094",
+    "c16p095"
+   ],
+   "what": "El pueblo toma a Octavio por el amante; el lector sabe que era Pedro y que Octavio subió a avisarles"
+  }
+ ],
+ "threads": [
+  {
+   "what": "Compromiso de Octavio con Carmen: su último encuentro y la marcha anunciada",
+   "opened": "c05p063",
+   "closed": null
+  },
+  {
+   "what": "Marcha de Octavio («mañana parto»)",
+   "opened": "c13p038",
+   "closed": null
+  },
+  {
+   "what": "Petición que el cura de la Segada quiere hacer al conde",
+   "opened": "c03p083",
+   "closed": null
+  },
+  {
+   "what": "Petición de venganza contra el conde",
+   "opened": "c11p028",
+   "closed": "c16p050"
+  },
+  {
+   "what": "El anónimo: ¿qué hará el conde?",
+   "opened": "c13p053",
+   "closed": "c16p095"
+  },
+  {
+   "what": "A quién llama Florencia «el Romeo»",
+   "opened": "c14p044",
+   "closed": null
+  },
+  {
+   "what": "Pasión de Octavio por la condesa",
+   "opened": "c07p066",
+   "closed": "c16p094"
+  },
+  {
+   "what": "Elección de diputado",
+   "opened": "c09p021",
+   "closed": "c17p004"
+  },
+  {
+   "what": "Quién mató a Antuña",
+   "opened": "c03p116",
+   "closed": null
+  }
+ ],
+ "chapter_notes": [
+  {
+   "chapter": "c01",
+   "notes": [
+    "«El señor conde» es el conde de Trevia, que vuelve tras once años."
+   ]
+  },
+  {
+   "chapter": "c02",
+   "notes": [
+    "La niña castigada es hija de los condes; la institutriz, que aquí no tiene nombre, es miss Florencia."
+   ]
+  },
+  {
+   "chapter": "c07",
+   "notes": [
+    "La escena final del balcón ocurre dentro del periodo que cubre el diario de c09."
+   ]
+  },
+  {
+   "chapter": "c09",
+   "notes": [
+    "Las primeras entradas son anteriores o simultáneas a c07, aunque el capítulo vaya después."
+   ]
+  },
+  {
+   "chapter": "c11",
+   "notes": [
+    "La «figura blanca» es la condesa, aunque no se la nombra."
+   ]
+  },
+  {
+   "chapter": "c12",
+   "notes": [
+    "El «Octavio» de siete años de la carta de D. Primitivo no es el protagonista; Baltasar Alonso no es D. Baltasar Rodríguez."
+   ]
+  },
+  {
+   "chapter": "c13",
+   "notes": [
+    "La declaración y la fuga de c13p036 son una fantasía de Octavio, no hechos."
+   ]
+  },
+  {
+   "chapter": "c14",
+   "notes": [
+    "El anónimo lo ha escrito Octavio (c13); el «Romeo» no se nombra."
+   ]
+  },
+  {
+   "chapter": "c15",
+   "notes": [
+    "El conde ya ha leído el anónimo (c14)."
+   ]
+  },
+  {
+   "chapter": "c16",
+   "notes": [
+    "Las muertes son de Octavio y la condesa; Pedro escapa."
+   ]
+  },
+  {
+   "chapter": "c17",
+   "notes": [
+    "La carta recoge rumores: el amante no era Octavio sino Pedro."
+   ]
+  }
+ ],
+ "portraits": [
+  {
+   "entity": "octavio",
+   "text": "Octavio Rodríguez, joven de Vegalora, hijo de D. Baltasar y D.ª Rosario. Lector de novelas francesas, vanidoso y soñador. Novio de Carmen, la deja enfriar al enamorarse de la condesa de Trevia (diario, c09). Descubre que ella ama a Pedro (c13p041), se pelea con él y envía al conde un anónimo (c13p053). Arrepentido, sube a avisar a los amantes (c16p061) y el conde lo mata (c16p094). El pueblo cree que era él el amante (c17p003)."
+  },
+  {
+   "entity": "laura",
+   "text": "Laura, condesa de Trevia, hija de D. Álvaro Estrada, criada con estrecheces cerca de Vegalora y casada con el conde; vuelve tras años en Madrid. Matrimonio desdichado, con un marido frío y la institutriz miss Florencia en medio. Recupera la alegría en el campo junto a Pedro, antiguo conocido y mayordomo (c06, c08), y se hace su amante tras la muerte del perro (c11). Octavio la corteja sin ser correspondido. El conde la mata en la Peña Mayor (c16p095)."
+  },
+  {
+   "entity": "pedro",
+   "text": "Pedro, mayordomo de la casa de Trevia, antiguo sargento, nacido junto a la casa de los Estrada. De niño Laura le socorrió (c06p086). Fuerte, leal y celoso, dueño del perro Canelo, que el conde mata (c11). Amante de la condesa: Octavio lo descubre (c13p041) y lo ataca. Huye de la Peña por insistencia de Octavio (c16) y queda de noche junto al lago; según el rumor, fue cómplice y salió del país (c17p003)."
+  },
+  {
+   "entity": "conde-de-trevia",
+   "text": "Carlos, conde de Trevia, marido de Laura, de familia de origen italiano. Frío, impasible, buen tirador y candidato conservador a diputado. Amante de la institutriz miss Florencia (c14). Mata al perro de Pedro delante de todos (c11p013). Recibe el anónimo de Octavio (c14p023), sigue a la caza y mata a Octavio y a la condesa (c16p094-p095). Desaparece; se dice que pasó a Francia con el Pretendiente (c17p003)."
+  },
+  {
+   "entity": "carmen",
+   "text": "Carmen, hija del tendero D. Marcelino y de D.ª Feliciana, de dieciocho años. Novia oficial de Octavio desde hace cerca de dos años. Él se aleja de ella al llegar la condesa y la ve por última vez en la tienda, donde Paco Ruiz la ronda (c13). No vuelve a saberse de ella."
+  },
+  {
+   "entity": "miss-florencia",
+   "text": "Miss Florencia, institutriz extranjera de los hijos de los condes, severa con los niños. Vigila a la condesa y es amante del conde (c14), con quien comenta el anónimo y sugiere que ambos conocen al «Romeo»."
+  }
+ ],
+ "issues": [
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c16p004",
+    "c13p050",
+    "c13p058"
+   ],
+   "what": "Pedro sabe que Octavio envió esa noche un anónimo al conde, y nada muestra cómo pudo enterarse.",
+   "why": "La carta se escribe a solas y la lleva Juan cuando Pedro ya se ha ido; hace falta que alguien se lo diga o que sea solo una sospecha. Además no avisa a la condesa."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c08p055",
+    "c10p029"
+   ],
+   "what": "El padre de Pedro «había muerto», pero luego sube del valle a verlo.",
+   "why": "c08p055: «El padre había muerto»; c10p029: «Su padre, que subió del valle á verle»."
+  },
+  {
+   "kind": "time",
+   "importance": "high",
+   "paras": [
+    "c06p015",
+    "c10p006"
+   ],
+   "what": "Pedro volvió del ejército hace poco más de un año, pero luego lleva cinco años en la Segada desde que dejó el uniforme.",
+   "why": "Las dos cifras se refieren al mismo regreso."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c02p016",
+    "c16p050"
+   ],
+   "what": "Los condes pasaron once años en Madrid tras casarse y acaban de volver, pero se habla de quince años de matrimonio.",
+   "why": "«allí estuvieron once años» frente a «Quince años de matrimonio»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c06p009",
+    "c12p015"
+   ],
+   "what": "Los padres de Laura habían muerto, pero Laura dice que espera a su madre en la Segada.",
+   "why": "«Sus padres habían fallecido» frente a «Mi madre, á quien espero estos días»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c02p009",
+    "c02p016",
+    "c08p030"
+   ],
+   "what": "El padre de Laura es D. Álvaro, pero se le llama D. Fernando.",
+   "why": "c08p030: «D. Fernando, su padre»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c05p132",
+    "c04p016",
+    "c13p047"
+   ],
+   "what": "Octavio es hijo único, pero aparece su hermana menor.",
+   "why": "«el hijo único de D. Baltasar» y «no tienen más hijo que yo» frente a «Su hermana menor»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c05p014",
+    "c13p012"
+   ],
+   "what": "Carmen es rubia como el oro, pero Octavio recuerda sus trenzas negras como el ébano.",
+   "why": "c05p014 frente a c13p012."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c05p004",
+    "c13p011"
+   ],
+   "what": "La madre de Carmen es D.ª Feliciana, pero aquí se la llama doña Gertrudis.",
+   "why": "c13p011: «doña Gertrudis, su madre», en los recuerdos sobre Carmen."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c02p006",
+    "c14p054"
+   ],
+   "what": "El conde es lampiño salvo un exiguo bigote negro y luego tiene una espesa barba rubia.",
+   "why": "Descripciones incompatibles en pocos meses."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c03p092",
+    "c13p013"
+   ],
+   "what": "D. Marcelino es castellano, de Tierra de Campos, y después tiene acento gallego y salió de una aldea de Lugo.",
+   "why": "Los dos pasajes sitúan su llegada hace treinta años desde lugares distintos."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c03p118",
+    "c07p002"
+   ],
+   "what": "A Antuña lo mataron con 24.000 reales, y luego se dice que por robarle 8.000.",
+   "why": "c03p118 frente a c07p002."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c02p017",
+    "c06p008",
+    "c11p008"
+   ],
+   "what": "Los hijos de los condes son tres y después «los cuatro hermanos».",
+   "why": "En la mesa hay tres niños; c06p008 nombra a Pepito, Enriqueta y Emilia."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c02p019",
+    "c09p045"
+   ],
+   "what": "La niña pequeña tiene cinco años a lo sumo y semanas después Emilia «ha cumplido ya los nueve».",
+   "why": "Si la niña de c02 es Emilia, la edad no encaja; si no lo es, conviene aclararlo."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c12p005",
+    "c04p003",
+    "c09p041"
+   ],
+   "what": "Octavio recuerda que entró temblando en el comedor de la condesa una tarde de abril, pero ella llegó en junio.",
+   "why": "Los condes llegan en junio; en abril no estaban en la Segada."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c03p094",
+    "c11p005"
+   ],
+   "what": "El licenciado Velasco habla muy poco y después es «locuacísimo».",
+   "why": "Si es ironía, no se percibe."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c06p009",
+    "c08p031"
+   ],
+   "what": "Laura dice que en la casa de Estrada «ya no queda nadie», aunque su hermana Matilde vive allí.",
+   "why": "Puede referirse solo a sus padres; conviene precisarlo."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c05p003",
+    "c09p021"
+   ],
+   "what": "D. Baltasar figura como liberal templado y su hijo lo pinta en un partido muy avanzado.",
+   "why": "Puede ser exageración de Octavio; decidir si es intencionado."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c15p008",
+    "c15p057",
+    "c16p064"
+   ],
+   "what": "Octavio afirma que el conde «lo sabe todo» y halla a los amantes sin que se muestre cómo sabe que viene ni dónde están.",
+   "why": "El criado solo dice que salieron, el conde dormía y Octavio acababa de pensar que no sabía quién era el amante."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c14p044",
+    "c14p045"
+   ],
+   "what": "La institutriz asegura que conoce al «Romeo» y que el conde también, sin que se sepa a quién se refiere ni cómo lo sabe.",
+   "why": "Afecta a si el conde dispara creyendo que Octavio es el amante."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c16p096",
+    "c17p003"
+   ],
+   "what": "El pueblo sabe que el conde mató a los dos, aunque los cuerpos quedaron en el lago y no se muestra cómo se descubrió.",
+   "why": "La carta admite que no se conocen detalles, pero da las muertes por ciertas."
+  },
+  {
+   "kind": "thread",
+   "importance": "medium",
+   "paras": [
+    "c05p063",
+    "c13p012",
+    "c13p030"
+   ],
+   "what": "Carmen desaparece tras c13: no se sabe qué fue de ella ni de la despedida y la marcha anunciadas.",
+   "why": "Ni c15, c16 ni el epílogo la mencionan."
+  },
+  {
+   "kind": "other",
+   "importance": "medium",
+   "paras": [
+    "c09p017"
+   ],
+   "what": "Dentro del diario, una nota remite a «la escena que se ha descrito al final del capítulo séptimo».",
+   "why": "Un editor interrumpe el diario y sustituye la escena por una referencia al libro; decidir si es un efecto buscado."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "medium",
+   "paras": [
+    "c15p013"
+   ],
+   "what": "La frase suelta «Los momentos críticos y decisivos.» parece un epígrafe o una nota.",
+   "why": "Abre el párrafo sin conexión con lo que sigue."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "low",
+   "paras": [
+    "c17p013",
+    "c17p014"
+   ],
+   "what": "Tras «FIN» el archivo sigue con el índice y el texto legal de Project Gutenberg.",
+   "why": "No forman parte de la novela."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c13p022"
+   ],
+   "what": "«serbido» por «servido».",
+   "why": "Salvo que se quiera imitar un error."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c12p022"
+   ],
+   "what": "La despedida «de tu tío Tu primo Octavio» ha perdido la firma o el salto de línea.",
+   "why": "Se funden la firma y una posdata."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c07p013"
+   ],
+   "what": "«Alfonso» se parece a «Alonso»: es Alphonse Karr, autor real; no requiere cambio.",
+   "why": "Aviso de la comprobación automática."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c07p013"
+   ],
+   "what": "«Julio» se parece a «Junio»: es Jules Janin, autor real; no requiere cambio.",
+   "why": "Aviso de la comprobación automática."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c12p018"
+   ],
+   "what": "«Paris» sin tilde frente a «París»: va en una dirección escrita en francés; probablemente correcto.",
+   "why": "Aviso de la comprobación automática."
+  }
+ ]
+}

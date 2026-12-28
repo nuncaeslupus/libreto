@@ -1,0 +1,249 @@
+[
+ {
+  "entity": "laura",
+  "paras": [
+   "c02p016",
+   "c16p050",
+   "c04p006",
+   "c08p042"
+  ],
+  "what": "El matrimonio de Laura dura once años en Madrid, pero después se habla de «quince años de matrimonio».",
+  "confidence": "high"
+ },
+ {
+  "entity": "laura",
+  "paras": [
+   "c06p009",
+   "c12p015"
+  ],
+  "what": "Los padres de Laura habían fallecido, pero Laura dice que espera a su madre estos días en la Segada.",
+  "confidence": "high"
+ },
+ {
+  "entity": "laura",
+  "paras": [
+   "c02p009",
+   "c02p016",
+   "c08p030"
+  ],
+  "what": "El padre de Laura es D. Álvaro, pero en otro pasaje se le llama D. Fernando.",
+  "confidence": "high"
+ },
+ {
+  "entity": "octavio",
+  "paras": [
+   "c05p132",
+   "c04p016",
+   "c13p047"
+  ],
+  "what": "Octavio es hijo único, pero aparece una hermana menor suya que le besa llorando.",
+  "confidence": "high"
+ },
+ {
+  "entity": "octavio",
+  "paras": [
+   "c04p003",
+   "c12p005"
+  ],
+  "what": "Octavio recuerda que entró en el comedor de Laura una tarde de abril, pero se conocieron allí en junio, a la llegada de los condes.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "pedro",
+  "paras": [
+   "c06p015",
+   "c10p006"
+  ],
+  "what": "Pedro volvió del ejército hace poco más de un año, pero luego lleva cinco años en la Segada desde que dejó el uniforme.",
+  "confidence": "high"
+ },
+ {
+  "entity": "pedro",
+  "paras": [
+   "c08p055",
+   "c10p029"
+  ],
+  "what": "El padre de Pedro había muerto, pero después sube del valle a verlo durante la convalecencia.",
+  "confidence": "high"
+ },
+ {
+  "entity": "conde-de-trevia",
+  "paras": [
+   "c02p006",
+   "c14p054"
+  ],
+  "what": "El conde es moreno, de pelo negro y exiguo bigote negro, pero luego tiene una espesa barba rubia.",
+  "confidence": "high"
+ },
+ {
+  "entity": "octavio",
+  "paras": [
+   "c05p132",
+   "c13p047"
+  ],
+  "what": "Octavio es «el hijo único de D. Baltasar Rodríguez», pero después aparece «su hermana menor», que le besa llorando.",
+  "confidence": "high"
+ },
+ {
+  "entity": "octavio",
+  "paras": [
+   "c12p005",
+   "c04p003"
+  ],
+  "what": "Octavio recuerda que entró temblando en el comedor de la condesa una tarde de abril, pero esa primera visita fue en junio.",
+  "confidence": "high"
+ },
+ {
+  "entity": "pedro",
+  "paras": [
+   "c08p055",
+   "c10p029"
+  ],
+  "what": "El padre de Pedro había muerto, pero más tarde sube del valle a visitar a Pedro convaleciente.",
+  "confidence": "high"
+ },
+ {
+  "entity": "pedro",
+  "paras": [
+   "c06p015",
+   "c10p006"
+  ],
+  "what": "Pedro volvió de la milicia hacía poco más de un año (fue soldado a los veinte y tiene unos veinticinco), pero luego lleva cinco años en la Segada desde que dejó el uniforme.",
+  "confidence": "high"
+ },
+ {
+  "entity": "conde-de-trevia",
+  "paras": [
+   "c02p006",
+   "c14p054"
+  ],
+  "what": "El conde es lampiño salvo un exiguo bigote negro (cabello negro), pero después se habla de su «espesa barba rubia».",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c02p016",
+   "c16p050"
+  ],
+  "what": "Laura y el conde pasaron once años en Madrid tras casarse y acaban de volver ese verano, pero luego se habla de «quince años de matrimonio».",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c06p015",
+   "c10p006"
+  ],
+  "what": "Pedro volvió del ejército hace poco más de un año y entró entonces en la Segada, pero luego lleva cinco años allí desde que dejó el uniforme.",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c02p017",
+   "c11p008"
+  ],
+  "what": "Los hijos de los condes son tres en la mesa y después «los cuatro hermanos».",
+  "confidence": "high"
+ },
+ {
+  "entity": "carmen",
+  "paras": [
+   "c05p014",
+   "c13p012"
+  ],
+  "what": "Carmen es rubia como el oro, pero Octavio recuerda sus trenzas negras como el ébano.",
+  "confidence": "high"
+ },
+ {
+  "entity": "carmen",
+  "paras": [
+   "c05p004",
+   "c13p011"
+  ],
+  "what": "La madre de Carmen es D.ª Feliciana (y la de Octavio D.ª Rosario), pero el recuerdo de Octavio llama «doña Gertrudis» a la madre que recibe a Carmen.",
+  "confidence": "high"
+ },
+ {
+  "entity": "don-marcelino",
+  "paras": [
+   "c03p092",
+   "c13p013"
+  ],
+  "what": "D. Marcelino es castellano de nacimiento y llegó de tierra de Campos hace treinta años, pero después tiene cerrado acento gallego y salió hace treinta años de su aldea de Lugo.",
+  "confidence": "high"
+ },
+ {
+  "entity": "baltasar-rodriguez",
+  "paras": [
+   "c05p003",
+   "c09p021"
+  ],
+  "what": "D. Baltasar figura entre los liberales templados, pero Octavio dice que su padre milita en un partido muy avanzado que pide la igualdad y es enemigo de la religión y del poder real.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "alvaro-estrada",
+  "paras": [
+   "c02p013",
+   "c08p030"
+  ],
+  "what": "El padre de Laura es D. Álvaro, pero al pasar ante la casa solariega se le llama D. Fernando, su padre.",
+  "confidence": "high"
+ },
+ {
+  "entity": "velasco",
+  "paras": [
+   "c03p094",
+   "c11p005"
+  ],
+  "what": "El licenciado Velasco de la Cueva habla poco, casi nada, pero después es un hombre locuacísimo que no deja meter baza a nadie.",
+  "confidence": "high"
+ },
+ {
+  "entity": "matilde",
+  "paras": [
+   "c06p009",
+   "c08p031"
+  ],
+  "what": "Matilde vive con su marido y siete hijos en la casa de Estrada, pero Pedro dice de la casa solariega que ahí ya no queda nadie.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "antuna",
+  "paras": [
+   "c03p118",
+   "c07p002"
+  ],
+  "what": "A Antuña lo mataron llevando veinticuatro mil reales según D. Marcelino, pero después se dice que le quitaron la vida por robarle ocho mil.",
+  "confidence": "high"
+ },
+ {
+  "entity": "padre-de-pedro",
+  "paras": [
+   "c08p055",
+   "c10p029"
+  ],
+  "what": "En casa de Pedro se dice que su padre había muerto, pero más tarde su padre sube del valle a verle durante la convalecencia.",
+  "confidence": "high"
+ },
+ {
+  "entity": "hijos-de-los-condes",
+  "paras": [
+   "c02p017",
+   "c11p008"
+  ],
+  "what": "Los hijos de los condes son tres en la mesa y luego «los cuatro hermanos».",
+  "confidence": "medium"
+ },
+ {
+  "entity": "emilia",
+  "paras": [
+   "c02p019",
+   "c09p045"
+  ],
+  "what": "La niña de la condesa tiene «cinco años á lo sumo» y más adelante Emilia ha cumplido ya los nueve ese mismo verano.",
+  "confidence": "medium"
+ }
+]

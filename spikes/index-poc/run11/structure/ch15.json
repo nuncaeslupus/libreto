@@ -1,0 +1,98 @@
+{"chapter": "c15", "title": "CHAPTER XV.",
+ "pov": "third person, limited to Marion",
+ "pov_slips": [
+  {"para": "c15p116", "what": "The Van Alstines' private talk that night, when they are alone; Marion is not present"},
+  {"para": "c15p123", "what": "Mr. Van Alstine's judgement of Barbara and Marion is given in a conversation Marion cannot hear"},
+  {"para": "c15p137", "what": "Mr. Van Alstine 'saw farther than Gerty had given him credit for', a view no scene in Marion's sight shows"}
+ ],
+ "segments": [
+  {"paras": "c15p001-c15p038", "mode": "real", "note": "arrival of Gertrude and the afternoon at the house"},
+  {"paras": "c15p039", "mode": "told", "note": "Gertrude's account of her city visit, as she tells it: 'it appeared'"},
+  {"paras": "c15p040-c15p115", "mode": "real", "note": "evening on the verandah, the Clarke news and the family supper"},
+  {"paras": "c15p116-c15p137", "mode": "real", "note": "the Van Alstines' private talk that night, told in Marion's absence"}
+ ],
+ "when": {"anchor": "Gertrude's arrival day; 'the next day' (c15p081); 'that night' (c15p116); 'to-morrow' for Henry's return (c15p032)",
+          "relative": ["This chapter happens after Marion's arrival at the valley, since Gertrude has not visited 'since Marion's arrival' (c15p002)", "It happens before Marion goes to Rock Bottom, since she only agrees to go (c15p073) and her stay is still to be settled (c15p089)"]},
+ "names": [
+  {"name": "Gerty", "who": "Gertrude", "para": "c15p003"},
+  {"name": "Mrs. Gertrude", "who": "Gertrude", "para": "c15p030"},
+  {"name": "Marie", "who": "Marion", "para": "c15p051"},
+  {"name": "Eiley", "who": "Mrs. Van Alstine", "para": "c15p118"},
+  {"name": "Stannie", "who": "Stanley", "para": "c15p010"},
+  {"name": "Miss Stanley", "who": "Stanley", "para": "c15p100"},
+  {"name": "Harry", "who": "Henry", "para": "c15p058"},
+  {"name": "Cousin Helen", "who": "Mrs. Andrews", "para": "c15p065"},
+  {"name": "Auntie", "who": "Aunt Eugenia", "para": "c15p091"},
+  {"name": "the Bottom", "who": "Rock Bottom", "para": "c15p038"},
+  {"name": "the valley", "who": "Hemlock Valley", "para": "c15p003"},
+  {"name": "the minister", "who": "unknown", "para": "c15p083"},
+  {"name": "the servant", "who": "unknown", "para": "c15p068"},
+  {"name": "Barbara", "who": "unknown", "para": "c15p122"},
+  {"name": "Mr. Jackson's kinsman", "who": "Mr. Jackson", "para": "c15p129"}
+ ],
+ "reveals": [
+  {"para": "c15p137", "what": "Mr. Van Alstine has seen the attachment between Henry and Stanley, which Gertrude had assumed he did not notice"}
+ ],
+ "knowledge": [
+  {"para": "c15p056", "who": "Gertrude", "act": "knows", "what": "Stanley is setting her cap for Henry, and the parents are blind to it"},
+  {"para": "c15p058", "who": "Gertrude", "act": "knows", "what": "Stanley and Henry understand each other already"},
+  {"para": "c15p060", "who": "Gertrude", "act": "knows", "what": "Mrs. Van Alstine has higher views for Stanley and means to take her abroad"},
+  {"para": "c15p102", "who": "Henry", "act": "knows", "what": "his father would not agree to Abner Jones's burning"},
+  {"para": "c15p104", "who": "Henry", "act": "learns", "what": "Abner Jones's wife says Clarke's girl will die"},
+  {"para": "c15p125", "who": "Mr. Van Alstine", "act": "learns", "what": "Gertrude's scheme to sell the tannery and fund an iron-works investment"},
+  {"para": "c15p128", "who": "Mrs. Van Alstine", "act": "knows", "what": "Asahel has no knowledge of iron works"},
+  {"para": "c15p131", "who": "Mr. Van Alstine", "act": "acts on", "what": "refuses the furnace investment"},
+  {"para": "c15p136", "who": "Mrs. Van Alstine", "act": "knows", "what": "the Henry and Stanley match is turning out as hoped"},
+  {"para": "c15p137", "who": "Mr. Van Alstine", "act": "knows", "what": "the attachment between Henry and Stanley"}
+ ],
+ "secrets": [
+  {"para": "c15p116", "what": "Mr. and Mrs. Van Alstine talk privately about Marion's visit and Gertrude's scheme", "seen_by": ["Mr. Van Alstine", "Mrs. Van Alstine"]},
+  {"para": "c15p136", "what": "Mrs. Van Alstine tells her husband not to hint that he sees the Henry and Stanley match", "seen_by": ["Mrs. Van Alstine", "Mr. Van Alstine"]}
+ ],
+ "states": [
+  {"para": "c15p102", "who": "the rattlesnake", "change": "dies"},
+  {"para": "c15p104", "who": "Clarke", "change": "is better (a woman of Clarke's household recovers)"},
+  {"para": "c15p110", "who": "Miranda Pratt", "change": "is sent to help the Clarkes"},
+  {"para": "c15p131", "who": "the furnace investment", "change": "is refused"}
+ ],
+ "recalls": [
+  {"para": "c15p039", "who": "Gertrude", "of": "her city visit", "says": "she had a very nice time and was a person of great consequence"},
+  {"para": "c15p076", "who": "Gertrude", "of": "an earlier dispute with the family about living with Mrs. Andrews", "says": "she gave way for the sake of peace"},
+  {"para": "c15p090", "who": "Marion", "of": "her visit to Aunt Eugenia", "says": "she did not suppose Aunt Eugenia would ever want to see her again"},
+  {"para": "c15p091", "who": "Mrs. Van Alstine", "of": "Marion's snuff incident with Aunt Eugenia", "says": "it was only an error in judgment"},
+  {"para": "c15p003", "who": "Marion", "of": "her first meeting with Gertrude", "says": "Gertrude was liked on the only occasion they met"}
+ ],
+ "threads": [
+  {"para": "c15p062", "act": "opens", "what": "Gertrude's invitation for Marion to make a long visit at Rock Bottom"},
+  {"para": "c15p073", "act": "opens", "what": "Marion will go with Gertrude if her mother is willing"},
+  {"para": "c15p089", "act": "opens", "what": "Mrs. Van Alstine will speak to Mr. Van Alstine about the visit"},
+  {"para": "c15p098", "act": "opens", "what": "a box of monotropas that Marion can paint from life"},
+  {"para": "c15p103", "act": "opens", "what": "Abner Jones's logging-piece burning is put off until the bark is hauled"},
+  {"para": "c15p127", "act": "opens", "what": "Gertrude's scheme to sell the tannery and invest with Asahel in iron works"},
+  {"para": "c15p131", "act": "closes", "what": "Mr. Van Alstine refused the furnace investment"},
+  {"para": "c15p135", "act": "closes", "what": "Mr. Van Alstine agrees that Marion may go to Gertrude's"},
+  {"para": "c15p136", "act": "opens", "what": "the hoped-for match between Henry and Stanley, which the parents will not hint at"}
+ ],
+ "unshown": [
+  {"para": "c15p002", "what": "an earlier expedition to Rock Bottom that never happened"},
+  {"para": "c15p003", "what": "the one earlier meeting of Marion and Gertrude"},
+  {"para": "c15p076", "what": "the earlier dispute in which Gertrude gave way to the family"},
+  {"para": "c15p091", "what": "Marion's snuff incident with Aunt Eugenia"}
+ ],
+ "voice": [
+  {"who": "Gertrude", "traits": "airy and complaining, with many 'I'-statements, a little malicious; hints with 'of course' and 'I suppose'; ends sentences with dashes"},
+  {"who": "Mrs. Van Alstine", "traits": "gentle and measured, uses 'my dear' and 'my love'; speaks in short hints"},
+  {"who": "Mr. Van Alstine", "traits": "blunt and dry; exclamations such as 'Fiddle-de-dee!' and 'Come, never mind'"},
+  {"who": "Bessy", "traits": "quick and forward; breaks off with dashes; 'mamma dear'"},
+  {"who": "Frank", "traits": "playful, jokes with lists of odd words ('Roots and herbs, stocks and stones')"},
+  {"who": "Henry", "traits": "plain and reporting; short, dry statements"},
+  {"who": "Marion", "traits": "earnest and sincere; 'I dare say'; shows warmth when others speak ill of her family"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c15p003", "what": "Gertrude's visit is called 'the only occasion of their meeting' but Marion is said to have taken a fancy to her, which fits"},
+  {"para": "c15p065", "what": "Cousin Helen (Mrs. Andrews) is Marion's teacher in drawing and Bible class, while c15p122 names Barbara as the teacher; the text does not say whether Barbara and Mrs. Andrews are the same person"},
+  {"para": "c15p014", "what": "Mrs. Van Alstine says Stanley should be with her mother, which fits c15p060's 'her mother' only if Stanley is Mrs. Van Alstine's daughter; the text does not name Stanley's parents directly"},
+  {"para": "c15p100", "what": "the rattlesnake is said to be fifteen years old with fourteen rattles and a button, while Bram counted thirteen (c15p099); the difference is resolved by Frank's correction, not by any count"},
+  {"para": "c15p104", "what": "Henry reports 'the poor girl will die' as Abner Jones's wife's words, so the information is second-hand"}
+ ]}

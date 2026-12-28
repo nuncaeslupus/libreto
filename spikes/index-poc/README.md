@@ -264,3 +264,88 @@ threads a finished novel leaves open) and 5 false alarms (a deliberate fantasy, 
 closed nearby, a footnote, an index entry). The 2 misses are a look the sweep attributed
 to another character and the name of a minor relative. `checks.py` now skips markup that
 repeats through a book (`[Ilustración]`), footnote marks, bare chapter numerals and plurals.
+
+## Run 10: a second held-out book for the full path (2026-12-28)
+
+**El señorito Octavio** (Palacio Valdés 1881, 17 chapters, 1,298 paragraphs, about 68k
+words, never used before). 20 contradictions and 3 traps planted by an independent
+examiner (`run10/seeds-planned.json`, `run10/examiner-notes.md`); same prompts as run 9.
+
+- Sweep (`run10/sweep-flags.json`, `run10/score.json`): **15 of 20, 0 traps, 0 false
+  alarms**; the 2 unplanted flags are 1 real slip of the original and 1 arguable. Same as
+  La Puchera. Misses: 2 knowledge, 2 events, 1 object.
+- Full path, held out (`run10/story.json`, `run10/story-score.json`, blind grader):
+  **15 of 20, 0 traps**; of the 17 other issues, 2 real, 6 arguable, 9 false. Run 9's
+  18 of 20 is **not** confirmed. Misses: 1 knowledge, 1 event, 1 object, and 2 (a count,
+  an age) that the sweep had found and story-step dropped.
+
+Fixes, generic, after looking at these misses (so the numbers below are not held out):
+story-step now keeps every sweep flag as an issue unless quoted paragraphs show the facts
+agree, and no longer counts real people, foreign words or passing requests as names or
+threads; `prepare.py` stops at the end of the Project Gutenberg text (its licence gave
+false notes). Re-run of story-step only:
+
+| Book | Full path before | After | Other issues before (real / arguable / false) | After |
+|------|------------------|-------|-----------------------------------------------|-------|
+| El señorito Octavio (`run10/story-v2.json`, `story-score-v2.json`) | 15/20 | 15/20 + 1 partial | 2 / 6 / 9 | 2 / 4 / 8 |
+| La Puchera (`run9/story-v2.json`, `story-score-v2.json`) | 18/20 | 18/20 | 11 / 3 / 5 | 4 / 1 / 6 |
+
+The dropped sweep flags came back, but two other seeds moved the other way: one call of
+the large model varies by a seed or two, so one run per book cannot tell 15 from 17. What
+stays missed on both books is the same kind: knowledge (who knows what, and when), events
+told twice, small objects. Fewer issues overall on La Puchera came with fewer real extras.
+Rebuild: `prepare.py <utf-8 source> WORK run10/seeds-planned.json`. Known artifact: trap
+T03 was anchored on a letter's sign-off, so the planted sentence follows the unfinished
+sign-off; issues about that join come from the insertion, not the original book. Anchor
+seeds in a body paragraph.
+
+## Runs 11 and 12: generic fixes, a book the model does not know, a new trap novel
+
+Generic changes after the run 10 misses (each is code or a placeholder-only prompt line):
+
+- **One small-model call per chapter** does claims and structure together (half the calls).
+- **Mention links** (`meta.py`): a claim also goes to the dossier of every entity named in
+  its text ("X killed Y" reaches Y), not only its subject's.
+- **Same-detail dossier** (`mismo-detalle.md`): rare words shared by claims of different
+  entities in different chapters (one object told twice under two owners).
+- **Structure records** `secrets` (who saw it), `states` (dies, leaves, breaks) and
+  `recalls` (a retelling of an earlier scene); story-step checks each.
+- **Pairs by code** (`meta.py WORK pairs` → `pairs.md`): for each state, the later
+  paragraphs naming that entity; for each secret, later paragraphs sharing its rare words;
+  for each recall, the earlier ones. Story-step judges pairs instead of searching.
+- `prepare.py` finds chapters in any language (roman or arabic, with or without a word),
+  drops tables of contents and keeps a book's parts; `ix.py search` takes a start paragraph.
+- story-step leaves out what it checked and found consistent, and checks two characters
+  with one name before calling it an error.
+
+Run 11, **The Heiress of McGregor** (Lucy Ellen Guernsey, 1875; English, 22 chapters,
+2,358 paragraphs). Chosen because the model could not answer a self-quiz on it.
+Independent examiner: 20 seeds, 3 traps, a wider mix of kinds (knowledge, reappearance,
+retelling, trait, minor relative's name). Cost: 288 entities, 25 sweep batches (766k
+characters of dossiers). Sweep: 13/20, 0 traps. Full path, blind grader:
+
+| Story step | Found | Traps | Other issues (real / arguable / false) |
+|------------|-------|-------|----------------------------------------|
+| v1 (`story-v1.json`, `story-score-v1.json`) | 15/20 | 1 | 17 / 12 / 12 |
+| v2, with `pairs.md` (`story-v2.json`, `story-score-v2.json`) | 15/20 | 0 | 17 / 8 / 5 |
+
+v2 found the reappearance after a death (through a pair) and lost one other seed
+(variance). Still missed: a secret known by someone who was not there, a retelling, a
+trait reversed, a minor relative's name. The 17 real extras are slips of the 1875 text.
+
+Run 12, **trap novel 5** (Spanish, 14 chapters, 19k words), written blind by another
+model with its key: 18 errors, 6 traps (`run12/key.json`). 108 entities, 11 batches.
+
+| Story step | Found | Traps | Other issues (real / arguable / false) |
+|------------|-------|-------|----------------------------------------|
+| v1 | 18/18 | 1 | 4 / 7 / 1 |
+| v2 | 18/18 | 1 | 1 / 4 / 1 |
+
+The flagged trap is two characters who share a first name; the story-step line about it
+was added after v2 and is not yet measured.
+
+Launch prompts used for runs 11 and 12 (placeholders `__W__` work dir, `__N__` chapter,
+`__I__` batch): `launch/chapter-call.txt` (small model, claims + structure),
+`launch/sweep-call.txt` (large model, one batch). Order: `prepare.py` → chapter calls →
+`meta.py WORK cast` → resolve-step → `meta.py WORK dossiers` and `checks.py` → sweep calls
+→ `meta.py WORK pairs` → story-step.

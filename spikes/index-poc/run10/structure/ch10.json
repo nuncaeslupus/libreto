@@ -1,0 +1,70 @@
+{"chapter": "c10",
+ "title": "X",
+ "pov": "tercera persona, omnisciente; alterna con Laura (c10p003-c10p005) y entra en Pedro por dentro (c10p006-c10p009)",
+ "pov_slips": [
+  {"para": "c10p028", "what": "el narrador sabe que un enojo habría empeorado a Pedro y que Laura «no se diese por enterada»: juicio desde fuera de los dos"},
+  {"para": "c10p005", "what": "remite a lo que sólo la institutriz sabría de las costumbres del conde; el narrador no muestra esa visión"}
+ ],
+ "segments": [
+  {"paras": "c10p001-c10p008", "mode": "real", "note": "calor, vida de Laura en la huerta y el pueblo, vida de Pedro; narrado sin marcas"},
+  {"paras": "c10p009", "mode": "dream", "note": "en el río, de noche: «Pensaba, ó por mejor decir, soñaba cosas disparatadas»; estado de ensueño durante el baño"},
+  {"paras": "c10p010-c10p040", "mode": "real", "note": "pulmonía y visitas de Laura; el beso en los dedos (c10p024, c10p027) y el beso en la mano (c10p037) con el «¡No, eso no!» (c10p040)"}
+ ],
+ "when": {"anchor": "«El calor había alcanzado su grado máximo» (c10p002); «Á las diez de la mañana estaba declarada la pulmonía» (c10p009); «hasta levantarse á los doce días del lecho» (c10p028); «En los cinco años que llevaba en la Segada» (c10p006)",
+          "relative": ["ocurre en pleno verano, durante la estancia de los condes en la Segada; no da fecha ni dice si va antes o después de las entradas de agosto del diario (c09)",
+                       "es posterior a la excursión a la romería, que c10p007 cita como ya vista (la sitúa después de ese episodio)"]},
+ "names": [
+  {"name": "Laura", "who": "la condesa de Trevia", "para": "c10p003"},
+  {"name": "la condesa / la señora", "who": "Laura, la condesa de Trevia", "para": "c10p004"},
+  {"name": "él (el conde)", "who": "el conde de Trevia", "para": "c10p004"},
+  {"name": "Pedro / el mayordomo / Aquel Hércules", "who": "Pedro, mayordomo de la casa", "para": "c10p006"},
+  {"name": "la blonda institutriz", "who": "unknown", "para": "c10p005"},
+  {"name": "sus hijos / los niños", "who": "hijos de la condesa", "para": "c10p003"},
+  {"name": "el médico de la villa", "who": "unknown", "para": "c10p009"},
+  {"name": "su padre (que sube del valle)", "who": "padre de Pedro, labrador", "para": "c10p029"},
+  {"name": "esas torpes de criadas", "who": "criadas de la casa", "para": "c10p023"}
+ ],
+ "reveals": [
+  {"para": "c10p007", "what": "la timidez de Pedro no es respeto sino idolatría de la mujer: cambia cómo se leen sus silencios desde el inicio del capítulo"},
+  {"para": "c10p008", "what": "el malestar de Pedro es deseo por la condesa (su perfume, el roce de su vestido); el baño nocturno y la pulmonía quedan leídos como consecuencia de esa pasión"},
+  {"para": "c10p037", "what": "Pedro declara su deseo al besar la mano de la condesa: «Sí, me hace falta esto»"}
+ ],
+ "knowledge": [
+  {"para": "c10p005", "who": "la institutriz", "act": "knows", "what": "las costumbres del conde en el palacio (lo afirma el narrador; ella no habla)"},
+  {"para": "c10p007", "who": "la condesa", "act": "does not know", "what": "si observó el cambio de modales de Pedro, o no quiso fijar la atención en él"},
+  {"para": "c10p008", "who": "Pedro", "act": "does not know", "what": "de dónde viene el rumor que siente en lo hondo ni qué expresa"},
+  {"para": "c10p013", "who": "la condesa", "act": "learns", "what": "que Pedro se bañó de noche y que le han sangrado"},
+  {"para": "c10p024", "who": "Pedro", "act": "acts on", "what": "besa los dedos de la condesa al arreglar la ropa"},
+  {"para": "c10p027", "who": "la condesa", "act": "does not know", "what": "el beso de Pedro en sus dedos: «no pareció notarlo» (o finge no notarlo)"},
+  {"para": "c10p028", "who": "la condesa", "act": "does not know", "what": "los besos repetidos: no se da por enterada ni acusa recibo"},
+  {"para": "c10p032", "who": "la condesa", "act": "knows", "what": "que Pedro está triste, aunque él lo niega"},
+  {"para": "c10p037", "who": "Pedro", "act": "acts on", "what": "besa con pasión la mano de la condesa"},
+  {"para": "c10p040", "who": "la condesa", "act": "knows", "what": "lo que Pedro desea, y lo rechaza: «¡No, eso no... eso no!»"}
+ ],
+ "threads": [
+  {"para": "c10p003", "act": "opens", "what": "la vuelta de la condesa a Madrid, que la estremece"},
+  {"para": "c10p005", "act": "opens", "what": "la institutriz, que podría dar cuenta de las costumbres del conde"},
+  {"para": "c10p009", "act": "opens", "what": "el baño nocturno en el Lora y la pulmonía que le sigue"},
+  {"para": "c10p028", "act": "closes", "what": "la pulmonía: Pedro se levanta del lecho a los doce días"},
+  {"para": "c10p029", "act": "opens", "what": "por qué Pedro está menos contento en la convalecencia; la casa y su padre dan causas que no bastan"},
+  {"para": "c10p031", "act": "opens", "what": "el paseo por la huerta que Pedro no acepta"},
+  {"para": "c10p037", "act": "opens", "what": "si la condesa acepta el deseo de Pedro"},
+  {"para": "c10p040", "act": "closes", "what": "la petición de Pedro: la condesa la rechaza por ahora con «¡No, eso no!»"}
+ ],
+ "unshown": [
+  {"para": "c10p007", "what": "«la excursión á la romería», de la que «hemos visto ya una muestra»"},
+  {"para": "c10p005", "what": "lo que la institutriz sabe de las costumbres del conde, referido sin mostrarse"},
+  {"para": "c10p004", "what": "«se veía precisada á estar con él algunas horas»: las horas con el conde, no mostradas"}
+ ],
+ "voice": [
+  {"who": "la condesa", "traits": "tutea a Pedro, con diminutivos y tono maternal («criatura»); sermones sobre la salud («¿Crees que se puede jugar con la salud?»); frases de corte popular («Te está bien empleado por majadero»)"},
+  {"who": "Pedro", "traits": "frases cortas y respetuosas; llama «señorita» a la condesa («Me he puesto malo, señorita»); contesta con monosílabos («Regularmente»); evita mirarla de frente"}
+ ],
+ "draft": [
+  {"para": "c10p022-c10p027", "what": "la escena de la ropa de cama se repite con la misma «casualidad» de los dedos y la boca; repetición deliberada o redundante"}
+ ],
+ "oddities": [
+  {"para": "c10p006", "what": "Pedro lleva «cinco años» en la Segada, pero el texto dice que la casa se habita «desde la llegada de sus amos» y que el trato con la condesa empieza en «los primeros días»; no se fija cuándo llegaron los condes"},
+  {"para": "c10p027", "what": "«la condesa no pareció notarlo» (c10p027) y «sin que Laura se diese por enterada ni acusase recibo» (c10p028): dos formas de decir lo mismo"}
+ ]
+}

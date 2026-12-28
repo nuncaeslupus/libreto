@@ -1,0 +1,98 @@
+{"chapter": "c05", "title": "El embarcadero",
+ "pov": "third person close: Inés (narrator reports her eyes and thoughts; some scenes she only hears about)",
+ "pov_slips": [
+  {"para": "c05p048", "what": "Salgado's pause is read from outside as a search for a lost phrase ('como si buscara una frase que hubiera perdido'), a guess at his mind Inés cannot see"}
+ ],
+ "segments": [
+  {"paras": "c05p001-c05p021", "mode": "real", "note": "morning on the pier, present action; no dream or memory marker"},
+  {"paras": "c05p022", "mode": "told", "note": "Chelo tells her own life to Inés while the cigarette burns ('Chelo le contó su vida')"},
+  {"paras": "c05p023-c05p056", "mode": "real", "note": "pier rescue, afternoon at the tavern, Salgado's visit, Inés at the grandmother's room; the grandmother's line in c05p056 is spoken in the present"},
+  {"paras": "c05p057", "mode": "memory", "note": "Inés recalls herself as a child searching the bottoms of boxes ('la niña que había sido')"},
+  {"paras": "c05p058-c05p059", "mode": "real", "note": "back in the room, then the yard; 'Abajo' marks the return to the present"}
+ ],
+ "when": {"anchor": "'A la segunda semana de octubre'; 'era miércoles' (c05p041); 'a media mañana'; 'Por la tarde' (c05p053)",
+          "relative": ["The whole chapter happens on one day in the second week of October, a Wednesday (c05p041), morning on the pier then afternoon at the house: before the grandmother's death, which Salgado puts at 'semanas' (c05p051)"]},
+ "names": [
+  {"name": "el viejo", "who": "Tomás Lema", "para": "c05p030"},
+  {"name": "Lema", "who": "Tomás Lema", "para": "c05p001"},
+  {"name": "el barquero", "who": "Tomás Lema", "para": "c05p045"},
+  {"name": "el niño", "who": "Bruno", "para": "c05p030"},
+  {"name": "la gansa", "who": "Capitana", "para": "c05p008"},
+  {"name": "el doctor", "who": "doctor Salgado", "para": "c05p041"},
+  {"name": "la abuela", "who": "Inés's grandmother (c05p015 'Tu abuela?', c05p053)", "para": "c05p016"},
+  {"name": "tío Fermín", "who": "Fermín, Chelo's uncle", "para": "c05p019"},
+  {"name": "el señor de Madrid", "who": "unknown; a patient whose leg Salgado sewed last year", "para": "c05p042"},
+  {"name": "La Garza", "who": "unknown: a place they go up to, with a stove, where Chelo serves; probably Chelo's tavern, not said", "para": "c05p037"},
+  {"name": "Sabela", "who": "unknown: named only as someone the grandmother has stopped mentioning", "para": "c05p053"},
+  {"name": "la niña que había sido", "who": "Inés as a child", "para": "c05p057"}
+ ],
+ "reveals": [
+  {"para": "c05p049", "what": "the grandmother's illness is heart insufficiency with lungs filling: a cause of her breathlessness, which the reader had only seen as 'se ahogaba tumbada' in c05p016"},
+  {"para": "c05p051", "what": "the prognosis is weeks, not months: the reader learns the grandmother is dying"},
+  {"para": "c05p058", "what": "the grandmother once wore a medal at her neck, now gone; a missing object the reader had no hint of before"}
+ ],
+ "knowledge": [
+  {"para": "c05p002", "who": "Tomás Lema", "act": "knows", "what": "that the sea will take the pier, La Garza and him, in that order"},
+  {"para": "c05p004", "who": "Tomás Lema", "act": "knows", "what": "that he has told his warning only to the tide, not to the town council"},
+  {"para": "c05p005", "who": "Tomás Lema", "act": "knows", "what": "that the tide came half an hour early"},
+  {"para": "c05p029", "who": "todo el mundo", "act": "knows", "what": "that the last plank of the pier was rotten"},
+  {"para": "c05p047", "who": "Inés", "act": "does not know", "what": "what illness her grandmother has"},
+  {"para": "c05p049", "who": "Inés", "act": "learns", "what": "the illness is heart insufficiency and the lungs are filling"},
+  {"para": "c05p051", "who": "Inés", "act": "learns", "what": "the grandmother has only weeks"},
+  {"para": "c05p052", "who": "Chelo", "act": "knows", "what": "she heard the prognosis and pretends she did not"},
+  {"para": "c05p053", "who": "Inés", "act": "knows", "what": "where the handkerchief is: in the sewing box, under the spools"},
+  {"para": "c05p056", "who": "la abuela", "act": "knows", "what": "that Inés as a child always looked underneath"}
+ ],
+ "secrets": [
+  {"para": "c05p053", "what": "Inés opens the grandmother's wardrobe without noise to look at the sewing box, and does not touch the handkerchief", "seen_by": []},
+  {"para": "c05p058", "what": "Inés locks the sewing box and keeps the key", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c05p029", "who": "el último tablón del embarcadero", "change": "breaks"},
+  {"para": "c05p052", "who": "la cinta azul", "change": "is lost"},
+  {"para": "c05p051", "who": "la abuela", "change": "dies (predicted within weeks; not yet)"},
+  {"para": "c05p058", "who": "la medalla", "change": "is lost (no longer at the grandmother's neck; how is not said)"}
+ ],
+ "recalls": [
+  {"para": "c05p019", "who": "Chelo", "of": "her uncle Fermín's illness", "says": "he suffocated lying down and lasted ten years"},
+  {"para": "c05p021", "who": "Chelo", "of": "school times-table questions", "says": "Inés's upper lip curled when asked the seven times table"},
+  {"para": "c05p022", "who": "Chelo", "of": "her own life", "says": "a husband who left for the oil platforms and came back twice, the second time to take the television; the tavern that was her parents'"},
+  {"para": "c05p042", "who": "doctor Salgado", "of": "a Madrid patient", "says": "he sewed the man's leg last year"},
+  {"para": "c05p057", "who": "Inés", "of": "her childhood", "says": "as a girl she searched the bottoms of boxes convinced the good things were always underneath"}
+ ],
+ "threads": [
+  {"para": "c05p002", "act": "opens", "what": "Lema's prophecy that the sea will take the pier, La Garza and him"},
+  {"para": "c05p009", "act": "opens", "what": "the blue ribbon Bruno's mother gave him for the fiestas"},
+  {"para": "c05p036", "act": "opens", "what": "who will fix the rotten plank: Lema tells Inés, who makes maps, to do it"},
+  {"para": "c05p051", "act": "opens", "what": "the grandmother has weeks to live"},
+  {"para": "c05p052", "act": "closes", "what": "the blue ribbon is lost in the water"},
+  {"para": "c05p053", "act": "opens", "what": "Sabela, and the handkerchief in the sewing box under the spools with blue thread"},
+  {"para": "c05p053", "act": "opens", "what": "Inés's promise to ask her grandmother about Sabela the next day"},
+  {"para": "c05p058", "act": "opens", "what": "where the medal from the grandmother's neck went"}
+ ],
+ "unshown": [
+  {"para": "c05p001", "what": "the lantern forgotten on the sill 'varios días' before Inés returned it"},
+  {"para": "c05p002", "what": "the earlier tide days Lema has crossed out in his table ('Llevaba muchas cruces')"},
+  {"para": "c05p009", "what": "the earlier fall of the red ribbon into the mud, told only by Bruno"},
+  {"para": "c05p021", "what": "the school days with Chelo and the times-table questions"},
+  {"para": "c05p024", "what": "the man Inés had ('Hubo uno'), who is never shown"},
+  {"para": "c05p041", "what": "the Madrid man's leg that Salgado sewed last year"},
+  {"para": "c05p053", "what": "the earlier talk of Sabela that the grandmother stopped; never told in this chapter"}
+ ],
+ "voice": [
+  {"who": "Tomás Lema", "traits": "rural, tutea Inés, short sentences, fatalist and dry ('Puede pasar todo'); speaks to the sea as if it could answer; says 'Lema' of himself through others; uses 'usted' only with the doctor"},
+  {"who": "Chelo", "traits": "frank, sardonic, tutea Inés; 'anda', 'Eso es mala cosa'; recites her own life like a shopping list; affectionate in a blunt way"},
+  {"who": "Inés", "traits": "laconic; 'usted' to Lema ('Arréglelo de una vez'), 'tú' to Chelo; tends to answer with short statements or none"},
+  {"who": "Bruno", "traits": "child; literal, excited, digressive; claims family ties with the goose; reports what he saw under water as fact"},
+  {"who": "doctor Salgado", "traits": "formal and terse; 'usted' to Lema; dry jokes ('El niño no.'); says 'por Dios' and gives verdicts in a list ('frío y susto, en ese orden')"},
+  {"who": "la abuela", "traits": "very few words, flat and sharp; teases with a remark that lands on the past ('Tú siempre buscaste abajo')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c05p008", "what": "Inés hangs the lantern 'en la proa', but the scene is on the pier; it is not said whether the bow belongs to a boat"},
+  {"para": "c05p037", "what": "'Subieron a La Garza' then a stove and tavern service: La Garza reads as a building (Chelo's tavern?) but Lema also names it with the pier and the boat; ambiguous whether it is a boat or a building"},
+  {"para": "c05p043", "what": "the speakers of 'El señor de Madrid pesaba mucho' and 'El niño no' are not named; attributed here to Lema and Salgado by context (Lema 'hizo como que no había oído' in c05p045); this attribution is inferred, not stated"},
+  {"para": "c05p041", "what": "'porque era miércoles' gives a reason for the doctor's visit that the text does not explain; the day is otherwise unanchored"},
+  {"para": "c05p029", "what": "Bruno's fall into the water: he is said to vanish 'sin llegar a gritar' yet the next line has the bichero rescue, which takes some seconds; minor, no contradiction"},
+  {"para": "c05p053", "what": "the grandmother sleeps in the room whose wardrobe Inés opens, yet Inés opens it silently and speaks of looking; the grandmother replies 'sin abrir los ojos' in c05p054, so she may have heard"}
+ ]}

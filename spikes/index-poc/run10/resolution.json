@@ -1,0 +1,2239 @@
+{
+ "entities": [
+  {
+   "id": "octavio",
+   "name": "Octavio Rodríguez",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Octavio"
+    ],
+    [
+     "c02",
+     "Octavio"
+    ],
+    [
+     "c02",
+     "el señorito joven y rubio"
+    ],
+    [
+     "c03",
+     "Octavio Rodríguez"
+    ],
+    [
+     "c04",
+     "Octavio"
+    ],
+    [
+     "c05",
+     "Octavio"
+    ],
+    [
+     "c06",
+     "Octavio"
+    ],
+    [
+     "c07",
+     "Octavio"
+    ],
+    [
+     "c09",
+     "Octavio"
+    ],
+    [
+     "c12",
+     "Octavio Rodríguez"
+    ],
+    [
+     "c13",
+     "Octavio"
+    ],
+    [
+     "c15",
+     "Octavio"
+    ],
+    [
+     "c16",
+     "Octavio"
+    ],
+    [
+     "c17",
+     "Octavio Rodríguez"
+    ]
+   ]
+  },
+  {
+   "id": "dona-rosario",
+   "name": "D.ª Rosario",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "D.ª Rosario"
+    ],
+    [
+     "c05",
+     "D.ª Rosario"
+    ],
+    [
+     "c07",
+     "D.ª Rosario"
+    ],
+    [
+     "c09",
+     "madre de Octavio"
+    ],
+    [
+     "c13",
+     "D.ª Rosario"
+    ]
+   ]
+  },
+  {
+   "id": "baltasar-rodriguez",
+   "name": "D. Baltasar Rodríguez",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el padre de Octavio"
+    ],
+    [
+     "c03",
+     "D. Baltasar Rodríguez"
+    ],
+    [
+     "c05",
+     "D. Baltasar Rodríguez"
+    ],
+    [
+     "c07",
+     "D. Baltasar Rodríguez"
+    ],
+    [
+     "c09",
+     "padre de Octavio"
+    ],
+    [
+     "c12",
+     "D. Baltasar Rodríguez"
+    ],
+    [
+     "c13",
+     "D. Baltasar"
+    ],
+    [
+     "c15",
+     "Don Baltasar"
+    ]
+   ]
+  },
+  {
+   "id": "pedro",
+   "name": "Pedro el mayordomo",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Pedro el del Palacio"
+    ],
+    [
+     "c04",
+     "Pedro"
+    ],
+    [
+     "c06",
+     "Pedro"
+    ],
+    [
+     "c08",
+     "Pedro"
+    ],
+    [
+     "c09",
+     "Pedro el mayordomo"
+    ],
+    [
+     "c10",
+     "Pedro"
+    ],
+    [
+     "c11",
+     "Pedro"
+    ],
+    [
+     "c13",
+     "Pedro"
+    ],
+    [
+     "c16",
+     "Pedro"
+    ],
+    [
+     "c17",
+     "mayordomo del conde"
+    ]
+   ]
+  },
+  {
+   "id": "padre-de-pedro",
+   "name": "padre de Pedro",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "el padre de Pedro"
+    ],
+    [
+     "c10",
+     "padre de Pedro"
+    ]
+   ]
+  },
+  {
+   "id": "madre-de-pedro",
+   "name": "madre de Pedro",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "la madre de Pedro"
+    ],
+    [
+     "c08",
+     "la madre de Pedro"
+    ]
+   ]
+  },
+  {
+   "id": "conde-de-trevia",
+   "name": "Carlos, conde de Trevia",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el señor conde"
+    ],
+    [
+     "c02",
+     "el conde de Trevia"
+    ],
+    [
+     "c03",
+     "el conde"
+    ],
+    [
+     "c04",
+     "el conde de Trevia"
+    ],
+    [
+     "c05",
+     "el conde de Trevia"
+    ],
+    [
+     "c06",
+     "Carlos"
+    ],
+    [
+     "c07",
+     "el conde de Trevia"
+    ],
+    [
+     "c08",
+     "conde de Trevia"
+    ],
+    [
+     "c09",
+     "conde de Trevia"
+    ],
+    [
+     "c10",
+     "el conde"
+    ],
+    [
+     "c11",
+     "el conde"
+    ],
+    [
+     "c12",
+     "conde de Trevia"
+    ],
+    [
+     "c13",
+     "el conde de Trevia"
+    ],
+    [
+     "c14",
+     "D. Carlos"
+    ],
+    [
+     "c15",
+     "conde de Trevia"
+    ],
+    [
+     "c16",
+     "el conde"
+    ],
+    [
+     "c17",
+     "conde de Trevia"
+    ]
+   ]
+  },
+  {
+   "id": "padre-del-conde",
+   "name": "el viejo conde, padre del conde de Trevia",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el padre del conde"
+    ],
+    [
+     "c02",
+     "el viejo conde"
+    ]
+   ]
+  },
+  {
+   "id": "laura",
+   "name": "Laura, condesa de Trevia",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la señora condesa"
+    ],
+    [
+     "c02",
+     "Laura"
+    ],
+    [
+     "c03",
+     "la condesa"
+    ],
+    [
+     "c04",
+     "Laura, condesa de Trevia"
+    ],
+    [
+     "c05",
+     "Laura"
+    ],
+    [
+     "c06",
+     "Laura"
+    ],
+    [
+     "c07",
+     "la condesa de Trevia"
+    ],
+    [
+     "c08",
+     "Laura"
+    ],
+    [
+     "c09",
+     "la condesa"
+    ],
+    [
+     "c10",
+     "Laura"
+    ],
+    [
+     "c11",
+     "la condesa de Trevia"
+    ],
+    [
+     "c11",
+     "la figura blanca"
+    ],
+    [
+     "c12",
+     "Laura, condesa de Trevia"
+    ],
+    [
+     "c13",
+     "la condesa de Trevia"
+    ],
+    [
+     "c14",
+     "la condesa de Trevia"
+    ],
+    [
+     "c15",
+     "la condesa"
+    ],
+    [
+     "c16",
+     "Laura"
+    ],
+    [
+     "c17",
+     "la condesa"
+    ]
+   ]
+  },
+  {
+   "id": "emilia",
+   "name": "Emilia",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "la niña"
+    ],
+    [
+     "c03",
+     "Emilia"
+    ],
+    [
+     "c06",
+     "Emilia"
+    ],
+    [
+     "c09",
+     "Emilia"
+    ]
+   ]
+  },
+  {
+   "id": "hijos-de-los-condes",
+   "name": "los hijos de los condes de Trevia",
+   "kind": "group",
+   "members": [
+    [
+     "c01",
+     "los niños"
+    ],
+    [
+     "c02",
+     "los tres niños"
+    ],
+    [
+     "c10",
+     "hijos de la condesa"
+    ],
+    [
+     "c11",
+     "los niños"
+    ],
+    [
+     "c14",
+     "los niños"
+    ]
+   ]
+  },
+  {
+   "id": "miss-florencia",
+   "name": "Miss Florencia",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la señora rubia"
+    ],
+    [
+     "c02",
+     "la institutriz"
+    ],
+    [
+     "c03",
+     "el aya"
+    ],
+    [
+     "c04",
+     "miss Florencia"
+    ],
+    [
+     "c06",
+     "miss Florencia"
+    ],
+    [
+     "c07",
+     "miss Florencia"
+    ],
+    [
+     "c10",
+     "la blonda institutriz"
+    ],
+    [
+     "c11",
+     "miss Florencia"
+    ],
+    [
+     "c14",
+     "Miss Florencia"
+    ]
+   ]
+  },
+  {
+   "id": "dona-feliciana",
+   "name": "D.ª Feliciana",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "D.ª Feliciana"
+    ],
+    [
+     "c05",
+     "D.ª Feliciana"
+    ],
+    [
+     "c13",
+     "D.ª Feliciana"
+    ]
+   ]
+  },
+  {
+   "id": "don-marcelino",
+   "name": "D. Marcelino",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "D. Marcelino"
+    ],
+    [
+     "c03",
+     "D. Marcelino"
+    ],
+    [
+     "c04",
+     "D. Marcelino"
+    ],
+    [
+     "c05",
+     "D. Marcelino"
+    ],
+    [
+     "c07",
+     "D. Marcelino"
+    ],
+    [
+     "c13",
+     "D. Marcelino"
+    ]
+   ]
+  },
+  {
+   "id": "primitivo",
+   "name": "D. Primitivo Alonso",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "D. Primitivo"
+    ],
+    [
+     "c03",
+     "D. Primitivo"
+    ],
+    [
+     "c04",
+     "D. Primitivo"
+    ],
+    [
+     "c05",
+     "D. Primitivo"
+    ],
+    [
+     "c09",
+     "D. Primitivo"
+    ],
+    [
+     "c12",
+     "Primitivo Alonso"
+    ]
+   ]
+  },
+  {
+   "id": "velasco",
+   "name": "D. Juan Crisóstomo Álvarez Velasco de la Cueva",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "D. Juan Crisóstomo"
+    ],
+    [
+     "c03",
+     "D. Juan Crisóstomo Álvarez Velasco de la Cueva"
+    ],
+    [
+     "c04",
+     "licenciado Velasco de la Cueva"
+    ],
+    [
+     "c08",
+     "licenciado Velasco de la Cueva"
+    ],
+    [
+     "c11",
+     "licenciado Velasco de la Cueva"
+    ]
+   ]
+  },
+  {
+   "id": "alvaro-estrada",
+   "name": "D. Álvaro Estrada",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "D. Álvaro Estrada"
+    ],
+    [
+     "c04",
+     "D. Álvaro"
+    ],
+    [
+     "c06",
+     "D. Álvaro Estrada"
+    ]
+   ]
+  },
+  {
+   "id": "dona-rosa",
+   "name": "D.ª Rosa",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "doña Rosa"
+    ],
+    [
+     "c12",
+     "madre de Laura"
+    ]
+   ]
+  },
+  {
+   "id": "matilde",
+   "name": "Matilde",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Matilde"
+    ],
+    [
+     "c06",
+     "Matilde"
+    ]
+   ]
+  },
+  {
+   "id": "cura-segada",
+   "name": "el cura de la Segada, arcipreste",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "el cura de la Segada"
+    ],
+    [
+     "c04",
+     "el señor cura"
+    ],
+    [
+     "c08",
+     "cura de la Segada"
+    ],
+    [
+     "c09",
+     "cura de la Segada"
+    ],
+    [
+     "c12",
+     "párroco de la Segada"
+    ],
+    [
+     "c15",
+     "cura de la Segada"
+    ]
+   ]
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "Carmen"
+    ],
+    [
+     "c07",
+     "Carmen"
+    ],
+    [
+     "c09",
+     "Carmen"
+    ],
+    [
+     "c13",
+     "Carmen"
+    ]
+   ]
+  },
+  {
+   "id": "paco-ruiz",
+   "name": "Paco Ruiz",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "Paco Ruiz"
+    ],
+    [
+     "c13",
+     "Paco Ruiz"
+    ]
+   ]
+  },
+  {
+   "id": "manuel-ruiz",
+   "name": "Manuel Ruiz Pérez",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "Manuel Ruiz Pérez"
+    ],
+    [
+     "c17",
+     "Manuel Ruiz"
+    ]
+   ]
+  },
+  {
+   "id": "lino-pereda",
+   "name": "D. Lino Pereda",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "D. Lino Pereda"
+    ],
+    [
+     "c12",
+     "padre de Homobono"
+    ],
+    [
+     "c12",
+     "D. Lino Pereda"
+    ],
+    [
+     "c13",
+     "D. Lino Pereda"
+    ]
+   ]
+  },
+  {
+   "id": "homobono",
+   "name": "Homobono Pereda",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "Homobono Pereda"
+    ],
+    [
+     "c12",
+     "Homobono Pereda"
+    ],
+    [
+     "c15",
+     "hijo de D. Lino Pereda"
+    ],
+    [
+     "c17",
+     "Homobono Pereda"
+    ]
+   ]
+  },
+  {
+   "id": "ignacio-valcarcel",
+   "name": "D. Ignacio Valcárcel",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "D. Ignacio Valcárcel"
+    ],
+    [
+     "c13",
+     "D. Ignacio Valcárcel"
+    ]
+   ]
+  },
+  {
+   "id": "demetria",
+   "name": "D.ª Demetria",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "D.ª Demetria"
+    ],
+    [
+     "c13",
+     "D.ª Demetria"
+    ]
+   ]
+  },
+  {
+   "id": "faustina",
+   "name": "D.ª Faustina",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "D.ª Faustina"
+    ],
+    [
+     "c13",
+     "D.ª Faustina"
+    ]
+   ]
+  },
+  {
+   "id": "antuna",
+   "name": "Antuña, pagador de la carretera",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Antuña"
+    ],
+    [
+     "c07",
+     "el pagador Antuña"
+    ]
+   ]
+  },
+  {
+   "id": "gobernador",
+   "name": "el gobernador",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "gobernador"
+    ],
+    [
+     "c15",
+     "gobernador"
+    ]
+   ]
+  },
+  {
+   "id": "canelo",
+   "name": "Canelo",
+   "kind": "object",
+   "members": [
+    [
+     "c04",
+     "Canelo"
+    ],
+    [
+     "c06",
+     "Canelo"
+    ],
+    [
+     "c08",
+     "El Canelo"
+    ],
+    [
+     "c11",
+     "Canelo"
+    ],
+    [
+     "c16",
+     "El Canelo"
+    ]
+   ]
+  },
+  {
+   "id": "la-segada",
+   "name": "La Segada",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "La Segada"
+    ],
+    [
+     "c03",
+     "La Segada"
+    ],
+    [
+     "c04",
+     "la Segada"
+    ],
+    [
+     "c07",
+     "la Segada"
+    ],
+    [
+     "c09",
+     "la Segada"
+    ],
+    [
+     "c10",
+     "la Segada"
+    ],
+    [
+     "c11",
+     "la Segada"
+    ],
+    [
+     "c12",
+     "La Segada"
+    ],
+    [
+     "c13",
+     "la Segada"
+    ],
+    [
+     "c15",
+     "La Segada"
+    ]
+   ]
+  },
+  {
+   "id": "palacio-trevia",
+   "name": "palacio de Trevia, en la Segada",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "palacio de los condes"
+    ],
+    [
+     "c04",
+     "palacio de Trevia"
+    ],
+    [
+     "c06",
+     "palacio de la Segada"
+    ]
+   ]
+  },
+  {
+   "id": "vegalora",
+   "name": "Vegalora",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "la villa"
+    ],
+    [
+     "c02",
+     "Vegalora"
+    ],
+    [
+     "c03",
+     "Vegalora"
+    ],
+    [
+     "c04",
+     "Vegalora"
+    ],
+    [
+     "c05",
+     "Vegalora"
+    ],
+    [
+     "c06",
+     "Vegalora"
+    ],
+    [
+     "c07",
+     "Vegalora"
+    ],
+    [
+     "c12",
+     "Vegalora"
+    ],
+    [
+     "c13",
+     "Vegalora"
+    ],
+    [
+     "c13",
+     "la villa"
+    ],
+    [
+     "c17",
+     "Vegalora"
+    ]
+   ]
+  },
+  {
+   "id": "casa-estrada",
+   "name": "casa solariega de los Estrada",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "casa de los Estrada"
+    ],
+    [
+     "c06",
+     "la casa de Estrada"
+    ],
+    [
+     "c08",
+     "casa solariega de los Estrada"
+    ]
+   ]
+  },
+  {
+   "id": "rio-lora",
+   "name": "río Lora",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "río Lora"
+    ],
+    [
+     "c06",
+     "el Lora"
+    ],
+    [
+     "c08",
+     "río Lora"
+    ],
+    [
+     "c10",
+     "el Lora"
+    ]
+   ]
+  },
+  {
+   "id": "pena-mayor",
+   "name": "Peña Mayor",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "Peña Mayor"
+    ],
+    [
+     "c06",
+     "la Peña Mayor"
+    ],
+    [
+     "c09",
+     "Peña Mayor"
+    ],
+    [
+     "c13",
+     "Peña Mayor"
+    ],
+    [
+     "c15",
+     "Peña Mayor"
+    ],
+    [
+     "c16",
+     "Peña Mayor"
+    ]
+   ]
+  },
+  {
+   "id": "pomarada",
+   "name": "la pomarada",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "la pomarada"
+    ],
+    [
+     "c11",
+     "la pomarada"
+    ]
+   ]
+  },
+  {
+   "id": "rectoral",
+   "name": "la rectoral",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "la rectoral"
+    ],
+    [
+     "c15",
+     "la rectoral"
+    ]
+   ]
+  },
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "Madrid"
+    ],
+    [
+     "c03",
+     "Madrid"
+    ],
+    [
+     "c12",
+     "Madrid"
+    ],
+    [
+     "c13",
+     "Madrid"
+    ]
+   ]
+  },
+  {
+   "id": "francia",
+   "name": "Francia",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "Francia"
+    ],
+    [
+     "c17",
+     "Francia"
+    ]
+   ]
+  },
+  {
+   "id": "tienda-marcelino",
+   "name": "la tienda de D. Marcelino",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "la tienda de D. Marcelino"
+    ],
+    [
+     "c13",
+     "la tienda de D. Marcelino"
+    ]
+   ]
+  },
+  {
+   "id": "lago-ausente",
+   "name": "lago Ausente",
+   "kind": "place",
+   "members": [
+    [
+     "c09",
+     "lago Ausente"
+    ],
+    [
+     "c16",
+     "lago Ausente"
+    ],
+    [
+     "c17",
+     "lago Ausente"
+    ]
+   ]
+  },
+  {
+   "id": "anonimo",
+   "name": "el anónimo",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "el anónimo"
+    ],
+    [
+     "c15",
+     "anónimo"
+    ]
+   ]
+  },
+  {
+   "id": "ateneo",
+   "name": "Ateneo de Madrid",
+   "kind": "group",
+   "members": [
+    [
+     "c12",
+     "Ateneo de Madrid"
+    ],
+    [
+     "c17",
+     "Ateneo de Madrid"
+    ]
+   ]
+  },
+  {
+   "id": "ramona",
+   "name": "Ramona",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Ramona"
+    ]
+   ]
+  },
+  {
+   "id": "la-senora-rafaela",
+   "name": "la señora Rafaela",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la señora Rafaela"
+    ]
+   ]
+  },
+  {
+   "id": "el-juez",
+   "name": "el juez",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el juez"
+    ]
+   ]
+  },
+  {
+   "id": "el-nino-mayor",
+   "name": "el niño mayor",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el niño mayor"
+    ]
+   ]
+  },
+  {
+   "id": "el-reloj-despertador",
+   "name": "el reloj despertador",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "el reloj despertador"
+    ]
+   ]
+  },
+  {
+   "id": "la-cama-de-ebano",
+   "name": "la cama de ébano",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "la cama de ébano"
+    ]
+   ]
+  },
+  {
+   "id": "el-tocador-de-madera",
+   "name": "el tocador de madera",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "el tocador de madera"
+    ]
+   ]
+  },
+  {
+   "id": "la-escopeta-de-dos-canones",
+   "name": "la escopeta de dos cañones",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "la escopeta de dos cañones"
+    ]
+   ]
+  },
+  {
+   "id": "pepa",
+   "name": "Pepa",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Pepa"
+    ]
+   ]
+  },
+  {
+   "id": "el-criado",
+   "name": "el criado",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "el criado"
+    ]
+   ]
+  },
+  {
+   "id": "madre-del-conde-de-trevia",
+   "name": "madre del conde de Trevia",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "madre del conde de Trevia"
+    ]
+   ]
+  },
+  {
+   "id": "tio-bernabe",
+   "name": "tío Bernabé",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "tío Bernabé"
+    ]
+   ]
+  },
+  {
+   "id": "las-hijas-de-d-alvaro",
+   "name": "las hijas de D. Álvaro",
+   "kind": "group",
+   "members": [
+    [
+     "c02",
+     "las hijas de D. Álvaro"
+    ]
+   ]
+  },
+  {
+   "id": "napoles",
+   "name": "Nápoles",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "Nápoles"
+    ]
+   ]
+  },
+  {
+   "id": "prado-de-los-molinos",
+   "name": "prado de los Molinos",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "prado de los Molinos"
+    ]
+   ]
+  },
+  {
+   "id": "prado-de-la-laguna",
+   "name": "prado de la Laguna",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "prado de la Laguna"
+    ]
+   ]
+  },
+  {
+   "id": "el-chico",
+   "name": "el chico",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "el chico"
+    ]
+   ]
+  },
+  {
+   "id": "el-guardamontes",
+   "name": "el guardamontes",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "el guardamontes"
+    ]
+   ]
+  },
+  {
+   "id": "los-vecinos-de-vegalora",
+   "name": "los vecinos de Vegalora",
+   "kind": "group",
+   "members": [
+    [
+     "c03",
+     "los vecinos de Vegalora"
+    ]
+   ]
+  },
+  {
+   "id": "el-junquillo",
+   "name": "el junquillo",
+   "kind": "object",
+   "members": [
+    [
+     "c03",
+     "el junquillo"
+    ]
+   ]
+  },
+  {
+   "id": "senor-rodriguez",
+   "name": "señor Rodríguez",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "señor Rodríguez"
+    ]
+   ]
+  },
+  {
+   "id": "el-zorro",
+   "name": "el zorro",
+   "kind": "object",
+   "members": [
+    [
+     "c04",
+     "el zorro"
+    ]
+   ]
+  },
+  {
+   "id": "la-huerta",
+   "name": "la huerta",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "la huerta"
+    ]
+   ]
+  },
+  {
+   "id": "la-trastienda",
+   "name": "la trastienda",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "la trastienda"
+    ]
+   ]
+  },
+  {
+   "id": "dolores",
+   "name": "Dolores",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "Dolores"
+    ]
+   ]
+  },
+  {
+   "id": "el-marido-de-matilde",
+   "name": "el marido de Matilde",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "el marido de Matilde"
+    ]
+   ]
+  },
+  {
+   "id": "angela",
+   "name": "Ángela",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "Ángela"
+    ]
+   ]
+  },
+  {
+   "id": "pepito",
+   "name": "Pepito",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "Pepito"
+    ]
+   ]
+  },
+  {
+   "id": "enriqueta",
+   "name": "Enriqueta",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "Enriqueta"
+    ]
+   ]
+  },
+  {
+   "id": "rosaura",
+   "name": "Rosaura",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "Rosaura"
+    ]
+   ]
+  },
+  {
+   "id": "telesforo",
+   "name": "Telesforo",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "Telesforo"
+    ]
+   ]
+  },
+  {
+   "id": "el-hijo-del-tio-pepe",
+   "name": "el hijo del tío Pepe",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "el hijo del tío Pepe"
+    ]
+   ]
+  },
+  {
+   "id": "el-maestro",
+   "name": "el maestro",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "el maestro"
+    ]
+   ]
+  },
+  {
+   "id": "el-sargento",
+   "name": "el sargento",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "el sargento"
+    ]
+   ]
+  },
+  {
+   "id": "criado-de-casa",
+   "name": "criado de casa",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "criado de casa"
+    ]
+   ]
+  },
+  {
+   "id": "administrador-general",
+   "name": "administrador general",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "administrador general"
+    ]
+   ]
+  },
+  {
+   "id": "cereza",
+   "name": "Cereza",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "Cereza"
+    ]
+   ]
+  },
+  {
+   "id": "la-becerra",
+   "name": "la becerra",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "la becerra"
+    ]
+   ]
+  },
+  {
+   "id": "el-establo",
+   "name": "el establo",
+   "kind": "place",
+   "members": [
+    [
+     "c06",
+     "el establo"
+    ]
+   ]
+  },
+  {
+   "id": "d-agapito-de-las-regueras",
+   "name": "D. Agapito de las Regueras",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "D. Agapito de las Regueras"
+    ]
+   ]
+  },
+  {
+   "id": "modesto-fernandez",
+   "name": "Modesto Fernández",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "Modesto Fernández"
+    ]
+   ]
+  },
+  {
+   "id": "hijo-de-d-rodrigo",
+   "name": "hijo de D. Rodrigo",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "hijo de D. Rodrigo"
+    ]
+   ]
+  },
+  {
+   "id": "secretario-del-ayuntamiento",
+   "name": "secretario del ayuntamiento",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "secretario del ayuntamiento"
+    ]
+   ]
+  },
+  {
+   "id": "ingeniero-belga",
+   "name": "ingeniero belga",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "ingeniero belga"
+    ]
+   ]
+  },
+  {
+   "id": "octavio-feuillet",
+   "name": "Octavio Feuillet",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "Octavio Feuillet"
+    ]
+   ]
+  },
+  {
+   "id": "los-hijos-de-d-marcelino",
+   "name": "los hijos de D. Marcelino",
+   "kind": "group",
+   "members": [
+    [
+     "c07",
+     "los hijos de D. Marcelino"
+    ]
+   ]
+  },
+  {
+   "id": "manuel-de-maria",
+   "name": "Manuel de María",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "Manuel de María"
+    ]
+   ]
+  },
+  {
+   "id": "d-fernando",
+   "name": "D. Fernando",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "D. Fernando"
+    ]
+   ]
+  },
+  {
+   "id": "hermanito-de-pedro",
+   "name": "hermanito de Pedro",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "hermanito de Pedro"
+    ]
+   ]
+  },
+  {
+   "id": "tia-dolorosa",
+   "name": "tía Dolorosa",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "tía Dolorosa"
+    ]
+   ]
+  },
+  {
+   "id": "el-lagarto",
+   "name": "el lagarto",
+   "kind": "object",
+   "members": [
+    [
+     "c08",
+     "el lagarto"
+    ]
+   ]
+  },
+  {
+   "id": "la-canada",
+   "name": "la cañada",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "la cañada"
+    ]
+   ]
+  },
+  {
+   "id": "el-valle",
+   "name": "el valle",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "el valle"
+    ]
+   ]
+  },
+  {
+   "id": "prado-de-la-romeria",
+   "name": "prado de la romería",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "prado de la romería"
+    ]
+   ]
+  },
+  {
+   "id": "casa-de-pedro",
+   "name": "casa de Pedro",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "casa de Pedro"
+    ]
+   ]
+  },
+  {
+   "id": "hijo-de-la-condesa",
+   "name": "hijo de la condesa",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "hijo de la condesa"
+    ]
+   ]
+  },
+  {
+   "id": "capilla-de-la-consolacion",
+   "name": "capilla de la Consolación",
+   "kind": "place",
+   "members": [
+    [
+     "c09",
+     "capilla de la Consolación"
+    ]
+   ]
+  },
+  {
+   "id": "las-criadas",
+   "name": "las criadas",
+   "kind": "group",
+   "members": [
+    [
+     "c10",
+     "las criadas"
+    ]
+   ]
+  },
+  {
+   "id": "fuente-del-pueblo",
+   "name": "fuente del pueblo",
+   "kind": "object",
+   "members": [
+    [
+     "c10",
+     "fuente del pueblo"
+    ]
+   ]
+  },
+  {
+   "id": "el-reloj-del-salon-principal",
+   "name": "el reloj del salón principal",
+   "kind": "object",
+   "members": [
+    [
+     "c11",
+     "el reloj del salón principal"
+    ]
+   ]
+  },
+  {
+   "id": "baltasar-alonso",
+   "name": "Baltasar Alonso",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "Baltasar Alonso"
+    ]
+   ]
+  },
+  {
+   "id": "padre-de-baltasar",
+   "name": "padre de Baltasar",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "padre de Baltasar"
+    ]
+   ]
+  },
+  {
+   "id": "octavio-alonso",
+   "name": "Octavio Alonso",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "Octavio Alonso"
+    ]
+   ]
+  },
+  {
+   "id": "joaquin-llagostera",
+   "name": "Joaquín Llagostera",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "Joaquín Llagostera"
+    ]
+   ]
+  },
+  {
+   "id": "su-ilustrisima",
+   "name": "su ilustrísima",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "su ilustrísima"
+    ]
+   ]
+  },
+  {
+   "id": "parroco-de-solano",
+   "name": "párroco de Solano",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "párroco de Solano"
+    ]
+   ]
+  },
+  {
+   "id": "capellan-de-la-seo-de-urgel",
+   "name": "capellán de la Seo de Urgel",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "capellán de la Seo de Urgel"
+    ]
+   ]
+  },
+  {
+   "id": "estanquero-de-romeral",
+   "name": "estanquero de Romeral",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "estanquero de Romeral"
+    ]
+   ]
+  },
+  {
+   "id": "senora-del-gobernador",
+   "name": "señora del gobernador",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "señora del gobernador"
+    ]
+   ]
+  },
+  {
+   "id": "cayacente",
+   "name": "Cayacente",
+   "kind": "place",
+   "members": [
+    [
+     "c12",
+     "Cayacente"
+    ]
+   ]
+  },
+  {
+   "id": "romeral",
+   "name": "Romeral",
+   "kind": "place",
+   "members": [
+    [
+     "c12",
+     "Romeral"
+    ]
+   ]
+  },
+  {
+   "id": "la-meruca",
+   "name": "La Meruca",
+   "kind": "place",
+   "members": [
+    [
+     "c12",
+     "La Meruca"
+    ]
+   ]
+  },
+  {
+   "id": "solano",
+   "name": "Solano",
+   "kind": "place",
+   "members": [
+    [
+     "c12",
+     "Solano"
+    ]
+   ]
+  },
+  {
+   "id": "paris",
+   "name": "París",
+   "kind": "place",
+   "members": [
+    [
+     "c12",
+     "París"
+    ]
+   ]
+  },
+  {
+   "id": "seo-de-urgel",
+   "name": "Seo de Urgel",
+   "kind": "place",
+   "members": [
+    [
+     "c12",
+     "Seo de Urgel"
+    ]
+   ]
+  },
+  {
+   "id": "juan",
+   "name": "Juan",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "Juan"
+    ]
+   ]
+  },
+  {
+   "id": "d-a-gertrudis",
+   "name": "D.ª Gertrudis",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "D.ª Gertrudis"
+    ]
+   ]
+  },
+  {
+   "id": "la-hermana-menor-de-octavio",
+   "name": "la hermana menor de Octavio",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "la hermana menor de Octavio"
+    ]
+   ]
+  },
+  {
+   "id": "la-relojera",
+   "name": "la relojera",
+   "kind": "object",
+   "members": [
+    [
+     "c13",
+     "la relojera"
+    ]
+   ]
+  },
+  {
+   "id": "la-carta-de-la-condesa",
+   "name": "la carta de la condesa",
+   "kind": "object",
+   "members": [
+    [
+     "c13",
+     "la carta de la condesa"
+    ]
+   ]
+  },
+  {
+   "id": "lugo",
+   "name": "Lugo",
+   "kind": "place",
+   "members": [
+    [
+     "c13",
+     "Lugo"
+    ]
+   ]
+  },
+  {
+   "id": "el-gabinete",
+   "name": "el gabinete",
+   "kind": "place",
+   "members": [
+    [
+     "c14",
+     "el gabinete"
+    ]
+   ]
+  },
+  {
+   "id": "el-romeo",
+   "name": "el Romeo",
+   "kind": "person",
+   "members": [
+    [
+     "c14",
+     "el Romeo"
+    ]
+   ]
+  },
+  {
+   "id": "las-cortinas-de-damasco",
+   "name": "las cortinas de damasco",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "las cortinas de damasco"
+    ]
+   ]
+  },
+  {
+   "id": "las-cabezas-de-bronce",
+   "name": "las cabezas de bronce",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "las cabezas de bronce"
+    ]
+   ]
+  },
+  {
+   "id": "las-butacas",
+   "name": "las butacas",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "las butacas"
+    ]
+   ]
+  },
+  {
+   "id": "la-vieja",
+   "name": "la vieja",
+   "kind": "person",
+   "members": [
+    [
+     "c15",
+     "la vieja"
+    ]
+   ]
+  },
+  {
+   "id": "promotor-fiscal",
+   "name": "promotor fiscal",
+   "kind": "person",
+   "members": [
+    [
+     "c15",
+     "promotor fiscal"
+    ]
+   ]
+  },
+  {
+   "id": "partido-catolico",
+   "name": "partido católico",
+   "kind": "group",
+   "members": [
+    [
+     "c15",
+     "partido católico"
+    ]
+   ]
+  },
+  {
+   "id": "vich",
+   "name": "Vich",
+   "kind": "place",
+   "members": [
+    [
+     "c15",
+     "Vich"
+    ]
+   ]
+  },
+  {
+   "id": "la-estancia",
+   "name": "la estancia",
+   "kind": "place",
+   "members": [
+    [
+     "c15",
+     "la estancia"
+    ]
+   ]
+  },
+  {
+   "id": "salchichon",
+   "name": "salchichón",
+   "kind": "object",
+   "members": [
+    [
+     "c15",
+     "salchichón"
+    ]
+   ]
+  },
+  {
+   "id": "vino-de-misa-mayor",
+   "name": "vino de misa mayor",
+   "kind": "object",
+   "members": [
+    [
+     "c15",
+     "vino de misa mayor"
+    ]
+   ]
+  },
+  {
+   "id": "el-pastor",
+   "name": "el pastor",
+   "kind": "person",
+   "members": [
+    [
+     "c16",
+     "el pastor"
+    ]
+   ]
+  },
+  {
+   "id": "propedeutica",
+   "name": "Propedéutica",
+   "kind": "object",
+   "members": [
+    [
+     "c17",
+     "Propedéutica"
+    ]
+   ]
+  },
+  {
+   "id": "el-senorito-octavio",
+   "name": "El señorito Octavio",
+   "kind": "object",
+   "members": [
+    [
+     "c17",
+     "El señorito Octavio"
+    ]
+   ]
+  }
+ ]
+}

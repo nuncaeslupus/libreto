@@ -1,0 +1,957 @@
+{
+ "timeline": [
+  {
+   "chapter": "c04",
+   "when": "Hace veinte años, el verano en que Inés cumplió catorce; octubre; la primavera siguiente; a los dieciocho",
+   "why": "Título «Hace veinte años»; c04p035, c04p039"
+  },
+  {
+   "chapter": "c01",
+   "when": "El anochecer en que Inés regresa, en octubre, tras ocho años",
+   "why": "c01p027; c06p014 (llegada en octubre)"
+  },
+  {
+   "chapter": "c02",
+   "when": "Esa misma noche",
+   "why": "Continúa en la puerta de la casa alta (c01p059, c02p001)"
+  },
+  {
+   "chapter": "c03",
+   "when": "Un miércoles, dos días después de llegar",
+   "why": "c03p001, c03p052"
+  },
+  {
+   "chapter": "c05",
+   "when": "A la segunda semana de octubre, un miércoles",
+   "why": "c05p001, c05p041; después de entregar la medalla (c05p058)"
+  },
+  {
+   "chapter": "c07",
+   "when": "Un viernes por la tarde, su noche y la mañana siguiente",
+   "why": "c07p001, c07p042"
+  },
+  {
+   "chapter": "c08",
+   "when": "El domingo, al anochecer, hasta antes del amanecer",
+   "why": "c08p001; «anteayer noche» = viernes (c08p008)"
+  },
+  {
+   "chapter": "c09",
+   "when": "La madrugada del jueves (sueño)",
+   "why": "c09p001; el farol ya se ha hundido en el sueño (c09p015)"
+  },
+  {
+   "chapter": "c10",
+   "when": "El lunes de la muerte de la abuela, de la víspera a la noche",
+   "why": "c10p001; la gansa ya está enterrada (c10p003)"
+  },
+  {
+   "chapter": "c11",
+   "when": "El miércoles del entierro, 4 de noviembre",
+   "why": "c11p001, c12p001"
+  },
+  {
+   "chapter": "c12",
+   "when": "Del cuatro al once de noviembre",
+   "why": "Entradas fechadas del cuaderno (c12p001-c12p022)"
+  },
+  {
+   "chapter": "c13",
+   "when": "El sábado",
+   "why": "c13p001; es el sábado anunciado en c12p016"
+  },
+  {
+   "chapter": "c14",
+   "when": "El domingo, marea de noviembre",
+   "why": "c14p001; acordado en c13p039"
+  },
+  {
+   "chapter": "c06",
+   "when": "En abril, «la primavera siguiente»",
+   "why": "c06p001, c06p014"
+  }
+ ],
+ "versions": [],
+ "modes": [
+  {
+   "paras": "c04p034-c04p034",
+   "mode": "memory",
+   "what": "Inés recordará después que asintió sin mirar a su padre"
+  },
+  {
+   "paras": "c04p036-c04p037",
+   "mode": "memory",
+   "what": "Recuerdos del otoño de la muerte; algunos declarados erróneos"
+  },
+  {
+   "paras": "c09p002-c09p035",
+   "mode": "dream",
+   "what": "Sueño de Inés: su padre entierra la caja de hojalata, la torre cae, la abuela nada con branquias"
+  },
+  {
+   "paras": "c11p010-c11p010",
+   "mode": "told",
+   "what": "Chelo cuenta la tarde de Pazos (difiere de c07)"
+  },
+  {
+   "paras": "c11p014-c11p016",
+   "mode": "told",
+   "what": "Bruno (e Inés) cuentan la caída al caño (difiere de c05)"
+  },
+  {
+   "paras": "c11p029-c11p029",
+   "mode": "memory",
+   "what": "Inés vuelve sobre el sueño y lo reconoce como sueño"
+  },
+  {
+   "paras": "c12p012-c12p012",
+   "mode": "dream",
+   "what": "Rosa sueña un nido detrás del santo; el resto de la entrada es real"
+  },
+  {
+   "paras": "c12p019-c12p019",
+   "mode": "memory",
+   "what": "Rosa recuerda la noche en que se llevaron a su hermano del faro"
+  },
+  {
+   "paras": "c13p003-c13p006",
+   "mode": "told",
+   "what": "Rosa cuenta lo que hizo la noche del lunes"
+  },
+  {
+   "paras": "c13p014-c13p016",
+   "mode": "told",
+   "what": "Julián cuenta la venta del molino"
+  },
+  {
+   "paras": "c14p027-c14p027",
+   "mode": "imagined",
+   "what": "Lo que la abuela habría dicho al oír el reloj"
+  }
+ ],
+ "identities": [
+  {
+   "entity": "tomas",
+   "names": [
+    {
+     "name": "Tomás",
+     "from": "c01p027"
+    },
+    {
+     "name": "tu hermano",
+     "from": "c01p026"
+    },
+    {
+     "name": "el pequeño Tomás",
+     "from": "c04p004"
+    },
+    {
+     "name": "el niño",
+     "from": "c04p023"
+    },
+    {
+     "name": "el pequeño",
+     "from": "c12p007"
+    },
+    {
+     "name": "el otro",
+     "from": "c12p016"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c13p003",
+     "what": "«el niño» y «el pequeño» del cuaderno de Rosa son Tomás, ya con veintinueve años (lo dice c12p002)"
+    }
+   ],
+   "knowers": []
+  },
+  {
+   "entity": "lema",
+   "names": [
+    {
+     "name": "Lema",
+     "from": "c01p005"
+    },
+    {
+     "name": "Tomás Lema",
+     "from": "c01p011"
+    },
+    {
+     "name": "el barquero",
+     "from": "c01p017"
+    },
+    {
+     "name": "el viejo",
+     "from": "c01p028"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "ines",
+   "names": [
+    {
+     "name": "Inés",
+     "from": "c01p002"
+    },
+    {
+     "name": "la de Manuel",
+     "from": "c01p009"
+    },
+    {
+     "name": "la del mapa",
+     "from": "c01p041"
+    },
+    {
+     "name": "marquesa",
+     "from": "c04p003"
+    },
+    {
+     "name": "la otra",
+     "from": "c12p003"
+    },
+    {
+     "name": "la chica",
+     "from": "c12p014"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c12p003",
+     "what": "«la otra» y «la chica» del cuaderno son Inés"
+    }
+   ],
+   "knowers": []
+  },
+  {
+   "entity": "remedios",
+   "names": [
+    {
+     "name": "la abuela",
+     "from": "c01p003"
+    },
+    {
+     "name": "Remedios",
+     "from": "c02p014"
+    },
+    {
+     "name": "Remedios Quiroga",
+     "from": "c11p001"
+    },
+    {
+     "name": "la difunta",
+     "from": "c10p024"
+    },
+    {
+     "name": "la vieja",
+     "from": "c13p031"
+    },
+    {
+     "name": "Remedios del Carmen",
+     "from": "c12p004"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "rosa",
+   "names": [
+    {
+     "name": "la tía",
+     "from": "c01p003"
+    },
+    {
+     "name": "Rosa Quiroga",
+     "from": "c02p005"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "julian",
+   "names": [
+    {
+     "name": "Julián Ferreiro",
+     "from": "c02p010"
+    },
+    {
+     "name": "el relojero",
+     "from": "c02p011"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "salgado",
+   "names": [
+    {
+     "name": "doctor Andrés Salgado",
+     "from": "c03p001"
+    },
+    {
+     "name": "el calvo",
+     "from": "c12p001"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "chelo",
+   "names": [
+    {
+     "name": "Chelo",
+     "from": "c01p053"
+    },
+    {
+     "name": "Consuelo Vidal",
+     "from": "c01p054"
+    },
+    {
+     "name": "Doña Consuelo",
+     "from": "c07p030"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "pazos",
+   "names": [
+    {
+     "name": "Pazos",
+     "from": "c01p022"
+    },
+    {
+     "name": "Evaristo Pazos",
+     "from": "c01p024"
+    },
+    {
+     "name": "ese de los albornoces",
+     "from": "c02p021"
+    },
+    {
+     "name": "don Ernesto Pazos",
+     "from": "c12p008"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  }
+ ],
+ "reinterpretations": [
+  {
+   "reveal": "c04p035",
+   "rereads": [
+    "c02p038",
+    "c02p043",
+    "c04p029"
+   ],
+   "what": "El padre murió en el mar: la navaja de Manuel y el encargo de cuidar de Tomás pesan de otro modo"
+  },
+  {
+   "reveal": "c08p008",
+   "rereads": [
+    "c07p045",
+    "c07p047",
+    "c07p048",
+    "c07p056"
+   ],
+   "what": "Tomás mintió: cruzó de noche"
+  },
+  {
+   "reveal": "c11p021",
+   "rereads": [
+    "c10p025",
+    "c10p026",
+    "c10p027",
+    "c10p029"
+   ],
+   "what": "Rosa no estaba sola en su secreto: Tomás sabe dónde está el sobre"
+  },
+  {
+   "reveal": "c13p006",
+   "rereads": [
+    "c08p035",
+    "c08p036",
+    "c08p037"
+   ],
+   "what": "La parte de la casa que Tomás decía que tendría queda atada por cinco años y dos firmas"
+  },
+  {
+   "reveal": "c13p014",
+   "rereads": [
+    "c02p012",
+    "c07p017",
+    "c10p013"
+   ],
+   "what": "El molino es de Julián porque la abuela se lo vendió en secreto"
+  },
+  {
+   "reveal": "c13p035",
+   "rereads": [
+    "c09p002",
+    "c09p008"
+   ],
+   "what": "Inés trata como recuerdo real lo que solo se ha visto en su sueño"
+  },
+  {
+   "reveal": "c14p015",
+   "rereads": [
+    "c14p003",
+    "c14p013"
+   ],
+   "what": "Con el sobre recuperado, la excavación no era el camino: Rosa lo tenía detrás de San Telmo"
+  }
+ ],
+ "threads": [
+  {
+   "what": "Pazos quiere comprar las salinas",
+   "opened": "c01p024",
+   "closed": "c14p020"
+  },
+  {
+   "what": "El pañuelo de Sabela: quién es y devolvérselo",
+   "opened": "c03p038",
+   "closed": null
+  },
+  {
+   "what": "La historia sobre Sabela que la abuela promete contar «mañana»",
+   "opened": "c03p042",
+   "closed": null
+  },
+  {
+   "what": "El pronóstico que Tomás no debe saber",
+   "opened": "c03p018",
+   "closed": null
+  },
+  {
+   "what": "El tablón podrido del embarcadero",
+   "opened": "c05p029",
+   "closed": "c06p021"
+  },
+  {
+   "what": "Cómo cruzó Tomás de noche y con quién se vio",
+   "opened": "c07p048",
+   "closed": "c08p035"
+  },
+  {
+   "what": "La oferta del notario de Pazos a Tomás",
+   "opened": "c08p035",
+   "closed": "c14p020"
+  },
+  {
+   "what": "Lo que la abuela dice a Tomás al oído",
+   "opened": "c10p010",
+   "closed": null
+  },
+  {
+   "what": "El sobre escondido tras San Telmo",
+   "opened": "c10p027",
+   "closed": "c14p017"
+  },
+  {
+   "what": "Cómo sabe Tomás lo del sobre",
+   "opened": "c11p021",
+   "closed": null
+  },
+  {
+   "what": "El reloj parado",
+   "opened": "c10p013",
+   "closed": "c14p026"
+  },
+  {
+   "what": "Las dos cartas para la muerta",
+   "opened": "c12p018",
+   "closed": null
+  },
+  {
+   "what": "La caja de hojalata bajo la higuera",
+   "opened": "c13p035",
+   "closed": "c14p007"
+  },
+  {
+   "what": "La fuga de la tercera balsa",
+   "opened": "c06p008",
+   "closed": null
+  },
+  {
+   "what": "Aprender a injertar la higuera",
+   "opened": "c02p043",
+   "closed": null
+  }
+ ],
+ "chapter_notes": [
+  {
+   "chapter": "c01",
+   "notes": [
+    "El Tomás barquero y el Tomás hermano son distintos.",
+    "Inés aún no sabe quién es Pazos ni cuánto le queda a la abuela."
+   ]
+  },
+  {
+   "chapter": "c02",
+   "notes": [
+    "Tomás dice que la abuela se muere; el plazo real lo sabe Inés en c03.",
+    "La navaja era del padre, muerto hace veinte años (c04)."
+   ]
+  },
+  {
+   "chapter": "c03",
+   "notes": [
+    "Tomás no debe saber que son semanas.",
+    "El pañuelo de Sabela no llega a explicarse en el resto del libro."
+   ]
+  },
+  {
+   "chapter": "c04",
+   "notes": [
+    "Ocurre veinte años antes que c01, aunque va en cuarto lugar."
+   ]
+  },
+  {
+   "chapter": "c05",
+   "notes": [
+    "Inés ya sabe el diagnóstico desde c03, aunque aquí pregunta como si no.",
+    "La medalla falta del cuello porque ya es de Inés.",
+    "Aquí Lema saca a Bruno; en c11 se cuenta que fue Inés."
+   ]
+  },
+  {
+   "chapter": "c06",
+   "notes": [
+    "Ocurre después de c07 a c14, aunque va sexto: la abuela ya ha muerto y el sobre ya se abrió.",
+    "La Paciencia es la barca en la que salió el padre."
+   ]
+  },
+  {
+   "chapter": "c07",
+   "notes": [
+    "Ocurre antes de c06. Tomás dice después no haber salido, y miente (c08)."
+   ]
+  },
+  {
+   "chapter": "c08",
+   "notes": [
+    "El farol se da aquí por perdido y reaparece en c13."
+   ]
+  },
+  {
+   "chapter": "c09",
+   "notes": [
+    "Todo c09p002-c09p035 es sueño: ni la torre cae ni consta que el padre enterrara la caja."
+   ]
+  },
+  {
+   "chapter": "c10",
+   "notes": [
+    "Rosa actúa sin que Inés ni Tomás lo sepan; luego Tomás lo sabe sin explicación."
+   ]
+  },
+  {
+   "chapter": "c11",
+   "notes": [
+    "Capitana murió en c08, pese a aparecer viva.",
+    "Inés no sabe aún qué es el sobre."
+   ]
+  },
+  {
+   "chapter": "c12",
+   "notes": [
+    "Narra Rosa: «la otra» y «la chica» es Inés; «el niño», «el pequeño» y «el otro» es Tomás."
+   ]
+  },
+  {
+   "chapter": "c13",
+   "notes": [
+    "El molino ya se sabía de Julián (c07); lo nuevo es la venta.",
+    "La caja procede del sueño de c09."
+   ]
+  },
+  {
+   "chapter": "c14",
+   "notes": [
+    "Rosa ya había dicho dónde estaba el sobre (c13).",
+    "En c06, meses después, la tercera balsa sigue perdiendo."
+   ]
+  }
+ ],
+ "portraits": [
+  {
+   "entity": "ines",
+   "text": "Inés Quiroga, «la de Manuel», «la del mapa». Cartógrafa de unos treinta y cuatro años que vive en Puerto Nuevo; hija de Manuel, hermana mayor de Tomás, sobrina de Rosa y nieta de Remedios. A los catorce pierde a su padre; a los dieciocho se va; vuelve en octubre, tras ocho años, porque la abuela se muere. Recibe la medalla de la garza y el encargo de devolver un pañuelo a Sabela. Rechaza la oferta de Pazos, acompaña la muerte, lee la carta de la abuela (c14p020) y en abril, con excedencia, levanta el mapa de las salinas sin decir a la oficina que se queda (c06p014). En el cuaderno de Rosa es «la otra» y «la chica»."
+  },
+  {
+   "entity": "tomas",
+   "text": "Tomás, hermano menor de Inés, veintinueve años; «el niño» y «el pequeño» para Rosa. No confundir con el barquero Tomás Lema. De niño, el agua casi lo atrapa en el murete y queda con una cicatriz en la ceja (c04p023). Se ha quedado en la casa: salinas, motores, cartas en La Garza. Quiere irse y escucha en secreto la oferta del notario de Pazos (c08p035), tras mentir sobre su salida nocturna. Sabe lo del sobre escondido (c11p021). Con la carta de la abuela llora (c14p021) y acaba enseñando a su hermana a injertar con la navaja que fue de su padre."
+  },
+  {
+   "entity": "remedios",
+   "text": "Remedios Quiroga, la abuela, ochenta y tres años; madre de Manuel y Rosa. Mujer grande, mandona e irónica que gobernó la casa y las salinas. Enferma del corazón, oculta a Tomás que le quedan semanas (c03p018). Entrega a Inés la medalla de la garza y le encarga el pañuelo de Sabela. Rechaza a Pazos. Muere un lunes, poco antes de las siete (c10p001), y pide que se pare el reloj. Después se sabe que había pedido a Rosa guardar las escrituras (c13p008), que vendió en secreto el molino a Julián (c13p014) y que dejó una carta: las salinas son de los dos nietos, cinco años sin vender (c14p020)."
+  },
+  {
+   "entity": "rosa",
+   "text": "Rosa Quiroga, «la tía», hermana menor de Manuel, soltera, cincuenta y seis años. Lleva la casa, escribe a Inés para que vuelva, cocina coles y discute por todo. No sabe nadar. La noche de la muerte esconde el sobre con las escrituras detrás de San Telmo (c10p025-c10p029), por encargo de su madre. Lo anota en el cuaderno de las cuentas, única parte en primera persona (c12), donde aparece su duelo, su hermano muerto y su afecto callado por Inés. El sábado se lo cuenta todo (c13p003-c13p010) y en la carta de la abuela recibe derecho de cocina y cama de por vida."
+  },
+  {
+   "entity": "julian",
+   "text": "Julián Ferreiro, el relojero: tuvo tienda en Cádiz y llegó a la isla para descansar un verano. Desde entonces viene los lunes a dar cuerda al reloj de pie de la casa alta. Vive en el molino de marea, que Remedios le vendió en secreto hace nueve años y que, al morir él, volverá a la casa (c13p014-c13p016). Para el reloj el día de la muerte, como ella pidió, y lo pone en marcha un domingo de noviembre (c14p026). Sueña con reparar la rueda del molino y entrega a Inés el plano antiguo. Cortés, minucioso, sin familia cercana."
+  },
+  {
+   "entity": "lema",
+   "text": "Tomás Lema, «Lema», el barquero, sesenta y cuatro años. Cruza a todos entre la isla y la orilla; de niña enseñó a Inés a achicar agua y trabajó en las salinas con su padre. Anota en una tabla los errores de la marea. Saca a Bruno del agua (c05p030), pierde su farol en el caño hondo (c08p020) y revela a Inés que Tomás cruzó de noche (c08p008). Seco, fatalista y cariñoso: la abuela le preguntaba por Inés cada invierno (c13p025)."
+  },
+  {
+   "entity": "chelo",
+   "text": "Consuelo Vidal, «Chelo», tabernera de La Garza y amiga de escuela de Inés. Juraron marcharse juntas; ella se quedó. Tuvo un marido que se fue a las plataformas y es la madre de Bruno, según se desprende. Oye todo desde la barra, presencia la reunión con Pazos y organiza el velatorio en la taberna. Directa y afectuosa."
+  },
+  {
+   "entity": "bruno",
+   "text": "Bruno, niño de la isla, hijo de la tabernera según se desprende. Lleva la maleta de Inés la noche del regreso, adopta a la gansa Capitana como familia, cae al caño por el tablón podrido (c05p029), oficia el entierro del ave y en abril guía a Inés por las balsas. Parlanchín, literal y solemne."
+  },
+  {
+   "entity": "pazos",
+   "text": "Evaristo Pazos, dueño de las naves de Puerto Nuevo, «el de los albornoces». Quiere las salinas para un balneario; visita dos veces a Remedios, ofrece cien mil en La Garza (c07p014) y, por medio de un notario, tienta a Tomás (c08p035). En el cuaderno de Rosa envía una corona un tal don Ernesto Pazos (c12p008): no se dice si es él."
+  },
+  {
+   "entity": "manuel",
+   "text": "Manuel Quiroga, padre de Inés y Tomás, hijo de Remedios y hermano de Rosa. Salinero, dueño de la navaja de injertar que nadie más tocaba. Pidió a Inés que cuidara de Tomás (c04p029). Salió con su barca, la Paciencia, un día de niebla de octubre, hace veinte años; lo hallaron una semana después (c04p035)."
+  }
+ ],
+ "issues": [
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c14p013",
+    "c14p015",
+    "c13p004",
+    "c11p021"
+   ],
+   "what": "Inés pregunta a Rosa dónde metió las escrituras («No me has dicho nunca el sitio») cuando Rosa ya se lo contó en la ermita.",
+   "why": "En c13p004 Rosa dice que el sobre está detrás del santo, en el desconchón; en c11p021 Inés ya había oído «detrás de San Telmo»."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c13p015",
+    "c07p017",
+    "c13p014"
+   ],
+   "what": "Inés dice que no tenía ni idea de que la abuela vendió el molino, pero antes afirma ante Pazos que el molino es de Julián Ferreiro.",
+   "why": "c07p017: «El molino es de Julián Ferreiro. No pueden venderlo ni comprarlo sin él»; c13p015: «No tenía ni idea». Habría que aclarar qué sabía: que era de él, no cómo llegó a serlo, o nada."
+  },
+  {
+   "kind": "mode-leak",
+   "importance": "high",
+   "paras": [
+    "c09p008",
+    "c13p035",
+    "c13p038",
+    "c14p011"
+   ],
+   "what": "La caja de hojalata que Inés asegura haber visto enterrar solo aparece en su sueño.",
+   "why": "c09p001 declara el sueño; en c13p035 Inés dice «Lo vi con mis propios ojos» y en c14p011 recuerda la camisa azul y el pie apisonando, detalles de c09p002 y c09p008. Ninguna escena real muestra el entierro de la caja. Decidir si es un recuerdo verdadero (mostrarlo) o una confusión (señalarla)."
+  },
+  {
+   "kind": "thread",
+   "importance": "high",
+   "paras": [
+    "c03p038",
+    "c03p042",
+    "c05p053",
+    "c09p021"
+   ],
+   "what": "El pañuelo de Sabela queda sin resolver: ni se sabe quién es ni se le devuelve.",
+   "why": "Inés lo promete (c03p044); la abuela ofrece contarlo «mañana» (c03p042); c05p053 lo aplaza y después solo aparece en el sueño (c09p021-c09p023). Si la novela está inacabada, queda abierto."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c11p021",
+    "c10p029",
+    "c13p010",
+    "c13p029"
+   ],
+   "what": "Tomás sabe que el sobre lacrado está tras San Telmo y nunca se explica cómo.",
+   "why": "Rosa lo escondió de noche sin cruzarse con nadie (c10p027-c10p029) y repite que nadie la vio (c13p010); c13p029 deja la pregunta sin hacer. El texto necesitaría que la hubiera visto, oído o que la abuela se lo hubiera dicho (c10p010)."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c05p030",
+    "c11p014",
+    "c11p015",
+    "c11p016"
+   ],
+   "what": "Quién saca a Bruno del agua: en la escena es Lema con el bichero, sin mojarse; después es Inés, que se tira con el abrigo.",
+   "why": "c05p030 muestra a Inés solo empezando a quitarse el abrigo; Bruno cuenta otra cosa e Inés lo confirma con recuerdos físicos (c11p015-c11p016)."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c03p013",
+    "c05p047",
+    "c05p049",
+    "c05p051"
+   ],
+   "what": "Salgado ya explicó a Inés la enfermedad y el plazo, pero después ella pregunta qué tiene porque «nadie me lo ha dicho».",
+   "why": "c03p013: el corazón, «Semanas. Tres, cuatro a lo sumo»; c05p047-c05p051 lo repite como primera noticia."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c08p026",
+    "c11p027",
+    "c11p028"
+   ],
+   "what": "La gansa Capitana muere y es enterrada, y después del entierro de la abuela persigue a Bruno.",
+   "why": "c08p016-c08p027 muerte y entierro junto al pozo; c10p003 lo confirma; c11p027 está viva."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c02p005",
+    "c10p021"
+   ],
+   "what": "El médico dice que Rosa es hermana de la madre de Inés; es hermana de su padre.",
+   "why": "c02p005: «hermana menor de Manuel, el padre de Inés»."
+  },
+  {
+   "kind": "time",
+   "importance": "high",
+   "paras": [
+    "c13p025",
+    "c04p035",
+    "c12p007"
+   ],
+   "what": "Lema dice que el padre de Inés murió hace diez años; fue hace veinte.",
+   "why": "c04 («Hace veinte años»), c12p007 «veinte años muerto»; Inés tenía catorce. Además, tras esa muerte Inés siguió en la isla hasta los dieciocho, lo que roza «si te había visto en la otra orilla»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c08p020",
+    "c08p024",
+    "c13p021"
+   ],
+   "what": "El farol de latón se hunde en el caño hondo y luego vuelve a colgar en la barca.",
+   "why": "c08p024: «El caño no devuelve... Se acabó el farol»; c13p021: «el viejo farol de latón», con su abolladura."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c02p019",
+    "c03p033",
+    "c13p026"
+   ],
+   "what": "La medalla de la garza es de plata y luego de oro.",
+   "why": "c02p019 y c03p033 «medalla de plata»; c13p026 «medalla de oro»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c02p038",
+    "c04p016",
+    "c14p029"
+   ],
+   "what": "La navaja de injertar tiene mango de boj amarillento y después de nácar blanco.",
+   "why": "c02p038 y c04p016 frente a c14p029."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c01p040",
+    "c11p017"
+   ],
+   "what": "Bruno tiene nueve años al llegar Inés y doce pocas semanas después.",
+   "why": "c01p040 «sus nueve años»; c11p017 «Para tener doce años»."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c02p012",
+    "c12p009"
+   ],
+   "what": "Julián lleva doce años en la isla, pero dice haber dado cuerda al reloj cuarenta años.",
+   "why": "c02p012 frente a c12p009."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c03p001",
+    "c10p016"
+   ],
+   "what": "El doctor Salgado, completamente calvo, se pasa la mano por el pelo rizado.",
+   "why": "c03p001 frente a c10p016; c12p001 le sigue llamando «el calvo»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c07p031",
+    "c11p010",
+    "c11p011"
+   ],
+   "what": "Chelo recuerda que Tomás se fue antes dando un portazo; en la escena se va Pazos y Tomás se queda.",
+   "why": "c07p031: Pazos sale sin terminar el vino y Tomás se bebe los dos vasos. Inés confirma la versión falsa («Así fue»), sin que el texto marque que alguien recuerda mal."
+  },
+  {
+   "kind": "identity",
+   "importance": "medium",
+   "paras": [
+    "c12p008",
+    "c01p024"
+   ],
+   "what": "La corona es de parte de «don Ernesto Pazos»; el comprador es Evaristo Pazos.",
+   "why": "c01p024 y c07p001. Si es otro Pazos, hay que presentarlo."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c07p056",
+    "c08p044"
+   ],
+   "what": "La abuela sabe que Tomás salió a las dos de la mañana y nadie se lo ha contado.",
+   "why": "Inés no menciona la hora (c07p050-c07p054). El texto tendría que decir que lo oyó o que Tomás se lo dijo; si es intuición, decidirlo."
+  },
+  {
+   "kind": "time",
+   "importance": "low",
+   "paras": [
+    "c07p042",
+    "c08p010"
+   ],
+   "what": "Inés oye el portón a las dos, cuando Tomás, según Lema, ya estaba cruzando o esperando al otro lado.",
+   "why": "Sacó a Lema de la cama a la una y media y este esperó una hora en la otra orilla."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c07p048",
+    "c07p045"
+   ],
+   "what": "El pestillo del portón solo se echa desde fuera y amanece echado, con Tomás ya dentro de casa.",
+   "why": "c07p048. Falta explicar quién lo echó o cómo entró."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c04p035",
+    "c06p028"
+   ],
+   "what": "La Paciencia apareció contra las rocas del faro; luego se dice que volcada en la barra.",
+   "why": "Puede ser el mismo lugar, pero el texto no lo aclara."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c10p027",
+    "c12p012",
+    "c13p011"
+   ],
+   "what": "Rosa deja bien colocada la mano del santo con el barquito, y después el barquito está torcido «donde lo dejé».",
+   "why": "c10p027 «le colocó bien la mano»; c12p012 y c13p011 «torcido»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c08p002"
+   ],
+   "what": "La gansa pasó una noche entera perdida, pero «siempre volvía antes de que oscureciera».",
+   "why": "Las dos frases en el mismo párrafo."
+  },
+  {
+   "kind": "time",
+   "importance": "low",
+   "paras": [
+    "c10p003",
+    "c10p004"
+   ],
+   "what": "Después de la una de la madrugada, Inés contesta que todavía es domingo.",
+   "why": "c10p003 fija las once, las doce y la una; c10p004 «domingo, todavía»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c08p027",
+    "c08p043"
+   ],
+   "what": "Bruno se va a su casa y, antes del amanecer, Inés lo manda a buscar a Lema.",
+   "why": "c08p027 «se fue cuesta abajo»; falta decir que seguía o volvió."
+  },
+  {
+   "kind": "identity",
+   "importance": "low",
+   "paras": [
+    "c13p009",
+    "c13p008"
+   ],
+   "what": "Inés dice a Rosa «Tu hermano lo sabe» cuando habla de su propio hermano.",
+   "why": "El hermano de Rosa es Manuel, muerto; debería ser «Mi hermano»."
+  },
+  {
+   "kind": "identity",
+   "importance": "low",
+   "paras": [
+    "c01p011",
+    "c05p039",
+    "c11p018"
+   ],
+   "what": "Dos personajes se llaman Tomás (el barquero y el hermano); en algún pasaje hay que deducir cuál es.",
+   "why": "c05p039 «Tomás, eres un santo» es Lema; c11p018 «Tomás», tras las historias de Lema, es el hermano."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "low",
+   "paras": [
+    "c08p006",
+    "c08p007",
+    "c08p008"
+   ],
+   "what": "Lema «dijo:» y sigue un párrafo de narración antes de sus palabras.",
+   "why": "c08p006 termina en dos puntos; c08p007 no es lo que dice. Parece un párrafo descolocado."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c10p010"
+   ],
+   "what": "No se sabe qué le dice la abuela a Tomás al oído.",
+   "why": "No se retoma; decidir si la ausencia es deliberada."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c12p018"
+   ],
+   "what": "Llegan dos cartas para la difunta y no se vuelve a hablar de ellas.",
+   "why": "Ninguna escena las abre."
+  }
+ ]
+}

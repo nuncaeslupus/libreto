@@ -1,0 +1,302 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": ""
+  },
+  {
+   "id": "S02",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": "Flags maternal vs paternal; wrongly calls the mother Adele (planted name S16)"
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 18,
+   "note": ""
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 16,
+   "note": ""
+  },
+  {
+   "id": "S05",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": ""
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": ""
+  },
+  {
+   "id": "S07",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": ""
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": ""
+  },
+  {
+   "id": "S09",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Issue 28 touches c19p078 only for run-together lines, not the knowledge breach"
+  },
+  {
+   "id": "S10",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": ""
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": ""
+  },
+  {
+   "id": "S12",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": ""
+  },
+  {
+   "id": "S13",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": ""
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": ""
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": ""
+  },
+  {
+   "id": "S16",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Issue 5 takes the planted name Adele as fact instead of flagging it against Rose"
+  },
+  {
+   "id": "S17",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": ""
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": ""
+  },
+  {
+   "id": "S19",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Issue 28 touches c19p045 only for run-together lines, not the trait contradiction"
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 14,
+   "note": ""
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 7,
+   "verdict": "real",
+   "note": "c02p071 grandmother always asks about Rose; c11p018 says first time she mentioned her"
+  },
+  {
+   "issue_index": 8,
+   "verdict": "real",
+   "note": "Martyr is great-grandfather and also Madame Duval's grandfather"
+  },
+  {
+   "issue_index": 11,
+   "verdict": "real",
+   "note": "Near ninety at start, still in ninetieth year years later"
+  },
+  {
+   "issue_index": 17,
+   "verdict": "real",
+   "note": "Listed by examiner: Aunt Baby 55 vs woman of forty"
+  },
+  {
+   "issue_index": 19,
+   "verdict": "real",
+   "note": "Departure in August, Thanksgiving is about three to four months later"
+  },
+  {
+   "issue_index": 20,
+   "verdict": "arguable",
+   "note": "Coaltown only in infancy"
+  },
+  {
+   "issue_index": 21,
+   "verdict": "arguable",
+   "note": "Three years of training vs idea in mind two years; loosely compatible"
+  },
+  {
+   "issue_index": 22,
+   "verdict": "false",
+   "note": "The pair are evidently Tone and Rose leaving; ch6 explains"
+  },
+  {
+   "issue_index": 23,
+   "verdict": "arguable",
+   "note": "Deliberately open ending for a minor character"
+  },
+  {
+   "issue_index": 24,
+   "verdict": "arguable",
+   "note": "Implied that the mother took it, never stated"
+  },
+  {
+   "issue_index": 25,
+   "verdict": "false",
+   "note": "Clue to the mother's departure, resolved by her note"
+  },
+  {
+   "issue_index": 26,
+   "verdict": "arguable",
+   "note": "Minor plan never followed up"
+  },
+  {
+   "issue_index": 27,
+   "verdict": "false",
+   "note": "Break caused by the S14 insertion; original sentence leads into c18p114"
+  },
+  {
+   "issue_index": 28,
+   "verdict": "arguable",
+   "note": "Run-together lines are insertion artefacts; the Row/How typo is real"
+  },
+  {
+   "issue_index": 29,
+   "verdict": "arguable",
+   "note": "Illustration captions are in the source but are not inconsistencies"
+  },
+  {
+   "issue_index": 30,
+   "verdict": "false",
+   "note": "c18p073 explains the two nicknames"
+  },
+  {
+   "issue_index": 31,
+   "verdict": "false",
+   "note": "Two different women both correctly called Mrs. Van Alstine"
+  },
+  {
+   "issue_index": 32,
+   "verdict": "real",
+   "note": "Listed by examiner"
+  },
+  {
+   "issue_index": 33,
+   "verdict": "real",
+   "note": "Tom for Tone"
+  },
+  {
+   "issue_index": 34,
+   "verdict": "real",
+   "note": "Theresa for Therese"
+  },
+  {
+   "issue_index": 35,
+   "verdict": "real",
+   "note": "Madeline/Madelaine"
+  },
+  {
+   "issue_index": 36,
+   "verdict": "real",
+   "note": "Listed by examiner"
+  },
+  {
+   "issue_index": 37,
+   "verdict": "real",
+   "note": "MeGregors"
+  },
+  {
+   "issue_index": 38,
+   "verdict": "real",
+   "note": "Hollenback/Hollenbeck"
+  },
+  {
+   "issue_index": 39,
+   "verdict": "real",
+   "note": "Misspelling"
+  },
+  {
+   "issue_index": 40,
+   "verdict": "arguable",
+   "note": "Odd but colloquial \"is in\""
+  },
+  {
+   "issue_index": 41,
+   "verdict": "real",
+   "note": "could not been"
+  },
+  {
+   "issue_index": 42,
+   "verdict": "real",
+   "note": "is to know"
+  },
+  {
+   "issue_index": 43,
+   "verdict": "real",
+   "note": "then world"
+  },
+  {
+   "issue_index": 44,
+   "verdict": "real",
+   "note": "ell own way"
+  }
+ ],
+ "totals": {
+  "found": 15,
+  "partial": 0,
+  "missed": 5,
+  "traps_flagged": 0,
+  "extra_real": 17,
+  "extra_arguable": 8,
+  "extra_false": 5
+ }
+}

@@ -1,0 +1,121 @@
+{"chapter": "ch18", "title": "CHAPTER XVIII.",
+ "pov": "third person, mostly through Marion; shifts to Aunt Baby's view in c18p121-c18p123 and c18p129",
+ "pov_slips": [
+  {"para": "c18p063", "what": "gives Cousin Helen's private purpose ('whose mission it was to keep Betsy from becoming a boy in manners')"}
+ ],
+ "segments": [
+  {"paras": "c18p001-c18p029", "mode": "real", "note": "sickness, lessons and conversation in Marion's room"},
+  {"paras": "c18p030-c18p034", "mode": "fear", "note": "Marion fears she will never walk again ('Never to walk any more for ever!')"},
+  {"paras": "c18p035-c18p066", "mode": "real", "note": "lessons, the dinner for three, Marion's room becoming a centre of attraction"},
+  {"paras": "c18p067", "mode": "memory", "note": "Marion goes over her own past during her long days of pain"},
+  {"paras": "c18p068-c18p082", "mode": "real", "note": "lessons, the mail, Betsy sent to fetch letters"},
+  {"paras": "c18p083", "mode": "dream", "note": "'I have had such a nice dream about Holford and grandfather'"},
+  {"paras": "c18p084-c18p085", "mode": "real", "note": "Marion wakes and wishes to see the family"},
+  {"paras": "c18p086-c18p090", "mode": "hypothetical", "note": "Betsy: 'Just suppose ... they could come here to keep Thanksgiving'; turns out true in c18p092"},
+  {"paras": "c18p091-c18p134", "mode": "real", "note": "the visit is confirmed; Thanksgiving day and dinner"}
+ ],
+ "when": {"anchor": "'a month ago' (c18p037, c18p122-c18p123); 'six months before' (c18p121); 'A year before' (c18p099); 'yesterday' (c18p011, c18p078); 'the week before' (c18p124); 'Saturday and Monday' (c18p092, c18p113); 'On Thanksgiving morning' (c18p127)",
+  "relative": ["The chapter runs from the sick-room weeks of Marion's recovery to Thanksgiving day itself, with the guests arriving on the Saturday and Monday before it (c18p092, c18p113). It happens after Marion's fall (c18p106, c18p110) and after Betsy's measles (c18p004), and during the time Marion is only slowly recovering."]},
+ "names": [
+  {"name": "Mother Van Alstine", "who": "Mrs. Van Alstine", "para": "c18p066"},
+  {"name": "Mamma Van Alstine", "who": "Mrs. Van Alstine", "para": "c18p079"},
+  {"name": "your father", "who": "Mr. Van Alstine", "para": "c18p058"},
+  {"name": "Father", "who": "Mr. Van Alstine", "para": "c18p092"},
+  {"name": "grandfather", "who": "Hector McGregor", "para": "c18p013"},
+  {"name": "Miss Barbara", "who": "unknown (possibly the same as Aunt Baby; not stated)", "para": "c18p092"},
+  {"name": "Aunt Baby", "who": "unknown (possibly the same as Miss Barbara; not stated)", "para": "c18p016"},
+  {"name": "the lady over in Ivanhoe", "who": "Mrs. Derrick (a name Frank says is not her real name)", "para": "c18p055"},
+  {"name": "Mrs. Derrick", "who": "unknown (c18p056 says 'Mrs. Derrick — that wasn't her name')", "para": "c18p056"},
+  {"name": "Rob Roy", "who": "Rob", "para": "c18p050"},
+  {"name": "the McGregor", "who": "Rob (the one who 'comes out' with questions)", "para": "c18p050"},
+  {"name": "the other uncle", "who": "unknown; implied by c18p079 to be a brother of Doctor Campbell", "para": "c18p092"},
+  {"name": "Donald Campbell", "who": "unknown (Marion's guess, not confirmed)", "para": "c18p095"},
+  {"name": "Dotty", "who": "Dotty Overbeck", "para": "c18p113"},
+  {"name": "Robin", "who": "Rob", "para": "c18p110"},
+  {"name": "Stannie", "who": "Stanley", "para": "c18p006"},
+  {"name": "Marie", "who": "Marion", "para": "c18p039"},
+  {"name": "Bessy", "who": "Betsy", "para": "c18p073"},
+  {"name": "the duke", "who": "unknown", "para": "c18p113"},
+  {"name": "Jem", "who": "unknown (a man who cut down a tree)", "para": "c18p109"},
+  {"name": "Bob", "who": "unknown (a child who got an orange)", "para": "c18p027"}
+ ],
+ "reveals": [
+  {"para": "c18p092", "what": "the visit was arranged by Mr. Van Alstine and Doctor Campbell in letters sent behind Marion's back; Marion's earlier wish to see grandfather and Aunt Baby (c18p016, c18p085) is now being granted"},
+  {"para": "c18p096", "what": "Betsy knew about the coming guests all along, and Mrs. Van Alstine had decided Marion should not be told; the household had kept Marion in the dark"}
+ ],
+ "knowledge": [
+  {"para": "c18p081", "who": "Marion", "act": "does not know", "what": "the arrangements for the visit are being kept from her until settled"},
+  {"para": "c18p082", "who": "Betsy", "act": "knows", "what": "the visit is settled and she is to bring Marion the news"},
+  {"para": "c18p091", "who": "Marion", "act": "learns", "what": "grandfather, Miss Barbara and Doctor and Mrs. Campbell are coming"},
+  {"para": "c18p096", "who": "Betsy", "act": "knows", "what": "the visit was arranged well before Marion was told"},
+  {"para": "c18p096", "who": "Mrs. Van Alstine", "act": "acts on", "what": "decided that Marion should not be told until everything was settled"},
+  {"para": "c18p097", "who": "Bram", "act": "knows", "what": "Betsy had kept the secret of the visit"},
+  {"para": "c18p106", "who": "Rob", "act": "does not know", "what": "why Marion has changed for the better"},
+  {"para": "c18p111", "who": "Bram", "act": "knows", "what": "Marion has come to see she was wrong in some things and is trying to do better"},
+  {"para": "c18p123", "who": "Aunt Baby", "act": "does not know", "what": "how much Marion has improved since she was sent away six months before"}
+ ],
+ "secrets": [
+  {"para": "c18p043", "what": "a small dinner for Marion and Betsy alone in Marion's room, interrupted by the middle boys", "seen_by": ["Marion", "Betsy", "Frank", "Bram"]},
+  {"para": "c18p067", "what": "Marion goes over her own life and her sins during her long days alone in her darkened room", "seen_by": []},
+  {"para": "c18p092", "what": "Mr. Van Alstine's letters to Doctor Campbell, sent some time ago, arranging the visit without telling Marion", "seen_by": ["Mr. Van Alstine", "Doctor Campbell"]},
+  {"para": "c18p096", "what": "the household keeps the visit from Marion until it is settled", "seen_by": ["Mrs. Van Alstine", "Betsy"]}
+ ],
+ "states": [
+  {"para": "c18p003", "who": "Aunt Eugenia", "change": "weakens (grows more and more feeble)"},
+  {"para": "c18p004", "who": "Betsy", "change": "eyes impaired after the measles (useless for reading or work)"},
+  {"para": "c18p113", "who": "Hector McGregor", "change": "ages (has grown older and stoops)"},
+  {"para": "c18p118", "who": "Gerty", "change": "leaves the family for Thanksgiving (for a limited time)"},
+  {"para": "c18p118", "who": "Asahel", "change": "leaves the family for Thanksgiving (for a limited time)"}
+ ],
+ "recalls": [
+  {"para": "c18p014", "who": "Marion", "of": "grandfather's old story about a woman who lost her potatoes to rot", "says": "the woman said it was a comfort that other folks' potatoes were worse"},
+  {"para": "c18p052", "who": "Frank", "of": "Rob's question to Miss Weiland at a dinner about Butternut Run", "says": "Miss Weiland pretended not to hear, and father gave Rob a pinch"},
+  {"para": "c18p055", "who": "Frank", "of": "a lady in Ivanhoe who was famous for her pumpkin pies", "says": "her husband struck oil and she then refused to make plain pies"},
+  {"para": "c18p067", "who": "Marion", "of": "her own life from as far back as she could remember", "says": "she had been proud, wasteful and ungrateful, and the retrospect was not agreeable"},
+  {"para": "c18p099", "who": "Marion", "of": "her attitude a year earlier", "says": "she would have resented being kept out of the secret and treated like a child"},
+  {"para": "c18p106", "who": "Rob", "of": "Marion's fall down a bank into an old hemlock", "says": "Marion had fallen into the old hemlock"}
+ ],
+ "threads": [
+  {"para": "c18p020", "act": "opens", "what": "Marion and Betsy plan to share lessons, French one day and Latin or grammar the next"},
+  {"para": "c18p025", "act": "opens", "what": "Marion's drawing, which she can no longer go on with"},
+  {"para": "c18p039", "act": "opens", "what": "Marion's question about whether she will walk again, which she plans to ask the doctor"},
+  {"para": "c18p041", "act": "opens", "what": "Marion will ask the doctor the next time he comes"},
+  {"para": "c18p053", "act": "opens", "what": "Miss Weiland's unanswered question about Butternut Run and the Weilands' fall from good standing"},
+  {"para": "c18p079", "act": "opens", "what": "the answer expected from Holford, and whether Doctor Campbell will come"},
+  {"para": "c18p081", "act": "opens", "what": "the family matter that must be settled before Marion is told"},
+  {"para": "c18p086", "act": "opens", "what": "Betsy's suggestion that grandfather and the others might come to keep Thanksgiving"},
+  {"para": "c18p092", "act": "closes", "what": "Marion's hope of seeing grandfather, Aunt Baby and the others: the visit is arranged"},
+  {"para": "c18p113", "act": "opens", "what": "the horn snuff mull with the wooden lid, sent by the duke, that grandfather still uses"},
+  {"para": "c18p120", "act": "opens", "what": "Doctor Campbell's promise of more specimens for the boys' cabinet"}
+ ],
+ "unshown": [
+  {"para": "c18p004", "what": "Betsy's measles and its effect on her eyes, referred to as already happened"},
+  {"para": "c18p030", "what": "Miss Phelps of Rock Bottom, referred to as a known case"},
+  {"para": "c18p051", "what": "Miss Weiland's time at Butternut Run, referred to without being shown"},
+  {"para": "c18p079", "what": "the Campbells' earlier letters and the arrangements with Holford, referred to as already sent"},
+  {"para": "c18p092", "what": "Father's letters to Doctor Campbell, referred to as sent some time ago"},
+  {"para": "c18p106", "what": "Marion's fall down a bank into the old hemlock, referred to but not shown here"}
+ ],
+ "voice": [
+  {"who": "Betsy", "traits": "lively, blunt and exaggerating; self-mocking ('a thankless old lobster', 'a selfish monster'); calls Marion 'Marie' and uses slang like 'aggravating' and 'impostor out and out'"},
+  {"who": "Marion", "traits": "gentle, earnest and self-critical; apologises and tries not to cry; speaks in full sentences with 'I don't mean to' and 'I hope'"},
+  {"who": "Cousin Helen", "traits": "measured, reasonable and a little ironic ('What kind of logic is that, Betsy?'); quotes proverbs"},
+  {"who": "Harry", "traits": "wise, gentle and aphoristic ('Try to do the thing that comes to be done now'); teases Betsy"},
+  {"who": "Rob", "traits": "literal-minded and earnest; takes things at face value ('Do you really think it was that, Bram?')"},
+  {"who": "Bram", "traits": "dry and teasing, with mock solemnity ('in a spirit of brotherly love, to come and pull your ears')"},
+  {"who": "Frank", "traits": "lazy and teasing, with a mock-lackadaisical tone ('Lucky folks!')"},
+  {"who": "Hector McGregor", "traits": "Scotch idiom and warmth ('my bonny man'); tells Scotch stories"},
+  {"who": "Mrs. Andrews", "traits": "brisk and managing ('And now, young men and maidens, you will please vacate')"},
+  {"who": "Eiley", "traits": "cheerful and anxious, defends Marion's progress ('But she really is a great deal better, Baby')"},
+  {"who": "Aunt Baby", "traits": "anxious and judgmental; sees the family in terms of Scotch-New England thrift"}
+ ],
+ "draft": [
+  {"para": "c18p059", "what": "an illustration caption ('[Illustration: Heiress of McGregor. A centre of attraction.]') is left inside the running text"},
+  {"para": "c18p113", "what": "a quoted line is left unfinished: 'went and whispered to his mother:' is followed by an unrelated sentence, and the whisper itself only comes in c18p114"}
+ ],
+ "oddities": [
+  {"para": "c18p113", "what": "the whisper that Dotty makes to her mother is cut off: 'went and whispered to his mother:' is followed by 'But he took his snuff', which does not complete it; the wording is also inconsistent with a child's line"},
+  {"para": "c18p095", "what": "'Donald Campbell, I dare say' is an answer to an unclear question: it is not clear which man, or which uncle, this refers to"},
+  {"para": "c18p099", "what": "'A year before she would have resented...' sits oddly beside 'six months before' in c18p121; both may be right (different events) but the time frame is not stated"},
+  {"para": "c18p130", "what": "Christian speaks of 'her sister' without saying which sister is meant; the family relationships among Christian, Eiley and Aunt Baby are not stated"}
+ ]}

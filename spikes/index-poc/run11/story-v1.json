@@ -1,0 +1,1136 @@
+{
+ "timeline": [
+  {
+   "chapter": "c01",
+   "when": "a school afternoon, early summer, before harvest",
+   "why": "opens the story; Therese walks home until Monday"
+  },
+  {
+   "chapter": "c02",
+   "when": "'a June evening' to 'Sunday morning', after a winter at Mrs. Tremaine's",
+   "why": "backstory, then the same days as c01; the strangers come the Sunday evening Therese leaves"
+  },
+  {
+   "chapter": "c03",
+   "when": "'Saturday by the afternoon train'",
+   "why": "Christian and Duncan arrive"
+  },
+  {
+   "chapter": "c04",
+   "when": "the Sunday after their arrival",
+   "why": "'uncle and aunt came only last night'"
+  },
+  {
+   "chapter": "c05",
+   "when": "'two months more remaining of this term'",
+   "why": "Mrs. Campbell settled in; Sam's Saturday sighting of Tone"
+  },
+  {
+   "chapter": "c06",
+   "when": "'the Thursday evening before the missionary meeting'",
+   "why": "mother missing since last week"
+  },
+  {
+   "chapter": "c07",
+   "when": "'SATURDAY came'",
+   "why": "the missionary meeting; Therese wakes"
+  },
+  {
+   "chapter": "c08",
+   "when": "the night of her waking and about a week after",
+   "why": "Therese can sit up"
+  },
+  {
+   "chapter": "c09",
+   "when": "summer, before 'the last of August'",
+   "why": "Mrs. Tremaine home; the offer from Hemlock Valley"
+  },
+  {
+   "chapter": "c11",
+   "when": "summer, while Marion's departure is being arranged (overlaps c09-c10)",
+   "why": "Therese decides to stay; Marion learns it at c10p057"
+  },
+  {
+   "chapter": "c10",
+   "when": "the last days before Marion leaves",
+   "why": "she sets out next morning"
+  },
+  {
+   "chapter": "c12",
+   "when": "the journey, one day in New York, arrival",
+   "why": "'this summer'"
+  },
+  {
+   "chapter": "c13",
+   "when": "the Saturday after arrival",
+   "why": "Gertrude 'came down with me yesterday'"
+  },
+  {
+   "chapter": "c14",
+   "when": "'Six weeks had passed', woods turning",
+   "why": "anchor c14p002"
+  },
+  {
+   "chapter": "c15",
+   "when": "after c14, before the Rock Bottom visit",
+   "why": "Gerty's visit"
+  },
+  {
+   "chapter": "c16",
+   "when": "'one Sunday at dinner', after two weeks more",
+   "why": "the fall"
+  },
+  {
+   "chapter": "c17",
+   "when": "the days after the fall, November Indian summer",
+   "why": "convalescence"
+  },
+  {
+   "chapter": "c18",
+   "when": "weeks of convalescence to 'Thanksgiving'",
+   "why": "guests arrive"
+  },
+  {
+   "chapter": "c19",
+   "when": "'Just after the Christmas holidays', winter",
+   "why": "Aunt Eugenia dies; travellers leave"
+  },
+  {
+   "chapter": "c20",
+   "when": "'the last of April' and the weeks after",
+   "why": "travellers home; visit to Rock Bottom"
+  },
+  {
+   "chapter": "c21",
+   "when": "that summer, 'the first week in July'",
+   "why": "Gerty's illness and death"
+  },
+  {
+   "chapter": "c22",
+   "when": "some years later ('three years' of training; 'a year or two ago')",
+   "why": "summary of the following years"
+  }
+ ],
+ "versions": [],
+ "modes": [
+  {
+   "paras": "c01p003-c01p009",
+   "mode": "told",
+   "what": "family backstory in summary"
+  },
+  {
+   "paras": "c01p039-c01p040",
+   "mode": "wish",
+   "what": "Marion's day-dream of patronising Therese"
+  },
+  {
+   "paras": "c02p020-c02p042",
+   "mode": "memory",
+   "what": "Frenchtown, the Beaubiens, Therese sent to Mrs. Tremaine"
+  },
+  {
+   "paras": "c02p054-c02p055",
+   "mode": "dream",
+   "what": "Therese thinks or dreams she hears night talk about money"
+  },
+  {
+   "paras": "c05p004-c05p006",
+   "mode": "imagined",
+   "what": "Marion as heiress in a waking dream"
+  },
+  {
+   "paras": "c05p096-c05p097",
+   "mode": "told",
+   "what": "Barbara's engagement to Fergus Kerr"
+  },
+  {
+   "paras": "c06p125-c06p125",
+   "mode": "told",
+   "what": "Rose's farewell note"
+  },
+  {
+   "paras": "c09p050-c09p052",
+   "mode": "imagined",
+   "what": "the Van Alstine household as Marion pictures it"
+  },
+  {
+   "paras": "c10p047-c10p051",
+   "mode": "imagined",
+   "what": "Marion as model daughter and church builder"
+  },
+  {
+   "paras": "c11p024-c11p034",
+   "mode": "told",
+   "what": "the martyr and the great-grandmother's flight"
+  },
+  {
+   "paras": "c12p043-c12p043",
+   "mode": "imagined",
+   "what": "Marion's wrong picture of the family"
+  },
+  {
+   "paras": "c18p030-c18p034",
+   "mode": "fear",
+   "what": "Marion fears she will never walk again"
+  },
+  {
+   "paras": "c18p083-c18p083",
+   "mode": "dream",
+   "what": "dream of Holford and grandfather"
+  },
+  {
+   "paras": "c22p067-c22p067",
+   "mode": "told",
+   "what": "Doctor Campbell's letter about the Brown children"
+  }
+ ],
+ "identities": [
+  {
+   "entity": "marion-mcgregor",
+   "names": [
+    {
+     "name": "Marion",
+     "from": "c01p007"
+    },
+    {
+     "name": "Marie",
+     "from": "c01p045"
+    },
+    {
+     "name": "the heiress of McGregor",
+     "from": "c01p001"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c22p091",
+     "what": "the play-name 'heiress of McGregor' becomes literal through David McGregor's fortune"
+    }
+   ],
+   "knowers": []
+  },
+  {
+   "entity": "gertrude-gerty-van-alstine",
+   "names": [
+    {
+     "name": "Gertrude",
+     "from": "c12p024"
+    },
+    {
+     "name": "Gerty",
+     "from": "c13p050"
+    },
+    {
+     "name": "Mrs. Van Alstine",
+     "from": "c20p113"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c21p049",
+     "what": "her 'medicine' fits are drink, a habit from girlhood"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Marion",
+     "from": "c21p030"
+    }
+   ]
+  },
+  {
+   "entity": "eileen-mcgregor-van-alstine",
+   "names": [
+    {
+     "name": "Eiley",
+     "from": "c01p006"
+    },
+    {
+     "name": "Mrs. Van Alstine",
+     "from": "c13p015"
+    },
+    {
+     "name": "Eileen",
+     "from": "c22p019"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "Eileen Overbeck",
+   "names": [
+    {
+     "name": "Eileen",
+     "from": "c14p071"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "hector-mcgregor",
+   "names": [
+    {
+     "name": "Hector",
+     "from": "c01p004"
+    },
+    {
+     "name": "grandfather",
+     "from": "c01p004"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "hector-the-boy",
+   "names": [
+    {
+     "name": "Hector",
+     "from": "c12p079"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "the mule",
+   "names": [
+    {
+     "name": "Hector",
+     "from": "c12p064"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "antoine-tone-beaubien",
+   "names": [
+    {
+     "name": "Tom Beaubien",
+     "from": "c01p018"
+    },
+    {
+     "name": "Tone Beaubien",
+     "from": "c01p061"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "henry-harry-van-alstine",
+   "names": [
+    {
+     "name": "Harry",
+     "from": "c12p046"
+    },
+    {
+     "name": "Henry",
+     "from": "c15p058"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "dotty-asa-overbeck",
+   "names": [
+    {
+     "name": "Dotty",
+     "from": "c18p113"
+    },
+    {
+     "name": "Asa",
+     "from": "c22p070"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "reverend-doctor-duncan-campbell",
+   "names": [
+    {
+     "name": "Doctor Campbell",
+     "from": "c03p047"
+    },
+    {
+     "name": "Uncle Duncan",
+     "from": "c03p047"
+    },
+    {
+     "name": "Doctor Duncan",
+     "from": "c06p118"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  }
+ ],
+ "reinterpretations": [
+  {
+   "reveal": "c06p125",
+   "rereads": [
+    "c02p039",
+    "c02p054",
+    "c02p089",
+    "c02p093"
+   ],
+   "what": "Rose's sending Therese away, the night talk about money and the couple on Blue Hill read as preparation for leaving with Tone (implied, never stated)."
+  },
+  {
+   "reveal": "c05p096",
+   "rereads": [
+    "c01p004",
+    "c01p005"
+   ],
+   "what": "Aunt Baby's spinsterhood: she lost Fergus Kerr at sea."
+  },
+  {
+   "reveal": "c21p049",
+   "rereads": [
+    "c21p030"
+   ],
+   "what": "Gerty's collapses are an old drinking habit, not only a doctor's prescription."
+  },
+  {
+   "reveal": "c22p091",
+   "rereads": [
+    "c01p001",
+    "c01p010",
+    "c19p078"
+   ],
+   "what": "'Heiress of McGregor', Marion's mocked fantasy, comes true."
+  }
+ ],
+ "threads": [
+  {
+   "what": "Therese wants to attend Miss Oliver's school",
+   "opened": "c01p035",
+   "closed": "c10p067"
+  },
+  {
+   "what": "Tone's return",
+   "opened": "c01p078",
+   "closed": "c06p114"
+  },
+  {
+   "what": "Rose and Tone's fate",
+   "opened": "c06p125",
+   "closed": null
+  },
+  {
+   "what": "Rose's message to Madame Duval",
+   "opened": "c02p073",
+   "closed": null
+  },
+  {
+   "what": "The miniature's history",
+   "opened": "c02p082",
+   "closed": "c11p033"
+  },
+  {
+   "what": "Marion's day-dreams and selfishness",
+   "opened": "c01p039",
+   "closed": "c17p095"
+  },
+  {
+   "what": "Marion's mother in Hemlock Valley",
+   "opened": "c01p009",
+   "closed": "c12p083"
+  },
+  {
+   "what": "Therese's choice: Paris or grandmother",
+   "opened": "c11p002",
+   "closed": "c11p062"
+  },
+  {
+   "what": "Marion's fall and recovery",
+   "opened": "c16p108",
+   "closed": "c22p002"
+  },
+  {
+   "what": "Gerty's enmity and drinking",
+   "opened": "c20p111",
+   "closed": "c21p137"
+  },
+  {
+   "what": "Missionary calling",
+   "opened": "c22p006",
+   "closed": "c22p089"
+  },
+  {
+   "what": "Eliza Bridgeman",
+   "opened": "c19p047",
+   "closed": null
+  },
+  {
+   "what": "Henry and Stanley",
+   "opened": "c15p056",
+   "closed": "c22p013"
+  }
+ ],
+ "chapter_notes": [
+  {
+   "chapter": "c02",
+   "notes": [
+    "Overlaps c01 and then runs to the Sunday; the reader is not told the couple on Blue Hill are Rose and Tone, it is only implied."
+   ]
+  },
+  {
+   "chapter": "c05",
+   "notes": [
+    "Fergus Kerr is Aunt Baby's lost fiancé."
+   ]
+  },
+  {
+   "chapter": "c09",
+   "notes": [
+    "'Father-in-law' means stepfather."
+   ]
+  },
+  {
+   "chapter": "c10",
+   "notes": [
+    "Therese's change of plan (c10p057) was decided in c11."
+   ]
+  },
+  {
+   "chapter": "c11",
+   "notes": [
+    "Happens before the end of c10 though it follows it."
+   ]
+  },
+  {
+   "chapter": "c12",
+   "notes": [
+    "'Hector' here is a mule or a small boy, not grandfather."
+   ]
+  },
+  {
+   "chapter": "c13",
+   "notes": [
+    "'Mrs. Van Alstine' is Marion's mother; Amity is a married daughter of the house."
+   ]
+  },
+  {
+   "chapter": "c16",
+   "notes": [
+    "The fall is on a Sunday."
+   ]
+  },
+  {
+   "chapter": "c20",
+   "notes": [
+    "'June' for the fall is wrong against c14-c17."
+   ]
+  },
+  {
+   "chapter": "c22",
+   "notes": [
+    "A summary of later years; Hector, Gerty and Madame Duval have died."
+   ]
+  }
+ ],
+ "portraits": [
+  {
+   "entity": "marion-mcgregor",
+   "text": "Marion McGregor (Marie), the self-named 'heiress of McGregor', is a dreamy, self-centred schoolgirl raised at Holford by grandfather Hector, Aunt Baby and Uncle Alick. Her mother Eiley, now Mrs. Van Alstine, lives in Hemlock Valley; her late father was a poor painter. Sent to live with her mother (c09-c12), she clashes with the household, falls into a ravine (c16), gives up her day-dreams (c17), nurses Gerty (c21), gives up a Persian school because of her back (c22), runs a school instead, and at last inherits from David McGregor (c22p091)."
+  },
+  {
+   "entity": "therese-beaubien",
+   "text": "Therese Beaubien, cheerful and hard-working French Canadian girl, daughter of Rose (Adele) and the outlaw Tone. She works for Mrs. Tremaine and Kitty. Her mother deserts her (c06p125); she is very ill, wakes (c07p105), learns to trust God, and turns down Paris to care for her grandmother Madame Duval (c11). She takes a Crocker scholarship (c10p067). After Madame Duval dies and Mrs. Tremaine is crippled, she joins the Tremaine family for good (c22p065)."
+  },
+  {
+   "entity": "barbara-mcgregor",
+   "text": "Barbara McGregor, 'Aunt Baby', Hector's daughter, keeps house at Holford and raised Christian and Marion, whom she spoils. Unmarried since her fiancé Fergus Kerr was lost at sea (c05p096). Visits Hemlock Valley at Thanksgiving (c18). After Gerty's death she keeps house for Asahel at Rock Bottom (c22p012)."
+  },
+  {
+   "entity": "gertrude-gerty-van-alstine",
+   "text": "Gertrude (Gerty), wife of Asahel Van Alstine, at Rock Bottom. Her sharp, gossiping tongue makes enemies and hurts Marion. Secretly drinks (c21p030, c21p049), turns to faith during her last illness and dies (c21p137)."
+  },
+  {
+   "entity": "eileen-mcgregor-van-alstine",
+   "text": "Eiley McGregor, Marion's mother, Hector's daughter. Widowed in Coaltown, she nursed the first Mrs. Van Alstine, later married Mr. Van Alstine (c01p007-c01p009) and mothers his large family in Hemlock Valley. Marion comes to her at c12."
+  },
+  {
+   "entity": "abraham-bram",
+   "text": "Bram (Abraham) Van Alstine, Marion's stepbrother, frank and shrewd; tells Marion hard truths, rescues her after the fall (c16), supports Gerty at the end (c21) and studies medicine (c22)."
+  }
+ ],
+ "issues": [
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c14p002",
+    "c20p003",
+    "c18p121"
+   ],
+   "what": "Marion's fall is in autumn, but c20 calls it 'a fall taken in the first days of June'.",
+   "why": "Woods turning six weeks in, a Sunday evening in Indian-summer November, Thanksgiving during recovery."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c16p009",
+    "c16p014",
+    "c17p012",
+    "c19p027",
+    "c20p021"
+   ],
+   "what": "The fall happens on a Sunday, but Bram later says 'It was a Wednesday night'.",
+   "why": "Sunday dinner, prayer meeting on Sunday, 'on Sunday evening'; nothing marks Bram as mistaken."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c19p035",
+    "c11p017"
+   ],
+   "what": "Madame Duval is called Therese's 'father's own mother'; she is the mother of Therese's mother.",
+   "why": "c11p017: 'your poor mother was my youngest child'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c11p024"
+   ],
+   "what": "The martyr is Therese's 'great-grandfather' and, in the same speech, Madame Duval's own grandfather.",
+   "why": "If he was Madame Duval's grandfather he is Therese's great-great-great or great-great-grandfather; also her father, not she, fled with the book."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c11p018",
+    "c02p071"
+   ],
+   "what": "c11 says this is the first time grand-mère mentions Therese's mother; c02 says she always asks many questions about her.",
+   "why": "c02p071: 'She always asks so many questions about you when I go to see her.'"
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c13p042",
+    "c14p081",
+    "c18p003"
+   ],
+   "what": "Aunt Eugenia is eighty-eight, later 'At seventy'.",
+   "why": "Same woman, same year."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c19p052",
+    "c13p042"
+   ],
+   "what": "Aunt Eugenia appears to be Mr. Van Alstine's only sister, yet she is 88 (or 70) and he is just past middle age with a son of about twenty.",
+   "why": "c19p052: 'he had never had but the one sister' at her burial; c13p060 describes him. Say whose sister she is."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c01p004",
+    "c18p131"
+   ],
+   "what": "Grandfather Hector 'had come over from Scotland', but later was born in the Dublin streets and lived there until he came over.",
+   "why": "Both are narrator statements."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c01p004",
+    "c22p007"
+   ],
+   "what": "Hector is 'fast approaching his ninetieth year' at the start, yet after several years of events he dies 'in his ninetieth year'.",
+   "why": "He is still alive at Thanksgiving and in winter; c22 comes years later."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c14p033",
+    "c21p069"
+   ],
+   "what": "Bram has 'the most placid temper in the family', later 'had always had the hottest temper of all the brothers'.",
+   "why": "Narrator statements both times."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c03p047",
+    "c18p120"
+   ],
+   "what": "Doctor Campbell is 'somewhat small' with a flowing red beard, later tall with a long black beard.",
+   "why": "c18p120: 'Tall as he was... his long black beard'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c13p060",
+    "c18p102"
+   ],
+   "what": "Rob alone has red hair and blue eyes, later he has black curls and dark eyes.",
+   "why": "c18p102: 'pushed the black curls out of his dark eyes'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c02p082",
+    "c11p044"
+   ],
+   "what": "The miniature is a gold setting on a hair chain, later a worn silver frame on a frayed black ribbon.",
+   "why": "Same keepsake, no change of mount told."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c04p014",
+    "c18p113"
+   ],
+   "what": "The duke's snuff-mull is silver with a Cairngorm lid, later a little horn mull with a wooden lid.",
+   "why": "Both described as the duke's gift."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c01p004",
+    "c08p053"
+   ],
+   "what": "Aunt Baby is fifty-five, but Mrs. Campbell, speaking of her, says 'a woman of forty'.",
+   "why": "The figure may be meant generally; make it unambiguous."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c04p056",
+    "c06p036",
+    "c02p014"
+   ],
+   "what": "Therese earns seventy-five cents a week, later a dollar and a half, with no raise told.",
+   "why": "c02p014 and c04p056 give 75 cents."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c12p062",
+    "c14p090"
+   ],
+   "what": "Six four-mule teams work all the time, later 'two teams were all' the firm kept for hauling.",
+   "why": "If the two are only the bark-hauling teams, say so."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c01p007",
+    "c20p092",
+    "c20p094",
+    "c20p116"
+   ],
+   "what": "Marion was born in Coaltown but says she never lived anywhere but Holford and the valley.",
+   "why": "She may have been too young to count it."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c22p006",
+    "c22p015"
+   ],
+   "what": "Marion trains three years for mission work, but the idea has been in her mind 'for two years past'.",
+   "why": "The two spans do not fit."
+  },
+  {
+   "kind": "time",
+   "importance": "low",
+   "paras": [
+    "c10p076",
+    "c18p121",
+    "c14p002"
+   ],
+   "what": "Aunt Baby sent Marion away 'six months before', but Marion left in late summer and it is Thanksgiving.",
+   "why": "Departure is before the end of August (c09p028, c10p057)."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c19p034",
+    "c19p036",
+    "c10p057"
+   ],
+   "what": "Someone, apparently Marion, asks whether Therese is still in Paris, though Marion was told before leaving that Therese was not going.",
+   "why": "c10p057: 'Therese is not going after all'; speakers are run together in c19p034, so check who asks."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c22p019",
+    "c21p042",
+    "c21p050"
+   ],
+   "what": "'She' (apparently Mrs. Campbell) remembers Marion hiding Gerty's drunken fits; no scene shows her learning it.",
+   "why": "Marion screened both episodes and made sure no one saw."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c14p033",
+    "c14p041",
+    "c16p078"
+   ],
+   "what": "Marion threw Frank's woods into the wood-box and the set was saved; Bram later calls it burning up the woodpile.",
+   "why": "Only two or three pieces had gone into the stove."
+  },
+  {
+   "kind": "identity",
+   "importance": "low",
+   "paras": [
+    "c20p095",
+    "c20p098",
+    "c20p113",
+    "c21p025"
+   ],
+   "what": "'Mrs. Van Alstine' means Gerty in some places and Marion's mother (or her predecessor) in others.",
+   "why": "Two living women carry the name."
+  },
+  {
+   "kind": "identity",
+   "importance": "low",
+   "paras": [
+    "c12p064",
+    "c12p079",
+    "c12p083",
+    "c13p060"
+   ],
+   "what": "'Hector' is grandfather, a Van Alstine boy and an old gray mule; the boy is greeted before he is introduced.",
+   "why": "c12p064 jokes about the mule just before 'there's Hector looking out'."
+  },
+  {
+   "kind": "identity",
+   "importance": "low",
+   "paras": [
+    "c22p019",
+    "c22p070",
+    "c14p071"
+   ],
+   "what": "'Eileen' is Marion's mother in one place and an Overbeck child in others.",
+   "why": "Readers may confuse them in c22."
+  },
+  {
+   "kind": "thread",
+   "importance": "medium",
+   "paras": [
+    "c06p125",
+    "c06p114",
+    "c11p022"
+   ],
+   "what": "Rose and Tone: after her note ('you may hear from me') nothing more is ever heard of either, even in the closing summary.",
+   "why": "No later paragraph names them as living or dead; deliberate if so, but say it."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c02p073"
+   ],
+   "what": "Rose's message asking her mother's blessing and prayers is never shown delivered.",
+   "why": "c11 has Therese's talk with Madame Duval without it."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c19p047"
+   ],
+   "what": "Aunt Baby's plan to take in Eliza Bridgeman is never mentioned again.",
+   "why": "No later paragraph names Eliza."
+  },
+  {
+   "kind": "missing",
+   "importance": "low",
+   "paras": [
+    "c07p025",
+    "c07p027",
+    "c06p058"
+   ],
+   "what": "The promised story of how Rachel was found is never told to the reader.",
+   "why": "c07p027: 'I shall not attempt to give the substance'; a deliberate narrator skip, confirm."
+  },
+  {
+   "kind": "pov",
+   "importance": "low",
+   "paras": [
+    "c14p070",
+    "c14p071",
+    "c15p116",
+    "c15p137"
+   ],
+   "what": "The narration enters other heads or private talks in chapters that follow Marion.",
+   "why": "Omniscient narrator of the period; confirm it is wanted."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "low",
+   "paras": [
+    "c01p017"
+   ],
+   "what": "An illustration caption sits in the running text: [Illustration: _Heiress of McGregor._ \"Oh, Marion, how glad I am!\"]",
+   "why": "Move it out of the text or mark it as a caption."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "low",
+   "paras": [
+    "c06p097"
+   ],
+   "what": "An illustration caption sits in the running text: [Illustration: —found a window—]",
+   "why": "Move it out of the text or mark it as a caption."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "low",
+   "paras": [
+    "c12p050"
+   ],
+   "what": "An illustration caption sits in the running text: [Illustration: Harry Van Alstine.]",
+   "why": "Move it out of the text or mark it as a caption."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "low",
+   "paras": [
+    "c18p059"
+   ],
+   "what": "An illustration caption sits in the running text: [Illustration: A centre of attraction.]",
+   "why": "Move it out of the text or mark it as a caption."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c01p021"
+   ],
+   "what": "'Theresa' for 'Therese'.",
+   "why": "Every other use is 'Therese'."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c04p116",
+    "c06p031",
+    "c11p010"
+   ],
+   "what": "'Madelaine' and 'Madeline' (Lenoir) spelled two ways.",
+   "why": "Apparently one aunt; choose one."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c05p081",
+    "c05p083"
+   ],
+   "what": "Name check: 'Maria' resembles 'Marie'; it is the book heroine, probably correct.",
+   "why": "c05p081: 'Don't you think Maria is well drawn?'"
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c11p033"
+   ],
+   "what": "Name check: 'Rabant' resembles 'Rabat'; it is a pastor's name (historically Rabaut), verify the spelling.",
+   "why": "Different from Rabat-Lookoom."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c16p069"
+   ],
+   "what": "'Bran said' should be 'Bram said'.",
+   "why": "Name slip."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c16p132"
+   ],
+   "what": "Name check: 'Dizzy' resembles 'Lizzy'; it is the adjective, correct.",
+   "why": "'Dizzy, old fellow?'"
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c18p027"
+   ],
+   "what": "'Bob' should probably be 'Rob'.",
+   "why": "Betsy speaks of her brother Rob."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c19p073"
+   ],
+   "what": "Name check: 'Chris' resembles 'Christ'; he is a person, correct.",
+   "why": "'Chris and his wife'."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c21p036"
+   ],
+   "what": "Name check: 'Cork' resembles 'York'; it is the Irish city, correct.",
+   "why": "'the cove of Cork'."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c22p018"
+   ],
+   "what": "Name check: 'Persian' resembles 'Persia'; correct adjective.",
+   "why": "'one of the Persian schools'."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c19p034"
+   ],
+   "what": "'Row does Therese get on?' should be 'How'.",
+   "why": "OCR-like slip."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c19p034",
+    "c19p035",
+    "c19p045",
+    "c19p078"
+   ],
+   "what": "Two speakers' lines are run into one paragraph.",
+   "why": "Missing paragraph breaks."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c18p113",
+    "c18p114"
+   ],
+   "what": "The child's whisper is announced and then interrupted by an unrelated sentence.",
+   "why": "'whispered to his mother: But he took his snuff...'."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c07p066"
+   ],
+   "what": "'could not been here' should be 'could not have been here'.",
+   "why": "Missing word."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c07p076"
+   ],
+   "what": "'is to know' should be 'as to know'.",
+   "why": "Wrong word."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c09p008"
+   ],
+   "what": "'take then world by storm' should be 'the world'.",
+   "why": "Wrong word."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c10p021"
+   ],
+   "what": "'take ell own way' should be 'take your own way'.",
+   "why": "Broken word."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c14p044"
+   ],
+   "what": "'MeGregors' should be 'McGregors'.",
+   "why": "Misprint."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c02p002"
+   ],
+   "what": "'antediluvean' should be 'antediluvian'.",
+   "why": "Misspelling."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c03p020"
+   ],
+   "what": "'The afternoon train is in half an hour ago' mixes tenses.",
+   "why": "'was in' or 'came in'."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c16p050"
+   ],
+   "what": "'How gloriously Stanley sung' should be 'sang'.",
+   "why": "Grammar (may be period usage)."
+  },
+  {
+   "kind": "identity",
+   "importance": "low",
+   "paras": [
+    "c01p018",
+    "c01p061"
+   ],
+   "what": "Therese's father is 'Tom Beaubien' here and 'Tone' everywhere else.",
+   "why": "His name is Antoine, called Tone (c02p022); 'Tom' looks like a slip."
+  }
+ ]
+}

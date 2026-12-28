@@ -1,0 +1,95 @@
+{"chapter": "c21", "title": "CHAPTER XXI.",
+ "pov": "third person, close on Marion",
+ "pov_slips": [
+  {"para": "c21p101", "what": "Narrator reports what Gerty said to Bram alone, which Marion did not hear"}
+ ],
+ "segments": [
+  {"paras": "c21p001-c21p018", "mode": "real", "note": "Tea at the parsonage, letters and sketch at Rock Bottom; Gerty's sneer about Marion's father"},
+  {"paras": "c21p019-c21p019", "mode": "told", "note": "Lizzy Gates's letter news, summarised by Marion"},
+  {"paras": "c21p020-c21p021", "mode": "memory", "note": "'Was it only a year since she had been a member of Crocker school?'"},
+  {"paras": "c21p022-c21p134", "mode": "real", "note": "Gerty's overdoses, illness, nursing and last days at Rock Bottom"},
+  {"paras": "c21p135-c21p137", "mode": "real", "note": "Gerty's death at midnight; closing narrator summary"}
+ ],
+ "when": {"anchor": "'some time next week' (c21p007); 'Was it only a year' (c21p020); 'The first week in July' (c21p103); 'At midnight' (c21p133)",
+          "relative": ["Happens after Marion's letters from home (c21p003) and before Gerty's death (c21p137)", "Follows Gerty's second overdose (c21p050) and her coughing blood (c21p055); the July week (c21p103) falls shortly before her death", "Marion's Crocker school year (c21p020) lies roughly a year back"]},
+ "names": [
+  {"name": "Mrs. Van Alstine", "who": "Gertrude Van Alstine (c21p025, c21p038 area); also used for the mother-in-law at c21p063 and c21p065", "para": "c21p025"},
+  {"name": "Mrs. Van Alstine", "who": "Mother Van Alstine, Asahel's mother (by context of 'her own child' and c21p122 'Mother Van Alstine')", "para": "c21p063"},
+  {"name": "Mother Van Alstine", "who": "Asahel's mother", "para": "c21p122"},
+  {"name": "Doctor Smith", "who": "the doctor at Coaltown, strongly implied by c21p025 and c21p048", "para": "c21p048"},
+  {"name": "Dr. Campbell", "who": "Doctor Campbell, the doctor sent for Gerty's bleeding", "para": "c21p055"},
+  {"name": "Aunt Baby", "who": "Marion's aunt, strongly implied by Marion's speech", "para": "c21p021"},
+  {"name": "your uncle", "who": "Marion's uncle, probably Uncle Duncan (c21p077), not confirmed", "para": "c21p049"},
+  {"name": "Uncle Duncan", "who": "Marion's uncle; gives the medical opinion that Gerty will not last", "para": "c21p077"},
+  {"name": "the new girl", "who": "unknown", "para": "c21p052"},
+  {"name": "the parsonage", "who": "a place; the parsonage's household is not named", "para": "c21p002"},
+  {"name": "the Bridegroom", "who": "unknown; a religious cry, sometimes read as Christ", "para": "c21p134"}
+ ],
+ "reveals": [
+  {"para": "c21p030", "what": "The fits are overdoses of Gerty's 'medicine' (whisky), not illness; the doctor's prescription is the cause"},
+  {"para": "c21p049", "what": "Gerty drank whisky since girlhood, before the doctor's prescription, and had no physician's advice for it"},
+  {"para": "c21p136", "what": "Gerty says she also took opium or something, and that this made her worse"},
+  {"para": "c21p095", "what": "Gerty's sarcasm came from her own parents, who argued in front of her as a child"}
+ ],
+ "knowledge": [
+  {"para": "c21p030", "who": "Marion", "act": "learns", "what": "Gerty is dead drunk from an overdose of medicine"},
+  {"para": "c21p032", "who": "Marion", "act": "acts on", "what": "Marion hides Gerty's state from Mary by closing the blinds and door"},
+  {"para": "c21p039", "who": "Doctor Noble", "act": "knows", "what": "The cause of Gerty's attack, and that Doctor Smith's patients have such attacks"},
+  {"para": "c21p045", "who": "Gerty", "act": "does not know", "what": "Whether Doctor Noble will tell his wife, and so the town, what happened"},
+  {"para": "c21p051", "who": "Marion", "act": "does not know", "what": "Whether Asahel is aware of the true cause of Gerty's attacks"},
+  {"para": "c21p056", "who": "Gerty", "act": "learns", "what": "From Dr. Campbell that she will not recover"},
+  {"para": "c21p097", "who": "Gerty", "act": "knows", "what": "That she has harmed Asahel and undermined Mr. Landon"},
+  {"para": "c21p101", "who": "Bram", "act": "knows", "what": "Gerty's religious despair and hope, from talks with her alone"},
+  {"para": "c21p111", "who": "Almira Pratt", "act": "knows", "what": "That Gerty is near death, from many nursings"},
+  {"para": "c21p136", "who": "Gerty", "act": "knows", "what": "That opium and stimulants contributed to her decline"}
+ ],
+ "secrets": [
+  {"para": "c21p032", "what": "Marion closes the blinds and door to hide Gerty's drunkenness", "seen_by": ["Marion"]},
+  {"para": "c21p042", "what": "Marion makes sure no one saw the overdose", "seen_by": ["Marion"]},
+  {"para": "c21p050", "what": "Marion again screens and covers up Gerty's second overdose", "seen_by": ["Marion"]},
+  {"para": "c21p049", "what": "Gerty began whisky without any prescription, hidden from Asahel and her family", "seen_by": ["Gerty"]}
+ ],
+ "states": [
+  {"para": "c21p051", "who": "Jane", "change": "leaves for good"},
+  {"para": "c21p051", "who": "Marion", "change": "stops drawing"},
+  {"para": "c21p100", "who": "Gertrude Van Alstine", "change": "turns to religion and becomes more patient"},
+  {"para": "c21p135", "who": "Gertrude Van Alstine", "change": "dies"},
+  {"para": "c21p137", "who": "Gertrude Van Alstine", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c21p049", "who": "Gerty", "of": "Her girlhood use of whisky, and the promise made to her mother", "says": "She drank whisky as a girl until her mother made her promise to stop without advice"},
+  {"para": "c21p020", "who": "Marion", "of": "Her year at Crocker school", "says": "She wasted her time dreaming of grandeur"},
+  {"para": "c21p082", "who": "Bram", "of": "Gerty's gossip and jealousy of Cousin Helen", "says": "Gerty's tattling nearly broke the families apart"},
+  {"para": "c21p095", "who": "Gerty", "of": "Her parents' fencing-matches of words in her childhood", "says": "Her parents talked over everyone and everything before her"}
+ ],
+ "threads": [
+  {"para": "c21p007", "act": "opens", "what": "Marion's father and Bram are to visit next week"},
+  {"para": "c21p086", "act": "opens", "what": "Bram asks Marion to come home as soon as she can"},
+  {"para": "c21p097", "act": "opens", "what": "Gerty asks for Mr. Landon to come"},
+  {"para": "c21p099", "act": "closes", "what": "Mr. Landon came and had a long interview with Gerty"},
+  {"para": "c21p109", "act": "opens", "what": "Almira says Marion should send for her pa and ma to see Gerty"},
+  {"para": "c21p136", "act": "opens", "what": "Gerty's message 'Tell father he was right' and her love for those at the valley"},
+  {"para": "c21p093", "act": "opens", "what": "Gerty says she will leave no friend behind at Rock Bottom"}
+ ],
+ "unshown": [
+  {"para": "c21p048", "what": "Gerty's first visit to Doctor Smith for the whisky, before this chapter's events"},
+  {"para": "c21p050", "what": "Gerty's first overdose and the earlier screening by Marion"},
+  {"para": "c21p082", "what": "The family break Amity prevented, and Gerty's earlier tattling, as told by Bram"},
+  {"para": "c21p101", "what": "Gerty's private talks with Bram about her religious experience"}
+ ],
+ "voice": [
+  {"who": "Gertrude Van Alstine", "traits": "sharp, sarcastic, fretful; calls Marion child; short sentences in her last hours"},
+  {"who": "Bram", "traits": "blunt, hot-tempered, quick to bang doors; quotes scripture ironically"},
+  {"who": "Mary", "traits": "Irish idiom and cheerfulness ('And it's yourself that's the nice young lady'; 'convanient')"},
+  {"who": "Almira Pratt", "traits": "plain-spoken, experienced nurse, blunt about death"},
+  {"who": "Doctor Noble", "traits": "malicious, careless of his tongue"},
+  {"who": "Marion", "traits": "gentle, patient, cheerful, conscientious; speaks plainly to Asahel and Bram"},
+  {"who": "Asahel", "traits": "simple and innocent in his remarks; loyal to his wife"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c21p025", "what": "'Mrs. Van Alstine' names Gerty here, but 'Mrs. Van Alstine' in c21p063 is the mother-in-law; the same name is used for two women"},
+  {"para": "c21p082", "what": "'mother' in Bram's speech is ambiguous: Bram's own mother or Marion's mother"},
+  {"para": "c21p069", "what": "'all the brothers' implies Bram is Marion's brother, but the text does not state it outright"},
+  {"para": "c21p137", "what": "Gerty's death is not given a cause in this chapter, although her consumption is named at c21p055-060"}
+ ]}

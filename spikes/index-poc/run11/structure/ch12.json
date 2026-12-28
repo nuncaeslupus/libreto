@@ -1,0 +1,105 @@
+{"chapter": "c12", "title": "CHAPTER XII.",
+ "pov": "third person: Marion McGregor (mostly through her eyes)",
+ "pov_slips": [
+  {"para": "c12p053", "what": "the narrator speaks in the first person ('In all my travelling') about the Falls station, which Marion does not voice"}
+ ],
+ "segments": [
+  {"paras": "c12p002-c12p009", "mode": "real", "note": "New York day; Marion overhears uncle and aunt at dinner"},
+  {"paras": "c12p010-c12p016", "mode": "real", "note": "next morning: Aunt Christian gives bag and writing-case"},
+  {"paras": "c12p017-c12p042", "mode": "real", "note": "train journey; Mr. Randall; Mrs. Gertrude talks about the family"},
+  {"paras": "c12p043", "mode": "imagined", "note": "Marion's own picture of the family ('had rearranged most all her ideas')"},
+  {"paras": "c12p044-c12p052", "mode": "real", "note": "arrival at the Falls station, Harry and Frank"},
+  {"paras": "c12p053-c12p055", "mode": "real", "note": "narrator's description of the Falls; told in the narrator's own voice"},
+  {"paras": "c12p056-c12p066", "mode": "real", "note": "carriage and mules"},
+  {"paras": "c12p067-c12p079", "mode": "real", "note": "the drive through the woods to the house"},
+  {"paras": "c12p080-c12p085", "mode": "real", "note": "arrival at home, supper, bed"}
+ ],
+ "when": {"anchor": "the morning after a day in New York (c12p010); summer ('this summer', c12p066); arrival after dusk, before dark is lost (c12p075); the whistle at five next morning (c12p085)",
+          "relative": ["happens after Marion's New York day and the train ride, on the evening of her arrival; Mrs. Andrews is still away (c12p066)", "the summer setting places it after the family's earlier letters and telegram (c12p029)"]},
+ "names": [
+  {"name": "the young lady", "who": "Marion McGregor", "para": "c12p023"},
+  {"name": "Marie", "who": "Marion McGregor", "para": "c12p083"},
+  {"name": "sister Marion", "who": "Marion McGregor", "para": "c12p047"},
+  {"name": "the stranger", "who": "Mrs. Gertrude", "para": "c12p024"},
+  {"name": "Doctor Randall", "who": "Mr. Randall (the Philadelphia gentleman, by c12p017 and c12p021)", "para": "c12p027"},
+  {"name": "Doctor Campbell", "who": "unknown (arranged the trip, not met here)", "para": "c12p010"},
+  {"name": "the conductor", "who": "unknown", "para": "c12p023"},
+  {"name": "the tall young man in a gray business-suit", "who": "Harry Van Alstine", "para": "c12p045"},
+  {"name": "a tall man in linen clothes", "who": "Asahel Van Alstine (probable, Gertrude's husband, c12p042)", "para": "c12p043"},
+  {"name": "the tall, dark-bearded man", "who": "Mr. Van Alstine", "para": "c12p080"},
+  {"name": "Father Van Alstine", "who": "Mr. Van Alstine", "para": "c12p030"},
+  {"name": "Dog Van Alstine", "who": "the dog, called Trump", "para": "c12p047"},
+  {"name": "Trump", "who": "Dog Van Alstine", "para": "c12p046"},
+  {"name": "Hector", "who": "unknown: an old gray mule in c12p064, but addressed as a person in c12p079 and c12p083", "para": "c12p064"},
+  {"name": "the black-haired boy", "who": "unknown", "para": "c12p080"},
+  {"name": "mother", "who": "Marion's mother", "para": "c12p066"}
+ ],
+ "reveals": [
+  {"para": "c12p024", "what": "Marion is the stepdaughter of Mr. Van Alstine, a relation the earlier chapter shows only as a family picture"},
+  {"para": "c12p034", "what": "Marion's mother is Mr. Van Alstine's second wife, which explains Gertrude's remarks about jealousy and interference"}
+ ],
+ "knowledge": [
+  {"para": "c12p008", "who": "Aunt Christian", "act": "knows", "what": "Marion's self-consciousness and her sense of her own importance"},
+  {"para": "c12p021", "who": "the conductor", "act": "knows", "what": "the family of Marion, and that a lady on board goes to the next station"},
+  {"para": "c12p024", "who": "Mrs. Gertrude", "act": "knows", "what": "that Marion is Mr. Van Alstine's stepdaughter and that her arrival was expected"},
+  {"para": "c12p029", "who": "Mr. Van Alstine", "act": "knows", "what": "the day Marion is coming (she was telegraphed)"},
+  {"para": "c12p037", "who": "Marion McGregor", "act": "knows", "what": "from her mother, that the family has a little school and a good teacher"},
+  {"para": "c12p038", "who": "Mrs. Gertrude", "act": "knows", "what": "that Mrs. Andrews is a widow, a cousin of the Overbecks and a former missionary"},
+  {"para": "c12p040", "who": "Mrs. Gertrude", "act": "knows", "what": "that Mrs. Andrews controls the boys"},
+  {"para": "c12p043", "who": "Marion McGregor", "act": "does not know", "what": "what the family is really like; she pictures them wrongly"},
+  {"para": "c12p046", "who": "Harry Van Alstine", "act": "knows", "what": "that Marion was expected at this time, and that she is late"},
+  {"para": "c12p049", "who": "Marion McGregor", "act": "learns", "what": "that the boys are not what Gertrude described"},
+  {"para": "c12p079", "who": "Frank Van Alstine", "act": "knows", "what": "the mother's reason for only letting Harry and Frank come: Marion is not used to boys"},
+  {"para": "c12p083", "who": "Marion's mother", "act": "knows", "what": "Marion's nickname, Marie"}
+ ],
+ "secrets": [
+  {"para": "c12p004", "what": "Marion overhears the uncle and aunt talk about her, unaware they are heard", "seen_by": ["Marion McGregor"]},
+  {"para": "c12p009", "what": "Marion cries alone in bed after the dinner check", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c12p010", "who": "Marion McGregor", "change": "receives a new travelling-bag and writing-case from Aunt Christian"},
+  {"para": "c12p020", "who": "Mr. Randall", "change": "leaves Marion to speak to someone else"},
+  {"para": "c12p042", "who": "Mrs. Gertrude", "change": "gets off the train at her station"},
+  {"para": "c12p045", "who": "Marion McGregor", "change": "is left at the Falls platform with her trunks, until Harry comes"}
+ ],
+ "recalls": [
+  {"para": "c12p034", "who": "Mrs. Gertrude", "of": "her earlier time in the Van Alstine household in the Valley", "says": "she tried to help Marion's mother, but it did not answer well; Amity was always at hand"}
+ ],
+ "threads": [
+  {"para": "c12p016", "act": "opens", "what": "Aunt Christian and her husband will visit Marion's parents after the West trip"},
+  {"para": "c12p021", "act": "opens", "what": "the lady on board going to the next station, who will be company for Marion"},
+  {"para": "c12p024", "act": "closes", "what": "Gertrude is that lady and her arrival is settled"},
+  {"para": "c12p029", "act": "opens", "what": "whether the family will meet Marion at the Falls"},
+  {"para": "c12p045", "act": "closes", "what": "Harry is at the Falls and meets Marion"},
+  {"para": "c12p031", "act": "opens", "what": "Marion's book with a picture of Mr. Van Alstine, described with care"},
+  {"para": "c12p042", "act": "opens", "what": "Gertrude and her husband will visit Marion in a few days"},
+  {"para": "c12p071", "act": "opens", "what": "Mr. Van Alstine will take Marion down to see the Wyoming valley"},
+  {"para": "c12p077", "act": "opens", "what": "Harry will take Marion through the great woods some day"}
+ ],
+ "unshown": [
+  {"para": "c12p034", "what": "Gertrude's earlier time living in the household, 'when I lived in the Valley', not shown"},
+  {"para": "c12p049", "what": "the heiress of the McGregors had succeeded before with boys, 'as she had' at home, not shown"}
+ ],
+ "voice": [
+  {"who": "Aunt Christian", "traits": "warm, brisk and teasing; 'Dear me!', affectionate nickname 'Marie dear', lectures in long speeches"},
+  {"who": "Mrs. Gertrude", "traits": "sweet and sly; insinuating gossip about each family member; 'I dare say', 'I suppose', 'poor thing'"},
+  {"who": "Uncle Duncan", "traits": "blunt, judgemental; 'Poor child, how terribly stiff and awkward she is!'"},
+  {"who": "Mr. Randall", "traits": "elderly, kind, paternal; 'my dear', 'Good-bye, and God bless you'"},
+  {"who": "Frank Van Alstine", "traits": "cheerful, proud of the family's mules, teasing the dog ('hallo, old fellow')"},
+  {"who": "Harry Van Alstine", "traits": "polite and quick; 'Marion, which trunk would you rather have first?'"},
+  {"who": "Mr. Van Alstine", "traits": "jovial and commanding; 'Gently, boys, don't all speak at once!', 'my girl'"},
+  {"who": "Marion's mother", "traits": "tender and a little fussy; 'my love', 'Marie dear'"},
+  {"who": "Marion McGregor", "traits": "formal, proud of her manners in her own head, exclamatory in speech ('Oh, Aunt Christian, how very pretty!')"}
+ ],
+ "draft": [
+  {"para": "c12p064", "what": "a sentence about Hector the mule ('One old gray fellow is called Hector...') is stuck on after Harry's line, out of place: a probable misplaced fragment"},
+  {"para": "c12p050", "what": "an illustration caption '[Illustration: Heiress of McGregor. Harry Van Alstine.]' sits in the text, naming Harry under a heading about Marion"}
+ ],
+ "oddities": [
+  {"para": "c12p010", "what": "Doctor Campbell arranges Marion's escort, but the escort is named Doctor Randall (c12p027) and Mr. Randall (c12p017 onward); the Campbell and Randall names don't match in this chapter"},
+  {"para": "c12p064", "what": "Hector is an old gray mule here, but 'Hallo, there's Hector looking out' (c12p079) and 'Run up before, Hector' (c12p083) address Hector as a person, perhaps a boy"},
+  {"para": "c12p053", "what": "the first-person authorial aside 'In all my travelling' interrupts Marion's view of the Falls"},
+  {"para": "c12p049", "what": "the heiress line 'The heiress of the McGregors had been so' is ambiguous about who is meant; the illustration caption names Harry in the same place"},
+  {"para": "c12p043", "what": "Marion's imagined picture is wrong on every point, which the text marks as 'out of drawing'; the picture also says the boys are savages, which c12p049 contradicts"}
+ ]
+}

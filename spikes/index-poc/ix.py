@@ -56,8 +56,9 @@ def run(work, cmd, args):
                "issues": [i for i in st["issues"] if hit(i)]}
         return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
     if cmd == "search":
-        ws = [norm(a) for a in args]
-        hits = [(p, t) for p, t in paras.items() if all(w in norm(t) for w in ws)]
+        start = args[-1] if len(args) > 1 and re.fullmatch(r"c\d+(p\d+)?", args[-1]) else ""
+        ws = [norm(a) for a in (args[:-1] if start else args)]  # "search <words> c11p015": from there on
+        hits = [(p, t) for p, t in paras.items() if p > start and all(w in norm(t) for w in ws)]
         return f"{len(hits)} paragraphs\n" + "\n".join(f"[{p}] {t[:240]}" for p, t in hits[:12])
     if cmd == "scene":
         c = dict(cards[args[0][:3]]); c.pop("facts", None)

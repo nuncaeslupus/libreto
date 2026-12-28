@@ -1,0 +1,67 @@
+{"chapter": "c02", "title": "# II",
+ "pov": "third person, omniscient narrator; moves among the lunch table, the family's past, and Laura's memories; no single eye",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c02p001-c02p005", "mode": "real", "note": "title line, grace before the meal; the household sits down; the narrator asks the reader to look at the count first"},
+  {"paras": "c02p006", "mode": "told", "note": "the count's Italian family history: 'Decían en Madrid por aquel entonces...' (hearsay)"},
+  {"paras": "c02p007-c02p008", "mode": "real", "note": "description of the count and countess at the table"},
+  {"paras": "c02p009-c02p016", "mode": "memory", "note": "Laura's youth in the Estrada house and her marriage; 'Cómo se acordaba Laura de todos estos pormenores' (c02p013); 'Todo lo que pasó en estos años estaba clavado en la memoria de Laura' (c02p016)"},
+  {"paras": "c02p017-c02p040", "mode": "real", "note": "present lunch: the children's kicks under the table, the child shut in the side room, the countess rescuing her, the visitor announced ('pregunta por los señores'); ends with 'Que pase adelante'"}
+ ],
+ "when": {"anchor": "no day given; the midday meal ('el almuerzo', c02p003); 'once años' in Madrid (c02p016)",
+          "relative": ["happens after the count and countess's arrival that morning (c01p043) and at the lunch that follows; before the visitor from Vegalora is admitted (c02p039-c02p040)"]},
+ "names": [
+  {"name": "el conde / el señor conde de Trevia", "who": "the count, Count of Trevia (named at c02p006)", "para": "c02p005"},
+  {"name": "la condesa", "who": "Laura, the countess (named at c02p009)", "para": "c02p008"},
+  {"name": "el aya / la institutriz / la bella institutriz", "who": "the governess; same person under three titles; not named here", "para": "c02p004"},
+  {"name": "la niña de cinco años / la criatura", "who": "the youngest child, a girl who calls the countess 'mamá'; not named here", "para": "c02p019"},
+  {"name": "los niños / los tres niños", "who": "the count and countess's three children; unnamed", "para": "c02p017"},
+  {"name": "el criado con librea", "who": "unknown servant serving the meal", "para": "c02p004"},
+  {"name": "un señorito joven y rubio, que viene de Vegalora", "who": "unknown; not said here", "para": "c02p039"},
+  {"name": "D. Álvaro", "who": "Laura's father, Álvaro Estrada", "para": "c02p009"},
+  {"name": "doña Rosa / la madre de Laura", "who": "Laura's mother, Rosa", "para": "c02p010"},
+  {"name": "Pepa", "who": "one of Laura's sisters", "para": "c02p012"},
+  {"name": "Matilde", "who": "one of Laura's sisters", "para": "c02p013"},
+  {"name": "el viejo conde", "who": "implied: the count's father, who opposed the marriage", "para": "c02p016"},
+  {"name": "el tío Bernabé", "who": "a villager, not of the family", "para": "c02p011"}
+ ],
+ "reveals": [
+  {"para": "c02p016", "what": "Laura's love for the count was all that stood between her and her father's violence: had she not loved him, D. Álvaro would have drowned her. Her marriage was forced, not free, which changes how the countess's calm at the table reads"},
+  {"para": "c02p026", "what": "the count and the governess exchange a quick look while the child is punished: the two are in an understanding that the countess is not part of"},
+  {"para": "c02p009", "what": "the count took Laura from a balcony 'como cogerla' (like a fruit): her sweetness was bought"}
+ ],
+ "knowledge": [
+  {"para": "c02p029", "who": "la condesa", "act": "knows", "what": "the child is shut in the side room; she listens to the door, eyes fixed on it"},
+  {"para": "c02p035", "who": "la condesa", "act": "acts on", "what": "she goes to the door, opens it and takes the child out"},
+  {"para": "c02p035", "who": "la institutriz", "act": "knows", "what": "the countess will come to the child; her 'sonrisa dura' suggests she expected it"},
+  {"para": "c02p026", "who": "el conde", "act": "knows", "what": "the governess's punishment of the child; he and she share a glance over it"},
+  {"para": "c02p017", "who": "los niños", "act": "knows", "what": "their signals under the table; they postpone talking to each other until later"},
+  {"para": "c02p016", "who": "Laura", "act": "knows", "what": "her father would have drowned her had she not loved the count"}
+ ],
+ "threads": [
+  {"para": "c02p015", "act": "opens", "what": "the stone lions on the family's crest that look sadly at the sisters, described with care"},
+  {"para": "c02p017", "act": "opens", "what": "the children's secret signals under the table, which they 'aplazan para más adelante'"},
+  {"para": "c02p019", "act": "opens", "what": "the youngest girl, described with care (rostro trigueño, cabellos negros ensortijados)"},
+  {"para": "c02p039", "act": "opens", "what": "a young blond gentleman from Vegalora asks for the lords; he is to be admitted"},
+  {"para": "c02p001", "act": "closes", "what": "how the count and countess are to be called: 'los condes, ó los condes á secas, como pedía el señorito Octavio'"},
+  {"para": "c02p007", "act": "closes", "what": "the word the narrator lacked for the count's manner: 'gato' ('tiene más de gato que de mujer')"},
+  {"para": "c02p007", "act": "closes", "what": "the count's height: 'podemos afirmar que es alto'"}
+ ],
+ "unshown": [
+  {"para": "c02p016", "what": "Laura's wedding and its preparations, the father's opposition and the white horse, referred to as already happened"},
+  {"para": "c02p016", "what": "the eleven years in Madrid, referred to as memory only"},
+  {"para": "c02p009", "what": "the count's hunting trip from France when he saw Laura on the balcony, told as past"}
+ ],
+ "voice": [
+  {"who": "la niña de cinco años", "traits": "child's speech with errors: 'me apieta', 'teno miedo', 'mamita'; calls the countess 'mamá'"},
+  {"who": "la institutriz / aya", "traits": "foreign accent in her Spanish: 'No es sierto', 'enserraremos'; polite 'usted' to the child, dry and stern ('No sea usted mimosa, señorita')"},
+  {"who": "doña Rosa", "traits": "rural and sharp: '¡Jesús, que no veo! ... ¡Echa aceite á ese velón!'; 'vé' for 've'; scolds her daughters by name"},
+  {"who": "D. Álvaro", "traits": "humble on purpose and then ritual: 'Si queréis ir á divertiros un poco mañana al prado de los Molinos'; prayer voice that rises and dies in the rosary"},
+  {"who": "el conde", "traits": "no direct speech in this chapter; the narrator gives a precise, French-educated, ironic manner"},
+  {"who": "la condesa", "traits": "no direct speech in this chapter"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c02p004", "what": "the same governess is 'el aya' (c02p004, c02p025) and 'la institutriz' (c02p017 onwards); the chapter does not say they are one person until context shows it"},
+  {"para": "c02p013", "what": "Laura's mother is 'doña Rosa' here, while Octavio's mother in ch01 is 'D.ª Rosario': two near-identical names for two different women, likely to confuse readers"}
+ ]}

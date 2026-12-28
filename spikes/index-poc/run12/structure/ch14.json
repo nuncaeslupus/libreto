@@ -1,0 +1,80 @@
+{"chapter": "c14", "title": "La marea de noviembre",
+ "pov": "third person, close to Inés (also looks into Rosa, Tomás and Julián)",
+ "pov_slips": [
+  {"para": "c14p027", "what": "Rosa debió de oírla también: the narrator guesses what Rosa heard"}
+ ],
+ "segments": [
+  {"paras": "c14p001-c14p010", "mode": "real", "note": "the dig on Sunday morning and midday"},
+  {"paras": "c14p011", "mode": "memory", "note": "Inés: 'Estaba segura de lo que había visto. Recordaba la camisa azul'"},
+  {"paras": "c14p012-c14p019", "mode": "real", "note": "afternoon: the envelope is found in the ermita"},
+  {"paras": "c14p020", "mode": "letter", "note": "the fourth sheet, written by the grandmother in her hand"},
+  {"paras": "c14p021-c14p026", "mode": "real", "note": "the reading, the clock restarted"},
+  {"paras": "c14p027", "mode": "imagined", "note": "'La abuela habría protestado': what the grandmother would have said"},
+  {"paras": "c14p028-c14p039", "mode": "real", "note": "evening: grafting practice in the patio"}
+ ],
+ "when": {"anchor": "'El domingo amaneció despejado' (c14p001); 'desde octubre' (c14p002); title 'La marea de noviembre'",
+          "relative": ["Happens on a Sunday in November, after months of Inés's poor sleep since October (c14p002); the envelope search starts the morning of the chapter's day and ends that evening, so it is one day"]},
+ "names": [
+  {"name": "el relojero", "who": "Julián Ferreiro", "para": "c14p023"},
+  {"name": "tía", "who": "Rosa", "para": "c14p012"},
+  {"name": "su hermano", "who": "Tomás", "para": "c14p011"},
+  {"name": "su hermana", "who": "Inés", "para": "c14p017"},
+  {"name": "el santo", "who": "San Telmo (talla)", "para": "c14p018"},
+  {"name": "el primo", "who": "unknown", "para": "c14p005"},
+  {"name": "papá", "who": "el padre (de Tomás e Inés; not named)", "para": "c14p034"},
+  {"name": "la abuela", "who": "la abuela de Tomás e Inés (not named; dead, implied)", "para": "c14p020"}
+ ],
+ "reveals": [
+  {"para": "c14p015", "what": "Rosa knew all along where the envelope was; the digging of c14p003-c14p011 was guesswork she let go on"},
+  {"para": "c14p020", "what": "The grandmother's fourth sheet: the salinas belong to both siblings, Rosa keeps kitchen and bed rights, and a five-year clause binds the sale"}
+ ],
+ "knowledge": [
+  {"para": "c14p005", "who": "Rosa", "act": "knows", "what": "who owned each object that comes out of the ground"},
+  {"para": "c14p010", "who": "Tomás", "act": "knows", "what": "the salt water below means whatever was buried is lost"},
+  {"para": "c14p013", "who": "Inés", "act": "does not know", "what": "where Rosa put the envelope"},
+  {"para": "c14p015", "who": "Rosa", "act": "knows", "what": "the exact place: behind San Telmo, in a chipped spot"},
+  {"para": "c14p020", "who": "Inés", "act": "learns", "what": "the contents of the grandmother's letter"},
+  {"para": "c14p020", "who": "Tomás", "act": "learns", "what": "the contents of the grandmother's letter"},
+  {"para": "c14p034", "who": "Tomás", "act": "knows", "what": "how the father grafted: a cut in a point, tied with raffia"},
+  {"para": "c14p038", "who": "Inés", "act": "knows", "what": "the boat times: at nine and at eleven"}
+ ],
+ "secrets": [
+  {"para": "c14p015", "what": "Rosa hid the envelope behind San Telmo in a chipped spot", "seen_by": []},
+  {"para": "c14p021", "what": "Tomás cries with his face covered", "seen_by": ["Inés"]}
+ ],
+ "states": [
+  {"para": "c14p020", "who": "el sobre", "change": "is opened for the first time"},
+  {"para": "c14p026", "who": "el reloj", "change": "is started again by the watchmaker (it had been stopped)"},
+  {"para": "c14p027", "who": "la abuela", "change": "dies (before this chapter; implied by 'habría protestado')"}
+ ],
+ "recalls": [
+  {"para": "c14p011", "who": "Inés", "of": "an earlier moment in the dig: the blue shirt, the painted boat, a foot packing each layer", "says": "someone took the object out before them"},
+  {"para": "c14p005", "who": "Rosa", "of": "the spoon's history", "says": "a cousin took the spoon, and was cut off for a decade"},
+  {"para": "c14p034", "who": "Tomás", "of": "watching his father graft", "says": "a point cut, then tied with raffia"}
+ ],
+ "threads": [
+  {"para": "c14p013", "act": "opens", "what": "where Rosa put the envelope"},
+  {"para": "c14p015", "act": "closes", "what": "where the envelope is: behind San Telmo"},
+  {"para": "c14p020", "act": "opens", "what": "fix the third salt pan, which leaks"},
+  {"para": "c14p020", "act": "opens", "what": "the five-year clause: no sale without the other sibling"},
+  {"para": "c14p026", "act": "closes", "what": "the stopped clock"},
+  {"para": "c14p027", "act": "opens", "what": "coffee on Mondays, as Julián asks"},
+  {"para": "c14p029", "act": "opens", "what": "graft before the sap rises"},
+  {"para": "c14p039", "act": "opens", "what": "learning to graft properly, 'Otra vez, más despacio'"}
+ ],
+ "unshown": [
+  {"para": "c14p011", "what": "the earlier dig, with the blue shirt and the painted boat, as already seen"},
+  {"para": "c14p002", "what": "Inés's sleeplessness since October, referred to as already known"},
+  {"para": "c14p023", "what": "the stopped clock and its history, shown only as a fact already in place"}
+ ],
+ "voice": [
+  {"who": "Rosa", "traits": "direct and sententious; proverbs and verdicts ('las raíces tardaban años en perdonar')"},
+  {"who": "Tomás", "traits": "short, dry sentences; few words; says 'Aquí no hay nada' and 'Más abajo'"},
+  {"who": "Inés", "traits": "direct questions; asks for explanations; brief replies"},
+  {"who": "Julián Ferreiro", "traits": "courteous and a little shy ('casi con timidez'); asks '¿Puedo?'"},
+  {"who": "Bruno", "traits": "opinionated; keeps giving opinions"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c14p006", "what": "a line of dialogue with no named speaker"}
+ ]}

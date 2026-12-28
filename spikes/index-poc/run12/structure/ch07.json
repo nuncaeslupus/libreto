@@ -1,0 +1,69 @@
+{"chapter": "c07", "title": "La mesa de La Garza",
+ "pov": "third person limited: Inés Quiroga",
+ "pov_slips": [
+  {"para": "c07p001", "what": "prolepsis: the narrator knows the shoes will not survive the week, which no one in the scene can know"},
+  {"para": "c07p048", "what": "the narrator states the motor has waited two weeks with water in its spark plugs, though Inés only watches from the window"}
+ ],
+ "segments": [
+  {"paras": "c07p001-c07p057", "mode": "real", "note": "one present-tense scene in the past tense; no dream, memory or wish marks; the night of c07p042 is told as real"}
+ ],
+ "when": {"anchor": "'un viernes por la tarde' (c07p001); 'Son las siete' (c07p040); 'Aquella noche' then 'Por la mañana' (c07p042)",
+          "relative": ["The meeting with Pazos happens on a Friday afternoon; the night after it and the next morning follow in the same chapter, and the shed scene (c07p048) happens the morning after that night, so the chapter runs over about two days."]},
+ "names": [
+  {"name": "Pazos", "who": "Evaristo Pazos", "para": "c07p001"},
+  {"name": "el comprador", "who": "Evaristo Pazos", "para": "c07p001"},
+  {"name": "la tabernera", "who": "Chelo", "para": "c07p019"},
+  {"name": "Doña Consuelo", "who": "Chelo (Pazos addresses the barmaid by this name; the chapter only implies it is her)", "para": "c07p030"},
+  {"name": "el hermano", "who": "Tomás", "para": "c07p027"},
+  {"name": "la abuela", "who": "Remedios", "para": "c07p026"},
+  {"name": "el santo", "who": "unknown (the saint of the ermita de San Telmo, implied)", "para": "c07p051"},
+  {"name": "la señora que podría dirigir la cocina del balneario", "who": "unknown", "para": "c07p018"},
+  {"name": "la gansa", "who": "a goose, blamed by Tomás for the gate noise", "para": "c07p045"},
+  {"name": "Lema", "who": "Lema, a man mending a net, not present", "para": "c07p020"}
+ ],
+ "reveals": [
+  {"para": "c07p048", "what": "the gate bolt was shut from outside, which contradicts Tomás's claim (c07p045-c07p047) that nothing happened in the night"},
+  {"para": "c07p056", "what": "Remedios names two in the morning as a time that matters for Tomás, an hour Inés never mentioned to her"}
+ ],
+ "knowledge": [
+  {"para": "c07p003", "who": "Evaristo Pazos", "act": "knows", "what": "Pazos has heard of Inés (he says it was from her brother)"},
+  {"para": "c07p017", "who": "Inés Quiroga", "act": "knows", "what": "the tide mill belongs to Julián Ferreiro and cannot be sold without him"},
+  {"para": "c07p022", "who": "Inés Quiroga", "act": "acts on", "what": "she refuses Pazos's offer for the salinas at once"},
+  {"para": "c07p043", "who": "Inés Quiroga", "act": "learns", "what": "she believes Tomás went out at night, from the gate she heard at two"},
+  {"para": "c07p048", "who": "Inés Quiroga", "act": "learns", "what": "the gate bolt was shut from outside"},
+  {"para": "c07p056", "who": "Remedios", "act": "knows", "what": "a night event involving Tomás at two in the morning, which Inés did not tell her about"}
+ ],
+ "secrets": [
+  {"para": "c07p042", "what": "Tomás leaves the house at night through the gate, which Inés hears but does not see", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c07p031", "who": "Evaristo Pazos", "change": "leaves (without agreement)"}
+ ],
+ "recalls": [
+  {"para": "c07p050", "who": "Inés Quiroga", "of": "the meeting with Pazos in La Garza", "says": "Pazos offered a hundred thousand for the salinas, the guard's house and the crossing to the shore; the mill was not in the offer; the grandmother has refused twice"}
+ ],
+ "threads": [
+  {"para": "c07p014", "act": "opens", "what": "Pazos's offer: a hundred thousand in cash before the end of the year"},
+  {"para": "c07p017", "act": "opens", "what": "the tide mill owned by Julián Ferreiro, who can block any sale"},
+  {"para": "c07p022", "act": "closes", "what": "Inés's refusal of the offer for now"},
+  {"para": "c07p028", "act": "opens", "what": "Pazos's warning that the offer will fall if they change their minds"},
+  {"para": "c07p048", "act": "opens", "what": "who shut the gate bolt from outside, and why Tomás was up in the night"},
+  {"para": "c07p054", "act": "opens", "what": "Inés's fear that Tomás will sell once the grandmother is gone"},
+  {"para": "c07p057", "act": "opens", "what": "what Remedios knows that she will not say"}
+ ],
+ "unshown": [
+  {"para": "c07p048", "what": "the motor's condition (water in the spark plugs, two weeks waiting) is described as already the case, but no earlier scene shows it"}
+ ],
+ "voice": [
+  {"who": "Evaristo Pazos", "traits": "polite, formal register, repeats the other person's name, uses numbers as persuasion, says 'No soy un desalmado'"},
+  {"who": "Inés Quiroga", "traits": "short, blunt, refusals in single words ('No.'), dry lines, 'lo digo la tercera vez para ahorrarle el viaje'"},
+  {"who": "Tomás", "traits": "few words, evasive, deflects with short answers ('Pues sería el viento')"},
+  {"who": "Remedios", "traits": "dry and sardonic, speaks with eyes closed, short commands ('Que medite el santo')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c07p018", "what": "Pazos gives eight jobs and then twelve in the same breath, with no explanation of the change"},
+  {"para": "c07p056", "what": "Remedios mentions two in the morning, an hour Inés has not told her about, so either Remedios knows more than she has been told or she guesses"},
+  {"para": "c07p030", "what": "Pazos calls the barmaid Doña Consuelo, but she is called Chelo throughout, so the name link is only implied"},
+  {"para": "c07p045", "what": "Tomás says he went to bed before Inés, yet the gate was bolted from outside (c07p048), so his account does not fit the evidence"}
+ ]}

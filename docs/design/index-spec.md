@@ -1,6 +1,6 @@
 # Libreto: the Index, specification v2
 
-**Status**: approved (2026-12-10, revision 2) without annotations on revision 2; revision 1 notes in `reviews/13-index-spec-v1/libreto-index-spec-v1-2026-12-10-0129-notes.md`
+**Status**: (v3) v3 draft (proposed, not yet reviewed). Previous: v2 approved (2026-12-10, revision 2) without annotations on revision 2; revision 1 notes in `reviews/13-index-spec-v1/libreto-index-spec-v1-2026-12-10-0129-notes.md`
 **Revision**: 2
 
 The Index is Libreto's local, continuously updated knowledge of one book and its
@@ -158,6 +158,13 @@ data about the Canon; nothing derived is ever written there (IX-1).
   of about 3,000 words, so no AI step receives an oversized input. Slicing depends only
   on the chapter's text, so it is the same in both build modes (IX-3).
 
+(v3) **The chapter as the unit of the AI call.** The proof of concept (`spikes/index-poc/`)
+made one small-model call per chapter, not per scene. Plain code first prepares the
+chapters: it splits on chapter lines (roman or arabic numerals, alone or after a chapter
+word in a few languages), drops tables of contents, keeps a book's parts, numbers every
+paragraph and trims the licence text that public-domain editions carry. Whether this
+replaces the scene as the unit of 3.2 and 6 is open (17).
+
 ## 4. What the Index holds
 
 Every derived record carries the same envelope:
@@ -208,6 +215,26 @@ One per scene (or slice):
 - Open questions the scene raises and answers it gives, as short lines tied to
   paragraphs. These feed chapter summaries and wish checks.
 
+(v3) **Structure card.** Beside the facts, the chapter call records how the chapter works.
+Every entry rests on paragraphs:
+
+| Field | Content |
+|---|---|
+| modes | Stretches that are not plain present action: memory, dream, wish, fear, imagined, told, letter, hypothetical, alternate |
+| when | The time words of the text, and before, after or during what |
+| names | Every name, nickname or description used for someone, and who it is if the chapter says |
+| knowledge | Who learns, knows, does not know or acts on what |
+| secrets | Acts done alone or out of sight, with `seen_by`: everyone the text puts there |
+| states | A change that lasts: dies, leaves for good, is lost, destroyed or sold, marries |
+| recalls | An earlier scene as a character remembers or retells it here |
+| threads | What is opened (promise, appointment, debt, question, object shown with care) and what is shown settled |
+| unshown | Events the text refers to as already told that may never be shown |
+| voice | How a character speaks |
+| draft | Writer's notes, version markers, cut sentences, typos, repeated passages |
+
+(v3) The card also keeps the point of view and where it slips, and passages that reveal
+something that changes how earlier ones read.
+
 ### 4.3 Facts
 
 A fact is one thing the text states, in a form that can be compared with others.
@@ -238,6 +265,16 @@ flashback or with a relative time, whose states close nothing.
 
 `knowers` exists because mysteries, and Libreto's game modules later, turn on who
 knows what. It is filled only when the text says it; it is never guessed.
+
+(v3) **Claims, as tested.** The chapter call writes dense claims: one per checkable
+statement, with no upper limit (a long chapter may give 150 to 300), including facts said
+in passing and relations that imply a fact about someone else. Each claim has `subject`,
+`text` (a short self-contained statement), `quote` (the words of the text), `said_by`
+(narrator, or the character who says or believes it), `kind` (trait, state, event,
+relation, time, count, place, cause, object, knowledge) and its paragraph. The POC
+compared claims as sentences and used no property list. v3 proposes claims as the stored
+form of a fact, with `property`, `value` and `until` filled only where the Canon needs
+them. Several chapters in one call lost facts; keep one chapter per call.
 
 ### 4.4 Summaries and portraits (layer 2)
 
@@ -394,6 +431,35 @@ earlier versions; she is brunette since May 5", and Pending can say when a fact 
 note relies on disappeared. The journal is kept with the stored model answers (12). If
 it is lost, it can be remade from History snapshots, at the AI cost shown first.
 
+### 6.7 The book pass as tested (v3)
+
+(v3) The join step of 6.1, as the proof of concept ran it:
+
+| # | Step | Who |
+|---|---|---|
+| 1 | Prepare the chapters (3.2) | Plain code |
+| 2 | One call per chapter: claims (4.3) and structure card (4.2) | Small model |
+| 3 | Cast input: every name of every chapter with its forms and a few claims | Plain code |
+| 4 | One cast for the whole book | Large model |
+| 5 | One dossier per entity; claims are linked by subject, by relation ("the wife of X" reaches X) and by mention ("X struck Y" reaches Y). Each dossier opens with a list of same-topic groups across chapters | Plain code |
+| 6 | A same-detail dossier (rare words shared by claims of different entities) and a time and counts dossier | Plain code |
+| 7 | Sweep: find every contradiction, one call per batch of about 30,000 characters of dossiers | Large model |
+| 8 | Checks: writer's notes left in the text, repeated paragraphs, name spellings | Plain code |
+| 9 | Pairs to compare: what follows a change of state, a secret's later appearances, a retelling and its scene | Plain code |
+| 10 | One story pass: story order, versions, identities, threads, portraits and the list of issues | Large model |
+
+(v3) The story pass keeps every sweep flag as an issue unless quoted paragraphs show that
+the facts agree, and leaves out what it checked and found consistent. Unlike 4.4, the
+sweep and the story pass may read single paragraphs on demand (never the whole book,
+IX-6).
+
+(v3) **Principle: code finds candidates, models judge.** Code picks what to compare by
+names and by how rare words are in this book, with no word lists, so it does not depend
+on the language. The POC's plain checks still carry a short list of common words and
+note markers (as 8.1 does); product code keeps such lists out of candidate finding where
+it can. Instructions to models use placeholders only (cNN, "X", "Y"), never content from
+a real book.
+
 ## 7. What is refreshed when
 
 The full table. "Changed" means its fingerprint changed.
@@ -512,6 +578,13 @@ Contradictions that need reasoning across several facts (someone in two places o
 same night) are found the same way when the facts use the shared `where` property with
 story time; reasoning beyond that is out of scope for v1.
 
+(v3) **Change proposed to steps 1 and 2.** Pairing only facts with the same property missed
+contradictions stated under different properties (the cause of a death against the object
+used). The tested path replaces the narrow pairing with the dossier sweep and the pairs of
+6.7: code gathers everything about an entity, a shared topic or a rare detail, and the
+large model compares within it. A finding names the entity, the paragraphs, one line of
+explanation and a confidence. Step 3 stands.
+
 ### 9.2 One character, two names
 
 Beyond typos (8.7), a character may be called by two different full names in
@@ -524,6 +597,10 @@ scenes and answers: same character, different characters, or cannot tell. "Same
 character" becomes a point in Pending quoting both places, with "Use one name" as a
 suggestion. The answer is a decision, so a "different characters" never comes back. The
 gold index (15.3) seeds cases of this kind.
+
+(v3) Two characters may share a name. Before a clash between them is reported as an error,
+surname, role and family are checked, and a use that could be either is asked about. This
+is still a weak kind (15.3).
 
 ### 9.3 Wishes
 
@@ -663,6 +740,21 @@ first full Index about 1 to 3 $, a day of writing about 0.30 to 0.60 $. On a
 subscription (ChatGPT sign-in, Claude through Claude Code) the same tokens count against
 the plan's usage instead of money.
 
+(v3) **Cost per book, as measured in the proof of concept.** A full pass is one small call
+per chapter, one large call for the cast, one large call per sweep batch and one large
+story call. Code steps cost nothing.
+
+| Book | Small calls | Large calls | Dossiers swept |
+|---|---|---|---|
+| About 20,000 words (14 chapters, 108 entities) | 14 | 13 (cast, 11 batches, story) | 11 batches of about 30,000 characters |
+| About 110,000 words, earlier and lighter dossiers | one per chapter | about 12 (cast, about 10 batches, story) | about 300,000 characters |
+| 22 chapters, 2,358 paragraphs, 288 entities (word count not recorded) | 22 | 27 (cast, 25 batches, story) | 766,000 characters |
+
+(v3) Cost scales with the number of entities, not only with words: mention links copy a
+claim into several dossiers. The large-model estimate of 13.1 (about 100,000 tokens) is
+too low for this path; the sweep of the third book alone is roughly 200,000 input tokens
+(estimated from characters). Token use and money were not measured.
+
 ### 13.2 The monthly limit
 
 - The writer sets a monthly limit in Book settings, in tokens or, for pay-per-use, in
@@ -753,6 +845,54 @@ a fact the scene step misses is never compared. Both are measured, not assumed.
 
 These numbers are also how we choose the local model and the instructions.
 
+(v3) **Measured so far**, held-out first runs only (a book or novel not looked at before
+the run). The pipeline changed between rows, so rows are not directly comparable. Extras
+are issues beyond the planted ones, graded real / arguable / false.
+
+| Book and path | Planted contradictions found | Traps flagged | Extras |
+|---|---|---|---|
+| Published novel A, sweep only, early version | 7 of 20 | 0 of 3 | none |
+| Published novel B, sweep | 12 of 20 | 0 of 3 | 1 / 0 / 0 |
+| Published novel C, sweep | 15 of 20 | 0 of 3 | 2 / 0 / 1 |
+| Published novel C, full path | 18 of 20 | 0 of 3 | 11 / 3 / 5 |
+| Published novel D, sweep | 15 of 20 | 0 of 3 | 1 / 1 / 0 |
+| Published novel D, full path | 15 of 20 | 0 of 3 | 2 / 6 / 9 |
+| Published novel E (English, unknown to the model), full path, one call per chapter | 15 of 20 | 1 of 3 | 17 / 12 / 12 |
+| Trap novel, 19,000 words, full path, one call per chapter | 18 of 18 | 1 of 6 | 4 / 7 / 1 |
+
+(v3) Three other trap novels scored every planted case, not only contradictions:
+
+| Trap novel | Found / partial / missed | False alarms and extras |
+|---|---|---|
+| F (35 entries, 3 of them traps) | 29 / 4 / 1 | 1 false alarm on the key; 7 extras, 3 real, 4 false |
+| G (67 entries) | 55 / 9 / 3 | 1 extra, real, in the writer's list |
+| H (35 entries, 4 of them traps; structure and story steps only) | 30 / 1 / 0 | no trap flagged; 2 false alarms |
+
+(v3) Later re-runs of novels D and E and of the 19,000-word trap novel, after fixes, are
+not held out and are not listed. The targets above are not yet shown to be met: false
+points per 100 pages and fact accuracy were not measured, and the gold index was not made.
+
+(v3) **Weak kinds**: knowledge timing (who knows what, and when), retellings, trait
+reversals, names of minor relatives, and two characters with one name.
+
+(v3) **Variance.** One large-model call varies by about 2 of 20 either way, so a quality
+claim needs repeated runs; one run per book cannot tell 15 from 17.
+
+### 15.4 Proof method (v3)
+
+(v3) How a quality claim is proved:
+
+- Use public-domain books the model does not know: it must fail a self-quiz on the book.
+- An independent examiner plants errors (seeds) and traps (things that look like errors
+  and are not), and writes the key before the run.
+- Also use trap novels written blind by another model, with their keys.
+- Every claim rests on held-out books. A fix made after looking at a book's misses is
+  measured again on a new book.
+- Graders are blind: they see only the output and the key.
+- Issues beyond the key are graded real, arguable or false.
+- Instructions carry no content from any test book. Early runs that did were inflated and
+  do not count.
+
 ## 16. What other parts of Libreto get from it
 
 The Index is a package of its own (`libreto-index`), with no dependency on the app's
@@ -765,5 +905,18 @@ The app shows the Canon, search, Pending and the Prompter from these calls only.
 
 ## 17. Questions for the reviewer
 
-None new. The four questions of v1 were answered in the review and are now part of the
-text (8.3, 12, 4.3, 7).
+(v3) v2 added none: the four questions of v1 were answered in the review and are now part
+of the text (8.3, 12, 4.3, 7). v3 opens the ones below.
+
+### Open questions (v3)
+
+- (v3) **Batch size against cost.** Batches of 30,000 characters did better than 60,000 on
+  one book (measured together with another change), but the sweep is most of the large-model cost. Where is the balance, and can unchanged
+  batches be reused after an edit, so that growing step by step still equals a full pass
+  (IX-3, 6.3)?
+- (v3) **Long books.** Does one call per chapter hold for 400-page books with long
+  chapters, or must chapters be cut (3.2)? With chapters as the unit, what does a
+  one-paragraph edit cost?
+- (v3) **Local model.** Can a local model do the chapter call (dense claims and structure
+  card) well enough? Not tested.
+

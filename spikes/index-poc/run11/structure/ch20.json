@@ -1,0 +1,88 @@
+{"chapter": "c20",
+ "title": "# CHAPTER XX.",
+ "pov": "third person, close to Marion",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c20p001-c20p020", "mode": "real", "note": "Marion's spring recovery, the travellers' return, Bram's farewell talk, the drive to Rock Bottom"},
+  {"paras": "c20p021-c20p021", "mode": "memory", "note": "Marion recalls the night she fell over the cliff, told in dialogue with Bram"},
+  {"paras": "c20p022-c20p120", "mode": "real", "note": "Rock Bottom visit: the house, Gerty's offences, Coaltown trip, Emily's sketching and her account of Gerty"}
+ ],
+ "when": {"anchor": "'the last of April' (travellers return); 'a fall taken in the first days of June' (earlier); 'For a week or two' (into the visit); 'about six in the evening' (arrival day)",
+          "relative": ["The chapter happens after the late-April return and after Marion's spring recovery, because the text sets the return as 'the last of April' and the visit follows it; it runs through the first weeks of the visit, since 'For a week or two' ends the early period."]},
+ "names": [
+  {"name": "Marie", "who": "Marion", "para": "c20p049"},
+  {"name": "Gertrude", "who": "Gerty", "para": "c20p043"},
+  {"name": "Master Abraham", "who": "Bram", "para": "c20p014"},
+  {"name": "the housekeeper", "who": "Mrs. Van Alstine (housekeeper), a former housekeeper at Coaltown", "para": "c20p096"},
+  {"name": "Mrs. Van Alstine", "who": "unknown: used for Gerty (c20p113, Emily's speech) and for the former housekeeper (c20p095, c20p098)", "para": "c20p095"},
+  {"name": "Mother Van Alstine", "who": "unknown: Marion's and Gerty's mother, or Asahel's mother; the chapter does not settle it", "para": "c20p065"},
+  {"name": "Mr. Van Alstine", "who": "unknown: Gerty's husband Asahel, or a brother of Bram (c20p051 gives Bram as Mr. Van Alstine's brother)", "para": "c20p051"},
+  {"name": "Mr. and Mrs. Van Alstine", "who": "Father Van Alstine and his wife (the travellers)", "para": "c20p009"},
+  {"name": "Dr. Campbell", "who": "Doctor Campbell", "para": "c20p071"},
+  {"name": "Tom Landon", "who": "Tom Landon (implied to live at the parsonage, which is the minister's house)", "para": "c20p053"},
+  {"name": "the Overbeck little ones", "who": "Overbeck children", "para": "c20p104"}
+ ],
+ "reveals": [
+  {"para": "c20p094", "what": "Marion was born in Coaltown and her mother had hard times there, which Asahel did not know"},
+  {"para": "c20p111", "what": "Gerty's unkind speeches have made almost every lady in Rock Bottom her enemy, which is why there are few calls on Marion"},
+  {"para": "c20p115", "what": "Gerty's scandalous talk is repeated from one person to another; this is why the church did not call on Marion"}
+ ],
+ "knowledge": [
+  {"para": "c20p093", "who": "Asahel", "act": "does not know", "what": "that Marion was born in Coaltown ('Your native place!' ... 'What do you mean?')"},
+  {"para": "c20p111", "who": "Marion", "act": "learns", "what": "that Gerty has offended almost every lady in Rock Bottom"},
+  {"para": "c20p113", "who": "Emily", "act": "knows", "what": "Gerty talks badly about Emily's father"},
+  {"para": "c20p105", "who": "Gerty", "act": "knows", "what": "the private affairs of the villagers, which she talks about"},
+  {"para": "c20p011", "who": "Bram", "act": "knows", "what": "Marion's promise to make the visit, and that she goes because she promised"}
+ ],
+ "secrets": [
+  {"para": "c20p101", "what": "Marion's private struggle to forgive Gerty, alone in her room", "seen_by": ["Marion"]},
+  {"para": "c20p102", "what": "Marion's private prayer for help to forgive Gerty", "seen_by": ["Marion"]}
+ ],
+ "states": [
+  {"para": "c20p009", "who": "Harry", "change": "recovers (is himself again)"},
+  {"para": "c20p075", "who": "Bram", "change": "leaves Rock Bottom the morning after Marion arrives"},
+  {"para": "c20p003", "who": "Marion", "change": "improves in spring after a winter of confinement"}
+ ],
+ "recalls": [
+  {"para": "c20p021", "who": "Marion", "of": "the night she fell over the cliff, when she and Bram talked", "says": "Marion calls herself a goose for what she then said; Bram recalls it was a Wednesday night and that she was patient with her"},
+  {"para": "c20p095", "who": "Gerty", "of": "the former housekeeper's move from Coaltown into service", "says": "Mrs. Van Alstine went from here to be cook or nurse to 'your mother'; Marion corrects it to housekeeper"},
+  {"para": "c20p116", "who": "Marion", "of": "life at Holford and in the valley", "says": "everybody was sociable at Holford, and Aunt Barbara was a great favourite"}
+ ],
+ "threads": [
+  {"para": "c20p010", "act": "opens", "what": "Marion's promise to make Gerty a long visit"},
+  {"para": "c20p060", "act": "opens", "what": "Asahel's worry about the iron business"},
+  {"para": "c20p101", "act": "opens", "what": "Marion's resolve to give Gerty a present of equal value"},
+  {"para": "c20p094", "act": "opens", "what": "Marion's birth in Coaltown and her mother's hard times there"},
+  {"para": "c20p102", "act": "opens", "what": "Gerty's insult to Marion's mother, which Marion has not forgiven"},
+  {"para": "c20p120", "act": "opens", "what": "the sketch Marion made for Asahel"},
+  {"para": "c20p103", "act": "closes", "what": "Marion's struggle to forgive Gerty, settled after prayer"},
+  {"para": "c20p003", "act": "closes", "what": "Marion's winter illness, settled by her spring recovery"}
+ ],
+ "unshown": [
+  {"para": "c20p021", "what": "the night Marion fell over the cliff, referred to as already past"},
+  {"para": "c20p009", "what": "the travellers' long rest and Harry's illness, referred to as already past"},
+  {"para": "c20p003", "what": "the fall in early June that kept Marion down all winter"},
+  {"para": "c20p008", "what": "Marion's school days with Miss Oliver, referred to as past"}
+ ],
+ "voice": [
+  {"who": "Marion", "traits": "plain, lively, good-humoured; quotes scripture; 'I assure you', 'Honestly'; self-mocking ('What a goose I was!')"},
+  {"who": "Gerty", "traits": "sweetly barbed; 'I assure you', 'I never bear malice', 'I say my say, and that is the end of it'; uses 'dreadfully' and mock-kindness"},
+  {"who": "Bram", "traits": "blunt and warm; 'Honestly, now'; teases and worries; calls Marion 'Marie' in narration"},
+  {"who": "Emily", "traits": "earnest, blushing, halting; 'I have wanted to tell you this, though it doesn't seem just the thing'"},
+  {"who": "Asahel", "traits": "spare, patient; few words"},
+  {"who": "Uncle Duncan", "traits": "quotes scripture in a low voice"},
+  {"who": "Frank", "traits": "naive about botany; 'in whose mind ignorance of botany implied ignorance of all things worth knowing'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c20p095", "what": "Gerty asks Asahel about 'your mother' and then Marion's mother is said to have had hard times in the same town; the housekeeper's employer is unclear (Asahel's mother or Marion's)"},
+  {"para": "c20p113", "what": "'Mrs. Van Alstine' is used for Gerty here, but for a former housekeeper at c20p095 and c20p098; same name, two people"},
+  {"para": "c20p051", "what": "Gerty calls Bram 'Mr. Van Alstine's brother', but 'Mr. Van Alstine' is not clearly Asahel; kinship between Marion, Gerty, Bram, Asahel and the 'Father'/'Mother Van Alstine' is not settled here"},
+  {"para": "c20p067", "what": "'Father Van Alstine' is used for the furniture buyer and for Asahel's father; Gerty's and Marion's father are not clearly distinguished"},
+  {"para": "c20p106", "what": "Emily is placed among Mrs. Landon's daughters only by implication"},
+  {"para": "c20p113", "what": "Emily says 'It is no thanks to her that we are here now' without saying why; Emily's family's reason for being in Rock Bottom is not given"},
+  {"para": "c20p028", "what": "The chapter says the rapid makes the place less healthy, but gives no other health detail"},
+  {"para": "c20p003", "what": "'a fall taken in the first days of June' is a past event whose place and cause are not stated in this chapter"},
+  {"para": "c20p116", "what": "Marion says she has lived only at Holford and in the valley, yet she was born in Coaltown (c20p094); the text does not reconcile this"}
+ ]
+}

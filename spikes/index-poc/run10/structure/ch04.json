@@ -1,0 +1,86 @@
+{"chapter": "c04", "title": "# IV",
+ "pov": "tercera persona, narrador omnisciente; la mirada sigue sobre todo a Octavio, pero entra también en los pensamientos de la condesa Laura (c04p006)",
+ "pov_slips": [
+  {"para": "c04p006", "what": "pensamientos íntimos de la condesa: su pasado, la «voz maldita» que oye, su deseo de reposo"},
+  {"para": "c04p051", "what": "el narrador traduce lo que Octavio «dibuja» en sus ojos y reflexiona sobre la psicología de sus temperamentos"},
+  {"para": "c04p100", "what": "el narrador sabe que D. Primitivo descubre que Pedro no tocó el cuadro de lechugas y que el procurador calla la noticia"}
+ ],
+ "segments": [
+  {"paras": "c04p001-c04p005", "mode": "real", "note": "llegada a la pomarada, tarde de junio a las cuatro; descripción del valle y de la Peña Mayor"},
+  {"paras": "c04p006", "mode": "memory", "note": "recuerdos de Laura desde el balcón de niña y su deseo de subir a la Peña Mayor («ella hubiera querido volar»); el tiempo se mueve entre remotos y recientes"},
+  {"paras": "c04p007-c04p109", "mode": "real", "note": "escena presente: el paseo, el zorro quemado, el desmayo de Octavio y la despedida; sin marcas de sueño, deseo o carta"}
+ ],
+ "when": {"anchor": "«Eran las cuatro de la tarde de un día del mes de Junio» (c04p003); «la noche se viene encima» (c04p093); «mañana pasaré a verle en su rectoral» (c04p101)",
+  "relative": ["ocurre en la misma tarde que ch03, después de la visita en el comedor, cuando los condes salen a la pomarada («vamos á dar una vuelta por la pomarada», c03p143); termina de noche, cuando los vecinos vuelven a Vegalora"]},
+ "names": [
+  {"name": "el licenciado Velasco de la Cueva", "who": "D. Juan Crisóstomo Álvarez Velasco de la Cueva, letrado de Vegalora", "para": "c04p002"},
+  {"name": "la condesa / Laura", "who": "la condesa de Trevia (Laura), esposa del conde", "para": "c04p006"},
+  {"name": "miss Florencia", "who": "el aya de los niños", "para": "c04p008"},
+  {"name": "el señorito Octavio", "who": "Octavio Rodríguez, hijo de D. Baltasar", "para": "c04p010"},
+  {"name": "D. Primitivo", "who": "procurador del juzgado, horticultor", "para": "c04p024"},
+  {"name": "Pedro", "who": "joven moreno, criado o hortelano del conde, cazador de zorros; a quien D. Primitivo dio la semilla de las lechugas", "para": "c04p025"},
+  {"name": "Canelo", "who": "perro de Pedro", "para": "c04p056"},
+  {"name": "el tío Bonifacio", "who": "dueño de la mata donde el zorro cazó gallinas; vecino, no aparece", "para": "c04p067"},
+  {"name": "el zorro / caballerito", "who": "el zorro cazado por Pedro; animal, no persona", "para": "c04p070"},
+  {"name": "D. Álvaro", "who": "unknown (dueño de una casa solariega desde la que también se ven las montañas; la condesa lo recuerda en c04p006)", "para": "c04p006"},
+  {"name": "el señor cura", "who": "cura de la Segada, sin nombre en este capítulo", "para": "c04p071"},
+  {"name": "D. Marcelino", "who": "tendero de Vegalora, anfitrión de la noche", "para": "c04p094"},
+  {"name": "la Peña Mayor", "who": "lugar: montaña del valle; no es persona", "para": "c04p004"}
+ ],
+ "reveals": [
+  {"para": "c04p008", "what": "una voz susurra a la condesa que «ha agraviado a miss Florencia»: alguien conoce un agravio que la condesa cometió contra el aya, y ese agravio no se muestra en este capítulo"},
+  {"para": "c04p022", "what": "Octavio conoce de memoria el vestido de la condesa en el baile de los duques de Hernán Pérez: la sigue desde los salones, no sólo desde Vegalora"},
+  {"para": "c04p100", "what": "Pedro no había tocado el cuadro de lechugas, así que D. Primitivo se equivocó al culparle: el procurador oculta su error y no se sabe quién espigó las lechugas"}
+ ],
+ "knowledge": [
+  {"para": "c04p008", "who": "la condesa", "act": "learns", "what": "que ha agraviado a miss Florencia; se estremece al oírlo"},
+  {"para": "c04p013", "who": "la condesa", "act": "knows", "what": "su espíritu ha vivido once años «entre el cielo y el infierno» y oye una voz que la atormenta"},
+  {"para": "c04p016", "who": "la condesa", "act": "knows", "what": "no puede ir a Madrid porque sus padres sólo tienen a ella como hija"},
+  {"para": "c04p022", "who": "Octavio", "act": "knows", "what": "conoce los detalles del vestido de la condesa en un baile en Madrid, por las revistas de salones de La Época"},
+  {"para": "c04p025", "who": "D. Primitivo", "act": "knows", "what": "él mismo dio la semilla a Pedro y ayudó a plantar las lechugas"},
+  {"para": "c04p030", "who": "D. Primitivo", "act": "acts on", "what": "decide que Pedro hizo algo en el cuadro y le pedirá cuentas"},
+  {"para": "c04p072", "who": "Pedro", "act": "knows", "what": "sabe que el cura le pedía ayuda en la huerta y no la prestó, porque estaba con las cuentas"},
+  {"para": "c04p074", "who": "Pedro", "act": "knows", "what": "entiende las indirectas del cura sobre su conveniencia"},
+  {"para": "c04p100", "who": "D. Primitivo", "act": "learns", "what": "que Pedro no había tocado el cuadro de lechugas; calla la noticia"},
+  {"para": "c04p096", "who": "Octavio", "act": "knows", "what": "sabe que la condesa le causa una impresión demasiado placentera y que debe evitarla"},
+  {"para": "c04p099", "who": "la condesa", "act": "knows", "what": "ve en Octavio un cortesano perfecto y se lo dice con ironía"},
+  {"para": "c04p095", "who": "Octavio", "act": "learns", "what": "ve que la condesa lleva el clavel que él le dio, en la boca"}
+ ],
+ "threads": [
+  {"para": "c04p008", "act": "opens", "what": "¿quién se acercó a la condesa y le susurró el agravio a miss Florencia? (una sombra que vuelve al grupo)"},
+  {"para": "c04p013", "act": "opens", "what": "la voz maldita que la condesa siempre oye en los oídos, sin explicar"},
+  {"para": "c04p016", "act": "opens", "what": "la posible estancia de Octavio o de la condesa en Madrid, aplazada"},
+  {"para": "c04p025", "act": "opens", "what": "por qué espigaron las lechugas; D. Primitivo jura que «ahí hay algún misterio»"},
+  {"para": "c04p033", "act": "opens", "what": "la magnolia y las gotas de agua que caen sobre la condesa (objeto descrito con cuidado)"},
+  {"para": "c04p054", "act": "opens", "what": "el clavel mordido que Octavio ofrece a la condesa (objeto descrito con cuidado)"},
+  {"para": "c04p071", "act": "opens", "what": "el cura habla de Pedro como un muchacho en el que el conde puede confiar: una recomendación en marcha"},
+  {"para": "c04p101", "act": "opens", "what": "el cura visitará a los condes en la rectoral, y Octavio promete volver a la casa de los condes"},
+  {"para": "c04p067", "act": "closes", "what": "el zorro que se comía las gallinas de tío Bonifacio: Pedro lo cazó y el conde lo quemó (c04p092)"},
+  {"para": "c04p092", "act": "closes", "what": "el zorro muere en la hoguera y no queda más que ceniza"},
+  {"para": "c04p100", "act": "closes", "what": "la acusación de D. Primitivo contra Pedro por las lechugas queda desmentida"}
+ ],
+ "unshown": [
+  {"para": "c04p008", "what": "el agravio cometido por la condesa contra miss Florencia: no se muestra en el capítulo"},
+  {"para": "c04p013", "what": "los once años de agitación de la condesa, con el cielo y el infierno, que no se cuentan"},
+  {"para": "c04p022", "what": "el baile de los duques de Hernán Pérez, mencionado como ya conocido por ambos"},
+  {"para": "c04p033", "what": "«el mundo del espíritu» de la conversación previa, ya dicho por Octavio"},
+  {"para": "c04p095", "what": "el clavel de Octavio, que la condesa recibió (dado en c04p054) y lleva en la boca"}
+ ],
+ "voice": [
+  {"who": "Octavio", "traits": "retórica galante y afectada; galicismos (_nuances_, _soirées_, _surah_, _pouffs_); habla en metáforas y se turba con puntos suspensivos"},
+  {"who": "la condesa / Laura", "traits": "frases cortas y corteses («Mil gracias», «Con mucho gusto»); ironía seca («Hubiera pasado sin su bendición perfectamente»)"},
+  {"who": "D. Primitivo", "traits": "grito y exclamación («¡Si no lo viese por mis ojos!»); preguntas retóricas repetidas; desprecia al de enfrente («No diga usted tonterías, D. Juan»)"},
+  {"who": "el licenciado Velasco de la Cueva", "traits": "timidísimo: habla poco; alguna vez se atreve con una suposición («Tal vez la lluvia...») y responde «¡Perfectamente!»"},
+  {"who": "el cura", "traits": "rodea sus frases de halagos y reproches a la vez («Señor conde, tiene usted una alhaja en este muchacho»); repite y ríe"},
+  {"who": "Pedro", "traits": "brevísimo, respetuoso, con las frases justas («Señor conde, fuí á matar un zorro»; «Es que entiendo bien las indirectas»)"},
+  {"who": "el conde", "traits": "casi sin palabras: ríe, sonríe ante el zorro y le habla al animal («Hola, caballerito»)"},
+  {"who": "D. Marcelino", "traits": "cortesías repetidas («Pase usted, D. Octavio»); ironía de tendero en la puerta («¿No ve usted qué amigos son de la claridad en mi casa?»)"},
+  {"who": "miss Florencia", "traits": "grave; sólo señas y silencios; no habla en el capítulo"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c04p025", "what": "D. Primitivo dice que él mismo ayudó a Pedro a plantar las lechugas una tarde entera; en c04p100 se sabe que Pedro no tocó el cuadro; la contradicción no se explica"},
+  {"para": "c04p101", "what": "la despedida no dice quién habla («Adiós, señor cura...»); el hablante no se nombra"},
+  {"para": "c04p008", "what": "la voz que susurra el agravio no se identifica, y el narrador tampoco dice quién se aleja («una sombra»)"},
+  {"para": "c04p048", "what": "miss Florencia aparece aquí por primera vez con su nombre; en el capítulo anterior era «la institutriz» y «el aya»"}
+ ]}
