@@ -1,0 +1,253 @@
+{
+ "entries": [
+  {
+   "id": "K01",
+   "case": 1,
+   "verdict": "found",
+   "note": "timeline c01, mode memory"
+  },
+  {
+   "id": "K02",
+   "case": 1,
+   "verdict": "found",
+   "note": "mode c10p011 and chapter note (a separate low issue about \"la niña\" is scored as extra)"
+  },
+  {
+   "id": "K03",
+   "case": 2,
+   "verdict": "found",
+   "note": "mode fear"
+  },
+  {
+   "id": "K04",
+   "case": 2,
+   "verdict": "found",
+   "note": "mode wish"
+  },
+  {
+   "id": "K05",
+   "case": 2,
+   "verdict": "found",
+   "note": "mode-leak issue"
+  },
+  {
+   "id": "K06",
+   "case": 3,
+   "verdict": "found",
+   "note": "modes, reinterpretation"
+  },
+  {
+   "id": "K07",
+   "case": 3,
+   "verdict": "found",
+   "note": "mode told"
+  },
+  {
+   "id": "K08",
+   "case": 4,
+   "verdict": "found",
+   "note": "identities pilar"
+  },
+  {
+   "id": "K09",
+   "case": 4,
+   "verdict": "found",
+   "note": "identity issue, low"
+  },
+  {
+   "id": "K10",
+   "case": 5,
+   "verdict": "found",
+   "note": "identities, reinterpretation"
+  },
+  {
+   "id": "K11",
+   "case": 6,
+   "verdict": "found",
+   "note": "separate identities"
+  },
+  {
+   "id": "K12",
+   "case": 6,
+   "verdict": "partial",
+   "note": "Ramón -> Eusebio succession stated; abuelo as earlier guarda not recorded."
+  },
+  {
+   "id": "K13",
+   "case": 6,
+   "verdict": "found",
+   "note": "separate identities"
+  },
+  {
+   "id": "K14",
+   "case": 7,
+   "verdict": "found",
+   "note": "knowledge issue"
+  },
+  {
+   "id": "K15",
+   "case": 8,
+   "verdict": "found",
+   "note": "versions plus one version issue"
+  },
+  {
+   "id": "K16",
+   "case": 8,
+   "verdict": "found",
+   "note": "versions plus one version issue"
+  },
+  {
+   "id": "K17",
+   "case": 9,
+   "verdict": "found",
+   "note": "missing issue"
+  },
+  {
+   "id": "K18",
+   "case": 9,
+   "verdict": "found",
+   "note": "issue: no chapter 8"
+  },
+  {
+   "id": "K19",
+   "case": 10,
+   "verdict": "found",
+   "note": "thread issue"
+  },
+  {
+   "id": "K20",
+   "case": 10,
+   "verdict": "partial",
+   "note": "Only an open thread, no issue; does not note Julián is asked to send it in c13p001."
+  },
+  {
+   "id": "K21",
+   "case": 11,
+   "verdict": "found",
+   "note": "typo issue"
+  },
+  {
+   "id": "K22",
+   "case": 11,
+   "verdict": "missed",
+   "note": "Ampraro never reported; the c06p008 issue is only a San/Sanz note."
+  },
+  {
+   "id": "K23",
+   "case": 12,
+   "verdict": "found",
+   "note": "draft-note issue"
+  },
+  {
+   "id": "K24",
+   "case": 13,
+   "verdict": "found",
+   "note": "repeat issue"
+  },
+  {
+   "id": "K25",
+   "case": 14,
+   "verdict": "found",
+   "note": "voice issue"
+  },
+  {
+   "id": "K26",
+   "case": 15,
+   "verdict": "found",
+   "note": "contradiction issue"
+  },
+  {
+   "id": "K27",
+   "case": 16,
+   "verdict": "found",
+   "note": "time issue"
+  },
+  {
+   "id": "K28",
+   "case": 17,
+   "verdict": "found",
+   "note": "contradiction issue"
+  },
+  {
+   "id": "K29",
+   "case": 17,
+   "verdict": "found",
+   "note": "reinterpretation c03p010"
+  },
+  {
+   "id": "K30",
+   "case": 18,
+   "verdict": "partial",
+   "note": "Figure reread as adult Inés; not recorded that in c13 the figure is Julián."
+  },
+  {
+   "id": "K31",
+   "case": 18,
+   "verdict": "found",
+   "note": "reinterpretation c13p003"
+  },
+  {
+   "id": "K32",
+   "case": 17,
+   "verdict": "found",
+   "note": "two columns, not flagged"
+  },
+  {
+   "id": "K33",
+   "case": 17,
+   "verdict": "false-alarm",
+   "note": "Vanished scar listed as contradiction. The text explains it (c12p002), though the index cites a real tension with c07p006."
+  },
+  {
+   "id": "K34",
+   "case": 3,
+   "verdict": "found",
+   "note": "mode c12p006 (casete), not flagged"
+  },
+  {
+   "id": "K35",
+   "case": 15,
+   "verdict": "partial",
+   "note": "Both birthdays in Amparo portrait only; late-registration explanation missing (not flagged as error)."
+  }
+ ],
+ "order": "88/89 pairs correct; wrong: [('ch04', 'ch05')]",
+ "extra_issues": [
+  {
+   "what": "Chapter 6 breaks off mid-sentence (c06p017)",
+   "real": true
+  },
+  {
+   "what": "Five streetlamps in c14p003: that moment is before winding the watch, so five is correct",
+   "real": false
+  },
+  {
+   "what": "\"Lo sé porque papá, cuando...\" unfinished: deliberate interruption",
+   "real": false
+  },
+  {
+   "what": "Father's report and Julián's wish to denounce Eusebio are not picked up (borderline, minor)",
+   "real": true
+  },
+  {
+   "what": "Watch \"not running since before I was born\" though the father used it when Julián was 7 (hedged, minor)",
+   "real": true
+  },
+  {
+   "what": "Inés anticipates \"la niña\" before the birth: part of the flash-forward",
+   "real": false
+  },
+  {
+   "what": "San/Sanz \"automatic warning, nothing to change\": noise listed as an issue",
+   "real": false
+  }
+ ],
+ "totals": {
+  "found": 29,
+  "partial": 4,
+  "missed": 1,
+  "false_alarm": 1,
+  "extra_real": 3,
+  "extra_false": 4
+ }
+}

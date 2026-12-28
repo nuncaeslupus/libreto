@@ -1,0 +1,57 @@
+{"chapter": "c05", "title": "5. Lo que podría pasar",
+ "pov": "first person: la narradora (sin nombre; por las dos columnas y la casa azul, probablemente la narradora de c03; la escena de la cena la escribe ella)",
+ "pov_slips": [
+  {"para": "c05p005", "what": "La narradora sabe que Clara 'sin saber' ha cruzado por el medio de la mesa: lo que Clara no sabe lo sabe solo la narradora, que escribe"}
+ ],
+ "segments": [
+  {"paras": "c05p001", "mode": "fear", "note": "escena del puente que la narradora ve 'cada vez que llueve': el hermano cae al río; se marca como miedo en c05p002 ('no es un recuerdo sino un miedo')"},
+  {"paras": "c05p002", "mode": "fear", "note": "la narradora se dice que nada de esto ha pasado; Julián está en el taller"},
+  {"paras": "c05p003", "mode": "wish", "note": "'el otro invento, el bueno': la cena de Navidad con el padre vivo y el hermano con armónica"},
+  {"paras": "c05p004", "mode": "imagined", "note": "la escena de la cena no existe en sus columnas; la escribe 'porque me descansa' y la tacha o se propone tacharla"},
+  {"paras": "c05p005", "mode": "real", "note": "Clara lee por encima del hombro: 'un personaje'; ocurre una tarde en el presente de la escritura"},
+  {"paras": "c05p006", "mode": "real", "note": "reflexión presente: las cuentas del río; el miedo a que las correcciones se reclamen"}
+ ],
+ "when": {"anchor": "'la última hora de la tarde'; 'veintiséis años' (desde la riada, en el pretil); 'Es Navidad' (escena deseada); 'una tarde' (Clara); 'el invierno' (las cuentas)", "relative": ["La escena del puente es un miedo sobre el presente (el río crecido, la lluvia): no ocurre.", "La cena de Navidad es un deseo que la narradora marca como invento; ocurre en un momento que no existe en ninguna de sus dos columnas.", "La lectura de Clara ocurre después de la escritura de la cena ('una tarde escribiendo esta escena')."]},
+ "names": [
+  {"name": "alguien con impermeable amarillo", "who": "unknown", "para": "c05p001"},
+  {"name": "el señor del pelo blanco", "who": "el padre (en la cena deseada)", "para": "c05p005"},
+  {"name": "el crío", "who": "Julián (llamado 'crío' por el padre en la cena deseada)", "para": "c05p003"},
+  {"name": "el personaje", "who": "el padre en la cena deseada", "para": "c05p005"}
+ ],
+ "reveals": [
+  {"para": "c05p004", "what": "La narradora confiesa que la cena de Navidad con el padre vivo no existe en ninguna de sus dos columnas: es una escena inventada, no una tercera versión. Cambia cómo se lee la armonica y el padre en c03p010."},
+  {"para": "c05p006", "what": "La narradora cree que el río hizo trampas la noche de la riada (correcciones), y que las correcciones de la familia podrían reclamarse: sugiere que hay más de un tiempo o versión en juego."}
+ ],
+ "knowledge": [
+  {"para": "c05p002", "who": "la narradora (sin nombre)", "act": "knows", "what": "sabe que la escena del puente es un miedo, no un recuerdo; se repite en voz alta que no ha pasado"},
+  {"para": "c05p005", "who": "Clara", "act": "does not know", "what": "no sabe que la figura del señor del pelo blanco es un personaje que la narradora escribe; cree que se parece a Julián"},
+  {"para": "c05p006", "who": "la narradora (sin nombre)", "act": "does not know", "what": "no sabe si las correcciones del río pueden reclamarse"},
+  {"para": "c05p003", "who": "el padre de la narradora", "act": "knows", "what": "sabe que en esta casa nadie ha sabido tocar nada, y lo dice a Julián"}
+ ],
+ "threads": [
+  {"para": "c05p001", "act": "opens", "what": "el impermeable amarillo en la farola que 'solo cuenta' (¿qué cuenta?)"},
+  {"para": "c05p003", "act": "opens", "what": "la armónica que el padre da al 'crío que venga' (un niño por llegar)"},
+  {"para": "c05p006", "act": "opens", "what": "si las correcciones de la familia (el río, las cuentas) se pueden reclamar"},
+  {"para": "c05p004", "act": "closes", "what": "la cena de Navidad como posible tercera columna: queda descartada"}
+ ],
+ "unshown": [
+  {"para": "c05p003", "what": "'Para el crío que venga': un hijo que todavía no existe; no mostrado"},
+  {"para": "c05p005", "what": "'alguien que en su mundo no llegó a viejo': referencia a una muerte no mostrada"}
+ ],
+ "voice": [
+  {"who": "la narradora (sin nombre)", "traits": "reflexiva y literaria; se ironiza ('Para compensar me concedo de vez en cuando el otro invento, el bueno'); lenguaje de cuentas y de contabilidad ('echando cuentas', 'columnas', 'libro de registro')"},
+  {"who": "el padre de la narradora", "traits": "gruñón y bromista ('quejándose de que el cordero está crudo, que no lo está'); frases de sentencia ('que en esta casa nadie ha sabido tocar nada')"},
+  {"who": "Clara", "traits": "amable y despreocupada ('se ríe', 'se fue a tender la ropa, tan tranquila')"},
+  {"who": "Julián", "traits": "callado en la escena; sopla la armónica"}
+ ],
+ "draft": [
+  {"para": "c05p004", "what": "Nota de trabajo: la escena de la cena está escrita pero marcada para tachar ('la tacho después, o me propongo tacharla')"},
+  {"para": "c05p005", "what": "'escribiendo esta escena, la buena': la narradora escribe la escena en un cuaderno que Clara puede leer"}
+ ],
+ "oddities": [
+  {"para": "c05p001", "what": "En la escena del miedo Julián aparece con serrín en las cejas, lo mismo que el hombre de c03p008; aquí es imagen de miedo, no hecho."},
+  {"para": "c05p003", "what": "El padre llama 'crío' a Julián, que tiene treinta y tres años (c02p001): el apodo es del padre en la escena deseada, o se refiere a un hijo por llegar; ambiguo."},
+  {"para": "c05p003", "what": "El padre aparece vivo con el pelo blanco en la cena, pero c02p004 y c04 dicen que el padre murió en la riada: incompatible con el canon, la narradora lo marca como invento."},
+  {"para": "c05p005", "what": "Clara 'se parecía mucho a Julián': el personaje del padre se parece a Julián, lo que podría indicar que la narradora mezcla a los dos en la escena."},
+  {"para": "c05p002", "what": "La narradora 'guarda dos pasados' y no puede confundir lo temido con lo ocurrido: la distinción se formula en primera persona, pero el texto no dice cuál de los dos pasados es el real."}
+ ]}

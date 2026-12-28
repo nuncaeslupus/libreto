@@ -1,0 +1,57 @@
+{"chapter": "c04", "title": "4. La carta del maestro",
+ "pov": "first person: el narrador (sin nombre en el capítulo; por el contexto (Clara, Inés, 'mi padre' Ramón, el taller) es probablemente Julián Arnau de c02, pero el texto no lo nombra)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c04p001-c04p002", "mode": "real", "note": "el narrador sube al desván a por la cuna; encuentra la caja de zapatos"},
+  {"paras": "c04p003", "mode": "letter", "note": "carta de don Eusebio a 'Estimada Amparo', citada entera: 'La copio tal cual'"},
+  {"paras": "c04p004-c04p006", "mode": "memory", "note": "recuerdos de la infancia ('Me acuerdo más del Grajo'; 'De don Eusebio me acuerdo bien')"},
+  {"paras": "c04p007", "mode": "told", "note": "cuento de la abuela Remedios sobre el agua y el hijo devuelto; la narradora lo marca como cuento ('Era un cuento')"},
+  {"paras": "c04p008-c04p013", "mode": "real", "note": "presente: Inés lee la carta, la noche con Clara, la llave en el cajón del aparador"}
+ ],
+ "when": {"anchor": "'la noche de la desgracia' (la riada); 'a las diez'; 'al mes siguiente'; 'Por la noche' (el día de la carta)", "relative": ["La carta describe la noche de la desgracia (la riada), que es anterior a la fecha de la carta y del reencuentro en el desván.", "Don Eusebio sustituyó a Ramón al mes siguiente de la desgracia, así que el relevo es posterior a la noche y anterior al presente.", "El cuento de la abuela Remedios es anterior a su muerte ('que en paz descanse')."]},
+ "names": [
+  {"name": "el maestro", "who": "don Eusebio", "para": "c04p002"},
+  {"name": "el Grajo", "who": "unknown", "para": "c04p006"},
+  {"name": "la mujer del cuento", "who": "unknown", "para": "c04p007"},
+  {"name": "el furtivo", "who": "el Grajo (según los mayores)", "para": "c04p006"},
+  {"name": "Amparo", "who": "unknown (destinataria de la carta; no se dice que sea la madre)", "para": "c04p003"}
+ ],
+ "reveals": [
+  {"para": "c04p003", "what": "Según la carta, el padre (Ramón) estaba bebido y no cerró a tiempo las compuertas: la riada no fue solo mala suerte. Cambia el sentido de 'buscando a un hijo' (c02p004, c03p010): quizá salió a buscar un hijo por culpa propia."},
+  {"para": "c04p007", "what": "El cuento del agua: a la mujer le devuelven un hijo a cambio de 'otro de la casa'. Puede anticipar que alguien de la familia es el que se queda, lo que reinterpreta la desaparición de Julián en c01 y el cambio de versión en c03."}
+ ],
+ "knowledge": [
+  {"para": "c04p003", "who": "don Eusebio", "act": "knows", "what": "sabe que Ramón estaba bebido y no cerró las compuertas; y lo ha callado"},
+  {"para": "c04p009", "who": "Inés", "act": "does not know", "what": "dice que la carta es mentira; sin pruebas"},
+  {"para": "c04p011", "who": "Inés", "act": "knows", "what": "sabe algo que su padre le dijo ('Lo sé porque papá, cuando...') y no lo dice"},
+  {"para": "c04p012", "who": "Clara", "act": "knows", "what": "cree que un hombre bebido no puede cerrar las compuertas; no lo sabe con seguridad"},
+  {"para": "c04p013", "who": "el narrador (sin nombre)", "act": "does not know", "what": "no sabe para qué es la llave 'Desván 2'; la prueba en todas las cerraduras sin éxito"}
+ ],
+ "threads": [
+  {"para": "c04p003", "act": "opens", "what": "la acusación de Eusebio: ¿estaba Ramón bebido y no cerró las compuertas?"},
+  {"para": "c04p011", "act": "opens", "what": "la frase cortada de Inés: 'Lo sé porque papá, cuando...'"},
+  {"para": "c04p007", "act": "opens", "what": "el cuento del agua y el otro hijo de la casa"},
+  {"para": "c04p006", "act": "opens", "what": "el Grajo, el hombre de la presa que se lleva a los niños que cruzan el puente solos"},
+  {"para": "c04p013", "act": "opens", "what": "la llave 'Desván 2' que no abre ninguna cerradura"}
+ ],
+ "unshown": [
+  {"para": "c04p004", "what": "'Don Eusebio fue quien lo sustituyó de guarda... al mes siguiente': el relevo no se muestra, sólo se cuenta"},
+  {"para": "c04p005", "what": "'A mí me ataba la mano': la escena del colegio ya mostrada en c02p002, aquí sólo recordada"}
+ ],
+ "voice": [
+  {"who": "el narrador (sin nombre)", "traits": "frases cortas y secas; 'A ver.' (muletilla también de c02); precisión numérica (catorce, once); no adorna"},
+  {"who": "don Eusebio", "traits": "carta formal y culpabilizante, con cortesía y tono de confesión ('me cuesta escribirle esto', 'No pido nada')"},
+  {"who": "la abuela Remedios", "traits": "cuento oral, sin levantar la voz, con moraleja doméstica ('hijos míos'); 'con ella todo acababa en que había que irse a dormir'"},
+  {"who": "Inés", "traits": "frases cortadas y tajantes ('Esto es mentira'; 'Lo sé porque papá, cuando...')"},
+  {"who": "Clara", "traits": "respuestas prácticas y secas ('y que me durmiera')"}
+ ],
+ "draft": [
+  {"para": "c04p011", "what": "Frase cortada: 'Lo sé porque papá, cuando...' y luego 'se calló en seco': el texto no completa la idea."}
+ ],
+ "oddities": [
+  {"para": "c04p001", "what": "El desván tiene catorce escalones; en c02p005 los catorce escalones son del sobrado. Mismo número, dos espacios distintos (desván y sobrado): puede ser el mismo lugar con dos nombres o una confusión."},
+  {"para": "c04p003", "what": "Carta sin fecha ni firma nombrada más que 'don Eusebio' en la última línea; la destinataria 'Amparo' no se identifica como la madre del narrador (c04p001)."},
+  {"para": "c04p004", "what": "Eusebio sustituye al padre como guarda, pero c02p004 dice que el padre murió en la riada: el relevo al mes siguiente implica que el padre ya no estaba."},
+  {"para": "c04p013", "what": "La llave etiquetada 'Desván 2' se encuentra en el cajón del aparador (c01p008), y el desván no tiene cerradura (c01p008): su utilidad sigue sin explicarse."},
+  {"para": "c04p010", "what": "'Tenías doce años' dirigido a Inés (que tenía doce años en la riada): coherente con que Inés sea mayor que el narrador de c02 (siete años), pero no se nombra su edad en otra parte."}
+ ]}

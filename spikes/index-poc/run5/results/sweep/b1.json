@@ -1,0 +1,20 @@
+[
+ {
+  "entity": "julian",
+  "paras": [
+   "c02p002",
+   "c09p001"
+  ],
+  "what": "Julián es zurdo, pero dice que la derecha es la única mano con la que sabe hacer algo.",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c06p009",
+   "c11p001"
+  ],
+  "what": "Clara está de ocho semanas hacia San Juan (nacería hacia febrero), pero la niña nace a término a mediados de agosto.",
+  "confidence": "high"
+ }
+]

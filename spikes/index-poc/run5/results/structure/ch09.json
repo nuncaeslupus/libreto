@@ -1,0 +1,60 @@
+{"chapter": "c09", "title": "9. Obra",
+ "pov": "first person: Julain (el hermano de Inés; narrador en presente, sin nombre en el texto salvo cuando Inés lo llama 'Julain')",
+ "pov_slips": [
+  {"para": "c09p012", "what": "Julain recuerda algo de la noche de la riada que dice que nadie le ha contado; lo que recuerda (la manga amarilla que apretaba con el puño) coincide con la escena de c07p005, que él no podía haber visto desde fuera"}
+ ],
+ "segments": [
+  {"paras": "c09p001-c09p013", "mode": "real", "note": "narración en presente de hechos recientes, sin marcas de sueño ni de deseo; la única parte que se pone en tono de recuerdo es c09p011-c09p012 (el puente y la noche de la riada)"}
+ ],
+ "when": {"anchor": "'Ayer me corté' (c09p001); 'el sábado' (c09p004); 'a las cinco de la tarde' (c09p005); 'desde octubre' (c09p009); 'veintiún pasos' (c09p013)",
+          "relative": ["Es posterior a la cuna de c06 (la cuna va por la mitad, con Clara de un embarazo ya avanzado), y a la boda de Pilar (c09p004)", "Inés ha dejado la casa de la familia y vive en otro piso: es posterior a c06, donde todavía está en casa", "Desde octubre (c09p009) se refiere a la riada de c07 y c08, por lo que esta escena es posterior a la riada"]},
+ "names": [
+  {"name": "Julain", "who": "el hermano de Inés; en c06 y c07 aparece sin nombre", "para": "c09p008"},
+  {"name": "mi hermana", "who": "Inés", "para": "c09p002"},
+  {"name": "mi madre", "who": "la madre de Julain e Inés", "para": "c09p002"},
+  {"name": "el abuelo", "who": "unknown", "para": "c09p002"},
+  {"name": "Pilar", "who": "la amiga de Inés, la hija del herrero de c07 (la niña con dos trenzas)", "para": "c09p004"},
+  {"name": "Pilar Roux", "who": "Pilar, casada con un francés de Lyon", "para": "c09p004"},
+  {"name": "la Francesa", "who": "Pilar, por el pueblo", "para": "c09p004"},
+  {"name": "el francés de Lyon", "who": "el marido de Pilar", "para": "c09p004"},
+  {"name": "la cuna", "who": "la cuna nueva de c06", "para": "c09p001"}
+ ],
+ "reveals": [
+  {"para": "c09p011", "what": "Julain recuerda la noche de la riada desde dentro: era él el niño en el granero, con una manga amarilla en el puño; esto cambia c07 y c08, donde se lo trata como un personaje, no como el que recuerda"},
+  {"para": "c09p005", "what": "en el cuaderno negro de Inés hay una columna con el nombre de Julain y otra cosa debajo que él no quiere leer: Inés lleva una cuenta de la familia"},
+  {"para": "c09p012", "what": "Julain recuerda algo de la noche que nadie le ha contado: la memoria le viene por otra vía, lo que sugiere que la versión de Inés no es la única"}
+ ],
+ "knowledge": [
+  {"para": "c09p002", "who": "la madre", "act": "knows", "what": "lo que dijo el notario, que no quiere que Inés repita"},
+  {"para": "c09p005", "who": "Julain", "act": "learns", "what": "que su nombre aparece en el cuaderno de Inés, en una columna"},
+  {"para": "c09p005", "who": "Julain", "act": "does not know", "what": "lo que hay escrito debajo de su nombre, porque no quiso leerlo"},
+  {"para": "c09p010", "who": "la madre", "act": "knows", "what": "el estado de la casa de Inés, y por eso no sube"},
+  {"para": "c09p011", "who": "Julain", "act": "knows", "what": "algo de la noche de la riada que no le contó nadie (la manga amarilla)"}
+ ],
+ "threads": [
+  {"para": "c09p002", "act": "opens", "what": "el testamento del abuelo y lo que dijo el notario, que hace que Inés firme sin discutir"},
+  {"para": "c09p004", "act": "opens", "what": "la carta de Pilar a Inés, que se ha enviado a casa de Julain"},
+  {"para": "c09p005", "act": "opens", "what": "el cuaderno negro de Inés, con dos columnas: una con el nombre de Julain y otra que él no leyó"},
+  {"para": "c09p001", "act": "opens", "what": "la cuna, que va por la mitad (con veintidós barrotes)"},
+  {"para": "c09p012", "act": "opens", "what": "la parte de la noche de la riada que Julain recuerda y nadie le ha contado"},
+  {"para": "c09p013", "act": "opens", "what": "la puerta de casa: bajo la pintura azul hay verde (la historia de la casa tiene capas)"}
+ ],
+ "unshown": [
+  {"para": "c09p002", "what": "la visita a la notaría, que 'aquella mañana' ya se dio por conocida"},
+  {"para": "c09p004", "what": "la boda de Pilar con el francés de Lyon, dada por hecha"},
+  {"para": "c09p010", "what": "el estado de la casa de Inés y las tres tazas, ya mencionadas"}
+ ],
+ "voice": [
+  {"who": "Julain", "traits": "frases cortas, coloquiales, con preguntas retóricas (A ver. Qué pregunta.), humor seco; habla de sí mismo con poco énfasis"},
+  {"who": "Inés", "traits": "pregunta directa y sin rodeos (¿tú eres feliz?), mira fijo, cuidadosa con lo que deja leer"},
+  {"who": "la madre", "traits": "evasiva y cortante con el tema del testamento (no la hiciera repetir lo que dijo el notario)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c09p001", "what": "veintidós barrotes en la cuna, mientras c06p017 decía que los barrotes irían a seis centímetros en una cuna de 80 cm (unos 13 barrotes): el número no encaja con la medida anterior"},
+  {"para": "c09p005", "what": "el narrador se llama Julain aquí, pero en c06 y c07 no tiene nombre; además 'Julain' aparece escrito así (sin tilde) en dialogo: puede ser una errata de 'Julián' o un nombre distinto"},
+  {"para": "c09p011", "what": "Julain recuerda 'un gato que no estaba': en c07p005 y c08p006 el gato sí estaba con el niño (en el granero y debajo de la mesa); en c07p006 el niño sueña con un gato. La versión de Julain contradice las anteriores"},
+  {"para": "c09p011", "what": "la manga amarilla que Julain apretaba es la manga de Inés en c07p005 (el niño tenía el puño cerrado sobre la manga de la narradora); en c09 es Julain quien la recuerda, así que el niño de la escena y el narrador de c09 son la misma persona, lo que no se dice en el texto"},
+  {"para": "c09p013", "what": "la puerta de casa es verde bajo el azul, pero en c08p001 la puerta verde era la del padre y en c08p010 la puerta azul aparece tras el salto; hay que confirmar qué casa es"},
+  {"para": "c09p006", "what": "en c09 Inés vive en un piso de la calle de los Curtidores, pero en c08 la casa de la familia (puerta verde) es donde está el padre; el piso no aparece en ningún capítulo anterior"}
+ ]}

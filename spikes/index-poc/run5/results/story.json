@@ -1,0 +1,799 @@
+{
+ "timeline": [
+  {
+   "chapter": "c01",
+   "when": "«aquella noche» de la riada, columna de antes (se escribe «veintiséis años después»)",
+   "why": "La narradora tiene doce años; el padre es guarda; muere Julián (c01p006)."
+  },
+  {
+   "chapter": "c07",
+   "when": "la misma noche, «a las once», revivida desde veintiséis años después",
+   "why": "c07p001, c07p009. Versión A: no avisa al padre."
+  },
+  {
+   "chapter": "c08",
+   "when": "la misma noche, «las once» (versión alternativa de c07)",
+   "why": "c08p001, c08p012. Versión B: avisa al padre."
+  },
+  {
+   "chapter": "c03",
+   "when": "octubre, «el día en que se cumplían veintiséis años»",
+   "why": "c03p001: el viaje, del que c07/c08 son la parte vivida al otro lado, y el regreso."
+  },
+  {
+   "chapter": "c02",
+   "when": "columna de ahora, después de octubre; un sábado y un domingo",
+   "why": "«Está rara desde octubre» (c02p007); todavía no se habla del embarazo."
+  },
+  {
+   "chapter": "c05",
+   "when": "tras «el invierno», antes de que nazca la niña",
+   "why": "c05p006; la armónica es «para el crío que venga» (c05p003). Posición aproximada."
+  },
+  {
+   "chapter": "c04",
+   "when": "entre mayo y San Juan",
+   "why": "La madre manda subir a por la cuna vieja (c04p001) y en c06p017 ya conoce la carta."
+  },
+  {
+   "chapter": "c06",
+   "when": "primer domingo de mayo – noche de San Juan",
+   "why": "c06p001, c06p008; el capítulo queda cortado."
+  },
+  {
+   "chapter": "c09",
+   "when": "verano: «La cuna va por la mitad»",
+   "why": "Posterior a c06; «un crío en camino» (c09p009)."
+  },
+  {
+   "chapter": "c10",
+   "when": "poco después, antes del otoño",
+   "why": "Julián «iba a ser padre», obra «en otoño» (c10p008). c10p011 anticipa «muchos meses más tarde»."
+  },
+  {
+   "chapter": "c11",
+   "when": "«a mediados de agosto» y cuatro días después",
+   "why": "c11p001, nacimiento de Remedios."
+  },
+  {
+   "chapter": "c12",
+   "when": "después del nacimiento; no se dice el mes",
+   "why": "La niña agarra el cordón (c12p004); la puerta está lijada (c12p008)."
+  },
+  {
+   "chapter": "c13",
+   "when": "tras un invierno; una noche y el amanecer (final A)",
+   "why": "c13p002, c13p010: pinta la puerta de verde, ya lijada en c12."
+  },
+  {
+   "chapter": "c14",
+   "when": "la misma noche que c13 (final B)",
+   "why": "c14p001-c14p002: otra narradora, mismo impermeable y reloj."
+  }
+ ],
+ "versions": [
+  {
+   "chapters": [
+    "c07",
+    "c08"
+   ],
+   "what": "Dos maneras de la noche de la riada: en c07 Inés no avisa al padre, que baja al molino; en c08 lo avisa y él elige ir a cerrar las compuertas. En ambas el padre muere en el agua y Julián queda en el granero (c08p012)."
+  },
+  {
+   "chapters": [
+    "c13",
+    "c14"
+   ],
+   "what": "Dos finales «13»: en c13 cruza Julián y protege lo que hay; en c14 cruza Inés y comprende que debía enterrar a su hermano."
+  },
+  {
+   "chapters": [
+    "c01",
+    "c07",
+    "c03"
+   ],
+   "what": "Realidad que se divide en dos «columnas» (c03p010): antes (puerta verde, Julián muerto, padre vivo) y ahora (puerta azul, Julián vivo, padre ahogado). No son versiones a elegir: es la historia."
+  }
+ ],
+ "modes": [
+  {
+   "paras": "c01p001-c01p008",
+   "mode": "memory",
+   "what": "La noche de la riada en la columna de antes."
+  },
+  {
+   "paras": "c04p003",
+   "mode": "told",
+   "what": "Carta de don Eusebio que acusa a Ramón; es mentira interesada (c11p008-c11p013)."
+  },
+  {
+   "paras": "c04p007",
+   "mode": "told",
+   "what": "Cuento de la abuela Remedios: el agua devuelve un hijo a cambio de otro de la casa."
+  },
+  {
+   "paras": "c05p001",
+   "mode": "fear",
+   "what": "Julián cae al río al ceder el pretil: no ha ocurrido."
+  },
+  {
+   "paras": "c05p003-c05p004",
+   "mode": "wish",
+   "what": "Cena de Navidad con el padre vivo y la armónica: no existe en ninguna columna."
+  },
+  {
+   "paras": "c07p001-c08p012",
+   "mode": "alternate",
+   "what": "Dos maneras de la noche de la riada vivida por Inés adulta."
+  },
+  {
+   "paras": "c10p011",
+   "mode": "imagined",
+   "what": "Conversación futura que Inés anticipa."
+  },
+  {
+   "paras": "c11p005-c11p013",
+   "mode": "told",
+   "what": "Relato de la madre sobre las compuertas y don Eusebio."
+  },
+  {
+   "paras": "c12p006",
+   "mode": "imagined",
+   "what": "Inés cree por un instante haber cruzado; era el casete."
+  },
+  {
+   "paras": "c13p006-c13p009",
+   "mode": "alternate",
+   "what": "Julián vuelve a la noche de la riada con el reloj."
+  },
+  {
+   "paras": "c14p001-c14p011",
+   "mode": "alternate",
+   "what": "Final distinto de c13."
+  }
+ ],
+ "identities": [
+  {
+   "entity": "ines",
+   "names": [
+    {
+     "name": "Inés",
+     "from": "c02p001"
+    },
+    {
+     "name": "la narradora",
+     "from": "c01p001"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c03p005",
+     "what": "La persona del impermeable amarillo que la niña vio en c01p003 es Inés adulta."
+    },
+    {
+     "para": "c08p005",
+     "what": "La mujer que llama a la puerta es Inés: el padre la reconoce."
+    },
+    {
+     "para": "c14p005",
+     "what": "La niña del cristal es ella misma a los doce años."
+    }
+   ],
+   "knowers": [
+    {
+     "who": "el padre (solo en la versión c08)",
+     "from": "c08p004"
+    },
+    {
+     "who": "Julián",
+     "from": "c13p003"
+    }
+   ]
+  },
+  {
+   "entity": "julian",
+   "names": [
+    {
+     "name": "Julián",
+     "from": "c01p005"
+    },
+    {
+     "name": "Julián Arnau",
+     "from": "c02p001"
+    },
+    {
+     "name": "Julain (posible errata)",
+     "from": "c09p008"
+    },
+    {
+     "name": "el niño / el crío",
+     "from": "c07p004"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c03p009",
+     "what": "El hombre alto con serrín en las cejas es su hermano, vivo."
+    },
+    {
+     "para": "c13p003",
+     "what": "Julián recuerda haber estado muerto y también el granero."
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Inés",
+     "from": "c03p008"
+    }
+   ]
+  },
+  {
+   "entity": "abuelo-julian",
+   "names": [
+    {
+     "name": "el abuelo, «que también se llamaba Julián»",
+     "from": "c01p002"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "eusebio",
+   "names": [
+    {
+     "name": "don Eusebio, el maestro",
+     "from": "c04p002"
+    },
+    {
+     "name": "el Grajo",
+     "from": "c04p006"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c11p010",
+     "what": "El Grajo es don Eusebio; también es «el hombre que me ataba la mano»."
+    }
+   ],
+   "knowers": [
+    {
+     "who": "la madre y el padre",
+     "from": "c11p010"
+    },
+    {
+     "who": "Julián",
+     "from": "c11p010"
+    },
+    {
+     "who": "Inés",
+     "from": "c12p007"
+    }
+   ]
+  },
+  {
+   "entity": "pilar",
+   "names": [
+    {
+     "name": "Pilar Sanz",
+     "from": "c02p006"
+    },
+    {
+     "name": "Pilar Roux",
+     "from": "c02p006"
+    },
+    {
+     "name": "la Francesa",
+     "from": "c02p006"
+    },
+    {
+     "name": "madame Roux",
+     "from": "c10p003"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "remedios",
+   "names": [
+    {
+     "name": "el crío de Clara",
+     "from": "c06p003"
+    },
+    {
+     "name": "Remedios",
+     "from": "c11p001"
+    },
+    {
+     "name": "Reme",
+     "from": "c11p001"
+    },
+    {
+     "name": "la niña",
+     "from": "c10p011"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "abuela-remedios",
+   "names": [
+    {
+     "name": "la abuela Remedios",
+     "from": "c04p007"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  }
+ ],
+ "reinterpretations": [
+  {
+   "reveal": "c03p005",
+   "rereads": [
+    "c01p003",
+    "c02p008"
+   ],
+   "what": "La figura del puente que hace un gesto de aviso es Inés adulta, que intenta que la niña no salga."
+  },
+  {
+   "reveal": "c03p010",
+   "rereads": [
+    "c01p006",
+    "c02p004"
+   ],
+   "what": "c01 y c02 no se contradicen: son las dos columnas (muere Julián / muere el padre)."
+  },
+  {
+   "reveal": "c11p010",
+   "rereads": [
+    "c04p003",
+    "c04p004",
+    "c04p006",
+    "c02p002"
+   ],
+   "what": "La carta es un chantaje del verdadero culpable: don Eusebio abría las compuertas, se quedó con el puesto y el chaleco."
+  },
+  {
+   "reveal": "c13p003",
+   "rereads": [
+    "c02p009",
+    "c09p011"
+   ],
+   "what": "Julián mentía al decir que dormía; recuerda el granero y haber estado muerto desde que Inés le enseñó el reloj."
+  },
+  {
+   "reveal": "c14p005",
+   "rereads": [
+    "c01p003",
+    "c03p006",
+    "c07p001"
+   ],
+   "what": "El gesto no quería decir «no salgas» sino «no vengas»: no des cuerda, entierra a tu hermano."
+  }
+ ],
+ "threads": [
+  {
+   "what": "¿Quién es la persona del impermeable amarillo?",
+   "opened": "c01p003",
+   "closed": "c03p005"
+  },
+  {
+   "what": "¿Por qué salió el niño aquella noche?",
+   "opened": "c01p006",
+   "closed": "c07p002"
+  },
+  {
+   "what": "¿Quién deja el impermeable en el pretil?",
+   "opened": "c03p005",
+   "closed": "c13p009"
+  },
+  {
+   "what": "La llave de latón «Desván 2», que no abre nada",
+   "opened": "c01p008",
+   "closed": null
+  },
+  {
+   "what": "La frase cortada de Inés: «Lo sé porque papá, cuando...»",
+   "opened": "c04p011",
+   "closed": null
+  },
+  {
+   "what": "La acusación de la carta contra Ramón",
+   "opened": "c04p003",
+   "closed": "c11p013"
+  },
+  {
+   "what": "Julián quiere que se sepa lo de don Eusebio; informe escrito del padre",
+   "opened": "c12p007",
+   "closed": null
+  },
+  {
+   "what": "El testamento del abuelo y lo que dijo el notario",
+   "opened": "c09p002",
+   "closed": null
+  },
+  {
+   "what": "El pretil flojo y la promesa de alejar al bebé del agua",
+   "opened": "c06p006",
+   "closed": null
+  },
+  {
+   "what": "¿Pueden reclamarse las correcciones del río?",
+   "opened": "c05p006",
+   "closed": null
+  },
+  {
+   "what": "El pañuelo verde que hay que devolver a Pilar",
+   "opened": "c10p010",
+   "closed": null
+  },
+  {
+   "what": "La visita al médico",
+   "opened": "c06p005",
+   "closed": null
+  },
+  {
+   "what": "El color de la puerta",
+   "opened": "c02p003",
+   "closed": "c13p010"
+  }
+ ],
+ "chapter_notes": [
+  {
+   "chapter": "c01",
+   "notes": [
+    "Ocurre en la columna de antes: Julián muere y el padre vive. No es la realidad de c02 en adelante.",
+    "Todavía no se sabe que la figura del puente es la propia narradora."
+   ]
+  },
+  {
+   "chapter": "c02",
+   "notes": [
+    "Columna de ahora: Julián vive y el padre murió. Julián finge o dice no recordar; en c13p003 se ve que recuerda."
+   ]
+  },
+  {
+   "chapter": "c03",
+   "notes": [
+    "Sucede antes que c02 aunque va después. Cuenta el viaje y el paso a la columna de ahora."
+   ]
+  },
+  {
+   "chapter": "c04",
+   "notes": [
+    "La carta no dice la verdad: la desmiente c11. Don Eusebio es el Grajo, aún no revelado."
+   ]
+  },
+  {
+   "chapter": "c05",
+   "notes": [
+    "La caída de Julián es un miedo y la cena de Navidad un deseo: nada de ello ocurre."
+   ]
+  },
+  {
+   "chapter": "c06",
+   "notes": [
+    "Capítulo inacabado. El narrador es Julián, aunque no se nombra."
+   ]
+  },
+  {
+   "chapter": "c07",
+   "notes": [
+    "Ocurre en la noche de la riada: es anterior a c02-c06. Una de dos versiones (ver c08)."
+   ]
+  },
+  {
+   "chapter": "c08",
+   "notes": [
+    "Alternativa a c07, no una continuación."
+   ]
+  },
+  {
+   "chapter": "c09",
+   "notes": [
+    "Narra Julián. La letra repite el párrafo de c02p006."
+   ]
+  },
+  {
+   "chapter": "c10",
+   "notes": [
+    "Narra Inés; el último párrafo es una anticipación, no un hecho."
+   ]
+  },
+  {
+   "chapter": "c11",
+   "notes": [
+    "Julián ignora hasta aquí lo que la madre sabe sobre las compuertas."
+   ]
+  },
+  {
+   "chapter": "c12",
+   "notes": [
+    "Narra Inés; «columna» significa cada una de las dos realidades."
+   ]
+  },
+  {
+   "chapter": "c13",
+   "notes": [
+    "Primer final: narra Julián, no Inés, que es quien pensaba cruzar."
+   ]
+  },
+  {
+   "chapter": "c14",
+   "notes": [
+    "Final alternativo a c13, no posterior: aquí cruza Inés."
+   ]
+  }
+ ],
+ "portraits": [
+  {
+   "entity": "ines",
+   "text": "Inés, la narradora, hermana mayor de Julián (doce años en la riada). Hija de Ramón y Amparo, amiga de Pilar. En la columna de antes pierde a su hermano; veintiséis años después da cuerda al reloj al revés (c03), resulta ser la mujer del impermeable amarillo y vuelve a una realidad donde Julián vive y el padre se ahogó. Solo ella (y luego Julián, c13p003) recuerda ambas. Da cuerda dudando cada noche (c10p007). Final abierto: c13 o c14."
+  },
+  {
+   "entity": "julian",
+   "text": "Julián Arnau, carpintero zurdo, hermano menor de Inés, pareja de Clara y padre de Remedios. Muere con siete años en la columna de antes (c01p006); en la de ahora sobrevive en el granero y tiene treinta y tres. Don Eusebio le ataba la mano (c11p011). Desde que Inés le enseña el reloj recuerda haber estado muerto y el granero (c13p003). En c13 cruza él y decide no cambiar nada."
+  },
+  {
+   "entity": "padre",
+   "text": "Ramón, padre de Inés y Julián, guarda de la presa. No bebe desde que nació Inés (c11p005). Columna de antes: sobrevive, callado hasta su último invierno. Columna de ahora: se ahoga la noche de la riada (c02p004, c07, c08). La carta de don Eusebio le acusa falsamente de estar bebido (c04p003; c11p008-c11p013). Su voz queda en un casete (c11p016)."
+  },
+  {
+   "entity": "clara",
+   "text": "Clara, pareja de Julián. Embarazada: lo anuncia en San Juan (c06p009); la niña, Remedios, nace a mediados de agosto (c11p001). Suyo es el impermeable amarillo que usan Julián (c13p005) e Inés (c14p002). No sabe nada de las dos columnas."
+  },
+  {
+   "entity": "amparo",
+   "text": "Amparo, madre de Inés y Julián; vive sobre la panadería. Teje patucos (c06p001), cumple años el 3 y el 5 de mayo (c12p001). Calló que don Eusebio era el Grajo para que no culparan a Julián, de siete años (c11p010-c11p013)."
+  },
+  {
+   "entity": "eusebio",
+   "text": "Don Eusebio, maestro. Ataba la mano izquierda a Julián. De noche, como «el Grajo», forzaba las compuertas para coger truchas (c11p008-c11p010). Acusó a Ramón por carta, sucedió a Ramón como guarda y se quedó su chaleco. Murió hace siete años (c12p007)."
+  },
+  {
+   "entity": "pilar",
+   "text": "Pilar, hija del herrero y amiga de Inés; Sanz de soltera, Roux desde que se casó con Étienne, francés de Lyon que vende calderas; «la Francesa». En la columna de ahora Inés fue su dama de honor y no lo recuerda (c03p011). Inés va a Lyon a contárselo (c10)."
+  },
+  {
+   "entity": "remedios",
+   "text": "Remedios (Reme), hija de Julián y Clara, nacida a mediados de agosto (c11p001), llamada así por la abuela. «No existía antes» (c13p008). Agarra el cordón del reloj."
+  }
+ ],
+ "issues": [
+  {
+   "kind": "time",
+   "importance": "high",
+   "paras": [
+    "c06p009",
+    "c11p001"
+   ],
+   "what": "Las fechas del embarazo no cuadran: ocho semanas en San Juan y parto a término a mediados de agosto.",
+   "why": "De ocho semanas a finales de junio nacería hacia febrero."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c06p001",
+    "c06p003",
+    "c06p009"
+   ],
+   "what": "La madre teje para «el crío de Clara» antes de que Clara sepa que está embarazada.",
+   "why": "Patuco el primer domingo de mayo; Clara lo sabe «desde el lunes» antes de San Juan y nadie más lo sabía. El texto no lo explica."
+  },
+  {
+   "kind": "mode-leak",
+   "importance": "high",
+   "paras": [
+    "c10p008",
+    "c05p003",
+    "c05p004",
+    "c10p006"
+   ],
+   "what": "La armónica que «papá le regaló la Navidad pasada» solo existe en una cena inventada.",
+   "why": "c05p004: en ninguna columna hay armónica; en la de ahora el padre murió en la riada."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c06p007",
+    "c02p001",
+    "c03p010"
+   ],
+   "what": "La madre habla del «entierro del niño» en la realidad donde Julián vive.",
+   "why": "En la columna de ahora quien murió en la riada fue el padre, y los demás recuerdan «sin una fisura»."
+  },
+  {
+   "kind": "version",
+   "importance": "high",
+   "paras": [
+    "c07p006",
+    "c08p001",
+    "c08p012"
+   ],
+   "what": "Hay dos capítulos 7 sobre la misma noche: decidir si se quedan los dos o cuál.",
+   "why": "c08 se titula «(otra manera)»; la narradora dice no saber cuál fue."
+  },
+  {
+   "kind": "version",
+   "importance": "high",
+   "paras": [
+    "c13p006",
+    "c14p004"
+   ],
+   "what": "Hay dos finales numerados 13: decidir cuál se queda.",
+   "why": "c14 se titula «otro final»; cruza otra persona y concluye otra cosa."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "high",
+   "paras": [
+    "c06p005"
+   ],
+   "what": "Nota de trabajo sin quitar: visita al médico, nombre «XXX» y duda sobre don Anselmo.",
+   "why": "Texto entre corchetes «[REVISAR: ...]»."
+  },
+  {
+   "kind": "missing",
+   "importance": "high",
+   "paras": [
+    "c06p017"
+   ],
+   "what": "El capítulo 6 se corta a mitad de frase.",
+   "why": "Termina en «y le iba a»."
+  },
+  {
+   "kind": "repeat",
+   "importance": "high",
+   "paras": [
+    "c02p006",
+    "c09p004"
+   ],
+   "what": "El párrafo de la carta de Pilar está repetido palabra por palabra.",
+   "why": "Mismo texto en los capítulos 2 y 9."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c02p002",
+    "c09p001"
+   ],
+   "what": "Julián es zurdo, pero dice que la derecha es la única mano con la que sabe hacer algo.",
+   "why": "c02p002 «soy zurdo»; c09p001 «con la derecha, que es la única mano...»."
+  },
+  {
+   "kind": "voice",
+   "importance": "medium",
+   "paras": [
+    "c09p006",
+    "c09p007"
+   ],
+   "what": "Un párrafo lírico y larguísimo rompe la voz seca de Julián.",
+   "why": "c09p006 es una sola frase con metáforas encadenadas; el resto, como c09p007, son frases cortas y coloquiales."
+  },
+  {
+   "kind": "typo",
+   "importance": "medium",
+   "paras": [
+    "c09p008"
+   ],
+   "what": "«Julain» en lugar de «Julián».",
+   "why": "Única aparición de esa grafía."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c14p003",
+    "c02p005",
+    "c01p003",
+    "c13p007"
+   ],
+   "what": "La noche de la riada el puente tiene cinco farolas en el final de c14, pero entonces era una.",
+   "why": "c02p005 «Antes tenía una»; c13p007 «que entonces era la única»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c12p002",
+    "c07p006",
+    "c01p005"
+   ],
+   "what": "En c12 Inés no salió aquella noche y su cicatriz ha desaparecido, pero en c07 la niña de esa misma columna se abre la barbilla.",
+   "why": "Aclarar si el cambio se debe a algo posterior (c13/c14) o es un error."
+  },
+  {
+   "kind": "missing",
+   "importance": "medium",
+   "paras": [
+    "c09p002"
+   ],
+   "what": "Se alude a lo que dijo el notario sobre el testamento del abuelo y nunca se cuenta.",
+   "why": "No hay escena de la notaría ni se vuelve sobre ello; tampoco se dice qué abuelo."
+  },
+  {
+   "kind": "thread",
+   "importance": "medium",
+   "paras": [
+    "c01p008",
+    "c04p013"
+   ],
+   "what": "La llave «Desván 2» queda sin explicación.",
+   "why": "Se presenta dos veces y no abre nada."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c04p011"
+   ],
+   "what": "Lo que Inés iba a decir sobre papá no se completa.",
+   "why": "«Lo sé porque papá, cuando...»; puede ser intencionado."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c11p008",
+    "c12p007"
+   ],
+   "what": "El informe del padre sobre las compuertas y la denuncia que quiere hacer Julián no se retoman.",
+   "why": "No aparecen después de c12."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c02p011",
+    "c01p002",
+    "c07p006"
+   ],
+   "what": "Julián cree que el reloj no anda desde antes de que él naciera, pero el padre lo usaba la noche de la riada.",
+   "why": "Julián tenía siete años entonces; lleva la salvedad «o eso creía yo»."
+  },
+  {
+   "kind": "identity",
+   "importance": "low",
+   "paras": [
+    "c10p003"
+   ],
+   "what": "La portera llama a Pilar «madame Pilar Sanz», su apellido de soltera, cuando Inés pregunta por madame Roux.",
+   "why": "c02p006: firma Roux desde la boda. Confirmar si es intencionado."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c10p011",
+    "c10p008"
+   ],
+   "what": "Inés anticipa «la niña» antes de que nazca.",
+   "why": "En c10p008 aún es «el niño»; el futuro «le diré» sitúa la narración antes del parto."
+  },
+  {
+   "kind": "other",
+   "importance": "low",
+   "paras": [
+    "c08p001",
+    "c09p001"
+   ],
+   "what": "No hay capítulo 8: tras los dos «7» viene el 9.",
+   "why": "Numeración de los títulos; confirmar si falta un capítulo."
+  },
+  {
+   "kind": "other",
+   "importance": "low",
+   "paras": [
+    "c06p008"
+   ],
+   "what": "Aviso automático «San» / «Sanz»: falsa alarma, no hay que cambiar nada.",
+   "why": "Es «San Juan»."
+  }
+ ]
+}

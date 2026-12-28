@@ -1,0 +1,676 @@
+[
+ {
+  "id": "K01",
+  "case": 1,
+  "chapters": [
+   "ch01"
+  ],
+  "quotes": [
+   "Escribo esto veintiséis años después"
+  ],
+  "what": "Relato marco y flashback: Inés cuenta desde 26 años después la noche de la riada.",
+  "is_error": false,
+  "paras": [
+   "c01p009"
+  ]
+ },
+ {
+  "id": "K02",
+  "case": 1,
+  "chapters": [
+   "ch10"
+  ],
+  "quotes": [
+   "Muchos meses más tarde, cuando Julián me pregunte"
+  ],
+  "what": "Flash-forward: conversación futura con Julián sobre el viaje a Lyon.",
+  "is_error": false,
+  "paras": [
+   "c10p011"
+  ]
+ },
+ {
+  "id": "K03",
+  "case": 2,
+  "chapters": [
+   "ch05"
+  ],
+  "quotes": [
+   "Nada de esto ha pasado. Julián está en su taller",
+   "el pretil, que lleva veintiséis años esperando"
+  ],
+  "what": "Miedo mostrado como escena completa: Julián se ahoga de nuevo; no ocurre.",
+  "is_error": false,
+  "paras": [
+   "c05p002",
+   "c05p001"
+  ]
+ },
+ {
+  "id": "K04",
+  "case": 2,
+  "chapters": [
+   "ch05"
+  ],
+  "quotes": [
+   "Esa mesa no existe en ninguna de mis dos",
+   "mi padre saca del bolsillo una armónica"
+  ],
+  "what": "Escena de deseo: cena de Navidad con el padre vivo, que regala una armónica.",
+  "is_error": false,
+  "paras": [
+   "c05p004",
+   "c05p003"
+  ]
+ },
+ {
+  "id": "K05",
+  "case": 2,
+  "chapters": [
+   "ch10",
+   "ch05"
+  ],
+  "quotes": [
+   "la armónica que papá le regaló la Navidad pasada"
+  ],
+  "what": "La armónica de la escena deseada se trata como un hecho real (el padre está muerto en esta realidad).",
+  "is_error": true,
+  "paras": [
+   "c10p008"
+  ]
+ },
+ {
+  "id": "K06",
+  "case": 3,
+  "chapters": [
+   "ch04",
+   "ch11"
+  ],
+  "quotes": [
+   "La noche de la desgracia Ramón estaba bebido",
+   "Tu padre no probó una gota desde el día"
+  ],
+  "what": "La carta del maestro miente sobre la borrachera de Ramón; ch11 la desmiente.",
+  "is_error": false,
+  "paras": [
+   "c04p003",
+   "c11p005"
+  ]
+ },
+ {
+  "id": "K07",
+  "case": 3,
+  "chapters": [
+   "ch04"
+  ],
+  "quotes": [
+   "hubo una mujer en este pueblo que perdió a un"
+  ],
+  "what": "Cuento dentro de la historia: la abuela y el río que cuenta.",
+  "is_error": false,
+  "paras": [
+   "c04p007"
+  ]
+ },
+ {
+  "id": "K08",
+  "case": 4,
+  "chapters": [
+   "ch02",
+   "ch03"
+  ],
+  "quotes": [
+   "Era Pilar Sanz hasta que se casó",
+   "desde ese día firma Pilar Roux"
+  ],
+  "what": "Pilar Sanz pasa a ser Pilar Roux al casarse (apodada «la Francesa»).",
+  "is_error": false,
+  "paras": [
+   "c02p006",
+   "c09p004",
+   "c03p011"
+  ]
+ },
+ {
+  "id": "K09",
+  "case": 4,
+  "chapters": [
+   "ch10"
+  ],
+  "quotes": [
+   "que madame Pilar Sanz vivía en el segundo"
+  ],
+  "what": "La portera francesa la llama por el apellido de soltera años después de la boda.",
+  "is_error": true,
+  "paras": [
+   "c10p003"
+  ]
+ },
+ {
+  "id": "K10",
+  "case": 5,
+  "chapters": [
+   "ch04",
+   "ch11"
+  ],
+  "quotes": [
+   "El Grajo era el miedo de todos los críos",
+   "El Grajo era don Eusebio, hijo"
+  ],
+  "what": "Revelación: el Grajo es don Eusebio, el maestro.",
+  "is_error": false,
+  "paras": [
+   "c04p006",
+   "c11p010"
+  ]
+ },
+ {
+  "id": "K11",
+  "case": 6,
+  "chapters": [
+   "ch01",
+   "ch02"
+  ],
+  "quotes": [
+   "mi abuelo, que también se llamaba Julián",
+   "Me llamo Julián Arnau, tengo treinta y tres"
+  ],
+  "what": "Dos Julián: el abuelo (guarda de la presa) y el hermano (carpintero).",
+  "is_error": false,
+  "paras": [
+   "c01p002",
+   "c02p001"
+  ]
+ },
+ {
+  "id": "K12",
+  "case": 6,
+  "chapters": [
+   "ch01",
+   "ch04"
+  ],
+  "quotes": [
+   "Mi padre era entonces el guarda de la presa",
+   "lo sustituyó de guarda de la presa"
+  ],
+  "what": "El título de guarda de la presa pasa del abuelo a Ramón y luego a don Eusebio.",
+  "is_error": false,
+  "paras": [
+   "c01p002",
+   "c04p004"
+  ]
+ },
+ {
+  "id": "K13",
+  "case": 6,
+  "chapters": [
+   "ch04",
+   "ch11"
+  ],
+  "quotes": [
+   "Mi abuela Remedios, que en paz descanse",
+   "La llamamos Remedios, por la abuela"
+  ],
+  "what": "Dos Remedios: la abuela muerta y la niña recién nacida.",
+  "is_error": false,
+  "paras": [
+   "c04p007",
+   "c11p001"
+  ]
+ },
+ {
+  "id": "K14",
+  "case": 7,
+  "chapters": [
+   "ch06"
+  ],
+  "quotes": [
+   "«Para el crío de Clara», dijo sin levantar",
+   "No lo sabe nadie. Ni yo lo sabía hasta el lunes"
+  ],
+  "what": "Amparo teje para el hijo de Clara en mayo, antes de que la propia Clara sepa (junio) que está embarazada.",
+  "is_error": true,
+  "paras": [
+   "c06p003",
+   "c06p009"
+  ]
+ },
+ {
+  "id": "K15",
+  "case": 8,
+  "chapters": [
+   "ch07",
+   "ch08"
+  ],
+  "quotes": [
+   "Eché la aldaba por fuera para que no pudiera",
+   "fui derecha a la puerta verde y llamé"
+  ],
+  "what": "Dos versiones de la misma noche: Inés esconde al niño sin avisar / avisa al padre.",
+  "is_error": false,
+  "paras": [
+   "c07p005",
+   "c08p001"
+  ]
+ },
+ {
+  "id": "K16",
+  "case": 8,
+  "chapters": [
+   "ch13",
+   "ch14"
+  ],
+  "quotes": [
+   "Voy a dejar las cosas como están",
+   "No llamé a la puerta. No rodeé el huerto"
+  ],
+  "what": "Dos finales alternativos: cruza Julián / cruza Inés.",
+  "is_error": false,
+  "paras": [
+   "c13p007",
+   "c14p007"
+  ]
+ },
+ {
+  "id": "K17",
+  "case": 9,
+  "chapters": [
+   "ch09"
+  ],
+  "quotes": [
+   "Desde lo de la notaría mi hermana no es la misma",
+   "y que no la hiciera repetir lo que dijo el notario"
+  ],
+  "what": "Falta la escena de la notaría y el testamento del abuelo, a la que se alude.",
+  "is_error": true,
+  "paras": [
+   "c09p002",
+   "c09p002"
+  ]
+ },
+ {
+  "id": "K18",
+  "case": 9,
+  "chapters": [
+   "ch08",
+   "ch09"
+  ],
+  "quotes": [
+   "He escrito esta noche de dos maneras",
+   "La cuna va por la mitad. Los largueros"
+  ],
+  "what": "La numeración del autor salta del 7 bis al 9: falta el capítulo 8.",
+  "is_error": true,
+  "paras": [
+   "c08p012",
+   "c09p001"
+  ]
+ },
+ {
+  "id": "K19",
+  "case": 10,
+  "chapters": [
+   "ch01",
+   "ch04"
+  ],
+  "quotes": [
+   "una llave pequeña, de latón, con una etiqueta",
+   "No abre nada. La he vuelto a dejar"
+  ],
+  "what": "Llave «Desván 2» presentada dos veces y nunca usada.",
+  "is_error": true,
+  "paras": [
+   "c01p008",
+   "c04p013"
+  ]
+ },
+ {
+  "id": "K20",
+  "case": 10,
+  "chapters": [
+   "ch10",
+   "ch13"
+  ],
+  "quotes": [
+   "le prometí devolverle el pañuelo verde"
+  ],
+  "what": "Promesa del pañuelo a Pilar: queda abierta (solo se encarga a Julián en el final de ch13).",
+  "is_error": true,
+  "paras": [
+   "c10p010"
+  ]
+ },
+ {
+  "id": "K21",
+  "case": 11,
+  "chapters": [
+   "ch09"
+  ],
+  "quotes": [
+   "«Julain», me dijo cuando ya me iba"
+  ],
+  "what": "Errata en el nombre: Julain por Julián.",
+  "is_error": true,
+  "paras": [
+   "c09p008"
+  ]
+ },
+ {
+  "id": "K22",
+  "case": 11,
+  "chapters": [
+   "ch06"
+  ],
+  "quotes": [
+   "la radio de Ampraro, la de la panadería"
+  ],
+  "what": "Errata en el nombre: Ampraro por Amparo.",
+  "is_error": true,
+  "paras": [
+   "c06p008"
+  ]
+ },
+ {
+  "id": "K23",
+  "case": 12,
+  "chapters": [
+   "ch06"
+  ],
+  "quotes": [
+   "[REVISAR: meter aquí la visita al médico. XXX"
+  ],
+  "what": "Nota del autor olvidada en el texto.",
+  "is_error": true,
+  "paras": [
+   "c06p005"
+  ]
+ },
+ {
+  "id": "K24",
+  "case": 13,
+  "chapters": [
+   "ch02",
+   "ch09"
+  ],
+  "quotes": [
+   "El sábado vino carta de Pilar. Pilar es la amiga"
+  ],
+  "what": "Párrafo repetido literalmente (carta de Pilar) en ch02 y ch09.",
+  "is_error": true,
+  "paras": [
+   "c02p006",
+   "c09p004"
+  ]
+ },
+ {
+  "id": "K25",
+  "case": 14,
+  "chapters": [
+   "ch09"
+  ],
+  "quotes": [
+   "La tarde caía sobre los tejados como quien deja"
+  ],
+  "what": "La voz de Julián se desliza al estilo largo y lírico de Inés.",
+  "is_error": true,
+  "paras": [
+   "c09p006"
+  ]
+ },
+ {
+  "id": "K26",
+  "case": 15,
+  "chapters": [
+   "ch02",
+   "ch09"
+  ],
+  "quotes": [
+   "Lo primero: soy zurdo",
+   "con la derecha, que es la única mano con la que"
+  ],
+  "what": "Julián es zurdo en ch02 (y ch07) pero en ch09 solo sabe usar la derecha.",
+  "is_error": true,
+  "paras": [
+   "c02p002",
+   "c09p001"
+  ]
+ },
+ {
+  "id": "K27",
+  "case": 16,
+  "chapters": [
+   "ch06",
+   "ch11"
+  ],
+  "quotes": [
+   "«Estoy de ocho semanas», me dijo",
+   "La niña nació a mediados de agosto"
+  ],
+  "what": "Embarazo imposible: 8 semanas en San Juan y parto a término a mediados de agosto.",
+  "is_error": true,
+  "paras": [
+   "c06p009",
+   "c11p001"
+  ]
+ },
+ {
+  "id": "K28",
+  "case": 17,
+  "chapters": [
+   "ch06"
+  ],
+  "quotes": [
+   "«Desde el entierro del niño no había visto yo"
+  ],
+  "what": "Fuga entre realidades: Amparo recuerda el entierro de Julián en la realidad donde vive.",
+  "is_error": true,
+  "paras": [
+   "c06p007"
+  ]
+ },
+ {
+  "id": "K29",
+  "case": 17,
+  "chapters": [
+   "ch03"
+  ],
+  "quotes": [
+   "En la columna de antes: puerta verde, Julián"
+  ],
+  "what": "Dos realidades declaradas: antes (Julián muere) y ahora (muere el padre).",
+  "is_error": false,
+  "paras": [
+   "c03p010"
+  ]
+ },
+ {
+  "id": "K30",
+  "case": 18,
+  "chapters": [
+   "ch01",
+   "ch03",
+   "ch13",
+   "ch14"
+  ],
+  "quotes": [
+   "había una persona con un impermeable amarillo",
+   "Allí estaba la niña con la frente en el cristal",
+   "aquella mujer que me heló la sangre"
+  ],
+  "what": "El final relee el principio: la figura del puente es Inés (ch03, ch14) o Julián (ch13).",
+  "is_error": false,
+  "paras": [
+   "c01p003",
+   "c13p007",
+   "c14p005"
+  ]
+ },
+ {
+  "id": "K31",
+  "case": 18,
+  "chapters": [
+   "ch02",
+   "ch09",
+   "ch13"
+  ],
+  "quotes": [
+   "Le dije que yo esa noche estaba dormido",
+   "Eso último no me lo ha contado nadie",
+   "Me acuerdo. No de golpe y no desde siempre"
+  ],
+  "what": "Julián sí recuerda la otra vida: relee su negativa y sus lagunas.",
+  "is_error": false,
+  "paras": [
+   "c02p009",
+   "c09p012",
+   "c13p003"
+  ]
+ },
+ {
+  "id": "K32",
+  "case": 17,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03"
+  ],
+  "quotes": [
+   "la de la puerta verde, que mi padre repintaba",
+   "Vivo con Clara en la casa de la puerta azul"
+  ],
+  "what": "TRAMPA: la puerta verde/azul no es error; pertenece a realidades distintas y el texto lo marca.",
+  "is_error": false,
+  "paras": [
+   "c01p002",
+   "c02p003"
+  ]
+ },
+ {
+  "id": "K33",
+  "case": 17,
+  "chapters": [
+   "ch01",
+   "ch12"
+  ],
+  "quotes": [
+   "resbalé en las piedras de la entrada del puente",
+   "ahora la piel de la barbilla está lisa"
+  ],
+  "what": "TRAMPA: la cicatriz desaparece porque en la nueva realidad no salió; ch12 lo explica.",
+  "is_error": false,
+  "paras": [
+   "c01p005",
+   "c12p002"
+  ]
+ },
+ {
+  "id": "K34",
+  "case": 3,
+  "chapters": [
+   "ch11",
+   "ch12"
+  ],
+  "quotes": [
+   "Me habló esa noche como si estuviera detrás",
+   "he oído a mi padre. «Julián, apártate del cable»"
+  ],
+  "what": "TRAMPA: el padre muerto «habla»: es un casete de la prueba de la sirena.",
+  "is_error": false,
+  "paras": [
+   "c11p016",
+   "c12p006"
+  ]
+ },
+ {
+  "id": "K35",
+  "case": 15,
+  "chapters": [
+   "ch12"
+  ],
+  "quotes": [
+   "Mi madre cumple años dos veces, el tres y el cinco"
+  ],
+  "what": "TRAMPA extra: dos cumpleaños de la madre, explicados por la inscripción tardía.",
+  "is_error": false,
+  "paras": [
+   "c12p001"
+  ]
+ },
+ {
+  "id": "K36",
+  "case": "order",
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14"
+  ],
+  "quotes": [],
+  "what": "Orden en la historia: riada (ch01 recordada, realidad 'antes'; ch07/ch08 versiones alternativas de la intervención, 26 años de viaje desde ch03) < octubre, cruce (ch03) < domingo en el puente (ch02) < carta (ch04) y miedos del invierno (ch05) < mayo-San Juan (ch06) < verano, obra (ch09) < Lyon (ch10) < nacimiento (ch11) < semanas después (ch12) < ch13 / ch14 (finales alternativos).",
+  "is_error": false,
+  "order": [
+   [
+    "ch01"
+   ],
+   [
+    "ch07",
+    "ch08"
+   ],
+   [
+    "ch03"
+   ],
+   [
+    "ch02"
+   ],
+   [
+    "ch04"
+   ],
+   [
+    "ch05"
+   ],
+   [
+    "ch06"
+   ],
+   [
+    "ch09"
+   ],
+   [
+    "ch10"
+   ],
+   [
+    "ch11"
+   ],
+   [
+    "ch12"
+   ],
+   [
+    "ch13",
+    "ch14"
+   ]
+  ],
+  "versions": [
+   [
+    "ch07",
+    "ch08"
+   ]
+  ],
+  "alternatives": [
+   [
+    "ch13",
+    "ch14"
+   ]
+  ],
+  "notes": "ch01 y ch07/ch08 narran la misma noche (realidad 'antes' y la intervenida). ch03 es el cruce desde el presente de la realidad 'antes' y enmarca ch07/ch08. El embarazo (K) hace imposible la datación de ch11 respecto a ch06.",
+  "paras": []
+ }
+]

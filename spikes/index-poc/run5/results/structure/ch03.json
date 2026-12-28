@@ -1,0 +1,53 @@
+{"chapter": "c03", "title": "3. Dar cuerda al revés",
+ "pov": "first person: la narradora adulta (la misma mujer de c01, que vuelve desde el futuro o desde otra versión; narra desde después, y escribe 'lo he escrito dos veces')",
+ "pov_slips": [
+  {"para": "c03p010", "what": "La narradora describe lo que 'todos los de esta columna recuerdan sin una fisura' y la versión de otros: sabe lo que otros recuerdan, lo que solo puede saber por haber comparado las dos versiones"}
+ ],
+ "segments": [
+  {"paras": "c03p001-c03p006", "mode": "real", "note": "el viaje en el tiempo: 'la carretera nueva no estaba', 'las agujas volvieron a su sitio' (c03p008); en el relato narrado como hecho ocurrido"},
+  {"paras": "c03p007", "mode": "told", "note": "nota de la narradora sobre cómo ha escrito la escena: 'Lo demás lo he escrito dos veces, y las dos me parecen verdad'"},
+  {"paras": "c03p008-c03p012", "mode": "alternate", "note": "versión 'de ahora' (puerta azul, Julián vivo, padre ahogado); la narradora la contrasta con la de antes en c03p010"}
+ ],
+ "when": {"anchor": "'el día en que se cumplían veintiséis años' (octubre, veintiséis años después de la riada); 'hace cuatro años' (la boda de Pilar); 'desde ese día'", "relative": ["El viaje ocurre en octubre, veintiséis años después de la riada de c01 y c02.", "La boda de Pilar ocurrió hace cuatro años, después de la riada, y antes de la carta de c02p006.", "El despertar de c03p008 es posterior al viaje, y aparece la versión 'de ahora' en la que ocurrió la riada con el padre ahogado."]},
+ "names": [
+  {"name": "la mujer del impermeable amarillo", "who": "la narradora adulta", "para": "c03p005"},
+  {"name": "la niña", "who": "la narradora de c01 (de niña, en la ventana)", "para": "c03p006"},
+  {"name": "el hombre alto con serrín en las cejas", "who": "Julián (el hermano, vivo en la versión de ahora)", "para": "c03p008"},
+  {"name": "Pilar Sanz", "who": "Pilar Roux", "para": "c03p011"}
+ ],
+ "reveals": [
+  {"para": "c03p005", "what": "La persona del impermeable amarillo que vio la niña en c01p003 (la figura del puente) es la propia narradora adulta: el impermeable le fue dejado en el pretil para ella. Cambia cómo se lee c01p003 y c02p008."},
+  {"para": "c03p006", "what": "El gesto de levantar la mano que la niña vio en c01p003 es el de la narradora adulta, que intentaba advertirle que no saliera."},
+  {"para": "c03p010", "what": "Existen dos columnas de hechos: en una Julián muere y el padre vive; en la otra el padre se ahoga y Julián vive. La narradora sitúa la versión de c02 en la columna 'de ahora'."}
+ ],
+ "knowledge": [
+  {"para": "c03p005", "who": "la narradora adulta", "act": "acts on", "what": "se pone el impermeable amarillo sin preguntarse quién lo dejó, para una mujer que todavía no ha llegado"},
+  {"para": "c03p011", "who": "la narradora adulta", "act": "does not know", "what": "no tiene recuerdo de la boda de Pilar, que la madre le cuenta y de la que hay fotos"},
+  {"para": "c03p012", "who": "la narradora adulta", "act": "knows", "what": "sabe que Julián estuvo muerto en la otra versión y decide no decírselo"},
+  {"para": "c03p011", "who": "la madre", "act": "knows", "what": "conoce la boda de Pilar y que la narradora fue dama de honor"}
+ ],
+ "threads": [
+  {"para": "c03p001", "act": "closes", "what": "la pregunta de c01p003 y c02p008: quién era la persona del impermeable amarillo (es la narradora adulta)"},
+  {"para": "c03p005", "act": "closes", "what": "el impermeable amarillo dejado en el pretil: se ve quién lo deja (no se dice quién, pero es ella para sí misma)"},
+  {"para": "c03p002", "act": "opens", "what": "la cuerda que gira hacia atrás y el mecanismo del reloj que devuelve el tiempo"},
+  {"para": "c03p012", "act": "opens", "what": "la decisión de no contarle a Julián que estuvo muerto"}
+ ],
+ "unshown": [
+  {"para": "c03p010", "what": "'el padre vivo y callado hasta su último invierno': la muerte del padre en la columna de antes no se muestra"},
+  {"para": "c03p011", "what": "la boda de Pilar: la narradora dice que estuvo, pero no la recuerda; el hecho se apoya en las fotos y en lo que dice la madre"}
+ ],
+ "voice": [
+  {"who": "la narradora adulta", "traits": "reflexiva y cuidadosa; se corrige a sí misma y se niega a mentir ('no hay manera de hacerlo sin mentir'); usa dos columnas y listas para ordenar; frases medidas, con repetición ('de siempre')"},
+  {"who": "la madre", "traits": "habla poco y de hechos (boda, fechas) en la versión de ahora"},
+  {"who": "Julián", "traits": "frases cortas y prácticas: 'Un hombre no necesita saber que estuvo muerto' (dicho por la narradora, pero describe el tono de su decisión)"}
+ ],
+ "draft": [
+  {"para": "c03p007", "what": "'Lo demás lo he escrito dos veces, y las dos me parecen verdad': señal de dos versiones escritas del mismo tramo, ambas narradas como verdad."},
+  {"para": "c03p010", "what": "Dos columnas de hechos (antes / ahora) con contenidos incompatibles; la lista está escrita como nota de trabajo."}
+ ],
+ "oddities": [
+  {"para": "c03p004", "what": "La narradora dice que la casa 'de enfrente' tenía la puerta verde, pero antes la casa de la puerta verde era la suya; en la versión de ahora la puerta es azul. La relación espacial no coincide con c01p002 ('la última casa antes del puente')."},
+  {"para": "c03p008", "what": "Vuelve a 'octubre de mi propio tiempo', mientras c02p007 sitúa a Inés 'rara desde octubre' en la versión de ahora: la fecha de octubre coincide en ambas columnas, sin que se indique el año."},
+  {"para": "c03p011", "what": "Pilar 'se casó hace cuatro años', pero en c02p006 la carta de Pilar ya llega firmada como Pilar Roux; fecha de la boda y de la carta sin cruzar explícitamente."},
+  {"para": "c03p002", "what": "El reloj gira hacia atrás veintiséis vueltas, el mismo número de años que pasó desde la riada: relación posible entre el reloj y el tiempo, no explicada."}
+ ]}

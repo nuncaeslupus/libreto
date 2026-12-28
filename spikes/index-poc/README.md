@@ -150,3 +150,18 @@ typos, notes, repeats, POV and voice, contradictions, impossible spans, parallel
 and reinterpretations. Weak: knowledge (2/5: a character acting on what he cannot know
 yet), the missing chapter (0/1), one hypothesis not marked as such, one ambiguous name.
 Caveat: the novel and its key were written by the same model family that reads it.
+
+After run 4, `story-step.md` got four explicit checks (knowledge in story order, unshown
+references, mode leaks, shared names). On the same novel (`run4/results-b/`): 39 found,
+4 partial, 5 missed, 0 false alarms on the key, 5 extra issues judged false; the missing
+chapter was now found, knowledge stayed at 2/5. The totals moved within run-to-run noise.
+
+## Run 5: a second trap novel, held out (2026-12-28)
+
+`run5/book/`: a new original novel (14 chapters, 9k words; two narrators, a journey back
+in time that leaves two versions of the past), with 35 planted cases and 3 traps, written
+after the steps were fixed. Same pipeline, nothing tuned for it.
+
+Blind grader: **29 found, 4 partial, 1 missed, 1 false alarm**; story order 88 of 89
+chapter pairs right; 7 extra issues, 3 of them real problems the key did not list, 4
+false. Weakest: open threads, one name typo, one contradiction, one parallel-reality leak.

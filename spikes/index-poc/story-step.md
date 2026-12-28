@@ -30,5 +30,18 @@ dream that is marked as a dream is structure, not an issue; a fact from a dream 
 later scene treats as real IS an issue (`mode-leak`), and so is a character acting on what
 they cannot know yet, a time span that cannot fit, a reference to a scene that does not
 exist, two versions or two endings left side by side, a thread never closed, a voice or a
-point of view that slips. Include every item of `checks.json` and every sweep flag you
+point of view that slips. Before writing issues, run these checks one by one:
+1. Knowledge: put every `knowledge` record in STORY order (your timeline). For each
+   "knows" or "acts on", find where that person learns it. Learned later, or never shown:
+   an issue, unless the text explains it.
+2. Unshown: for each `unshown` reference, find the scene that shows it. None: `missing`.
+   A thread closed only by a reference to an unshown scene is still `missing`.
+3. Modes: for each fact from a dream, wish, fear or hypothesis, check later scenes do not
+   use it as real. A hypothesis a character states is a hypothesis, not a fact.
+4. Names: every name that two people could carry (two Rafas, "el patrón") goes to
+   identities with each holder, and every ambiguous use is an issue.
+Two versions or two endings are recorded in `versions`; they are an issue only once, of
+kind `version`, asking the writer which to keep.
+
+Include every item of `checks.json` and every sweep flag you
 confirm. Precision first: check the paragraphs when in doubt.

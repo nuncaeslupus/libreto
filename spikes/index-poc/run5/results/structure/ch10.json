@@ -1,0 +1,64 @@
+{"chapter": "c10", "title": "10. Lyon",
+ "pov": "first person: Inés (narradora en pasado para el viaje, con un último tramo en futuro anticipado)",
+ "pov_slips": [
+  {"para": "c10p001", "what": "Inés sabe que hay dos versiones de su vida ('la que enterró a su hermano' y 'la que fue dama de honor') y no puede decidir cuál es la suya; el punto de vista ya no sabe en qué año está"}
+ ],
+ "segments": [
+  {"paras": "c10p001-c10p010", "mode": "real", "note": "el viaje y la visita a Pilar en pasado; el texto no marca sueño, pero Inés duda cuál de sus dos columnas (antes/ahora) es la real"},
+  {"paras": "c10p011", "mode": "imagined", "note": "anticipación en futuro ('cuando Julián me pregunte', 'le diré', 'sabremos los dos'): una conversación que aún no ha ocurrido, situada 'muchos meses más tarde'"}
+ ],
+ "when": {"anchor": "'toda la noche y media mañana' (c10p001); 'la Navidad pasada' (c10p008); 'Muchos meses más tarde' (c10p011)",
+          "relative": ["El viaje a Lyon es posterior a la carta de Pilar (c09p004) y a la visita de Julián a Inés (c09p005)", "La visita a Lyon ocurre después de la riada (c07-c08) porque Inés habla de la 'segunda visita' del río (c10p007)", "La conversación de c10p011 es posterior al nacimiento de la niña, que está en brazos de Julián", "El regalo de la armónica 'la Navidad pasada' sitúa la escena en otro año, después de esa Navidad"]},
+ "names": [
+  {"name": "madame Roux", "who": "Pilar, por la portera", "para": "c10p003"},
+  {"name": "Pilar Sanz", "who": "Pilar (el nombre de soltera, dicho por la portera)", "para": "c10p003"},
+  {"name": "la portera", "who": "unknown", "para": "c10p003"},
+  {"name": "papá", "who": "el padre de Inés", "para": "c10p008"},
+  {"name": "él", "who": "el padre o el marido, según el contexto", "para": "c10p005"},
+  {"name": "Julián", "who": "Julain, hermano de Inés", "para": "c10p008"},
+  {"name": "la niña dormida", "who": "la hija de Julain (futuro)", "para": "c10p011"},
+  {"name": "una cuñada de Grenoble", "who": "unknown (cuñada de Pilar)", "para": "c10p008"},
+  {"name": "su padre el herrero", "who": "el herrero, padre de Pilar", "para": "c10p004"}
+ ],
+ "reveals": [
+  {"para": "c10p006", "what": "en la columna 'de ahora' el padre está muerto, pero Julián recibió la armónica de papá la Navidad pasada (c10p008): las dos columnas conviven y no son una sola línea temporal"},
+  {"para": "c10p005", "what": "Pilar recuerda que el padre le enseñó a ir en bicicleta y que Inés lloró en su boda: Pilar recuerda a Inés en una boda que Inés no recuerda (dama de honor)"},
+  {"para": "c10p011", "what": "en el futuro Julián tiene una hija; Inés le mentirá diciendo que fue a ver a una amiga"}
+ ],
+ "knowledge": [
+  {"para": "c10p001", "who": "Inés", "act": "does not know", "what": "qué año de su vida es el verdadero"},
+  {"para": "c10p004", "who": "Pilar", "act": "learns", "what": "lo que Inés le cuenta: la historia que llevó a Inés a Lyon"},
+  {"para": "c10p007", "who": "Inés", "act": "acts on", "what": "miente a Pilar sobre el reloj, porque no quiere que nadie sepa que lo da cuerda cada noche"},
+  {"para": "c10p008", "who": "Pilar", "act": "knows", "what": "lo que Inés cuenta sobre Julián, la armónica y el tejado"},
+  {"para": "c10p009", "who": "Pilar", "act": "knows", "what": "que Inés le parece loca (habla con su marido de 'folle', y Inés lo oye)"},
+  {"para": "c10p011", "who": "Julain", "act": "does not know", "what": "por qué Inés fue a Lyon, y no la creerá cuando le diga que fue a ver a una amiga"}
+ ],
+ "threads": [
+  {"para": "c10p001", "act": "opens", "what": "qué año de la vida de Inés es el verdadero"},
+  {"para": "c10p005", "act": "opens", "what": "la boda de Pilar, donde Inés lloró y fue dama de honor"},
+  {"para": "c10p007", "act": "opens", "what": "el reloj que Inés da cuerda cada noche, y la amenaza del río: 'la segunda visita'"},
+  {"para": "c10p008", "act": "opens", "what": "la armónica en el cajón de los clavos, que espera al niño"},
+  {"para": "c10p010", "act": "opens", "what": "el pañuelo verde que Inés se compromete a devolver por correo, todavía doblado sobre la silla"},
+  {"para": "c10p011", "act": "opens", "what": "la mentira de Inés a Julián sobre el viaje"}
+ ],
+ "unshown": [
+  {"para": "c10p001", "what": "la muerte del hermano, que aparece en una de las dos columnas sin escena"},
+  {"para": "c10p005", "what": "la boda de Pilar con el francés de Lyon, que Pilar recuerda con Inés presente"},
+  {"para": "c10p003", "what": "la guerra de las calderas, nombrada como ya conocida"},
+  {"para": "c10p006", "what": "la riada, dada por sabida como el momento en que el padre dejó de salir"}
+ ],
+ "voice": [
+  {"who": "Inés", "traits": "frases largas y reflexivas, con incisos y dudas sobre la memoria; registro culto y preciso; cuando habla de sí misma en plural (columnas, años) usa una metáfora contable"},
+  {"who": "Pilar", "traits": "vivaz y francesizante (voilà, qué bonito), con frases cortas y algo de sarcasmo sobre su cuñada; la boda y la bicicleta las cuenta como recuerdo feliz"},
+  {"who": "la portera", "traits": "seca, segura, llama a Pilar por su apellido de soltera (madame Pilar Sanz) mientras Inés pregunta por madame Roux"},
+  {"who": "Julain (futuro)", "traits": "cuenta los segundos antes de contestar; callado, no traga la mentira (no me ha creído)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c10p003", "what": "Inés pregunta por madame Roux, pero la portera responde con madame Pilar Sanz; en c09p004 Pilar firma como Pilar Roux desde su boda, así que la portera usa el apellido de soltera sin motivo o es otra Pilar"},
+  {"para": "c10p008", "what": "papá le regaló la armónica a Julián la Navidad pasada, pero en c10p006 Inés dice que en la columna de ahora el padre está muerto; el regalo no puede ser de esa Navidad si el padre ha muerto"},
+  {"para": "c10p005", "what": "Pilar dice que el padre le enseñó a ir en bicicleta, mientras Inés asegura que el padre no enseñó a nadie; la memoria de Pilar y la de Inés no coinciden"},
+  {"para": "c10p008", "what": "Julián se escribe con tilde (Julián) aquí, pero en c09 aparece como Julain: hay que decidir la grafía del nombre"},
+  {"para": "c10p001", "what": "Inés no sabe si ella es la que enterró a su hermano o la dama de honor; en c08p012 la versión escrita de la noche lleva a un hermano vivo: la mujer de este tren no puede saber cuál es la real"},
+  {"para": "c10p007", "what": "la cuna 'a medio hacer' (cuna nueva) aparece aquí como la cosa más cercana al reloj, pero el texto la pone en la casa de Inés y en c09 la cuna la hace Julián en su taller: no se dice quién la tiene"}
+ ]}

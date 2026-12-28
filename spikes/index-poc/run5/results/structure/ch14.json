@@ -1,0 +1,58 @@
+{"chapter": "c14", "title": "13. El impermeable (otro final)",
+ "pov": "first person: la narradora, sin nombre en el capítulo; llama 'mi hermano' a Julián, y la escena del puente sugiere que es la hermana (Inés) del capítulo 13, pero el texto no lo dice",
+ "pov_slips": [
+  {"para": "c14p005", "what": "la narradora ve en la niña del cristal a sí misma y entiende lo que hará 'veintiséis años después': sabe el futuro del relato"},
+  {"para": "c14p007", "what": "la narradora habla de 'la que iba a llegar en octubre', una versión futura de sí misma que no puede conocer desde dentro"}
+ ],
+ "segments": [
+  {"paras": "c14p001-c14p011", "mode": "alternate", "note": "título 'otro final': es una versión alternativa de c13; la misma noche y el mismo puente, pero la narradora toma el impermeable y no el narrador de c13"},
+  {"paras": "c14p005-c14p006", "mode": "memory", "note": "dentro de la versión alternativa, la narradora recuerda que ella misma, a los doce años, miraba desde la ventana: la escena del cristal es un recuerdo que se vuelve presente"}
+ ],
+ "when": {"anchor": "'a las dos'; 'las tres menos cuarto'; 'cuando tenía doce años'; 'veintiséis años después'; 'la que iba a llegar en octubre'; 'por primera vez en muchos meses'",
+          "relative": ["ocurre la misma noche que ch13: el mismo puente, el mismo reloj y el mismo impermeable, pero en el final alternativo la narradora es la que sale", "es posterior a que Julián y Clara tengan a Remedios en casa (c14p010), igual que ch13", "la 'otra' versión de la narradora llegará en octubre: el capítulo sitúa otra versión posterior en el tiempo"]},
+ "names": [
+  {"name": "la niña", "who": "la niña del cristal (en c14p005 y c14p011) y Remedios (en c14p001 y c14p010): el mismo término designa dos personas distintas", "para": "c14p001"},
+  {"name": "mi hermano", "who": "Julián", "para": "c14p001"},
+  {"name": "la mujer con impermeable amarillo", "who": "la narradora", "para": "c14p011"},
+  {"name": "la que iba a llegar en octubre", "who": "la narradora (otra versión posterior)", "para": "c14p007"}
+ ],
+ "reveals": [
+  {"para": "c14p005", "what": "la niña del cristal es la narradora a los doce años: la figura de la ventana de ch13 es la propia protagonista de niña"},
+  {"para": "c14p005", "what": "la narradora no fue a salvar a nadie: avisaba de sí misma; la advertencia del cristal era para la propia narradora adulta"},
+  {"para": "c14p005", "what": "hay un hermano muerto ('que enterrase a su hermano'), lo que contradice que Julián esté vivo en la misma escena (c14p010)"},
+  {"para": "c14p007", "what": "existe otra versión de la narradora 'que iba a llegar en octubre': el capítulo contiene un tercer tiempo además de ch13 y de este final"}
+ ],
+ "knowledge": [
+  {"para": "c14p005", "who": "la narradora", "act": "learns", "what": "que la niña del cristal es ella misma y que no tenía que salvar a nadie"},
+  {"para": "c14p010", "who": "Julián", "act": "does not know", "what": "dónde estuvo la narradora: ella dice que salió a ver llover"},
+  {"para": "c14p010", "who": "Julián", "act": "knows", "what": "que la narradora estaba mojada; contó algo por lo bajo (sospecha no dicha)"},
+  {"para": "c14p008", "who": "la narradora", "act": "does not know", "what": "de qué color está la puerta"},
+  {"para": "c14p007", "who": "la narradora", "act": "acts on", "what": "deja el impermeable en el pretil sabiendo para quién era"}
+ ],
+ "threads": [
+  {"para": "c14p002", "act": "opens", "what": "el impermeable amarillo de Clara descolgado del perchero del taller"},
+  {"para": "c14p007", "act": "closes", "what": "el impermeable sobre el pretil sujeto con una piedra (del final de ch13: 'alguien lo va a necesitar')"},
+  {"para": "c14p008", "act": "opens", "what": "la puerta a medio pintar y su color"},
+  {"para": "c14p010", "act": "closes", "what": "el cordón del reloj: por primera vez en meses la narradora no se lo quita a Remedios"}
+ ],
+ "unshown": [
+  {"para": "c14p005", "what": "la muerte del hermano (que la niña tenga que enterrar)"},
+  {"para": "c14p005", "what": "la riada anunciada por la mujer del cristal"},
+  {"para": "c14p007", "what": "lo que hizo el 'yo de la primera manera' en el granero y en el umbral ante el padre"}
+ ],
+ "voice": [
+  {"who": "la narradora", "traits": "frases largas y reflexivas con aforismos ('Hay gestos que una no decide'), tono lírico y resignado; se corrige a sí misma ('Yo tampoco lo entendí')"},
+  {"who": "Julián", "traits": "habla poco y no se explica: pregunta si se ha mojado y 'contó algo por lo bajo'"},
+  {"who": "la niña del cristal", "traits": "no habla; sólo mira"}
+ ],
+ "draft": [
+  {"para": "c14p008", "what": "'No sé de qué color': la narradora no sabe el color de la puerta, y ch12 dijo que Julián iba a pintarla verde: contradicción o pendiente de revisar"}
+ ],
+ "oddities": [
+  {"para": "c14p003", "what": "'las cinco farolas del puente' contradice 'la tercera farola, que entonces era la única' de c13p007: en esta versión sí hay cinco"},
+  {"para": "c14p005", "what": "'que enterrase a su hermano': la niña tiene un hermano que muere, pero Julián aparece vivo en c14p010 y en c12; hay que decidir a qué hermano se refiere"},
+  {"para": "c14p001", "what": "'la niña' significa Remedios en c14p001 y c14p010, y 'la niña del cristal' en c14p005: el mismo término cambia de referente sin señal"},
+  {"para": "c14p007", "what": "'la que iba a llegar en octubre': no está claro si es una versión de la narradora, un futuro o otro final que el texto no desarrolla"},
+  {"para": "c14p002", "what": "'cuando tenía doce años desde una ventana': el texto sitúa a la narradora de doce años en la ventana, pero c12 dice que la cicatriz (la barbilla) ya estaba en ella a los veintiséis; hay que tener en cuenta las edades"},
+  {"para": "c14p010", "what": "Julián 'puso a Remedios encima' de la narradora; en ch13 Julián estaba en la escena con el reloj y el impermeable: no se sabe qué pasó con la persona que duerme"}
+ ]}

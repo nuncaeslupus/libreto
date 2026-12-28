@@ -1,0 +1,21 @@
+[
+ {
+  "entity": "armonica",
+  "paras": [
+   "c10p008",
+   "c05p004",
+   "c10p006"
+  ],
+  "what": "Inés cuenta que papá regaló a Julián la armónica la Navidad pasada, pero el padre murió en la riada y esa armónica solo existe en una escena inventada.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "rio",
+  "paras": [
+   "c06p007",
+   "c02p001"
+  ],
+  "what": "La madre habla del «entierro del niño», pero en esta línea Julián sobrevivió y quien murió en la riada fue el padre.",
+  "confidence": "medium"
+ }
+]

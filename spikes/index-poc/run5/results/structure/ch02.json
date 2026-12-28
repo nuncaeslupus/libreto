@@ -1,0 +1,45 @@
+{"chapter": "c02", "title": "2. Serrín",
+ "pov": "first person: Julián Arnau (narra desde el presente, en el taller, con su propia voz)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c02p001-c02p012", "mode": "real", "note": "narración en presente de escritura ('A ver. ... Pues escribo.') con pasado para los recuerdos; no hay marcas de sueño ni de recuerdo separado"}
+ ],
+ "when": {"anchor": "la riada (cuando Julián tenía siete años, hace veintiséis años); 'desde octubre'; 'el sábado'; 'el domingo'; 'el verano después de la riada'", "relative": ["La riada es anterior al presente de la escritura: Julián tenía siete años y tiene treinta y tres, así que hace veintiséis años.", "La conversación en el puente (c02p008) ocurre después de la carta (c02p006) y de la visita del domingo (c02p007).", "El reloj con agujas al revés aparece en el presente, después de la riada."]},
+ "names": [
+  {"name": "la persona del impermeable amarillo", "who": "unknown", "para": "c02p008"},
+  {"name": "la Francesa", "who": "Pilar Roux", "para": "c02p006"},
+  {"name": "el reloj de la foto", "who": "el reloj del abuelo", "para": "c02p004"}
+ ],
+ "reveals": [
+  {"para": "c02p004", "what": "Julián dice que su padre murió en la riada y que él estaba en el granero: contradice la ruta de c01, donde el hermano Julián de siete años fue encontrado muerto en el molino y el padre de la narradora sale a buscar. Hay que decidir si son la misma familia en otra versión."},
+  {"para": "c02p011", "what": "El reloj del abuelo (que en c01p008 aparece parado a las 11:20 en el cajón del padre) aparece aquí andando, con las agujas al revés: quizá es otro reloj o una manipulación temporal."}
+ ],
+ "knowledge": [
+  {"para": "c02p008", "who": "Inés", "act": "knows", "what": "sabe o sospecha que Julián vio a la persona del impermeable amarillo la noche de la riada"},
+  {"para": "c02p009", "who": "Julián Arnau", "act": "does not know", "what": "dice que estaba dormido; él afirma no saber ni recordar lo de esa noche"},
+  {"para": "c02p011", "who": "Julián Arnau", "act": "does not know", "what": "cree que el reloj no anda desde antes de nacer y lo comprueba al oído; no entiende por qué anda"},
+  {"para": "c02p007", "who": "Inés", "act": "acts on", "what": "le mira las manos y cuenta sus dedos como si esperara algo; actúa con una rareza sin explicar"}
+ ],
+ "threads": [
+  {"para": "c02p008", "act": "opens", "what": "la persona del impermeable amarillo: Inés pregunta si Julián la recuerda"},
+  {"para": "c02p011", "act": "opens", "what": "el reloj del abuelo que anda con las agujas al revés, en el cordón de Inés"},
+  {"para": "c02p003", "act": "opens", "what": "lijar la puerta azul (apuntado hace tres años)"},
+  {"para": "c02p007", "act": "opens", "what": "la rareza de Inés desde octubre, sin explicar"}
+ ],
+ "unshown": [
+  {"para": "c02p005", "what": "'Antes tenía una': el puente tuvo una farola y ahora cinco; el cambio no está mostrado"},
+  {"para": "c02p004", "what": "la riada y la muerte del padre se mencionan como ya conocidas por Julián por lo que le contaron"}
+ ],
+ "voice": [
+  {"who": "Julián Arnau", "traits": "frases cortas y coloquiales, muletillas ('A ver.', 'Pues escribo.', 'Punto.'); autoironía y humor seco; cuenta cosas exactas (pasos, escalones) como tic; registro de hablante de pueblo y de carpintero"},
+  {"who": "Inés", "traits": "pocas palabras; respuestas cortas e irónicas ('Ya', 'Claro que sí'); no explica"},
+  {"who": "la madre de Julián", "traits": "cuenta repetidamente la subida del pan (según Julián)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c02p004", "what": "Julián tenía siete años en la riada y sobrevivió en el granero; en c01 el hermano de la narradora, también de siete años, murió en el remanso del molino. Son dos versiones incompatibles de la misma noche (o dos familias distintas)."},
+  {"para": "c02p004", "what": "En c01 el padre sale sin chaqueta y no se dice que muera; aquí el padre muere en la riada. Dato que cambia el relato anterior."},
+  {"para": "c02p003", "what": "La puerta era verde en c01 (repintada por el padre cada primavera); aquí es azul, pintada por la madre tras la riada: coherente solo si la madre repintó tras la muerte del padre."},
+  {"para": "c02p011", "what": "El reloj del abuelo anda; en c01 el reloj del padre estaba parado a las 11:20 en el cajón, y c01 dice que el reloj era del abuelo: el mismo objeto con dos estados."},
+  {"para": "c02p012", "what": "Agujas al revés: anomalía física (no es error de lectura)."}
+ ]}
