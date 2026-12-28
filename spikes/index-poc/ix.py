@@ -98,7 +98,9 @@ if __name__ == "__main__":
     if sys.argv[2] == "batch":  # one call, one block per question, each under its own limit
         def words(q):
             try:
-                return shlex.split(re.sub(r"(?<=\w)'(?=\w)", r"\\'", q))  # O'Brien stays one word
+                lex = shlex.shlex(q, posix=True)
+                lex.whitespace_split, lex.quotes = True, '"'  # only double quotes group: O'Brien stays
+                return list(lex)
             except ValueError:  # an apostrophe in a name: O'Brien
                 return q.split()
         parts = [words(q) for q in sys.argv[3:] if q.strip()]
