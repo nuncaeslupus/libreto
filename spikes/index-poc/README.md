@@ -114,7 +114,9 @@ claims share a rare word, found by code, so the model compares those first.
 taken from its own planted contradictions (an eye colour, an order's cross, "thirty
 years", a native town, an only child), so its 17/20 is inflated. The clean figure is the
 held-out first pass on La Montálvez, 7/20; its 12/20 was reached after looking at that
-book's misses, so it is no longer held out. The examples are now generic.
+book's misses, so it is no longer held out. The sweep prompt also named the answer of one
+El maestrante trap (hair that grows back), so its 0/3 traps flagged is inflated too. The
+examples are now generic.
 
 The La Montálvez misses (`run3/`): 3 planted sentences were never extracted (claims were
 made three chapters per call, a lighter density than run 2), 2 sit under a different
@@ -168,6 +170,8 @@ After run 4, `story-step.md` got four explicit checks (knowledge in story order,
 references, mode leaks, shared names). On the same novel (`run4/results-b/`): 39 found,
 4 partial, 5 missed, 0 false alarms on the key, 5 extra issues judged false; the missing
 chapter was now found, knowledge stayed at 2/5. The totals moved within run-to-run noise.
+This rerun is contaminated as well: check 4 quoted the novel's own shared names (its two
+people with one first name and its title), which the key scores.
 
 ## Run 5: a second trap novel, held out (2026-12-28)
 

@@ -14,7 +14,7 @@ claim with every other one in the same dossier, whatever kind of fact it is: age
 and with dates, birthplace with a later mention of where someone comes from, a cause with what is
 found later, a family size with the relatives named, a count with a list.
 
-Not a contradiction: a change over time (hair that grows back, a new job), something a
+Not a contradiction: a change over time (something that wears out or is replaced, a new job), something a
 character says that the narrator shows false or that is clearly a lie or a joke, a figure
 of speech, two vague statements that can both hold, two different people with the same
 title. When unsure, read the paragraphs with
