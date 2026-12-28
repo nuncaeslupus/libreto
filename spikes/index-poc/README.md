@@ -488,7 +488,7 @@ question was not the shape but the coverage, so it was measured instead of guess
    **23–29 %** of 343 facts. Missing most: looks, events, opinions, habits, object states.
 2. **Dense prompt** (`claims-step-dense.md`: sentence by sentence, "would a contradiction of
    any word here be caught?", free kinds, perception verbs): on 4 chapters coverage
-   **23 % → 89 %** (34 → 130 of 146), 0 wrong claims; claims-only with the old prompt: 38 %.
+   **23 % → 89 %** (34 → 130 of 146); the grader counted 0 wrong claims, review found at least 2 it missed (an opinion stated without its speaker, a relation reversed); claims-only with the old prompt: 38 %.
 3. **Whole book re-indexed dense**: 6,411 claims (was 1,577), dossiers 1.33 M chars (was
    350 k). One-call dossiers of 150 k chars made the sweep skim (13/20), so `meta.py` now
    splits a dossier over `BATCH` by kind of fact (looks with looks, habits with habits…),

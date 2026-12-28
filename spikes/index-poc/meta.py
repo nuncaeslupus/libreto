@@ -112,7 +112,7 @@ def split(eid, rows, kinds):
         return [(eid, rows)]
     groups = defaultdict(list)
     for r in rows:
-        groups[GROUPS.get(kinds.get(r.split(" (sobre: ")[0], ""), "states-opinions")].append(r)
+        groups[GROUPS.get(kinds.get(r, ""), "states-opinions")].append(r)
     out = []
     for g, rs in sorted(groups.items()):
         chunk, n, i = [], 0, 0
@@ -162,9 +162,9 @@ def dossiers(work):
             others = {owner(c["subject"], ch["scene"], bych, byname)}  # "the wife of X": X must see it too
             others |= mentioned(c["text"] + " " + c.get("quote", ""), byname, mention_common)  # "X killed Y": Y too
             for other in sorted(o for o in others if o and o != eid):
-                lines[other].append(f"{row} (sobre: {c['subject']})")
+                lines[other].append(f"{row} (sobre: {c['subject']})"); kinds[lines[other][-1]] = c.get("kind", "")
             if c.get("kind") in ("time", "count"):
-                lines["tiempo-y-cifras"].append(f"{row} ({c['subject']})")
+                lines["tiempo-y-cifras"].append(f"{row} ({c['subject']})"); kinds[lines["tiempo-y-cifras"][-1]] = c["kind"]
     d = work / "dossiers"; d.mkdir(exist_ok=True)
     for old in d.glob("*.md"):
         old.unlink()  # an entity gone from resolution.json must not keep its dossier
@@ -176,9 +176,10 @@ def dossiers(work):
     common = {st for st, n in count.items() if n > len(allrows) / 100}
     sizes = {}
     for eid, rows in lines.items():
-        for part, prow in split(eid, rows, kinds):
-            skip = stems(names.get(eid, eid))
-            same = topics(prow, common, skip, most=6)
+        same_all = topics(rows, common, stems(names.get(eid, eid)), most=6)  # whole entity: a pair split
+        for part, prow in split(eid, rows, kinds):                          # across parts stays visible
+            ids = {r.split(" | ")[0] for r in prow}
+            same = [t for t in same_all if ids & set(t.split(": ", 1)[1].split(", "))]
             head = ("## Same topic in different chapters (compare these first)\n" + "\n".join(same) + "\n\n## All claims\n") if same else ""
             title = names.get(eid, eid) + (f" ({part.split('--')[1]})" if "--" in part else "")
             text = f"# {title}\n\n" + head + "\n".join(prow) + "\n"
@@ -188,10 +189,11 @@ def dossiers(work):
     echo = echoes(lines, names, rare - allnames)  # one thing told in two places under two entities
     if echo:
         parts, cur = [], ""
-        for block in echo.split("\n\n"):  # one detail per block; keep each block whole
+        for i, block in enumerate(echo.split("\n### ")):  # one detail per group; keep each group whole
+            block = block if i == 0 else "### " + block
             if cur and len(cur) + len(block) > BATCH:
                 parts.append(cur); cur = ""
-            cur += block + "\n\n"
+            cur += block + ("" if block.endswith("\n") else "\n")
         parts.append(cur)
         for i, part in enumerate(parts):
             name = f"mismo-detalle{i or ''}"

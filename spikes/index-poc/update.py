@@ -136,7 +136,7 @@ def delta(work, size=30000):
         new = [r for r in rs if ROW.match(r).group(1) in changed]
         if not new: continue
         title = (work / "dossiers" / f"{eid}.md").read_text(encoding="utf-8").splitlines()[0]
-        if eid == "mismo-detalle":  # whole groups that hold a new claim
+        if eid.startswith("mismo-detalle"):  # whole groups (also numbered parts) that hold a new claim
             text = (work / "dossiers" / f"{eid}.md").read_text(encoding="utf-8").split("\n### ")
             keep = [g for g in text[1:] if any(ROW.match(l) and ROW.match(l).group(1) in changed for l in g.splitlines())]
             body = "".join("\n### " + g for g in keep)
