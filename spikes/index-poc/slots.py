@@ -1,6 +1,6 @@
 """Code comparison on slots: group subject · attribute · value by (entity, attribute).
 
-usage: python3 slots.py WORK [max_chars]
+usage: python3 slots.py WORK [entity|family|attr] [max_chars]
 Reads WORK/claims/chNN.json, WORK/slots/chNN.json, WORK/resolution.json.
 Writes WORK/slot-candidates.md (groups whose values differ across chapters) and
 WORK/slot-batches.json (lists of group indexes, each batch under max_chars).
@@ -34,10 +34,9 @@ def norm(v):
     return " ".join(w for w in re.findall(r"\w+", v.lower()) if w not in STOP)
 
 
-COARSE = True  # group by attribute family; False = exact attribute
 
 
-def main(work, max_chars=30000):
+def main(work, mode="entity", max_chars=30000):
     w = Path(work)
     res = json.loads((w / "resolution.json").read_text(encoding="utf-8"))["entities"]
     member = {(ch, name.lower()): e["id"] for e in res for ch, name in e["members"]}
@@ -59,7 +58,9 @@ def main(work, max_chars=30000):
             if not key:
                 ids = by_name.get(subj.lower(), set())
                 key = next(iter(ids)) if len(ids) == 1 else "~" + subj.lower()
-            groups[(key, FAMILY.get(s.get("a", ""), s.get("a", "")) if COARSE else s.get("a", ""))].append((c["para"], s.get("v", ""), c["text"]))
+            a0 = a = s.get("a", "")
+            a = "all" if mode == "entity" else FAMILY.get(a, a) if mode == "family" else a
+            groups[(key, a)].append((c["para"], (a0 + ": " if a != a0 else "") + s.get("v", ""), c["text"]))
     out, sizes = [], []
     for (ent, attr), rows in sorted(groups.items()):
         vals = {norm(v) for _, v, _ in rows}
@@ -85,4 +86,4 @@ def main(work, max_chars=30000):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], *(int(a) for a in sys.argv[2:]))
+    main(sys.argv[1], *(sys.argv[2:3]), *(int(a) for a in sys.argv[3:]))

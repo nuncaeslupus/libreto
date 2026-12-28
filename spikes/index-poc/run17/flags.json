@@ -322,5 +322,109 @@
    "what": "Verschuere was vroeg verweesd, maar later schrijft hij elke mail aan zijn oude moeder in Holland",
    "confidence": "high"
   }
+ ],
+ "slots_entity": [
+  {
+   "entity": "agnita",
+   "paras": [
+    "c11p020",
+    "c39p013"
+   ],
+   "what": "Was Nita drie maanden of anderhalf jaar geëngageerd?",
+   "confidence": "high"
+  },
+  {
+   "entity": "teleurse",
+   "paras": [
+    "c33p011",
+    "c35p023"
+   ],
+   "what": "Te Leurse is in hoofdstuk 33 dood, maar danst later op het bal in Buitenzorg met zijn vrouw geen enkele wals over",
+   "confidence": "high"
+  },
+  {
+   "entity": "verschuere",
+   "paras": [
+    "c20p075",
+    "c36p037"
+   ],
+   "what": "Gustaaf is vroeg verweesd, maar later schrijft hij elke mail trouw aan zijn oude moeder in Holland.",
+   "confidence": "high"
+  },
+  {
+   "entity": "beevelant",
+   "paras": [
+    "c07p073",
+    "c07p074",
+    "c34p060"
+   ],
+   "what": "Frans van Beevelant is doctor in de letteren en meester in de rechten, maar later heet hij een doctor in de medicijnen.",
+   "confidence": "high"
+  },
+  {
+   "entity": "gertrude",
+   "paras": [
+    "c15p017",
+    "c26p019",
+    "c37p002"
+   ],
+   "what": "Gertrudes man heet Willem van den Bosch, maar wordt later ‘haar Frederik’ genoemd",
+   "confidence": "high"
+  },
+  {
+   "entity": "gertrude",
+   "paras": [
+    "c13p007",
+    "c15p016",
+    "c26p016"
+   ],
+   "what": "Gertrude wordt twintig en is kort na haar huwelijk al in haar zes-en-twintigste jaar",
+   "confidence": "high"
+  },
+  {
+   "entity": "gg",
+   "paras": [
+    "c34p019",
+    "c37p004"
+   ],
+   "what": "Van Waliënhove noemt zelf drie en een half jaar als gouverneur-generaal bij zijn ontslagaanvraag, maar later heet het dat hij den troon van Buitenzorg zes volle jaren had bekleed.",
+   "confidence": "high"
+  },
+  {
+   "entity": "hagen",
+   "paras": [
+    "c14p013",
+    "c26p004"
+   ],
+   "what": "Hagen loopt al lang voor zonsopgang rond en werkt van zeven tot elf, maar staat later 'als altijd' nooit vóór tien uur op.",
+   "confidence": "high"
+  },
+  {
+   "entity": "hagen",
+   "paras": [
+    "c02p045",
+    "c37p003"
+   ],
+   "what": "Hagen heeft vier volwassen dochters, maar na Gertrudes huwelijk hebben de Hagens geen dochter meer in huis en is zij als enig kind voorgesteld.",
+   "confidence": "medium"
+  },
+  {
+   "entity": "hagens",
+   "paras": [
+    "c15p017",
+    "c37p002"
+   ],
+   "what": "Gertrude verlooft zich met Willem van den Bosch, maar later heet haar man Frederik.",
+   "confidence": "medium"
+  },
+  {
+   "entity": "kol-beevelant",
+   "paras": [
+    "c03p053",
+    "c24p065"
+   ],
+   "what": "Kolonel Van Beevelant werd volgens het ene hoofdstuk op Atjeh gewond (en kort daarna gepensioneerd), maar zijn zoon spreekt van de wond die zijn vader op Borneo kreeg.",
+   "confidence": "medium"
+  }
  ]
 }

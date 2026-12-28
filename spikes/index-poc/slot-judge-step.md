@@ -1,9 +1,10 @@
 # Slot judge step (layer 2): decide which slot groups hold a contradiction
 
 Input: `slot-candidates.md`, built by code (`slots.py`). Each `## <entity> · <attribute
-family>` group lists what different chapters say about one person, place, thing or event:
-`- <paragraph>: <value> — <claim>`. Code grouped them only because the values differ in
-wording; most groups are fine (synonyms, more detail, change over time). You do not read
+family, or "all">` group lists what different chapters say about one person, place, thing or
+event, in book order: `- <paragraph>: [<attribute>:] <value> — <claim>`. Code grouped them;
+most lines agree or add detail. Compare every line with every other line in its group,
+whatever the attribute: the same fact can sit under two attribute names. You do not read
 the book.
 
 For each group in your batch, decide whether two of its lines cannot both be true in the

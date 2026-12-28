@@ -558,6 +558,19 @@ Why it misses:
 - A claim on one side never stored the value at all.
 - The judge passed over 3 groups that held both sides.
 
-So the sweep cannot be replaced by slots yet; for now they are a cheap, precise extra pass.
-Next: name events as subjects, merge attribute families further, and give the judge the
-paragraphs of each group, not only the claims.
+Two follow-ups on the same book:
+- **Event and speech frames** (`frame-step.md`, `frames.py`). Each event becomes who · act
+  · what · to whom · where · when · how, and each speech becomes who · to whom · type ·
+  words; 2,013 frames came out of 10 small-model calls. Code then groups the frames that
+  share the same two participants. These groups catch both sides of only 1 seed: most
+  misses are states, not events. Frames are kept for the knowledge chain (who told whom
+  what), which is not built yet.
+- **All slots of one entity in one group** (`slots.py WORK entity`). This works as a
+  compact dossier: 354k chars against 912k for the dossiers. Both sides of **18 of 20**
+  seeds fall in one group, so after storage and grouping the candidates are nearly
+  complete. The judge, though, found only 8/20 (15 calls, 0 traps, 2 unplanted flags).
+
+So the bottleneck is now the judgment, not storage or grouping. The sweep, which reads the
+full dossiers with quotes, finds 13. Slots stay a cheap, precise extra pass; they do not
+replace the sweep. Next: smaller judge batches, and have code order the lines of each group
+by attribute so that likely clashes sit side by side.
