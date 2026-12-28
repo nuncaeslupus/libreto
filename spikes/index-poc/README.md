@@ -577,3 +577,12 @@ So the bottleneck is now the judgment, not storage or grouping. The sweep, which
 full dossiers with quotes, finds 13. Slots stay a cheap, precise extra pass; they do not
 replace the sweep. Next: smaller judge batches, and have code order the lines of each group
 by attribute so that likely clashes sit side by side.
+
+## Round 9: a phenomena catalogue and implicit facts
+
+How to find every device a book uses to state a fact: `phenomena/README.md`. A strong model
+lists every stated and implied fact in 40 random passages (951 facts), each with a device
+label; a blind grader checks each against the stored index. The sparse layer missed 59 %
+(implicit 67 %). The dense prompt with an implicit section (`claims-step-implicit.md`,
+inferred facts marked) cuts that to 23 % (implicit 38 %). Causes, ellipsis and
+rhetorical questions stay the hardest.
