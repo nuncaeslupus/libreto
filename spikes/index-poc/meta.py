@@ -51,10 +51,10 @@ def owner(subject, scene, bych, byname):
         return None
     full = m.group(1).strip().lower()
     tail = re.sub(r"^(?:la|el|los|las|the)\s+", "", full)
-    for key in (tail, full):
-        eid = bych.get((scene, key)) or byname.get(key)
+    keys = (full, tail)
+    for eid in [bych.get((scene, k)) for k in keys] + [byname.get(k) for k in keys]:
         if eid:
-            return eid
+            return eid  # every form in this chapter before any book-wide match
     return None
 
 
