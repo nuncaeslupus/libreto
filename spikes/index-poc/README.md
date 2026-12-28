@@ -210,7 +210,9 @@ run6/seeds-planned.json`.
 
 **Run 7, trap novel 3** (`run7/book/`, 14 chapters, 9k words, 67 entries; written after
 the generic changes, without reading the steps). Blind grader, the story-order entry
-counted as one: **55 found, 9 partial, 3 missed**; story order 76 of 76 pairs. Knowledge
+counted as one: **55 found, 9 partial, 3 missed**; story order 76 of 76 pairs (the key's
+chapter list first put chapter 12 before 13 and 14, against its own text; corrected after
+the run, as the grader had read it). Knowledge
 7 of 11, threads 5 of 10: the records were there, but the story pass did not report them
 as issues (knowledge noted as foreseen or already known) or marked a thread closed when
 it was only mentioned again. The grader also counted 30 per-chapter oddities from
