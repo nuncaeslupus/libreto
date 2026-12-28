@@ -1,0 +1,640 @@
+{
+ "paras": [
+  {
+   "para": "c02p001",
+   "covered": {
+    "X": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     false,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c02p035",
+   "covered": {
+    "X": [
+     true,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "Z": [
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "para": "c02p058",
+   "covered": {
+    "X": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     false,
+     true,
+     true,
+     false,
+     true,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "para": "c02p062",
+   "covered": {
+    "X": [
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     true,
+     false,
+     false,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c02p092",
+   "covered": {
+    "X": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c03p014",
+   "covered": {
+    "X": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false
+    ],
+    "Y": [
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     true,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "para": "c03p047",
+   "covered": {
+    "X": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     false,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c03p062",
+   "covered": {
+    "X": [
+     false,
+     false,
+     true,
+     true,
+     false
+    ],
+    "Y": [
+     false,
+     true,
+     true,
+     true,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c03p069",
+   "covered": {
+    "X": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     false,
+     false
+    ],
+    "Y": [
+     true,
+     true,
+     false,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c05p026",
+   "covered": {
+    "X": [
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "Y": [
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "Z": [
+     true,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c05p044",
+   "covered": {
+    "X": [
+     true,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     true,
+     false,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "para": "c05p074",
+   "covered": {
+    "X": [
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c05p082",
+   "covered": {
+    "X": [
+     true,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c27p006",
+   "covered": {
+    "X": [
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c27p025",
+   "covered": {
+    "X": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "Y": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "para": "c27p045",
+   "covered": {
+    "X": [
+     true,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Z": [
+     true,
+     true,
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "para": "c27p052",
+   "covered": {
+    "X": [
+     false,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "Y": [
+     false,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "Z": [
+     false,
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true
+    ]
+   }
+  }
+ ],
+ "totals": {
+  "facts": 146,
+  "X": 34,
+  "Y": 56,
+  "Z": 130,
+  "wrong": {
+   "X": 0,
+   "Y": 3,
+   "Z": 0
+  }
+ }
+}

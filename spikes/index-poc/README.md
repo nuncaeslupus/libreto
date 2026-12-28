@@ -475,3 +475,31 @@ Found while running it: `checks.py` took every capitalised word for a name, and 
 capitalises nouns: 342 false "name spelling" items. Now a name must be a word of exactly
 one person's or place's name in `resolution.json` (a word in several names is a title):
 10 left, all dismissed with quotes by the story step.
+
+## What does the Index store, and how much of it? (round 7)
+
+A claim is one checkable fact with its paragraph, subject, kind, quote and speaker; who-saw-what
+is the same shape (`knowledge` claims and the structure step's `knows/sees/learns`). The
+question was not the shape but the coverage, so it was measured instead of guessed:
+
+1. **Coverage audit** (`run16/dense/audit/`): 40 random paragraphs of the German book; a
+   strong model lists every atomic checkable fact (free kind labels); a blind grader marks
+   which ones the stored claims cover. The layer-1 call (claims + structure together) kept
+   **23–29 %** of 343 facts. Missing most: looks, events, opinions, habits, object states.
+2. **Dense prompt** (`claims-step-dense.md`: sentence by sentence, "would a contradiction of
+   any word here be caught?", free kinds, perception verbs): on 4 chapters coverage
+   **23 % → 89 %** (34 → 130 of 146), 0 wrong claims; claims-only with the old prompt: 38 %.
+3. **Whole book re-indexed dense**: 6,411 claims (was 1,577), dossiers 1.33 M chars (was
+   350 k). One-call dossiers of 150 k chars made the sweep skim (13/20), so `meta.py` now
+   splits a dossier over `BATCH` by kind of fact (looks with looks, habits with habits…),
+   then by book order; "same detail" files split the same way.
+4. **Result** (blind grader): full path **16/20, 0 traps**, extras 2 real / 2 arguable /
+   1 false — the same score as sparse, with different misses. Dense found the two facts
+   sparse never stored (a desk's wood, a window habit) and lost two name changes (a child's
+   and an aunt's first name), which the bigger cast split apart. Cost: about 4× the sweep calls
+   (51 vs 12) and 2× the layer-1 calls.
+
+Reading: storage was a real gap (seven tenths of the facts were not kept), but filling it
+moves the bottleneck to comparison and to the cast. Dense is not the default yet; next is
+to keep dense claims and make comparison cheaper (code groups same subject + same kind +
+shared attribute word) and to catch one role with two names in code.

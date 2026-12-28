@@ -1,0 +1,1917 @@
+[
+ {
+  "para": "c01p120",
+  "facts": [
+   {
+    "fact": "Sprecherin (Ich) war in ihrem Haus glücklich",
+    "kind": "state",
+    "covered": false
+   },
+   {
+    "fact": "Alles in ihrem Haus und was sie dort tat war schön, keine häßliche Linie",
+    "kind": "property",
+    "covered": false
+   },
+   {
+    "fact": "Sie wollte das Haus schließlich nicht mehr verlassen",
+    "kind": "wish",
+    "covered": false
+   },
+   {
+    "fact": "Sie trug das Haus mit sich herum (inneres Haus)",
+    "kind": "metaphor/state",
+    "covered": false
+   },
+   {
+    "fact": "Sie liebte es mit jedem Tag mehr",
+    "kind": "change",
+    "covered": false
+   },
+   {
+    "fact": "Kam etwas Häßliches von außen, zog sie sich in ihren Winkel zurück",
+    "kind": "habit",
+    "covered": false
+   },
+   {
+    "fact": "Sie zog spinnwebfeine Schleier über ihr Gesicht",
+    "kind": "habit",
+    "covered": false
+   },
+   {
+    "fact": "Sonnenstäubchen flimmerten in ihrem Haar",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Im Winkel konnte ihr niemand etwas tun",
+    "kind": "belief",
+    "covered": false
+   },
+   {
+    "fact": "Sie hat immer nur von Schönheit gelebt (Blumen, Licht, Farben, Ruhe, Stimmungen)",
+    "kind": "habit",
+    "covered": false
+   },
+   {
+    "fact": "Die Angesprochene (du) hört diese Erzählung",
+    "kind": "who-hears",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c01p142",
+  "facts": [
+   {
+    "fact": "Agnes Elisabeth stand lange und weiß nicht wie lange",
+    "kind": "time",
+    "covered": false
+   },
+   {
+    "fact": "Ihre Arme hängen schwer in den Gelenken",
+    "kind": "body state",
+    "covered": false
+   },
+   {
+    "fact": "Es ertönt ein sprödes Schluchzen, sie hält es erst für fremd",
+    "kind": "perception",
+    "covered": false
+   },
+   {
+    "fact": "Die Blumen im Raum sind tot",
+    "kind": "object state",
+    "covered": false
+   },
+   {
+    "fact": "Agnes Elisabeth weint",
+    "kind": "state",
+    "covered": true
+   },
+   {
+    "fact": "Sie merkt erst an den Tränen, dass sie selbst schluchzt",
+    "kind": "knowledge",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c01p144",
+  "facts": [
+   {
+    "fact": "In der Ecke steht ein Schrank",
+    "kind": "object/place",
+    "covered": false
+   },
+   {
+    "fact": "Der Schrank ist grün",
+    "kind": "colour",
+    "covered": false
+   },
+   {
+    "fact": "Der Schrank hat einen geschweiften Aufsatz",
+    "kind": "object property",
+    "covered": false
+   },
+   {
+    "fact": "Oben auf dem Schrank stehen viele Einmachegläser",
+    "kind": "object place",
+    "covered": false
+   },
+   {
+    "fact": "Die Katze war oben auf dem Schrank und gleitet herunter",
+    "kind": "movement",
+    "covered": false
+   },
+   {
+    "fact": "Die Katze ist schwarz",
+    "kind": "colour",
+    "covered": true
+   },
+   {
+    "fact": "Die Katze ist alt",
+    "kind": "age",
+    "covered": true
+   },
+   {
+    "fact": "Die Katze ist lang und geschmeidig",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Die Augen der Katze sind glasig",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Der Boden ist eine Diele mit Sand bestreut",
+    "kind": "material",
+    "covered": false
+   },
+   {
+    "fact": "Im Raum steht ein Sarg",
+    "kind": "presence",
+    "covered": false
+   },
+   {
+    "fact": "Am Sarg liegen Kränze",
+    "kind": "object presence",
+    "covered": false
+   },
+   {
+    "fact": "Eine Lampe ist im Raum (hoch, die Katze blinzelt hinauf)",
+    "kind": "object presence",
+    "covered": false
+   },
+   {
+    "fact": "Agnes Elisabeth ist anwesend, trägt ein Kleid",
+    "kind": "presence",
+    "covered": false
+   },
+   {
+    "fact": "Die Katze reibt sich an Agnes Elisabeths Kleid",
+    "kind": "event",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c02p001",
+  "facts": [
+   {
+    "fact": "Die Rouleaus sind blau",
+    "kind": "colour",
+    "covered": false
+   },
+   {
+    "fact": "Die Rouleaus sind heruntergelassen",
+    "kind": "object state",
+    "covered": false
+   },
+   {
+    "fact": "Nur die zwei Fenster zur Schattenseite sind offen",
+    "kind": "object state",
+    "covered": false
+   },
+   {
+    "fact": "Hinter den Fenstern ein schmaler Kiesweg",
+    "kind": "place layout",
+    "covered": false
+   },
+   {
+    "fact": "Hinter den Fenstern eine dichte Hecke mit harten stachligen Blättern",
+    "kind": "place layout",
+    "covered": false
+   },
+   {
+    "fact": "Der Himmel ist blau",
+    "kind": "weather",
+    "covered": false
+   },
+   {
+    "fact": "Im Zimmer ist es kühl",
+    "kind": "atmosphere",
+    "covered": false
+   },
+   {
+    "fact": "Leiser Tapetengeruch im Zimmer",
+    "kind": "smell",
+    "covered": false
+   },
+   {
+    "fact": "Das Licht im Zimmer ist bläulich",
+    "kind": "light",
+    "covered": false
+   },
+   {
+    "fact": "Am rechten Rouleau Schatten eines großen Efeublattes (Efeu vorhanden)",
+    "kind": "object place",
+    "covered": false
+   },
+   {
+    "fact": "Es gibt einen Empirespiegel",
+    "kind": "object presence",
+    "covered": false
+   },
+   {
+    "fact": "Der Spiegel ist golden",
+    "kind": "colour",
+    "covered": false
+   },
+   {
+    "fact": "Die Lampe hat einen grauweißen Mullbeutel",
+    "kind": "object property",
+    "covered": false
+   },
+   {
+    "fact": "Der Mullbeutel ist mit Fliegenpunkten bedeckt",
+    "kind": "object state",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c02p035",
+  "facts": [
+   {
+    "fact": "Onkel Wilhelm ist Agnes Elisabeths Onkel",
+    "kind": "relation",
+    "covered": true
+   },
+   {
+    "fact": "Wilhelm hat sich für sie bemüht",
+    "kind": "past event",
+    "covered": false
+   },
+   {
+    "fact": "Agnes Elisabeth will, dass sie draußen (auf dem Land) bleiben",
+    "kind": "decision",
+    "covered": true
+   },
+   {
+    "fact": "'Wir' – mehrere Geschwister bleiben",
+    "kind": "household",
+    "covered": false
+   },
+   {
+    "fact": "Mit Evelyn ist es bisher sehr gut gegangen",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Keine Änderung für dieses halbe Jahr",
+    "kind": "time plan",
+    "covered": false
+   },
+   {
+    "fact": "Wilhelm hört die Ablehnung",
+    "kind": "who-hears",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c02p058",
+  "facts": [
+   {
+    "fact": "Tante Laura ist die Tante der Angesprochenen",
+    "kind": "relation",
+    "covered": false
+   },
+   {
+    "fact": "Die Mutter ist tot",
+    "kind": "life status",
+    "covered": false
+   },
+   {
+    "fact": "Tante Laura hatte die Mutter sehr lieb (nach eigener Aussage)",
+    "kind": "claimed relation",
+    "covered": false
+   },
+   {
+    "fact": "Sie sieht es als Aufgabe Gottes, die Mutter zu ersetzen",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Sie bietet an, ein Opfer zu bringen und die Mutterrolle zu übernehmen",
+    "kind": "offer",
+    "covered": false
+   },
+   {
+    "fact": "Mehrere Geschwister werden angesprochen",
+    "kind": "presence",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c02p062",
+  "facts": [
+   {
+    "fact": "Tante Laura hat dicke rote Wangen",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Ihr Angebot wurde abgelehnt",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Sie will sich nicht aufdrängen",
+    "kind": "stated attitude",
+    "covered": false
+   },
+   {
+    "fact": "Sie prophezeit, die Geschwister werden das Abgelehnte entbehren",
+    "kind": "prediction",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c02p092",
+  "facts": [
+   {
+    "fact": "Das Dorf liegt hinter ihnen (sie verlassen es)",
+    "kind": "movement",
+    "covered": false
+   },
+   {
+    "fact": "Sie fahren auf einer Chaussee",
+    "kind": "place",
+    "covered": false
+   },
+   {
+    "fact": "Beiderseits erstreckt sich endlose Heide",
+    "kind": "landscape",
+    "covered": false
+   },
+   {
+    "fact": "Gräben mit stahlblauem Wasser und fetter Moorerde",
+    "kind": "landscape",
+    "covered": false
+   },
+   {
+    "fact": "Kleine Getreidestreifen",
+    "kind": "landscape",
+    "covered": false
+   },
+   {
+    "fact": "Vereinzelte Birken",
+    "kind": "landscape",
+    "covered": false
+   },
+   {
+    "fact": "Sehr heißer, weißglühender Himmel (Sommer)",
+    "kind": "weather",
+    "covered": false
+   },
+   {
+    "fact": "Craner ist unterwegs und sieht sich um",
+    "kind": "presence",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c03p014",
+  "facts": [
+   {
+    "fact": "Julie stimmt gleichgültig zu",
+    "kind": "attitude",
+    "covered": false
+   },
+   {
+    "fact": "Julie wendet sich wieder ihrer Arbeit zu",
+    "kind": "activity",
+    "covered": false
+   },
+   {
+    "fact": "Julies Arm ist dünn",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Der Tisch ist aus hellem Kirschbaumholz",
+    "kind": "material",
+    "covered": false
+   },
+   {
+    "fact": "Auf dem Tisch steht eine Vase mit vielen blauen Glockenblumen",
+    "kind": "object",
+    "covered": false
+   },
+   {
+    "fact": "Die Vase ist irden",
+    "kind": "material",
+    "covered": false
+   },
+   {
+    "fact": "Julies Haut ist bräunlichweiß",
+    "kind": "appearance",
+    "covered": true
+   },
+   {
+    "fact": "Bücher mit goldenen Lettern stehen da",
+    "kind": "object property",
+    "covered": false
+   },
+   {
+    "fact": "Julie hat stumpfbraunes Haar",
+    "kind": "appearance",
+    "covered": true
+   },
+   {
+    "fact": "Julies Haar ist seidig",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Julies Haar hängt lose auf die Seiten",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Julie liest Brownings Gedichte",
+    "kind": "activity",
+    "covered": true
+   },
+   {
+    "fact": "Die Seiten sind eng gedruckt",
+    "kind": "object property",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c03p047",
+  "facts": [
+   {
+    "fact": "Evelyn muss warten, bis Marianne aufhört sich zu bewundern",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Marianne bewundert sich selbst",
+    "kind": "habit/trait",
+    "covered": false
+   },
+   {
+    "fact": "Evelyn hockt im Gras",
+    "kind": "posture",
+    "covered": false
+   },
+   {
+    "fact": "Evelyn findet, Marianne sieht himmlisch aus",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Evelyn hat kleine Schenkel (Kind)",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Marianne steht nackt",
+    "kind": "state",
+    "covered": false
+   },
+   {
+    "fact": "Marianne ist stumm",
+    "kind": "state",
+    "covered": false
+   },
+   {
+    "fact": "Evelyn mag Marianne am liebsten stumm (sonst weniger angenehm)",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Marianne ist schön",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Evelyn sieht Marianne nackt",
+    "kind": "who-sees",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c03p062",
+  "facts": [
+   {
+    "fact": "Evelyn lacht und springt Julie an den Hals",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Evelyn taucht unter; sie sind im Wasser beim Baden",
+    "kind": "place/activity",
+    "covered": false
+   },
+   {
+    "fact": "Alle vier sind zusammen anwesend",
+    "kind": "presence",
+    "covered": true
+   },
+   {
+    "fact": "Sie tanzen Ringel-Rangel-Rosenkranz",
+    "kind": "event",
+    "covered": true
+   },
+   {
+    "fact": "Eine Kuh ist dabei (Kuhschweif wedelt)",
+    "kind": "presence",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c03p069",
+  "facts": [
+   {
+    "fact": "Der Pastor steht am Fenster",
+    "kind": "place",
+    "covered": true
+   },
+   {
+    "fact": "Das Fenster ist im Wohnzimmer und führt zum Garten",
+    "kind": "layout",
+    "covered": true
+   },
+   {
+    "fact": "Gardinen mit Muster am Fenster",
+    "kind": "object",
+    "covered": false
+   },
+   {
+    "fact": "Der Pastor hat eine Glatze",
+    "kind": "appearance",
+    "covered": true
+   },
+   {
+    "fact": "Der Pastor hat Fantasien über die Mädchenkörper",
+    "kind": "inner state",
+    "covered": true
+   },
+   {
+    "fact": "Die Mädchen sind unten (im Garten)",
+    "kind": "place",
+    "covered": false
+   },
+   {
+    "fact": "Der Pastor sieht die Mädchen nicht",
+    "kind": "who-not-sees",
+    "covered": true
+   },
+   {
+    "fact": "Er hört ab und zu ihre Stimmen",
+    "kind": "who-hears",
+    "covered": false
+   },
+   {
+    "fact": "Seine Hand liegt unruhig auf der Fensterbank",
+    "kind": "gesture",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c05p026",
+  "facts": [
+   {
+    "fact": "Marianne war ein wenig enttäuscht",
+    "kind": "emotion",
+    "covered": false
+   },
+   {
+    "fact": "Marianne lag in der Hängematte und verlässt sie",
+    "kind": "place/activity",
+    "covered": false
+   },
+   {
+    "fact": "Sie hatte gehofft, es sei der Lehrer",
+    "kind": "expectation",
+    "covered": true
+   },
+   {
+    "fact": "Sie will den Lehrer verwirren, hält sich für anziehend",
+    "kind": "self-view",
+    "covered": false
+   },
+   {
+    "fact": "Der Lehrer ist ungelenk",
+    "kind": "trait",
+    "covered": false
+   },
+   {
+    "fact": "Besucher ist der Bruder des Vormunds",
+    "kind": "relation",
+    "covered": true
+   },
+   {
+    "fact": "Er grüßt freundlich",
+    "kind": "manner",
+    "covered": false
+   },
+   {
+    "fact": "Er bewundert sie nicht",
+    "kind": "reaction",
+    "covered": false
+   },
+   {
+    "fact": "Marianne denkt sehnsüchtig an Lukas Allm",
+    "kind": "longing",
+    "covered": true
+   },
+   {
+    "fact": "Lukas Allm ist nicht anwesend",
+    "kind": "absence",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c05p044",
+  "facts": [
+   {
+    "fact": "Sprecher bleibt bis zum nächsten August in der Stadt",
+    "kind": "time plan",
+    "covered": true
+   },
+   {
+    "fact": "Er freut sich auf diese Zeit",
+    "kind": "attitude",
+    "covered": false
+   },
+   {
+    "fact": "Er geht in eine große Stadt",
+    "kind": "place",
+    "covered": true
+   },
+   {
+    "fact": "Er meint, in der Großstadt arbeite man intensiver",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Draußen auf dem Land fehlen Hilfsmittel",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Er rät Julie, das zu bedenken (auch in die Stadt)",
+    "kind": "advice",
+    "covered": false
+   },
+   {
+    "fact": "Julie hört das",
+    "kind": "who-hears",
+    "covered": false
+   },
+   {
+    "fact": "Er nennt Bibliothek, Kunstsalons, Vorträge als Vorzug",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Er siezt Julie, 'Fräulein Julie'",
+    "kind": "address form",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c05p074",
+  "facts": [
+   {
+    "fact": "Es wetterleuchtet über den Wiesen",
+    "kind": "weather",
+    "covered": true
+   },
+   {
+    "fact": "Ferner schwacher Donner",
+    "kind": "weather",
+    "covered": true
+   },
+   {
+    "fact": "Schwüle Luft",
+    "kind": "weather",
+    "covered": false
+   },
+   {
+    "fact": "Heugeruch (Heuzeit)",
+    "kind": "season",
+    "covered": false
+   },
+   {
+    "fact": "Das Fenster ist weit geöffnet",
+    "kind": "object state",
+    "covered": false
+   },
+   {
+    "fact": "Es ist Nacht, draußen schwarz",
+    "kind": "time",
+    "covered": true
+   },
+   {
+    "fact": "Birnbäume stehen dort",
+    "kind": "setting",
+    "covered": true
+   },
+   {
+    "fact": "Die Stämme sind gekalkt",
+    "kind": "object property",
+    "covered": false
+   },
+   {
+    "fact": "Die Birnbaumstämme sind krumpelig",
+    "kind": "object property",
+    "covered": false
+   },
+   {
+    "fact": "Es ist totenstill",
+    "kind": "atmosphere",
+    "covered": false
+   },
+   {
+    "fact": "Das Land ist eine Ebene",
+    "kind": "landscape",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c05p082",
+  "facts": [
+   {
+    "fact": "Agnes Elisabeth wird den Haushalt führen",
+    "kind": "plan",
+    "covered": true
+   },
+   {
+    "fact": "Sie wird alles mit den Geschwistern teilen",
+    "kind": "plan",
+    "covered": false
+   },
+   {
+    "fact": "Sie erwartet wenig zurück, zweifelt am Lohn",
+    "kind": "attitude",
+    "covered": false
+   },
+   {
+    "fact": "Sie meint, Geben sei nicht seliger als Nehmen",
+    "kind": "belief",
+    "covered": false
+   },
+   {
+    "fact": "Sie streicht über ihre Arme (bloß/berührbar)",
+    "kind": "gesture",
+    "covered": false
+   },
+   {
+    "fact": "Schwüler Wind weht",
+    "kind": "weather",
+    "covered": false
+   },
+   {
+    "fact": "Draußen stehen Bäume mit Laub (belaubt, Sommer)",
+    "kind": "setting",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c09p015",
+  "facts": [
+   {
+    "fact": "Das Argument 'guter Einfluss' überredet Betty stets",
+    "kind": "habit",
+    "covered": false
+   },
+   {
+    "fact": "Betty findet es gut, auf die jungen Mädchen einzuwirken",
+    "kind": "opinion",
+    "covered": true
+   },
+   {
+    "fact": "Die Kleine stellt bei Hellweges naseweise Fragen",
+    "kind": "habit",
+    "covered": true
+   },
+   {
+    "fact": "Julies Mundwinkel zucken spöttisch im Gespräch mit Betty/der Sprechenden",
+    "kind": "habit",
+    "covered": true
+   },
+   {
+    "fact": "Betty erinnert sich daran",
+    "kind": "memory",
+    "covered": true
+   }
+  ]
+ },
+ {
+  "para": "c09p028",
+  "facts": [
+   {
+    "fact": "Aus den kleinen gelben Küken sind große weiße Enten geworden",
+    "kind": "change",
+    "covered": false
+   },
+   {
+    "fact": "Die Enten sind weiß (vorher gelb)",
+    "kind": "colour",
+    "covered": false
+   },
+   {
+    "fact": "Zeit ist vergangen seit den Küken",
+    "kind": "time",
+    "covered": false
+   },
+   {
+    "fact": "Hermann ist Evelyns kleiner Nachbar am Tisch",
+    "kind": "seating",
+    "covered": true
+   },
+   {
+    "fact": "Hermann ist sieben",
+    "kind": "age",
+    "covered": true
+   },
+   {
+    "fact": "Hermann ist der Sohn des Pastors",
+    "kind": "relation",
+    "covered": true
+   },
+   {
+    "fact": "Die Hängematte ist wieder heil",
+    "kind": "object state",
+    "covered": true
+   },
+   {
+    "fact": "Marianne fiel damals durch die Hängematte",
+    "kind": "past event",
+    "covered": true
+   },
+   {
+    "fact": "Marianne ist Evelyns Schwester",
+    "kind": "relation",
+    "covered": false
+   },
+   {
+    "fact": "Marianne trägt farbenfrohe Seidenbluse",
+    "kind": "clothing",
+    "covered": true
+   },
+   {
+    "fact": "Die Bluse ist aus Seide",
+    "kind": "material",
+    "covered": true
+   },
+   {
+    "fact": "Marianne sitzt stumm und strahlend",
+    "kind": "state",
+    "covered": false
+   },
+   {
+    "fact": "Marianne sitzt neben Lukas Allm",
+    "kind": "seating",
+    "covered": true
+   },
+   {
+    "fact": "Es gibt ein Tischtuch, man sitzt am Tisch",
+    "kind": "setting",
+    "covered": false
+   },
+   {
+    "fact": "Arme von beiden unter dem Tisch zueinander geneigt",
+    "kind": "event",
+    "covered": true
+   },
+   {
+    "fact": "Evelyn bemerkt es",
+    "kind": "who-knows",
+    "covered": true
+   },
+   {
+    "fact": "Äußerlich merkt man keine Unterhaltung zwischen den beiden",
+    "kind": "who-not-knows",
+    "covered": false
+   },
+   {
+    "fact": "Hermanns Hand ist schmierig",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Er legt die Hand auf Evelyns Seidenärmel",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Evelyn trägt ebenfalls Seide",
+    "kind": "clothing",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c09p063",
+  "facts": [
+   {
+    "fact": "Im Pastorhaus gibt es nur eine einzige Palme",
+    "kind": "number",
+    "covered": true
+   },
+   {
+    "fact": "Marianne und Lukas sitzen dort",
+    "kind": "place",
+    "covered": true
+   },
+   {
+    "fact": "Die Palme verdeckt Kichern und Worte (verborgen vor anderen)",
+    "kind": "concealment",
+    "covered": false
+   },
+   {
+    "fact": "Marianne hält Lukas' Hand",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Lukas ist Lehrer",
+    "kind": "profession",
+    "covered": false
+   },
+   {
+    "fact": "Lukas hat rote Hände",
+    "kind": "appearance",
+    "covered": true
+   },
+   {
+    "fact": "Die Ecke ist halbdunkel",
+    "kind": "light",
+    "covered": false
+   },
+   {
+    "fact": "Der Raum ist die Prachtstube",
+    "kind": "place",
+    "covered": false
+   },
+   {
+    "fact": "Marianne fühlt sich als künftige Lehrersfrau würdig",
+    "kind": "wish",
+    "covered": false
+   },
+   {
+    "fact": "Sie nippt hin und wieder Wein",
+    "kind": "consumption",
+    "covered": true
+   },
+   {
+    "fact": "Der Wein ist süßer Stachelbeerwein",
+    "kind": "drink",
+    "covered": true
+   }
+  ]
+ },
+ {
+  "para": "c10p038",
+  "facts": [
+   {
+    "fact": "Agnes Elisabeths Handeln geschah nicht aus Liebe",
+    "kind": "motive",
+    "covered": false
+   },
+   {
+    "fact": "Agnes Elisabeth ist stark, darin liegt ihre Schwäche",
+    "kind": "trait",
+    "covered": true
+   },
+   {
+    "fact": "Sie will allein aus eigener Kraft gehen",
+    "kind": "trait",
+    "covered": false
+   },
+   {
+    "fact": "Sie überrechnet sich: Durst nach Liebe ohne jemanden",
+    "kind": "state",
+    "covered": false
+   },
+   {
+    "fact": "Mutter und Schwestern waren nicht da, als sie rief",
+    "kind": "past event",
+    "covered": true
+   },
+   {
+    "fact": "Sie blieb oft liegen und raffte sich wieder auf",
+    "kind": "past pattern",
+    "covered": true
+   },
+   {
+    "fact": "Sie ist trotzig",
+    "kind": "trait",
+    "covered": false
+   },
+   {
+    "fact": "Wenn Mutter und Schwestern sie suchten, war sie schon weit weg",
+    "kind": "past pattern",
+    "covered": false
+   },
+   {
+    "fact": "Dann brauchte sie sie nicht mehr",
+    "kind": "attitude",
+    "covered": false
+   },
+   {
+    "fact": "Die Mutter hat damals gelebt; sie und Schwestern gingen aneinander vorbei",
+    "kind": "relation",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c12p038",
+  "facts": [
+   {
+    "fact": "Sie fragt sich, wie es gewesen wäre mit Jawort",
+    "kind": "thought",
+    "covered": false
+   },
+   {
+    "fact": "Sie hat Heinrich kein Jawort gegeben (Antrag abgelehnt)",
+    "kind": "past event",
+    "covered": true
+   },
+   {
+    "fact": "Sie nennt ihn für sich nur Heinrich",
+    "kind": "habit",
+    "covered": true
+   },
+   {
+    "fact": "Der Onkel wandte sich um und spricht lebhaft",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Onkel sieht Heinrich sehr ähnlich (Familienähnlichkeit)",
+    "kind": "resemblance",
+    "covered": true
+   },
+   {
+    "fact": "Um den Mund Selbstvertrauen",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Um den Mund Selbstsucht",
+    "kind": "character judgment",
+    "covered": false
+   },
+   {
+    "fact": "Augen klug aber ohne Tiefe",
+    "kind": "appearance",
+    "covered": true
+   },
+   {
+    "fact": "Stirn voller Runzeln",
+    "kind": "appearance",
+    "covered": true
+   },
+   {
+    "fact": "Sie mustert ihn aufmerksam",
+    "kind": "who-sees",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c13p030",
+  "facts": [
+   {
+    "fact": "Tage vergehen ereignislos",
+    "kind": "time passage",
+    "covered": false
+   },
+   {
+    "fact": "Es gab einen Tannenbaum (Weihnachten)",
+    "kind": "time",
+    "covered": true
+   },
+   {
+    "fact": "Frau Allm war im Kreis der Schwestern",
+    "kind": "presence",
+    "covered": true
+   },
+   {
+    "fact": "Frau Allm weint ein paar Tränen über das Glück ihres Sohnes",
+    "kind": "event",
+    "covered": true
+   },
+   {
+    "fact": "Allm ist ihr Sohn",
+    "kind": "relation",
+    "covered": true
+   },
+   {
+    "fact": "Sohnes Glück: Lukas ist verlobt/glücklich",
+    "kind": "implied status",
+    "covered": false
+   },
+   {
+    "fact": "Danach Jahreswechsel",
+    "kind": "time",
+    "covered": true
+   }
+  ]
+ },
+ {
+  "para": "c17p031",
+  "facts": [
+   {
+    "fact": "Sprecherin hält die Angesprochene für keine Kunstenthusiastin",
+    "kind": "opinion",
+    "covered": true
+   },
+   {
+    "fact": "Sie ist darüber froh",
+    "kind": "attitude",
+    "covered": false
+   },
+   {
+    "fact": "Sie meint, junge Mädchen hätten nur Kunst im Kopf",
+    "kind": "opinion",
+    "covered": true
+   },
+   {
+    "fact": "Sie meint, notwendige Lebensfragen kämen zu kurz",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Sie nestelt an ihrem Kragen (trägt Kragen)",
+    "kind": "gesture",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c19p001",
+  "facts": [
+   {
+    "fact": "Stockmann ist Professor",
+    "kind": "title",
+    "covered": false
+   },
+   {
+    "fact": "Seine Vorfahren waren generationenlang Geistliche",
+    "kind": "ancestry",
+    "covered": true
+   },
+   {
+    "fact": "Sie waren derbe Naturen",
+    "kind": "trait",
+    "covered": false
+   },
+   {
+    "fact": "Sie verteidigten im Dreißigjährigen Krieg den Protestantismus",
+    "kind": "history",
+    "covered": true
+   },
+   {
+    "fact": "Das war ihre beste Zeit",
+    "kind": "narrator judgment",
+    "covered": false
+   },
+   {
+    "fact": "Danach folgte der Pietismus, der nicht zu ihnen passte",
+    "kind": "history",
+    "covered": false
+   },
+   {
+    "fact": "Ihre Augen konnten Empfindung nicht von Phrase scheiden",
+    "kind": "trait",
+    "covered": false
+   },
+   {
+    "fact": "Ihr Glaube wurde zu leerer Tradition",
+    "kind": "change",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c19p003",
+  "facts": [
+   {
+    "fact": "Die Erziehung hatte System",
+    "kind": "family practice",
+    "covered": false
+   },
+   {
+    "fact": "An den Wänden Porträts von Francke und Spener",
+    "kind": "object",
+    "covered": true
+   },
+   {
+    "fact": "Christuskopf von Guido Reni",
+    "kind": "object",
+    "covered": true
+   },
+   {
+    "fact": "Vergilbte Photographien von Nazarenerwerken",
+    "kind": "object",
+    "covered": false
+   },
+   {
+    "fact": "Die Photographien sind vergilbt",
+    "kind": "object state",
+    "covered": false
+   },
+   {
+    "fact": "Morgen- und Abendandachten, Bibelstunden",
+    "kind": "habit",
+    "covered": true
+   },
+   {
+    "fact": "Betstunden",
+    "kind": "habit",
+    "covered": false
+   },
+   {
+    "fact": "Jedes Gespräch mit geistlichen Betrachtungen",
+    "kind": "habit",
+    "covered": false
+   },
+   {
+    "fact": "Jeder Entschluss wird auf Gottes Willen geprüft",
+    "kind": "habit",
+    "covered": false
+   },
+   {
+    "fact": "Argwohn gegen weltliche Dinge",
+    "kind": "attitude",
+    "covered": false
+   },
+   {
+    "fact": "Man gibt sich tolerant, verurteilt aber durch Stirnfalte und Nebensätze",
+    "kind": "habit",
+    "covered": false
+   },
+   {
+    "fact": "Man verehrt Kunst, aber nur religiös",
+    "kind": "attitude",
+    "covered": false
+   },
+   {
+    "fact": "Man hört Musik zur Ehre Gottes",
+    "kind": "attitude",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c20p017",
+  "facts": [
+   {
+    "fact": "Der Professor spricht lebhaft",
+    "kind": "manner",
+    "covered": false
+   },
+   {
+    "fact": "Er hält das Familienleben für treffliche Erziehung",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Man solle einander mit Liebe, Nachsicht, Demut helfen",
+    "kind": "belief",
+    "covered": false
+   },
+   {
+    "fact": "Man solle entsagen und sich selbst verleugnen",
+    "kind": "belief",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c20p030",
+  "facts": [
+   {
+    "fact": "Professor hält die Verhältnisse für einfach",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Er vermutet, die Gewöhnung habe Tränen gekostet",
+    "kind": "supposition",
+    "covered": false
+   },
+   {
+    "fact": "Sie lebt in einem niedrigen Haus",
+    "kind": "dwelling",
+    "covered": true
+   },
+   {
+    "fact": "Sie lebt einsam auf dem Land",
+    "kind": "place",
+    "covered": true
+   },
+   {
+    "fact": "Ihr Mann ist Dorfschullehrer",
+    "kind": "profession",
+    "covered": true
+   },
+   {
+    "fact": "Bescheidene Freuden, geringer Stand",
+    "kind": "status",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c20p045",
+  "facts": [
+   {
+    "fact": "Der Doktor hat das nicht erwartet",
+    "kind": "expectation",
+    "covered": false
+   },
+   {
+    "fact": "Er sieht ein, dass nur dies über sein Verhalten gesagt werden kann",
+    "kind": "knowledge",
+    "covered": false
+   },
+   {
+    "fact": "Eine Sie hat sein Verhalten kritisiert",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Er will Kindesliebe und väterliche Autorität entgegnen",
+    "kind": "thought",
+    "covered": false
+   },
+   {
+    "fact": "Er wünscht plötzlich, sie möge weiterreden",
+    "kind": "wish",
+    "covered": false
+   },
+   {
+    "fact": "Er fühlt Möglichkeit von Freiheit",
+    "kind": "inner change",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c24p025",
+  "facts": [
+   {
+    "fact": "Ihre Traurigkeit ist weich, dunkel mit Gold (Farbwahrnehmung)",
+    "kind": "inner state",
+    "covered": false
+   },
+   {
+    "fact": "Sie lacht inmitten der Traurigkeit",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Ihr schwindelt, sie weiß nicht mehr, wo sie ist",
+    "kind": "state",
+    "covered": true
+   },
+   {
+    "fact": "Sie findet sich hoch oben in kühler Luft wieder",
+    "kind": "place",
+    "covered": true
+   },
+   {
+    "fact": "Sie klammert sich an ein Buch",
+    "kind": "object",
+    "covered": false
+   },
+   {
+    "fact": "Das Buch ist eines von seinen (Peter Owens) Büchern",
+    "kind": "ownership",
+    "covered": false
+   },
+   {
+    "fact": "Sie erkennt, dass sie Peter Owen liebt",
+    "kind": "knowledge",
+    "covered": true
+   }
+  ]
+ },
+ {
+  "para": "c26p026",
+  "facts": [
+   {
+    "fact": "Er hat Julie gebeten, zu ihm zu kommen",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Julie ist bei ihm (Ort: bei ihm)",
+    "kind": "place",
+    "covered": false
+   },
+   {
+    "fact": "Er hat es reiflich überlegt",
+    "kind": "deliberation",
+    "covered": false
+   },
+   {
+    "fact": "Er meint, hier solle Frau zu Frau reden",
+    "kind": "belief",
+    "covered": false
+   },
+   {
+    "fact": "Seine Frau ist seit vielen Jahren tot",
+    "kind": "life status",
+    "covered": true
+   },
+   {
+    "fact": "Julie hat eine Tante",
+    "kind": "relation",
+    "covered": true
+   }
+  ]
+ },
+ {
+  "para": "c26p034",
+  "facts": [
+   {
+    "fact": "Johannes ist des Professors Sohn",
+    "kind": "relation",
+    "covered": true
+   },
+   {
+    "fact": "Johannes hat Julie nichts selbst gesagt",
+    "kind": "who-not-says",
+    "covered": true
+   },
+   {
+    "fact": "Grund: es käme ihr zu plötzlich",
+    "kind": "motive",
+    "covered": false
+   },
+   {
+    "fact": "Julie wundert sich",
+    "kind": "reaction",
+    "covered": false
+   },
+   {
+    "fact": "Professor steht auf und bleibt vor ihr stehen (er saß, sie sitzt)",
+    "kind": "posture",
+    "covered": false
+   },
+   {
+    "fact": "Er findet ihre Anschauungen noch unklar (Glaube)",
+    "kind": "opinion",
+    "covered": false
+   },
+   {
+    "fact": "Sie baut zu sehr auf eigene Kraft",
+    "kind": "opinion",
+    "covered": true
+   },
+   {
+    "fact": "Er bittet für Johannes um ihre Hand",
+    "kind": "proposal",
+    "covered": false
+   },
+   {
+    "fact": "Julie hört den Antrag vom Vater",
+    "kind": "who-hears",
+    "covered": true
+   }
+  ]
+ },
+ {
+  "para": "c26p065",
+  "facts": [
+   {
+    "fact": "Professor ist alt",
+    "kind": "age",
+    "covered": false
+   },
+   {
+    "fact": "Julie hatte ihn geachtet",
+    "kind": "past attitude",
+    "covered": false
+   },
+   {
+    "fact": "Er will sie mit seinem Sohn zusammenbringen, ob sie liebt oder nicht",
+    "kind": "plan",
+    "covered": true
+   },
+   {
+    "fact": "Er nutzt ihr Alleinstehen in der Welt",
+    "kind": "state",
+    "covered": false
+   },
+   {
+    "fact": "Julie steht allein, ist schwach und zaghaft",
+    "kind": "trait",
+    "covered": false
+   },
+   {
+    "fact": "Sie fühlt sich gedemütigt und findet es unsittlich",
+    "kind": "judgment",
+    "covered": false
+   },
+   {
+    "fact": "Julie weiß um seine Absicht",
+    "kind": "knowledge",
+    "covered": true
+   }
+  ]
+ },
+ {
+  "para": "c26p068",
+  "facts": [
+   {
+    "fact": "Julie nimmt einen Brief",
+    "kind": "object",
+    "covered": false
+   },
+   {
+    "fact": "Erst jetzt denkt sie (zum ersten Mal in diesem Zusammenhang) an Peter Owen",
+    "kind": "thought",
+    "covered": true
+   },
+   {
+    "fact": "Der Brief ist von Peter Owen (impliziert)",
+    "kind": "sender",
+    "covered": false
+   },
+   {
+    "fact": "Es ist dunkel, noch kein Licht",
+    "kind": "time",
+    "covered": false
+   },
+   {
+    "fact": "Sie streichelt den Brief und reißt ihn auf",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Draußen sind Straßenlaternen (Stadt)",
+    "kind": "setting",
+    "covered": false
+   },
+   {
+    "fact": "Das Laternenlicht reicht nicht zum Lesen",
+    "kind": "state",
+    "covered": false
+   },
+   {
+    "fact": "Eine Lampe wird gebracht",
+    "kind": "event",
+    "covered": false
+   },
+   {
+    "fact": "Sie setzt sich an den Tisch zum Lesen",
+    "kind": "posture",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c27p006",
+  "facts": [
+   {
+    "fact": "Zwei Pakete sind angekommen",
+    "kind": "number",
+    "covered": false
+   },
+   {
+    "fact": "Eines von Evelyn mit Nelken und Veilchen",
+    "kind": "gift",
+    "covered": true
+   },
+   {
+    "fact": "Marianne schenkt eine rote Juchten-Schreibmappe",
+    "kind": "gift",
+    "covered": true
+   },
+   {
+    "fact": "Die Mappe ist rot",
+    "kind": "colour",
+    "covered": true
+   },
+   {
+    "fact": "Es gibt feine Taschentücher",
+    "kind": "gift",
+    "covered": false
+   },
+   {
+    "fact": "Agnes Elisabeth schenkt eine Bernsteinkette",
+    "kind": "gift",
+    "covered": true
+   },
+   {
+    "fact": "Julie wünschte sich früher Bernstein",
+    "kind": "past wish",
+    "covered": true
+   },
+   {
+    "fact": "Julie freut sich kaum",
+    "kind": "reaction",
+    "covered": false
+   },
+   {
+    "fact": "Es ist Abend, Geschenktag (Fest/Geburtstag)",
+    "kind": "time",
+    "covered": false
+   },
+   {
+    "fact": "Julie denkt nicht darüber nach, wo die Schwestern sind",
+    "kind": "inner state",
+    "covered": false
+   },
+   {
+    "fact": "Julie ist räumlich getrennt von den Schwestern",
+    "kind": "absence",
+    "covered": false
+   },
+   {
+    "fact": "Julie ist den Schwestern innerlich entfremdet",
+    "kind": "relation",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c27p025",
+  "facts": [
+   {
+    "fact": "Er zündet seine Pfeife an",
+    "kind": "habit",
+    "covered": true
+   },
+   {
+    "fact": "Er hält die Pfeife wie Julies Torfbauern",
+    "kind": "manner",
+    "covered": false
+   },
+   {
+    "fact": "Julie hat/kennt Torfbauern ('ihre')",
+    "kind": "relation",
+    "covered": false
+   },
+   {
+    "fact": "Kindlicher Ausdruck um den Mund",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Augen grau, manchmal hellblau",
+    "kind": "colour",
+    "covered": true
+   },
+   {
+    "fact": "Verschmitztes Lächeln in den Augen",
+    "kind": "appearance",
+    "covered": false
+   },
+   {
+    "fact": "Julie beobachtet ihn",
+    "kind": "who-sees",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c27p045",
+  "facts": [
+   {
+    "fact": "Der/die Sprechende liebt den anderen",
+    "kind": "relation",
+    "covered": true
+   },
+   {
+    "fact": "Sprecher will nicht heiraten",
+    "kind": "stance",
+    "covered": true
+   },
+   {
+    "fact": "Gelübde und feste Formen lehnt Sprecher ab",
+    "kind": "belief",
+    "covered": false
+   },
+   {
+    "fact": "Der andere hat ein 'gastfreies Haus' angeboten",
+    "kind": "offer",
+    "covered": false
+   },
+   {
+    "fact": "Sprecher will mehr sein als nur Kamerad",
+    "kind": "wish",
+    "covered": false
+   },
+   {
+    "fact": "Sprecher stellt Bedingung: so oder gar nicht",
+    "kind": "stance",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c27p052",
+  "facts": [
+   {
+    "fact": "Gemeinsame Kindheit (beide erinnern sich)",
+    "kind": "relation",
+    "covered": false
+   },
+   {
+    "fact": "Versteckspielen im Haus der Großeltern",
+    "kind": "past event",
+    "covered": true
+   },
+   {
+    "fact": "Großeltern hatten ein Haus",
+    "kind": "ownership",
+    "covered": true
+   },
+   {
+    "fact": "Windmühlenflügel hätten sie beinahe mitgenommen",
+    "kind": "past event",
+    "covered": true
+   },
+   {
+    "fact": "Hektor ist gestorben",
+    "kind": "life status",
+    "covered": true
+   },
+   {
+    "fact": "Hektor war wohl ein Hund",
+    "kind": "identity",
+    "covered": true
+   },
+   {
+    "fact": "Sie sind jetzt glücklich",
+    "kind": "state",
+    "covered": false
+   },
+   {
+    "fact": "Sie haben ihr altes Kinderlachen",
+    "kind": "habit",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c31p062",
+  "facts": [
+   {
+    "fact": "Agnes Elisabeth legt Seidenfäden auf den Tisch",
+    "kind": "activity",
+    "covered": true
+   },
+   {
+    "fact": "Die Fäden sind bunt",
+    "kind": "colour",
+    "covered": true
+   },
+   {
+    "fact": "Die Farben sind altmodisch",
+    "kind": "colour",
+    "covered": false
+   },
+   {
+    "fact": "Die Arbeit ist schwierig (verwirrte Fäden)",
+    "kind": "object state",
+    "covered": false
+   },
+   {
+    "fact": "Ihre Hände sind rauh",
+    "kind": "appearance",
+    "covered": true
+   },
+   {
+    "fact": "Seide bleibt an den Händen haften",
+    "kind": "event",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c31p104",
+  "facts": [
+   {
+    "fact": "Julie geht ins Zimmer zurück (war draußen)",
+    "kind": "movement",
+    "covered": false
+   },
+   {
+    "fact": "Julie hat Angst um die Schwester",
+    "kind": "emotion",
+    "covered": false
+   },
+   {
+    "fact": "Die Angst war schon früher da",
+    "kind": "recurrence",
+    "covered": false
+   },
+   {
+    "fact": "Die Angst hat keinen konkreten Grund (sie weiß nichts)",
+    "kind": "who-not-knows",
+    "covered": false
+   }
+  ]
+ },
+ {
+  "para": "c32p030",
+  "facts": [
+   {
+    "fact": "Die Kleine ist gesund und fidel",
+    "kind": "health",
+    "covered": false
+   },
+   {
+    "fact": "Sie wiegt 24 Pfund",
+    "kind": "number",
+    "covered": true
+   },
+   {
+    "fact": "Sie ist ein Mädchen",
+    "kind": "identity",
+    "covered": false
+   },
+   {
+    "fact": "Marianne geht es recht gut",
+    "kind": "state",
+    "covered": true
+   },
+   {
+    "fact": "Marianne hat viel im Haushalt zu tun",
+    "kind": "activity",
+    "covered": true
+   },
+   {
+    "fact": "Sprecher sagt 'bei uns': lebt mit Marianne (Ehemann, Vater)",
+    "kind": "relation",
+    "covered": false
+   },
+   {
+    "fact": "Es ist gemütlich bei ihnen",
+    "kind": "claim",
+    "covered": false
+   },
+   {
+    "fact": "Er will einladen, bricht ab und wird rot",
+    "kind": "behaviour",
+    "covered": false
+   },
+   {
+    "fact": "Die Kleine ist im März geboren",
+    "kind": "date",
+    "covered": true
+   },
+   {
+    "fact": "Sie ist seitdem sehr gewachsen",
+    "kind": "change",
+    "covered": false
+   },
+   {
+    "fact": "'sieh' – Angesprochene sieht das Kind/Bild",
+    "kind": "who-sees",
+    "covered": false
+   },
+   {
+    "fact": "'Du solltest' – Angesprochene war lange nicht bei ihnen",
+    "kind": "absence",
+    "covered": false
+   }
+  ]
+ }
+]

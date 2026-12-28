@@ -1,0 +1,314 @@
+{
+ "issues": [
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c05p007",
+    "c16p001",
+    "c17p009"
+   ],
+   "flags": [
+    "k0#0",
+    "b42#0",
+    "b46#0"
+   ],
+   "what": "Heinrich Craner ist der Bruder von Julies Vormund, wird aber 'nur ein Neffe ihres Vormunds' genannt.",
+   "why": "c05p007 'Mein Bruder schickt mich'; c16p001 Karte 'von seinem Bruder' über Julies Ankunft; c17p009 'nur ein Neffe ihres Vormunds'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c01p045",
+    "c01p049",
+    "c34p012"
+   ],
+   "flags": [
+    "k3#0",
+    "b44#0",
+    "b45#1"
+   ],
+   "what": "Wer die Raupe vom Sarg trug: im Anfang Marianne, später laut Evelyn Julie.",
+   "why": "c01p049 'Marianne erhob sich ... trug sie in den Garten'; c34p012 'wie Julie damals die haarige Raupe ... in den Garten trug?' Kein Hinweis, dass Evelyn sich falsch erinnern soll."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c06p079",
+    "c21p018",
+    "c34p015"
+   ],
+   "flags": [
+    "b8#0",
+    "b34#0",
+    "b40#0"
+   ],
+   "what": "Marianne heißt 'die älteste der vier Schwestern', sonst ist Agnes Elisabeth die Älteste und Marianne die dritte Tochter.",
+   "why": "c34p015, c21p018 'Die Älteste von Hellweges', c06p079 'dritten Tochter'."
+  },
+  {
+   "kind": "time",
+   "importance": "high",
+   "paras": [
+    "c21p028",
+    "c23p006",
+    "c32p030"
+   ],
+   "flags": [],
+   "what": "Mariannes Kind wird um Weihnachten erwartet, ist aber im März zur Welt gekommen.",
+   "why": "c21p028 'um Weihnachten herum ein Kind'; c32p030 'Im März ist sie ja auf die Welt gekommen'. Etwa drei Monate zu spät."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c06p079",
+    "c13p006"
+   ],
+   "flags": [
+    "b4#0",
+    "b45#0"
+   ],
+   "what": "Mariannes Verlobungstag: 5. August oder dritter Juni?",
+   "why": "c06p079 'am 5. August ... verlobt'; c13p006 'Den Tag ihrer Verlobung, den dritten Juni'. Falls der dritte Juni eine spätere offizielle Verlobung meint, steht das nirgends und passt nicht vor das Kapitel im Dezember."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c02p061",
+    "c12p029"
+   ],
+   "flags": [
+    "b4#1",
+    "b37#0"
+   ],
+   "what": "Agnes Elisabeths Alter: sechsundzwanzig oder dreiundzwanzig?",
+   "why": "c02p061 'Ich bin jetzt sechsundzwanzig Jahre'; c12p029 'Mit deinen dreiundzwanzig Jahren'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c01p002",
+    "c20p007"
+   ],
+   "flags": [
+    "b4#2"
+   ],
+   "what": "Julie hat drei Schwestern, hier ist von 'fünf Schwestern' die Rede.",
+   "why": "c01p002 'mit ihren vier Töchtern'; c20p007 'Ihr seid ja Ihrer fünf Schwestern'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c08p012",
+    "c16p003",
+    "c26p008"
+   ],
+   "flags": [
+    "b22#0",
+    "b25#0",
+    "b46#1"
+   ],
+   "what": "Craner war in Südafrika; an einer Stelle haben ihn 'die Jahre in China' geprägt.",
+   "why": "c16p003 'Die Jahre in China'; c05p042 Kapstadt, c08p012 'Schlachtfeldern Südafrikas'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c16p001",
+    "c17p007",
+    "c26p054"
+   ],
+   "flags": [
+    "b30#0",
+    "b36#1"
+   ],
+   "what": "Julies Pension liegt am Nollendorfplatz und später am Savignyplatz, ohne Umzug.",
+   "why": "c16p001 und c17p007 'Nollendorfplatz'; c26p054 'die Pension am Savignyplatz'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c03p024",
+    "c18p001",
+    "c31p099"
+   ],
+   "flags": [
+    "b32#0"
+   ],
+   "what": "Julie muss immer offene Fenster haben, oder sie konnte sie nie leiden.",
+   "why": "c03p024 'Sie mußte immer offene Fenster in ihrem Zimmer haben'; c31p099 'Bei mir müssen die Fenster aufbleiben!'; c18p001 'offene Fenster hatte sie ... nie leiden können'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c05p029",
+    "c21p028"
+   ],
+   "flags": [
+    "b11#0"
+   ],
+   "what": "Marianne verabscheut Ärzte und Karbolgeruch, später mag sie beides 'von jeher besonders gern'.",
+   "why": "c05p029 'Abneigung gegen alle Ärzte'; c21p028 'von jeher besonders gern gehabt'. Liest sich wie Ironie des Erzählers; bitte prüfen, ob sie erkennbar ist."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c07p008",
+    "c14p007"
+   ],
+   "flags": [
+    "b36#0"
+   ],
+   "what": "Evelyns Buch 'Marie Grubbe' ist erst grün, dann rot.",
+   "why": "c07p008 'dieses grüne Buch'; c14p007 'das rote Buch von Marie Grubbe, das sie noch immer bei sich trug'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c03p014",
+    "c31p105"
+   ],
+   "flags": [
+    "b47#0"
+   ],
+   "what": "Julies Arbeitsplatz ist aus hellem Kirschbaumholz, später ihr Schreibtisch aus schwarzem Ebenholz 'wie früher'.",
+   "why": "c03p001 Julies Zimmer, c03p014 'auf das helle Kirschbaumholz'; c31p105 'Das schwarze Ebenholz der Platte'. Könnten zwei Möbel sein."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c27p052",
+    "c31p011"
+   ],
+   "flags": [
+    "b49#0"
+   ],
+   "what": "Der Hund Hektor ist laut Erinnerung gestorben, läuft Julie aber später entgegen.",
+   "why": "c27p052 'vom Hektor, der dann gestorben war'; c31p011 'der alte Hektor'. Falls es zwei Hunde sind, sollte man das merken können."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c08p002",
+    "c08p022"
+   ],
+   "flags": [
+    "b2#0"
+   ],
+   "what": "Agnes Elisabeth sitzt im Garten, liest den Brief, springt auf und geht 'in den Garten'.",
+   "why": "c08p002 'Sie saß im Garten'; c08p022 'ging in den Garten'."
+  },
+  {
+   "kind": "time",
+   "importance": "low",
+   "paras": [
+    "c15p033",
+    "c16p001",
+    "c17p004"
+   ],
+   "flags": [],
+   "what": "Mariannes Hochzeit ist ein Sommertag, am 17. Mai ist das Paar aber noch auf Hochzeitsreise.",
+   "why": "c15p033 'Sommersonnentages'; c16p001 'am siebzehnten Mai'; c17p004 'Auf der Hochzeitsreise!'"
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c21p023",
+    "c23p003",
+    "c26p004"
+   ],
+   "flags": [],
+   "what": "Agnes Elisabeth fragt, ob Craner noch ledig ist, obwohl sie seine Verlobungsanzeige erhalten hat.",
+   "why": "c21p023 Anzeige der Verlobung mit Ellinor Grünhagen; c23p003 'Ob Heinrich Craner wohl noch ledig ist'. Meint die Frage 'schon verheiratet?' oder soll sie Verwirrung zeigen, müsste der Text das tragen."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c10p047",
+    "c13p020"
+   ],
+   "flags": [],
+   "what": "Julie weiß, dass Agnes Elisabeth 'den Doktor am Moor' fortgeschickt hat; keine Szene zeigt, woher.",
+   "why": "Der Abschied auf der Straße war ohne Zeugen (c10); c13p020 'Du hast deinen Doktor damals am Moor ja selbst fortgeschickt'. Nötig wäre ein Hinweis, dass sie es erfahren oder erraten hat."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c31p001"
+   ],
+   "flags": [],
+   "what": "'lehrte Julie nach Hause zurück' – vermutlich 'kehrte'.",
+   "why": "c31p001."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c15p001"
+   ],
+   "flags": [],
+   "what": "'Damm hatte sie ...' – vermutlich 'Darum' oder 'Dann'.",
+   "why": "c15p001."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c01p035",
+    "c01p059",
+    "c01p100",
+    "c02p002",
+    "c02p024",
+    "c03p017",
+    "c03p041",
+    "c03p064",
+    "c05p082",
+    "c06p053",
+    "c07p006",
+    "c08p007",
+    "c08p026",
+    "c10p084",
+    "c10p097",
+    "c12p026",
+    "c13p021",
+    "c15p031",
+    "c15p038",
+    "c16p005",
+    "c17p056",
+    "c19p003",
+    "c19p004",
+    "c19p006",
+    "c20p037",
+    "c20p065",
+    "c21p004",
+    "c21p005",
+    "c21p006",
+    "c23p004",
+    "c23p006",
+    "c26p026",
+    "c31p106",
+    "c35p022",
+    "c36p009"
+   ],
+   "flags": [],
+   "what": "Programmliste möglicher Schreibfehler in Namen: keine Änderung nötig, die Wörter sind gewöhnliche deutsche Wörter.",
+   "why": "Aus checks.json: «Laub» (2x) looks like «Laube» (10x); «Platze» (1x) looks like «Platz» (12x); «Hol» (1x) looks like «Hof» (3x); «Kante» (1x) looks like «Tante» (41x); «Vormundes» (1x) looks like «Vormunds» (3x); «God» (1x) looks like «Tod» (6x); «Flut» (2x) looks like «Fluß» (5x); «Pastoor» (1x) looks like «Pastor» (40x); «Tid» (1x) looks like «Tod» (6x); «Gras» (1x) looks like «Grab» (2x); «Boten» (1x) looks like «Boden» (16x); «Hülle» (1x) looks like «Halle» (2x); «Manne» (2x) looks like «Mann» (15x); «Dielen» (1x) looks like «Diele» (18x); «Heirat» (1x) looks like «Heimat» (5x); «Berge» (1x) looks like «Berg» (6x); «Kieswege» (1x) looks like «Kiesweg» (5x); «Trab» (1x) looks like «Grab» (2x); «Ziele» (2x) looks like «Diele» (18x); «Reni» (1x) looks like «Rena» (3x); «Laufe» (1x) looks like «Laube» (10x); «Laune» (1x) looks like «Laube» (10x); «Buden» (1x) looks like «Boden» (16x); «Staube» (1x) looks like «Stube» (3x); «Dorfs» (1x) looks like «Doris» (3x); «Kirchhofe» (2x) looks like «Kirchhof» (4x); «Futter» (2x) looks like «Mutter» (43x); «Falle» (1x) looks like «Halle» (2x); «Herd» (1x) looks like «Herr» (26x); «Erle» (1x) looks like «Erde» (14x). Nach dem Wortbild beurteilt, nicht alle Absätze nachgelesen."
+  }
+ ]
+}
