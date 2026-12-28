@@ -99,11 +99,11 @@ if __name__ == "__main__":
         def words(q):
             try:
                 lex = shlex.shlex(q, posix=True)
-                lex.whitespace_split, lex.quotes = True, '"'  # only double quotes group: O'Brien stays
+                lex.whitespace_split, lex.quotes, lex.commenters = True, '"', ""  # O'Brien and #blue stay
                 return list(lex)
             except ValueError:  # an apostrophe in a name: O'Brien
                 return q.split()
-        parts = [words(q) for q in sys.argv[3:] if q.strip()]
+        parts = [p for p in (words(q) for q in sys.argv[3:]) if p]
         if not parts:
             sys.exit('usage: batch "CMD ARGS" "CMD ARGS"...')
         out = "\n\n".join(f"== {' '.join(p)}\n" + answer(work, p[0], p[1:]) for p in parts)
