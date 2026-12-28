@@ -1,0 +1,81 @@
+{"chapter": "c10", "title": "# Capítulo 9",
+ "pov": "Clara Montes (tercera persona, cercana a Clara); se desliza a la mirada de Rafa Ochoa en c10p017",
+ "pov_slips": [
+  {"para": "c10p017", "what": "Entra en la cabeza de Rafa Ochoa ('pensó que aquella chica tenía mala cara...') y nombra a Tomás Ibarra como 'noticia buena' para él, algo que ni Clara ni Rafa pueden saber con esa precisión."},
+  {"para": "c10p001", "what": "Abre con una lista de los que Clara tiene ('un hombre que mentía, un testigo...'): mirada de conjunto que va más allá de lo que ella ve en la escena."}
+ ],
+ "segments": [
+  {"paras": "c10p001-c10p035", "mode": "real", "note": "Ninguna marca de sueño, recuerdo o versión en el texto. Sin título de versión, se toma como escena real; el capítulo termina sin cerrar (Clara se queda fuera del ascensor)."}
+ ],
+ "when": {"anchor": "'A los veinte días del incendio' (c10p001); 'a las once' (el perito en el muelle); 'hasta las doce y cuarto'; 'los viernes' (consulta de la doctora); 'las dos' (autobús).",
+  "relative": ["La escena ocurre 20 días después del incendio, es decir, 4 días después del entierro de Evaristo Arrieta (c09p002: 16 días después del incendio).", "La declaración de Rafa Ochoa sobre el perito (las once en el muelle) es de una noche sin fecha exacta; el texto no dice si es la misma noche del incendio ni la del sábado de c09.", "Tomás Ibarra 'lleva tres semanas' sin buenas noticias: cuadra con el paso de los días del incendio."]},
+ "names": [
+  {"name": "Rafa Ochoa", "who": "el taxista; apellido distinto al de Rafa Arrieta de c09, probablemente otra persona (no confirmado)", "para": "c10p008, c10p011"},
+  {"name": "Rafa", "who": "Rafa Ochoa en este capítulo (en c09 'Rafa' es Rafa Arrieta: mismo nombre, otra persona)", "para": "c10p008, c10p009"},
+  {"name": "el sujeto del taxi", "who": "Rafa Ochoa", "para": "c10p007"},
+  {"name": "el taxista", "who": "Rafa Ochoa", "para": "c10p008"},
+  {"name": "el perito", "who": "unknown (perito que bajó al muelle con un sobre; probablemente el mismo perito de c09p013, aunque no se dice)", "para": "c10p012"},
+  {"name": "el Patrón / Patrón", "who": "unknown en este capítulo; en c09 'Patrón' se dirige a Rafa Arrieta. Aquí Rafa Ochoa llevaba 'al Patrón' a casa", "para": "c10p009"},
+  {"name": "Tomás / Tomás Ibarra / el paciente", "who": "Tomás Ibarra, paciente del hospital (el mismo que escribió la ficha 'Iba a devolver el sobre')", "para": "c10p017, c10p020, c10p021"},
+  {"name": "la doctora / Irene Vidla", "who": "Irene Vidla, neuróloga del hospital", "para": "c10p020, c10p031"},
+  {"name": "Vidal", "who": "¿Irene Vidla? Quien habla en c10p026-c10p035 es la misma 'doctora'; el nombre cambia de Vidla a Vidal", "para": "c10p026, c10p027, c10p035"},
+  {"name": "una chica / la chica que viene a verlo", "who": "unknown; no se dice si es Nuria", "para": "c10p027, c10p032"},
+  {"name": "su hija", "who": "Nuria, de catorce años", "para": "c10p025"},
+  {"name": "él (en 'él le prometió que no firmaría nada')", "who": "unknown; probablemente Tomás Ibarra, pero el texto no lo dice", "para": "c10p032"},
+  {"name": "un testigo que se olvidaba de todo", "who": "unknown; probablemente Tomás Ibarra", "para": "c10p001"},
+  {"name": "una mujer que solo existía de cintura para abajo", "who": "unknown", "para": "c10p001"},
+  {"name": "un hombre que mentía", "who": "unknown; por c10p004-c10p007 podría ser Fermín (que corrige su declaración)", "para": "c10p001"}
+ ],
+ "reveals": [
+  {"para": "c10p021", "what": "La ficha de Tomás Ibarra dice 'Iba a devolver el sobre', la misma frase que Rafa Ochoa atribuye al perito en el muelle. Si Tomás escribió eso, Tomás podría ser el perito, o saber qué pasó con el sobre; el capítulo no lo dice, pero cambia la lectura de la escena del muelle."},
+  {"para": "c10p032", "what": "Una chica sabe que, en el faro de Punta Sable, él prometió no firmar nada: Punta Sable aparece en estos capítulos por primera vez, con una noche que Clara no conocía."},
+  {"para": "c10p004", "what": "Fermín corrige su declaración inicial: el taxi no se marchó, permaneció estacionado. Cambia la cronología de la noche del incendio."}
+ ],
+ "knowledge": [
+  {"para": "c10p001", "who": "Clara Montes", "act": "knows", "what": "Tiene versiones incompletas de tres personas: un mentiroso, un testigo que olvida y una mujer que no se ve entera."},
+  {"para": "c10p007", "who": "Clara Montes", "act": "learns", "what": "Fermín rectifica: el taxi permaneció estacionado, no se fue tras un cigarro."},
+  {"para": "c10p012", "who": "Clara Montes", "act": "learns", "what": "El perito bajó al muelle a las once con un sobre marrón y dijo que iba a devolver una cosa (según Rafa Ochoa)."},
+  {"para": "c10p016", "who": "Clara Montes", "act": "learns", "what": "Rafa Ochoa esperó hasta las doce y cuarto y luego se fue por un aviso del ambulatorio."},
+  {"para": "c10p021", "who": "Clara Montes", "act": "learns", "what": "La ficha de Tomás dice 'Iba a devolver el sobre'."},
+  {"para": "c10p024", "who": "Tomás Ibarra", "act": "does not know", "what": "No recuerda lo que escribió en la ficha."},
+  {"para": "c10p025", "who": "Irene Vidla", "act": "does not know", "what": "No sabe si Nuria llamó."},
+  {"para": "c10p034", "who": "Clara Montes", "act": "does not know", "what": "Que hubo una visita a Punta Sable: nadie se lo había contado."}
+ ],
+ "threads": [
+  {"para": "c10p001", "act": "opens", "what": "La mujer que solo existe de cintura para abajo: no se explica."},
+  {"para": "c10p009", "act": "opens", "what": "El Patrón: a quién llevó Rafa Ochoa otras noches y por qué no aquella."},
+  {"para": "c10p012", "act": "opens", "what": "El sobre marrón del perito y la palabra 'devolver', dicha dos veces."},
+  {"para": "c10p021", "act": "opens", "what": "La ficha 'Iba a devolver el sobre': de quién es la voz que la escribió."},
+  {"para": "c10p032", "act": "opens", "what": "La noche del faro de Punta Sable y la promesa de no firmar."},
+  {"para": "c10p034", "act": "opens", "what": "Qué pasó en Punta Sable: Clara no lo sabe y tendrá que preguntarle a la chica."},
+  {"para": "c10p003", "act": "closes", "what": "La garita: Fermín ha pintado y ordenado el lugar; sigue en el trabajo."},
+  {"para": "c10p018", "act": "closes", "what": "Las horas de Rafa Ochoa firmadas ante Clara."}
+ ],
+ "unshown": [
+  {"para": "c10p001", "what": "El incendio: aparece solo como referencia temporal ('veinte días del incendio')."},
+  {"para": "c10p009", "what": "Una declaración anterior de Fermín sobre el taxi (c10p007) que se corrige; no aparece en el texto."},
+  {"para": "c10p032", "what": "La 'noche del faro de Punta Sable' se cita sin mostrarse; no hay escena previa en este capítulo."}
+ ],
+ "voice": [
+  {"who": "Fermín", "traits": "Formal y ceremonioso al hablar de su propia declaración ('considero que existen discrepancias significativas'); seco con Clara ('Usted dirá' es de Clara); evita responder cuando le preguntan por Rafa ('Rafa era Rafa')."},
+  {"who": "Rafa Ochoa", "traits": "Hablador y directo; cuenta lo que hizo sin rodeos; comenta la carrera y las pipas; 'me quedé con la palabra' muestra que repite lo que oye."},
+  {"who": "Clara Montes", "traits": "Pregunta con precisión y repite para verificar ('¿Devolver?'); hace firmar las declaraciones."},
+  {"who": "Irene Vidla / Vidal", "traits": "Seca y con humor ('Le dije que soy neuróloga, no un contestador'); mira a Clara con desconfianza."},
+  {"who": "Tomás Ibarra", "traits": "Habla de su hija como si fuera el centro ('ya no se la engaña con cualquier cosa'); prefiere aplazar la llamada ('cuando tuviera la cabeza en su sitio')."}
+ ],
+ "draft": [
+  {"para": "c10p019", "what": "Nota del autor dentro del texto: '[TODO: comprobar si a esa hora hay autobús en el pueblo o mejor poner el tren]'. Debe resolverse o quitarse antes de enviar."},
+  {"para": "c10p001", "what": "El archivo tiene como encabezado '# Capítulo 9' pero el fichero es ch10: numeración inconsistente con c09 ('8 (otra versión)')."}
+ ],
+ "oddities": [
+  {"para": "c10p007", "what": "'El sujeto del taxi' es Rafa Ochoa; el nombre aparece solo como 'Rafa' en c10p008. Mismo nombre que Rafa Arrieta de c09: el índice puede confundirlos."},
+  {"para": "c10p009", "what": "'Rafa' aparece en el mismo capítulo como Rafa Ochoa (el taxista) y en c09 como Rafa Arrieta, hijo de Evaristo. Si son la misma persona hay un cambio de apellido sin explicar."},
+  {"para": "c10p017", "what": "Narrador entra en la cabeza de Rafa Ochoa y nombra a Tomás Ibarra con una frase que ni Rafa ni Clara conocen."},
+  {"para": "c10p026", "what": "'Vidal acompañó a Clara' y en c10p031 'La doctora': el nombre del médico cambia de Irene Vidla (c10p020) a Vidal."},
+  {"para": "c10p032", "what": "'Sé el que me dio.' falta un sustantivo (¿el nombre?). Frase incompleta."},
+  {"para": "c10p032", "what": "'para que yo se lo repitiera a él' debería decir 'me lo repitiera' o 'se lo repitiera yo'. Error de concordancia o de ortografía."},
+  {"para": "c10p032", "what": "'él' no tiene antecedente claro en la frase: podría ser Tomás Ibarra, el mismo que sigue en la cama del hospital."},
+  {"para": "c10p024", "what": "Tomás dice 'Recuerdo haberla escrito' pero no sabe qué dice la ficha; sin embargo c10p021 la cita textualmente: el lector la lee, Clara la lee, y Tomás no. Conviene dejarlo claro."},
+  {"para": "c10p017", "what": "'El autobús de las dos' trae clientes al taxi, pero Rafa estaba en el muelle hasta las doce y cuarto: no hay contradicción, pero el autobús aparece sin que se diga si llega al pueblo esa noche (ver nota c10p019)."},
+  {"para": "c10p001", "what": "La mujer 'que solo existía de cintura para abajo' es una imagen sin explicación; podría ser una de las cuatro declaraciones que el texto no cierra."}
+ ]}

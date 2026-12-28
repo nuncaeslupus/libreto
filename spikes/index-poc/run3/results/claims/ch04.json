@@ -1,0 +1,36 @@
+{"scene": "c04",
+ "cast": [
+  {"name": "Verónica", "kind": "person", "forms": ["Beronic", "la novicia", "la neófita"]},
+  {"name": "Sagrario", "kind": "person", "forms": ["la rubia"]},
+  {"name": "Leticia", "kind": "person", "forms": []}
+ ],
+ "claims": [
+  {"para": "c04p001", "subject": "Sagrario", "text": "Sagrario lleva un año de práctica en el mundo", "quote": "con un año de práctica en el mundo", "kind": "time", "said_by": "narrator"},
+  {"para": "c04p001", "subject": "Leticia", "text": "Leticia lleva un año de práctica en el mundo", "quote": "con un año de práctica en el mundo", "kind": "time", "said_by": "narrator"},
+  {"para": "c04p001", "subject": "Verónica", "text": "Verónica apenas conocía el mundo, solo lo había columbrado", "quote": "todavía no conocía Verónica más que lo que había podido columbrar", "kind": "knowledge", "said_by": "narrator"},
+  {"para": "c04p001", "subject": "Verónica", "text": "Verónica acompañaba a su madre al paseo, al teatro o a visitas", "quote": "acompañando a su madre", "kind": "event", "said_by": "narrator"},
+  {"para": "c04p001", "subject": "Verónica", "text": "Verónica iba con la librea de colegiala cuando acompañaba a su madre", "quote": "con la librea de colegiala precisamente", "kind": "object", "said_by": "narrator"},
+  {"para": "c04p001", "subject": "Sagrario", "text": "Sagrario había traspuesto los umbrales del mundo", "quote": "habían traspuesto los umbrales", "kind": "event", "said_by": "narrator"},
+  {"para": "c04p001", "subject": "Leticia", "text": "Leticia había traspuesto los umbrales del mundo", "quote": "habían traspuesto los umbrales", "kind": "event", "said_by": "narrator"},
+  {"para": "c04p002", "subject": "Verónica", "text": "Verónica esperaba con ansias que la presentaran al mundo", "quote": "con qué ansias aguardaba la neófita", "kind": "state", "said_by": "narrator"},
+  {"para": "c04p003", "subject": "Leticia", "text": "Leticia era una morena gallarda, correcta y sobria", "quote": "Leticia era una morena gallarda, correcta, sobria", "kind": "trait", "said_by": "narrator"},
+  {"para": "c04p003", "subject": "Leticia", "text": "Leticia tenía pocos años", "quote": "a pesar de sus pocos años", "kind": "time", "said_by": "narrator"},
+  {"para": "c04p003", "subject": "Leticia", "text": "Leticia había nacido con el don de gentes", "quote": "Leticia había nacido con el «don de gentes»", "kind": "trait", "said_by": "narrator"},
+  {"para": "c04p004", "subject": "Sagrario", "text": "Sagrario tiene la cabeza rubia", "quote": "aquella cabeza rubia que parecía el capricho", "kind": "trait", "said_by": "narrator"},
+  {"para": "c04p004", "subject": "Verónica", "text": "Verónica sentía una curiosidad que la devoraba", "quote": "La curiosidad seguía devorándola", "kind": "state", "said_by": "narrator"},
+  {"para": "c04p006", "subject": "Sagrario", "text": "Sagrario dice que lo peor de esta vida son las mujeres", "quote": "Las mujeres, ¡pásmate!", "kind": "knowledge", "said_by": "Sagrario"},
+  {"para": "c04p008", "subject": "Sagrario", "text": "Sagrario dice que cuanto mejor trata a las mujeres, menos la quieren", "quote": "cuanto mejor te portas con ellas, menos te quieren", "kind": "knowledge", "said_by": "Sagrario"},
+  {"para": "c04p011", "subject": "Leticia", "text": "Leticia no ha cumplido aún los veinte años", "quote": "si aún no hemos cumplido los veinte años", "kind": "time", "said_by": "Leticia"},
+  {"para": "c04p011", "subject": "Sagrario", "text": "Sagrario no ha cumplido aún los veinte años", "quote": "si aún no hemos cumplido los veinte años", "kind": "time", "said_by": "Leticia"},
+  {"para": "c04p011", "subject": "Leticia", "text": "Leticia lleva menos de un año andando por el mundo", "quote": "no hace uno que andamos por el mundo", "kind": "time", "said_by": "Leticia"},
+  {"para": "c04p011", "subject": "Sagrario", "text": "Sagrario lleva menos de un año andando por el mundo", "quote": "no hace uno que andamos por el mundo", "kind": "time", "said_by": "Leticia"},
+  {"para": "c04p012", "subject": "Verónica", "text": "Todos llamaban a Verónica Beronic, en francés, como en el colegio", "quote": "la llamaban todos así, en francés", "kind": "state", "said_by": "narrator"},
+  {"para": "c04p012", "subject": "Sagrario", "text": "Sagrario ha comprobado sobre el terreno lo que dice de las mujeres", "quote": "Lo que he hecho yo es comprobar el caso sobre el terreno", "kind": "knowledge", "said_by": "Sagrario"},
+  {"para": "c04p012", "subject": "Sagrario", "text": "Sagrario ha leído esas cosas infinitas veces en libros", "quote": "esas cosas las he leído infinitas veces en libros", "kind": "knowledge", "said_by": "Sagrario"},
+  {"para": "c04p012", "subject": "Verónica", "text": "Verónica está hermosa", "quote": "porque estás hermosa", "kind": "trait", "said_by": "Sagrario"},
+  {"para": "c04p014", "subject": "Leticia", "text": "Leticia tiene cicatrices que todavía le sangran", "quote": "¿A que te sangran a ti todavía las cicatrices?", "kind": "state", "said_by": "Sagrario"},
+  {"para": "c04p022", "subject": "Sagrario", "text": "Sagrario dice que los hombres de buen gusto la codician", "quote": "ser codiciada de los hombres de buen gusto", "kind": "state", "said_by": "Sagrario"},
+  {"para": "c04p022", "subject": "Sagrario", "text": "Sagrario dice que las mujeres elegantes la envidian y aborrecen", "quote": "ser envidiada y aborrecida de las mujeres elegantes", "kind": "state", "said_by": "Sagrario"},
+  {"para": "c04p023", "subject": "Verónica", "text": "La entrevista apenas enseñó a Verónica más de lo que ya sabía", "quote": "no la enseñó mucho más de lo que ella sabía", "kind": "event", "said_by": "narrator"}
+ ]
+}

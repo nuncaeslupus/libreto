@@ -17,7 +17,8 @@
 ## What remains
 
 1. The owner reviews draft 9 (PR #21, #53) and the Index specification v3.
-2. Index proof, second run: a long Spanish novel, more kinds of planted errors, a larger
-   exam and a blind comparison judged by the owner (`spikes/index-poc/README.md`, "Next").
+2. Index proof: runs 1-5 done (`spikes/index-poc/README.md`, PR #58). Next: knowledge timing and
+   open threads in `story-step.md`, one chapter per claims call, and the owner's verdict on
+   which parts become spec v3.
 3. Fix what the first run found: compare related properties and dates, sturdier merging
    of names.

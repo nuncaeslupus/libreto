@@ -1,0 +1,64 @@
+{"chapter": "c13", "title": "Final A",
+ "pov": "tercera persona; sigue sobre todo a Tomás Ibarra, con escenas de Julia, Rafa y Fermín y un narrador que sabe más que cualquiera de ellos",
+ "pov_slips": [
+  {"para": "c13p010", "what": "Narra la causa entera ('Fue lo único de Bilbao que apareció en toda la causa'), algo que ningún personaje de la escena puede saber"},
+  {"para": "c13p011", "what": "El narrador comenta que la jueza nunca había oído hablar de la noche del cambio de hora, un juicio sobre lo que sabe la jueza que sólo el narrador puede dar"}
+ ],
+ "segments": [
+  {"paras": "c13p001-c13p021", "mode": "alternate", "note": "el título 'Final A' marca el capítulo entero como una versión alternativa; no está claro si es la única versión del final o una de varias. No hay sueño ni deseo marcados; el sujeto de la ficha (c13p020) no está nombrado"}
+ ],
+ "when": {"anchor": "a las diez de la mañana del día veintitrés; el miércoles y el sábado anteriores; veintitrés días de ausencia de Julia; 'aquella noche'",
+  "relative": [
+   "La declaración de Tomás es el día 23, después de que recibiera el dinero un miércoles y lo devolviera un sábado (c13p002)",
+   "La declaración de Julia viene después de su retraso de veintitrés días (c13p008), así que va después de la ausencia que el texto describe",
+   "La detención de Rafa es a mediodía, en el mismo día que las declaraciones (c13p009)",
+   "Fermín declara por la tarde, después de la detención (c13p011)",
+   "El capítulo termina la noche de la declaración, cuando Julia decide quedarse (c13p019) y escribe la ficha (c13p020)"
+  ]},
+ "names": [
+  {"name": "Patrón", "who": "Rafa Arrieta", "para": "c13p009"},
+  {"name": "la mujer menuda que escribe mientras escucha", "who": "la jueza (sin nombre en este capítulo)", "para": "c13p002"},
+  {"name": "la mujer del abrigo verde", "who": "Julia", "para": "c13p007"},
+  {"name": "el único hombre que podía contarlo", "who": "unknown", "para": "c13p008"},
+  {"name": "su abogado", "who": "el abogado de oficio", "para": "c13p003"}
+ ],
+ "reveals": [
+  {"para": "c13p008", "what": "Julia sugiere que hay un hombre que sabe lo ocurrido y duerme tranquilo. Si es Tomás, la frase 'no durmió' del inicio (c13p001) cambia de sentido; el texto no lo dice"}
+ ],
+ "knowledge": [
+  {"para": "c13p001", "who": "Tomás Ibarra", "act": "knows", "what": "sabe que el dinero no falta y ha pasado tres días con el sobre"},
+  {"para": "c13p005", "who": "el abogado de oficio", "act": "knows", "what": "la tentativa no existía para lo que hizo Tomás"},
+  {"para": "c13p010", "who": "Rafa Arrieta", "act": "does not know", "what": "el texto no dice si Rafa conoce las pruebas en su contra (cara en la gasolinera, huella del encendedor, llave inglesa)"},
+  {"para": "c13p014", "who": "Julia", "act": "knows", "what": "que van a imputar a Tomás"},
+  {"para": "c13p015", "who": "Tomás Ibarra", "act": "learns", "what": "la imputación, que ya le han explicado"},
+  {"para": "c13p019", "who": "Julia", "act": "acts on", "what": "decide quedarse y no marcharse, cambiando el plan de la maleta"}
+ ],
+ "threads": [
+  {"para": "c13p001", "act": "opens", "what": "el sobre marrón, su contenido intacto y el dinero que Tomás devolvió"},
+  {"para": "c13p011", "act": "opens", "what": "la noche del cambio de hora, que la jueza no conoce y Fermín repite"},
+  {"para": "c13p013", "act": "opens", "what": "si Julia y Tomás seguirán juntos"},
+  {"para": "c13p019", "act": "closes", "what": "la maleta y la partida de Julia que se preparaba en c13p018"},
+  {"para": "c13p021", "act": "closes", "what": "la ficha escrita en la noche, clavada en el techo"}
+ ],
+ "unshown": [
+  {"para": "c13p010", "what": "la gasolinera, la huella del encendedor y la llave inglesa: pruebas contra Rafa que el texto da por conocidas"},
+  {"para": "c13p011", "what": "la noche del cambio de hora, referida como algo ya ocurrido en el sumario"},
+  {"para": "c13p020", "what": "una culpa ('Hiciste algo mal. Ya lo has contado') que el texto no describe"}
+ ],
+ "voice": [
+  {"who": "Tomás Ibarra", "traits": "frases cortas y secas; en el juzgado lee sus respuestas de la agenda; con Julia habla en réplicas breves ('Ya me lo han explicado. Me lo tendrán que explicar otra vez.')"},
+  {"who": "Julia", "traits": "frases cortas y directas; cuando declara, se le va la voz y repite su nombre; fuera del juzgado habla con monosílabos"},
+  {"who": "el abogado de oficio", "traits": "explica en susurro y con registro técnico"},
+  {"who": "Fermín", "traits": "digresivo y lleno de refranes, con una frase hecha fuera de lugar ('quien a buen árbol se arrima buena sombra le cobija, digo yo')"},
+  {"who": "la jueza", "traits": "casi no habla; escribe mientras escucha y pide fechas"}
+ ],
+ "draft": [
+  {"para": "c13p001", "what": "el título 'Final A' indica una versión alternativa de un final; no hay marca de cuál es la versión principal"}
+ ],
+ "oddities": [
+  {"para": "c13p011", "what": "'tardó dos horas en llegar a las dos y media': la hora de llegada o de inicio de la declaración no cuadra con la frase; posible error de hora"},
+  {"para": "c13p007", "what": "'la manga quemada' no dice a quién pertenece; podría ser la del abrigo verde o la de Julia"},
+  {"para": "c13p020", "what": "la ficha y la mano derecha no tienen sujeto nombrado; el capítulo no dice quién escribe, aunque el contexto sugiere a Tomás"},
+  {"para": "c13p008", "what": "la frase 'el único hombre que podía contarlo' no tiene nombre; quien la lee no puede saber a quién se refiere"},
+  {"para": "c13p009", "what": "la gorra sobre la caja de hielo aparece sin que el texto diga de quién es, salvo el contexto de Rafa"}
+ ]}

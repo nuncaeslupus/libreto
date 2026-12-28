@@ -1,0 +1,305 @@
+{
+ "scene": "c05",
+ "cast": [
+  {
+   "name": "la narradora (sin nombre)",
+   "kind": "person",
+   "forms": [
+    "yo",
+    "la que escribe"
+   ]
+  },
+  {
+   "name": "Julián",
+   "kind": "person",
+   "forms": [
+    "mi hermano",
+    "Julián",
+    "el crío"
+   ]
+  },
+  {
+   "name": "el padre de la narradora",
+   "kind": "person",
+   "forms": [
+    "mi padre",
+    "el señor del pelo blanco"
+   ]
+  },
+  {
+   "name": "Clara",
+   "kind": "person",
+   "forms": [
+    "Clara",
+    "ella"
+   ]
+  },
+  {
+   "name": "la abuela",
+   "kind": "person",
+   "forms": [
+    "mi abuela"
+   ]
+  },
+  {
+   "name": "alguien con un impermeable amarillo",
+   "kind": "person",
+   "forms": [
+    "alguien con un impermeable amarillo"
+   ]
+  },
+  {
+   "name": "la casa azul",
+   "kind": "place",
+   "forms": [
+    "la casa azul",
+    "la cocina de la casa azul"
+   ]
+  },
+  {
+   "name": "el puente",
+   "kind": "place",
+   "forms": [
+    "el puente"
+   ]
+  },
+  {
+   "name": "la tercera farola",
+   "kind": "object",
+   "forms": [
+    "la tercera farola",
+    "la farola"
+   ]
+  },
+  {
+   "name": "el pretil",
+   "kind": "place",
+   "forms": [
+    "el pretil"
+   ]
+  },
+  {
+   "name": "el taller",
+   "kind": "place",
+   "forms": [
+    "su taller"
+   ]
+  },
+  {
+   "name": "la armónica",
+   "kind": "object",
+   "forms": [
+    "una armónica envuelta en papel de periódico"
+   ]
+  },
+  {
+   "name": "la mesa grande",
+   "kind": "object",
+   "forms": [
+    "la mesa grande",
+    "la mesa"
+   ]
+  },
+  {
+   "name": "el río",
+   "kind": "place",
+   "forms": [
+    "el río"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "para": "c05p001",
+   "subject": "la narradora (sin nombre)",
+   "text": "La narradora está en la ventana de la cocina de la casa azul secando un plato",
+   "quote": "estoy en la ventana de la cocina de la casa azul secando un plato",
+   "kind": "place",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p001",
+   "subject": "el puente",
+   "text": "El río viene crecido, marrón, cargado de ramas, al atardecer",
+   "quote": "el río viene crecido, marrón, cargado de ramas",
+   "kind": "state",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p001",
+   "subject": "Julián",
+   "text": "Julián cruza el puente con un listón al hombro, silbando",
+   "quote": "veo a mi hermano cruzar el puente con un listón al hombro, silbando",
+   "kind": "event",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p001",
+   "subject": "Julián",
+   "text": "Julián se detiene en la tercera farola y se asoma al pretil",
+   "quote": "En la tercera farola se detiene, deja el listón, se asoma al pretil",
+   "kind": "event",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p001",
+   "subject": "el pretil",
+   "text": "El pretil lleva veintiséis años esperando y cede",
+   "quote": "el pretil, que lleva veintiséis años esperando, cede sin ruido",
+   "kind": "time",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p001",
+   "subject": "la narradora (sin nombre)",
+   "text": "La narradora corre treinta y ocho pasos hasta el puente",
+   "quote": "Corro los treinta y ocho pasos, que se me hacen trescientos",
+   "kind": "count",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p001",
+   "subject": "Julián",
+   "text": "Julián sale a la superficie con serrín todavía en las cejas",
+   "quote": "Lo veo salir a la superficie una vez, con serrín todavía en las cejas",
+   "kind": "event",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p001",
+   "subject": "alguien con un impermeable amarillo",
+   "text": "Alguien con impermeable amarillo está en la farola y no levanta la mano",
+   "quote": "hay alguien con un impermeable amarillo que no levanta la mano",
+   "kind": "event",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p002",
+   "subject": "Julián",
+   "text": "Julián está en su taller, en ese momento, oyendo la sierra",
+   "quote": "Julián está en su taller, oigo la sierra desde aquí",
+   "kind": "state",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p002",
+   "subject": "la narradora (sin nombre)",
+   "text": "La narradora guarda dos pasados",
+   "quote": "yo, que guardo dos pasados",
+   "kind": "knowledge",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p002",
+   "subject": "la narradora (sin nombre)",
+   "text": "La escena del puente es un miedo y no un recuerdo",
+   "quote": "no es un recuerdo sino un miedo",
+   "kind": "knowledge",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p003",
+   "subject": "el padre de la narradora",
+   "text": "El padre tiene el pelo completamente blanco en la cena de Navidad",
+   "quote": "se sienta mi padre con el pelo completamente blanco",
+   "kind": "trait",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p003",
+   "subject": "Julián",
+   "text": "Julián tiene la misma manera de coger el pan que el padre",
+   "quote": "tiene la misma manera de coger el pan que él",
+   "kind": "trait",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p003",
+   "subject": "el padre de la narradora",
+   "text": "El padre da una armónica a Julián",
+   "quote": "saca del bolsillo una armónica envuelta en papel de periódico y se la da a mi hermano",
+   "kind": "object",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p003",
+   "subject": "el padre de la narradora",
+   "text": "El padre dice que en la casa nadie ha sabido tocar nada",
+   "quote": "que en esta casa nadie ha sabido tocar nada",
+   "kind": "state",
+   "said_by": "el padre de la narradora"
+  },
+  {
+   "para": "c05p003",
+   "subject": "Julián",
+   "text": "Julián sopla la armónica y le sale un gemido",
+   "quote": "sopla y le sale un gemido de puerta vieja",
+   "kind": "event",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p004",
+   "subject": "la mesa grande",
+   "text": "La mesa de la cena no existe en ninguna de las dos columnas",
+   "quote": "Esa mesa no existe en ninguna de mis dos columnas",
+   "kind": "knowledge",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p004",
+   "subject": "la armónica",
+   "text": "No hay armónica en ninguna de las dos columnas",
+   "quote": "en ninguna hay armónica",
+   "kind": "knowledge",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p005",
+   "subject": "Clara",
+   "text": "Clara leyó por encima del hombro de la narradora y preguntó quién era el señor del pelo blanco",
+   "quote": "leyó por encima de mi hombro antes de que pudiera tapar la hoja",
+   "kind": "event",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p005",
+   "subject": "Clara",
+   "text": "Clara dijo que el personaje se parecía mucho a Julián",
+   "quote": "Ella dijo que se parecía mucho a Julián",
+   "kind": "knowledge",
+   "said_by": "Clara"
+  },
+  {
+   "para": "c05p005",
+   "subject": "Clara",
+   "text": "Clara no sabe que la narradora acaba de cruzar por el medio de la mesa puesta para el padre",
+   "quote": "sin saber que acababa de cruzar",
+   "kind": "knowledge",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p006",
+   "subject": "la abuela",
+   "text": "La abuela habría dicho que el río cuenta",
+   "quote": "Mi abuela habría dicho que el río cuenta",
+   "kind": "knowledge",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p006",
+   "subject": "la narradora (sin nombre)",
+   "text": "Las cuentas de la narradora le salen siempre con dos hermanos o dos padres, nunca uno de cada",
+   "quote": "me salen siempre dos hermanos o dos padres, nunca uno de cada",
+   "kind": "count",
+   "said_by": "la narradora (sin nombre)"
+  },
+  {
+   "para": "c05p006",
+   "subject": "el río",
+   "text": "El río se dejó hacer trampas una noche",
+   "quote": "Si el río, que se dejó hacer trampas una noche",
+   "kind": "event",
+   "said_by": "la narradora (sin nombre)"
+  }
+ ]
+}

@@ -1,0 +1,1991 @@
+{
+ "scene": "c01",
+ "cast": [
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": [
+    "la ciudad",
+    "la población"
+   ]
+  },
+  {
+   "name": "travesía de Santa Bárbara",
+   "kind": "place",
+   "forms": [
+    "la travesía"
+   ]
+  },
+  {
+   "name": "calle de Santa Lucía",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "palacio de Quiñones de León",
+   "kind": "place",
+   "forms": [
+    "el palacio",
+    "el churrigueresco palacio"
+   ]
+  },
+  {
+   "name": "iglesia de San Rafael",
+   "kind": "place",
+   "forms": [
+    "San Rafael"
+   ]
+  },
+  {
+   "name": "salón de Quiñones",
+   "kind": "place",
+   "forms": [
+    "el salón"
+   ]
+  },
+  {
+   "name": "gabinete de Quiñones",
+   "kind": "place",
+   "forms": [
+    "el gabinete"
+   ]
+  },
+  {
+   "name": "Luis",
+   "kind": "person",
+   "forms": [
+    "el conde de Onís",
+    "el conde",
+    "el caballero",
+    "el embozado",
+    "el hombre del canastillo",
+    "el rebozado"
+   ]
+  },
+  {
+   "name": "Pedro Quiñones de León",
+   "kind": "person",
+   "forms": [
+    "D. Pedro",
+    "D. Pedro Quiñones",
+    "el señor de Quiñones",
+    "el maestrante"
+   ]
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": [
+    "la señora de la casa",
+    "la pálida señora",
+    "la dama valenciana"
+   ]
+  },
+  {
+   "name": "María Josefa Hevia",
+   "kind": "person",
+   "forms": [
+    "María Josefa",
+    "la feroz solterona"
+   ]
+  },
+  {
+   "name": "madre de María Josefa",
+   "kind": "person",
+   "forms": [
+    "su madre"
+   ]
+  },
+  {
+   "name": "primera esposa de Pedro",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Paco Gómez",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Manín",
+   "kind": "person",
+   "forms": [
+    "el mayordomo",
+    "el criado",
+    "el gañán",
+    "el aldeano"
+   ]
+  },
+  {
+   "name": "Saleta",
+   "kind": "person",
+   "forms": [
+    "Sr. Saleta",
+    "Zaleta",
+    "el magistrado gallego",
+    "el viejecito"
+   ]
+  },
+  {
+   "name": "Jaime Moro",
+   "kind": "person",
+   "forms": [
+    "Moro"
+   ]
+  },
+  {
+   "name": "Enrique Valero",
+   "kind": "person",
+   "forms": [
+    "D. Enrique",
+    "Valero",
+    "el magistrado andaluz"
+   ]
+  },
+  {
+   "name": "Juan Estrada-Rosa",
+   "kind": "person",
+   "forms": [
+    "D. Juan Estrada-Rosa",
+    "Estrada-Rosa"
+   ]
+  },
+  {
+   "name": "condesa de Onís",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Rechila",
+   "kind": "person",
+   "forms": [
+    "Renchila"
+   ]
+  },
+  {
+   "name": "Matalaoza",
+   "kind": "person",
+   "forms": [
+    "el zeñó Matalaoza"
+   ]
+  },
+  {
+   "name": "Baltasar Reinoso",
+   "kind": "person",
+   "forms": [
+    "D. Baltasar Reinoso"
+   ]
+  },
+  {
+   "name": "D.ª Romana",
+   "kind": "person",
+   "forms": [
+    "Romana"
+   ]
+  },
+  {
+   "name": "deán de la catedral",
+   "kind": "person",
+   "forms": [
+    "el señor deán",
+    "el deán"
+   ]
+  },
+  {
+   "name": "D. Rafael",
+   "kind": "person",
+   "forms": [
+    "don Rafael",
+    "el mélico"
+   ]
+  },
+  {
+   "name": "canastillo",
+   "kind": "object",
+   "forms": [
+    "el bulto"
+   ]
+  },
+  {
+   "name": "talma gris",
+   "kind": "object",
+   "forms": [
+    "la talma"
+   ]
+  },
+  {
+   "name": "piano",
+   "kind": "object",
+   "forms": [
+    "el piano"
+   ]
+  },
+  {
+   "name": "corona de Rechila",
+   "kind": "object",
+   "forms": [
+    "la corona"
+   ]
+  },
+  {
+   "name": "noria",
+   "kind": "object",
+   "forms": [
+    "la maquinita"
+   ]
+  },
+  {
+   "name": "familia Quiñones",
+   "kind": "group",
+   "forms": [
+    "los Quiñones"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "para": "c01p002",
+   "subject": "Lancia",
+   "text": "A las diez de la noche hay muy pocas personas en las calles",
+   "quote": "A las diez de la noche eran",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p002",
+   "subject": "Lancia",
+   "text": "Es capital de provincia, aunque no de las más importantes",
+   "quote": "como capital de provincia, aunque no de las más importantes",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p002",
+   "subject": "Lancia",
+   "text": "En pleno invierno sopla un viento del noroeste recio y lluvioso",
+   "quote": "soplando un viento del noroeste recio y empapado de lluvia",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p002",
+   "subject": "Lancia",
+   "text": "Hacia 185... ya se había aprendido a trasnochar",
+   "quote": "en 185... se había aprendido a trasnochar",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p003",
+   "subject": "Lancia",
+   "text": "Solo hay tres coches en la población",
+   "quote": "sólo existían tres en la población",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p003",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tiene uno de los tres coches de Lancia",
+   "quote": "el de Quiñones",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p003",
+   "subject": "condesa de Onís",
+   "text": "Tiene uno de los tres coches de Lancia",
+   "quote": "el de la condesa de Onís",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p003",
+   "subject": "Juan Estrada-Rosa",
+   "text": "Su coche es el único de menos de cincuenta años de antigüedad",
+   "quote": "el único que no alcanzaba el medio siglo de antigüedad",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p003",
+   "subject": "Lancia",
+   "text": "Llueve más de las tres cuartas partes del año",
+   "quote": "más de las tres cuartas partes del año",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p004",
+   "subject": "travesía de Santa Bárbara",
+   "text": "Queda entre el palacio del obispo y las tapias de un patinejo de la catedral",
+   "quote": "abierta entre el palacio del obispo",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p004",
+   "subject": "travesía de Santa Bárbara",
+   "text": "Es el lugar donde más sopla el viento de la población",
+   "quote": "El viento soplaba más recio en la travesía de Santa Bárbara",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p005",
+   "subject": "Luis",
+   "text": "Sale de noche, embozado hasta los ojos, y cruza a toda prisa la plazoleta",
+   "quote": "Un hombre embozado hasta los ojos atravesó velozmente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p005",
+   "subject": "Luis",
+   "text": "La lluvia le priva de la vista al llegar al recodo",
+   "quote": "le privó de la vista",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p007",
+   "subject": "travesía de Santa Bárbara",
+   "text": "Un reverbero de aceite alumbra la esquina de la travesía",
+   "quote": "Un reverbero de aceite engastado en la esquina",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p007",
+   "subject": "Luis",
+   "text": "Sale a la calle de Santa Lucía",
+   "quote": "Salió en esta guisa a la calle de Santa Lucía",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p007",
+   "subject": "calle de Santa Lucía",
+   "text": "Es de las calles más céntricas y también de las más solitarias",
+   "quote": "es también de las más solitarias",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p007",
+   "subject": "calle de Santa Lucía",
+   "text": "Está cerrada al final por la base de la torre de la basílica",
+   "quote": "Está cerrada a su terminación por la base de la torre",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p008",
+   "subject": "palacio de Quiñones de León",
+   "text": "Está en la calle de Santa Lucía",
+   "quote": "se alzaba el palacio de Quiñones de León",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p008",
+   "subject": "palacio de Quiñones de León",
+   "text": "Tiene dos pisos",
+   "quote": "Tenía dos pisos",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p008",
+   "subject": "palacio de Quiñones de León",
+   "text": "Su fachada es churrigueresca, con balcones salientes de hierro",
+   "quote": "fachada churrigueresca, con balcones salientes de hierro",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p008",
+   "subject": "palacio de Quiñones de León",
+   "text": "Tiene sobre el balcón central un escudo labrado con dos jayanes",
+   "quote": "un enorme escudo labrado toscamente y defendido por dos jayanes",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p009",
+   "subject": "palacio de Quiñones de León",
+   "text": "Una fachada lateral da a un pequeño jardín húmedo y descuidado",
+   "quote": "Una de las fachadas laterales caía sobre pequeño jardín húmedo",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p009",
+   "subject": "palacio de Quiñones de León",
+   "text": "Linda con la iglesia de San Rafael",
+   "quote": "la iglesia de San Rafael",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p009",
+   "subject": "familia Quiñones",
+   "text": "Tiene tribuna reservada en la iglesia de San Rafael",
+   "quote": "donde los Quiñones poseían tribuna reservada",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p009",
+   "subject": "palacio de Quiñones de León",
+   "text": "Un corredor cerrado une el palacio con la iglesia",
+   "quote": "existía un puente o corredor cerrado",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p009",
+   "subject": "piano",
+   "text": "Se oye tocar dentro del palacio",
+   "quote": "los sones amortiguados de un piano",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p009",
+   "subject": "familia Quiñones",
+   "text": "Los dueños de la casa siguen despiertos a las diez de la noche",
+   "quote": "los dueños de la casa no estaban aún entregados al descanso",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p010",
+   "subject": "Luis",
+   "text": "Deja un canastillo en el suelo junto a la puerta",
+   "quote": "depositó en el suelo con mano temblorosa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p010",
+   "subject": "canastillo",
+   "text": "Está cubierto con una manta de mujer",
+   "quote": "Estaba cubierto con una manta de mujer",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p010",
+   "subject": "canastillo",
+   "text": "Probablemente guarda un infante",
+   "quote": "parecen destinados a guardar infantes",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p010",
+   "subject": "Luis",
+   "text": "Tira tres veces del cordón de la campana",
+   "quote": "tiró tres veces del cordón de la campana",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p010",
+   "subject": "familia Quiñones",
+   "text": "Tres campanadas indican que quien llama es un noble, un par de los señores",
+   "quote": "Las tres campanadas indicaba que quien entraba",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p010",
+   "subject": "familia Quiñones",
+   "text": "Unas seis personas son iguales de los Quiñones en Lancia y llaman con tres campanadas",
+   "quote": "la media docena o poco más de personas",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p010",
+   "subject": "Paco Gómez",
+   "text": "Llamó una vez con tres campanadas por broma y fue recibido con frialdad",
+   "quote": "Sólo Paco Gómez se aventuró una vez a hacerlo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p011",
+   "subject": "Luis",
+   "text": "Entra en el palacio y sube por la gran escalera",
+   "quote": "subió por la gran escalera de piedra",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p012",
+   "subject": "Amalia",
+   "text": "Está sentada en una butaca en el salón",
+   "quote": "la señora de la casa, sentada en una butaca",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p012",
+   "subject": "Luis",
+   "text": "Tiene los labios descoloridos y sonríe con tristeza",
+   "quote": "sus labios descoloridos se plegaron con sonrisa tan dulce como triste",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p013",
+   "subject": "Luis",
+   "text": "Llega tarde a casa de los Quiñones",
+   "quote": "¡Qué tarde! No pensábamos que usted viniera ya",
+   "kind": "time",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c01p014",
+   "subject": "Amalia",
+   "text": "Tiene entre veintiocho y treinta años",
+   "quote": "Era una mujer de veintiocho a treinta años",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p014",
+   "subject": "Amalia",
+   "text": "Es menuda de cuerpo",
+   "quote": "menuda de cuerpo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p014",
+   "subject": "Amalia",
+   "text": "Tiene el rostro pálido y expresivo",
+   "quote": "el rostro pálido y expresivo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p014",
+   "subject": "Amalia",
+   "text": "Tiene los ojos y el cabello muy negros",
+   "quote": "los ojos y el cabello muy negros",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p014",
+   "subject": "Amalia",
+   "text": "Tiene boca pequeña y nariz ligeramente aguileña",
+   "quote": "boca pequeña y nariz ligeramente aguileña",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p015",
+   "subject": "Luis",
+   "text": "Oculta su ansiedad bajo una sonrisa",
+   "quote": "la ansiedad que a su pesar se le traslucía",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p016",
+   "subject": "Amalia",
+   "text": "Dice estar mejor de su malestar",
+   "quote": "Estoy mejor",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c01p018",
+   "subject": "Amalia",
+   "text": "Ha estado en cama y se aburría mucho",
+   "quote": "Me aburría mucho en la cama",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c01p018",
+   "subject": "Lancia",
+   "text": "El baile es el único recreo de las chicas de la ciudad",
+   "quote": "el único recreo que hoy por hoy tienen en Lancia",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c01p011",
+   "subject": "Luis",
+   "text": "Tiene treinta a treinta y dos años",
+   "quote": "de treinta a treinta y dos años de edad",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p011",
+   "subject": "Luis",
+   "text": "Es alto y corpulento",
+   "quote": "Era un hombre alto, corpulento",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p011",
+   "subject": "Luis",
+   "text": "Tiene la fisonomía dulce y las facciones correctas",
+   "quote": "la fisonomía dulce y las facciones correctas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p011",
+   "subject": "Luis",
+   "text": "Lleva el pelo cortado a punta de tijera",
+   "quote": "gastaba el pelo cortado a punta de tijera",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p011",
+   "subject": "Luis",
+   "text": "Lleva barba larga, rubia y sedosa",
+   "quote": "la barba luenga, rubia y sedosa",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p011",
+   "subject": "Luis",
+   "text": "Está pálido y muy inquieto en ese momento",
+   "quote": "su rostro estaba pálido y revelaba profunda inquietud",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p024",
+   "subject": "María Josefa Hevia",
+   "text": "Baila con Luis",
+   "quote": "el caballero que la estrechaba en sus brazos",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "María Josefa Hevia",
+   "text": "Tiene por lo menos cuarenta años",
+   "quote": "tenía ya por lo menos cuarenta años",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "María Josefa Hevia",
+   "text": "Es soltera",
+   "quote": "ningún valiente había llegado a redimirla del purgatorio de la soltería",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "María Josefa Hevia",
+   "text": "Es pariente del señor de Quiñones",
+   "quote": "era pariente del señor de Quiñones",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "María Josefa Hevia",
+   "text": "Su padre ha muerto y vive con su madre",
+   "quote": "su padre había muerto, y vivía con su madre",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "madre de María Josefa",
+   "text": "Fue cocinera antes de casarse con su amo",
+   "quote": "cocinera antes de subir al tálamo nupcial de su amo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "María Josefa Hevia",
+   "text": "Es de una fealdad proverbial",
+   "quote": "la bien declarada y proverbial fealdad de su figura",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "María Josefa Hevia",
+   "text": "Tiene el rostro hinchado por la erisipela",
+   "quote": "hinchado por la erisipela",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "María Josefa Hevia",
+   "text": "Tiene llamaradas rojizas que le suben a las narices",
+   "quote": "algunas llamaradas rojizas que le subían a las narices",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "María Josefa Hevia",
+   "text": "Su única ilusión que le queda es bailar",
+   "quote": "no le quedaba ya más que una, la de bailar",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "María Josefa Hevia",
+   "text": "Tiene una lengua muy acerada",
+   "quote": "poseía una lengua tan acerada",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p025",
+   "subject": "María Josefa Hevia",
+   "text": "Tiene espíritu sagaz y malicioso",
+   "quote": "Poseía espíritu sagaz y malicioso",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p026",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tiene una voz áspera",
+   "quote": "una voz áspera que salía del gabinete contiguo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p026",
+   "subject": "Pedro Quiñones de León",
+   "text": "Pregunta si ya ha llegado el conde",
+   "quote": "¿Ha llegado ya el conde?",
+   "kind": "event",
+   "said_by": "Pedro Quiñones de León"
+  },
+  {
+   "para": "c01p027",
+   "subject": "Luis",
+   "text": "Ha llegado a casa de los Quiñones",
+   "quote": "Sí: aquí estoy, D. Pedro",
+   "kind": "event",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c01p028",
+   "subject": "salón de Quiñones",
+   "text": "Está amueblado sin lujo",
+   "quote": "estaban amueblados sin lujo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p028",
+   "subject": "gabinete de Quiñones",
+   "text": "Está amueblado sin lujo",
+   "quote": "estaban amueblados sin lujo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p028",
+   "subject": "Pedro Quiñones de León",
+   "text": "Muestra una negligencia en la decoración que raya en jactancia",
+   "quote": "mostraba una negligencia en este punto que rayaba en jactancia",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p028",
+   "subject": "Pedro Quiñones de León",
+   "text": "No llama a pintores ni tapiceros, aunque se lo pidan",
+   "quote": "le decidían jamás a llamar a los pintores y tapiceros",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p029",
+   "subject": "salón de Quiñones",
+   "text": "Ocupa todos los balcones de la calle de Santa Lucía, salvo el del gabinete",
+   "quote": "ocupaba todos los balcones de la calle de Santa Lucía",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p029",
+   "subject": "salón de Quiñones",
+   "text": "Tiene sillería forrada de terciopelo verde ya gastado",
+   "quote": "forrada de terciopelo verde ya gastado",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p029",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tiene una colección de tapices de gran valor",
+   "quote": "D. Pedro Quiñones poseía una colección de gran valor",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p029",
+   "subject": "Pedro Quiñones de León",
+   "text": "Cuelga los tapices en los balcones el día del Corpus",
+   "quote": "colgándolos de los balcones el día del Corpus",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p029",
+   "subject": "Pedro Quiñones de León",
+   "text": "Según se decía, un inglés le ofreció un millón de pesetas por los tapices",
+   "quote": "un inglés le había ofrecido por ellos un millón de pesetas",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p029",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tiene cuadros antiguos de mérito, muy oscurecidos",
+   "quote": "algunos cuadros antiguos de mérito",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p029",
+   "subject": "piano",
+   "text": "Fue comprado hace tres años",
+   "quote": "comprado hacía tres años",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p029",
+   "subject": "piano",
+   "text": "Es lo único nuevo del salón",
+   "quote": "Lo único nuevo que en el salón había era el piano",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p029",
+   "subject": "Pedro Quiñones de León",
+   "text": "Se casó en segundas nupcias poco antes de comprar el piano",
+   "quote": "poco después de casarse en segundas nupcias D. Pedro",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p030",
+   "subject": "gabinete de Quiñones",
+   "text": "Tiene un balcón a la calle de Santa Lucía",
+   "quote": "con un balcón a la calle de Santa Lucía",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p030",
+   "subject": "Pedro Quiñones de León",
+   "text": "Juega al tresillo en el gabinete",
+   "quote": "El dueño de la casa era uno de ellos",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p030",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tiene entre cuarenta y seis y cuarenta y ocho años",
+   "quote": "Tendría de cuarenta y seis a cuarenta y ocho años de edad",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p030",
+   "subject": "Pedro Quiñones de León",
+   "text": "Lleva tres años sin poder moverse",
+   "quote": "hacía tres que estaba enteramente imposibilitado para moverse",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p030",
+   "subject": "Pedro Quiñones de León",
+   "text": "Quedó paralítico de las piernas por un ataque apoplético",
+   "quote": "de resultas de un ataque apoplético que le paralizó las dos piernas",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p030",
+   "subject": "Pedro Quiñones de León",
+   "text": "Es corpulento, de rostro moreno y facciones enérgicas",
+   "quote": "Era corpulento, rostro moreno y facciones bien acentuadas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p030",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tiene el cabello y la barba blanqueando por muchos puntos",
+   "quote": "el cabello y la barba, blanqueando ya por muchos puntos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p030",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tiene los ojos negros y hundidos",
+   "quote": "los ojos negros y hundidos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p030",
+   "subject": "talma gris",
+   "text": "Es una talma gris cerrada con broche de oro",
+   "quote": "una talma de color gris cerrada al cuello con broche de oro",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p030",
+   "subject": "talma gris",
+   "text": "Lleva bordada del lado del corazón una cruz roja de Calatrava",
+   "quote": "una gran cruz roja de la orden de Calatrava",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p031",
+   "subject": "Pedro Quiñones de León",
+   "text": "Siempre ha sido extravagante en el vestir",
+   "quote": "Siempre había sido extravagante en el vestir",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p031",
+   "subject": "Pedro Quiñones de León",
+   "text": "Se le ha visto de levita, sombrero de copa y almadreñas",
+   "quote": "se le vio de levita cerrada, sombrero de copa y almadreñas",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p031",
+   "subject": "Pedro Quiñones de León",
+   "text": "Lleva larga melena",
+   "quote": "gastaba larga melena",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p031",
+   "subject": "Pedro Quiñones de León",
+   "text": "Viste a menudo de terciopelo o pana con botas de montar",
+   "quote": "vestía amenudo traje de terciopelo o pana con botas de montar",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p031",
+   "subject": "Pedro Quiñones de León",
+   "text": "Se considera el hombre más preciado de su nobleza",
+   "quote": "Nunca se vio hombre más preciado de su nobleza",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p032",
+   "subject": "Pedro Quiñones de León",
+   "text": "Vivió en la corte algún tiempo en su juventud",
+   "quote": "Había vivido en la corte algún tiempo durante sus años juveniles",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p032",
+   "subject": "Pedro Quiñones de León",
+   "text": "Fue gentilhombre con ejercicio",
+   "quote": "Fue gentilhombre con ejercicio",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p032",
+   "subject": "Pedro Quiñones de León",
+   "text": "Renunció a su empleo y volvió a vivir en el palacio",
+   "quote": "renunció al empleo y vino a habitar de nuevo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p032",
+   "subject": "Pedro Quiñones de León",
+   "text": "Es descendiente directo de los condes soberanos de Castilla",
+   "quote": "descendiente directo de los condes soberanos de Castilla",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p032",
+   "subject": "Pedro Quiñones de León",
+   "text": "Estaba de mayorazgo solterón al volver a Lancia",
+   "quote": "en este período de su vida de mayorazgo solterón",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p032",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tuvo un cargo público que dejó",
+   "quote": "por razón de su cargo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p032",
+   "subject": "Manín",
+   "text": "Es criado o mayordomo de Pedro Quiñones de León",
+   "quote": "un su criado o mayordomo",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p032",
+   "subject": "Manín",
+   "text": "Viste el traje del labriego del país",
+   "quote": "vestía el traje del labriego del país",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p032",
+   "subject": "Manín",
+   "text": "Lleva chaqueta de bayeta verde y ancho sombrero calañés",
+   "quote": "chaqueta de bayeta verde y ancho sombrero calañés",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p032",
+   "subject": "Pedro Quiñones de León",
+   "text": "Lleva a Manín al teatro",
+   "quote": "le llevaba al teatro",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p036",
+   "subject": "Pedro Quiñones de León",
+   "text": "Bebe con parquedad una copita de moscatel en el café",
+   "quote": "solía beber con parquedad una copita de moscatel",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p036",
+   "subject": "Manín",
+   "text": "Se atraca de cuarterones de vino tinto en el café",
+   "quote": "Manín se atracaba de cuarterones de vino tinto",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p036",
+   "subject": "Pedro Quiñones de León",
+   "text": "Siempre pide una botella y la paga, aunque la deje casi llena",
+   "quote": "siempre pedía una botella y la pagaba",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p037",
+   "subject": "Pedro Quiñones de León",
+   "text": "Dice que sería indecoroso que él pidiese una copa",
+   "quote": "me parece indecoroso que D. Pedro Quiñones de León pida una copa",
+   "kind": "trait",
+   "said_by": "Pedro Quiñones de León"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "Besa la mano a los clérigos al saludarlos en la calle",
+   "quote": "al saludar a los clérigos en la calle les besase la mano",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tiene un capellán a su servicio",
+   "quote": "al capellán que tenía a su servicio",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "En privado trata a su capellán como a un doméstico",
+   "quote": "le trataba como a un doméstico en privado",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "Se presentó en la iglesia con uniforme blanco cuajado de cordones",
+   "quote": "uniforme blanco cuajado de cordones y entorchados",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "Su uniforme debía de ser el de maestrante de Ronda",
+   "quote": "que debía de ser el de maestrante de Ronda",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "Desenvainó la espada en la misa y la esgrimió contra los cuatro puntos cardinales",
+   "quote": "desenvainó la espada y comenzó a esgrimirla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "Es caballero profeso de una orden militar",
+   "quote": "como caballero profeso que era de una orden militar",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Lancia",
+   "text": "Hoy hay once periódicos: seis diarios y cinco semanales",
+   "quote": "hoy existen once, seis diarios y cinco semanales",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "Es hombre culto, aficionado a la literatura y con pujos de poeta",
+   "quote": "era hombre culto, aficionado a la literatura y con pujos de poeta",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "Escribe décimas o tercetos en estilo clásico",
+   "quote": "escribía algunas décimas o tercetos en estilo clásico",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tuvo algunos duelos en Madrid",
+   "quote": "En Madrid había tenido algunos duelos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "En Lancia no llegó a batirse con un jefe político",
+   "quote": "dejó de efectuarse uno entre él y cierto jefe político",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p038",
+   "subject": "Pedro Quiñones de León",
+   "text": "Desprecia los periódicos",
+   "quote": "muy especialmente a los periódicos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "Pedro Quiñones de León",
+   "text": "Se casó hacia los cuarenta años con una aristócrata de Sarrió",
+   "quote": "casó con una señora aristócrata también, que habitaba en Sarrió",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "Pedro Quiñones de León",
+   "text": "Se casó hacia los cuarenta años",
+   "quote": "Al llegar a los cuarenta años, poco más o menos",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "primera esposa de Pedro",
+   "text": "Murió al año de casarse, a consecuencia del parto",
+   "quote": "Murió su esposa al año, a consecuencia del parto",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "Pedro Quiñones de León",
+   "text": "Tres años después se casó con Amalia",
+   "quote": "Tres años después contrajo de nuevo matrimonio con Amalia",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "Amalia",
+   "text": "Es dama valenciana algo emparentada con Pedro",
+   "quote": "dama valenciana algo emparentada con él",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "Pedro Quiñones de León",
+   "text": "Vio a Amalia en Valencia cuando ella tenía catorce años",
+   "quote": "la había visto en Valencia cuando ella contaba catorce años",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "Pedro Quiñones de León",
+   "text": "Su matrimonio con Amalia se pactó por cartas, con cambio de retratos",
+   "quote": "pactose por medio de cartas, previo el cambio de retratos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "Amalia",
+   "text": "Se decía que durante meses se negó a compartir el tálamo con su marido",
+   "quote": "se había negado a compartir el tálamo con su marido",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "Pedro Quiñones de León",
+   "text": "Hizo un viaje con Amalia por consejo de un canónigo",
+   "quote": "por consejo de un canónigo hizo don Pedro con su esposa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "Pedro Quiñones de León",
+   "text": "No tuvo hijos con Amalia",
+   "quote": "el cielo no quiso sin embargo bendecirlo",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p039",
+   "subject": "Pedro Quiñones de León",
+   "text": "Sufrió un ataque apoplético que le paralizó de medio cuerpo abajo",
+   "quote": "experimentó el terrible ataque apoplético que le paralizó de medio cuerpo abajo",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p041",
+   "subject": "Saleta",
+   "text": "Es magistrado de la audiencia y tertulio asiduo de la casa",
+   "quote": "era magistrado de la audiencia",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p041",
+   "subject": "Saleta",
+   "text": "Tiene marcado acento gallego",
+   "quote": "Tenía marcado acento gallego",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p041",
+   "subject": "Saleta",
+   "text": "Tiene cara redonda y fresca, pelo blanco y ojos claros",
+   "quote": "el pelo blanco y los ojos claros y tiernos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p041",
+   "subject": "Jaime Moro",
+   "text": "Gana dinero en la partida",
+   "quote": "Moro nos está llevando el dinero bravamente",
+   "kind": "event",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p042",
+   "subject": "Jaime Moro",
+   "text": "Ha ganado doscientos tantos en la partida",
+   "quote": "Sólo gano doscientos tantos",
+   "kind": "event",
+   "said_by": "Jaime Moro"
+  },
+  {
+   "para": "c01p042",
+   "subject": "Jaime Moro",
+   "text": "Perdió dinero el día anterior",
+   "quote": "de lo que he perdido ayer",
+   "kind": "event",
+   "said_by": "Jaime Moro"
+  },
+  {
+   "para": "c01p042",
+   "subject": "Jaime Moro",
+   "text": "Es un joven de fisonomía abierta y simpática",
+   "quote": "un joven de fisonomía abierta y simpática",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p043",
+   "subject": "Manín",
+   "text": "Dormita en una butaca",
+   "quote": "dormitaba en una butaca",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p045",
+   "subject": "Manín",
+   "text": "Es un bruto que no sabe jugar más que al tute y la brisca",
+   "quote": "no sabe jugar más que a la _brisca_",
+   "kind": "trait",
+   "said_by": "Pedro Quiñones de León"
+  },
+  {
+   "para": "c01p062",
+   "subject": "Manín",
+   "text": "Es un verdadero suevo",
+   "quote": "¡Es un verdadero suevo!",
+   "kind": "trait",
+   "said_by": "Pedro Quiñones de León"
+  },
+  {
+   "para": "c01p063",
+   "subject": "Pedro Quiñones de León",
+   "text": "Sus familiares y él son cántabros, no suevos",
+   "quote": "Ustedes no son más que cántabros",
+   "kind": "knowledge",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p064",
+   "subject": "Enrique Valero",
+   "text": "Es magistrado de la Audiencia",
+   "quote": "magistrado de la Audiencia también",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p064",
+   "subject": "Enrique Valero",
+   "text": "Tiene rostro fino y expresivo, muy marchito por la vida alegre",
+   "quote": "de rostro fino y expresivo, aunque extremadamente marchito",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p064",
+   "subject": "Enrique Valero",
+   "text": "Pasa de los cincuenta años",
+   "quote": "pasaría de los cincuenta",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p064",
+   "subject": "Enrique Valero",
+   "text": "Es andaluz de la provincia de Málaga",
+   "quote": "era andaluz y de la provincia de Málaga",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p067",
+   "subject": "Saleta",
+   "text": "Su familia desciende de un caudillo que entró en la provincia de Pontevedra",
+   "quote": "mi familia desciende de uno de los caudillos más principales",
+   "kind": "relation",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p067",
+   "subject": "Saleta",
+   "text": "Tiene documentos sobre ello en el archivo de su casa",
+   "quote": "varios documentos que se conservan en el archivo de mi casa",
+   "kind": "object",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p069",
+   "subject": "Saleta",
+   "text": "Es un suevo, como dice Valero con ironía",
+   "quote": "ez un zuevo como una catedral",
+   "kind": "relation",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p069",
+   "subject": "Saleta",
+   "text": "Es bajito y chiquitín",
+   "quote": "tan rebajuelo y tan chiquitín",
+   "kind": "trait",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p070",
+   "subject": "Rechila",
+   "text": "Fue el caudillo que dio origen a la familia de Saleta",
+   "quote": "El caudillo que dio origen a nuestra familia se llamaba Rechila",
+   "kind": "relation",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p070",
+   "subject": "Rechila",
+   "text": "Era feroz y sanguinario",
+   "quote": "Era hombre al parecer feroz y sanguinario",
+   "kind": "trait",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p070",
+   "subject": "Rechila",
+   "text": "Llegó en sus correrías hasta Extremadura",
+   "quote": "llegó en sus correrías hasta Extremadura",
+   "kind": "event",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p070",
+   "subject": "corona de Rechila",
+   "text": "Se encontró enterrada entre los cimientos de la antigua capilla de la casa de Saleta",
+   "quote": "su corona enterrada entre los cimientos de la antigua capilla",
+   "kind": "object",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p070",
+   "subject": "Saleta",
+   "text": "Era niño cuando se encontró la corona",
+   "quote": "siendo yo niño",
+   "kind": "time",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p072",
+   "subject": "corona de Rechila",
+   "text": "Tiene forma, peso y adornos",
+   "quote": "la forma, el peso, cada uno de los adornos",
+   "kind": "object",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p077",
+   "subject": "Rechila",
+   "text": "Valero duda de que Rechila llegara a Extremadura",
+   "quote": "que eztá uzté equivocao",
+   "kind": "knowledge",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p079",
+   "subject": "Matalaoza",
+   "text": "Derrotó a Rechila, lo hizo prisionero y lo tuvo tirando de una noria",
+   "quote": "le hizo prizionero y le tuvo tirando de una noria",
+   "kind": "event",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p079",
+   "subject": "noria",
+   "text": "Quedan piezas de la noria en el sótano de Valero",
+   "quote": "conzervan en lo zótano de caza alguno peazo de la maquinita",
+   "kind": "object",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p081",
+   "subject": "Rechila",
+   "text": "No pasó de Mérida, que conquistó tras un corto asedio",
+   "quote": "Rechila no ha pasado de Mérida",
+   "kind": "event",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p082",
+   "subject": "Rechila",
+   "text": "Entró una mijita en la provincia de Málaga",
+   "quote": "ha entrao una mijita por la provincia e Málaga",
+   "kind": "event",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p082",
+   "subject": "Matalaoza",
+   "text": "Es abuelo materno de Valero",
+   "quote": "el zeñó Matalaoza, mi abuelo, por la línea de madre",
+   "kind": "relation",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p082",
+   "subject": "Enrique Valero",
+   "text": "Dice tener documentos en el archivo de su casa",
+   "quote": "en el archivo de mi caza hay documentoz que acreditan",
+   "kind": "object",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p083",
+   "subject": "Rechila",
+   "text": "Hubo varios Rechilas entre los suevos",
+   "quote": "Entre los suevos ha habido varios Rechilas",
+   "kind": "knowledge",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p084",
+   "subject": "Rechila",
+   "text": "Era antepasado de Saleta",
+   "quote": "era el antepazao de uzté",
+   "kind": "relation",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p084",
+   "subject": "Rechila",
+   "text": "Era de la provincia de Pontevedra",
+   "quote": "De la provincia de Pontevedra",
+   "kind": "place",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p074",
+   "subject": "Saleta",
+   "text": "Miente con tan poca gracia que parece un pícaro",
+   "quote": "el magistrado de Pontevedra mentía con tan poca gracia",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p074",
+   "subject": "Saleta",
+   "text": "Es magistrado de Pontevedra",
+   "quote": "el magistrado de Pontevedra",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p085",
+   "subject": "Saleta",
+   "text": "Tiene una desvergüenza inaudita para mentir",
+   "quote": "La desvergüenza de este hombre para mentir",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Es un guapo joven de barba negra recortada",
+   "quote": "Era un guapo joven de barba negra recortada",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Tiene ojos rasgados sin expresión y tez suave y sonrosada",
+   "quote": "ojos rasgados sin expresión y tez suave y sonrosada",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Su padre fue administrador diocesano en la provincia",
+   "quote": "administrador diocesano que había sido en aquella provincia",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Su padre murió el año anterior",
+   "quote": "se murió el año anterior",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Heredó setenta u ochenta mil duros",
+   "quote": "setenta u ochenta mil duros",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Vive solo, con ama de llaves, criado y cocinera",
+   "quote": "Vivía solo, con ama de llaves, criado y cocinera",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Se levanta de diez a once de la mañana",
+   "quote": "Levantábase de diez a once de la mañana",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Va a la confitería de D.ª Romana",
+   "quote": "se iba a la confitería de D.ª Romana",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "D.ª Romana",
+   "text": "Tiene una confitería",
+   "quote": "la confitería de D.ª Romana",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Baltasar Reinoso",
+   "text": "Es íntimo amigo de Moro y juega con él al dominó",
+   "quote": "su íntimo amigo D. Baltasar Reinoso",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Baltasar Reinoso",
+   "text": "Tiene cuatro o cinco mil pesetas de renta",
+   "quote": "cuatro o cinco mil pesetas de renta",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "A las tres va al Círculo Mercantil a jugar",
+   "quote": "A las tres al Círculo Mercantil",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Juega también en casa de Juan Estrada-Rosa",
+   "quote": "a la de D. Juan Estrada-Rosa a lo mismo",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "deán de la catedral",
+   "text": "Juega al tresillo con Moro, con el maestrescuela y el cura de San Rafael",
+   "quote": "en compañía del maestrescuela y del cura de San Rafael",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "deán de la catedral",
+   "text": "Su tresillo dura hasta las ocho",
+   "quote": "El tresillo de éste duraba hasta las ocho",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "A las nueve juega en casa de D. Pedro Quiñones de León",
+   "quote": "A las nueve, escapado a la de D. Pedro Quiñones",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "A las doce va al Casino",
+   "quote": "A las doce al Casino",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Se acuesta a las dos o las tres de la madrugada",
+   "quote": "a las dos o las tres de la madrugada",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Parece poco inclinado al sexo femenino",
+   "quote": "Moro parecía poco inclinado al sexo femenino",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p087",
+   "subject": "Jaime Moro",
+   "text": "Ama más el juego que el amor",
+   "quote": "Amaba infinitamente más a Mercurio que a Venus",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p088",
+   "subject": "Jaime Moro",
+   "text": "Es generoso, y así lo reconoce la ciudad",
+   "quote": "Su liberalidad era conocida y loada por toda la ciudad",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p088",
+   "subject": "Jaime Moro",
+   "text": "Nunca se le oyó hablar mal de nadie",
+   "quote": "Jamás se le oyó hablar mal de nadie",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p088",
+   "subject": "Jaime Moro",
+   "text": "Se considera insuperable en los juegos",
+   "quote": "Se consideraba insuperable en todos los juegos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p088",
+   "subject": "Jaime Moro",
+   "text": "Tiene un temperamento activo, sin inteligencia para un fin serio",
+   "quote": "sin inteligencia ni voluntad para darle un fin serio y útil",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p090",
+   "subject": "Jaime Moro",
+   "text": "No reprende a sus compañeros al perder",
+   "quote": "se abstenía de reprender a sus compañeros y de mostrarse enojado",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p100",
+   "subject": "Luis",
+   "text": "Al principio estaba jaranero y luego pensativo",
+   "quote": "se había mostrado jaranero",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p101",
+   "subject": "Luis",
+   "text": "Está muy preocupado",
+   "quote": "Le veo muy preocupado",
+   "kind": "state",
+   "said_by": "Pedro Quiñones de León"
+  },
+  {
+   "para": "c01p102",
+   "subject": "Luis",
+   "text": "Está muy triste, según Valero",
+   "quote": "ze noz ha puezto uzté mu triztón",
+   "kind": "state",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p103",
+   "subject": "Luis",
+   "text": "Se turba ante la pregunta sobre su estado de ánimo",
+   "quote": "se turbó como si temiera",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p104",
+   "subject": "Luis",
+   "text": "Dice que le molestan las muelas",
+   "quote": "Me siento bastante molesto de las muelas",
+   "kind": "state",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c01p108",
+   "subject": "Saleta",
+   "text": "Sufrió mucho de las muelas siendo estudiante",
+   "quote": "Yo he padecido muchísimo de las muelas siendo estudiante",
+   "kind": "state",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p108",
+   "subject": "Saleta",
+   "text": "Tuvo una patrona en Santiago, donde estudiaba",
+   "quote": "la patrona que tenía en Santiago",
+   "kind": "place",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p110",
+   "subject": "Saleta",
+   "text": "Le sacaron cinco muelas de una vez en La Coruña",
+   "quote": "me sacó un dentista cinco seguidas",
+   "kind": "count",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p110",
+   "subject": "Saleta",
+   "text": "Fue juez en Allariz",
+   "quote": "Siendo juez en Allariz",
+   "kind": "state",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p110",
+   "subject": "Saleta",
+   "text": "Le sacaron tres muelas con unas tenacillas de rizar en Allariz",
+   "quote": "me sacó tres con unas tenacillas de rizar el pelo",
+   "kind": "count",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p110",
+   "subject": "Saleta",
+   "text": "Le sacaron siete muelas en Madrid",
+   "quote": "me sacó siete buenas",
+   "kind": "count",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p111",
+   "subject": "Saleta",
+   "text": "Ha perdido quince muelas",
+   "quote": "Van quince",
+   "kind": "count",
+   "said_by": "Enrique Valero"
+  },
+  {
+   "para": "c01p112",
+   "subject": "Saleta",
+   "text": "Hace cuatro años le volvió el dolor en un pueblo de Burgos",
+   "quote": "hace cuatro años, en un pueblecillo de la provincia de Burgos",
+   "kind": "time",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p112",
+   "subject": "Saleta",
+   "text": "Un charlatán le sacó dos muelas con el rabo de una cuchara",
+   "quote": "me sacó dos con el rabo de una cuchara",
+   "kind": "count",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c01p119",
+   "subject": "Manín",
+   "text": "Nunca tuvo más que un dolor en la paletilla",
+   "quote": "Nunca tuve más que un dolor en la paletilla",
+   "kind": "state",
+   "said_by": "Manín"
+  },
+  {
+   "para": "c01p119",
+   "subject": "Manín",
+   "text": "El dolor de paletilla le vino al cargar un carro de hierba",
+   "quote": "Me dio cargando un carro de hierba",
+   "kind": "cause",
+   "said_by": "Manín"
+  },
+  {
+   "para": "c01p119",
+   "subject": "Manín",
+   "text": "El dolor le duró más de un mes",
+   "quote": "me duró más de un mes",
+   "kind": "time",
+   "said_by": "Manín"
+  },
+  {
+   "para": "c01p119",
+   "subject": "D. Rafael",
+   "text": "Es el médico de las minas",
+   "quote": "don Rafael, el mélico de las minas",
+   "kind": "relation",
+   "said_by": "Manín"
+  },
+  {
+   "para": "c01p119",
+   "subject": "Manín",
+   "text": "Tiene un pecho líquido, según D. Rafael",
+   "quote": "tienes un pecho ¡líquido! ¡líquido!",
+   "kind": "state",
+   "said_by": "D. Rafael"
+  },
+  {
+   "para": "c01p123",
+   "subject": "Luis",
+   "text": "Se levanta de la silla",
+   "quote": "levantose de la silla",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c01p124",
+   "subject": "Luis",
+   "text": "Dice que el dolor le molesta y necesita moverse",
+   "quote": "Este dolor me molesta mucho y necesito moverme",
+   "kind": "state",
+   "said_by": "Luis"
+  }
+ ]
+}

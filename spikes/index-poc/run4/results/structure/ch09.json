@@ -1,0 +1,75 @@
+{"chapter": "c09", "title": "8 (otra versión)",
+ "pov": "Clara Montes (tercera persona, cercana a Clara)",
+ "pov_slips": [
+  {"para": "c09p004", "what": "Narra lo que el cura parece sentir o temer ('Parecía tener otro compromiso, o miedo...'), algo que la mirada de Clara no puede saber."},
+  {"para": "c09p002", "what": "Explica por qué el pueblo no acudió ('el pueblo, que no sabe esperar'): juicio del narrador, no visto por Clara."}
+ ],
+ "segments": [
+  {"paras": "c09p002-c09p033", "mode": "alternate", "note": "El título 'otra versión' marca todo el capítulo como una de dos versiones de la misma escena; la nota del autor (c09p001) dice que aún hay que decidir cuál se queda."}
+ ],
+ "when": {"anchor": "'Dieciséis días después del incendio' (entierro de Evaristo Arrieta); la grabación es 'las once y cuarenta y siete de la noche del sábado'; 'antes de Navidad'.",
+  "relative": ["El entierro ocurre 16 días después del incendio; el incendio no aparece en la escena. Por el texto, la grabación de la gasolinera (sábado, 23:47) es anterior al entierro y llegó 'aquella mañana'.", "La conversación con Rafa en el cementerio sitúa la noche del sábado: Rafa dice que volvió al pueblo a las once y pico y se fue antes de las doce.", "Las trabajadoras de la conservera hablan de quedarse sin trabajo 'antes de Navidad': la escena es anterior a Navidad."]},
+ "names": [
+  {"name": "Rafa", "who": "Rafa Arrieta, hijo de Evaristo", "para": "c09p002, c09p006"},
+  {"name": "el hijo", "who": "Rafa Arrieta", "para": "c09p002"},
+  {"name": "señor Arrieta", "who": "Rafa Arrieta", "para": "c09p031"},
+  {"name": "Patrón", "who": "Rafa Arrieta (probable: se dirige a él tras el entierro)", "para": "c09p005"},
+  {"name": "subinspectora", "who": "Clara Montes", "para": "c09p022"},
+  {"name": "Clara", "who": "Clara Montes", "para": "c09p003"},
+  {"name": "el difunto / mi padre / su padre", "who": "Evaristo Arrieta", "para": "c09p004, c09p013"},
+  {"name": "la mujer del paraguas / la figura del paraguas", "who": "unknown en el texto; Rafa la llama 'Mamá' (c09p027), así que probablemente la madre de Rafa, pero el narrador dice que no se distingue si es hombre o mujer", "para": "c09p025, c09p027"},
+  {"name": "Mamá", "who": "la figura del paraguas (según Rafa)", "para": "c09p027"},
+  {"name": "el cura", "who": "unknown (el sacerdote del entierro)", "para": "c09p004"},
+  {"name": "el perito", "who": "unknown (firma en el almacén, subió esa noche según Evaristo)", "para": "c09p013"}
+ ],
+ "reveals": [
+  {"para": "c09p011", "what": "Rafa estuvo en el pueblo el sábado por la noche: contradice la versión de que no estaba ahí, y lo coloca cerca de la gasolinera a la hora de la grabación."},
+  {"para": "c09p013", "what": "El motivo económico: Evaristo pedía 6.000 euros para callar a un proveedor y dijo que el perito iba a subir esa noche a firmar. Cambia cómo se leen la discusión y la hora."},
+  {"para": "c09p027", "what": "La figura del paraguas es la madre de Rafa: hasta aquí el lector sabía solo de una silueta con faldón verde."},
+  {"para": "c09p033", "what": "Clara sospecha que Rafa vio el abrigo de cerca en otra ocasión: su identificación desde lejos es falsa, y eso lo deja en evidencia sin que el texto lo pruebe."}
+ ],
+ "knowledge": [
+  {"para": "c09p003", "who": "Clara Montes", "act": "knows", "what": "Tiene la grabación de la gasolinera (hombre encapuchado, garrafa, cara de Rafa)."},
+  {"para": "c09p003", "who": "Clara Montes", "act": "does not know", "what": "El resultado de la huella del encendedor: sigue en el laboratorio de Madrid."},
+  {"para": "c09p011", "who": "Clara Montes", "act": "learns", "what": "Rafa estuvo en el pueblo el sábado y volvió a las once y pico."},
+  {"para": "c09p013", "who": "Clara Montes", "act": "learns", "what": "Evaristo pedía dinero para un proveedor; el perito iba a subir esa noche a firmar (según Rafa)."},
+  {"para": "c09p016", "who": "Clara Montes", "act": "knows", "what": "Rafa pagó en efectivo ese día, aunque suele pagar con tarjeta."},
+  {"para": "c09p027", "who": "Rafa Arrieta", "act": "knows", "what": "Quién es la figura bajo el paraguas (su madre)."},
+  {"para": "c09p033", "who": "Clara Montes", "act": "knows", "what": "Rafa no pudo ver el botón desde la verja, así que lo vio de cerca antes."}
+ ],
+ "threads": [
+  {"para": "c09p003", "act": "opens", "what": "La huella del encendedor: pendiente en el laboratorio de Madrid."},
+  {"para": "c09p003", "act": "closes", "what": "La grabación de la gasolinera, que llegó esa mañana."},
+  {"para": "c09p013", "act": "opens", "what": "El perito que iba a subir esa noche a firmar; el proveedor al que había que callar."},
+  {"para": "c09p015", "act": "opens", "what": "El grupo electrógeno de la barca de Rafa: queda por comprobar."},
+  {"para": "c09p025", "act": "opens", "what": "La figura bajo el paraguas: quién es y por qué no se acerca."},
+  {"para": "c09p030", "act": "opens", "what": "El botón cambiado del abrigo de la madre: la prueba que Rafa dice reconocer."},
+  {"para": "c09p033", "act": "opens", "what": "Si Rafa vio el abrigo de cerca en otra ocasión: pregunta sin respuesta."}
+ ],
+ "unshown": [
+  {"para": "c09p002", "what": "El incendio, al que la escena se refiere como ya ocurrido (16 días antes): no se muestra."},
+  {"para": "c09p010", "what": "Clara ya sabe que Rafa dijo que estaba en Bilbao: remite a una declaración anterior que no aparece."},
+  {"para": "c09p001", "what": "La nota del autor menciona una 'prueba fuerte' de Clara y un 'espigón' en la otra versión: escenas que no están en este texto."}
+ ],
+ "voice": [
+  {"who": "Rafa Arrieta", "traits": "Frases cortas y secas, evasivas; responde con ironía ('Las barcas no van a la gasolinera'); tratamiento 'señor Arrieta' de Clara; se corta cuando habla de la madre."},
+  {"who": "Clara Montes", "traits": "Trato de 'usted' a Rafa; preguntas breves y directas; repite las respuestas para anotarlas ('Clara lo anotó palabra por palabra')."},
+  {"who": "Mujeres de la conservera", "traits": "Habla de pueblo y dichos ('el pueblo decía muchas cosas'); coloquial, en voz baja."},
+  {"who": "Fermín", "traits": "Silencioso en esta escena: no pronuncia la palabra 'Patrón'."}
+ ],
+ "draft": [
+  {"para": "c09p001", "what": "Nota del autor dentro del archivo: 'no sé cuál de las dos dejar' y 'Decidir antes de mandárselo a nadie'. Debe salir del texto antes de enviarlo."},
+  {"para": "c09p001", "what": "La nota compara esta versión (cementerio) con otra del espigón, donde Rafa se delata antes. Dos versiones de la misma escena."},
+  {"para": "c09p002", "what": "El título '8 (otra versión)' indica que el capítulo es una versión alternativa, no la única."}
+ ],
+ "oddities": [
+  {"para": "c09p005", "what": "'Patrón' no tiene sujeto claro: 'Él estrechaba manos' podría ser Rafa, pero se atribuye por deducción a quien se dirige el pésame."},
+  {"para": "c09p018", "what": "Clara cita 'Me ha dicho que el dinero se lo llevó usted a él': la frase está en boca de Clara pero la información viene de Rafa; el lector puede confundir quién habla."},
+  {"para": "c09p021", "what": "'En una garrafa.' es una respuesta de Clara sin verbo; el texto no deja claro si el dinero llegó en una garrafa o si la garrafa es la del incendio."},
+  {"para": "c09p025", "what": "El narrador dice que no se distingue si la figura es hombre o mujer; en c09p027 Rafa la llama 'Mamá' sin que se explique cómo lo sabe desde la distancia."},
+  {"para": "c09p028", "what": "Clara 'con una mano debajo de la barriga': ningún otro pasaje lo explica (¿embarazo? ¿gesto de cansancio?)."},
+  {"para": "c09p011", "what": "Rafa dice que volvió a las once y pico y que se fue antes de las doce (c09p013), mientras la grabación de la gasolinera a las 23:47 lo sitúa cerca. No hay contradicción directa, pero es un punto a comprobar."},
+  {"para": "c09p003", "what": "La grabación muestra 'la cara de Rafa al volverse' con un hombre encapuchado: la identificación depende de la cara, no de la ropa; el texto no dice cómo se sabe que es Rafa."},
+  {"para": "c09p010", "what": "Clara dice que Rafa 'no estaba en Bilbao' como si fuera un dato conocido, pero Rafa lo confirma después; el origen de esa información no aparece."},
+  {"para": "c09p032", "what": "Rafa admite que desde allí no se ve el botón; la frase 'Desde aquí no' desmiente su afirmación anterior de que lo reconocería 'entre mil'."}
+ ]}

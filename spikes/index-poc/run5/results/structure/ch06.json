@@ -1,0 +1,65 @@
+{"chapter": "c06", "title": "6. Lo de Clara",
+ "pov": "first person: narrador (sin nombre; relación con Clara e Inés sólo sugerida)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c06p001-c06p017", "mode": "real", "note": "narración en primera persona, en pasado, sin marcas de sueño ni de deseo; se corta a mitad de frase en c06p017 ('le iba a')"}
+ ],
+ "when": {"anchor": "primer domingo de mayo; mayo; mediados de junio; noche de San Juan (c06p008); 'Ni yo lo sabía hasta el lunes' (c06p009); 'al día siguiente'; 'mañana' (c06p017)",
+          "relative": ["Ocurre entre el primer domingo de mayo y la noche de San Juan, con el embarazo de Clara de ocho semanas en esa noche (c06p009)", "El entierro del niño (c06p007) es anterior a esta escena y no se muestra", "La carta del maestro (c06p017) se menciona como ya recibida, por eso es anterior a la escena", "Por la cuenta de ocho semanas, la concepción sería hacia mediados de mayo como pronto, lo que hace raro que la madre teja el patuco el primer domingo de mayo (ver oddities)"]},
+ "names": [
+  {"name": "mi madre", "who": "la madre del narrador", "para": "c06p001"},
+  {"name": "la madre", "who": "la madre del narrador", "para": "c06p003"},
+  {"name": "Clara", "who": "Clara, probablemente pareja del narrador (no dicho del todo)", "para": "c06p004"},
+  {"name": "Inés", "who": "hermana del narrador (sugerido en c06p017, 'una hermana'; tía en c06p013)", "para": "c06p006"},
+  {"name": "la hermana", "who": "Inés (sugerido)", "para": "c06p017"},
+  {"name": "el crío de Clara", "who": "el bebé de Clara, todavía no nacido", "para": "c06p003"},
+  {"name": "mi padre", "who": "el padre del narrador (muerto o ausente no dicho; hay una foto suya)", "para": "c06p017"},
+  {"name": "el maestro", "who": "unknown", "para": "c06p017"},
+  {"name": "el niño", "who": "unknown (un niño muerto cuyo entierro es anterior a la escena)", "para": "c06p007"}
+ ],
+ "reveals": [
+  {"para": "c06p009", "what": "Clara está embarazada de ocho semanas, y ni el narrador ni nadie lo sabía; esto tensa las escenas anteriores en las que la madre ya teje el patuco y habla del bebé"}
+ ],
+ "knowledge": [
+  {"para": "c06p003", "who": "la madre", "act": "knows", "what": "que Clara va a tener un hijo, antes de que Clara lo diga (ver oddities)"},
+  {"para": "c06p004", "who": "narrador", "act": "does not know", "what": "toma la frase de la madre por una indirecta, no como un anuncio"},
+  {"para": "c06p009", "who": "Clara", "act": "learns", "what": "que está embarazada, desde el lunes"},
+  {"para": "c06p010", "who": "narrador", "act": "learns", "what": "el embarazo de Clara, de ocho semanas"},
+  {"para": "c06p012", "who": "Inés", "act": "learns", "what": "el embarazo de Clara, al día siguiente de la fiesta"},
+  {"para": "c06p014", "who": "Inés", "act": "knows", "what": "que el bebé puede acercarse al agua y que es peligroso; pide la promesa"},
+  {"para": "c06p017", "who": "narrador", "act": "does not know", "what": "si lo que dijo el maestro en su carta es verdad; se propone preguntar a su madre"}
+ ],
+ "threads": [
+  {"para": "c06p003", "act": "opens", "what": "que el bebé nacerá con los pies fríos como todos los de la familia (rasgo heredado)"},
+  {"para": "c06p006", "act": "opens", "what": "el pretil del puente, que Inés dice que está flojo; el narrador lo niega"},
+  {"para": "c06p007", "act": "opens", "what": "el entierro del niño y el río muy alto, sin explicar"},
+  {"para": "c06p014", "act": "opens", "what": "la promesa de no dejar que el bebé se acerque al agua (se une al río alto y al pretil)"},
+  {"para": "c06p017", "act": "opens", "what": "la carta del maestro, sobre algo que el narrador aún no ha comprobado"},
+  {"para": "c06p017", "act": "opens", "what": "la cuna nueva, de cerezo, con barrotes a seis centímetros, para que no meta la cabeza"},
+  {"para": "c06p017", "act": "opens", "what": "la visita del narrador a su madre al día siguiente (queda sin escena)"}
+ ],
+ "unshown": [
+  {"para": "c06p007", "what": "el entierro del niño, mencionado como pasado"},
+  {"para": "c06p003", "what": "las familias con pies fríos ('como todos los de tu familia'), sin desarrollar"},
+  {"para": "c06p006", "what": "el encargo de los doce bancos del ayuntamiento, dado como ya acordado"},
+  {"para": "c06p017", "what": "la carta del maestro, citada como ya recibida pero no leída en el capítulo"},
+  {"para": "c06p005", "what": "la visita al médico (en nota del autor, no escrita)"}
+ ],
+ "voice": [
+  {"who": "narrador", "traits": "registro coloquial rural (pasmarote, pescozón, de viejas, humor de perros), humor seco, cuenta en pasado con presente en las reflexiones; frases cortas"},
+  {"who": "la madre", "traits": "lacónica y tajante, cambia de tema sin avisar (pregunta por las magdalenas después de la frase más grave); habla con el narrador de forma directa"},
+  {"who": "Clara", "traits": "frases breves y secas (Estoy de ocho semanas; Ni yo lo sabía hasta el lunes)"},
+  {"who": "Inés", "traits": "frases cortas e insistentes, hace cuentas en voz alta, repite las peticiones (Prométemelo)"}
+ ],
+ "draft": [
+  {"para": "c06p005", "what": "nota del autor entre corchetes: '[REVISAR: meter aquí la visita al médico. XXX nombre del médico. ¿Don Anselmo se había jubilado ya?]'; hay un marcador XXX sin rellenar y una pregunta sin responder sobre Don Anselmo"},
+  {"para": "c06p017", "what": "la frase se corta a mitad: 'y me dije que mañana sin falta iba a ir a ver a mi madre y le iba a' (capítulo sin terminar)"}
+ ],
+ "oddities": [
+  {"para": "c06p003", "what": "contradicción de tiempos: en el primer domingo de mayo la madre ya teje un patuco para el bebé de Clara y dice que nacerá con los pies fríos; pero en c06p009 (noche de San Juan) Clara dice que está de ocho semanas, que nadie lo sabe y que ella no lo sabía hasta el lunes. Ocho semanas desde junio hacia atrás llevan la concepción a mayo, después de la fecha del patuco"},
+  {"para": "c06p004", "what": "el narrador toma como indirecta algo que, si la madre ya lo sabía, sería un anuncio; la lectura del narrador no encaja con la del lector ante c06p003"},
+  {"para": "c06p011", "what": "la madre ya va por el segundo patuco en la noche de San Juan, lo que añade otra prueba de que sabía del embarazo antes de Clara"},
+  {"para": "c06p012", "what": "Inés 'echa cuentas en voz baja' y dice 'Uno más en la casa' justo después de enterarse; la cuenta no se explica en el texto"},
+  {"para": "c06p017", "what": "el narrador tiene que cumplir la promesa de c06p014-c06p016, pero el capítulo no dice nada sobre cómo la cumplirá; la carta del maestro queda sin contenido"},
+  {"para": "c06p007", "what": "la madre se refiere a 'el entierro del niño' como algo conocido, pero en este capítulo nadie dice quién es el niño; la referencia depende de algo que no está en el texto"}
+ ]}

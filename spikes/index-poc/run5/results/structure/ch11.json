@@ -1,0 +1,67 @@
+{"chapter": "c11", "title": "11. El Grajo",
+ "pov": "first person: Julián (narrador; su nombre sólo aparece en el casete, c11p016)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c11p001-c11p015", "mode": "real", "note": "conversación con la madre en la cocina, la noche después del parto; el narrador relata lo que ella cuenta (c11p005-c11p013 son relato de la madre)"},
+  {"paras": "c11p016", "mode": "real", "note": "el narrador baja al taller y oye el casete; la voz suena detrás de él pero no hay cable: el texto no aclara si es recuerdo, obsesión o alucinación"},
+  {"paras": "c11p017", "mode": "real", "note": "escena del puente con Inés bajo la lluvia; no está claro si es visión, temor o hecho real"}
+ ],
+ "when": {"anchor": "a mediados de agosto (nacimiento de Remedios); 'en cuatro días' desde el parto; 'Tenías siete años' (infancia del narrador)",
+          "relative": ["ocurre unos cuatro días después del nacimiento de Remedios, es decir a finales de agosto", "lo de Eusebio y el accidente ocurrió cuando el narrador tenía siete años, antes de todo lo demás", "la escena es posterior a la visita de Inés al hospital (c11p002)"]},
+ "names": [
+  {"name": "Reme", "who": "Remedios", "para": "c11p001"},
+  {"name": "la niña", "who": "Remedios", "para": "c11p001"},
+  {"name": "la cría", "who": "Remedios", "para": "c11p003"},
+  {"name": "mi hermana", "who": "Inés", "para": "c11p002"},
+  {"name": "mi madre", "who": "la madre del narrador", "para": "c11p003"},
+  {"name": "mi padre", "who": "el padre del narrador", "para": "c11p008"},
+  {"name": "El Grajo", "who": "don Eusebio", "para": "c11p008"},
+  {"name": "el maestro", "who": "don Eusebio", "para": "c11p010"},
+  {"name": "el de los ríos de España", "who": "don Eusebio", "para": "c11p011"},
+  {"name": "el hombre que me ataba la mano", "who": "don Eusebio", "para": "c11p011"},
+  {"name": "tu hermana", "who": "Inés", "para": "c11p005"},
+  {"name": "tu padre", "who": "el padre del narrador", "para": "c11p010"},
+  {"name": "yo", "who": "Julián", "para": "c11p001"}
+ ],
+ "reveals": [
+  {"para": "c11p010", "what": "El Grajo, el hombre del capote negro que abría las compuertas de noche, es don Eusebio, el maestro del pueblo: lo que el texto presentaba como un enigma se identifica con un personaje ya conocido por el lector"},
+  {"para": "c11p013", "what": "La madre calló por temor a que se culpara al narrador (siete años) de la cuestión de las compuertas; el narrador fue el que quedó implicado sin decidirlo"},
+  {"para": "c11p011", "what": "Eusebio se quedó con el chaleco de guarda, implicando que el padre era el guarda de la presa: no se dice expresamente"},
+  {"para": "c11p016", "what": "El padre está muerto o ausente: la voz sólo sobrevive en el casete ('el único sitio donde está la voz de mi padre')"}
+ ],
+ "knowledge": [
+  {"para": "c11p003", "who": "Julián", "act": "acts on", "what": "saca la carta y se la enseña a su madre"},
+  {"para": "c11p010", "who": "la madre del narrador", "act": "knows", "what": "que don Eusebio es El Grajo"},
+  {"para": "c11p010", "who": "el padre del narrador", "act": "knows", "what": "que don Eusebio es El Grajo"},
+  {"para": "c11p008", "who": "Julián", "act": "learns", "what": "que alguien abre las compuertas de noche para pescar truchas"},
+  {"para": "c11p011", "who": "Julián", "act": "learns", "what": "que el hombre que le ataba la mano era don Eusebio"},
+  {"para": "c11p013", "who": "Julián", "act": "does not know", "what": "lo que dijo don Eusebio hasta que la madre se lo cuenta"},
+  {"para": "c11p017", "who": "Inés", "act": "does not know", "what": "que el narrador la está llamando desde la ventana"}
+ ],
+ "threads": [
+  {"para": "c11p003", "act": "opens", "what": "la carta: su contenido aún no se revela, sólo que la madre la conocía de memoria"},
+  {"para": "c11p016", "act": "opens", "what": "el casete del padre y la voz que el narrador oye sin cable"},
+  {"para": "c11p017", "act": "opens", "what": "el objeto que brilla en la mano de Inés en el puente"},
+  {"para": "c11p013", "act": "opens", "what": "lo que pasó cuando el narrador tenía siete años y por qué lo culpan"}
+ ],
+ "unshown": [
+  {"para": "c11p005", "what": "el día que nació Inés (el padre dejó de beber)"},
+  {"para": "c11p008", "what": "las semanas en que las compuertas llevaban rotas"},
+  {"para": "c11p013", "what": "el accidente de los siete años del narrador, con el maestro y la mano atada"},
+  {"para": "c11p003", "what": "la carta, leída en el pasado y que no se reproduce"}
+ ],
+ "voice": [
+  {"who": "la madre del narrador", "traits": "frases cortas y secas, mandona ('para mandar'), tratamiento 'hijo', reproches directos; cuenta con datos concretos"},
+  {"who": "Julián", "traits": "narración en primera persona, frases cortas, humor seco y autocrítico ('como un idiota'), sin diálogo propio casi"},
+  {"who": "el padre del narrador (en casete)", "traits": "imperativo y riña: 'Julián, apártate del cable, que esto no es un juguete'"},
+  {"who": "Inés", "traits": "no habla en el capítulo; sólo se la ve (c11p017)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c11p001", "what": "'por la abuela': no dice qué abuela (materna o paterna) ni cuál de ellas se llamaba Remedios"},
+  {"para": "c11p005", "what": "'desde el día que nació tu hermana' (Inés): el padre dejó de beber en ese momento, lo que no concuerda del todo con que el narrador tenía siete años en otro momento; no hay contradicción directa"},
+  {"para": "c11p011", "what": "'el que se quedó con el chaleco de guarda': falta decir de quién era el chaleco, y la madre no lo aclara"},
+  {"para": "c11p013", "what": "'Tenías siete años': la edad del narrador en el accidente, dicha por la madre; cualquier capítulo que la fije de otro modo entraría en contradicción"},
+  {"para": "c11p016", "what": "la voz del padre suena 'detrás' del narrador sin que haya cable: el texto da la escena como posible, pero el casete no puede producir la sensación física; hay que anotar si es alucinación o recuerdo"},
+  {"para": "c11p017", "what": "Inés en el puente bajo la lluvia, a las seis, mientras el narrador sostiene a la niña: la escena no se sitúa en el tiempo con claridad respecto al resto del capítulo"}
+ ]}

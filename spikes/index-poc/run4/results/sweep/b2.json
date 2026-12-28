@@ -1,0 +1,29 @@
+[
+ {
+  "entity": "julia-arrieta",
+  "paras": [
+   "c01p007",
+   "c02p011",
+   "c12p013"
+  ],
+  "what": "Julia/Sara tiene los ojos verdes, muy claros, y después ojos negros.",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c01p004",
+   "c10p025"
+  ],
+  "what": "Nuria tiene nueve años al principio y catorce después.",
+  "confidence": "high"
+ },
+ {
+  "entity": "julia-arrieta",
+  "paras": [
+   "c07p002"
+  ],
+  "what": "Tomás narrador la llama Sara y en la frase siguiente Julia, cuando todavía no sabe que es Julia.",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,1484 @@
+{
+ "entities": [
+  {
+   "id": "ines",
+   "name": "Inés",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la narradora"
+    ],
+    [
+     "c02",
+     "Inés"
+    ],
+    [
+     "c03",
+     "la narradora adulta"
+    ],
+    [
+     "c03",
+     "la niña de la ventana"
+    ],
+    [
+     "c04",
+     "Inés"
+    ],
+    [
+     "c05",
+     "la narradora (sin nombre)"
+    ],
+    [
+     "c06",
+     "Inés"
+    ],
+    [
+     "c07",
+     "narrador"
+    ],
+    [
+     "c07",
+     "la hija del padre"
+    ],
+    [
+     "c07",
+     "la niña de la ventana"
+    ],
+    [
+     "c08",
+     "Inés"
+    ],
+    [
+     "c08",
+     "la niña de la ventana"
+    ],
+    [
+     "c09",
+     "Inés"
+    ],
+    [
+     "c10",
+     "Inés"
+    ],
+    [
+     "c11",
+     "Inés"
+    ],
+    [
+     "c12",
+     "la narradora"
+    ],
+    [
+     "c13",
+     "Inés"
+    ],
+    [
+     "c13",
+     "la niña del cristal"
+    ],
+    [
+     "c14",
+     "la narradora"
+    ],
+    [
+     "c14",
+     "la niña del cristal"
+    ]
+   ]
+  },
+  {
+   "id": "julian",
+   "name": "Julián Arnau",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Julián"
+    ],
+    [
+     "c02",
+     "Julián Arnau"
+    ],
+    [
+     "c03",
+     "Julián"
+    ],
+    [
+     "c04",
+     "el narrador (sin nombre)"
+    ],
+    [
+     "c05",
+     "Julián"
+    ],
+    [
+     "c06",
+     "narrador"
+    ],
+    [
+     "c06",
+     "el niño"
+    ],
+    [
+     "c07",
+     "el niño"
+    ],
+    [
+     "c08",
+     "el niño"
+    ],
+    [
+     "c09",
+     "Julain"
+    ],
+    [
+     "c10",
+     "Julain"
+    ],
+    [
+     "c10",
+     "el niño"
+    ],
+    [
+     "c11",
+     "Julián"
+    ],
+    [
+     "c12",
+     "Julián"
+    ],
+    [
+     "c13",
+     "el narrador"
+    ],
+    [
+     "c14",
+     "Julián"
+    ]
+   ]
+  },
+  {
+   "id": "padre",
+   "name": "Ramón (el padre)",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el padre de la narradora"
+    ],
+    [
+     "c02",
+     "el padre de Julián"
+    ],
+    [
+     "c03",
+     "el padre"
+    ],
+    [
+     "c04",
+     "Ramón"
+    ],
+    [
+     "c05",
+     "el padre de la narradora"
+    ],
+    [
+     "c06",
+     "el padre"
+    ],
+    [
+     "c07",
+     "el padre"
+    ],
+    [
+     "c08",
+     "el padre"
+    ],
+    [
+     "c10",
+     "el padre"
+    ],
+    [
+     "c11",
+     "el padre del narrador"
+    ],
+    [
+     "c12",
+     "el padre de la narradora"
+    ],
+    [
+     "c13",
+     "el padre del narrador"
+    ],
+    [
+     "c14",
+     "el padre"
+    ]
+   ]
+  },
+  {
+   "id": "amparo",
+   "name": "Amparo (la madre)",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la madre de la narradora"
+    ],
+    [
+     "c02",
+     "la madre de Julián"
+    ],
+    [
+     "c03",
+     "la madre"
+    ],
+    [
+     "c04",
+     "Amparo"
+    ],
+    [
+     "c04",
+     "la madre del narrador"
+    ],
+    [
+     "c06",
+     "la madre"
+    ],
+    [
+     "c07",
+     "la madre"
+    ],
+    [
+     "c08",
+     "la madre"
+    ],
+    [
+     "c09",
+     "la madre"
+    ],
+    [
+     "c11",
+     "la madre del narrador"
+    ],
+    [
+     "c12",
+     "la madre de la narradora"
+    ],
+    [
+     "c13",
+     "la madre del narrador"
+    ]
+   ]
+  },
+  {
+   "id": "abuelo-julian",
+   "name": "el abuelo Julián",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "el abuelo Julián"
+    ],
+    [
+     "c09",
+     "el abuelo"
+    ]
+   ]
+  },
+  {
+   "id": "abuelo-materno",
+   "name": "el abuelo (padre de la madre)",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "el abuelo de la narradora"
+    ]
+   ]
+  },
+  {
+   "id": "abuela-remedios",
+   "name": "la abuela Remedios",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "la abuela Remedios"
+    ],
+    [
+     "c05",
+     "la abuela"
+    ],
+    [
+     "c07",
+     "la abuela"
+    ],
+    [
+     "c13",
+     "la abuela"
+    ]
+   ]
+  },
+  {
+   "id": "remedios",
+   "name": "Remedios (la niña)",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "el crío de Clara"
+    ],
+    [
+     "c09",
+     "el crío de Clara"
+    ],
+    [
+     "c10",
+     "la niña"
+    ],
+    [
+     "c11",
+     "Remedios"
+    ],
+    [
+     "c12",
+     "Remedios"
+    ],
+    [
+     "c13",
+     "Remedios"
+    ],
+    [
+     "c14",
+     "Remedios"
+    ]
+   ]
+  },
+  {
+   "id": "clara",
+   "name": "Clara",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Clara"
+    ],
+    [
+     "c04",
+     "Clara"
+    ],
+    [
+     "c05",
+     "Clara"
+    ],
+    [
+     "c06",
+     "Clara"
+    ],
+    [
+     "c09",
+     "Clara"
+    ],
+    [
+     "c11",
+     "Clara"
+    ],
+    [
+     "c13",
+     "Clara"
+    ],
+    [
+     "c14",
+     "Clara"
+    ]
+   ]
+  },
+  {
+   "id": "pilar",
+   "name": "Pilar Roux (Pilar Sanz)",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Pilar Roux"
+    ],
+    [
+     "c03",
+     "Pilar Roux"
+    ],
+    [
+     "c07",
+     "Pilar"
+    ],
+    [
+     "c09",
+     "Pilar"
+    ],
+    [
+     "c10",
+     "Pilar"
+    ],
+    [
+     "c13",
+     "la Francesa"
+    ]
+   ]
+  },
+  {
+   "id": "herrero",
+   "name": "el herrero",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "el herrero"
+    ],
+    [
+     "c07",
+     "el herrero"
+    ],
+    [
+     "c09",
+     "el herrero"
+    ],
+    [
+     "c10",
+     "el herrero"
+    ]
+   ]
+  },
+  {
+   "id": "etienne",
+   "name": "Étienne Roux",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Étienne Roux"
+    ],
+    [
+     "c09",
+     "el marido de Pilar"
+    ],
+    [
+     "c10",
+     "el marido de Pilar"
+    ]
+   ]
+  },
+  {
+   "id": "eusebio",
+   "name": "don Eusebio (el Grajo)",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "don Eusebio"
+    ],
+    [
+     "c04",
+     "el Grajo"
+    ],
+    [
+     "c06",
+     "el maestro"
+    ],
+    [
+     "c11",
+     "don Eusebio"
+    ],
+    [
+     "c12",
+     "don Eusebio"
+    ]
+   ]
+  },
+  {
+   "id": "impermeable-figura",
+   "name": "la persona del impermeable amarillo",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la persona del impermeable amarillo"
+    ],
+    [
+     "c02",
+     "la persona del impermeable amarillo"
+    ],
+    [
+     "c05",
+     "alguien con un impermeable amarillo"
+    ]
+   ]
+  },
+  {
+   "id": "notario",
+   "name": "el notario",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "el notario"
+    ]
+   ]
+  },
+  {
+   "id": "portera",
+   "name": "la portera",
+   "kind": "person",
+   "members": [
+    [
+     "c10",
+     "la portera"
+    ]
+   ]
+  },
+  {
+   "id": "cunada",
+   "name": "la cuñada de Grenoble",
+   "kind": "person",
+   "members": [
+    [
+     "c10",
+     "cuñada de Grenoble"
+    ]
+   ]
+  },
+  {
+   "id": "familia",
+   "name": "la familia",
+   "kind": "group",
+   "members": [
+    [
+     "c07",
+     "la familia"
+    ]
+   ]
+  },
+  {
+   "id": "pueblo",
+   "name": "el pueblo",
+   "kind": "group",
+   "members": [
+    [
+     "c06",
+     "el pueblo"
+    ],
+    [
+     "c11",
+     "el pueblo"
+    ]
+   ]
+  },
+  {
+   "id": "ayuntamiento",
+   "name": "el ayuntamiento",
+   "kind": "group",
+   "members": [
+    [
+     "c06",
+     "el ayuntamiento"
+    ]
+   ]
+  },
+  {
+   "id": "casas-abajo",
+   "name": "las casas de abajo",
+   "kind": "group",
+   "members": [
+    [
+     "c08",
+     "casas de abajo"
+    ]
+   ]
+  },
+  {
+   "id": "riada",
+   "name": "la riada",
+   "kind": "group",
+   "members": [
+    [
+     "c07",
+     "riada"
+    ]
+   ]
+  },
+  {
+   "id": "gato",
+   "name": "el gato",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "el gato"
+    ],
+    [
+     "c02",
+     "el gato"
+    ],
+    [
+     "c07",
+     "gato"
+    ],
+    [
+     "c08",
+     "gato"
+    ],
+    [
+     "c09",
+     "gato"
+    ]
+   ]
+  },
+  {
+   "id": "reloj",
+   "name": "el reloj del abuelo",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "el reloj"
+    ],
+    [
+     "c02",
+     "el reloj del abuelo"
+    ],
+    [
+     "c03",
+     "el reloj"
+    ],
+    [
+     "c07",
+     "reloj"
+    ],
+    [
+     "c08",
+     "reloj"
+    ],
+    [
+     "c10",
+     "reloj"
+    ],
+    [
+     "c13",
+     "el reloj"
+    ],
+    [
+     "c14",
+     "el reloj"
+    ]
+   ]
+  },
+  {
+   "id": "llave",
+   "name": "la llave de latón",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "la llave de latón"
+    ],
+    [
+     "c04",
+     "la llave de latón"
+    ]
+   ]
+  },
+  {
+   "id": "cepillo",
+   "name": "el cepillo del abuelo",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "el cepillo del abuelo"
+    ]
+   ]
+  },
+  {
+   "id": "impermeable",
+   "name": "el impermeable amarillo",
+   "kind": "object",
+   "members": [
+    [
+     "c03",
+     "el impermeable amarillo"
+    ],
+    [
+     "c13",
+     "el impermeable amarillo"
+    ],
+    [
+     "c14",
+     "el impermeable amarillo"
+    ]
+   ]
+  },
+  {
+   "id": "manga",
+   "name": "la manga amarilla",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "manga amarilla"
+    ]
+   ]
+  },
+  {
+   "id": "carta-maestro",
+   "name": "la carta del maestro",
+   "kind": "object",
+   "members": [
+    [
+     "c04",
+     "la carta del maestro"
+    ],
+    [
+     "c06",
+     "carta del maestro"
+    ],
+    [
+     "c11",
+     "la carta"
+    ],
+    [
+     "c12",
+     "la carta"
+    ]
+   ]
+  },
+  {
+   "id": "carta-pilar",
+   "name": "la carta de Pilar",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "carta de Pilar"
+    ]
+   ]
+  },
+  {
+   "id": "cuna-vieja",
+   "name": "la cuna vieja",
+   "kind": "object",
+   "members": [
+    [
+     "c04",
+     "la cuna vieja"
+    ],
+    [
+     "c06",
+     "cuna vieja"
+    ]
+   ]
+  },
+  {
+   "id": "cuna-nueva",
+   "name": "la cuna nueva",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "cuna nueva"
+    ],
+    [
+     "c09",
+     "cuna nueva"
+    ],
+    [
+     "c10",
+     "cuna nueva"
+    ],
+    [
+     "c13",
+     "la cuna"
+    ]
+   ]
+  },
+  {
+   "id": "barrotes",
+   "name": "los barrotes de la cuna",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "barrotes"
+    ]
+   ]
+  },
+  {
+   "id": "tablon",
+   "name": "el tablón de cerezo",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "tablón de cerezo"
+    ]
+   ]
+  },
+  {
+   "id": "bancos",
+   "name": "los doce bancos del ayuntamiento",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "doce bancos"
+    ],
+    [
+     "c09",
+     "doce bancos"
+    ]
+   ]
+  },
+  {
+   "id": "patuco",
+   "name": "el patuco amarillo",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "patuco amarillo"
+    ]
+   ]
+  },
+  {
+   "id": "radio",
+   "name": "la radio de Ampraro",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "radio de Ampraro"
+    ]
+   ]
+  },
+  {
+   "id": "armonica",
+   "name": "la armónica",
+   "kind": "object",
+   "members": [
+    [
+     "c05",
+     "la armónica"
+    ],
+    [
+     "c10",
+     "armónica"
+    ]
+   ]
+  },
+  {
+   "id": "mesa",
+   "name": "la mesa grande",
+   "kind": "object",
+   "members": [
+    [
+     "c05",
+     "la mesa grande"
+    ]
+   ]
+  },
+  {
+   "id": "muneca",
+   "name": "la muñeca",
+   "kind": "object",
+   "members": [
+    [
+     "c07",
+     "muñeca"
+    ]
+   ]
+  },
+  {
+   "id": "pasarela",
+   "name": "la pasarela",
+   "kind": "object",
+   "members": [
+    [
+     "c08",
+     "pasarela"
+    ]
+   ]
+  },
+  {
+   "id": "aparador",
+   "name": "el aparador",
+   "kind": "object",
+   "members": [
+    [
+     "c08",
+     "aparador"
+    ]
+   ]
+  },
+  {
+   "id": "puerta",
+   "name": "la puerta de la casa",
+   "kind": "object",
+   "members": [
+    [
+     "c08",
+     "puerta verde"
+    ],
+    [
+     "c08",
+     "puerta azul"
+    ],
+    [
+     "c09",
+     "puerta de casa"
+    ],
+    [
+     "c12",
+     "la puerta"
+    ],
+    [
+     "c13",
+     "la puerta"
+    ],
+    [
+     "c14",
+     "la puerta"
+    ]
+   ]
+  },
+  {
+   "id": "panuelo",
+   "name": "el pañuelo verde",
+   "kind": "object",
+   "members": [
+    [
+     "c10",
+     "pañuelo verde"
+    ],
+    [
+     "c13",
+     "el pañuelo verde"
+    ]
+   ]
+  },
+  {
+   "id": "casete",
+   "name": "el casete de la prueba de la sirena",
+   "kind": "object",
+   "members": [
+    [
+     "c11",
+     "el casete"
+    ],
+    [
+     "c12",
+     "el casete"
+    ]
+   ]
+  },
+  {
+   "id": "capote",
+   "name": "el capote negro",
+   "kind": "object",
+   "members": [
+    [
+     "c11",
+     "el capote negro"
+    ]
+   ]
+  },
+  {
+   "id": "azulejos",
+   "name": "los azulejos de la pila",
+   "kind": "object",
+   "members": [
+    [
+     "c11",
+     "los azulejos de la pila"
+    ]
+   ]
+  },
+  {
+   "id": "chaleco",
+   "name": "el chaleco de guarda",
+   "kind": "object",
+   "members": [
+    [
+     "c11",
+     "el chaleco de guarda"
+    ]
+   ]
+  },
+  {
+   "id": "cordon",
+   "name": "el cordón",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "el cordón"
+    ]
+   ]
+  },
+  {
+   "id": "cuaderno-negro",
+   "name": "el cuaderno negro",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "cuaderno negro"
+    ]
+   ]
+  },
+  {
+   "id": "cuaderno",
+   "name": "el cuaderno",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "el cuaderno"
+    ]
+   ]
+  },
+  {
+   "id": "sillas",
+   "name": "las sillas del cura",
+   "kind": "object",
+   "members": [
+    [
+     "c13",
+     "las sillas del cura"
+    ]
+   ]
+  },
+  {
+   "id": "pintura",
+   "name": "el bote de pintura verde",
+   "kind": "object",
+   "members": [
+    [
+     "c13",
+     "el bote de pintura verde"
+    ]
+   ]
+  },
+  {
+   "id": "casa",
+   "name": "la casa de la puerta verde/azul",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "la casa de la puerta verde"
+    ],
+    [
+     "c02",
+     "la casa de la puerta azul"
+    ],
+    [
+     "c03",
+     "la casa de la puerta verde"
+    ],
+    [
+     "c05",
+     "la casa azul"
+    ]
+   ]
+  },
+  {
+   "id": "puente",
+   "name": "el puente",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "el puente"
+    ],
+    [
+     "c02",
+     "el puente"
+    ],
+    [
+     "c03",
+     "el puente"
+    ],
+    [
+     "c05",
+     "el puente"
+    ],
+    [
+     "c07",
+     "puente"
+    ],
+    [
+     "c08",
+     "puente"
+    ],
+    [
+     "c09",
+     "puente"
+    ],
+    [
+     "c11",
+     "el puente"
+    ],
+    [
+     "c14",
+     "el puente"
+    ]
+   ]
+  },
+  {
+   "id": "pretil",
+   "name": "el pretil del puente",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "el pretil"
+    ],
+    [
+     "c06",
+     "pretil del puente"
+    ],
+    [
+     "c13",
+     "el pretil"
+    ],
+    [
+     "c14",
+     "el pretil"
+    ]
+   ]
+  },
+  {
+   "id": "arco",
+   "name": "el arco del puente",
+   "kind": "place",
+   "members": [
+    [
+     "c13",
+     "el arco"
+    ],
+    [
+     "c14",
+     "el arco"
+    ]
+   ]
+  },
+  {
+   "id": "farola",
+   "name": "la tercera farola",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "la tercera farola"
+    ],
+    [
+     "c09",
+     "tercera farola"
+    ],
+    [
+     "c13",
+     "la tercera farola"
+    ],
+    [
+     "c14",
+     "la tercera farola"
+    ]
+   ]
+  },
+  {
+   "id": "rio",
+   "name": "el río",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "el río"
+    ],
+    [
+     "c06",
+     "río"
+    ],
+    [
+     "c10",
+     "río"
+    ],
+    [
+     "c14",
+     "el río"
+    ]
+   ]
+  },
+  {
+   "id": "ribera",
+   "name": "la ribera",
+   "kind": "place",
+   "members": [
+    [
+     "c03",
+     "la ribera"
+    ]
+   ]
+  },
+  {
+   "id": "presa",
+   "name": "la presa",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "la presa"
+    ],
+    [
+     "c04",
+     "la presa"
+    ],
+    [
+     "c07",
+     "presa"
+    ],
+    [
+     "c08",
+     "presa"
+    ],
+    [
+     "c08",
+     "compuertas"
+    ],
+    [
+     "c11",
+     "la presa"
+    ]
+   ]
+  },
+  {
+   "id": "molino",
+   "name": "el molino viejo",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "el molino viejo"
+    ],
+    [
+     "c07",
+     "molino viejo"
+    ],
+    [
+     "c08",
+     "molino"
+    ]
+   ]
+  },
+  {
+   "id": "desvan",
+   "name": "el desván (sobrado)",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "el desván"
+    ],
+    [
+     "c02",
+     "el sobrado"
+    ],
+    [
+     "c04",
+     "el desván"
+    ]
+   ]
+  },
+  {
+   "id": "granero",
+   "name": "el granero",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "el granero"
+    ],
+    [
+     "c07",
+     "granero"
+    ],
+    [
+     "c08",
+     "granero"
+    ],
+    [
+     "c13",
+     "el granero"
+    ],
+    [
+     "c14",
+     "el granero"
+    ]
+   ]
+  },
+  {
+   "id": "taller",
+   "name": "el taller",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "el taller"
+    ],
+    [
+     "c04",
+     "el taller"
+    ],
+    [
+     "c05",
+     "el taller"
+    ],
+    [
+     "c11",
+     "el taller"
+    ],
+    [
+     "c12",
+     "el taller"
+    ],
+    [
+     "c13",
+     "el taller"
+    ],
+    [
+     "c14",
+     "el taller"
+    ]
+   ]
+  },
+  {
+   "id": "huerto",
+   "name": "el huerto",
+   "kind": "place",
+   "members": [
+    [
+     "c14",
+     "el huerto"
+    ]
+   ]
+  },
+  {
+   "id": "casilla",
+   "name": "la casilla",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "casilla"
+    ]
+   ]
+  },
+  {
+   "id": "taberna",
+   "name": "la taberna",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "la taberna"
+    ]
+   ]
+  },
+  {
+   "id": "iglesia",
+   "name": "la iglesia",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "iglesia"
+    ]
+   ]
+  },
+  {
+   "id": "panaderia",
+   "name": "la panadería",
+   "kind": "place",
+   "members": [
+    [
+     "c12",
+     "la panadería"
+    ]
+   ]
+  },
+  {
+   "id": "ampraro",
+   "name": "Ampraro",
+   "kind": "place",
+   "members": [
+    [
+     "c06",
+     "Ampraro"
+    ]
+   ]
+  },
+  {
+   "id": "soria",
+   "name": "Soria",
+   "kind": "place",
+   "members": [
+    [
+     "c06",
+     "Soria"
+    ]
+   ]
+  },
+  {
+   "id": "farmacia",
+   "name": "la farmacia del pueblo de al lado",
+   "kind": "place",
+   "members": [
+    [
+     "c06",
+     "farmacia del pueblo de al lado"
+    ]
+   ]
+  },
+  {
+   "id": "curtidores",
+   "name": "el piso de la calle de los Curtidores",
+   "kind": "place",
+   "members": [
+    [
+     "c09",
+     "calle de los Curtidores"
+    ]
+   ]
+  },
+  {
+   "id": "merciere",
+   "name": "la rue Mercière",
+   "kind": "place",
+   "members": [
+    [
+     "c10",
+     "rue Mercière"
+    ]
+   ]
+  },
+  {
+   "id": "lyon",
+   "name": "Lyon",
+   "kind": "place",
+   "members": [
+    [
+     "c10",
+     "Lyon"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1007 @@
+{
+ "scene": "c14",
+ "cast": [
+  {
+   "name": "Josefina",
+   "kind": "person",
+   "forms": [
+    "la niña",
+    "la criatura",
+    "la pequeña"
+   ]
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": [
+    "la valenciana",
+    "la señora",
+    "madrina"
+   ]
+  },
+  {
+   "name": "Luis",
+   "kind": "person",
+   "forms": [
+    "el conde",
+    "conde"
+   ]
+  },
+  {
+   "name": "Concha",
+   "kind": "person",
+   "forms": [
+    "la costurera",
+    "la doncella",
+    "la diminuta criada",
+    "Zapaquilda"
+   ]
+  },
+  {
+   "name": "Manín",
+   "kind": "person",
+   "forms": [
+    "el mayordomo",
+    "el cazador de osos",
+    "el aldeano",
+    "el gañán"
+   ]
+  },
+  {
+   "name": "D. Pedro",
+   "kind": "person",
+   "forms": [
+    "el maestrante"
+   ]
+  },
+  {
+   "name": "Fernanda",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Jacoba",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "María la planchadora",
+   "kind": "person",
+   "forms": [
+    "María"
+   ]
+  },
+  {
+   "name": "Paula",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Quiñones",
+   "kind": "person",
+   "forms": [
+    "señor de Quiñones"
+   ]
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Madrid",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "la cueva",
+   "kind": "place",
+   "forms": [
+    "el calabozo",
+    "la cueva de los ratones",
+    "la terrible cueva"
+   ]
+  },
+  {
+   "name": "la casucha de Jacoba",
+   "kind": "place",
+   "forms": [
+    "la casucha"
+   ]
+  },
+  {
+   "name": "la ballena",
+   "kind": "object",
+   "forms": [
+    "la famosa ballena"
+   ]
+  },
+  {
+   "name": "el gato",
+   "kind": "object",
+   "forms": [
+    "el animal",
+    "el bicho"
+   ]
+  },
+  {
+   "name": "los criados",
+   "kind": "group",
+   "forms": []
+  }
+ ],
+ "claims": [
+  {
+   "para": "c14p002",
+   "subject": "Josefina",
+   "text": "Josefina tiene las mejillas pálidas como la cera",
+   "quote": "Sus mejillas tenían la palidez de la cera",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p002",
+   "subject": "Josefina",
+   "text": "Josefina no ríe jamás",
+   "quote": "no reía jamás",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p002",
+   "subject": "Josefina",
+   "text": "Josefina tiene ojos de mirar suave y apacible",
+   "quote": "de mirar suave y apacible",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p002",
+   "subject": "Josefina",
+   "text": "Josefina tiene un círculo violáceo en torno a los ojos",
+   "quote": "en torno de ellos el sufrimiento había trazado un círculo violáceo",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p002",
+   "subject": "Josefina",
+   "text": "Josefina habla muy poco",
+   "quote": "Hablaba muy poco",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p003",
+   "subject": "Manín",
+   "text": "Manín ha dicho que matará al gato",
+   "quote": "Mira que te va a matar",
+   "kind": "event",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c14p007",
+   "subject": "el gato",
+   "text": "El gato vive en la casa de Amalia",
+   "quote": "la señora mantenga en su casa este bicho asqueroso",
+   "kind": "relation",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c14p008",
+   "subject": "Concha",
+   "text": "Concha azota a Josefina",
+   "quote": "la desollaba a azotes",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p008",
+   "subject": "Concha",
+   "text": "Concha obligó a Josefina a lamer el suelo mojado",
+   "quote": "le higo lamer el suelo mojado",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p009",
+   "subject": "Amalia",
+   "text": "Amalia señala a Josefina las lecciones por la mañana",
+   "quote": "Amalia se las señalaba por la mañana temprano",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p009",
+   "subject": "Concha",
+   "text": "Concha es la encargada de tomar las lecciones a Josefina",
+   "quote": "que era la encargada de tomárselas",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p009",
+   "subject": "la ballena",
+   "text": "La ballena es el instrumento con que Concha castiga a Josefina",
+   "quote": "sacaba la famosa ballena",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p010",
+   "subject": "Concha",
+   "text": "Concha es fríamente cruel",
+   "quote": "Concha era fríamente cruel",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p010",
+   "subject": "Amalia",
+   "text": "Amalia golpea a Josefina hasta dejarla ensangrentada",
+   "quote": "golpear frenéticamente hasta que la dejaba trémula y ensangrentada",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p011",
+   "subject": "Luis",
+   "text": "Luis escribió una carta a Amalia",
+   "quote": "Desde la carta del conde",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p011",
+   "subject": "Luis",
+   "text": "Luis fue amante de Amalia",
+   "quote": "antiguo amante",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p011",
+   "subject": "Luis",
+   "text": "Luis tenía noticia de los martirios de Josefina",
+   "quote": "Luis tenía noticia de aquellos martirios",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p011",
+   "subject": "Luis",
+   "text": "Luis dejó a Amalia cuando ella era vieja",
+   "quote": "cuando la halló vieja la arrojó",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p012",
+   "subject": "Manín",
+   "text": "Manín lleva chaqueta verde y calzones cortos",
+   "quote": "su eterna chaqueta verde, calzones cortos",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p012",
+   "subject": "Manín",
+   "text": "Manín tiene fama de cazador de osos",
+   "quote": "la fama de terrible cazador de osos",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p018",
+   "subject": "Concha",
+   "text": "Concha es arisca, cruel e intratable",
+   "quote": "La costurera era arisca, cruel, intratable",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p018",
+   "subject": "Concha",
+   "text": "Concha no es gentil ni bonita",
+   "quote": "no era gentil ni bonita",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p018",
+   "subject": "Manín",
+   "text": "Manín es el mayordomo de la casa",
+   "quote": "el mayordomo sabía recabar de ella",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p018",
+   "subject": "Manín",
+   "text": "Manín trata con insolencia a todos, incluso a Quiñones",
+   "quote": "incluso al alto y poderoso señor de Quiñones",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p018",
+   "subject": "Manín",
+   "text": "Manín no ha trabajado en las faenas del campo",
+   "quote": "sin encallecer las manos",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p009",
+   "subject": "Josefina",
+   "text": "La memoria de Josefina no es muy fuerte",
+   "quote": "su memoria no era bastante fuerte",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p009",
+   "subject": "Concha",
+   "text": "Concha golpea a Josefina con la ballena cada vez que se equivoca",
+   "quote": "Cada tropiezo, cada palabra que la niña olvidaba costábale un ballenazo",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p019",
+   "subject": "Manín",
+   "text": "Manín anima a Concha a seguir pegando a Josefina",
+   "quote": "¡Dale! ¡Atiza! ¡Buena fue ésa!",
+   "kind": "event",
+   "said_by": "Manín"
+  },
+  {
+   "para": "c14p027",
+   "subject": "Concha",
+   "text": "Concha tiene los ojos muy picarones",
+   "quote": "los ojos muy picarones",
+   "kind": "trait",
+   "said_by": "Manín"
+  },
+  {
+   "para": "c14p027",
+   "subject": "Concha",
+   "text": "Concha tiene la boca como una cereza",
+   "quote": "la boca como una cereza",
+   "kind": "trait",
+   "said_by": "Manín"
+  },
+  {
+   "para": "c14p027",
+   "subject": "Concha",
+   "text": "Concha tiene dientes muy bonitos",
+   "quote": "esa carrerita de perlas",
+   "kind": "trait",
+   "said_by": "Manín"
+  },
+  {
+   "para": "c14p028",
+   "subject": "Manín",
+   "text": "Manín es viejo",
+   "quote": "viejote, zapalastrón",
+   "kind": "trait",
+   "said_by": "Concha"
+  },
+  {
+   "para": "c14p018",
+   "subject": "Concha",
+   "text": "Concha es de estatura muy pequeña",
+   "quote": "la microscópica doncella",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p035",
+   "subject": "Manín",
+   "text": "Manín levanta a Concha en alto sin esfuerzo",
+   "quote": "Mantúvola en alto sin esfuerzo alguno",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p035",
+   "subject": "Manín",
+   "text": "Manín tiene la cara áspera y dura",
+   "quote": "ásperos y duros como la piel de un elefante",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p042",
+   "subject": "Josefina",
+   "text": "Josefina tiene las mejillas amoratadas por los golpes",
+   "quote": "las mejillas acardenaladas por los ballenatos",
+   "kind": "cause",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p043",
+   "subject": "Manín",
+   "text": "Manín se considera un mísero súbdito",
+   "quote": "un mísero súdito",
+   "kind": "trait",
+   "said_by": "Manín"
+  },
+  {
+   "para": "c14p044",
+   "subject": "Josefina",
+   "text": "Josefina recibe muchos golpes en la lección de gramática",
+   "quote": "Las faltas fueron muchas; los golpes fueron otros tantos",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p045",
+   "subject": "Concha",
+   "text": "Concha da a Josefina un vapuleo general",
+   "quote": "para que estudies mejor y se te despierten los sentidos",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p046",
+   "subject": "Concha",
+   "text": "Concha queda solo con la camisa al romperse la cinta de sus sayas",
+   "quote": "dejando a la costurera solamente con la camisa",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p048",
+   "subject": "Josefina",
+   "text": "Josefina no llora, paralizada de terror",
+   "quote": "no lloraba",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p048",
+   "subject": "Josefina",
+   "text": "Josefina no siente dolor en las heridas",
+   "quote": "No le dolían siquiera las heridas",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p049",
+   "subject": "Josefina",
+   "text": "Amalia cree que Josefina desnudó a Concha delante de los hombres",
+   "quote": "le gusta ahora desnudar a las doncellas delante de los hombres",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p049",
+   "subject": "Manín",
+   "text": "Amalia supone que Manín vio desnuda a Concha",
+   "quote": "Manín habrá visto bien por todos lados a Concha",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p055",
+   "subject": "Josefina",
+   "text": "Josefina tiene miedo de los ratones",
+   "quote": "que me comen los ratones",
+   "kind": "trait",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c14p055",
+   "subject": "Amalia",
+   "text": "Josefina llama madrina a Amalia",
+   "quote": "¡Madrina, perdón!",
+   "kind": "relation",
+   "said_by": "Josefina"
+  },
+  {
+   "para": "c14p056",
+   "subject": "los criados",
+   "text": "Los criados ven la escena en el pasillo",
+   "quote": "Los criados salieron al pasillo",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p057",
+   "subject": "Josefina",
+   "text": "Josefina es hija de Amalia",
+   "quote": "empujó a su hija hacia el interior",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p057",
+   "subject": "Josefina",
+   "text": "Josefina se hiere la mano con la puerta de la cueva",
+   "quote": "la puerta le cogió la mano",
+   "kind": "cause",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p057",
+   "subject": "Amalia",
+   "text": "Amalia empuja a Josefina hasta hacerla caer",
+   "quote": "dio un fuerte empujón a la criatura",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p057",
+   "subject": "Amalia",
+   "text": "Amalia es de Valencia",
+   "quote": "La valenciana abrió otra vez la puerta",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p058",
+   "subject": "la cueva",
+   "text": "La cueva sirvió de bodega de vinos",
+   "quote": "Sirvió en otro tiempo para bodega de vinos",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p058",
+   "subject": "la cueva",
+   "text": "La cueva solo tiene botellas vacías",
+   "quote": "no había allí más que botellas vacías",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p058",
+   "subject": "la cueva",
+   "text": "La cueva tiene un ojo de buey en lo alto",
+   "quote": "un ojo de buey abierto en lo alto",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p059",
+   "subject": "Josefina",
+   "text": "Josefina se desmaya en la cueva",
+   "quote": "cayó desvanecida",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p062",
+   "subject": "Amalia",
+   "text": "Amalia es la esposa de D. Pedro",
+   "quote": "la esposa del maestrante",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p062",
+   "subject": "Concha",
+   "text": "Concha y Paula suben a Josefina desmayada",
+   "quote": "Entre ella y Paula subieron a la criatura",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p062",
+   "subject": "Josefina",
+   "text": "Josefina parece muerta cuando la suben",
+   "quote": "con los caracteres de la muerte impresos en el rostro",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p062",
+   "subject": "Josefina",
+   "text": "Josefina tiene fiebre alta tras volver en sí",
+   "quote": "se declaró una fuerte calentura",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p062",
+   "subject": "Amalia",
+   "text": "Amalia inventa una historia para explicar las heridas de Josefina",
+   "quote": "inventó una historia que el doctor creyó",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p063",
+   "subject": "Josefina",
+   "text": "Josefina estuvo entre la vida y la muerte algunos días",
+   "quote": "Estuvo entre la vida y la muerte algunos días",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p063",
+   "subject": "Josefina",
+   "text": "Josefina llevaba tres días en cama",
+   "quote": "Justamente al tercer día de hallarse en cama Josefina",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p063",
+   "subject": "Fernanda",
+   "text": "Fernanda salió para Madrid en silla de posta la noche anterior",
+   "quote": "había salido Fernanda en la silla de posta para Madrid",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p063",
+   "subject": "Luis",
+   "text": "Luis tardaría cuatro o cinco días en reunirse con Fernanda",
+   "quote": "sólo tardaría cuatro o cinco días en reunirse con ella",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p063",
+   "subject": "Amalia",
+   "text": "Amalia vive en Lancia",
+   "quote": "en Lancia una pobre mujer vieja y triste",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p064",
+   "subject": "D. Pedro",
+   "text": "D. Pedro es violento",
+   "quote": "D. Pedro era violento",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p064",
+   "subject": "D. Pedro",
+   "text": "D. Pedro está paralítico",
+   "quote": "Cierto que estaba paralítico",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p064",
+   "subject": "D. Pedro",
+   "text": "D. Pedro tiene gran poder y prestigio",
+   "quote": "gozaba de gran poder y prestigio",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p065",
+   "subject": "Amalia",
+   "text": "Amalia envía a D. Pedro una carta anónima con la letra disfrazada",
+   "quote": "remitió a D. Pedro, disfrazando la letra",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p065",
+   "subject": "Josefina",
+   "text": "Josefina fue recogida por D. Pedro hace seis años",
+   "quote": "La niña que usted ha recogido hace seis años",
+   "kind": "time",
+   "said_by": "Amalia (carta anónima)"
+  },
+  {
+   "para": "c14p065",
+   "subject": "Josefina",
+   "text": "Josefina es hija de Amalia y de un caballero",
+   "quote": "es hija de su esposa y de un caballero",
+   "kind": "relation",
+   "said_by": "Amalia (carta anónima)"
+  },
+  {
+   "para": "c14p065",
+   "subject": "Luis",
+   "text": "La carta anónima apunta a Luis como el caballero que frecuenta la casa",
+   "quote": "a quien usted llama su amigo",
+   "kind": "relation",
+   "said_by": "Amalia (carta anónima)"
+  },
+  {
+   "para": "c14p066",
+   "subject": "D. Pedro",
+   "text": "D. Pedro se pone pálido al leer la carta",
+   "quote": "se cubrió de palidez cadavérica",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p069",
+   "subject": "D. Pedro",
+   "text": "D. Pedro dice que la carta es de un recomendado que se queja de su cese",
+   "quote": "un recomendado mío que se queja de que le han dejado cesante",
+   "kind": "event",
+   "said_by": "D. Pedro"
+  },
+  {
+   "para": "c14p070",
+   "subject": "Jacoba",
+   "text": "Jacoba lleva a Amalia un billete de parte del conde",
+   "quote": "le entregó un billete de parte del conde",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p072",
+   "subject": "Luis",
+   "text": "Luis escribió la carta en casa de Jacoba",
+   "quote": "Escribió la carta en mi casa",
+   "kind": "event",
+   "said_by": "Jacoba"
+  },
+  {
+   "para": "c14p072",
+   "subject": "Luis",
+   "text": "Luis espera la respuesta en casa de Jacoba",
+   "quote": "allí espera contestación",
+   "kind": "state",
+   "said_by": "Jacoba"
+  },
+  {
+   "para": "c14p074",
+   "subject": "Josefina",
+   "text": "Luis llama 'nuestra hija' a Josefina",
+   "quote": "nuestra hija se halla en peligro de muerte",
+   "kind": "relation",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p074",
+   "subject": "Josefina",
+   "text": "Josefina está en peligro de muerte",
+   "quote": "se halla en peligro de muerte",
+   "kind": "state",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p075",
+   "subject": "Luis",
+   "text": "Luis ha cambiado de dueño, ahora es de Fernanda",
+   "quote": "has cambiado de dueño",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p082",
+   "subject": "Luis",
+   "text": "Luis espera a Amalia desde las siete de la mañana en la casucha de Jacoba",
+   "quote": "Desde las siete de la mañana del día siguiente",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p082",
+   "subject": "Amalia",
+   "text": "Amalia llega a la casucha de Jacoba hacia las nueve",
+   "quote": "Hasta las nueve no acudió la dama",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p082",
+   "subject": "Amalia",
+   "text": "Amalia tiene el pelo casi gris",
+   "quote": "no eran ya aquellos negrísimos de otro tiempo, sino casi grises",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p082",
+   "subject": "la casucha de Jacoba",
+   "text": "La casucha de Jacoba tiene una cocina y una salita arriba",
+   "quote": "una cocina en la planta baja y una salita arriba",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p088",
+   "subject": "Josefina",
+   "text": "Josefina está algo mejor",
+   "quote": "Algo mejor",
+   "kind": "state",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p090",
+   "subject": "Luis",
+   "text": "Luis no tiene más familia que su madre",
+   "quote": "No tengo en el mundo más que a mi madre",
+   "kind": "relation",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p090",
+   "subject": "Luis",
+   "text": "Luis tiene títulos nobiliarios",
+   "quote": "de mi nombre y mis títulos",
+   "kind": "trait",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p093",
+   "subject": "Fernanda",
+   "text": "Luis vio a Fernanda con un vestido escotado una noche",
+   "quote": "aquel precioso vestido descotado",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p095",
+   "subject": "Luis",
+   "text": "Luis tiene la barba blanqueando",
+   "quote": "Mi barba ya blanquea por varios sitios",
+   "kind": "state",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p095",
+   "subject": "Josefina",
+   "text": "Josefina fue engendrada por un amor ilegítimo de Luis y Amalia",
+   "quote": "ya que ha sido engendrada por un amor ilegítimo",
+   "kind": "relation",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p096",
+   "subject": "Fernanda",
+   "text": "Fernanda es una buena muchacha",
+   "quote": "Fernanda es una buena muchacha",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p096",
+   "subject": "Fernanda",
+   "text": "Fernanda fue antigua novia de Luis",
+   "quote": "tu antigua novia",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p096",
+   "subject": "Luis",
+   "text": "Luis se va a casar",
+   "quote": "El resultado es que te casas",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p100",
+   "subject": "Luis",
+   "text": "Luis y Amalia fueron amantes durante siete años",
+   "quote": "la locura a que nos entregamos durante siete años",
+   "kind": "time",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p109",
+   "subject": "Luis",
+   "text": "Luis sabe de los martirios que sufre Josefina",
+   "quote": "lo que me han dicho de los martirios",
+   "kind": "knowledge",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p111",
+   "subject": "María la planchadora",
+   "text": "María la planchadora contó a Luis los martirios de Josefina",
+   "quote": "que le había exhibido María la planchadora",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p111",
+   "subject": "Josefina",
+   "text": "Josefina sufrió martirios durante los últimos meses",
+   "quote": "había padecido en los últimos meses",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p121",
+   "subject": "Amalia",
+   "text": "Amalia exige que Luis rompa con Fernanda",
+   "quote": "Exijo, pues, como condición",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p122",
+   "subject": "Luis",
+   "text": "Luis tiene la boda concertada con Fernanda",
+   "quote": "Mi boda está concertada",
+   "kind": "event",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p122",
+   "subject": "Fernanda",
+   "text": "Fernanda espera a Luis en Madrid",
+   "quote": "Fernanda me espera en Madrid",
+   "kind": "state",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p122",
+   "subject": "Lancia",
+   "text": "Todo Lancia sabe de la boda de Luis",
+   "quote": "lo sabe ya todo Lancia",
+   "kind": "knowledge",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p124",
+   "subject": "Luis",
+   "text": "Luis quiere pedir el depósito de Josefina",
+   "quote": "Pediré el depósito de la niña",
+   "kind": "event",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p125",
+   "subject": "Quiñones",
+   "text": "Las autoridades de Lancia son hechura de Quiñones",
+   "quote": "Las autoridades de Lancia son hechura de Quiñones",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p127",
+   "subject": "D. Pedro",
+   "text": "Amalia cree que D. Pedro también quiere vengarse",
+   "quote": "En vez de impedir mi venganza, como es la suya también",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c14p136",
+   "subject": "Luis",
+   "text": "Luis acepta que no se celebre el matrimonio",
+   "quote": "no se efectuará el matrimonio",
+   "kind": "event",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p142",
+   "subject": "Amalia",
+   "text": "Amalia pide a Jacoba recado de escribir",
+   "quote": "pidió a Jacoba recado de escribir",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p145",
+   "subject": "Luis",
+   "text": "Luis escribe a Fernanda una carta de despedida",
+   "quote": "Mi buena amiga Fernanda",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c14p145",
+   "subject": "Luis",
+   "text": "Luis dice que no puede ser de Fernanda",
+   "quote": "No puedo ser tuyo",
+   "kind": "event",
+   "said_by": "Luis"
+  },
+  {
+   "para": "c14p145",
+   "subject": "Luis",
+   "text": "Luis engañó a Fernanda",
+   "quote": "Perdóname el haberte engañado",
+   "kind": "event",
+   "said_by": "Luis"
+  }
+ ]
+}

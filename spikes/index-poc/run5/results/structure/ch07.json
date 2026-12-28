@@ -1,0 +1,62 @@
+{"chapter": "c07", "title": "7. La noche de la riada",
+ "pov": "first person: narradora (adulta, sin nombre; mira desde fuera de la escena que vive como niña)",
+ "pov_slips": [
+  {"para": "c07p006", "what": "la narradora sabe que el padre 'reconociera... la barbilla partida de su hija' y que la hija 'acababa de abrirse' al pie del puente en ese mismo instante: sabe lo que ocurre a otra persona en otro lugar"}
+ ],
+ "segments": [
+  {"paras": "c07p001-c07p010", "mode": "real", "note": "se narra en presente de la acción pasada, sin marcas de sueño; el salto temporal (reloj parado a las once y veinte, 'sentí el tirón, la hierba, la luz de octubre') separa dos tiempos: la noche de la riada y un momento después, con el hermano hablando con voz de hombre (c07p010)"}
+ ],
+ "when": {"anchor": "las once de la noche (c07p001); las once y cuarto (c07p001); las once y veinte, el reloj se para (c07p009); octubre (c07p009); 'veintiséis años' (c07p001, c07p002)",
+          "relative": ["La escena es 26 años antes del presente de la narradora, según 'veintiséis años preguntándonos' (c07p002)", "El salto de c07p009 lleva a un momento posterior, donde el hermano es ya un hombre (c07p010), lo que sitúa el final de la escena después de la riada", "La narradora sabe lo que pasó en la noche y lo vuelve a vivir: el hecho ya ocurrió en otra versión, por eso la escena es un tiempo doble"]},
+ "names": [
+  {"name": "la desconocida", "who": "la narradora, que llega de fuera de la escena", "para": "c07p003"},
+  {"name": "mi hermano", "who": "el niño que sale por la puerta de atrás", "para": "c07p001"},
+  {"name": "el niño", "who": "el hermano de la narradora", "para": "c07p004"},
+  {"name": "la niña de la ventana", "who": "unknown (puede ser la narradora de niña)", "para": "c07p001"},
+  {"name": "mi padre", "who": "el padre de la narradora y del niño", "para": "c07p006"},
+  {"name": "su hija", "who": "la hija del padre, con la barbilla partida: unknown (¿la narradora?)", "para": "c07p006"},
+  {"name": "el herrero", "who": "unknown", "para": "c07p008"},
+  {"name": "la niña con dos trenzas", "who": "Pilar", "para": "c07p008"},
+  {"name": "mi abuela", "who": "la abuela de la narradora", "para": "c07p005"}
+ ],
+ "reveals": [
+  {"para": "c07p009", "what": "el reloj que la narradora lleva colgado del cuello y el que el padre tiene en la mano son el mismo reloj, y se para a las once y veinte: la narradora viene de otro tiempo y el reloj es la prueba; esto cambia cómo se lee la noche de la riada"},
+  {"para": "c07p006", "what": "la narradora sabe que la 'hija' con la barbilla partida cae al pie del puente en el mismo instante: o bien la narradora es esa hija, o hay dos hijas, y la narradora está en dos sitios a la vez"},
+  {"para": "c07p010", "what": "el hermano habla con voz de hombre: el niño no es un niño en el momento en que la narradora vuelve, lo que sugiere que el niño ya ha crecido"}
+ ],
+ "knowledge": [
+  {"para": "c07p001", "who": "narrador", "act": "knows", "what": "que a las once y cuarto el hermano levantará la tranca de la puerta de atrás"},
+  {"para": "c07p002", "who": "la familia", "act": "does not know", "what": "qué sacó al niño de casa en la tormenta, durante veintiséis años"},
+  {"para": "c07p002", "who": "narrador", "act": "knows", "what": "que lo que sacó al niño fue el gato"},
+  {"para": "c07p004", "who": "el niño", "act": "does not know", "what": "quién es la narradora; cree que es de la presa"},
+  {"para": "c07p005", "who": "narrador", "act": "acts on", "what": "encierra al niño en el granero con la aldaba por fuera, para que no salga"},
+  {"para": "c07p006", "who": "padre", "act": "does not know", "what": "que la desconocida es su hija; no la reconoce"},
+  {"para": "c07p009", "who": "narrador", "act": "knows", "what": "que los dos relojes son el mismo"}
+ ],
+ "threads": [
+  {"para": "c07p001", "act": "opens", "what": "la niña de la ventana, que sigue a la narradora con la vista y no se explica"},
+  {"para": "c07p002", "act": "opens", "what": "el gato, que dormía en el armario, como causa de la salida del niño"},
+  {"para": "c07p005", "act": "opens", "what": "el cuento de la mujer y el río, de la abuela, sin el final"},
+  {"para": "c07p006", "act": "opens", "what": "la hija con la barbilla partida al pie del puente"},
+  {"para": "c07p009", "act": "opens", "what": "el reloj que se para a las once y veinte: el tiempo de la escena se rompe"},
+  {"para": "c07p010", "act": "opens", "what": "el 'nombre' de lo que la narradora ha hecho, que no decide cuál es"}
+ ],
+ "unshown": [
+  {"para": "c07p001", "what": "las veintiséis años de preguntas de la familia (como ya conocidas)"},
+  {"para": "c07p005", "what": "el final del cuento de la mujer y el río, que la abuela contaba y la narradora no termina"},
+  {"para": "c07p008", "what": "el herrero, su mujer y la riada en el pueblo, como si ya se conociera"},
+  {"para": "c07p009", "what": "'Entendí otras cosas que se me han ido borrando' (lo que la narradora ya no recuerda)"}
+ ],
+ "voice": [
+  {"who": "narradora", "traits": "prosa reflexiva y contenida, frases largas con incisos, habla de la memoria como algo que se borra; mezcla el tono de la niña con la voz de la adulta"},
+  {"who": "el niño", "traits": "frases cortas, infantil, pregunta directa (me preguntó si yo era de la presa)"},
+  {"who": "el hermano (adulto)", "traits": "voz de hombre, pregunta si la narradora se ha caído (c07p010)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c07p001", "what": "la narradora dice que la niña de la ventana dejó de verla; no se dice quién es esa niña, aunque la narradora es adulta y está en el pueblo de su infancia"},
+  {"para": "c07p006", "what": "la hija con la barbilla partida cae al pie del puente en el mismo instante que la narradora está en el granero; si la narradora es esa hija, la escena contradice su propia localización"},
+  {"para": "c07p009", "what": "dos relojes a la vez: el padre lleva el reloj en la mano (c07p006) y la narradora lo lleva colgado del cuello (c07p009); el texto dice que son el mismo, pero no explica cómo se puede tener en dos sitios"},
+  {"para": "c07p010", "what": "el hermano habla con voz de hombre en la misma escena donde el niño tiene pijama y botas; la edad cambia sin explicación en el capítulo"},
+  {"para": "c07p008", "what": "'Pilar, que lloraba por una muñeca' es una niña con dos trenzas; el capítulo no dice dónde está ni quién es para la narradora"}
+ ]}

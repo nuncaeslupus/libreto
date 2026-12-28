@@ -1,0 +1,71 @@
+{"chapter": "c13", "title": "13. El impermeable",
+ "pov": "first person: el narrador, nunca nombrado en el capítulo; por el contexto (hermano de Inés, marido de Clara, padre de la niña) parece Julián, pero el texto no lo dice",
+ "pov_slips": [
+  {"para": "c13p001", "what": "el narrador sabe lo que Inés 'quiere' y lo que ha hecho con los libros, el alquiler y el pañuelo: conocimiento sin fuente visible"},
+  {"para": "c13p011", "what": "el narrador anticipa lo que Inés verá y sabrá a las nueve, algo que aún no ha ocurrido"}
+ ],
+ "segments": [
+  {"paras": "c13p001-c13p002", "mode": "real", "note": "presente del narrador: Inés planea algo, la abuela y los números"},
+  {"paras": "c13p003", "mode": "memory", "note": "'Me acuerdo': recuerdo de una muerte (agua, frío, 'estar muerto') y del granero; el narrador dice que lo recuerda de golpe y desde siempre a la vez"},
+  {"paras": "c13p004-c13p005", "mode": "real", "note": "preparativos: la cuna, el encargo, la carta a Clara, el reloj quitado de noche"},
+  {"paras": "c13p006-c13p009", "mode": "alternate", "note": "el reloj se da al revés bajo el arco y el narrador vuelve a la tercera farola: escena de una realidad rebobinada, con la niña al cristal y el padre mirando el reloj"},
+  {"paras": "c13p010-c13p011", "mode": "real", "note": "amanecer: vuelve, pone el reloj al cuello, pinta la puerta; anticipa lo que Inés verá"}
+ ],
+ "when": {"anchor": "'el invierno' (Inés haciendo números); 'anoche' (el reloj quitado); 'ayer' (el pañuelo); 'a las veintiséis vueltas'; 'dentro de veintiséis años'; 'a eso de las nueve' (la mañana siguiente)",
+          "relative": ["ocurre después del nacimiento de Remedios (ch11) y de la carta y la puerta verde (ch12): el narrador ya repinta la puerta", "el episodio de la tercera farola y del granero es anterior a este presente, pero el narrador lo rehace en la escena rebobinada (c13p006-c13p009)", "ocurre después de que Inés haya decidido 'cruzar otra vez' (c13p001), y antes de que ella salga a las nueve (c13p011)"]},
+ "names": [
+  {"name": "la niña", "who": "la niña del cristal (en la escena de la tercera farola; no Remedios)", "para": "c13p007"},
+  {"name": "mi niña", "who": "Remedios", "para": "c13p008"},
+  {"name": "el crío", "who": "el narrador de niño", "para": "c13p008"},
+  {"name": "el padre", "who": "el padre del narrador", "para": "c13p008"},
+  {"name": "la Francesa", "who": "unknown", "para": "c13p001"},
+  {"name": "mi hermana", "who": "Inés", "para": "c13p001"},
+  {"name": "ella", "who": "Inés (en 'Para eso ya fue ella'); en c13p010 la mujer dormida, no identificada", "para": "c13p007"}
+ ],
+ "reveals": [
+  {"para": "c13p003", "what": "el narrador está muerto o lo estuvo: 'me acuerdo de estar muerto' (agua, frío, no saber dónde era arriba) y el capítulo no aclara si está vivo en el presente"},
+  {"para": "c13p006", "what": "el reloj da la vuelta al tiempo: al darle cuerda al revés el narrador vuelve a la noche de la tercera farola, lo que relativiza todos los capítulos anteriores (ch11, ch12)"},
+  {"para": "c13p008", "what": "el narrador de niño estaba escondido en el granero, y el narrador adulto calló cuando su padre pasó: quien debía avisar y no avisó es el narrador"},
+  {"para": "c13p003", "what": "fue Inés quien le enseñó el reloj en la tercera farola (ch11 mostraba a Inés con algo que brilla en la mano en el mismo lugar)"}
+ ],
+ "knowledge": [
+  {"para": "c13p003", "who": "el narrador", "act": "knows", "what": "que estuvo muerto y que recuerda el granero"},
+  {"para": "c13p003", "who": "Clara", "act": "does not know", "what": "que el narrador no estaba dormido cuando le preguntó por el impermeable (mintió)"},
+  {"para": "c13p004", "who": "Clara", "act": "does not know", "what": "dónde guarda el narrador el dinero de los bancos (lo escribió y rompió el papel)"},
+  {"para": "c13p008", "who": "el padre del narrador", "act": "does not know", "what": "que el crío estaba en el granero: el narrador no se lo dice"},
+  {"para": "c13p011", "who": "Inés", "act": "learns", "what": "verá la puerta pintada y sabrá que el narrador se acuerda"},
+  {"para": "c13p010", "who": "el narrador", "act": "acts on", "what": "pinta la puerta de verde con la pintura del padre"}
+ ],
+ "threads": [
+  {"para": "c13p001", "act": "opens", "what": "por qué Inés quiere cruzar otra vez y qué hace con el pañuelo verde"},
+  {"para": "c13p004", "act": "opens", "what": "el dinero de los bancos: dónde está y qué se le dirá a Clara si vuelve"},
+  {"para": "c13p007", "act": "opens", "what": "la niña del cristal y lo que va a pasar dentro de veintiséis años"},
+  {"para": "c13p009", "act": "opens", "what": "el impermeable en el pretil: 'alguien lo va a necesitar'"},
+  {"para": "c13p011", "act": "opens", "what": "la conversación con Inés al salir a las nueve: 'no vamos a hablar de ello, o sí'"}
+ ],
+ "unshown": [
+  {"para": "c13p003", "what": "la muerte del narrador (agua, frío, no saber dónde está arriba)"},
+  {"para": "c13p003", "what": "el momento en que Inés le enseñó el reloj en la tercera farola"},
+  {"para": "c13p008", "what": "la escena del granero y lo que pasó allí con el crío"},
+  {"para": "c13p002", "what": "lo que la abuela dijo antes sobre el río (sólo se cita)"}
+ ],
+ "voice": [
+  {"who": "el narrador", "traits": "frases cortas, paratácticas, sin subordinación; tics ('A ver.', 'Punto.', 'Cuento, para no pensar.'); se corrige ('Si vuelvo.')"},
+  {"who": "Inés", "traits": "no habla en el capítulo; se la describe como alguien que no paga por adelantado"},
+  {"who": "la abuela", "traits": "dicho popular y campechano: 'el río las cuentas las lleva justas'"},
+  {"who": "la niña del cristal", "traits": "no habla; sólo se la ve con la frente en el cristal"}
+ ],
+ "draft": [
+  {"para": "c13p007", "what": "'Quedarse arriba y no corras... ni a lo que vas a venir tú dentro de veintiséis años': frase larga y sin verbo claro en el último tramo; puede estar cortada o sin revisar"},
+  {"para": "c13p006", "what": "'A las veintiséis vueltas no había carretera nueva': frase aislada, sin sujeto ni contexto; puede ser una frase pendiente de desarrollar"}
+ ],
+ "oddities": [
+  {"para": "c13p007", "what": "'la niña' se usa para la niña del cristal (en la escena de la tercera farola) y para Remedios (c13p008: 'mi niña'). Un lector o un índice puede confundir la niña de la ventana con Remedios"},
+  {"para": "c13p007", "what": "'la tercera farola, que entonces era la única': en ch11 la tercera farola es una de varias, lo que contradice que 'entonces era la única'"},
+  {"para": "c13p005", "what": "'mientras dormía en mi sofá, le quité el reloj del cuello': no queda claro si el 'le' es el propio narrador o otra persona"},
+  {"para": "c13p010", "what": "'Seguía dormida. Se había tapado con mi chaqueta': no dice quién duerme (¿Clara?, ¿Inés?, ¿la niña?)"},
+  {"para": "c13p008", "what": "el padre 'mira el reloj' al pasar, pero el reloj lo tiene el narrador: contradicción o rebobinado que el índice debe anotar"},
+  {"para": "c13p001", "what": "'ayer me dio un pañuelo verde para que se lo mande a la Francesa': no se sabe si 'se lo' es a Inés o a la Francesa"},
+  {"para": "c13p003", "what": "el narrador dice 'Ella cree que es la única fisura y no lo es': el antecedente de 'ella' no se identifica en el capítulo"},
+  {"para": "c13p003", "what": "el narrador sostiene que estuvo muerto, pero en c13p010 vuelve a casa al amanecer y en c13p011 se anticipa a Inés: el estado del narrador (vivo, muerto o en bucle) no se resuelve"}
+ ]}

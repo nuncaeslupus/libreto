@@ -83,3 +83,109 @@ Run 1 proposed next: a long Spanish novel (e.g. *Marianela*, 50k words, in liter
 longer one), 20+ planted errors of more kinds (dates, causes, places, relations), 40
 questions, and a blind test where the writer judges pairs of answers without knowing which
 came from the Index.
+
+## Pipeline v2: find every contradiction (2026-12-28)
+
+The owner asked for contradictions to be found by asking for all of them, not by
+targeted questions, with a meta-index if needed. v2 does that:
+
+```
+# layer 1: one small-model call per chapter with claims-step.md -> WORK/claims/chNN.json
+python3 meta.py WORK cast          # -> cast-input.json
+# layer 2: one large-model call with resolve-step.md -> resolution.json (one cast for the book)
+python3 meta.py WORK dossiers      # -> dossiers/*.md (one per entity + tiempo-y-cifras), sweep-batches.json
+# layer 2: one large-model call per batch with sweep-step.md -> sweep/bN.json
+python3 score_contra.py WORK WORK/sweep/*.json
+# layer 2, once: reading-step.md -> reading.md (interpretive notes), served by `ix.py WORK reading`
+```
+
+Each dossier opens with "Same topic in different chapters": groups of paragraphs whose
+claims share a rare word, found by code, so the model compares those first.
+
+| Run | Book | Planted found | Traps flagged | Other flags |
+|-----|------|---------------|---------------|-------------|
+| v1 (join + judge) | El maestrante | 5/20 | 0/3 | 0 |
+| v2, 60k batches | El maestrante | 17/20 | 0/3 | 1 (possible real slip, unchecked) |
+| v2, 60k batches, held out | La Montálvez (Pereda, 109k words, new examiner) | 7/20 | 0/3 | 0 |
+| v2 + topic groups, 30k batches | La Montálvez | 12/20 | 0/3 | 0 |
+| whole book in one call (run 2) | El maestrante | 19/20 | 0/3 | 0 |
+
+**Read these numbers with care.** The v2 prompts used for El maestrante had examples
+taken from its own planted contradictions (an eye colour, an order's cross, "thirty
+years", a native town, an only child), so its 17/20 is inflated. The clean figure is the
+held-out first pass on La Montálvez, 7/20; its 12/20 was reached after looking at that
+book's misses, so it is no longer held out. The sweep prompt also named the answer of one
+El maestrante trap (hair that grows back), so its 0/3 traps flagged is inflated too. The
+examples are now generic.
+
+The La Montálvez misses (`run3/`): 3 planted sentences were never extracted (claims were
+made three chapters per call, a lighter density than run 2), 2 sit under a different
+entity than the fact they break (the title "la marquesa" names two women), and 3 were in
+a dossier but the sweep let them pass (gold against white spectacles, a portrait's size).
+Lessons: one chapter per call; a title held by several people must be resolved per
+scene; the sweep is the cost (about 10 large-model calls of 30k characters for a
+110k-word novel).
+
+**Interpretive questions** (`run2/v2/`): 12 questions of a "comentario de texto" (themes,
+narrator, structure, symbols, irony, the ending), each with a rubric written before the
+run. The Index answered from `reading.md` plus the commands (36 calls, about 22k tokens
+for all 12); the baseline read the whole book for each. Blind grader: Index 97, whole
+book 95; preferred 6 times each.
+
+The step prompts name `<repo>/spikes/index-poc/ix.py`: replace `<repo>` with the path
+of this repository. `ix.py WORK paragraphs` needs `WORK/book/`; the `runN/results` folders
+keep only the outputs, so rebuild it first: runs 4 and 5 ship `runN/book/`; for runs 2
+and 3 run `prepare.py <source text> WORK runN/seeds-planned.json` on the GITenberg copy of
+the novel (seed mode splits on roman-numeral chapter lines and has no fixed count).
+
+## Run 4: a trap novel for the hard cases (2026-12-28)
+
+`hard-cases.md` lists what a half-written manuscript throws at the Index (flashbacks,
+dreams and fears, aliases, identity reveals, two versions of a chapter, two endings, a
+missing chapter, open threads, typos, writer's notes, a POV or voice slip, knowledge a
+character cannot have yet). `run4/book/` is a short original novel (14 chapters, 10k
+words, written for this test) with 48 of them planted and an answer key (`run4/key.json`).
+
+```
+python3 checks.py WORK            # layer 0: writer's notes, repeated paragraphs, name typos
+# layer 1, per chapter: claims-step.md and structure-step.md -> claims/, structure/
+# meta.py cast, resolve-step.md, meta.py dossiers, sweep-step.md (as in v2)
+# layer 2, once: story-step.md -> story.json (timeline in story order, versions, modes,
+#   identities with every name and reveal, reinterpretations, threads, chapter notes,
+#   portraits of the main characters, and every issue sorted by kind and importance)
+python3 ix.py WORK who "la mujer del abrigo verde"   # one call: portrait, names, reveals, issues
+python3 ix.py WORK story timeline|issues|notes c01 ...
+```
+
+Blind grader against the key: **41 found, 2 partial, 4 missed, 1 false alarm**; the story
+order of all 14 chapters exact (versions and endings side by side, one chapter outside
+the line). By case: everything found for flashbacks, lies, aliases, reveals, open threads,
+typos, notes, repeats, POV and voice, contradictions, impossible spans, parallel scenes
+and reinterpretations. Weak: knowledge (2/5: a character acting on what he cannot know
+yet), the missing chapter (0/1), one hypothesis not marked as such, one ambiguous name.
+Caveats: the novel and its key were written by the same model family that reads it, and
+the structure and story prompts used in this run carried several of its own answers (a
+time anchor, the woman in the green coat and her reveal, the chapter numbers of its two
+versions, "c01 happens after c05", a dream chapter's number, its version and ending
+headings, its shared title), so 41/48, the exact story order and the versions result are
+inflated, in both `results/` and `results-b/`. Those examples are now placeholders (cNN,
+cMM, invented names); run 5 did not share them.
+
+After run 4, `story-step.md` got four explicit checks (knowledge in story order, unshown
+references, mode leaks, shared names). On the same novel (`run4/results-b/`): 39 found,
+4 partial, 5 missed, 0 false alarms on the key, 5 extra issues judged false; the missing
+chapter was now found, knowledge stayed at 2/5. The totals moved within run-to-run noise.
+This rerun is contaminated as well: check 4 quoted the novel's own shared names (its two
+people with one first name and its title), which the key scores.
+
+## Run 5: a second trap novel, held out (2026-12-28)
+
+`run5/book/`: a new original novel (14 chapters, 9k words; two narrators, a journey back
+in time that leaves two versions of the past), with 35 scored entries (3 of them traps), written
+after the steps were fixed. The steps' examples did not come from this novel. Same pipeline, nothing tuned for it.
+
+Blind grader: **29 found, 4 partial, 1 missed, 1 false alarm**; story order 88 of 89
+chapter pairs right; 7 extra issues, 3 of them real problems the key did not list, 4
+false. Not found in full: a title passing to an heir, an open thread, a reinterpretation and
+one trap (partial); one name typo (missed); one trap flagged as an error (the false
+alarm).

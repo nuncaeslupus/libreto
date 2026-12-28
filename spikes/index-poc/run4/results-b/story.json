@@ -1,0 +1,932 @@
+{
+ "timeline": [
+  {
+   "chapter": "c02",
+   "when": "Tres días antes del incendio, un miércoles",
+   "why": "c02p001 lo dice; el plazo de Arrieta es el sábado (c02p024)"
+  },
+  {
+   "chapter": "c06",
+   "when": "La víspera del incendio, viernes",
+   "why": "c06p001; anuncian el cambio de hora para la noche siguiente (c06p003)"
+  },
+  {
+   "chapter": "c11",
+   "when": "La otra orilla: desde el sábado en que la conservera no arde hasta mayo (realidad alternativa, se separa aquí)",
+   "why": "c11p002 el sábado Tomás devuelve el sobre; no hay bidones ni incendio"
+  },
+  {
+   "chapter": "c03",
+   "when": "Dos días después del incendio (cuenta la noche del sábado al domingo)",
+   "why": "c03p001"
+  },
+  {
+   "chapter": "c04",
+   "when": "El tercer día desde el incendio",
+   "why": "c04p001"
+  },
+  {
+   "chapter": "c05",
+   "when": "Cinco días después del incendio",
+   "why": "c05p001"
+  },
+  {
+   "chapter": "c01",
+   "when": "Doce días después del incendio",
+   "why": "c01p003"
+  },
+  {
+   "chapter": "c07",
+   "when": "Han pasado catorce días",
+   "why": "c07p001, ficha de la puerta"
+  },
+  {
+   "chapter": "c08",
+   "when": "Dieciséis días después del incendio (versión del espigón)",
+   "why": "c08p001"
+  },
+  {
+   "chapter": "c09",
+   "when": "Dieciséis días después del incendio (versión del cementerio)",
+   "why": "c09p002"
+  },
+  {
+   "chapter": "c10",
+   "when": "A los veinte días del incendio",
+   "why": "c10p001"
+  },
+  {
+   "chapter": "c12",
+   "when": "La noche del vigésimo segundo día hasta las ocho de la mañana siguiente",
+   "why": "c12p001, c12p017"
+  },
+  {
+   "chapter": "c13",
+   "when": "El día veintitrés, a las diez, en el juzgado (Final A)",
+   "why": "c13p001"
+  },
+  {
+   "chapter": "c14",
+   "when": "El día veintitrés, de las nueve y media a las doce, en casa (Final B)",
+   "why": "c14p001, c14p017"
+  }
+ ],
+ "versions": [
+  {
+   "chapters": [
+    "c08",
+    "c09"
+   ],
+   "what": "Dos versiones de la escena del día 16 en que Clara confronta a Rafa: espigón (c08) o cementerio (c09). El autor no ha decidido (c09p001)."
+  },
+  {
+   "chapters": [
+    "c13",
+    "c14"
+   ],
+   "what": "Dos finales alternativos del día 23: Final A (Tomás y Julia declaran, detienen a Rafa) y Final B (Tomás quema cuaderno y fichas y decide olvidar)."
+  },
+  {
+   "chapters": [
+    "c11"
+   ],
+   "what": "Realidad que se separa de la línea principal (c02-c10, c12-c14): en 'la otra orilla' Tomás devuelve el sobre, no hay incendio y Julia se casa en mayo."
+  }
+ ],
+ "modes": [
+  {
+   "paras": "c03p006-c03p028",
+   "mode": "told",
+   "what": "Relato de Fermín sobre la noche del sábado; no vio el piso de arriba"
+  },
+  {
+   "paras": "c04p013",
+   "mode": "dream",
+   "what": "Sueño de Tomás: despacho, revólver, latas humeantes y 'Rafa lo hizo'"
+  },
+  {
+   "paras": "c06p003",
+   "mode": "memory",
+   "what": "Sara recuerda que su padre no atrasaba los relojes"
+  },
+  {
+   "paras": "c06p004",
+   "mode": "fear",
+   "what": "Sara imagina a Rafa entrando en El Faro con el encendedor; no ocurre (c06p005)"
+  },
+  {
+   "paras": "c06p006-c06p008",
+   "mode": "told",
+   "what": "Carta de Sara a su padre, que no piensa enviar"
+  },
+  {
+   "paras": "c06p009-c06p010",
+   "mode": "memory",
+   "what": "La visita del perito esa tarde"
+  },
+  {
+   "paras": "c07p009-c07p013",
+   "mode": "told",
+   "what": "Tomás declara como real la escena que soñó en c04p013"
+  },
+  {
+   "paras": "c07p022-c07p023",
+   "mode": "memory",
+   "what": "Fogonazo: puerta de chapa, lana mojada, pelo quemado"
+  },
+  {
+   "paras": "c08p012-c08p018",
+   "mode": "told",
+   "what": "Versión de Rafa sobre el plan del padre y la mujer del abrigo"
+  },
+  {
+   "paras": "c09p002-c09p033",
+   "mode": "alternate",
+   "what": "Versión alternativa del capítulo 8"
+  },
+  {
+   "paras": "c11p001-c11p016",
+   "mode": "alternate",
+   "what": "La otra orilla: no hay incendio"
+  },
+  {
+   "paras": "c12p004-c12p016",
+   "mode": "told",
+   "what": "Julia cuenta la noche del incendio"
+  },
+  {
+   "paras": "c12p020",
+   "mode": "memory",
+   "what": "Tomás recuerda a Julia en el espigón: recuerdo de la otra orilla, no de esta"
+  },
+  {
+   "paras": "c13p001-c13p021",
+   "mode": "alternate",
+   "what": "Final A"
+  },
+  {
+   "paras": "c14p001-c14p017",
+   "mode": "alternate",
+   "what": "Final B"
+  },
+  {
+   "paras": "c14p007",
+   "mode": "imagined",
+   "what": "Tomás imagina que se lo explica a Nuria de mayor"
+  }
+ ],
+ "identities": [
+  {
+   "entity": "julia-arrieta",
+   "names": [
+    {
+     "name": "la mujer del abrigo verde",
+     "from": "c01p005"
+    },
+    {
+     "name": "Sara",
+     "from": "c01p002"
+    },
+    {
+     "name": "la hija de Evaristo (sin nombre)",
+     "from": "c02p008"
+    },
+    {
+     "name": "Julia",
+     "from": "c05p019"
+    },
+    {
+     "name": "J.",
+     "from": "c06p007"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c06p007",
+     "what": "Sara firma 'Tu hija, J.': es hija de Evaristo Arrieta"
+    },
+    {
+     "para": "c06p012",
+     "what": "Sara viste el abrigo verde de su madre: es 'la mujer del abrigo verde'"
+    },
+    {
+     "para": "c07p002",
+     "what": "El narrador llama Julia a Sara"
+    },
+    {
+     "para": "c12p006",
+     "what": "Julia cuenta que subió al almacén la noche del incendio"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "lector",
+     "from": "c06p007"
+    },
+    {
+     "who": "Tomás Ibarra",
+     "from": "c12p004"
+    },
+    {
+     "who": "Clara Montes",
+     "from": "c12p017"
+    },
+    {
+     "who": "la jueza",
+     "from": "c13p007"
+    },
+    {
+     "who": "Evaristo Arrieta (solo en la otra orilla)",
+     "from": "c11p004"
+    }
+   ]
+  },
+  {
+   "entity": "rafa-arrieta",
+   "names": [
+    {
+     "name": "Rafa",
+     "from": "c01p002"
+    },
+    {
+     "name": "Patrón (tras morir su padre)",
+     "from": "c05p007"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "rafa-ochoa",
+   "names": [
+    {
+     "name": "Rafa, el del taxi",
+     "from": "c03p010"
+    },
+    {
+     "name": "Rafa Ochoa",
+     "from": "c10p008"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c10p008",
+     "what": "El 'Rafa' que esperaba en el muelle es el taxista, no Rafa Arrieta"
+    }
+   ],
+   "knowers": []
+  },
+  {
+   "entity": "evaristo-arrieta",
+   "names": [
+    {
+     "name": "Evaristo Arrieta",
+     "from": "c01p012"
+    },
+    {
+     "name": "el Patrón (en vida)",
+     "from": "c02p005"
+    },
+    {
+     "name": "el viejo",
+     "from": "c01p012"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "tomas-ibarra",
+   "names": [
+    {
+     "name": "Tomás Ibarra",
+     "from": "c02p001"
+    },
+    {
+     "name": "el perito / perito",
+     "from": "c01p017"
+    },
+    {
+     "name": "el del seguro",
+     "from": "c03p008"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c05p020",
+     "what": "El perito herido en el muelle es Tomás Ibarra"
+    }
+   ],
+   "knowers": []
+  },
+  {
+   "entity": "fermin",
+   "names": [
+    {
+     "name": "Fermín",
+     "from": "c02p003"
+    },
+    {
+     "name": "el viejo (uso ambiguo con Evaristo)",
+     "from": "c02p003"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "clara-montes",
+   "names": [
+    {
+     "name": "Clara Montes",
+     "from": "c03p001"
+    },
+    {
+     "name": "la subinspectora Montes",
+     "from": "c11p007"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  }
+ ],
+ "reinterpretations": [
+  {
+   "reveal": "c06p007",
+   "rereads": [
+    "c01p007",
+    "c01p012",
+    "c02p008",
+    "c02p011",
+    "c05p019"
+   ],
+   "what": "Sara es la hija que se fue: la taza y el encierro al ver la noticia son duelo; la muchacha de la foto es ella."
+  },
+  {
+   "reveal": "c12p006",
+   "rereads": [
+    "c01p005",
+    "c01p015",
+    "c03p024",
+    "c04p016",
+    "c08p018",
+    "c08p025"
+   ],
+   "what": "La mujer del abrigo verde es Julia: tapaba el abrigo del perchero, arrastró a Tomás, fue a verlo al hospital."
+  },
+  {
+   "reveal": "c03p019",
+   "rereads": [
+    "c03p016",
+    "c03p024"
+   ],
+   "what": "Por el cambio de hora hay casi una hora entre el portazo y el fuego."
+  },
+  {
+   "reveal": "c04p013",
+   "rereads": [
+    "c07p009",
+    "c07p012",
+    "c07p014"
+   ],
+   "what": "Lo que Tomás declara como recuerdo es el sueño del hospital; la acusación que 'dijo Arrieta' no es prueba."
+  },
+  {
+   "reveal": "c10p012",
+   "rereads": [
+    "c02p025",
+    "c05p003",
+    "c10p021"
+   ],
+   "what": "Tomás subió el sábado a devolver el sobre, no a cobrar ni a firmar."
+  },
+  {
+   "reveal": "c12p008",
+   "rereads": [
+    "c05p021",
+    "c07p022"
+   ],
+   "what": "Rafa sabía lo de la llave inglesa porque fue él quien golpeó; la puerta y el pelo quemado son el rescate."
+  },
+  {
+   "reveal": "c08p001",
+   "rereads": [
+    "c05p012",
+    "c05p013"
+   ],
+   "what": "La coartada de Bilbao era falsa."
+  }
+ ],
+ "threads": [
+  {
+   "what": "No hablar con Rafa",
+   "opened": "c01p002",
+   "closed": "c14p005"
+  },
+  {
+   "what": "Llamar a Nuria el domingo",
+   "opened": "c01p004",
+   "closed": null
+  },
+  {
+   "what": "Quién es la mujer del abrigo verde",
+   "opened": "c01p005",
+   "closed": "c12p006"
+  },
+  {
+   "what": "La quemadura en la muñeca de Sara",
+   "opened": "c01p011",
+   "closed": null
+  },
+  {
+   "what": "El sobre marrón y su dinero",
+   "opened": "c02p025",
+   "closed": "c13p001"
+  },
+  {
+   "what": "El revólver del cajón",
+   "opened": "c02p012",
+   "closed": null
+  },
+  {
+   "what": "El encendedor E. A. y la huella parcial",
+   "opened": "c02p016",
+   "closed": "c13p010"
+  },
+  {
+   "what": "El cambio de hora",
+   "opened": "c03p018",
+   "closed": "c13p011"
+  },
+  {
+   "what": "La promesa del faro de Punta Sable",
+   "opened": "c04p015",
+   "closed": null
+  },
+  {
+   "what": "La coartada de Rafa en Bilbao",
+   "opened": "c05p012",
+   "closed": "c08p001"
+  },
+  {
+   "what": "La carta de Sara a su padre",
+   "opened": "c06p006",
+   "closed": null
+  },
+  {
+   "what": "El grupo electrógeno de la barca (versión cementerio)",
+   "opened": "c09p015",
+   "closed": null
+  },
+  {
+   "what": "La figura del paraguas (versión cementerio)",
+   "opened": "c09p025",
+   "closed": null
+  },
+  {
+   "what": "Qué le pasará a Tomás tras la imputación",
+   "opened": "c13p014",
+   "closed": null
+  },
+  {
+   "what": "Quién llama al timbre (Final B)",
+   "opened": "c14p017",
+   "closed": null
+  }
+ ],
+ "chapter_notes": [
+  {
+   "chapter": "c01",
+   "notes": [
+    "Ocurre 12 días después del incendio, después de c02-c06 aunque se lee primero.",
+    "Tomás no sabe que Sara es Julia Arrieta, ni que ella le salvó; no sabe tampoco por qué dice la ficha que no hable con Rafa."
+   ]
+  },
+  {
+   "chapter": "c02",
+   "notes": [
+    "Salto atrás: tres días antes del incendio.",
+    "La muchacha de la foto es Julia/Sara; el texto aún no lo dice."
+   ]
+  },
+  {
+   "chapter": "c03",
+   "notes": [
+    "'El del seguro' es Tomás; 'Rafa, el del taxi' no es Rafa Arrieta; 'el Patrón' es Evaristo.",
+    "Las dos 'dos y media' son horas distintas por el cambio de hora."
+   ]
+  },
+  {
+   "chapter": "c04",
+   "notes": [
+    "El sueño de c04p013 no es un recuerdo.",
+    "La chica de pelo corto es Julia/Sara."
+   ]
+  },
+  {
+   "chapter": "c05",
+   "notes": [
+    "'Patrón' es ya Rafa Arrieta. Clara aún no sabe que la coartada de Bilbao es falsa ni quién es la mujer del abrigo."
+   ]
+  },
+  {
+   "chapter": "c06",
+   "notes": [
+    "Ocurre antes del incendio, antes que c01, c03, c04 y c05.",
+    "La llegada de Rafa (c06p004) es un miedo, no ocurre."
+   ]
+  },
+  {
+   "chapter": "c07",
+   "notes": [
+    "Lo que Tomás atribuye a Arrieta viene del sueño de c04p013."
+   ]
+  },
+  {
+   "chapter": "c08",
+   "notes": [
+    "Versión alternativa de c09: no ocurren las dos.",
+    "La camarera que baja la persiana es Sara/Julia."
+   ]
+  },
+  {
+   "chapter": "c09",
+   "notes": [
+    "Versión alternativa de c08: no ocurren las dos."
+   ]
+  },
+  {
+   "chapter": "c10",
+   "notes": [
+    "'Rafa' y 'Rafa Ochoa' son el taxista; 'el Patrón' es aquí Evaristo."
+   ]
+  },
+  {
+   "chapter": "c11",
+   "notes": [
+    "No es la continuación de c10: es otra realidad, sin incendio. Nada de aquí es un hecho de la línea principal."
+   ]
+  },
+  {
+   "chapter": "c12",
+   "notes": [
+    "Sigue a c10 en la línea principal. El recuerdo de c12p020 pertenece a c11, no a lo vivido."
+   ]
+  },
+  {
+   "chapter": "c13",
+   "notes": [
+    "Final A: no sigue a c14 ni c14 a él."
+   ]
+  },
+  {
+   "chapter": "c14",
+   "notes": [
+    "Final B: alternativa a c13, no su continuación."
+   ]
+  }
+ ],
+ "portraits": [
+  {
+   "entity": "tomas-ibarra",
+   "text": "Tomás Ibarra, perito de seguros zurdo, padre de Nuria. Le llaman 'el perito', 'el del seguro', 'Zurdo'. Arrieta intenta sobornarlo para certificar maquinaria inexistente (c02). La noche del incendio sube a devolver el sobre (c10p012), recibe un golpe de Rafa y Julia lo arrastra fuera (c12p008). Desde entonces pierde cada día al dormir (c04p004) y vive de fichas y cuaderno. Toma café con Sara sin saber quién es; lo descubre en c12. En el Final A declara; en el Final B quema sus notas."
+  },
+  {
+   "entity": "julia-arrieta",
+   "text": "Julia Arrieta, que vive en Puerto Vela como Sara, camarera de El Faro que dice ser de Zamora. Hija de Evaristo y hermana de Rafa; se fue hace doce años con el abrigo verde de su madre y volvió hace seis meses (c06). Es 'la mujer del abrigo verde': la noche del incendio sube a frenar a su padre, se reconoce en ella la muchacha de la foto y saca a Tomás (c12p006-c12p008). Lo visita en el hospital (c04p016) y calla durante semanas. En la otra orilla envía la carta y se casa."
+  },
+  {
+   "entity": "rafa-arrieta",
+   "text": "Rafa Arrieta, hijo de Evaristo y hermano de Julia; hereda el apodo 'Patrón' (c05p007). Dice que la noche del incendio estaba en Bilbao (c05p012), pero la gasolinera lo graba a las 23:47 con una garrafa (c08p001). Según Julia, golpea a Tomás con una llave inglesa (c12p008). Su relato cambia según la versión (c08 o c09). Lo detienen en el Final A (c13p009). No confundir con Rafa Ochoa, el taxista."
+  },
+  {
+   "entity": "evaristo-arrieta",
+   "text": "Evaristo Arrieta, 'el Patrón', dueño de la conservera, padre de Julia y Rafa. Arruinado, planea quemar el almacén viejo para cobrar la póliza y soborna al perito (c02, c08p012, c12p013). Lleva un encendedor de plata E. A. Muere en el incendio (c03p001); lo entierran a los 16 días (c09). En la otra orilla vive, acepta la devolución del sobre y recupera a su hija (c11)."
+  },
+  {
+   "entity": "clara-montes",
+   "text": "Clara Montes, subinspectora que investiga el incendio, embarazada (c03p004, c05p010). Interroga a Fermín, Rafa y el taxista, pide pruebas de la coartada y reconstruye la noche. Sabe quién es Julia al final (c12p017). Firma el atestado en el Final A (c13p012). Los datos de su embarazo y su hijo no cuadran."
+  }
+ ],
+ "issues": [
+  {
+   "kind": "version",
+   "importance": "high",
+   "paras": [
+    "c09p001",
+    "c08p001",
+    "c09p002"
+   ],
+   "what": "Hay dos versiones de la escena del día 16 (espigón y cementerio): decide cuál queda y ajusta lo que depende de ella.",
+   "why": "La nota del autor lo pide. Difieren en lo que Rafa admite (hora en que se fue, c08p018 frente a c09p013) y en el estado de la huella (c08p002 analizada, c09p003 pendiente)."
+  },
+  {
+   "kind": "ending",
+   "importance": "high",
+   "paras": [
+    "c13p001",
+    "c14p001",
+    "c14p002"
+   ],
+   "what": "Hay dos finales (A y B) sin decidir cuál se queda.",
+   "why": "Los dos ocurren el día 23 y son incompatibles: juzgado a las diez frente a en casa esperando a Clara hasta las doce."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c07p016",
+    "c07p017",
+    "c08p001"
+   ],
+   "what": "Tomás afirma que Rafa echaba gasolina a las 23:47, encapuchado y pagando en efectivo, dos días antes de que llegue la grabación.",
+   "why": "No hay escena en que lo vea, ni podría retenerlo; él mismo dice no tener la hora. La grabación llega el día 16 (c08p001)."
+  },
+  {
+   "kind": "mode-leak",
+   "importance": "high",
+   "paras": [
+    "c04p013",
+    "c07p009",
+    "c07p012",
+    "c07p014"
+   ],
+   "what": "Tomás declara a la policía como hecho lo que soñó en el hospital ('Rafa lo hizo'). ¿Es intencionado y lo descubrirá alguien?",
+   "why": "El revólver, la gorra en el flexo, las latas y la frase son del sueño; ningún capítulo lo aclara."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c01p007",
+    "c02p011",
+    "c12p013"
+   ],
+   "what": "Los ojos de Sara/Julia son verdes y después negros.",
+   "why": "c01p007 'verdes, muy claros'; c02p011 verdes; c12p013 'sus ojos negros'."
+  },
+  {
+   "kind": "time",
+   "importance": "high",
+   "paras": [
+    "c05p010",
+    "c05p031",
+    "c08p022",
+    "c12p017"
+   ],
+   "what": "El embarazo de Clara no cabe: de tres meses el día 5 y con un niño de dos meses el día 22.",
+   "why": "Además da patadas el día 16. c09p028 y c14p002 dependen de cuál sea el estado correcto."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c01p004",
+    "c10p025"
+   ],
+   "what": "Nuria tiene nueve años y luego catorce.",
+   "why": "Mismo tiempo de la historia, menos de dos semanas de diferencia."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "high",
+   "paras": [
+    "c12p021"
+   ],
+   "what": "Falta la parte en que Julia habla de la carta: ¿llegó a dársela al padre?",
+   "why": "Nota '[XXX ...]' dentro del texto."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "high",
+   "paras": [
+    "c09p001"
+   ],
+   "what": "Quitar la nota sobre qué versión dejar.",
+   "why": "Nota de trabajo dentro del manuscrito."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "medium",
+   "paras": [
+    "c10p019"
+   ],
+   "what": "Resolver el TODO del autobús o el tren y quitarlo.",
+   "why": "Afecta también a c10p017 ('el autobús de las dos')."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c08p002"
+   ],
+   "what": "Clara va a Madrid (600 km) y vuelve entre las nueve y las once.",
+   "why": "Unos 1.200 km en menos de dos horas."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c12p018",
+    "c02p001",
+    "c03p001"
+   ],
+   "what": "Julia habla de 'aquel martes', pero el incendio fue un sábado.",
+   "why": "c02 es miércoles, tres días antes; c03 sitúa los cuerpos el domingo."
+  },
+  {
+   "kind": "repeat",
+   "importance": "high",
+   "paras": [
+    "c07p022",
+    "c07p023"
+   ],
+   "what": "El mismo párrafo aparece dos veces.",
+   "why": "Texto idéntico."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c07p022",
+    "c07p023"
+   ],
+   "what": "'havía' por 'había'.",
+   "why": "Error de ortografía (también en la copia repetida)."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c05p031"
+   ],
+   "what": "'Arrietta' por 'Arrieta'.",
+   "why": "Una vez frente a 22."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c10p020",
+    "c10p026"
+   ],
+   "what": "'Vidla' por 'Vidal'.",
+   "why": "La doctora es Irene Vidal en el resto."
+  },
+  {
+   "kind": "identity",
+   "importance": "medium",
+   "paras": [
+    "c03p010",
+    "c10p008",
+    "c10p009"
+   ],
+   "what": "Hay dos Rafa (Arrieta y el taxista); en las escenas del taxi un 'Rafa' suelto se lee fácilmente como el hijo.",
+   "why": "c10p008 lo aclara con una pregunta, pero c01p002 ('No hables con Rafa') y c10p009 usan el nombre solo; confirmar que la ambigüedad es buscada."
+  },
+  {
+   "kind": "identity",
+   "importance": "low",
+   "paras": [
+    "c07p002"
+   ],
+   "what": "Tomás llama Sara y, en la frase siguiente, Julia, cuando aún no sabe que es Julia.",
+   "why": "Lo descubre en c12; además la frase mezcla 'me trae' antes de sentarse con 'dejó el vaso'."
+  },
+  {
+   "kind": "voice",
+   "importance": "medium",
+   "paras": [
+    "c10p004",
+    "c10p007",
+    "c03p006"
+   ],
+   "what": "Fermín habla de pronto como un informe ('discrepancias significativas', 'de forma objetiva') y tutea a Clara.",
+   "why": "En c03 habla con refranes, 'criatura', 'digo yo' y de usted."
+  },
+  {
+   "kind": "pov",
+   "importance": "medium",
+   "paras": [
+    "c10p017"
+   ],
+   "what": "El punto de vista salta de Clara a la cabeza del taxista.",
+   "why": "'Rafa Ochoa escupió una cáscara y pensó que aquella chica tenía mala cara'."
+  },
+  {
+   "kind": "pov",
+   "importance": "low",
+   "paras": [
+    "c08p025"
+   ],
+   "what": "En una escena desde Clara se narra lo que la camarera ve al levantar la cabeza.",
+   "why": "'vio a Rafa al final del espigón'; revisar si Clara puede observarlo así."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c04p004",
+    "c04p020",
+    "c12p003"
+   ],
+   "what": "La doctora dice que lo anterior al golpe está intacto, pero Tomás no recuerda nada del sábado ni casi nada desde el miércoles.",
+   "why": "Puede ser amnesia retrógrada, pero el texto no lo explica."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c01p005",
+    "c03p024",
+    "c12p008"
+   ],
+   "what": "La ficha dice que la mujer del abrigo salió antes que las llamas; Fermín la vio salir cuando ya ardía.",
+   "why": "c03p024 'La segunda vez, cuando ya ardía'."
+  },
+  {
+   "kind": "missing",
+   "importance": "medium",
+   "paras": [
+    "c04p015",
+    "c07p027",
+    "c10p032",
+    "c10p034"
+   ],
+   "what": "La noche del faro de Punta Sable y la promesa se citan y no se muestran ni se fechan.",
+   "why": "Clara pregunta '¿Qué noche?' y queda sin respuesta."
+  },
+  {
+   "kind": "thread",
+   "importance": "medium",
+   "paras": [
+    "c01p004",
+    "c10p025"
+   ],
+   "what": "La llamada a Nuria prometida para el domingo no se resuelve.",
+   "why": "Tomás la aplaza y no hay más."
+  },
+  {
+   "kind": "thread",
+   "importance": "medium",
+   "paras": [
+    "c06p007",
+    "c11p004",
+    "c12p021"
+   ],
+   "what": "La carta de Sara no tiene destino en la línea principal.",
+   "why": "Solo en la otra orilla se entrega."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c02p012"
+   ],
+   "what": "El revólver del cajón no vuelve a aparecer fuera del sueño.",
+   "why": "Arma presentada y no usada."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c01p011",
+    "c12p011"
+   ],
+   "what": "La quemadura de la muñeca de Sara nunca se explica expresamente.",
+   "why": "Tomás tacha la pregunta; Julia no la cuenta."
+  },
+  {
+   "kind": "mode-leak",
+   "importance": "low",
+   "paras": [
+    "c12p020",
+    "c11p006"
+   ],
+   "what": "Tomás recuerda el vestido amarillo y el espigón, que solo ocurren en la otra orilla. Confirma que es intencionado.",
+   "why": "'no había de dónde sacar aquel recuerdo'."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c09p025",
+    "c09p027",
+    "c05p030"
+   ],
+   "what": "En la versión del cementerio Rafa llama 'Mamá' a una figura viva, con su madre enterrada hace veinte años.",
+   "why": "Puede ser la impresión por el abrigo (como en c08p018), pero esta versión no lo dice."
+  },
+  {
+   "kind": "other",
+   "importance": "low",
+   "paras": [
+    "c10p001",
+    "c11p001",
+    "c12p001"
+   ],
+   "what": "Revisar la numeración y el formato de los títulos de capítulo al decidir las versiones.",
+   "why": "'8 (otra versión)', 'Capítulo 9', '10. La otra orilla', 'Capítulo 11', 'Final A/B'."
+  }
+ ]
+}

@@ -1,0 +1,2444 @@
+{
+ "entities": [
+  {
+   "id": "lancia",
+   "name": "Lancia",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "Lancia"
+    ],
+    [
+     "c02",
+     "Lancia"
+    ],
+    [
+     "c03",
+     "Lancia"
+    ],
+    [
+     "c04",
+     "Lancia"
+    ],
+    [
+     "c05",
+     "Lancia"
+    ],
+    [
+     "c07",
+     "Lancia"
+    ],
+    [
+     "c08",
+     "Lancia"
+    ],
+    [
+     "c09",
+     "Lancia"
+    ],
+    [
+     "c10",
+     "Lancia"
+    ],
+    [
+     "c11",
+     "Lancia"
+    ],
+    [
+     "c12",
+     "Lancia"
+    ],
+    [
+     "c13",
+     "Lancia"
+    ],
+    [
+     "c14",
+     "Lancia"
+    ]
+   ]
+  },
+  {
+   "id": "travesia-de-santa-barbara",
+   "name": "travesía de Santa Bárbara",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "travesía de Santa Bárbara"
+    ]
+   ]
+  },
+  {
+   "id": "calle-de-santa-lucia",
+   "name": "calle de Santa Lucía",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "calle de Santa Lucía"
+    ]
+   ]
+  },
+  {
+   "id": "palacio-de-quinones-de-leon",
+   "name": "Palacio de Quiñones de León",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "palacio de Quiñones de León"
+    ],
+    [
+     "c02",
+     "casa de Quiñones"
+    ],
+    [
+     "c03",
+     "casa de Quiñones"
+    ],
+    [
+     "c15",
+     "palacio de Quiñones"
+    ]
+   ]
+  },
+  {
+   "id": "iglesia-de-san-rafael",
+   "name": "iglesia de San Rafael",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "iglesia de San Rafael"
+    ],
+    [
+     "c03",
+     "iglesia de San Rafael"
+    ],
+    [
+     "c04",
+     "iglesia de San Rafael"
+    ],
+    [
+     "c07",
+     "iglesia de San Rafael"
+    ]
+   ]
+  },
+  {
+   "id": "salon-de-quinones",
+   "name": "salón de Quiñones",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "salón de Quiñones"
+    ]
+   ]
+  },
+  {
+   "id": "gabinete-de-quinones",
+   "name": "gabinete de Quiñones",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "gabinete de Quiñones"
+    ]
+   ]
+  },
+  {
+   "id": "luis-conde-de-onis",
+   "name": "Luis, conde de Onís",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Luis"
+    ],
+    [
+     "c02",
+     "conde de Onís"
+    ],
+    [
+     "c03",
+     "Luis"
+    ],
+    [
+     "c04",
+     "el conde de Onís"
+    ],
+    [
+     "c05",
+     "conde de Onís"
+    ],
+    [
+     "c05",
+     "Luis"
+    ],
+    [
+     "c06",
+     "conde de Onís"
+    ],
+    [
+     "c07",
+     "el conde"
+    ],
+    [
+     "c08",
+     "Luis"
+    ],
+    [
+     "c10",
+     "el conde de Onís"
+    ],
+    [
+     "c11",
+     "Luis"
+    ],
+    [
+     "c13",
+     "el conde de Onís"
+    ],
+    [
+     "c14",
+     "Luis"
+    ],
+    [
+     "c15",
+     "conde de Onís"
+    ]
+   ]
+  },
+  {
+   "id": "d-pedro-quinones-de-leon",
+   "name": "D. Pedro Quiñones de León",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Pedro Quiñones de León"
+    ],
+    [
+     "c02",
+     "D. Pedro de Quiñones"
+    ],
+    [
+     "c03",
+     "D. Pedro"
+    ],
+    [
+     "c04",
+     "D. Pedro Quiñones de León"
+    ],
+    [
+     "c06",
+     "don Pedro"
+    ],
+    [
+     "c08",
+     "D. Pedro Quiñones"
+    ],
+    [
+     "c10",
+     "D. Pedro de Quiñones"
+    ],
+    [
+     "c11",
+     "Quiñones"
+    ],
+    [
+     "c12",
+     "Pedro Quiñones"
+    ],
+    [
+     "c13",
+     "D. Pedro"
+    ],
+    [
+     "c14",
+     "D. Pedro"
+    ],
+    [
+     "c14",
+     "Quiñones"
+    ],
+    [
+     "c15",
+     "D. Pedro"
+    ]
+   ]
+  },
+  {
+   "id": "amalia",
+   "name": "Amalia",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Amalia"
+    ],
+    [
+     "c02",
+     "Amalia"
+    ],
+    [
+     "c03",
+     "Amalia"
+    ],
+    [
+     "c04",
+     "Amalia"
+    ],
+    [
+     "c06",
+     "Amalia"
+    ],
+    [
+     "c07",
+     "Amalia"
+    ],
+    [
+     "c08",
+     "Amalia"
+    ],
+    [
+     "c10",
+     "Amalia"
+    ],
+    [
+     "c11",
+     "Amalia"
+    ],
+    [
+     "c12",
+     "Amalia"
+    ],
+    [
+     "c13",
+     "Amalia"
+    ],
+    [
+     "c14",
+     "Amalia"
+    ],
+    [
+     "c15",
+     "Amalia"
+    ]
+   ]
+  },
+  {
+   "id": "maria-josefa-hevia",
+   "name": "María Josefa Hevia",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "María Josefa Hevia"
+    ],
+    [
+     "c02",
+     "María Josefa"
+    ],
+    [
+     "c04",
+     "María Josefa"
+    ],
+    [
+     "c06",
+     "María Josefa Hevia"
+    ],
+    [
+     "c07",
+     "María Josefa"
+    ],
+    [
+     "c08",
+     "María Josefa"
+    ],
+    [
+     "c10",
+     "María Josefa"
+    ],
+    [
+     "c11",
+     "María Josefa"
+    ],
+    [
+     "c13",
+     "María Josefa Hevia"
+    ],
+    [
+     "c15",
+     "María Josefa"
+    ]
+   ]
+  },
+  {
+   "id": "madre-de-maria-josefa",
+   "name": "madre de María Josefa",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "madre de María Josefa"
+    ]
+   ]
+  },
+  {
+   "id": "primera-esposa-de-pedro",
+   "name": "primera esposa de Pedro",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "primera esposa de Pedro"
+    ]
+   ]
+  },
+  {
+   "id": "paco-gomez",
+   "name": "Paco Gómez",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Paco Gómez"
+    ],
+    [
+     "c02",
+     "Paco Gómez"
+    ],
+    [
+     "c05",
+     "Paco Gómez"
+    ],
+    [
+     "c06",
+     "Paco Gómez"
+    ],
+    [
+     "c07",
+     "Paco Gómez"
+    ],
+    [
+     "c08",
+     "Paco Gómez"
+    ],
+    [
+     "c09",
+     "Paco Gómez"
+    ],
+    [
+     "c11",
+     "Paco Gómez"
+    ]
+   ]
+  },
+  {
+   "id": "manin",
+   "name": "Manín",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Manín"
+    ],
+    [
+     "c02",
+     "Manín"
+    ],
+    [
+     "c06",
+     "Manín"
+    ],
+    [
+     "c07",
+     "Manín"
+    ],
+    [
+     "c08",
+     "Manín"
+    ],
+    [
+     "c10",
+     "Manín"
+    ],
+    [
+     "c14",
+     "Manín"
+    ]
+   ]
+  },
+  {
+   "id": "saleta",
+   "name": "Saleta",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Saleta"
+    ],
+    [
+     "c02",
+     "Saleta"
+    ],
+    [
+     "c07",
+     "Saleta"
+    ],
+    [
+     "c08",
+     "Saleta"
+    ],
+    [
+     "c10",
+     "Saleta"
+    ],
+    [
+     "c15",
+     "Saleta"
+    ]
+   ]
+  },
+  {
+   "id": "jaime-moro",
+   "name": "Jaime Moro",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Jaime Moro"
+    ],
+    [
+     "c02",
+     "Moro"
+    ],
+    [
+     "c06",
+     "Jaime Moro"
+    ],
+    [
+     "c07",
+     "Jaime Moro"
+    ],
+    [
+     "c08",
+     "Jaime Moro"
+    ],
+    [
+     "c09",
+     "Jaime Moro"
+    ],
+    [
+     "c10",
+     "Moro"
+    ],
+    [
+     "c15",
+     "Jaime Moro"
+    ]
+   ]
+  },
+  {
+   "id": "d-enrique-valero",
+   "name": "D. Enrique Valero",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Enrique Valero"
+    ],
+    [
+     "c02",
+     "Valero"
+    ],
+    [
+     "c04",
+     "D. Enrique Valero"
+    ],
+    [
+     "c07",
+     "D. Enrique Valero"
+    ],
+    [
+     "c08",
+     "D. Enrique Valero"
+    ],
+    [
+     "c10",
+     "Valero"
+    ],
+    [
+     "c15",
+     "D. Enrique Valero"
+    ]
+   ]
+  },
+  {
+   "id": "d-juan-estrada-rosa",
+   "name": "D. Juan Estrada-Rosa",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Juan Estrada-Rosa"
+    ],
+    [
+     "c02",
+     "D. Juan Estrada-Rosa"
+    ],
+    [
+     "c05",
+     "D. Juan Estrada-Rosa"
+    ],
+    [
+     "c06",
+     "don Juan"
+    ],
+    [
+     "c07",
+     "D. Juan Estrada-Rosa"
+    ],
+    [
+     "c08",
+     "D. Juan Estrada-Rosa"
+    ],
+    [
+     "c09",
+     "D. Juan Estrada-Rosa"
+    ],
+    [
+     "c10",
+     "Estrada-Rosa"
+    ],
+    [
+     "c13",
+     "Estrada-Rosa"
+    ]
+   ]
+  },
+  {
+   "id": "d-a-maria-gayoso-condesa-de-onis",
+   "name": "D.ª María Gayoso, condesa de Onís",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "condesa de Onís"
+    ],
+    [
+     "c03",
+     "María Gayoso"
+    ],
+    [
+     "c04",
+     "la condesa"
+    ],
+    [
+     "c11",
+     "la señora condesa"
+    ],
+    [
+     "c13",
+     "D.ª Gertrudis"
+    ]
+   ]
+  },
+  {
+   "id": "rechila",
+   "name": "Rechila",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Rechila"
+    ]
+   ]
+  },
+  {
+   "id": "matalaoza",
+   "name": "Matalaoza",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Matalaoza"
+    ]
+   ]
+  },
+  {
+   "id": "baltasar-reinoso",
+   "name": "Baltasar Reinoso",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Baltasar Reinoso"
+    ]
+   ]
+  },
+  {
+   "id": "d-a-romana",
+   "name": "D.ª Romana",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "D.ª Romana"
+    ],
+    [
+     "c09",
+     "D.ª Romana"
+    ]
+   ]
+  },
+  {
+   "id": "dean-de-la-catedral",
+   "name": "deán de la catedral",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "deán de la catedral"
+    ]
+   ]
+  },
+  {
+   "id": "d-rafael",
+   "name": "D. Rafael",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "D. Rafael"
+    ]
+   ]
+  },
+  {
+   "id": "canastillo",
+   "name": "Canastillo",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "canastillo"
+    ],
+    [
+     "c02",
+     "el canasto"
+    ]
+   ]
+  },
+  {
+   "id": "talma-gris",
+   "name": "talma gris",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "talma gris"
+    ]
+   ]
+  },
+  {
+   "id": "piano",
+   "name": "piano",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "piano"
+    ]
+   ]
+  },
+  {
+   "id": "corona-de-rechila",
+   "name": "corona de Rechila",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "corona de Rechila"
+    ]
+   ]
+  },
+  {
+   "id": "noria",
+   "name": "noria",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "noria"
+    ]
+   ]
+  },
+  {
+   "id": "los-quinones",
+   "name": "Los Quiñones",
+   "kind": "group",
+   "members": [
+    [
+     "c01",
+     "familia Quiñones"
+    ],
+    [
+     "c13",
+     "los Quiñones"
+    ]
+   ]
+  },
+  {
+   "id": "d-cristobal-mateo",
+   "name": "D. Cristóbal Mateo",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "D. Cristóbal Mateo"
+    ],
+    [
+     "c05",
+     "D. Cristóbal"
+    ],
+    [
+     "c06",
+     "don Cristóbal"
+    ],
+    [
+     "c07",
+     "D. Cristóbal Mateo"
+    ],
+    [
+     "c08",
+     "Cristóbal Mateo"
+    ],
+    [
+     "c11",
+     "el Jubilado"
+    ],
+    [
+     "c13",
+     "el Jubilado"
+    ],
+    [
+     "c15",
+     "D. Cristóbal Mateo"
+    ]
+   ]
+  },
+  {
+   "id": "jovita-mateo",
+   "name": "Jovita Mateo",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Jovita"
+    ],
+    [
+     "c06",
+     "Jovita"
+    ],
+    [
+     "c07",
+     "Jovita"
+    ],
+    [
+     "c09",
+     "Jovita Mateo"
+    ],
+    [
+     "c11",
+     "Jovita"
+    ],
+    [
+     "c15",
+     "Jovita"
+    ]
+   ]
+  },
+  {
+   "id": "micaela",
+   "name": "Micaela",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Micaela"
+    ],
+    [
+     "c06",
+     "Micaela"
+    ],
+    [
+     "c07",
+     "Micaela"
+    ],
+    [
+     "c13",
+     "Micaela"
+    ]
+   ]
+  },
+  {
+   "id": "socorro",
+   "name": "Socorro",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Socorro"
+    ],
+    [
+     "c06",
+     "Socorro"
+    ],
+    [
+     "c07",
+     "Socorro"
+    ]
+   ]
+  },
+  {
+   "id": "emilita-mateo",
+   "name": "Emilita Mateo",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Emilita Mateo"
+    ],
+    [
+     "c05",
+     "Emilia"
+    ],
+    [
+     "c06",
+     "Emilita Mateo"
+    ],
+    [
+     "c07",
+     "Emilita"
+    ],
+    [
+     "c08",
+     "Emilita"
+    ],
+    [
+     "c10",
+     "Emilita Mateo"
+    ]
+   ]
+  },
+  {
+   "id": "las-cuatro-hijas",
+   "name": "las cuatro hijas",
+   "kind": "group",
+   "members": [
+    [
+     "c02",
+     "las cuatro hijas"
+    ]
+   ]
+  },
+  {
+   "id": "fernanda-estrada-rosa",
+   "name": "Fernanda Estrada-Rosa",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Fernanda Estrada-Rosa"
+    ],
+    [
+     "c04",
+     "Fernanda Estrada-Rosa"
+    ],
+    [
+     "c05",
+     "Fernanda Estrada-Rosa"
+    ],
+    [
+     "c06",
+     "Fernanda"
+    ],
+    [
+     "c08",
+     "Fernanda"
+    ],
+    [
+     "c09",
+     "Fernanda Estrada-Rosa"
+    ],
+    [
+     "c10",
+     "Fernanda"
+    ],
+    [
+     "c11",
+     "Fernanda"
+    ],
+    [
+     "c13",
+     "Fernanda"
+    ],
+    [
+     "c14",
+     "Fernanda"
+    ]
+   ]
+  },
+  {
+   "id": "manuel-antonio-sierra",
+   "name": "Manuel Antonio Sierra",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Manuel Antonio"
+    ],
+    [
+     "c05",
+     "Manuel Antonio"
+    ],
+    [
+     "c06",
+     "Manuel Antonio"
+    ],
+    [
+     "c08",
+     "Manuel Antonio"
+    ],
+    [
+     "c09",
+     "Manuel Antonio"
+    ],
+    [
+     "c09",
+     "Sierra"
+    ],
+    [
+     "c10",
+     "Manuel Antonio"
+    ],
+    [
+     "c11",
+     "Manuel Antonio"
+    ],
+    [
+     "c15",
+     "Manuel Antonio"
+    ]
+   ]
+  },
+  {
+   "id": "d-santos-granate",
+   "name": "D. Santos (Granate)",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "D. Santos"
+    ],
+    [
+     "c05",
+     "Granate"
+    ],
+    [
+     "c06",
+     "Granate"
+    ],
+    [
+     "c06",
+     "don Santos"
+    ],
+    [
+     "c07",
+     "Granate"
+    ],
+    [
+     "c08",
+     "D. Santos"
+    ],
+    [
+     "c09",
+     "Granate"
+    ],
+    [
+     "c10",
+     "Granate"
+    ]
+   ]
+  },
+  {
+   "id": "rita",
+   "name": "Rita",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Rita"
+    ]
+   ]
+  },
+  {
+   "id": "el-estudiante-forastero",
+   "name": "el estudiante forastero",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "el estudiante forastero"
+    ]
+   ]
+  },
+  {
+   "id": "josefina",
+   "name": "Josefina",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "la niña expósita"
+    ],
+    [
+     "c03",
+     "la niña"
+    ],
+    [
+     "c04",
+     "la criatura"
+    ],
+    [
+     "c06",
+     "la niña expósita"
+    ],
+    [
+     "c10",
+     "Josefina"
+    ],
+    [
+     "c11",
+     "Josefina"
+    ],
+    [
+     "c12",
+     "Josefina"
+    ],
+    [
+     "c13",
+     "Josefina"
+    ],
+    [
+     "c14",
+     "Josefina"
+    ],
+    [
+     "c15",
+     "Josefina"
+    ]
+   ]
+  },
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "Madrid"
+    ],
+    [
+     "c09",
+     "Madrid"
+    ],
+    [
+     "c13",
+     "Madrid"
+    ],
+    [
+     "c14",
+     "Madrid"
+    ],
+    [
+     "c15",
+     "Madrid"
+    ]
+   ]
+  },
+  {
+   "id": "filipinas",
+   "name": "Filipinas",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "Filipinas"
+    ],
+    [
+     "c09",
+     "Filipinas"
+    ]
+   ]
+  },
+  {
+   "id": "sarrio",
+   "name": "Sarrió",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "Sarrió"
+    ],
+    [
+     "c13",
+     "Sarrió"
+    ]
+   ]
+  },
+  {
+   "id": "rodillero",
+   "name": "Rodillero",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "Rodillero"
+    ]
+   ]
+  },
+  {
+   "id": "la-castaneda",
+   "name": "la Castañeda",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "la Castañeda"
+    ]
+   ]
+  },
+  {
+   "id": "la-innovadora",
+   "name": "La Innovadora",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "La Innovadora"
+    ]
+   ]
+  },
+  {
+   "id": "los-abrigos",
+   "name": "los abrigos",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "los abrigos"
+    ]
+   ]
+  },
+  {
+   "id": "coronel-campo",
+   "name": "coronel Campo",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "coronel Campo"
+    ]
+   ]
+  },
+  {
+   "id": "d-francisco-baron-de-los-oscos",
+   "name": "D. Francisco, barón de los Oscos",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "barón de los Oscos"
+    ],
+    [
+     "c06",
+     "barón de los Oscos"
+    ],
+    [
+     "c12",
+     "barón de los Oscos"
+    ],
+    [
+     "c13",
+     "el barón"
+    ]
+   ]
+  },
+  {
+   "id": "fray-diego-de-areces",
+   "name": "Fray Diego de Areces",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Fray Diego"
+    ],
+    [
+     "c07",
+     "fray Diego"
+    ],
+    [
+     "c08",
+     "Fray Diego"
+    ],
+    [
+     "c11",
+     "Fray Diego"
+    ],
+    [
+     "c12",
+     "Fray Diego de Areces"
+    ]
+   ]
+  },
+  {
+   "id": "el-dean-de-la-catedral",
+   "name": "el deán de la catedral",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "el deán de la catedral"
+    ]
+   ]
+  },
+  {
+   "id": "jacoba",
+   "name": "Jacoba",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Jacoba"
+    ],
+    [
+     "c04",
+     "Jacoba"
+    ],
+    [
+     "c14",
+     "Jacoba"
+    ]
+   ]
+  },
+  {
+   "id": "abuelo-de-maria-gayoso",
+   "name": "abuelo de María Gayoso",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "abuelo de María Gayoso"
+    ]
+   ]
+  },
+  {
+   "id": "padre-de-maria-gayoso",
+   "name": "padre de María Gayoso",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "padre de María Gayoso"
+    ]
+   ]
+  },
+  {
+   "id": "el-rey",
+   "name": "el rey",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "el rey"
+    ]
+   ]
+  },
+  {
+   "id": "palacio-de-onis",
+   "name": "palacio de Onís",
+   "kind": "place",
+   "members": [
+    [
+     "c03",
+     "palacio de Onís"
+    ]
+   ]
+  },
+  {
+   "id": "la-granja",
+   "name": "La Granja",
+   "kind": "place",
+   "members": [
+    [
+     "c03",
+     "la Granja"
+    ],
+    [
+     "c04",
+     "la Granja"
+    ],
+    [
+     "c07",
+     "la Granja"
+    ],
+    [
+     "c08",
+     "la finca"
+    ],
+    [
+     "c09",
+     "la Granja"
+    ],
+    [
+     "c13",
+     "la Granja"
+    ],
+    [
+     "c15",
+     "La Granja"
+    ]
+   ]
+  },
+  {
+   "id": "d-antonio-sanchiz",
+   "name": "D. Antonio Sanchiz",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "D. Antonio Sanchiz"
+    ]
+   ]
+  },
+  {
+   "id": "antonito",
+   "name": "Antoñito",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "Antoñito"
+    ]
+   ]
+  },
+  {
+   "id": "la-hermana-primera-de-amalia",
+   "name": "la hermana primera de Amalia",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "la hermana primera de Amalia"
+    ]
+   ]
+  },
+  {
+   "id": "el-escribiente",
+   "name": "el escribiente",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "el escribiente"
+    ]
+   ]
+  },
+  {
+   "id": "el-canonigo",
+   "name": "el canónigo",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "el canónigo"
+    ]
+   ]
+  },
+  {
+   "id": "el-chico-del-jardinero",
+   "name": "el chico del jardinero",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "el chico del jardinero"
+    ]
+   ]
+  },
+  {
+   "id": "el-jardin-de-la-granja",
+   "name": "el jardín de la Granja",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "el jardín de la Granja"
+    ]
+   ]
+  },
+  {
+   "id": "el-bosque-de-la-granja",
+   "name": "el bosque de la Granja",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "el bosque de la Granja"
+    ]
+   ]
+  },
+  {
+   "id": "bellavista",
+   "name": "Bellavista",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "Bellavista"
+    ]
+   ]
+  },
+  {
+   "id": "el-cuarto-del-cardenal",
+   "name": "el cuarto del cardenal",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "el cuarto del cardenal"
+    ]
+   ]
+  },
+  {
+   "id": "el-cuarto-de-la-condesa",
+   "name": "el cuarto de la condesa",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "el cuarto de la condesa"
+    ],
+    [
+     "c08",
+     "el cuarto de la condesa"
+    ]
+   ]
+  },
+  {
+   "id": "calle-de-altavilla",
+   "name": "Calle de Altavilla",
+   "kind": "place",
+   "members": [
+    [
+     "c04",
+     "calle de Altavilla"
+    ],
+    [
+     "c06",
+     "Altavilla"
+    ],
+    [
+     "c09",
+     "Altavilla"
+    ]
+   ]
+  },
+  {
+   "id": "la-cama-de-roble",
+   "name": "la cama de roble",
+   "kind": "object",
+   "members": [
+    [
+     "c04",
+     "la cama de roble"
+    ]
+   ]
+  },
+  {
+   "id": "capitan-nunez",
+   "name": "Capitán Núñez",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "capitán Núñez"
+    ],
+    [
+     "c06",
+     "capitán Núñez"
+    ],
+    [
+     "c07",
+     "Núñez"
+    ],
+    [
+     "c08",
+     "Núñez"
+    ],
+    [
+     "c10",
+     "Núñez"
+    ]
+   ]
+  },
+  {
+   "id": "batallon-de-pontevedra",
+   "name": "batallón de Pontevedra",
+   "kind": "group",
+   "members": [
+    [
+     "c05",
+     "batallón de Pontevedra"
+    ],
+    [
+     "c07",
+     "batallón de Pontevedra"
+    ]
+   ]
+  },
+  {
+   "id": "jovenes-de-lancia",
+   "name": "jóvenes de Lancia",
+   "kind": "group",
+   "members": [
+    [
+     "c05",
+     "jóvenes de Lancia"
+    ],
+    [
+     "c09",
+     "jóvenes de Lancia"
+    ]
+   ]
+  },
+  {
+   "id": "ministerios-de-guerra-y-marina",
+   "name": "ministerios de Guerra y Marina",
+   "kind": "group",
+   "members": [
+    [
+     "c05",
+     "ministerios de Guerra y Marina"
+    ]
+   ]
+  },
+  {
+   "id": "bombe",
+   "name": "Bombé",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "Bombé"
+    ]
+   ]
+  },
+  {
+   "id": "bosque-de-san-francisco",
+   "name": "bosque de San Francisco",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "bosque de San Francisco"
+    ]
+   ]
+  },
+  {
+   "id": "casino-de-lancia",
+   "name": "Casino de Lancia",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "Casino de Lancia"
+    ],
+    [
+     "c08",
+     "el Casino"
+    ]
+   ]
+  },
+  {
+   "id": "calle-de-mauregato",
+   "name": "calle de Mauregato",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "calle de Mauregato"
+    ]
+   ]
+  },
+  {
+   "id": "cafe-de-maranon",
+   "name": "café de Marañón",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "café de Marañón"
+    ],
+    [
+     "c07",
+     "café de Marañón"
+    ]
+   ]
+  },
+  {
+   "id": "cafe-britanico",
+   "name": "café Británico",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "café Británico"
+    ]
+   ]
+  },
+  {
+   "id": "francia",
+   "name": "Francia",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "Francia"
+    ]
+   ]
+  },
+  {
+   "id": "carta-de-fernanda",
+   "name": "carta de Fernanda",
+   "kind": "object",
+   "members": [
+    [
+     "c05",
+     "carta de Fernanda"
+    ]
+   ]
+  },
+  {
+   "id": "carmelita-de-mere",
+   "name": "Carmelita de Meré",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "Carmelita"
+    ],
+    [
+     "c07",
+     "Carmelita"
+    ],
+    [
+     "c11",
+     "Carmelita"
+    ]
+   ]
+  },
+  {
+   "id": "d-a-anunciacion-nuncita-de-mere",
+   "name": "D.ª Anunciación (Nuncita) de Meré",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "Nuncita"
+    ],
+    [
+     "c07",
+     "Nuncita"
+    ],
+    [
+     "c11",
+     "Nuncia"
+    ]
+   ]
+  },
+  {
+   "id": "rosario-calvo",
+   "name": "Rosario Calvo",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "Rosario Calvo"
+    ]
+   ]
+  },
+  {
+   "id": "teniente-paniagua",
+   "name": "Teniente Paniagua",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "teniente Paniagua"
+    ]
+   ]
+  },
+  {
+   "id": "don-maximo",
+   "name": "don Máximo",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "don Máximo"
+    ]
+   ]
+  },
+  {
+   "id": "el-pintor-de-madrid",
+   "name": "el pintor de Madrid",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "el pintor de Madrid"
+    ]
+   ]
+  },
+  {
+   "id": "salvador",
+   "name": "Salvador",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "Salvador"
+    ]
+   ]
+  },
+  {
+   "id": "la-salita-de-las-de-mere",
+   "name": "la salita de las de Meré",
+   "kind": "place",
+   "members": [
+    [
+     "c06",
+     "la salita de las de Meré"
+    ]
+   ]
+  },
+  {
+   "id": "las-senoritas-de-mere",
+   "name": "Las señoritas de Meré",
+   "kind": "group",
+   "members": [
+    [
+     "c07",
+     "las señoritas de Meré"
+    ],
+    [
+     "c08",
+     "las de Meré"
+    ]
+   ]
+  },
+  {
+   "id": "teniente-rubio",
+   "name": "Teniente Rubio",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "Rubio"
+    ],
+    [
+     "c08",
+     "teniente Rubio"
+    ],
+    [
+     "c09",
+     "Rubio"
+    ]
+   ]
+  },
+  {
+   "id": "consuelo",
+   "name": "Consuelo",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "Consuelo"
+    ],
+    [
+     "c08",
+     "Consuelo"
+    ]
+   ]
+  },
+  {
+   "id": "cuervo",
+   "name": "Cuervo",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "Cuervo"
+    ]
+   ]
+  },
+  {
+   "id": "capitan-sueco",
+   "name": "capitán sueco",
+   "kind": "person",
+   "members": [
+    [
+     "c07",
+     "capitán sueco"
+    ]
+   ]
+  },
+  {
+   "id": "rio-lora",
+   "name": "río Lora",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "río Lora"
+    ]
+   ]
+  },
+  {
+   "id": "yumuri",
+   "name": "Yumurí",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "Yumurí"
+    ]
+   ]
+  },
+  {
+   "id": "molino",
+   "name": "molino",
+   "kind": "object",
+   "members": [
+    [
+     "c07",
+     "molino"
+    ]
+   ]
+  },
+  {
+   "id": "federico",
+   "name": "Federico",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "Federico"
+    ]
+   ]
+  },
+  {
+   "id": "maranon",
+   "name": "Marañón",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "Marañón"
+    ]
+   ]
+  },
+  {
+   "id": "los-oficiales",
+   "name": "los oficiales",
+   "kind": "group",
+   "members": [
+    [
+     "c08",
+     "los oficiales"
+    ]
+   ]
+  },
+  {
+   "id": "las-cuatro-muchachas",
+   "name": "las cuatro muchachas",
+   "kind": "group",
+   "members": [
+    [
+     "c08",
+     "las cuatro muchachas"
+    ]
+   ]
+  },
+  {
+   "id": "leon",
+   "name": "León",
+   "kind": "place",
+   "members": [
+    [
+     "c09",
+     "León"
+    ]
+   ]
+  },
+  {
+   "id": "capilla-de-san-fructuoso",
+   "name": "capilla de San Fructuoso",
+   "kind": "place",
+   "members": [
+    [
+     "c09",
+     "capilla de San Fructuoso"
+    ]
+   ]
+  },
+  {
+   "id": "casa-del-jubilado",
+   "name": "casa del Jubilado",
+   "kind": "place",
+   "members": [
+    [
+     "c09",
+     "casa del Jubilado"
+    ]
+   ]
+  },
+  {
+   "id": "satanas",
+   "name": "Satanás",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "Satanás"
+    ]
+   ]
+  },
+  {
+   "id": "laudano",
+   "name": "láudano",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "láudano"
+    ]
+   ]
+  },
+  {
+   "id": "serpenton",
+   "name": "serpentón",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "serpentón"
+    ]
+   ]
+  },
+  {
+   "id": "el-penitenciario",
+   "name": "el penitenciario",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "el penitenciario"
+    ]
+   ]
+  },
+  {
+   "id": "hermano-mayor-de-fernanda",
+   "name": "hermano mayor de Fernanda",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "hermano mayor de Fernanda"
+    ]
+   ]
+  },
+  {
+   "id": "nola",
+   "name": "Ñola",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "Ñola"
+    ]
+   ]
+  },
+  {
+   "id": "lucas-el-floron",
+   "name": "Lucas el Florón",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "Lucas el Florón"
+    ]
+   ]
+  },
+  {
+   "id": "pepe-la-mota",
+   "name": "Pepe la Mota",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "Pepe la Mota"
+    ]
+   ]
+  },
+  {
+   "id": "teniente-de-la-guardia-civil",
+   "name": "teniente de la guardia civil",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "teniente de la guardia civil"
+    ]
+   ]
+  },
+  {
+   "id": "jefe-politico-de-la-provincia",
+   "name": "jefe político de la provincia",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "jefe político de la provincia"
+    ]
+   ]
+  },
+  {
+   "id": "don-matias",
+   "name": "don Matías",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "don Matías"
+    ]
+   ]
+  },
+  {
+   "id": "el-medico",
+   "name": "el médico",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "el médico"
+    ]
+   ]
+  },
+  {
+   "id": "paula",
+   "name": "Paula",
+   "kind": "person",
+   "members": [
+    [
+     "c10",
+     "Paula"
+    ],
+    [
+     "c11",
+     "Paula"
+    ],
+    [
+     "c12",
+     "Paula"
+    ],
+    [
+     "c13",
+     "Paula"
+    ],
+    [
+     "c14",
+     "Paula"
+    ]
+   ]
+  },
+  {
+   "id": "concha",
+   "name": "Concha",
+   "kind": "person",
+   "members": [
+    [
+     "c11",
+     "Concha"
+    ],
+    [
+     "c13",
+     "Concha"
+    ],
+    [
+     "c14",
+     "Concha"
+    ],
+    [
+     "c15",
+     "Concha"
+    ]
+   ]
+  },
+  {
+   "id": "maria-la-planchadora",
+   "name": "María la planchadora",
+   "kind": "person",
+   "members": [
+    [
+     "c11",
+     "María"
+    ],
+    [
+     "c13",
+     "María la planchadora"
+    ],
+    [
+     "c14",
+     "María la planchadora"
+    ]
+   ]
+  },
+  {
+   "id": "laura",
+   "name": "Laura",
+   "kind": "person",
+   "members": [
+    [
+     "c11",
+     "Laura"
+    ]
+   ]
+  },
+  {
+   "id": "casa-de-la-calle-del-carpio",
+   "name": "casa de la calle del Carpio",
+   "kind": "place",
+   "members": [
+    [
+     "c11",
+     "casa de la calle del Carpio"
+    ]
+   ]
+  },
+  {
+   "id": "pepe",
+   "name": "Pepe",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "Pepe"
+    ]
+   ]
+  },
+  {
+   "id": "condestable-de-borbon",
+   "name": "condestable de Borbón",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "condestable de Borbón"
+    ]
+   ]
+  },
+  {
+   "id": "tio-cura-de-areces",
+   "name": "tío cura de Areces",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "tío cura de Areces"
+    ]
+   ]
+  },
+  {
+   "id": "casa-solariega-de-los-oscos",
+   "name": "casa solariega de los Oscos",
+   "kind": "place",
+   "members": [
+    [
+     "c12",
+     "casa solariega de los Oscos"
+    ]
+   ]
+  },
+  {
+   "id": "carretera-de-sarrio",
+   "name": "carretera de Sarrió",
+   "kind": "place",
+   "members": [
+    [
+     "c12",
+     "carretera de Sarrió"
+    ]
+   ]
+  },
+  {
+   "id": "los-sables",
+   "name": "los sables",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "los sables"
+    ]
+   ]
+  },
+  {
+   "id": "los-pastores",
+   "name": "los pastores",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "los pastores"
+    ]
+   ]
+  },
+  {
+   "id": "el-cochero",
+   "name": "el cochero",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "el cochero"
+    ]
+   ]
+  },
+  {
+   "id": "galicia",
+   "name": "Galicia",
+   "kind": "place",
+   "members": [
+    [
+     "c13",
+     "Galicia"
+    ]
+   ]
+  },
+  {
+   "id": "la-cueva",
+   "name": "la cueva",
+   "kind": "place",
+   "members": [
+    [
+     "c14",
+     "la cueva"
+    ]
+   ]
+  },
+  {
+   "id": "la-casucha-de-jacoba",
+   "name": "la casucha de Jacoba",
+   "kind": "place",
+   "members": [
+    [
+     "c14",
+     "la casucha de Jacoba"
+    ]
+   ]
+  },
+  {
+   "id": "la-ballena",
+   "name": "la ballena",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "la ballena"
+    ]
+   ]
+  },
+  {
+   "id": "el-gato",
+   "name": "el gato",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "el gato"
+    ]
+   ]
+  },
+  {
+   "id": "los-criados",
+   "name": "los criados",
+   "kind": "group",
+   "members": [
+    [
+     "c14",
+     "los criados"
+    ]
+   ]
+  },
+  {
+   "id": "brazalete",
+   "name": "brazalete",
+   "kind": "object",
+   "members": [
+    [
+     "c15",
+     "brazalete"
+    ]
+   ]
+  },
+  {
+   "id": "anonimo",
+   "name": "anónimo",
+   "kind": "object",
+   "members": [
+    [
+     "c15",
+     "anónimo"
+    ]
+   ]
+  },
+  {
+   "id": "d-nicanor-c02",
+   "name": "D. Nicanor",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "D. Nicanor"
+    ]
+   ]
+  },
+  {
+   "id": "d-nicanor-c09",
+   "name": "D. Nicanor",
+   "kind": "person",
+   "members": [
+    [
+     "c09",
+     "D. Nicanor"
+    ]
+   ]
+  }
+ ]
+}

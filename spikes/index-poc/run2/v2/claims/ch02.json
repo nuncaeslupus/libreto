@@ -1,0 +1,1760 @@
+{
+ "scene": "c02",
+ "cast": [
+  {
+   "name": "D. Cristóbal Mateo",
+   "kind": "person",
+   "forms": [
+    "D. Cristóbal",
+    "el Jubilado"
+   ]
+  },
+  {
+   "name": "Jovita",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Micaela",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Socorro",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Emilita Mateo",
+   "kind": "person",
+   "forms": [
+    "Emilita"
+   ]
+  },
+  {
+   "name": "las cuatro hijas",
+   "kind": "group",
+   "forms": [
+    "las cuatro ninfas",
+    "las cuatro hermanas"
+   ]
+  },
+  {
+   "name": "Fernanda Estrada-Rosa",
+   "kind": "person",
+   "forms": [
+    "Fernanda",
+    "la heredera de Estrada-Rosa",
+    "la rica heredera",
+    "la hermosa",
+    "la bella"
+   ]
+  },
+  {
+   "name": "D. Juan Estrada-Rosa",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "conde de Onís",
+   "kind": "person",
+   "forms": [
+    "Luis",
+    "el conde",
+    "el conde de Onís",
+    "condecito",
+    "el gallardo conde"
+   ]
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": [
+    "la señora de Quiñones",
+    "la dama",
+    "la señora de la casa"
+   ]
+  },
+  {
+   "name": "D. Pedro de Quiñones",
+   "kind": "person",
+   "forms": [
+    "D. Pedro",
+    "el señor de Quiñones"
+   ]
+  },
+  {
+   "name": "Manuel Antonio",
+   "kind": "person",
+   "forms": [
+    "el marica de Sierra",
+    "marica de Sierra"
+   ]
+  },
+  {
+   "name": "D. Santos",
+   "kind": "person",
+   "forms": [
+    "Granate",
+    "el indiano"
+   ]
+  },
+  {
+   "name": "Paco Gómez",
+   "kind": "person",
+   "forms": [
+    "Paco",
+    "pajalarga"
+   ]
+  },
+  {
+   "name": "María Josefa",
+   "kind": "person",
+   "forms": [
+    "María Josefa Hevia"
+   ]
+  },
+  {
+   "name": "Saleta",
+   "kind": "person",
+   "forms": [
+    "el magistrado gallego"
+   ]
+  },
+  {
+   "name": "Valero",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "D. Nicanor",
+   "kind": "person",
+   "forms": [
+    "el médico de la ciudad"
+   ]
+  },
+  {
+   "name": "Manín",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Rita",
+   "kind": "person",
+   "forms": [
+    "la sombrerera"
+   ]
+  },
+  {
+   "name": "Moro",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "el estudiante forastero",
+   "kind": "person",
+   "forms": [
+    "el galán",
+    "el estudiante"
+   ]
+  },
+  {
+   "name": "la niña expósita",
+   "kind": "person",
+   "forms": [
+    "la niña",
+    "la criatura",
+    "la expósita",
+    "el expósito",
+    "mi pupila"
+   ]
+  },
+  {
+   "name": "Lancia",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Madrid",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Filipinas",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Sarrió",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "Rodillero",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "la Castañeda",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "La Innovadora",
+   "kind": "place",
+   "forms": []
+  },
+  {
+   "name": "casa de Quiñones",
+   "kind": "place",
+   "forms": [
+    "la mansión de los Quiñones"
+   ]
+  },
+  {
+   "name": "los abrigos",
+   "kind": "object",
+   "forms": [
+    "los cuatro abrigos",
+    "abrigos"
+   ]
+  },
+  {
+   "name": "el canasto",
+   "kind": "object",
+   "forms": [
+    "canastillo"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Es apodado el Jubilado en el pueblo",
+   "quote": "D. Cristóbal Mateo, a quien apodaban de este modo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Sirvió muchos años en Filipinas como empleado",
+   "quote": "había servido muchos años en Filipinas",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Lleva algunos años jubilado",
+   "quote": "estaba jubilado hacía ya algunos",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Su pensión es de treinta mil reales",
+   "quote": "con treinta mil reales",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Tiene bigotazos blancos y porte militar",
+   "quote": "sus bigotazos blancos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Tiene ojos saltones y cejas espesas",
+   "quote": "ojos saltones, cejas espesas y velludas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Tiene las manos velludas",
+   "quote": "velludas manos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Hizo su carrera en las oficinas de Hacienda",
+   "quote": "Había hecho su carrera en las oficinas de Hacienda",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Toda su vida se opuso al predominio militar",
+   "quote": "toda la vida había profesado ideas contrarias al predominio de la milicia",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Según él, las sanguijuelas del Estado son el ejército y la marina",
+   "quote": "sino el ejército y la marina",
+   "kind": "knowledge",
+   "said_by": "D. Cristóbal Mateo"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Llama vagos a los soldados",
+   "quote": "Llamaba vagos a los soldados",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Tiene rencor a los galones y charreteras",
+   "quote": "profesaba rencor inextinguible a los galones y charreteras",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Era concejal y se opuso a que llegara un regimiento a Lancia",
+   "quote": "se opuso, como concejal, tenaz y enérgicamente a ello",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "Lancia",
+   "text": "El ministro de la Guerra no envió soldados a Lancia",
+   "quote": "no le plugó mandar soldados a Lancia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p002",
+   "subject": "Lancia",
+   "text": "Sus habitantes son de condición mansa",
+   "quote": "la condición mansa de sus habitantes",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Tiene cuatro hijas",
+   "quote": "a las cuatro hijas",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Sus hijas no le apoyan en los conflictos domésticos",
+   "quote": "Ni por casualidad se dio el caso",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "D. Nicanor",
+   "text": "Es el médico de la ciudad",
+   "quote": "D. Nicanor (médico de la ciudad)",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "D. Nicanor",
+   "text": "Según él, el tafilete es funesto en climas fríos y lluviosos",
+   "quote": "el tafilete era funesto en climas tan fríos y lluviosos",
+   "kind": "knowledge",
+   "said_by": "D. Nicanor"
+  },
+  {
+   "para": "c02p003",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Le habían dicho que el tafilete da mal resultado en Lancia",
+   "quote": "daban muy mal resultado en Lancia, a causa de la humedad",
+   "kind": "knowledge",
+   "said_by": "D. Cristóbal Mateo"
+  },
+  {
+   "para": "c02p003",
+   "subject": "La Innovadora",
+   "text": "Es una zapatería de lujo",
+   "quote": "La Innovadora (zapatería de lujo)",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "Rita",
+   "text": "Es la sombrerera de la calle de San Joaquín",
+   "quote": "Rita, la sombrerera de la calle de San Joaquín",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "Amalia",
+   "text": "Informó a las hijas de unos abrigos muy lindos de Madrid",
+   "quote": "de los cuales les había dado noticia Amalia",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Pidió a Amalia su abrigo por dos o tres días",
+   "quote": "Se fue a Amalia y le rogó que le diese su abrigo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Quería que una modista hiciese cuatro abrigos iguales",
+   "quote": "le hiciese otros cuatro iguales",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "Amalia",
+   "text": "Guardó en secreto el préstamo del abrigo",
+   "quote": "la señora de Quiñones supo guardarlo",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "los abrigos",
+   "text": "Llegaron empaquetados en la silla de posta",
+   "quote": "al llegar muy empaquetaditos de la silla de posta",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p003",
+   "subject": "los abrigos",
+   "text": "Tienen ornamentación pobre y cosido chapucero",
+   "quote": "lo pobre de la ornamentación y lo chapucero del cosido",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p004",
+   "subject": "Micaela",
+   "text": "Es la más nerviosa de las cuatro",
+   "quote": "la más nerviosa de las cuatro",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p004",
+   "subject": "los abrigos",
+   "text": "No están hechos en Madrid",
+   "quote": "Estos abrigos no están hechos en Madrid",
+   "kind": "knowledge",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c02p006",
+   "subject": "los abrigos",
+   "text": "Se puede asegurar que no los han hecho en Madrid",
+   "quote": "no los han hecho en Madrid",
+   "kind": "knowledge",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c02p008",
+   "subject": "las cuatro hijas",
+   "text": "Se encerraron en el gabinete de Jovita",
+   "quote": "corren a encerrarse en el gabinete de Jovita",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p008",
+   "subject": "las cuatro hijas",
+   "text": "Deliberaron en secreto cerca de media hora",
+   "quote": "Cerca de media hora estuvieron deliberando secretamente",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p009",
+   "subject": "los abrigos",
+   "text": "Quedaron desgarrados tras la discusión",
+   "quote": "los cuatro abrigos, causa de tal carnicería, desgarrados",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p010",
+   "subject": "las cuatro hijas",
+   "text": "Se ocupan del vestido y del cuidado diario de su padre",
+   "quote": "Sus hijas se ocupaban a porfía en ponerle todo lo necesario",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p010",
+   "subject": "las cuatro hijas",
+   "text": "Gastan parte del dinero de la casa en sus caprichos",
+   "quote": "alguna parte del peculio profecticio",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p010",
+   "subject": "Jovita",
+   "text": "Es sentimental y reservada",
+   "quote": "Jovita era sentimental y reservada",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p010",
+   "subject": "Micaela",
+   "text": "Tiene genio violento",
+   "quote": "Micaela tenía el genio violento",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p010",
+   "subject": "Socorro",
+   "text": "Es la más pava de las hermanas",
+   "quote": "Socorro era la más pava",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p010",
+   "subject": "Emilita Mateo",
+   "text": "Es la más pizpireta de las hermanas",
+   "quote": "Emilita la más pizpireta",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p010",
+   "subject": "Jovita",
+   "text": "Es la mayor de las cuatro hermanas",
+   "quote": "por orden de edades, era el siguiente",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p010",
+   "subject": "Emilita Mateo",
+   "text": "Es la menor de las cuatro hermanas",
+   "quote": "Jovita, Micaela, Socorro y Emilita",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p011",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Quiere casar a sus cuatro hijas, o al menos a dos",
+   "quote": "el casar a sus cuatro hijas, o por lo menos a dos",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p011",
+   "subject": "las cuatro hijas",
+   "text": "Hasta ahora no se han casado",
+   "quote": "pudieron lograr hasta la hora presente los dones preciados de Himeneo",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p011",
+   "subject": "las cuatro hijas",
+   "text": "Dicen que no se casarán mientras viva su padre",
+   "quote": "mientras viviese su padre les costaría mucha pena el casarse",
+   "kind": "state",
+   "said_by": "las cuatro hijas"
+  },
+  {
+   "para": "c02p011",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Muestra ganas de verse abandonado por sus hijas",
+   "quote": "tales ganas de verse abandonado",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p011",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Presenta a sus hijas a todos los jóvenes casaderos",
+   "quote": "metiéndoselas por los ojos a todos los jóvenes casaderos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p012",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Invita a todo forastero a tomar café en su casa",
+   "quote": "acto continuo le invitaba a tomar café en su casa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p012",
+   "subject": "Jovita",
+   "text": "Tuvo novio durante tres o cuatro años",
+   "quote": "La única que logró tener novio durante tres o cuatro años",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p012",
+   "subject": "el estudiante forastero",
+   "text": "Fue novio de Jovita mientras estudiaba la carrera",
+   "quote": "El galán era un estudiante forastero",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p012",
+   "subject": "el estudiante forastero",
+   "text": "Dejó a Jovita y se casó con una paleta rica",
+   "quote": "lo contrajo con una paleta rica",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p012",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Cree firmemente en el marido de sus hijas",
+   "quote": "Creía siempre a pie juntillas en el marido de sus hijas",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p013",
+   "subject": "D. Cristóbal Mateo",
+   "text": "Irá a Rodillero cuando se casen sus hijas",
+   "quote": "me iré a Rodillero a respirar aire fresco",
+   "kind": "event",
+   "said_by": "D. Cristóbal Mateo"
+  },
+  {
+   "para": "c02p013",
+   "subject": "Sarrió",
+   "text": "Tiene las mismas etiquetas que Lancia",
+   "quote": "donde se guardan las mismas etiquetas que en Lancia",
+   "kind": "place",
+   "said_by": "D. Cristóbal Mateo"
+  },
+  {
+   "para": "c02p013",
+   "subject": "Rodillero",
+   "text": "Es lugar de aire fresco donde se pescan robalizas",
+   "quote": "a respirar aire fresco y a pescar robalizas",
+   "kind": "place",
+   "said_by": "D. Cristóbal Mateo"
+  },
+  {
+   "para": "c02p014",
+   "subject": "Micaela",
+   "text": "Cree que su marido se contentará con lo que le den",
+   "quote": "Mi marido se contentará con lo que le den",
+   "kind": "knowledge",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c02p018",
+   "subject": "Micaela",
+   "text": "Sería capaz de envenenar a su marido si la contradice",
+   "quote": "Sería capaz de envenenarlo",
+   "kind": "trait",
+   "said_by": "Micaela"
+  },
+  {
+   "para": "c02p021",
+   "subject": "Emilita Mateo",
+   "text": "Es la más musical de las cuatro hermanas",
+   "quote": "las más musical de las cuatro hermanas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p021",
+   "subject": "las cuatro hijas",
+   "text": "Las otras tres estaban en pie con sus parejas",
+   "quote": "Las otras tres estaban ya en pie",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p022",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Es hija única de D. Juan Estrada-Rosa",
+   "quote": "Hija única de D. Juan Estrada-Rosa",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p022",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "Es el banquero y negociante más rico de la provincia",
+   "quote": "el más rico banquero y negociante de la provincia",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p022",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Es alta, metida en carnes y morena oscura",
+   "quote": "Alta, metida en carnes, morena oscura",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p022",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Tiene ojos grandes y negrísimos",
+   "quote": "ojos grandes, negrísimos, de mirar desdeñoso",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p022",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Tiene facciones correctas y enérgicas",
+   "quote": "facciones correctas y enérgicas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p022",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Es admirada por su belleza, elegancia y dote",
+   "quote": "por su belleza y elegancia y por su dote",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p022",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Era la joven que más destacaba en la ciudad",
+   "quote": "Era la joven que hacía más viso en la ciudad",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p022",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "No había querido bailar",
+   "quote": "no había querido bailar",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p051",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Está muy nerviosa",
+   "quote": "la rica heredera estaba muy nerviosa",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p052",
+   "subject": "conde de Onís",
+   "text": "Fue el novio de Fernanda que más tiempo duró",
+   "quote": "había sido de sus novios el que más tiempo había durado",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p052",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Heredará seis millones",
+   "quote": "los seis millones que iban a caer",
+   "kind": "count",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p052",
+   "subject": "conde de Onís",
+   "text": "Tiene alta jerarquía y cuantiosa renta",
+   "quote": "por su cuantiosa renta",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p052",
+   "subject": "conde de Onís",
+   "text": "Vive en un palacio antiquísimo y misterioso",
+   "quote": "por el misterio y silencio de su palacio antiquísimo",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p053",
+   "subject": "conde de Onís",
+   "text": "Nunca había cruzado la palabra con Fernanda antes de la tertulia",
+   "quote": "jamás había cruzado la palabra con Fernanda",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p053",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Tuteó al conde desde su primer encuentro en la tertulia",
+   "quote": "le soltó un tu redondo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p053",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Hizo pasar al conde por su novio ante el público",
+   "quote": "hacerle pasar por tal a los ojos del público",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p053",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Se sentía inferior al conde de Onís",
+   "quote": "sentíase inferior al conde de Onís",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p054",
+   "subject": "conde de Onís",
+   "text": "Sus relaciones con Fernanda duraron cerca de un año",
+   "quote": "Cerca de un año duraron las relaciones",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p054",
+   "subject": "conde de Onís",
+   "text": "Los novios se veían en la tertulia de las señoritas de Meré",
+   "quote": "Los novios se veían en la tertulia de las señoritas de Meré",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p054",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "Estaba muy complacido con el noviazgo",
+   "quote": "se hallaba muy complacido",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p054",
+   "subject": "D. Juan Estrada-Rosa",
+   "text": "Insinuó al conde que entrase en la casa",
+   "quote": "para que entrase en la casa",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p054",
+   "subject": "conde de Onís",
+   "text": "Evitó entrar en la casa de Estrada-Rosa",
+   "quote": "Él se evadió como pudo del compromiso",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p054",
+   "subject": "conde de Onís",
+   "text": "Afirma que Fernanda le dejó",
+   "quote": "afirmaba rotundamente que Fernanda le había dejado",
+   "kind": "event",
+   "said_by": "conde de Onís"
+  },
+  {
+   "para": "c02p054",
+   "subject": "conde de Onís",
+   "text": "La ruptura fue sin escándalo, de modo diplomático y sigiloso",
+   "quote": "Se cortaron sin escándalo, de un modo diplomático y sigiloso",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p054",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Corroboró las palabras del conde con tono desabrido",
+   "quote": "corroboró las palabras de su novio con el tono desabrido",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p054",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Asistió a los saraos de los domingos en casa de Quiñones",
+   "quote": "asistir a los saraos de los domingos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p054",
+   "subject": "conde de Onís",
+   "text": "Nunca reanudaron sus relaciones",
+   "quote": "nunca más reanudaron sus rotas relaciones",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p060",
+   "subject": "Manuel Antonio",
+   "text": "Es conocido por el apodo el marica de Sierra",
+   "quote": "el apodo el marica de Sierra",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p061",
+   "subject": "Manuel Antonio",
+   "text": "Tiene unos cincuenta años",
+   "quote": "Frisaría en los cincuenta años",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p061",
+   "subject": "Manuel Antonio",
+   "text": "Lleva peluca poco natural",
+   "quote": "Una peluca bastante rudimentaria",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p061",
+   "subject": "Manuel Antonio",
+   "text": "Tiene dientes postizos mal montados",
+   "quote": "algunos dientes postizos mal montados",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p061",
+   "subject": "Manuel Antonio",
+   "text": "Fue alto, delgado y esbelto",
+   "quote": "Alto, delgado, esbelto, facciones correctas, diminutas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p061",
+   "subject": "Manuel Antonio",
+   "text": "Tuvo cabellos rubios en graciosos bucles",
+   "quote": "cabellos rubios, finos, cayendo en graciosos bucles",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p061",
+   "subject": "Manuel Antonio",
+   "text": "Tuvo mejillas sonrosadas y voz atiplada",
+   "quote": "mejillas sonrosadas y voz atiplada",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p061",
+   "subject": "Manuel Antonio",
+   "text": "Tiene la espalda encorvada",
+   "quote": "La enhiesta espalda se había abovedado",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p061",
+   "subject": "Manuel Antonio",
+   "text": "Tiene arrugas en la frente",
+   "quote": "algunas arrugas indecorosas surcaban aquella tersa frente",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p061",
+   "subject": "Manuel Antonio",
+   "text": "Su bigote es blanco y cerdoso",
+   "quote": "se hizo blanco, cerdoso, indómito",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p062",
+   "subject": "Manuel Antonio",
+   "text": "Ama las flores y los pájaros",
+   "quote": "amaba las flores, los pájaros",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p062",
+   "subject": "Manuel Antonio",
+   "text": "En invierno lleva talmita corta con broche de oro",
+   "quote": "En el invierno gastaba talmita corta con broche de oro",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p062",
+   "subject": "Manuel Antonio",
+   "text": "Lleva un sombrero tirolés de alas reviradas",
+   "quote": "un sombrero tirolés de alas reviradas",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p062",
+   "subject": "Manuel Antonio",
+   "text": "En verano viste trajes de franela blanca",
+   "quote": "En el verano gustaba de vestirse trajes de franela blanca",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p062",
+   "subject": "Manuel Antonio",
+   "text": "Lleva un brazalete de oro bajo el puño",
+   "quote": "Por debajo del puño se le veía un brazalete",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p063",
+   "subject": "Manuel Antonio",
+   "text": "Es más cauto y reservado que antes",
+   "quote": "habíanle hecho, sin embargo, más cauto, más reservado",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p063",
+   "subject": "Manuel Antonio",
+   "text": "Fue el hazmerreír de los jóvenes de la nueva generación",
+   "quote": "Fue el hazmerreír de estos procaces jóvenes",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p063",
+   "subject": "Manuel Antonio",
+   "text": "Tiene un ingenio vivo y sutil para el ridículo",
+   "quote": "un ingenio vivo y sutil que recogía admirablemente el ridículo",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p063",
+   "subject": "Manuel Antonio",
+   "text": "Pierde los estribos si le tocan la cara",
+   "quote": "perdía enteramente los estribos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p063",
+   "subject": "Manuel Antonio",
+   "text": "Tiene la intención de un miura",
+   "quote": "Tenía la intención de un miura",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p064",
+   "subject": "Manuel Antonio",
+   "text": "Hace colchas que no tienen rival en Lancia",
+   "quote": "Las colchas que él hacía no tenían rival en Lancia",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p064",
+   "subject": "Manuel Antonio",
+   "text": "Arregla altares y viste imágenes",
+   "quote": "Arreglaba un altar y vestía las imágenes",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p064",
+   "subject": "Manuel Antonio",
+   "text": "Hace flores primorosas de cera",
+   "quote": "hacía flores primorosas de cera",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p064",
+   "subject": "Manuel Antonio",
+   "text": "Peina como el mejor peluquero de Madrid",
+   "quote": "el mejor peluquero de Madrid",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p064",
+   "subject": "Manuel Antonio",
+   "text": "Sabe sugerir la confesión a los enfermos",
+   "quote": "sabía insinuar como nadie la idea de confesión",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p064",
+   "subject": "Manuel Antonio",
+   "text": "Cuida a los enfermos como un practicante",
+   "quote": "lo mismo que el más diestro practicante",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p064",
+   "subject": "Manuel Antonio",
+   "text": "Es tan malicioso como María Josefa, o más",
+   "quote": "podía competir y aun creemos que aventajaba a María Josefa",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p065",
+   "subject": "Manuel Antonio",
+   "text": "Vive con dos hermanas mayores que él",
+   "quote": "Habitaba con dos hermanas más viejas que él",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p065",
+   "subject": "Manuel Antonio",
+   "text": "Sus hermanas lo ven como un petimetre que no envejece",
+   "quote": "Manuel Antonio era siempre un pollito, un petimetre",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p066",
+   "subject": "Manuel Antonio",
+   "text": "Visita a D. Juan Estrada-Rosa a las tres, a la hora del café",
+   "quote": "A casa de D. Juan Estrada-Rosa iba a las tres",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p066",
+   "subject": "Manuel Antonio",
+   "text": "Toma chocolate cada tarde con la condesa de Onís",
+   "quote": "con la condesa de Onís tomaba chocolate todas las tardes",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p066",
+   "subject": "Manuel Antonio",
+   "text": "Es tertulio asiduo de la señora de Quiñones por la noche",
+   "quote": "por la noche era tertulio asiduo de la señora de Quiñones",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p066",
+   "subject": "Manuel Antonio",
+   "text": "Visita a María Josefa y a los Mateo por la mañana",
+   "quote": "A casa de María Josefa Hevia y de las de Mateo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p066",
+   "subject": "Manuel Antonio",
+   "text": "Visita a las señoritas de Meré alguna noche",
+   "quote": "Alguna noche iba también a casa de las señoritas de Meré",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p074",
+   "subject": "conde de Onís",
+   "text": "Según Amalia, Manuel Antonio dijo que era el perro del hortelano",
+   "quote": "decía que era usted el perro del hortelano",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p075",
+   "subject": "Amalia",
+   "text": "Según Manuel Antonio, fue Amalia quien lo dijo",
+   "quote": "No; tú eras quien lo decías",
+   "kind": "event",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c02p079",
+   "subject": "conde de Onís",
+   "text": "Según Manuel Antonio, Amalia dijo que el conde no quería comer la carne",
+   "quote": "ni querías comerte la carne ni permitir que la coma D. Santos",
+   "kind": "knowledge",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c02p083",
+   "subject": "D. Santos",
+   "text": "Tenía pensado llevar a los amigos a un banquete en la Castañeda",
+   "quote": "tenía pensado llevarnos un día a su posesión de la Castañeda",
+   "kind": "event",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c02p083",
+   "subject": "la Castañeda",
+   "text": "Es posesión de D. Santos",
+   "quote": "su posesión de la Castañeda",
+   "kind": "place",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c02p089",
+   "subject": "D. Santos",
+   "text": "Tiene fama de avariento",
+   "quote": "tenía fama de avariento",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p089",
+   "subject": "D. Santos",
+   "text": "Llegó de Cuba pocos años antes",
+   "quote": "Había llegado pocos años hacía de Cuba",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p089",
+   "subject": "D. Santos",
+   "text": "Se enriqueció en Cuba cargando y vendiendo cajas de azúcar",
+   "quote": "cargando primero cajas de azúcar y luego vendiéndolas se enriqueció",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p089",
+   "subject": "D. Santos",
+   "text": "Pasó treinta años detrás de un mostrador",
+   "quote": "Los treinta años que permaneció detrás de un mostrador",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p089",
+   "subject": "D. Santos",
+   "text": "Es apodado Granate",
+   "quote": "lo designaron al poco tiempo de llegar con el de Granate",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p089",
+   "subject": "D. Santos",
+   "text": "Tiene el color subido de las mejillas",
+   "quote": "El color subido de sus mejillas era tan característico",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p089",
+   "subject": "D. Santos",
+   "text": "Construyó una casa suntuosísima",
+   "quote": "Edificó una casa suntuosísima",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p089",
+   "subject": "D. Santos",
+   "text": "Alquiló los otros dos pisos de su casa",
+   "quote": "alquiló los otros dos",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p089",
+   "subject": "D. Santos",
+   "text": "Volvió a vivir en la posada que lo había albergado",
+   "quote": "tornando a la posada que le había albergado",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p089",
+   "subject": "D. Santos",
+   "text": "Enfermó por una pasión de ánimo",
+   "quote": "le acometió una pasión de ánimo",
+   "kind": "cause",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p090",
+   "subject": "D. Santos",
+   "text": "No está casado y quiere casarse",
+   "quote": "le faltaba contraer matrimonio con una mujer de categoría",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p090",
+   "subject": "D. Santos",
+   "text": "Quiere casarse con Fernanda Estrada-Rosa",
+   "quote": "en Fernanda Estrada-Rosa nada menos",
+   "kind": "relation",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p090",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "Según D. Santos, siente algún interés por el conde",
+   "quote": "Fernanda sentía algún interés por él",
+   "kind": "knowledge",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c02p090",
+   "subject": "D. Santos",
+   "text": "Odia de muerte al conde de Onís",
+   "quote": "odiando de muerte al gallardo conde",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p090",
+   "subject": "D. Santos",
+   "text": "Cree que el conde es el obstáculo para casarse con Fernanda",
+   "quote": "Pensaba sinceramente que el verdadero obstáculo",
+   "kind": "knowledge",
+   "said_by": "D. Santos"
+  },
+  {
+   "para": "c02p090",
+   "subject": "conde de Onís",
+   "text": "Tiene gran riqueza en tierras, pero rentas menores que las de D. Santos",
+   "quote": "El conde poseía una gran riqueza en tierras",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p092",
+   "subject": "Emilita Mateo",
+   "text": "Baila con Paco Gómez",
+   "quote": "que bailaba con Paco Gómez",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p092",
+   "subject": "Fernanda Estrada-Rosa",
+   "text": "No le gustan los bailes",
+   "quote": "a Fernanda no le gustan los bailes",
+   "kind": "trait",
+   "said_by": "Emilita Mateo"
+  },
+  {
+   "para": "c02p096",
+   "subject": "Paco Gómez",
+   "text": "Es flaquísimo y muy alto",
+   "quote": "un joven flaco, flaquísimo, alto",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p096",
+   "subject": "Paco Gómez",
+   "text": "Tiene la cabecita menuda como una patata",
+   "quote": "con una cabecita menuda como una patata",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p106",
+   "subject": "María Josefa",
+   "text": "Baila con un teniente del batallón de Pontevedra",
+   "quote": "un teniente del batallón de Pontevedra",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p124",
+   "subject": "D. Santos",
+   "text": "Tiene una fila de dientes grandes y amarillos",
+   "quote": "una fila de dientes grandes y amarillos",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p124",
+   "subject": "D. Santos",
+   "text": "Tiene las manos anchas y cortas",
+   "quote": "Con las manazas anchas y cortas",
+   "kind": "trait",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p124",
+   "subject": "D. Santos",
+   "text": "Se sienta junto a Fernanda sin ser invitado",
+   "quote": "fue solapadamente a sentarse al lado de Fernanda",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p132",
+   "subject": "D. Santos",
+   "text": "Tiene la fortuna en la fisonomía",
+   "quote": "Usted tiene la fortuna en la fisonomía",
+   "kind": "knowledge",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c02p139",
+   "subject": "conde de Onís",
+   "text": "Según Amalia, está enamorado de Fernanda",
+   "quote": "usted, por más que diga, está enamorado de Fernanda",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p142",
+   "subject": "conde de Onís",
+   "text": "Según Amalia, guarda un recuerdo grato de Fernanda",
+   "quote": "guardaba recuerdo muy grato de Fernanda",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p143",
+   "subject": "conde de Onís",
+   "text": "Según Moro, tiene dos dientes postizos",
+   "quote": "se le ocurrió a Moro decir que tenía dos dientes postizos",
+   "kind": "knowledge",
+   "said_by": "Moro"
+  },
+  {
+   "para": "c02p147",
+   "subject": "Manín",
+   "text": "Apareció en la puerta del salón por orden de D. Pedro",
+   "quote": "por orden de D. Pedro, apareció en la puerta del salón",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p147",
+   "subject": "Lancia",
+   "text": "Terminó la fiesta a las doce",
+   "quote": "Las doce sonaron al fin en el gran reloj de la catedral",
+   "kind": "time",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p148",
+   "subject": "conde de Onís",
+   "text": "Está muy pálido y tembloroso",
+   "quote": "Estaba tan demudado y tembloroso",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p150",
+   "subject": "Emilita Mateo",
+   "text": "Tropezó primero con el canasto al salir",
+   "quote": "que tropezó la primera con el estorbo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p150",
+   "subject": "el canasto",
+   "text": "Estaba en la puerta del portal",
+   "quote": "¿Quién habrá dejado aquí este canasto?",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p155",
+   "subject": "la niña expósita",
+   "text": "Está en el canasto, según una dama que la cree niño",
+   "quote": "¡Un niño!",
+   "kind": "knowledge",
+   "said_by": "una dama"
+  },
+  {
+   "para": "c02p156",
+   "subject": "Paco Gómez",
+   "text": "Levantó el canasto y lo destapó",
+   "quote": "Paco Gómez levantó el canasto, lo destapó por completo",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p156",
+   "subject": "la niña expósita",
+   "text": "Estaba allí expuesta intencionalmente",
+   "quote": "se hallaba allí expuesto intencionalmente",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p160",
+   "subject": "la niña expósita",
+   "text": "Lanzó un débil gemido al despertar",
+   "quote": "De aquel montoncito de carne rosada salió un débil gemido",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p163",
+   "subject": "casa de Quiñones",
+   "text": "Es una mansión",
+   "quote": "la mansión de los Quiñones",
+   "kind": "place",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p164",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Fue trasladado a su alcoba",
+   "quote": "D. Pedro había sido trasladado ya a su alcoba",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p169",
+   "subject": "la niña expósita",
+   "text": "Es un expósito",
+   "quote": "Es un expósito",
+   "kind": "knowledge",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c02p171",
+   "subject": "la niña expósita",
+   "text": "Según Amalia, alguna pobre la dejó para recogerla enseguida",
+   "quote": "alguna pobre lo habrá dejado para recogerlo enseguida",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p175",
+   "subject": "la niña expósita",
+   "text": "Su madre desdichada la encomienda a la caridad de los Quiñones",
+   "quote": "La madre desdichada de esta niña la encomienda",
+   "kind": "relation",
+   "said_by": "la madre (en la nota)"
+  },
+  {
+   "para": "c02p175",
+   "subject": "la niña expósita",
+   "text": "No está bautizada",
+   "quote": "No está bautizada",
+   "kind": "state",
+   "said_by": "la madre (en la nota)"
+  },
+  {
+   "para": "c02p176",
+   "subject": "la niña expósita",
+   "text": "Es una niña",
+   "quote": "¡Es una niña!",
+   "kind": "knowledge",
+   "said_by": "algunas señoras"
+  },
+  {
+   "para": "c02p177",
+   "subject": "la niña expósita",
+   "text": "Se esperaba que fuese varón",
+   "quote": "Se habían acostumbrado a la idea de que fuese varón",
+   "kind": "knowledge",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p179",
+   "subject": "la niña expósita",
+   "text": "Según Amalia, es hija de una pobre que pide que la mantengan",
+   "quote": "una pobre que quiere que le mantengan a su hija",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p180",
+   "subject": "la niña expósita",
+   "text": "Según Manuel Antonio, sus padres son personas pudientes",
+   "quote": "son personas pudientes los padres de esta niña",
+   "kind": "knowledge",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c02p181",
+   "subject": "la niña expósita",
+   "text": "Según Amalia, las personas pudientes no dejan a sus hijos en andrajos",
+   "quote": "Las personas pudientes no dejan a sus hijos envueltos en estos andrajos",
+   "kind": "knowledge",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p182",
+   "subject": "la niña expósita",
+   "text": "Va cubierta con trapos miserables y una manta raída",
+   "quote": "unos trapos miserables y una manta raída",
+   "kind": "object",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p183",
+   "subject": "Saleta",
+   "text": "Recogió en el portal de su casa, en Madrid, a un niño envuelto en pañales",
+   "quote": "Yo he recogido en el portal de mi casa",
+   "kind": "event",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c02p183",
+   "subject": "Saleta",
+   "text": "Según Saleta, aquel niño era hijo de una elevadísima persona",
+   "quote": "era hijo de una elevadísima persona que no puedo nombrar",
+   "kind": "relation",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c02p185",
+   "subject": "Saleta",
+   "text": "Según Saleta, el niño tenía rasgos borbónicos",
+   "quote": "enteramente borbónicos",
+   "kind": "trait",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c02p188",
+   "subject": "Saleta",
+   "text": "Según Saleta, el niño murió a los dos meses",
+   "quote": "El niño se murió a los dos meses",
+   "kind": "event",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c02p188",
+   "subject": "Saleta",
+   "text": "Según Saleta, un coche de las Caballerizas reales asistió al entierro",
+   "quote": "Yo lo conocí porque lo había visto en las Caballerizas reales",
+   "kind": "object",
+   "said_by": "Saleta"
+  },
+  {
+   "para": "c02p192",
+   "subject": "Amalia",
+   "text": "Buscarán una nodriza para la niña al día siguiente",
+   "quote": "Mañana le buscaremos una nodriza que quiera tenerla",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p192",
+   "subject": "Amalia",
+   "text": "Dice que la niña es un trastorno en su casa",
+   "quote": "en ésta, a la verdad, es un trastorno",
+   "kind": "trait",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p193",
+   "subject": "María Josefa",
+   "text": "Ofrece encargarse de la niña",
+   "quote": "yo me encargo con mucho gusto de ella",
+   "kind": "event",
+   "said_by": "María Josefa"
+  },
+  {
+   "para": "c02p194",
+   "subject": "Amalia",
+   "text": "Tiene marido",
+   "quote": "necesito contar con mi marido",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p194",
+   "subject": "Amalia",
+   "text": "Recogerá a la niña",
+   "quote": "Recogeré esa niña",
+   "kind": "event",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p196",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Se desplaza en un sillón con ruedas",
+   "quote": "en su sillón con ruedas",
+   "kind": "state",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p196",
+   "subject": "la niña expósita",
+   "text": "No saldrá de la casa de los Quiñones",
+   "quote": "que no saldría de su casa",
+   "kind": "event",
+   "said_by": "D. Pedro de Quiñones"
+  },
+  {
+   "para": "c02p196",
+   "subject": "D. Pedro de Quiñones",
+   "text": "Ordenó a un criado buscar nodriza al amanecer",
+   "quote": "ordenando a un criado que al amanecer fuese en busca de nodriza",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p197",
+   "subject": "la niña expósita",
+   "text": "Toma leche y té en un frasco con pezón de goma",
+   "quote": "leche y té en un frasco con pezón de goma",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p199",
+   "subject": "la niña expósita",
+   "text": "Amalia la llama su pupila",
+   "quote": "a mi pupila",
+   "kind": "relation",
+   "said_by": "Amalia"
+  },
+  {
+   "para": "c02p201",
+   "subject": "conde de Onís",
+   "text": "Se acerca pálido y tembloroso a la niña",
+   "quote": "pálido y trémulo, se aproximó",
+   "kind": "event",
+   "said_by": "narrator"
+  },
+  {
+   "para": "c02p201",
+   "subject": "conde de Onís",
+   "text": "Besa la frente de la niña",
+   "quote": "puso sus labios en la frente de la criatura",
+   "kind": "event",
+   "said_by": "narrator"
+  }
+ ]
+}

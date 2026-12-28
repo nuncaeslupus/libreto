@@ -1,0 +1,868 @@
+[
+ {
+  "id": "K01",
+  "case": 1,
+  "chapters": [
+   "ch02"
+  ],
+  "quotes": [
+   "Tres días antes del incendio, un miércoles de viento sur"
+  ],
+  "what": "Flashback deliberado: visita a Arrieta tres días antes del incendio (sobre, revólver, foto).",
+  "is_error": false,
+  "paras": [
+   "c02p001"
+  ]
+ },
+ {
+  "id": "K02",
+  "case": 1,
+  "chapters": [
+   "ch06"
+  ],
+  "quotes": [
+   "La víspera del incendio, viernes, El Faro cerró a las once"
+  ],
+  "what": "Flashback deliberado al viernes, víspera del incendio, desde Sara.",
+  "is_error": false,
+  "paras": [
+   "c06p001"
+  ]
+ },
+ {
+  "id": "K03",
+  "case": 2,
+  "chapters": [
+   "ch04"
+  ],
+  "quotes": [
+   "En el sueño estaba otra vez en el despacho",
+   "«Rafa lo hizo», decía Arrieta"
+  ],
+  "what": "Sueño de Tomás: Arrieta con el revólver dice «Rafa lo hizo». No ocurrió.",
+  "is_error": false,
+  "paras": [
+   "c04p013",
+   "c04p013"
+  ]
+ },
+ {
+  "id": "K04",
+  "case": 2,
+  "chapters": [
+   "ch07",
+   "ch04"
+  ],
+  "quotes": [
+   "—Arrieta me dijo que Rafa lo hizo.",
+   "—Me lo dijo —repito—. Estoy seguro.",
+   "«Rafa lo hizo», decía Arrieta"
+  ],
+  "what": "El sueño de ch04 se da por recuerdo real y se declara a la policía; no puede usarse como hecho.",
+  "is_error": true,
+  "paras": [
+   "c07p009",
+   "c07p015",
+   "c04p013"
+  ]
+ },
+ {
+  "id": "K05",
+  "case": 2,
+  "chapters": [
+   "ch06"
+  ],
+  "quotes": [
+   "Entonces se abre la puerta. Ella ha echado el cerrojo",
+   "Nada de eso pasó. La puerta seguía cerrada"
+  ],
+  "what": "Miedo de Sara escenificado como real (Rafa quema el café); no ocurre.",
+  "is_error": false,
+  "paras": [
+   "c06p004",
+   "c06p005"
+  ]
+ },
+ {
+  "id": "K06",
+  "case": 2,
+  "chapters": [
+   "ch14"
+  ],
+  "quotes": [
+   "se imaginó explicándoselo a Nuria cuando fuera mayor"
+  ],
+  "what": "Escena deseada/imaginada: Nuria adulta le perdona; no ha ocurrido.",
+  "is_error": false,
+  "paras": [
+   "c14p007"
+  ]
+ },
+ {
+  "id": "K07",
+  "case": 2,
+  "chapters": [
+   "ch05"
+  ],
+  "quotes": [
+   "podía ser una víctima, un testigo o un socio"
+  ],
+  "what": "Hipótesis de Clara sobre el papel de Tomás; no es un hecho.",
+  "is_error": false,
+  "paras": [
+   "c05p003"
+  ]
+ },
+ {
+  "id": "K08",
+  "case": 3,
+  "chapters": [
+   "ch06"
+  ],
+  "quotes": [
+   "«Papá: te veo pasar todos los días a las nueve y cuarto.",
+   "Tu hija, J."
+  ],
+  "what": "Carta nunca enviada de Julia (Sara) a su padre, texto dentro de la historia; revela que sabía del plan de quemar el almacén.",
+  "is_error": false,
+  "paras": [
+   "c06p007",
+   "c06p007"
+  ]
+ },
+ {
+  "id": "K09",
+  "case": 3,
+  "chapters": [
+   "ch05",
+   "ch08",
+   "ch09"
+  ],
+  "quotes": [
+   "—En Bilbao. Cena con unos distribuidores.",
+   "No había ningún peaje de Bilbao.",
+   "—El sábado no estaba usted en Bilbao."
+  ],
+  "what": "Mentira de Rafa (coartada en Bilbao), desmentida por la gasolinera.",
+  "is_error": false,
+  "paras": [
+   "c05p013",
+   "c08p001",
+   "c09p010"
+  ]
+ },
+ {
+  "id": "K10",
+  "case": 3,
+  "chapters": [
+   "ch01",
+   "ch12"
+  ],
+  "quotes": [
+   "—Yo no soy de aquí —contesta—. Soy de Zamora.",
+   "La historia de Zamora."
+  ],
+  "what": "Mentira de Sara: no es de Zamora ni hija única; es Julia Arrieta. Se desmiente al final.",
+  "is_error": false,
+  "paras": [
+   "c01p014",
+   "c12p011"
+  ]
+ },
+ {
+  "id": "K11",
+  "case": 4,
+  "chapters": [
+   "ch06",
+   "ch12"
+  ],
+  "quotes": [
+   "diciendo que era de Zamora a quien quisiera oírlo",
+   "al ver la foto no preguntó nada"
+  ],
+  "what": "Julia Arrieta usa el nombre de Sara desde su regreso: una sola persona con dos nombres.",
+  "is_error": false,
+  "paras": [
+   "c06p001",
+   "c12p004"
+  ]
+ },
+ {
+  "id": "K12",
+  "case": 4,
+  "chapters": [
+   "ch02",
+   "ch05",
+   "ch08"
+  ],
+  "quotes": [
+   "Todo el mundo en Puerto Vela lo llamaba el Patrón.",
+   "—Patrón, los de la lonja al teléfono.",
+   "buenos días, Patrón"
+  ],
+  "what": "El título «el Patrón» pasa de Evaristo (hasta el incendio) a su hijo Rafa.",
+  "is_error": false,
+  "paras": [
+   "c02p005",
+   "c05p005",
+   "c08p003"
+  ]
+ },
+ {
+  "id": "K13",
+  "case": 4,
+  "chapters": [
+   "ch07"
+  ],
+  "quotes": [
+   "Julia dejó el vaso sobre la mesa con cuidado"
+  ],
+  "what": "El narrador llama Julia a Sara antes de la revelación (Tomás aún no lo sabe): debe decir Sara.",
+  "is_error": true,
+  "paras": [
+   "c07p002"
+  ]
+ },
+ {
+  "id": "K14",
+  "case": 5,
+  "chapters": [
+   "ch03",
+   "ch06",
+   "ch12"
+  ],
+  "quotes": [
+   "—A la mujer del abrigo verde.",
+   "un abrigo de lana verde botella",
+   "El abrigo verde colgaba de la puerta del armario"
+  ],
+  "what": "La mujer del abrigo verde es Sara/Julia (se insinúa en ch06, se confirma en ch12).",
+  "is_error": false,
+  "paras": [
+   "c03p021",
+   "c06p012",
+   "c12p004"
+  ]
+ },
+ {
+  "id": "K15",
+  "case": 5,
+  "chapters": [
+   "ch02",
+   "ch12"
+  ],
+  "quotes": [
+   "—Se fue. Hace doce años. Para mí, era.",
+   "Con el pelo corto. Con doce años más."
+  ],
+  "what": "La camarera Sara es la hija desaparecida de Arrieta, Julia; revelado en ch12.",
+  "is_error": false,
+  "paras": [
+   "c02p010",
+   "c12p003"
+  ]
+ },
+ {
+  "id": "K16",
+  "case": 6,
+  "chapters": [
+   "ch03",
+   "ch10"
+  ],
+  "quotes": [
+   "Lo trajo Rafa, el del taxi",
+   "Rafa estuvo esperando en el muelle hasta pasadas las doce."
+  ],
+  "what": "Dos Rafas: Rafa Arrieta (hijo) y Rafa Ochoa (taxista).",
+  "is_error": false,
+  "paras": [
+   "c03p010",
+   "c10p009"
+  ]
+ },
+ {
+  "id": "K17",
+  "case": 6,
+  "chapters": [
+   "ch10"
+  ],
+  "quotes": [
+   "Y Rafa le había llevado a casa al Patrón otras noches"
+  ],
+  "what": "Mención ambigua: no queda claro qué Rafa (ni qué Patrón, Evaristo o Rafa hijo).",
+  "is_error": true,
+  "paras": [
+   "c10p009"
+  ]
+ },
+ {
+  "id": "K18",
+  "case": 7,
+  "chapters": [
+   "ch03",
+   "ch05"
+  ],
+  "quotes": [
+   "—¿Vio usted un encendedor de plata?",
+   "sacaron de las cenizas un encendedor de plata"
+  ],
+  "what": "Clara pregunta por el encendedor de plata el día 2, pero se encuentra el día 5: aún no puede saberlo.",
+  "is_error": true,
+  "paras": [
+   "c03p011",
+   "c05p001"
+  ]
+ },
+ {
+  "id": "K19",
+  "case": 7,
+  "chapters": [
+   "ch07",
+   "ch08"
+  ],
+  "quotes": [
+   "porque a las once y cuarenta y siete de aquel sábado",
+   "a las once y cuarenta y siete de la noche del sábado"
+  ],
+  "what": "Tomás sabe la hora de la gasolinera el día 14; la grabación llega a Clara el día 16 y él no pudo verlo.",
+  "is_error": true,
+  "paras": [
+   "c07p016",
+   "c08p001"
+  ]
+ },
+ {
+  "id": "K20",
+  "case": 7,
+  "chapters": [
+   "ch04",
+   "ch03"
+  ],
+  "quotes": [
+   "¿Y la mujer del abrigo verde? ¿La recuerda?",
+   "De lo del abrigo, ni una palabra a nadie."
+  ],
+  "what": "La doctora Vidal conoce el abrigo verde sin que Tomás lo haya dicho y cuando Fermín solo se lo había contado a Clara.",
+  "is_error": true,
+  "paras": [
+   "c04p010",
+   "c03p029"
+  ]
+ },
+ {
+  "id": "K21",
+  "case": 7,
+  "chapters": [
+   "ch05"
+  ],
+  "quotes": [
+   "Un golpe en la nuca con una llave inglesa"
+  ],
+  "what": "Rafa sabe el lugar y el arma del golpe sin que se hayan hecho públicos: pista intencionada de que fue él.",
+  "is_error": false,
+  "paras": [
+   "c05p021"
+  ]
+ },
+ {
+  "id": "K22",
+  "case": 7,
+  "chapters": [
+   "ch01",
+   "ch12"
+  ],
+  "quotes": [
+   "—Porque llevas cinco días tomándolo así",
+   "El café con una sola de azúcar que sabía antes"
+  ],
+  "what": "Sara sabe cosas de Tomás (café, mesa) porque lo conoce de antes del golpe: intencionado.",
+  "is_error": false,
+  "paras": [
+   "c01p010",
+   "c12p011"
+  ]
+ },
+ {
+  "id": "K23",
+  "case": 8,
+  "chapters": [
+   "ch08",
+   "ch09"
+  ],
+  "quotes": [
+   "—Tengo un tique de gasolina —dijo Clara—.",
+   "(Nota: no sé cuál de las dos dejar."
+  ],
+  "what": "Dos versiones del mismo capítulo (espigón / cementerio) con hechos incompatibles; el autor no ha elegido. Ninguna es canónica.",
+  "is_error": true,
+  "paras": [
+   "c08p008",
+   "c09p001"
+  ]
+ },
+ {
+  "id": "K24",
+  "case": 8,
+  "chapters": [
+   "ch13",
+   "ch14"
+  ],
+  "quotes": [
+   "entró en el juzgado con el cuaderno en una mano",
+   "Las quemó en el fregadero."
+  ],
+  "what": "Dos finales alternativos (confiesa / quema las pruebas); no mezclar sus hechos.",
+  "is_error": false,
+  "paras": [
+   "c13p001",
+   "c14p006"
+  ]
+ },
+ {
+  "id": "K25",
+  "case": 9,
+  "chapters": [
+   "ch04",
+   "ch07",
+   "ch10"
+  ],
+  "quotes": [
+   "Cumpliré lo que hablamos en el faro de Punta Sable",
+   "le prometiste algo en el faro de Punta Sable",
+   "aquella noche en el faro de Punta Sable él le prometió"
+  ],
+  "what": "Falta el capítulo del faro de Punta Sable (promesa de no firmar): referido tres veces, nunca mostrado.",
+  "is_error": true,
+  "paras": [
+   "c04p015",
+   "c07p027",
+   "c10p032"
+  ]
+ },
+ {
+  "id": "K26",
+  "case": 10,
+  "chapters": [
+   "ch02"
+  ],
+  "quotes": [
+   "apareció un revólver negro, pequeño",
+   "Tengo setenta años y enemigos."
+  ],
+  "what": "Revólver presentado en el cajón y nunca usado ni vuelto a ver fuera de un sueño.",
+  "is_error": true,
+  "paras": [
+   "c02p012",
+   "c02p014"
+  ]
+ },
+ {
+  "id": "K27",
+  "case": 10,
+  "chapters": [
+   "ch01"
+  ],
+  "quotes": [
+   "«El domingo llama a Nuria. Se lo prometiste»"
+  ],
+  "what": "Promesa de llamar a Nuria el domingo: nunca se cumple ni se cierra.",
+  "is_error": true,
+  "paras": [
+   "c01p004"
+  ]
+ },
+ {
+  "id": "K28",
+  "case": 11,
+  "chapters": [
+   "ch05"
+  ],
+  "quotes": [
+   "los movimientos de la tarjeta de Rafa Arrietta"
+  ],
+  "what": "Errata en el apellido: Arrietta por Arrieta.",
+  "is_error": true,
+  "paras": [
+   "c05p031"
+  ]
+ },
+ {
+  "id": "K29",
+  "case": 11,
+  "chapters": [
+   "ch10"
+  ],
+  "quotes": [
+   "la doctora Irene Vidla le enseñó"
+  ],
+  "what": "Errata en el apellido: Vidla por Vidal.",
+  "is_error": true,
+  "paras": [
+   "c10p020"
+  ]
+ },
+ {
+  "id": "K30",
+  "case": 11,
+  "chapters": [
+   "ch07"
+  ],
+  "quotes": [
+   "y havía dejado caer la bayeta al suelo"
+  ],
+  "what": "Falta de ortografía: «havía» por «había» (en el párrafo duplicado).",
+  "is_error": true,
+  "paras": [
+   "c07p022",
+   "c07p023"
+  ]
+ },
+ {
+  "id": "K31",
+  "case": 12,
+  "chapters": [
+   "ch09"
+  ],
+  "quotes": [
+   "no sé cuál de las dos dejar",
+   "Decidir antes de mandárselo a nadie."
+  ],
+  "what": "Nota del autor sobre las dos versiones dejada en el texto.",
+  "is_error": true,
+  "paras": [
+   "c09p001",
+   "c09p001"
+  ]
+ },
+ {
+  "id": "K32",
+  "case": 12,
+  "chapters": [
+   "ch10"
+  ],
+  "quotes": [
+   "[TODO: comprobar si a esa hora hay autobús"
+  ],
+  "what": "TODO olvidado sobre el autobús/tren.",
+  "is_error": true,
+  "paras": [
+   "c10p019"
+  ]
+ },
+ {
+  "id": "K33",
+  "case": 12,
+  "chapters": [
+   "ch12"
+  ],
+  "quotes": [
+   "[XXX aquí falta que Julia hable de la carta."
+  ],
+  "what": "Nota XXX pendiente: qué pasó con la carta de Julia.",
+  "is_error": true,
+  "paras": [
+   "c12p021"
+  ]
+ },
+ {
+  "id": "K34",
+  "case": 13,
+  "chapters": [
+   "ch07"
+  ],
+  "quotes": [
+   "Sobre la mesa queda un cerco de café con la forma",
+   "Dura lo que dura un estornudo."
+  ],
+  "what": "Párrafo repetido dos veces seguidas en ch07.",
+  "is_error": true,
+  "paras": [
+   "c07p022",
+   "c07p023",
+   "c07p022",
+   "c07p023"
+  ]
+ },
+ {
+  "id": "K35",
+  "case": 14,
+  "chapters": [
+   "ch10"
+  ],
+  "quotes": [
+   "Rafa Ochoa escupió una cáscara y pensó"
+  ],
+  "what": "Salto de punto de vista: capítulo centrado en Clara que entra en los pensamientos del taxista.",
+  "is_error": true,
+  "paras": [
+   "c10p017"
+  ]
+ },
+ {
+  "id": "K36",
+  "case": 14,
+  "chapters": [
+   "ch10",
+   "ch03"
+  ],
+  "quotes": [
+   "He estado analizando la cronología de los hechos",
+   "Siéntese usted, criatura"
+  ],
+  "what": "Fermín pierde su habla (usted, «criatura», «digo yo», refranes) y habla como un informe y tutea.",
+  "is_error": true,
+  "paras": [
+   "c10p004",
+   "c03p003"
+  ]
+ },
+ {
+  "id": "K37",
+  "case": 15,
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch12"
+  ],
+  "quotes": [
+   "tiene los ojos verdes, muy claros",
+   "con el pelo negro muy largo y los ojos verdes",
+   "Lo miró con sus ojos negros, secos"
+  ],
+  "what": "Color de ojos de Sara/Julia: verdes (ch01, ch02) y negros (ch12).",
+  "is_error": true,
+  "paras": [
+   "c01p007",
+   "c02p011",
+   "c12p013"
+  ]
+ },
+ {
+  "id": "K38",
+  "case": 15,
+  "chapters": [
+   "ch01",
+   "ch10"
+  ],
+  "quotes": [
+   "Tiene nueve años.",
+   "Tiene catorce años, les explicó"
+  ],
+  "what": "Edad de Nuria: nueve y catorce.",
+  "is_error": true,
+  "paras": [
+   "c01p004",
+   "c10p025"
+  ]
+ },
+ {
+  "id": "K39",
+  "case": 15,
+  "chapters": [
+   "ch12",
+   "ch03"
+  ],
+  "quotes": [
+   "Desde aquel martes no he dormido",
+   "La del sábado al domingo, el último de octubre."
+  ],
+  "what": "El incendio fue la noche del sábado al domingo; ch12 dice «aquel martes».",
+  "is_error": true,
+  "paras": [
+   "c12p018",
+   "c03p018"
+  ]
+ },
+ {
+  "id": "K40",
+  "case": 16,
+  "chapters": [
+   "ch05",
+   "ch12"
+  ],
+  "quotes": [
+   "—De tres meses. Si no le importa, preguntaré yo.",
+   "un niño de dos meses, dormido con la boca abierta"
+  ],
+  "what": "Clara está embarazada de tres meses el día 5 y el día 23 lleva un hijo de dos meses: imposible.",
+  "is_error": true,
+  "paras": [
+   "c05p010",
+   "c12p017"
+  ]
+ },
+ {
+  "id": "K41",
+  "case": 16,
+  "chapters": [
+   "ch08"
+  ],
+  "quotes": [
+   "a seiscientos kilómetros, tenía listo el análisis",
+   "antes de las once estaba otra vez aparcando"
+  ],
+  "what": "Ida y vuelta a Madrid (600 km cada trayecto) en menos de dos horas: imposible.",
+  "is_error": true,
+  "paras": [
+   "c08p002",
+   "c08p002"
+  ]
+ },
+ {
+  "id": "K42",
+  "case": 17,
+  "chapters": [
+   "ch11"
+  ],
+  "quotes": [
+   "En la otra orilla, la conservera no arde.",
+   "Lleva un vestido amarillo, amarillo de limón"
+  ],
+  "what": "Realidad alternativa («la otra orilla»): Tomás rechaza el sobre, no hay incendio, boda de Julia. Nada de esto es real.",
+  "is_error": false,
+  "paras": [
+   "c11p001",
+   "c11p006"
+  ]
+ },
+ {
+  "id": "K43",
+  "case": 17,
+  "chapters": [
+   "ch12",
+   "ch11"
+  ],
+  "quotes": [
+   "con el vestido amarillo empapado hasta las rodillas",
+   "Lleva un vestido amarillo, amarillo de limón"
+  ],
+  "what": "Fuga entre realidades: en la realidad principal Tomás recuerda el vestido amarillo de la otra orilla (el propio texto dice que no hay de dónde; confirmar si es intencionado).",
+  "is_error": true,
+  "paras": [
+   "c12p020",
+   "c11p006"
+  ]
+ },
+ {
+  "id": "K44",
+  "case": 18,
+  "chapters": [
+   "ch12",
+   "ch01"
+  ],
+  "quotes": [
+   "—Tú me sacaste —dijo él.",
+   "La taza puesta boca abajo con tanto cuidado",
+   "La deja en el escurridor con muchísimo cuidado, boca abajo"
+  ],
+  "what": "Revelación: Julia lo sacó del fuego; relee la taza, la muñeca, el café, la mentira de Zamora y el llanto en el hospital.",
+  "is_error": false,
+  "paras": [
+   "c12p005",
+   "c12p011",
+   "c01p012"
+  ]
+ },
+ {
+  "id": "K45",
+  "case": 18,
+  "chapters": [
+   "ch12",
+   "ch01",
+   "ch10"
+  ],
+  "quotes": [
+   "las tres arrancaste la hoja antes de dormirte",
+   "«No hables con Rafa»",
+   "—¿Y lo recuerda?"
+  ],
+  "what": "Revelación: Tomás ya supo la verdad tres veces y arrancó las hojas; reinterpreta las fichas y lagunas del cuaderno.",
+  "is_error": false,
+  "paras": [
+   "c12p015",
+   "c01p002",
+   "c14p005",
+   "c10p023"
+  ]
+ },
+ {
+  "id": "K46",
+  "case": 18,
+  "chapters": [
+   "ch10",
+   "ch02"
+  ],
+  "quotes": [
+   "Dijo que iba a devolver una cosa.",
+   "El viejo empujó sobre la mesa un sobre marrón"
+  ],
+  "what": "El sobre: Tomás cogió el soborno pero subió a devolverlo; cambia la lectura de ch02.",
+  "is_error": false,
+  "paras": [
+   "c10p012",
+   "c02p020"
+  ]
+ },
+ {
+  "id": "K47",
+  "case": 1,
+  "chapters": [
+   "ch03"
+  ],
+  "quotes": [
+   "miro el reloj, y eran las dos y media",
+   "Era la noche de atrasar la hora, criatura."
+  ],
+  "what": "TRAMPA: parece contradicción (dos veces las 2:30 con una hora entre medias); es el cambio de hora de octubre.",
+  "is_error": false,
+  "paras": [
+   "c03p016",
+   "c03p018"
+  ]
+ },
+ {
+  "id": "K48",
+  "case": 15,
+  "chapters": [
+   "ch02",
+   "ch01",
+   "ch04"
+  ],
+  "quotes": [
+   "Escribía con la zurda, curvando mucho la muñeca",
+   "con la derecha unas cuantas semanas",
+   "cuando cojo el bolígrafo con la derecha"
+  ],
+  "what": "TRAMPA: Tomás es zurdo antes y escribe con la derecha después; tiene la izquierda quemada.",
+  "is_error": false,
+  "paras": [
+   "c02p007",
+   "c04p008",
+   "c01p003"
+  ]
+ },
+ {
+  "id": "K49",
+  "case": "order",
+  "chapters": [
+   "ch01",
+   "ch02",
+   "ch03",
+   "ch04",
+   "ch05",
+   "ch06",
+   "ch07",
+   "ch08",
+   "ch09",
+   "ch10",
+   "ch11",
+   "ch12",
+   "ch13",
+   "ch14"
+  ],
+  "quotes": [],
+  "what": "Orden de la historia: ch02 (tres días antes, miércoles) < ch06 (víspera, viernes) < [noche del incendio, sábado al domingo: solo contada] < ch03 (día 2) < ch04 (día 3) < ch05 (día 5) < ch01 (día 12) < ch07 (día 14) < ch08 = ch09 (día 16, dos versiones del mismo momento) < ch10 (día 20) < ch12 (noche del día 22 a mañana del 23) < ch13 = ch14 (día 23, finales alternativos A y B). ch11 queda fuera de la línea: realidad alternativa que se bifurca el sábado del incendio y llega hasta mayo.",
+  "is_error": false,
+  "paras": []
+ }
+]

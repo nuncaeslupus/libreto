@@ -1,0 +1,64 @@
+{"chapter": "c12", "title": "12. Dos mayos",
+ "pov": "first person: la narradora, sin nombre en el capítulo (hermana de Julián; el texto no dice más)",
+ "pov_slips": [
+  {"para": "c12p007", "what": "la narradora sabe lo que el padre 'sabía perfectamente' sobre las compuertas, algo que sólo puede inferir de la otra columna"}
+ ],
+ "segments": [
+  {"paras": "c12p001", "mode": "real", "note": "dos fechas de cumpleaños de la madre, 3 y 5 de mayo, por el registro"},
+  {"paras": "c12p002-c12p003", "mode": "alternate", "note": "'En esta columna yo no salí corriendo aquella noche': la narradora describe una versión de la noche distinta de la de 'la otra columna'; 'columna' es la realidad que cada uno habita"},
+  {"paras": "c12p004-c12p005", "mode": "real", "note": "tardes con la niña; marcas de tiempo vagas (tres semanas)"},
+  {"paras": "c12p006", "mode": "imagined", "note": "la narradora cree un instante haber vuelto a cruzar 'de puro desearlo'; era la cinta del casete"},
+  {"paras": "c12p007-c12p012", "mode": "real", "note": "conversación con Julián sobre la carta y la puerta, en la columna de la narradora"},
+  {"paras": "c12p013", "mode": "real", "note": "cierre: Julián entra en casa sin explicar"}
+ ],
+ "when": {"anchor": "tres y cinco de mayo (cumpleaños de la madre); 'tres semanas' desde que dejó el cuaderno; 'siete años' desde la muerte de don Eusebio; 'veintiséis años' de la cicatriz",
+          "relative": ["ocurre después del nacimiento de Remedios (c11), en mayo, unas semanas después (la niña ya tiene costumbres)", "ocurre después de ch11: Julián tiene ahora la carta y el casete", "la muerte de don Eusebio es anterior en siete años a este capítulo, es decir antes de la noche del puente de ch11 según el texto de ch11"]},
+ "names": [
+  {"name": "la niña", "who": "Remedios", "para": "c12p002"},
+  {"name": "mi hermano", "who": "Julián", "para": "c12p006"},
+  {"name": "el maestro", "who": "don Eusebio", "para": "c12p007"},
+  {"name": "la carta del maestro", "who": "la carta", "para": "c12p007"},
+  {"name": "el de la segunda manera de aquella noche", "who": "el padre de la narradora", "para": "c12p007"},
+  {"name": "mamá", "who": "la madre de la narradora", "para": "c12p007"},
+  {"name": "la cinta", "who": "el casete", "para": "c12p006"}
+ ],
+ "reveals": [
+  {"para": "c12p002", "what": "hay dos versiones de la misma noche (dos 'columnas'): en la de la narradora no salió corriendo; la otra versión difiere. El capítulo introduce realidades paralelas que cambian cómo leer ch11"},
+  {"para": "c12p007", "what": "el padre aparece vivo en la columna de la narradora ('el que me miró la barbilla y entendió'), mientras que en ch11 la voz del padre sólo existe en el casete (muerte o ausencia)"},
+  {"para": "c12p001", "what": "el cumpleaños de la madre se cuenta de dos maneras (3 y 5 de mayo): el capítulo advierte de que las fechas pueden tener dos versiones"}
+ ],
+ "knowledge": [
+  {"para": "c12p007", "who": "la narradora", "act": "knows", "what": "que el padre sabía por qué las compuertas no cerraban solas"},
+  {"para": "c12p007", "who": "la narradora", "act": "learns", "what": "que don Eusebio murió hace siete años (por la madre)"},
+  {"para": "c12p007", "who": "Julián", "act": "acts on", "what": "quiere denunciar públicamente lo de don Eusebio y colgar la carta"},
+  {"para": "c12p009", "who": "Julián", "act": "acts on", "what": "pinta o va a pintar la puerta, con un plan que la narradora no conoce"},
+  {"para": "c12p006", "who": "la narradora", "act": "does not know", "what": "que lo que oye es el casete, hasta que lo ve"}
+ ],
+ "threads": [
+  {"para": "c12p001", "act": "opens", "what": "dos fechas, dos tartas: ¿cuál es la fecha real?"},
+  {"para": "c12p004", "act": "opens", "what": "el cuaderno en el que escribe la narradora: el capítulo es un texto escrito por ella"},
+  {"para": "c12p007", "act": "opens", "what": "la denuncia de Julián sobre don Eusebio: ayuntamiento, confederación, periódico, panadería"},
+  {"para": "c12p012", "act": "opens", "what": "el verde 'como antes' de la puerta, y lo que Julián planea"},
+  {"para": "c12p013", "act": "opens", "what": "Julián entra en casa sin explicar de qué: el secreto queda abierto"}
+ ],
+ "unshown": [
+  {"para": "c12p002", "what": "la noche de la que habla la narradora: el crucé, el río, la cicatriz, el encierro (no se muestra en el capítulo)"},
+  {"para": "c12p007", "what": "la carta del maestro: su contenido no se reproduce en este capítulo (sí en ch11)"},
+  {"para": "c12p007", "what": "la muerte de don Eusebio hace siete años"}
+ ],
+ "voice": [
+  {"who": "la narradora", "traits": "reflexiva e irónica, frases largas con incisos, recuerda que escribe ('eso escribí'); primera persona y tono de diario"},
+  {"who": "la madre de la narradora", "traits": "firme y tajante: 'son dos derechos', 'mi madre me encerró'"},
+  {"who": "Julián", "traits": "directo y breve; pregunta sin explicar ('¿De qué color la pinto?'), respuesta corta 'Verde. Como antes.'"}
+ ],
+ "draft": [
+  {"para": "c12p002", "what": "'La tuve veintiséis años': falta la preposición ('durante' o 'desde los'); puede ser una frase cortada o un error de tecleo"},
+  {"para": "c12p002", "what": "'o eso escribí': la narradora admite que su versión es escrita, no vivida; marca de texto que puede cambiar"}
+ ],
+ "oddities": [
+  {"para": "c12p002", "what": "la cicatriz: la narradora dice que la tuvo 'veintiséis años' y que ahora está lisa, pero la edad de la narradora no se da en ningún otro sitio; ch11 no dice nada de cicatriz en la barbilla"},
+  {"para": "c12p007", "what": "'la carta del maestro': en ch11 la carta trata de don Eusebio y la madre la lee como prueba contra él; aquí se llama 'del maestro', lo que sugiere que la escribió él o se atribuye a él: no coincide del todo"},
+  {"para": "c12p007", "what": "'siete años': aparece para la muerte de don Eusebio y en ch11 'Tenías siete años' para el accidente del narrador; no es contradicción, pero es una cifra repetida que el índice debe no confundir"},
+  {"para": "c12p006", "what": "la narradora oye al padre 'con una voz clara, de hombre joven': la voz de un casete grabado en el pasado; el texto no dice la edad del padre en la grabación"},
+  {"para": "c12p007", "what": "el padre aparece vivo en esta columna, pero en ch11 su voz sólo sobrevive en el casete; el índice debe anotar dos estados del padre"}
+ ]}

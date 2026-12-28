@@ -1,0 +1,84 @@
+{"chapter": "ch11", "title": "# 10. La otra orilla",
+ "pov": "narrador externo, con acceso a Tomás Ibarra (c11p005, c11p014) y a los pensamientos de Evaristo y Sara",
+ "pov_slips": [
+  {"para": "c11p005", "what": "El narrador sitúa a Tomás en una memoria que, según el propio texto, no le corresponde: 'en esta orilla no tiene por qué entenderlo, y sin embargo se acuerda'."},
+  {"para": "c11p014", "what": "Tomás siente que debería contar algo sobre una puerta de chapa, y el narrador le niega ese hecho en esta orilla: 'aquí nada de eso ha ocurrido'."}
+ ],
+ "segments": [
+  {"paras": "c11p001-c11p004", "mode": "alternate", "note": "Abre con 'En la otra orilla, la conservera no arde': la versión de la otra orilla, donde el incendio no ocurre."},
+  {"paras": "c11p005", "mode": "memory", "note": "Tomás 'se acuerda mañana y pasado mañana' de lo que pasó en la otra orilla (la camarera llora, el viejo no sabe dónde poner los brazos)."},
+  {"paras": "c11p006-c11p013", "mode": "alternate", "note": "Escenas de la boda y el espigón en la otra orilla; el narrador repite 'en esta orilla' / 'en la otra orilla' para marcar que son otra realidad."},
+  {"paras": "c11p014", "mode": "memory", "note": "Tomás 'tiene la sensación' de un recuerdo (puerta de chapa, alguien que tira de alguien) que el texto declara inexistente en esta orilla."},
+  {"paras": "c11p015-c11p016", "mode": "alternate", "note": "Cierre en la otra orilla: 'Nada. Que le sienta bien el amarillo.'"}
+ ],
+ "when": {"anchor": "'El sábado' (c11p002); 'antes de que acabe el invierno' (c11p003); 'un lunes por la mañana' (c11p004); 'En mayo' (c11p006); 'Al caer la tarde' (c11p010); 'dos veces' de noche (c11p008)",
+  "relative": ["La boda de Julia (mayo, c11p006) es posterior a la venta de la conservera antes de que acabe el invierno (c11p003), según el orden del texto.", "El episodio del sábado (c11p002) y la carta del lunes (c11p004) no tienen año ni mes; se sitúan solo por el orden de aparición.", "Los recuerdos de Tomás (c11p005, c11p014) se sitúan antes que la escena presente, pero el texto no los data."]} ,
+ "names": [
+  {"name": "el zurdo", "who": "Tomás Ibarra", "para": "c11p002"},
+  {"name": "el viejo", "who": "Evaristo Arrieta", "para": "c11p003"},
+  {"name": "Patrón", "who": "Rafa (nadie lo llama así ya)", "para": "c11p003"},
+  {"name": "Rafa, el de los delfines", "who": "Rafa", "para": "c11p003"},
+  {"name": "su padre (de Sara)", "who": "unknown", "para": "c11p004"},
+  {"name": "el padre (de la novia)", "who": "unknown: el texto no dice si es Evaristo ('el viejo') o el padre de Sara", "para": "c11p006"},
+  {"name": "el del café con leche", "who": "Tomás Ibarra", "para": "c11p011"},
+  {"name": "la de Zamora", "who": "Julia", "para": "c11p012"},
+  {"name": "la novia", "who": "Julia", "para": "c11p008"},
+  {"name": "la camarera", "who": "unknown: podría ser Sara, que sirve desayunos en El Faro (c11p004)", "para": "c11p005"},
+  {"name": "su marido", "who": "el maestro de Vigo", "para": "c11p010"},
+  {"name": "la niña", "who": "Nuria", "para": "c11p009"},
+  {"name": "el señor de la gorra", "who": "unknown: el texto no lo nombra; el padre de Sara se quitó la gorra en c11p004", "para": "c11p009"},
+  {"name": "la madre", "who": "la madre de la novia (muerta)", "para": "c11p008"},
+  {"name": "Montes", "who": "la subinspectora Montes", "para": "c11p007"}
+ ],
+ "reveals": [
+  {"para": "c11p002", "what": "El sobre marrón contiene dinero que Tomás devuelve sin abrir; cambia cómo se lee la visita del sábado."},
+  {"para": "c11p004", "what": "Sara firma la carta con sus dos apellidos, y su padre dice 'Julia': o son la misma persona o hay un error de nombre."},
+  {"para": "c11p006", "what": "La boda con el maestro de Vigo, que conoció a Julia 'en una de las cuatro ciudades': se sugiere una vida fuera del pueblo que no se ha mostrado."},
+  {"para": "c11p007", "what": "La subinspectora Montes, de la trama policial, aparece referida en esta orilla y 'no sabe que Puerto Vela exista': el texto la sitúa en el mismo mundo ficticio que Puerto Vela pero fuera del pueblo."},
+  {"para": "c11p014", "what": "El texto afirma que la puerta de chapa y 'alguien que tira de alguien' no han ocurrido en esta orilla: la escena es una realidad alternativa."}
+ ],
+ "knowledge": [
+  {"para": "c11p002", "who": "Evaristo Arrieta", "act": "learns", "what": "Tomás no abre el sobre y lo devuelve"},
+  {"para": "c11p004", "who": "Sara", "act": "acts on", "what": "Deja la carta firmada con los dos apellidos en el buzón de la casa grande"},
+  {"para": "c11p004", "who": "el padre de Sara", "act": "does not know", "what": "No sabe qué se dice en un caso así"},
+  {"para": "c11p005", "who": "Tomás Ibarra", "act": "does not know", "what": "No entiende lo que ocurre en el bar"},
+  {"para": "c11p007", "who": "la subinspectora Montes", "act": "does not know", "what": "Que Puerto Vela exista"},
+  {"para": "c11p009", "who": "Nuria", "act": "does not know", "what": "Quién es el señor de la gorra"},
+  {"para": "c11p011", "who": "Julia", "act": "knows", "what": "Reconoce a Tomás como el del café con leche"},
+  {"para": "c11p014", "who": "Tomás Ibarra", "act": "does not know", "what": "Qué debería decir sobre la puerta de chapa"}
+ ],
+ "threads": [
+  {"para": "c11p002", "act": "opens", "what": "El sobre marrón sin abrir, con dinero devuelto"},
+  {"para": "c11p002", "act": "opens", "what": "El encendedor que Evaristo abre y cierra; lo guarda en el chaleco"},
+  {"para": "c11p003", "act": "closes", "what": "La venta de la conservera antes de que acabe el invierno"},
+  {"para": "c11p004", "act": "opens", "what": "El contenido de la carta de Sara en el buzón de la casa grande"},
+  {"para": "c11p009", "act": "opens", "what": "La dirección del restaurante escrita en la servilleta"},
+  {"para": "c11p010", "act": "opens", "what": "El espigón, donde Tomás y Julia hablan"},
+  {"para": "c11p014", "act": "opens", "what": "La puerta de chapa y 'alguien que tira de alguien', sin explicar"}
+ ],
+ "unshown": [
+  {"para": "c11p001", "what": "El incendio de la conservera, que en esta orilla no ocurre; se nombra por contraste"},
+  {"para": "c11p005", "what": "La camarera que llora con la bandeja: ocurrió en la otra orilla, no se muestra"},
+  {"para": "c11p006", "what": "Las cuatro ciudades: se mencionan sin describirlas"},
+  {"para": "c11p014", "what": "La puerta de chapa y alguien que tira de alguien: se cita como recuerdo, no se muestra"}
+ ],
+ "voice": [
+  {"who": "Evaristo Arrieta", "traits": "Directo y coloquial, con humor seco y frases breves ('El primer hombre que me devuelve dinero')."},
+  {"who": "Tomás Ibarra", "traits": "Trato de 'usted' con Julia; respuestas cortas e irónicas ('Y usted la de Zamora', 'Nada. Que le sienta bien el amarillo.')."},
+  {"who": "Julia", "traits": "Trato de 'usted' con Tomás; réplicas mínimas y secas ('Ya no.', '¿Qué?')."},
+  {"who": "el padre de la novia", "traits": "Protesta en voz alta y coloquial ('parece un canario')."}
+ ],
+ "draft": [
+  {"para": "c11p006", "what": "Nota del narrador que deja abierta una variante: 'no con Tomás; no todavía, o no nunca, que de eso la otra orilla no dice nada'."},
+  {"para": "c11p005", "what": "Frase repetida y sin sentido claro: 'Se acuerda mañana y pasado mañana'."}
+ ],
+ "oddities": [
+  {"para": "c11p001", "what": "El encabezado dice '10. La otra orilla' en un archivo llamado ch11: posible numeración desfasada."},
+  {"para": "c11p004", "what": "Sara firma la carta, pero después el padre dice 'Julia': nombres que no coinciden para el mismo personaje o un error."},
+  {"para": "c11p004", "what": "'su padre' no queda claro de quién es: si de Sara o de otra persona; más adelante 'el padre' de la novia sale como otro personaje."},
+  {"para": "c11p005", "what": "Tomás 'se acuerda mañana y pasado mañana': recuerda hechos futuros, algo imposible salvo que sea una anticipación."},
+  {"para": "c11p005", "what": "La camarera y Sara: el texto no dice si la camarera es Sara, Julia o una tercera persona."},
+  {"para": "c11p007", "what": "La subinspectora Montes, de otra trama, aparece en esta orilla y 'no sabe que Puerto Vela exista': personaje fuera de su realidad, o error de mezcla entre realidades."},
+  {"para": "c11p008", "what": "La madre de la novia está muerta, pero 'gana la madre' en la comparación: es una metáfora marcada por el texto, no un error."},
+  {"para": "c11p014", "what": "Se describe una puerta de chapa y 'alguien que tira de alguien' sin contexto anterior; referencia que no se ha mostrado en el libro."}
+ ]}

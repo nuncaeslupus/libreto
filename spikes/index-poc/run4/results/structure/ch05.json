@@ -1,0 +1,70 @@
+{"chapter": "c05", "title": "Capítulo 5",
+ "pov": "tercera persona, ojos de Clara Montes",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c05p001-c05p033", "mode": "real", "note": "escena de seguimiento de Clara en el puerto, el juzgado y el hospital; sin marcas de sueño ni recuerdo"}
+ ],
+ "when": {"anchor": "«Cinco días después del incendio» (c05p001); «El sábado por la noche» (c05p012); «hace doce años» (c05p017); «Se enterró hace veinte años» (c05p030); «De tres meses» (c05p010)",
+          "relative": [
+            "Ocurre cinco días después del incendio, fecha de referencia del capítulo.",
+            "Ocurre menos de una semana después de la muerte del padre de Rafa (c05p007).",
+            "El incendio es en la noche del sábado: Rafa dice que estaba en Bilbao esa noche (c05p012-c05p013).",
+            "Ocurre antes de que lleguen los registros de la tarjeta, los peajes y las cámaras (diez días como poco, c05p031)."
+          ]},
+ "names": [
+  {"name": "Rafa Arrieta", "who": "Rafa Arrieta", "para": "c05p004"},
+  {"name": "Patrón", "who": "Rafa Arrieta", "para": "c05p005"},
+  {"name": "señor Arrieta", "who": "Rafa Arrieta", "para": "c05p012"},
+  {"name": "Rafa Arrietta", "who": "Rafa Arrieta", "para": "c05p031"},
+  {"name": "el perito", "who": "Tomás Ibarra", "para": "c05p020"},
+  {"name": "E. A.", "who": "unknown", "para": "c05p001"},
+  {"name": "la persona importante de la familia", "who": "unknown", "para": "c05p017"},
+  {"name": "Julia", "who": "unknown", "para": "c05p019"},
+  {"name": "la mujer del abrigo verde", "who": "unknown", "para": "c05p029"},
+  {"name": "el abrigo de su madre", "who": "unknown", "para": "c05p030"}
+ ],
+ "reveals": [
+  {"para": "c05p017", "what": "Rafa dice que la persona importante de la familia se marchó hace doce años y que su padre fingía no importarle. Abre la posibilidad de que haya una hija o hermana ausente; el capítulo no dice quién."},
+  {"para": "c05p029-c05p030", "what": "Clara pregunta por una mujer con abrigo verde; Rafa tarda en contestar y dice que el abrigo de su madre no sabe dónde fue a parar. El abrigo tiene ya un paradero incierto; cambia cómo leer a Rafa."}
+ ],
+ "knowledge": [
+  {"para": "c05p001", "who": "Clara Montes", "act": "learns", "what": "Encendedor de plata con iniciales E. A., tapa abierta, a siete metros del cuerpo, junto a dos bidones no inventariados"},
+  {"para": "c05p003", "who": "Clara Montes", "act": "knows", "what": "La casilla de la firma del perito está en blanco"},
+  {"para": "c05p010", "who": "Clara Montes", "act": "knows", "what": "Está embarazada de tres meses"},
+  {"para": "c05p017", "who": "Rafa Arrieta", "act": "does not know", "what": "Dice que su padre no le contaba nada (sobre la póliza, según la pregunta de c05p016)"},
+  {"para": "c05p020", "who": "Tomás Ibarra", "act": "does not know", "what": "No recuerda nada posterior al golpe en la cabeza"},
+  {"para": "c05p022", "who": "Clara Montes", "act": "learns", "what": "El parte médico habla de un golpe en la cabeza; el objeto no ha aparecido; subraya «nuca» y «llave»"},
+  {"para": "c05p033", "who": "Clara Montes", "act": "acts on", "what": "Escribe una frase para el perito, la rompe y deja otra tarjeta vacía"}
+ ],
+ "threads": [
+  {"para": "c05p001", "act": "opens", "what": "Encendedor de plata con iniciales E. A. y tapa abierta: ¿de quién es?"},
+  {"para": "c05p001", "act": "opens", "what": "Dos bidones que no figuraban en ningún inventario"},
+  {"para": "c05p002", "act": "opens", "what": "Maquinaria alemana en el inventario que no aparece en el almacén"},
+  {"para": "c05p003", "act": "opens", "what": "Póliza triplicada en junio, con la firma del perito en blanco"},
+  {"para": "c05p016", "act": "opens", "what": "Pregunta sin respuesta: si el padre había subido la póliza del almacén"},
+  {"para": "c05p019", "act": "opens", "what": "Paradero de Julia"},
+  {"para": "c05p029", "act": "opens", "what": "La mujer del abrigo verde"},
+  {"para": "c05p031", "act": "opens", "what": "Registros de la tarjeta, peajes y cámaras, pedidos con diez días de espera"},
+  {"para": "c05p033", "act": "opens", "what": "Tarjeta de Clara sin escribir: lo que el perito pueda recordar"}
+ ],
+ "unshown": [
+  {"para": "c05p003", "what": "La subida de la póliza («triplicada en junio») ocurre antes y solo se cuenta"},
+  {"para": "c05p012", "what": "La cena con distribuidores en Bilbao el sábado: no se muestra, solo se declara"},
+  {"para": "c05p017", "what": "La marcha de la persona importante de la familia hace doce años"},
+  {"para": "c05p021", "what": "El operario al que le cayó una llave inglesa encima"},
+  {"para": "c05p030", "what": "La muerte de la madre de Rafa hace veinte años"}
+ ],
+ "voice": [
+  {"who": "Rafa Arrieta", "traits": "Cortés y evasivo; frases breves y desenfadadas («Faltaría más», «Pues se habrán quemado mucho»); ironía con dolor (\"Qué mala suerte\"); usa «Patrón» como título del puerto."},
+  {"who": "Clara Montes", "traits": "Trata de usted; preguntas directas, apunta en la libreta; piensa en frases completas con ironía contenida."},
+  {"who": "secretaria", "traits": "Tono de servicio, breve; llama «Patrón» a Rafa."},
+  {"who": "enfermera", "traits": "Práctica e irónica sobre el estado del perito."}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c05p031", "what": "El nombre aparece escrito «Rafa Arrietta» (con doble t); en el resto del capítulo es «Rafa Arrieta»"},
+  {"para": "c05p001", "what": "Las iniciales E. A. no coinciden con las de Rafa Arrieta ni con ningún nombre del capítulo; el encendedor no se atribuye a nadie"},
+  {"para": "c05p017", "what": "«La persona importante de la familia» se marchó hace doce años; c05p019 dice que Julia no está en el testamento, pero no se dice que Julia sea esa persona"},
+  {"para": "c05p030", "what": "Rafa dice que la madre se enterró hace veinte años y que el abrigo no sabe dónde fue a parar; el abrigo no se menciona enterrado con ella (posible contradicción con otros capítulos)"},
+  {"para": "c05p020", "what": "El perito está ingresado tras un golpe en la cabeza, sin fecha; el capítulo no dice cuándo ocurrió el golpe respecto del incendio"}
+ ]}

@@ -1,0 +1,78 @@
+{"chapter": "c07", "title": "Capítulo 7",
+ "pov": "first person: Tomás",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c07p001-c07p008", "mode": "real", "note": "present tense; the day of the appointment with the police, after reading the notebook in bed"},
+  {"paras": "c07p009-c07p016", "mode": "told", "note": "Tomás reports what Arrieta said and his memory of the office (flexo, gorra, latas); Clara asks whether the statement was in the past tense (c07p013)"},
+  {"paras": "c07p016-c07p017", "mode": "real", "note": "Tomás's alibi for Rafa at 23:47 on a Saturday; Clara stops writing"},
+  {"paras": "c07p018-c07p021", "mode": "real", "note": "Sara sits down and speaks of lies told to protect him; he says he would not remember tomorrow"},
+  {"paras": "c07p022-c07p023", "mode": "memory", "note": "involuntary flash (wool, burnt hair, a door of sheet metal) that lasts a sneeze; c07p023 repeats c07p022 word for word; c07p025 confirms he saw 'una puerta'"},
+  {"paras": "c07p024-c07p027", "mode": "real", "note": "Sara asks what he saw; he writes the note on the ficha in front of her"}
+ ],
+ "when": {"anchor": "«han pasado catorce días» (la ficha de la puerta); la cita «a las doce»; «anoche» (la página nueva); «a las once y cuarenta y siete de aquel sábado»",
+          "relative": [
+            "Este capítulo ocurre catorce días después de la fecha que marca la ficha, y después de la página escrita la noche anterior",
+            "La frase de Arrieta («lo hizo») está en pasado y, según Clara, es anterior a que ardiera nada: el relato de Arrieta sitúa su acusación antes del incendio",
+            "El sábado de las 23:47 es anterior a este capítulo, pero el capítulo no dice cuánto antes ni si es antes o después del incendio"
+          ]},
+ "names": [
+  {"name": "Clara Montes", "who": "Clara Montes", "para": "c07p006"},
+  {"name": "la policía", "who": "Clara Montes", "para": "c07p001"},
+  {"name": "la subinspectora", "who": "Clara Montes", "para": "c07p016"},
+  {"name": "Clara", "who": "Clara Montes", "para": "c07p017"},
+  {"name": "Arrieta", "who": "Arrieta", "para": "c07p009"},
+  {"name": "Rafa", "who": "Rafa", "para": "c07p009"},
+  {"name": "perito", "who": "Tomás", "para": "c07p012"},
+  {"name": "Tomás", "who": "Tomás", "para": "c07p019"},
+  {"name": "Sara", "who": "Sara", "para": "c07p002"},
+  {"name": "Julia", "who": "Julia", "para": "c07p002"}
+ ],
+ "reveals": [
+  {"para": "c07p019", "what": "Sara sugiere que alguien ha mentido a Tomás para cuidarlo: cambia la confianza que el lector tenía en sus certezas"},
+  {"para": "c07p020", "what": "Tomás dice que mañana no lo sabría: su memoria no retiene el día siguiente, lo que pone en duda todo lo que ha escrito en el cuaderno"},
+  {"para": "c07p027", "what": "La nota de Tomás dice que Sara le prometió algo en el faro de Punta Sable, un vínculo anterior que no aparece en el capítulo"}
+ ],
+ "knowledge": [
+  {"para": "c07p001", "who": "Tomás", "act": "knows", "what": "Han pasado catorce días (lo marca la ficha de la puerta)"},
+  {"para": "c07p009", "who": "Tomás", "act": "acts on", "what": "Cree que Rafa lo hizo porque Arrieta se lo dijo; lo lleva a la policía"},
+  {"para": "c07p016", "who": "Tomás", "act": "does not know", "what": "El taxi, el golpe y la hora de lo ocurrido; dice no tener nada de eso"},
+  {"para": "c07p016", "who": "Tomás", "act": "knows", "what": "Que Rafa estaba echando gasolina a las 23:47 de un sábado (lo afirma, aunque dice no saber la hora)"},
+  {"para": "c07p019", "who": "Sara", "act": "knows", "what": "Que alguien ha mentido a Tomás para cuidarlo"},
+  {"para": "c07p024", "who": "Sara", "act": "does not know", "what": "Lo que Tomás ha visto en el episodio de la puerta"},
+  {"para": "c07p025", "who": "Tomás", "act": "does not know", "what": "Qué significa la puerta que dice haber visto"},
+  {"para": "c07p027", "who": "Tomás", "act": "does not know", "what": "Qué significa lo de Punta Sable: «No sé qué significa»"},
+  {"para": "c07p027", "who": "Tomás", "act": "acts on", "what": "Escribe en la ficha que Sara quiere contarle algo y que la deje hablar"}
+ ],
+ "threads": [
+  {"para": "c07p001", "act": "opens", "what": "La página de anoche que empieza «Me he acordado de algo»"},
+  {"para": "c07p006", "act": "opens", "what": "La foto de Tomás con Clara, y si se hizo de verdad"},
+  {"para": "c07p009", "act": "opens", "what": "La acusación de Arrieta contra Rafa y el informe de la policía"},
+  {"para": "c07p016", "act": "opens", "what": "El taxi, el golpe y la hora que la policía pregunta y Tomás no tiene"},
+  {"para": "c07p019", "act": "opens", "what": "Las mentiras que Sara dice que alguien le ha contado a Tomás"},
+  {"para": "c07p022", "act": "opens", "what": "La puerta de chapa, el olor a pelo quemado y la llamada desde el otro lado"},
+  {"para": "c07p027", "act": "opens", "what": "Lo que Sara quiere contarle y la promesa del faro de Punta Sable"}
+ ],
+ "unshown": [
+  {"para": "c07p016", "what": "El taxi, el golpe y la hora, que la policía pregunta y que no se muestran"},
+  {"para": "c07p016", "what": "El sábado en que Rafa echaba gasolina, a las 23:47, mencionado como ya ocurrido"},
+  {"para": "c07p013", "what": "El incendio («antes de que ardiera nada»), que el capítulo nombra sin mostrarlo"},
+  {"para": "c07p027", "what": "La promesa que Sara hizo en el faro de Punta Sable, que se cita como algo ya ocurrido"},
+  {"para": "c07p018", "what": "Las notas de Tomás sobre cómo se comporta Sara, que nunca se muestran"}
+ ],
+ "voice": [
+  {"who": "Tomás", "traits": "primera persona en presente, frases cortas y secas; ironía contenida (con cara de circunstancias); repite «lo sé» y «lo recuerdo» como si verificara; apunta todo en el cuaderno"},
+  {"who": "Sara", "traits": "frases breves y con preguntas indirectas («Dímelo tú», «¿Qué has visto?»); habla en tono suave y evasivo; no completa lo que sabe"},
+  {"who": "Arrieta", "traits": "orden formal y de autoridad, en usted; llama a Tomás «perito»; frase cortante («apúntelo»)"},
+  {"who": "Clara Montes", "traits": "no habla en directo en este capítulo; su pregunta («¿En pasado?») se cita como procedimiento de policía"}
+ ],
+ "draft": [
+  {"para": "c07p022", "what": "Frase con errata: «havía» (debe ser «había»)"},
+  {"para": "c07p023", "what": "Repetición literal de c07p022 (bloque duplicado); probablemente un copiado por error"}
+ ],
+ "oddities": [
+  {"para": "c07p016", "what": "Tomás dice que no tiene nada sobre «la hora» y a continuación da «las once y cuarenta y siete»: se contradice dentro del mismo párrafo"},
+  {"para": "c07p014", "what": "Tomás recuerda con una claridad que no tiene ninguna otra cosa de su vida reciente, pero en c07p020 dice que mañana no lo recordará: la memoria clara contradice la pérdida de memoria que él mismo describe"},
+  {"para": "c07p012", "what": "Arrieta llama a Tomás «perito», pero el capítulo no dice que Tomás sea perito ni a qué se dedica"},
+  {"para": "c07p027", "what": "El «tú» de la nota no está claro: Tomás puede hablarle a Sara o a sí mismo, y Sara lo lee por encima del hombro"},
+  {"para": "c07p013", "what": "Clara pregunta si la frase de Arrieta está en pasado y si es anterior al incendio, pero Tomás no tiene el incendio en su relato: la pregunta sobra o el incendio se ha olvidado"}
+ ]}

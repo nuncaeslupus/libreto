@@ -1,0 +1,77 @@
+{"chapter": "c08", "title": "Capítulo 8",
+ "pov": "third person, close on Clara Montes",
+ "pov_slips": [
+  {"para": "c08p025", "what": "Al levantar la cabeza «vio a Rafa»: el punto de vista pasa a la camarera de El Faro, que Clara no ve desde el muelle"}
+ ],
+ "segments": [
+  {"paras": "c08p001-c08p011", "mode": "real", "note": "la mañana de Clara: documentos del juzgado, viaje a Madrid, conversación con Rafa en el espigón"},
+  {"paras": "c08p012-c08p016", "mode": "told", "note": "Rafa cuenta el plan de su padre (máquinas inexistentes, almacén, perito); sus palabras, no comprobadas"},
+  {"paras": "c08p017-c08p017", "mode": "real", "note": "Rafa se pone la gorra y mira el mar"},
+  {"paras": "c08p018-c08p018", "mode": "told", "note": "Rafa cuenta lo que vio: a alguien con el abrigo de su madre entrando en el almacén"},
+  {"paras": "c08p019-c08p026", "mode": "real", "note": "la presión de la jueza, el espigón, la camarera y la persiana, y el cierre de Clara con su libreta"}
+ ],
+ "when": {"anchor": "«Dieciséis días después del incendio, a las ocho de la mañana»; «a las once y cuarenta y siete de la noche del sábado»; «Yo me enteré el miércoles»; «a las dos y media de la madrugada»; «a las nueve salió para Madrid»; «a las once de la mañana»",
+          "relative": [
+            "Este capítulo ocurre dieciséis días después del incendio, dos días después de la fecha que marca la ficha en el capítulo 7 (si ambas cuentas parten del mismo día; el texto no lo dice)",
+            "Rafa se enteró del plan el miércoles, antes del incendio: el plan del padre es anterior al fuego",
+            "La gasolinera (sábado, 23:47) y la conservera (02:30) son posteriores al miércoles, pero el capítulo no dice si son de la noche del incendio"
+          ]},
+ "names": [
+  {"name": "Rafa", "who": "Rafa Arrieta", "para": "c08p001"},
+  {"name": "Rafa Arrieta", "who": "Rafa Arrieta", "para": "c08p001"},
+  {"name": "Señor Arrieta", "who": "Rafa Arrieta", "para": "c08p004"},
+  {"name": "Patrón", "who": "Rafa Arrieta", "para": "c08p003"},
+  {"name": "el perito", "who": "Tomás", "para": "c08p012"},
+  {"name": "la mujer del abrigo", "who": "unknown", "para": "c08p018"},
+  {"name": "mi madre", "who": "unknown", "para": "c08p018"},
+  {"name": "mi padre", "who": "unknown; el capítulo no lo nombra", "para": "c08p012"},
+  {"name": "una hija que no había venido", "who": "unknown; posiblemente la hermana de Rafa", "para": "c08p014"},
+  {"name": "el muerto", "who": "unknown; el capítulo no dice si es el padre", "para": "c08p002"},
+  {"name": "la camarera", "who": "unknown; no se dice si es Sara", "para": "c08p025"},
+  {"name": "la jueza", "who": "unknown", "para": "c08p022"},
+  {"name": "el niño, o la niña", "who": "el hijo o hija de Clara", "para": "c08p022"}
+ ],
+ "reveals": [
+  {"para": "c08p012", "what": "El incendio fue un plan para cobrar un seguro: las máquinas nunca existieron y el padre necesitaba la firma del perito. Cambia la lectura de la acusación de Arrieta contra Rafa en el capítulo 7"},
+  {"para": "c08p001", "what": "La grabación confirma que Rafa estaba en la gasolinera a las 23:47: lo que Tomás recordó en el capítulo 7 es verdad, y el peaje de Bilbao no existe"},
+  {"para": "c08p018", "what": "Rafa dice que alguien con el abrigo de su madre entró en el almacén, lo que sitúa a una tercera persona dentro del incendio"}
+ ],
+ "knowledge": [
+  {"para": "c08p001", "who": "Clara Montes", "act": "knows", "what": "Que Rafa estaba en la gasolinera a las 23:47 del sábado, y que no hay peaje ni cargo en Bilbao"},
+  {"para": "c08p002", "who": "Clara Montes", "act": "knows", "what": "Que hay una huella parcial en el encendedor que no es del muerto"},
+  {"para": "c08p012", "who": "Rafa Arrieta", "act": "knows", "what": "El plan del padre: quemar el almacén, cobrar, y la firma del perito"},
+  {"para": "c08p018", "who": "Rafa Arrieta", "act": "knows", "what": "Que vio a alguien con el abrigo de su madre entrar en el almacén"},
+  {"para": "c08p016", "who": "Rafa Arrieta", "act": "acts on", "what": "Se niega a contestar sin abogado"},
+  {"para": "c08p022", "who": "la jueza", "act": "does not know", "what": "Quién es la mujer del abrigo; sin ella ni el perito no hay orden de detención"},
+  {"para": "c08p023", "who": "Clara Montes", "act": "does not know", "what": "Si el perito recuerda lo que pasó o lo ha soñado"},
+  {"para": "c08p025", "who": "la camarera", "act": "knows", "what": "Que Rafa está al final del espigón a las once de la mañana"}
+ ],
+ "threads": [
+  {"para": "c08p001", "act": "opens", "what": "¿Quién es la mujer del abrigo de la madre de Rafa?"},
+  {"para": "c08p002", "act": "opens", "what": "La huella parcial del encendedor que no es del muerto: ¿de quién es?"},
+  {"para": "c08p012", "act": "opens", "what": "El perito que dudó y la firma que el padre necesitaba"},
+  {"para": "c08p014", "act": "opens", "what": "La hija que no fue a preguntar si el padre estaba vivo"},
+  {"para": "c08p026", "act": "opens", "what": "Lo que Clara apuntó sobre la hermana"},
+  {"para": "c08p001", "act": "closes", "what": "La duda sobre la coartada de Rafa en Bilbao: el peaje y la tarjeta no lo sitúan allí"}
+ ],
+ "unshown": [
+  {"para": "c08p001", "what": "El incendio mismo, que se nombra como ya ocurrido"},
+  {"para": "c08p012", "what": "El sobre que vio Rafa el miércoles, y el plan del almacén, que solo se cuentan"},
+  {"para": "c08p026", "what": "La nota de Clara sobre la hermana, que no se muestra"},
+  {"para": "c08p022", "what": "La conversación en la que el perito se niega o duda, citada en el relato de Rafa"}
+ ],
+ "voice": [
+  {"who": "Rafa Arrieta", "traits": "frases medias y formales, con «Mire»; evasivo; repite «sin mi abogado» como una defensa; cuando habla de su madre, deja la frase sin terminar"},
+  {"who": "Clara Montes", "traits": "frases cortas e interrogativas («¿Cuándo estuvo por última vez?»); sin adornos; presiona con la prueba"},
+  {"who": "la jueza", "traits": "directa y cortante; sarcasmo seco («con un tique, una garrafa y media frase no tenía ni para empezar»)"},
+  {"who": "marineros", "traits": "tratan a Rafa de Patrón, fórmula de cortesía de muelle"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c08p002", "what": "Clara sale de Puerto Vela a las nueve, va a Madrid (600 km), recoge el sobre, toma un café y vuelve antes de las once: un viaje de unos 1.200 km ida y vuelta no cabe en dos horas"},
+  {"para": "c08p022", "what": "«El niño, o la niña» en la boca de Clara: el sexo del bebé se da como desconocido sin que se diga que está embarazada"},
+  {"para": "c08p020", "what": "«Acababa de situarse él mismo delante de la conservera»: el texto no dice qué le pidieron a Rafa sobre la conservera, así que la respuesta queda sin contexto"},
+  {"para": "c08p014", "what": "La «hija» del padre no aparece en otro lugar de la obra, y la «hermana» de c08p026 no se identifica como la misma persona"},
+  {"para": "c08p018", "what": "El abrigo de la madre y «lana mojada» de ch07 coinciden: lo que Tomás olió (lana mojada, pelo quemado) podría ser esta mujer; no está dicho"},
+  {"para": "c08p025", "what": "La camarera de El Faro sale de nuevo a sacar sillas a las 11 de la mañana, cuando en el capítulo 7 Clara tenía cita en El Faro a las doce: el texto no dice si son el mismo día"}
+ ]}

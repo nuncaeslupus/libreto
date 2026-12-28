@@ -1,0 +1,40 @@
+{"chapter": "c01", "title": "1. La figura del puente",
+ "pov": "first person: la narradora (de niña, a los doce años; y desde el presente, veintiséis años después)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c01p001-c01p008", "mode": "memory", "note": "relato de la noche de la inundación en pasado, escrito desde el presente ('Lo primero que recuerdo', 'Escribo esto veintiséis años después' en c01p009)"},
+  {"paras": "c01p009", "mode": "real", "note": "marco del presente: la narradora escribe en un cuaderno, veintiséis años después; duda de qué recuerdos son reales"}
+ ],
+ "when": {"anchor": "aquella noche (la de la presa); 'a las once'; 'veintiséis años después'", "relative": ["La noche de la inundación es anterior al momento de escritura, que ocurre veintiséis años después (c01p009).", "La visión de la persona del impermeable (c01p003) ocurre antes del agua y de la muerte de Julián (c01p005-c01p006)."]},
+ "names": [
+  {"name": "la persona del impermeable amarillo", "who": "unknown", "para": "c01p003"},
+  {"name": "la niña", "who": "la narradora", "para": "c01p004"},
+  {"name": "el guarda de la presa", "who": "el padre de la narradora", "para": "c01p002"}
+ ],
+ "reveals": [
+  {"para": "c01p009", "what": "La narradora sospecha que no sabe cuáles de sus recuerdos ocurrieron, y que la persona del impermeable amarillo sabía cosas sobre ella; esto puede reinterpretar la visión de c01p003 como algo que pudo ser un recuerdo, una percepción o un sueño."}
+ ],
+ "knowledge": [
+  {"para": "c01p003", "who": "la persona del impermeable amarillo", "act": "knows", "what": "parece mirar hacia la ventana de la narradora y le hace un gesto de aviso"},
+  {"para": "c01p004", "who": "la narradora", "act": "knows", "what": "sabe lo que vio y decide no contarlo a nadie"},
+  {"para": "c01p008", "who": "la narradora", "act": "does not know", "what": "no sabe para qué es la llave 'Desván 2'; la madre no responde y cierra el cajón"},
+  {"para": "c01p009", "who": "la narradora", "act": "does not know", "what": "no sabe cuál de sus recuerdos es real"}
+ ],
+ "threads": [
+  {"para": "c01p003", "act": "opens", "what": "la persona del impermeable amarillo en el puente: quién es y por qué levanta la mano"},
+  {"para": "c01p008", "act": "opens", "what": "la llave de latón con etiqueta 'Desván 2' en una casa con un solo desván sin cerradura"},
+  {"para": "c01p008", "act": "opens", "what": "el reloj parado a las 23:20 y el padre que no vuelve a darle cuerda"},
+  {"para": "c01p009", "act": "opens", "what": "el cuaderno de tapas negras: la narradora escribe para aclarar qué pasó"}
+ ],
+ "unshown": [
+  {"para": "c01p005", "what": "'Lo que vino después': la inundación y la búsqueda se refieren como ya vividas, sin mostrarse en orden"}
+ ],
+ "voice": [
+  {"who": "la narradora", "traits": "primera persona, registro literario y reflexivo, frases largas con comas; ironía de adulta sobre la niña que fue ('la niña que inventa'); metáforas domésticas ('como las fotografías que se caen de un álbum', 'con una educación terrible')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c01p008", "what": "La etiqueta dice 'Desván 2' pero el texto afirma que solo hay un desván: contradicción dentro del capítulo, quizá intencionada."},
+  {"para": "c01p003", "what": "La narradora dice que la persona miraba hacia su ventana y levantó una mano, pero aclara que no fue un saludo: ambigüedad sobre el sentido del gesto."},
+  {"para": "c01p005", "what": "La narradora corre tras sus padres y resbala, pero el texto no indica cómo bajó desde la ventana del cuarto; el orden de los hechos no está completo."}
+ ]}

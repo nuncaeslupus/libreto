@@ -1,0 +1,51 @@
+[
+ {
+  "entity": "luis-conde-de-onis",
+  "paras": [
+   "c10p005",
+   "c03p003",
+   "c03p007"
+  ],
+  "what": "El coronel, padre de Luis, aparece «muerto de un balazo en el campo de batalla del Perú», pero volvió a Lancia tras ser separado del ejército y murió enfermo en su casa, confesado y con los sacramentos.",
+  "confidence": "high"
+ },
+ {
+  "entity": "luis-conde-de-onis",
+  "paras": [
+   "c08p030",
+   "c01p011",
+   "c10p013"
+  ],
+  "what": "La barba del conde es «negra como el azabache», cuando en el resto del libro es rubia (bermeja).",
+  "confidence": "high"
+ },
+ {
+  "entity": "luis-conde-de-onis",
+  "paras": [
+   "c11p121",
+   "c03p027"
+  ],
+  "what": "Se habla de los años de estudiante de Luis en Salamanca, pero su madre no le dejó salir de Lancia y estudió Derecho en la universidad del pueblo.",
+  "confidence": "high"
+ },
+ {
+  "entity": "josefina",
+  "paras": [
+   "c10p082",
+   "c06p105"
+  ],
+  "what": "Josefina fue bautizada en «aquel día de Agosto», pero antes María Josefa dice que la bautizaron en febrero.",
+  "confidence": "high"
+ },
+ {
+  "entity": "luis-conde-de-onis",
+  "paras": [
+   "c11p094",
+   "c14p100",
+   "c03p030",
+   "c10p080"
+  ],
+  "what": "Los amores de Luis y Amalia duran «siete años», pero ya llevaban casi dos cuando nació Josefina, que tiene seis años antes de ese momento (serían unos ocho).",
+  "confidence": "medium"
+ }
+]

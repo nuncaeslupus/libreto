@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "Yo, la mujer desenvuelta, fría y despreocupada",
+  "add": "¡Yo, que a los quince años había vuelto ya de Francia creyendo saberlo todo del mundo y de sus malicias!",
+  "conflicts_with": "Verónica terminó el colegio francés y volvió a Madrid con diez y siete años muy cumplidos (c02p008)",
+  "kind": "age"
+ },
+ {
+  "id": "S02",
+  "anchor": "más ladrón que Brunelo",
+  "add": "¡Y qué calva la suya, Paco!; que le relucía más que toda la pedrería de la pechera.",
+  "conflicts_with": "Don Mauricio Ibáñez tenía mucho pelo castaño y sin canas (c08p012)",
+  "kind": "appearance"
+ },
+ {
+  "id": "S03",
+  "anchor": "salí en carruaje con una de mis tías",
+  "add": "Era esta tía prima hermana de mi madre, y tenía todas sus vanidades sin ninguno de sus recursos.",
+  "conflicts_with": "Las dos parientas solteronas eran primas del padre; a los parientes por la rama materna Verónica no los conoció jamás (c15p001)",
+  "kind": "kinship"
+ },
+ {
+  "id": "S04",
+  "anchor": "resultaba, a última hora, pedazo de las entrañas",
+  "add": "¡Y pensar que una mujer que había enterrado cuatro hijos no sabía compadecer a las demás madres!",
+  "conflicts_with": "Doña Ramona perdió nueve hijos (c22p062; también c21p015)",
+  "kind": "number"
+ },
+ {
+  "id": "S05",
+  "anchor": "Un poco más enjuto y encanecido don Santiago",
+  "add": "Seguía, eso sí, tan riojano en el habla y en las mañas como cuando salió de su pueblo para Madrid.",
+  "conflicts_with": "Don Santiago Núñez es natural de la provincia de Burgos; el riojano era el viejo droguero (c21p001, c21p007)",
+  "kind": "place"
+ },
+ {
+  "id": "S06",
+  "anchor": "La Esfinge tomó la tarjeta, púsola a conveniente luz",
+  "add": "La armadura de oro de sus anteojos despedía entretanto unos reflejos fríos y amarillentos.",
+  "conflicts_with": "Los anteojos de doña Ramona eran de gruesa armadura blanca (c21p009)",
+  "kind": "object"
+ },
+ {
+  "id": "S07",
+  "anchor": "metido hasta la cintura en una charca infecta",
+  "add": "Harto recordaba ella cuán poco se había velado por aquel hermano suyo que se apagó una sofocante tarde de agosto sin que nadie le llorara.",
+  "conflicts_with": "El hermano murió por el empeño de tener cerezas frescas en el mes de diciembre (c06p002)",
+  "kind": "time"
+ },
+ {
+  "id": "S08",
+  "anchor": "tres mujeres hermosas, sin el freno del escrúpulo",
+  "add": "No se había divertido tanto la marquesa desde el largo viaje de novios que hizo por Italia del brazo del banquero.",
+  "conflicts_with": "La boda de Verónica con don Mauricio se celebró fríamente y sin viaje de novios (c18p086)",
+  "kind": "event"
+ },
+ {
+  "id": "S09",
+  "anchor": "sus compañeras de glorias y fatigas mundanas",
+  "add": "Ni siquiera Sagrario, viuda desde que a su marido le alcanzó aquel balazo en las calles de Madrid, pensaba todavía en recogerse.",
+  "conflicts_with": "Gonzalo, marido de Sagrario, murió de enfermedad tras Archena y Panticosa (c18p067, c18p069); el muerto de un balazo fue el general, marido de Leticia (c18p075, c18p077)",
+  "kind": "event"
+ },
+ {
+  "id": "S10",
+  "anchor": "había muerto también el ex droguero",
+  "add": "Doña Ramona lloró en él al padre que la había criado y puesto en estado.",
+  "conflicts_with": "Ramona era sobrina lejana del droguero, recogida huérfana por él, no su hija (c21p003)",
+  "kind": "kinship"
+ },
+ {
+  "id": "S11",
+  "anchor": "Luz sabía desde muy niña que su madre era viuda",
+  "add": "También sabía que su abuelo materno había representado en las Cortes a un distrito de la provincia de Cáceres.",
+  "conflicts_with": "El marqués fue diputado por un distrito de Ciudad Real (c07p001); el diputado por Cáceres fue don Mauricio (c08p012)",
+  "kind": "place"
+ },
+ {
+  "id": "S12",
+  "anchor": "La marquesa culpa de esta singularidad",
+  "add": "Verdad es que en Viena lucía como en ninguna parte la cabellera rubia de la viuda del general.",
+  "conflicts_with": "Leticia es morena (c02p002, c04p003)",
+  "kind": "appearance"
+ },
+ {
+  "id": "S13",
+  "anchor": "Recién llegada Luz de su expedición de verano",
+  "add": "Aguardaba además con verdadera impaciencia los bailes del invierno, que eran la mayor de sus delicias y en los que no perdonaba una sola pieza.",
+  "conflicts_with": "Luz se excusaba de bailar siempre que podía y aborrecía los bullicios mundanos (c26p016; c25p019)",
+  "kind": "character"
+ },
+ {
+  "id": "S14",
+  "anchor": "condujo a uno de los divanes al sorprendido mancebo",
+  "add": "A sus diez y nueve años recién cumplidos, el pobre chico no había visto en su vida cosa semejante.",
+  "conflicts_with": "Ángel se hizo abogado a los veintidós años, antes de conocer a Luz (c27p014)",
+  "kind": "age"
+ },
+ {
+  "id": "S15",
+  "anchor": "cayeron Sagrario y Leticia, por su propio peso",
+  "add": "Y eso que Sagrario nada tenía que echar en cara a su difunto en materia de despilfarros, pues en toda su vida no había llegado a perder dos mil duros a la ruleta.",
+  "conflicts_with": "Gonzalo perdió en Baden-Baden sesenta mil duros (c12p012, c14p011)",
+  "kind": "number"
+ },
+ {
+  "id": "S16",
+  "anchor": "bastante menos caro y menos grande que el de la calle",
+  "add": "Y eso que por aquél no habían pagado nunca sus padres arriba de quinientos duros al año.",
+  "conflicts_with": "El principal de la calle de Alcalá se alquiló por tres mil duros al año (c06p018)",
+  "kind": "number"
+ },
+ {
+  "id": "S17",
+  "anchor": "A la marquesa le pareció muy cuerdo el dictamen",
+  "add": "Por fortuna, el banquero había acabado sus días en Londres, y de allí no era fácil que viniera ya nadie con historias.",
+  "conflicts_with": "Don Mauricio huyó a los Estados Unidos y allí murió (c18p092)",
+  "kind": "place"
+ },
+ {
+  "id": "S18",
+  "anchor": "Los tiempos habían cambiado y las circunstancias también",
+  "add": "No en balde habían corrido los años desde aquella noche de abril en que el marqués cayó redondo entre las copas de su banquete.",
+  "conflicts_with": "El banquete en que muere el marqués se dio ya entrado el otoño, llegado el mes de octubre (c13p008)",
+  "kind": "time"
+ },
+ {
+  "id": "S19",
+  "anchor": "guardó el retrato donde solía",
+  "add": "Antes miró una vez más aquel busto, cortado por los hombros, que ni siquiera dejaba adivinar el talle de Luz.",
+  "conflicts_with": "Luz se retrató de cuerpo entero (c28p021)",
+  "kind": "object"
+ },
+ {
+  "id": "S20",
+  "anchor": "Leticia le siguió con la vista",
+  "add": "No estaba hecha la condesa de Camposeco a que la dejaran de aquel modo.",
+  "conflicts_with": "La condesa viuda de Camposeco es Sagrario; Leticia es marquesa de Espinosa (c28p004)",
+  "kind": "name"
+ },
+ {
+  "id": "T01",
+  "anchor": "columna del partido conservador, consejero de Estado",
+  "add": "¡Quién reconociera en aquel señorón corpulento y canoso al galán esbelto que fundía hielos en las tertulias de la calle de Alcalá!",
+  "conflicts_with": "No es contradicción: han pasado muchos años desde el Guzmán joven de c08p023; ya en c24p022 se le describe bastante gordo y entrecano",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "Las restantes máculas de la marquesa",
+  "add": "Además, bien mirado, entre Luz y el señor de Guzmán no había un solo rasgo de semejanza; de eso estaba él segurísimo.",
+  "conflicts_with": "No es contradicción: es el autoengaño de Ángel, que se empeña en negar lo que le perjudica; el parecido consta en c18p087, c28p007 y c29p044",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "trabado amistad con una señora de _buen aire_",
+  "add": "Había perdido dos hijos en la cuna, y mataba las horas muertas de la playa haciendo calceta, con unos anteojos de concha.",
+  "conflicts_with": "No es contradicción: se trata de la mujer del magistrado cesante, persona distinta de doña Ramona, aunque comparta rasgos (c21p004, c21p009, c22p062)",
+  "kind": "trap"
+ }
+]

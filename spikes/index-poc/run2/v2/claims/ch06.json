@@ -1,0 +1,1392 @@
+{
+ "scene": "c06",
+ "cast": [
+  {
+   "name": "Emilita Mateo",
+   "kind": "person",
+   "forms": [
+    "Emilita",
+    "Emilia",
+    "la hija menor"
+   ]
+  },
+  {
+   "name": "capitán Núñez",
+   "kind": "person",
+   "forms": [
+    "Núñez",
+    "el capitán",
+    "el oficial de Pontevedra"
+   ]
+  },
+  {
+   "name": "don Cristóbal",
+   "kind": "person",
+   "forms": [
+    "D. Cristóbal",
+    "el Jubilado"
+   ]
+  },
+  {
+   "name": "Jovita",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Micaela",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Socorro",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Carmelita",
+   "kind": "person",
+   "forms": [
+    "Carmela",
+    "D.ª Carmen"
+   ]
+  },
+  {
+   "name": "Nuncita",
+   "kind": "person",
+   "forms": [
+    "D.ª Anunciación",
+    "D.ª Nuncia",
+    "Nuncia",
+    "la Niña"
+   ]
+  },
+  {
+   "name": "Paco Gómez",
+   "kind": "person",
+   "forms": [
+    "Paco",
+    "Paquito"
+   ]
+  },
+  {
+   "name": "Manuel Antonio",
+   "kind": "person",
+   "forms": [
+    "el marica",
+    "el marica de Sierra"
+   ]
+  },
+  {
+   "name": "Fernanda",
+   "kind": "person",
+   "forms": [
+    "la heredera de Estrada-Rosa"
+   ]
+  },
+  {
+   "name": "conde de Onís",
+   "kind": "person",
+   "forms": [
+    "el conde",
+    "Luis"
+   ]
+  },
+  {
+   "name": "Rosario Calvo",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Granate",
+   "kind": "person",
+   "forms": [
+    "el indiano"
+   ]
+  },
+  {
+   "name": "don Juan",
+   "kind": "person",
+   "forms": [
+    "D. Juan"
+   ]
+  },
+  {
+   "name": "María Josefa Hevia",
+   "kind": "person",
+   "forms": [
+    "María Josefa",
+    "la solterona"
+   ]
+  },
+  {
+   "name": "don Pedro",
+   "kind": "person",
+   "forms": [
+    "D. Pedro"
+   ]
+  },
+  {
+   "name": "Manín",
+   "kind": "person",
+   "forms": [
+    "el mayordomo",
+    "el mayordomo de Quiñones",
+    "el grosero aldeano"
+   ]
+  },
+  {
+   "name": "barón de los Oscos",
+   "kind": "person",
+   "forms": [
+    "el barón",
+    "el excéntrico barón de los Oscos"
+   ]
+  },
+  {
+   "name": "teniente Paniagua",
+   "kind": "person",
+   "forms": [
+    "Paniagua"
+   ]
+  },
+  {
+   "name": "don Máximo",
+   "kind": "person",
+   "forms": [
+    "D. Máximo"
+   ]
+  },
+  {
+   "name": "don Santos",
+   "kind": "person",
+   "forms": [
+    "D. Santos"
+   ]
+  },
+  {
+   "name": "Jaime Moro",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "Amalia",
+   "kind": "person",
+   "forms": []
+  },
+  {
+   "name": "la niña expósita",
+   "kind": "person",
+   "forms": [
+    "la ahijada de María Josefa",
+    "la niña recogida por los de Quiñones"
+   ]
+  },
+  {
+   "name": "el pintor de Madrid",
+   "kind": "person",
+   "forms": [
+    "González",
+    "un pintor de Madrid"
+   ]
+  },
+  {
+   "name": "Salvador",
+   "kind": "object",
+   "forms": [
+    "este San Juan",
+    "el cuadrito pintado al óleo"
+   ]
+  },
+  {
+   "name": "la salita de las de Meré",
+   "kind": "place",
+   "forms": [
+    "la salita",
+    "aquella salita de la calle del Carpio"
+   ]
+  },
+  {
+   "name": "Altavilla",
+   "kind": "place",
+   "forms": []
+  }
+ ],
+ "claims": [
+  {
+   "para": "c06p002",
+   "subject": "Emilita Mateo",
+   "text": "Emilita logró que la quisiera un capitán del batallón de Pontevedra",
+   "quote": "hacerse amar de un capitán del batallón de Pontevedra",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p002",
+   "subject": "capitán Núñez",
+   "text": "Núñez tiene cara larga, bigote y perilla",
+   "quote": "Era un hombre de cara larga, bigote y perilla",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p002",
+   "subject": "capitán Núñez",
+   "text": "Núñez es flaco, serio y bilioso",
+   "quote": "flaco, serio, bilioso",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p002",
+   "subject": "capitán Núñez",
+   "text": "Núñez tiene los ojos mortecinos y fatigados",
+   "quote": "con los ojos mortecinos y fatigados",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p002",
+   "subject": "capitán Núñez",
+   "text": "Núñez es muy exacto en sus deberes",
+   "quote": "muy exacto en el cumplimiento de sus deberes",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p002",
+   "subject": "capitán Núñez",
+   "text": "Núñez es aficionado a dar largos paseos",
+   "quote": "aficionado a dar largos paseos",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p002",
+   "subject": "Emilita Mateo",
+   "text": "Emilita llamó cazurro a Núñez",
+   "quote": "llamándole cazurro",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p002",
+   "subject": "capitán Núñez",
+   "text": "Núñez nunca había gastado una chanza en su vida",
+   "quote": "en su vida había gastado la más sencilla chanza",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p003",
+   "subject": "Jovita",
+   "text": "Jovita es hermana de Emilita",
+   "quote": "hermanas legítimas de la afortunada doncella",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p003",
+   "subject": "Micaela",
+   "text": "Micaela es hermana de Emilita",
+   "quote": "hermanas legítimas de la afortunada doncella",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p003",
+   "subject": "Socorro",
+   "text": "Socorro es hermana de Emilita",
+   "quote": "hermanas legítimas de la afortunada doncella",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p003",
+   "subject": "Emilita Mateo",
+   "text": "Emilita es la última en edad de las hermanas",
+   "quote": "siendo Emilita la última en edad",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p003",
+   "subject": "Emilita Mateo",
+   "text": "Emilita tiene veinticuatro años",
+   "quote": "no contando más que veinticuatro años de edad",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p003",
+   "subject": "capitán Núñez",
+   "text": "Núñez es rico",
+   "quote": "certificando de su riqueza",
+   "kind": "knowledge",
+   "said_by": "Jovita, Micaela y Socorro"
+  },
+  {
+   "para": "c06p003",
+   "subject": "capitán Núñez",
+   "text": "Núñez llegará a general",
+   "quote": "los entorchados de general",
+   "kind": "event",
+   "said_by": "Jovita, Micaela y Socorro"
+  },
+  {
+   "para": "c06p004",
+   "subject": "don Cristóbal",
+   "text": "Don Cristóbal es el padre de Emilita",
+   "quote": "don Cristóbal, padre de aquel ángel travieso",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p004",
+   "subject": "don Cristóbal",
+   "text": "Don Cristóbal siente aborrecimiento por la milicia",
+   "quote": "El aborrecimiento al ejército y a la marina",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p004",
+   "subject": "don Cristóbal",
+   "text": "Don Cristóbal llamó haraganes y sanguijuelas a los militares",
+   "quote": "haraganes, sanguijuelas",
+   "kind": "event",
+   "said_by": "don Cristóbal"
+  },
+  {
+   "para": "c06p004",
+   "subject": "capitán Núñez",
+   "text": "Núñez pertenece al arma de infantería",
+   "quote": "Núñez perteneciese al arma de infantería",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p005",
+   "subject": "don Cristóbal",
+   "text": "Don Cristóbal optó por encerrarse en casa",
+   "quote": "optó por encerrarse en casa",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p005",
+   "subject": "don Cristóbal",
+   "text": "Don Cristóbal temía las bromas",
+   "quote": "Temía las bromas",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p005",
+   "subject": "don Cristóbal",
+   "text": "Don Cristóbal fingía desprecio hacia las fuerzas de tierra en público",
+   "quote": "afectando desprecio hacia las fuerzas de tierra",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "Carmelita y Nuncita pasan de los ochenta años",
+   "quote": "pasaban de los ochenta y no llegaban a los cien años",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "Carmelita y Nuncita no tienen familia en Lancia",
+   "quote": "No tenían en Lancia familia alguna",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "El padre de las de Meré murió cuando ellas eran mocitas",
+   "quote": "había muerto cuando todavía eran mocitas",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "El padre de las de Meré estuvo empleado en Hacienda",
+   "quote": "Estuvo empleado en el ramo de Hacienda",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "El padre de las de Meré sería percibidor de alcabalas",
+   "quote": "sería percibidor de alcabalas o de otros pechos ya extinguidos",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "Las hermanas visten a la moda del siglo XVIII",
+   "quote": "Del siglo XVIII, al cual pertenecían",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "Llevaban una saya de cúbica negra",
+   "quote": "Una saya de cúbica negra muy escurrida",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "Llevaban mantilla de sarga y no de velo",
+   "quote": "La mantilla que usaban no era de velo, sino de sarga",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "Llevaban bastón para apoyarse",
+   "quote": "Llevaban bastón para apoyarse",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "Carmelita es la más anciana, llamada D.ª Carmen",
+   "quote": "la más anciana se llamaba D.ª Carmen",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Nuncita",
+   "text": "Nuncita es la más joven, llamada D.ª Anunciación",
+   "quote": "la más joven D.ª Anunciación",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "Las hermanas tenían costumbre de recibir de noche a la juventud de Lancia",
+   "quote": "tenían costumbre de recibir en su casa por la noche",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p006",
+   "subject": "Carmelita",
+   "text": "Las hermanas ya eran maduras a la entrada del siglo XIX",
+   "quote": "a la entrada del siglo XIX eran ya maduras",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p007",
+   "subject": "la salita de las de Meré",
+   "text": "La salita está en la calle del Carpio",
+   "quote": "aquella salita de la calle del Carpio",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p007",
+   "subject": "la salita de las de Meré",
+   "text": "La salita tiene un sofá de damasco encarnado",
+   "quote": "sofá de damasco encarnado",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p007",
+   "subject": "la salita de las de Meré",
+   "text": "La salita tiene cuadritos de la historia de Romeo y Julieta",
+   "quote": "cuadritos al pastel representando la historia de Romeo y Julieta",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p007",
+   "subject": "Carmelita",
+   "text": "La tertulia de las de Meré es la más antigua de Lancia",
+   "quote": "La tertulia de las de Meré era la más antigua de Lancia",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p007",
+   "subject": "Carmelita",
+   "text": "Las hermanas tienen la manía de casar a todo el mundo",
+   "quote": "tenían la manía de casar a todo el mundo",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p012",
+   "subject": "Rosario Calvo",
+   "text": "Rosario Calvo es la chica más guapa y mejor educada",
+   "quote": "No hay chica más guapa ni mejor educada",
+   "kind": "trait",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c06p016",
+   "subject": "Rosario Calvo",
+   "text": "Rosario Calvo no había estado nunca en casa de las de Meré",
+   "quote": "que no había puesto los pies en su vida",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p016",
+   "subject": "Rosario Calvo",
+   "text": "Rosario Calvo se hizo tertuliana asidua",
+   "quote": "era tertuliana asidua",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p017",
+   "subject": "Carmelita",
+   "text": "En 1823 las hermanas escondieron a un teniente de caballería",
+   "quote": "Durante la furiosa reacción del año 1823",
+   "kind": "time",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p017",
+   "subject": "Carmelita",
+   "text": "Carmelita se vistió el uniforme del teniente bajo sus ropas",
+   "quote": "Se vistió el uniforme debajo de sus ropas de mujer",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p018",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez gastó una broma pesada a las de Meré",
+   "quote": "La que les dio Paco Gómez en cierta ocasión",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p019",
+   "subject": "Paco Gómez",
+   "text": "Paco Gómez era uno de los muchachos que visitaban a las de Meré",
+   "quote": "Uno de ellos era Paco Gómez",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p019",
+   "subject": "Paco Gómez",
+   "text": "Paco jugaba a la brisca de compañero de Nuncita",
+   "quote": "Paco iba de compañero con Nuncita",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p019",
+   "subject": "Paco Gómez",
+   "text": "Paco propuso cambiar las señas del juego",
+   "quote": "propuso cambiarlas",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p019",
+   "subject": "Paco Gómez",
+   "text": "Las nuevas señas de Paco eran ademanes obscenos",
+   "quote": "Las nuevas señas fueron todas ademanes obscenos",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p019",
+   "subject": "Carmelita",
+   "text": "Las hermanas usaron las señas sin saber lo que hacían",
+   "quote": "sin saber lo que hacían",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p026",
+   "subject": "Nuncita",
+   "text": "Carmelita llevará a Nuncita a Fray Diego al día siguiente",
+   "quote": "Mañana mismo te llevaré a Fray Diego",
+   "kind": "event",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c06p027",
+   "subject": "Nuncita",
+   "text": "Nuncita es unos tres o cuatro años menor que Carmelita",
+   "quote": "no le llevase más de tres o cuatro años",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p027",
+   "subject": "Nuncita",
+   "text": "Nuncita reconoce la jefatura de su hermana",
+   "quote": "reconocía la jefatura de su hermana",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p027",
+   "subject": "Nuncita",
+   "text": "Nuncita pasa algo de los ochenta años",
+   "quote": "D.ª Nuncia, que pasaba algo de los ochenta",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p027",
+   "subject": "Nuncita",
+   "text": "Nuncita es conocida en Lancia como la Niña",
+   "quote": "era conocida en Lancia por el sobrenombre de «la Niña.»",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p028",
+   "subject": "capitán Núñez",
+   "text": "Núñez fue bloqueado por las hermanas",
+   "quote": "El capitán Núñez fue bloqueado en toda regla",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p028",
+   "subject": "Nuncita",
+   "text": "Nuncita buscaba cartones de lotería combinados para Emilita y Núñez",
+   "quote": "Nuncita se encargaba, sin que nadie se lo pidiese",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p029",
+   "subject": "capitán Núñez",
+   "text": "Núñez acompañaba a Emilita en el paseo",
+   "quote": "acompañaba a su niña en el paseo",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p030",
+   "subject": "conde de Onís",
+   "text": "El conde de Onís causó decepciones a las hermanas",
+   "quote": "fue el conde de Onís",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p030",
+   "subject": "conde de Onís",
+   "text": "El conde se mostraba tierno y amartelado con Fernanda",
+   "quote": "tierno y amartelado con Fernanda",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p030",
+   "subject": "conde de Onís",
+   "text": "El conde se levantaba de la silla y se iba a hacer solitarios",
+   "quote": "alzarse distraídamente de la silla",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p030",
+   "subject": "Fernanda",
+   "text": "Fernanda charlaba con el chico del regente de la audiencia",
+   "quote": "con el chico del regente de la audiencia",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p031",
+   "subject": "Fernanda",
+   "text": "Fernanda rechazaba cualquier palabra en favor de Granate",
+   "quote": "Fernanda rechazaba con irritación cualquier palabra suasoria",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p031",
+   "subject": "Granate",
+   "text": "Granate pedía desde hacía tiempo ayuda a las hermanas",
+   "quote": "hacía mucho tiempo lo demandaba con instancia",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p032",
+   "subject": "Fernanda",
+   "text": "Fernanda estaba en la tertulia aquella noche",
+   "quote": "Fernanda, María Josefa Hevia y dos de las chicas de Mateo",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p032",
+   "subject": "María Josefa Hevia",
+   "text": "María Josefa Hevia estaba en la tertulia aquella noche",
+   "quote": "María Josefa Hevia",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p032",
+   "subject": "Paco Gómez",
+   "text": "Paco había gastado una broma en el teatro a Manín",
+   "quote": "la broma que había dado la otra noche en el teatro",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p032",
+   "subject": "Manín",
+   "text": "Manín es el mayordomo de Quiñones",
+   "quote": "Manín, el mayordomo de Quiñones",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p032",
+   "subject": "don Pedro",
+   "text": "Don Pedro quedó paralítico",
+   "quote": "Desde que éste había quedado paralítico",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p032",
+   "subject": "Manín",
+   "text": "Manín es un célebre cazador de osos",
+   "quote": "Manín era un célebre cazador de osos",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p032",
+   "subject": "Manín",
+   "text": "Manín es de una aldea",
+   "quote": "allá en su aldea",
+   "kind": "place",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p032",
+   "subject": "Manín",
+   "text": "Manín nunca había visto osos",
+   "quote": "en su vida los había visto",
+   "kind": "knowledge",
+   "said_by": "enemigos de Manín en su aldea"
+  },
+  {
+   "para": "c06p032",
+   "subject": "Manín",
+   "text": "Manín había sido siempre un zampatortas",
+   "quote": "había sido siempre un zampatortas",
+   "kind": "trait",
+   "said_by": "enemigos de Manín en su aldea"
+  },
+  {
+   "para": "c06p032",
+   "subject": "Manín",
+   "text": "Manín prometió a sus amigos llevarles a cazar el oso sin cumplirlo",
+   "quote": "sin que jamás cumpliera la promesa",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p033",
+   "subject": "Paco Gómez",
+   "text": "Paco es desenfadado y procaz",
+   "quote": "con el desenfado procaz que le caracterizaba",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p033",
+   "subject": "Paco Gómez",
+   "text": "Paco llevó a Manín al palco proscenio del teatro",
+   "quote": "palco proscenio que con otros amigos tenía abonado",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p033",
+   "subject": "Manín",
+   "text": "Manín nunca había visto bailarinas",
+   "quote": "no había visto jamás bailarinas",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p034",
+   "subject": "Granate",
+   "text": "Granate pidió la mano de Fernanda en casa de Estrada-Rosa",
+   "quote": "fue a ella en demanda de la mano de la señorita",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p034",
+   "subject": "don Juan",
+   "text": "Don Juan es el padre de Fernanda",
+   "quote": "Ni a D. Juan ni a su hija",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p034",
+   "subject": "don Juan",
+   "text": "Don Juan rehusó la petición de Granate",
+   "quote": "D. Juan había rehusado en términos desdeñosos",
+   "kind": "event",
+   "said_by": "una doncellita"
+  },
+  {
+   "para": "c06p034",
+   "subject": "Granate",
+   "text": "Granate hizo ostentación de sus millones",
+   "quote": "hizo ostentación de sus millones",
+   "kind": "event",
+   "said_by": "una doncellita"
+  },
+  {
+   "para": "c06p034",
+   "subject": "Fernanda",
+   "text": "Fernanda no encontraría un matrimonio más ventajoso que Granate",
+   "quote": "Fernanda no encontraría un matrimonio más ventajoso",
+   "kind": "event",
+   "said_by": "Granate"
+  },
+  {
+   "para": "c06p034",
+   "subject": "Granate",
+   "text": "Don Juan llamó zángano a Granate",
+   "quote": "le llamo zángano",
+   "kind": "event",
+   "said_by": "una doncellita"
+  },
+  {
+   "para": "c06p034",
+   "subject": "Granate",
+   "text": "Don Juan despidió a Granate con cajas destempladas",
+   "quote": "lo despidió con cajas destempladas",
+   "kind": "event",
+   "said_by": "una doncellita"
+  },
+  {
+   "para": "c06p036",
+   "subject": "Salvador",
+   "text": "El cuadro es un Salvador, no un San Juan",
+   "quote": "no es un San Juan, que es un Salvador",
+   "kind": "object",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c06p042",
+   "subject": "Salvador",
+   "text": "El cuadro estaba en el cuarto de Nuncia",
+   "quote": "Estaba en el cuarto de Nuncia",
+   "kind": "place",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c06p043",
+   "subject": "el pintor de Madrid",
+   "text": "Un pintor de Madrid regaló el cuadro a Carmelita",
+   "quote": "Se lo regaló a Carmela, cuando vivía papá",
+   "kind": "event",
+   "said_by": "Nuncita"
+  },
+  {
+   "para": "c06p043",
+   "subject": "el pintor de Madrid",
+   "text": "El pintor de Madrid pasó unos días en Lancia",
+   "quote": "que pasó aquí unos días",
+   "kind": "event",
+   "said_by": "Nuncita"
+  },
+  {
+   "para": "c06p045",
+   "subject": "Carmelita",
+   "text": "Carmelita era muy joven cuando recibió el cuadro",
+   "quote": "Sí, muy jovencita",
+   "kind": "time",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c06p047",
+   "subject": "el pintor de Madrid",
+   "text": "El pintor de Madrid tenía mucha fama",
+   "quote": "Mucha",
+   "kind": "trait",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c06p048",
+   "subject": "el pintor de Madrid",
+   "text": "El pintor sería Murillo",
+   "quote": "Entonces ya sé quién era, Murillo",
+   "kind": "knowledge",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p049",
+   "subject": "el pintor de Madrid",
+   "text": "El pintor no se llamaba Murillo",
+   "quote": "No; me parece que no se llamaba así",
+   "kind": "knowledge",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c06p050",
+   "subject": "el pintor de Madrid",
+   "text": "El pintor sería Velázquez",
+   "quote": "Entonces sería Velázquez",
+   "kind": "knowledge",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p051",
+   "subject": "el pintor de Madrid",
+   "text": "Era hombre mozo, muy cortés y muy galán",
+   "quote": "Era hombre mozo, muy cortés y muy galán",
+   "kind": "trait",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p051",
+   "subject": "Nuncita",
+   "text": "El pintor hizo carantoñas a Nuncita",
+   "quote": "A tí me parece que te hizo algunas carantoñas",
+   "kind": "event",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p054",
+   "subject": "el pintor de Madrid",
+   "text": "Era muy enamoradizo",
+   "quote": "Era muy enamoradizo",
+   "kind": "trait",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c06p056",
+   "subject": "el pintor de Madrid",
+   "text": "El pintor se llamaba González",
+   "quote": "No se llamaba Velázquez; se llamaba González",
+   "kind": "knowledge",
+   "said_by": "Nuncita"
+  },
+  {
+   "para": "c06p058",
+   "subject": "el pintor de Madrid",
+   "text": "El pintor se llamaba González",
+   "quote": "¡Eso es, González!",
+   "kind": "knowledge",
+   "said_by": "Carmelita"
+  },
+  {
+   "para": "c06p059",
+   "subject": "el pintor de Madrid",
+   "text": "El pintor era de la buena raza de pintores del siglo XVII",
+   "quote": "de la buena raza de pintores del siglo XVII",
+   "kind": "knowledge",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p063",
+   "subject": "don Máximo",
+   "text": "Don Máximo es procurador eclesiástico",
+   "quote": "un procurador eclesiástico llamado don Máximo",
+   "kind": "relation",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p063",
+   "subject": "Nuncita",
+   "text": "Nuncita dio oídos a don Máximo",
+   "quote": "has dado oídos a un procurador eclesiástico llamado don Máximo",
+   "kind": "event",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p063",
+   "subject": "Nuncita",
+   "text": "Nuncita hablaba con el teniente Paniagua por el balcón",
+   "quote": "hablabas con el teniente Paniagua por el balcón",
+   "kind": "event",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p065",
+   "subject": "don Máximo",
+   "text": "Don Máximo venía a casa de las hermanas todos los días",
+   "quote": "D. Máximo venía a casa todos los días",
+   "kind": "event",
+   "said_by": "Nuncita"
+  },
+  {
+   "para": "c06p065",
+   "subject": "don Máximo",
+   "text": "Don Máximo nunca requirió de amores a Nuncita",
+   "quote": "nunca me requirió de amores",
+   "kind": "event",
+   "said_by": "Nuncita"
+  },
+  {
+   "para": "c06p066",
+   "subject": "Nuncita",
+   "text": "Nuncita estaba enamorada del teniente Paniagua",
+   "quote": "quien te gustaba de verdad era el teniente",
+   "kind": "knowledge",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p071",
+   "subject": "teniente Paniagua",
+   "text": "Paniagua era teniente de los tercios de Flandes",
+   "quote": "Paniagua era teniente de los tercios de Flandes",
+   "kind": "relation",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p072",
+   "subject": "teniente Paniagua",
+   "text": "Paniagua era de la guardia real",
+   "quote": "que era de la guardia real",
+   "kind": "relation",
+   "said_by": "Nuncita"
+  },
+  {
+   "para": "c06p076",
+   "subject": "teniente Paniagua",
+   "text": "Paniagua vio a Nuncita al balcón el día que llegó",
+   "quote": "El mismo día que llegó vio a Nuncia",
+   "kind": "event",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p076",
+   "subject": "teniente Paniagua",
+   "text": "Paniagua entregó a Nuncita una carta en el pórtico de San Rafael",
+   "quote": "le entregó en el pórtico de San Rafael",
+   "kind": "event",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p076",
+   "subject": "teniente Paniagua",
+   "text": "Paniagua declaró a Nuncita su amor",
+   "quote": "confieso que mi único delito consiste en amar a usted",
+   "kind": "event",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p078",
+   "subject": "Nuncita",
+   "text": "Nuncita mostró a Paco las cartas de Paniagua",
+   "quote": "había mostrado las cartas que conservaba de Paniagua",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p078",
+   "subject": "Paco Gómez",
+   "text": "Paco se sabe de memoria la carta de Paniagua",
+   "quote": "se había aprendido de memoria aquel originalísimo documento",
+   "kind": "knowledge",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p081",
+   "subject": "Fernanda",
+   "text": "Fernanda consintió en que Granate se sentase a su lado",
+   "quote": "Fernanda consintió en que Granate se sentase a su lado",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p081",
+   "subject": "Fernanda",
+   "text": "Fernanda es una criatura muy orgullosa",
+   "quote": "Era una criatura muy orgullosa",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p081",
+   "subject": "Fernanda",
+   "text": "Fernanda aborrece a Granate",
+   "quote": "aborrecía a Granate",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p082",
+   "subject": "Emilita Mateo",
+   "text": "Emilita llevaba en el bolsillo unas tijeras, un pañuelo, un dedal y tres caramelos",
+   "quote": "Unas tijeras, un pañuelo, un dedal y tres caramelos",
+   "kind": "object",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p082",
+   "subject": "capitán Núñez",
+   "text": "Núñez acertó lo que Emilita llevaba en el bolsillo",
+   "quote": "fue a acertar precisamente con Emilita",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p082",
+   "subject": "capitán Núñez",
+   "text": "Núñez propuso que quien acertase el bolsillo debía besarle",
+   "quote": "quedase obligada a darle un beso",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p085",
+   "subject": "don Cristóbal",
+   "text": "Don Cristóbal ordenó a Emilita dar un beso a Núñez",
+   "quote": "Dale un beso a ese caballero",
+   "kind": "event",
+   "said_by": "don Cristóbal"
+  },
+  {
+   "para": "c06p089",
+   "subject": "Emilita Mateo",
+   "text": "Emilita besó la mejilla del capitán",
+   "quote": "le rozó con el carmín de los labios",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p090",
+   "subject": "don Cristóbal",
+   "text": "Don Cristóbal tiene cuatro hijas",
+   "quote": "las cuatro nereidas que nadaban en las profundidades",
+   "kind": "count",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p087",
+   "subject": "Emilita Mateo",
+   "text": "Emilita es la hija menor de don Cristóbal",
+   "quote": "exclamó la hija menor",
+   "kind": "relation",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p093",
+   "subject": "Paco Gómez",
+   "text": "Paco hizo señas a los tertulios para que Nuncita se quedara con la boba",
+   "quote": "hizo una señal a la que quedaba",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p093",
+   "subject": "Nuncita",
+   "text": "Nuncita echó a rodar las cartas y dejó de jugar",
+   "quote": "echó a rodar las cartas y declaró que no jugaba más",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p093",
+   "subject": "Nuncita",
+   "text": "Nuncita tiene un natural apacible",
+   "quote": "su apacible natural",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p101",
+   "subject": "Nuncita",
+   "text": "Nuncita se fue a refugiar en el gabinete",
+   "quote": "se fue a refugiar en el gabinete",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p104",
+   "subject": "la niña expósita",
+   "text": "María Josefa es madrina de la niña",
+   "quote": "tu ahijada en el paseo",
+   "kind": "relation",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p105",
+   "subject": "la niña expósita",
+   "text": "La niña fue bautizada en febrero",
+   "quote": "La hemos bautizado en Febrero",
+   "kind": "time",
+   "said_by": "María Josefa Hevia"
+  },
+  {
+   "para": "c06p105",
+   "subject": "la niña expósita",
+   "text": "La niña tiene dos meses y medio",
+   "quote": "Dos meses y medio",
+   "kind": "count",
+   "said_by": "María Josefa Hevia"
+  },
+  {
+   "para": "c06p107",
+   "subject": "la niña expósita",
+   "text": "Su madre estaba en Altavilla",
+   "quote": "A su madre la he encontrado después en Altavilla",
+   "kind": "place",
+   "said_by": "Paco Gómez"
+  },
+  {
+   "para": "c06p109",
+   "subject": "la niña expósita",
+   "text": "La niña fue recogida por los de Quiñones",
+   "quote": "la niña recogida por los de Quiñones",
+   "kind": "relation",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c06p114",
+   "subject": "la niña expósita",
+   "text": "Su madre sería Amalia",
+   "quote": "¿Quién ha de ser? Amalia",
+   "kind": "relation",
+   "said_by": "María Josefa Hevia"
+  },
+  {
+   "para": "c06p116",
+   "subject": "la niña expósita",
+   "text": "Su padre es buen mozo",
+   "quote": "Su padre se cae de buen mozo",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c06p116",
+   "subject": "la niña expósita",
+   "text": "La niña se parece a su madre",
+   "quote": "Tiene a quien parecerse",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c06p122",
+   "subject": "la niña expósita",
+   "text": "Lo que se dice de sus padres puede ser calumnia",
+   "quote": "Acaso sea todo una calumnia",
+   "kind": "knowledge",
+   "said_by": "María Josefa Hevia"
+  },
+  {
+   "para": "c06p129",
+   "subject": "la niña expósita",
+   "text": "Dicen que su padre es el conde de Onís",
+   "quote": "dicen que el padre de la criatura es Luis",
+   "kind": "relation",
+   "said_by": "María Josefa Hevia"
+  },
+  {
+   "para": "c06p132",
+   "subject": "conde de Onís",
+   "text": "Luis es el conde de Onís",
+   "quote": "El conde, muchacha",
+   "kind": "knowledge",
+   "said_by": "María Josefa Hevia"
+  },
+  {
+   "para": "c06p135",
+   "subject": "conde de Onís",
+   "text": "El conde fue novio de Fernanda",
+   "quote": "Como ha sido tu novio",
+   "kind": "relation",
+   "said_by": "María Josefa Hevia"
+  },
+  {
+   "para": "c06p136",
+   "subject": "conde de Onís",
+   "text": "El conde ya no es novio de Fernanda",
+   "quote": "¡Pero como ya no lo es!",
+   "kind": "state",
+   "said_by": "Fernanda"
+  },
+  {
+   "para": "c06p137",
+   "subject": "Fernanda",
+   "text": "Fernanda siente una tristeza inexplicable",
+   "quote": "Una tristeza inexplicable y penetrante cayó sobre su alma",
+   "kind": "state",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p141",
+   "subject": "barón de los Oscos",
+   "text": "El barón sale con su criado",
+   "quote": "Ahí está el barón y su criado",
+   "kind": "event",
+   "said_by": "Manuel Antonio"
+  },
+  {
+   "para": "c06p142",
+   "subject": "barón de los Oscos",
+   "text": "El barón es excéntrico",
+   "quote": "el excéntrico barón de los Oscos",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p142",
+   "subject": "barón de los Oscos",
+   "text": "El barón sale a pasear a diario por las calles de Lancia",
+   "quote": "salía a dar su paseo habitual por las calles de Lancia",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p142",
+   "subject": "barón de los Oscos",
+   "text": "El barón tiene los ojos encarnizados",
+   "quote": "con sus ojos encarnizados",
+   "kind": "trait",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p142",
+   "subject": "Manuel Antonio",
+   "text": "Manuel Antonio saluda al barón",
+   "quote": "Buenas noches barón",
+   "kind": "event",
+   "said_by": "narrador"
+  },
+  {
+   "para": "c06p143",
+   "subject": "barón de los Oscos",
+   "text": "El barón va borracho, como siempre",
+   "quote": "¡Va borracho, como siempre!",
+   "kind": "trait",
+   "said_by": "Manuel Antonio"
+  }
+ ]
+}

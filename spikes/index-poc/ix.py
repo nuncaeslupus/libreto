@@ -1,7 +1,8 @@
 """The Index commands of spec 11.1, over a built test index. Every call is logged with its size.
 
-usage: python3 ix.py <workdir> search WORDS... | scene cNN | entry NAME | facts NAME [PROPERTY]
+usage: python3 ix.py <workdir> reading [SECTION...] | search WORDS... | scene cNN | entry NAME | facts NAME [PROPERTY]
                                | paragraphs ID... | book
+                               | who NAME | story [timeline|versions|modes|identities|threads|issues [KIND|IMPORTANCE...]|notes cNN...]
 """
 import json, re, sys, time
 from pathlib import Path
@@ -14,7 +15,8 @@ def load(work):
         for m in re.finditer(r"^\[(c\d+p\d+)\] (.*)$", f.read_text(encoding="utf-8"), re.M):
             paras[m.group(1)] = m.group(2)
     cards = {json.loads(f.read_text(encoding="utf-8"))["scene"][:3]: json.loads(f.read_text(encoding="utf-8")) for f in sorted((work / "cards").glob("ch*.json"))}
-    return paras, cards, json.loads((work / "joined.json").read_text(encoding="utf-8"))
+    j = work / "joined.json"  # missing when only the meta-index was built
+    return paras, cards, json.loads(j.read_text(encoding="utf-8")) if j.exists() else {"entities": {}}
 
 from join import norm  # one normalization for join and lookup
 
@@ -22,6 +24,36 @@ def run(work, cmd, args):
     paras, cards, joined = load(work)
     if cmd == "book":
         return (work / "bookcard.md").read_text(encoding="utf-8")
+    if cmd == "reading":  # interpretive notes (reading-step.md), by section
+        parts = re.split(r"\n(?=#{1,3} )", (work / "reading.md").read_text(encoding="utf-8"))
+        if not args:
+            return "sections:\n" + "\n".join(f"{i} {p.splitlines()[0]}" for i, p in enumerate(parts))
+        return "\n\n".join(parts[int(a)] for a in args if a.isdigit() and int(a) < len(parts))
+    if cmd in ("who", "story"):  # answers written once by story-step.md, joined by code
+        st = json.loads((work / "story.json").read_text(encoding="utf-8"))
+        if cmd == "story":
+            part = args[0] if args else ""
+            if part == "notes":
+                return json.dumps([c for c in st["chapter_notes"] if not args[1:] or c["chapter"] in args[1:]], ensure_ascii=False, indent=0)
+            if part == "issues" and args[1:]:  # by kind or importance, so no list is cut at the limit
+                return json.dumps([i for i in st["issues"] if i.get("kind") in args[1:] or i.get("importance") in args[1:]], ensure_ascii=False, separators=(",", ":"))
+            if part in st:
+                return json.dumps(st[part], ensure_ascii=False, separators=(",", ":"))
+            return "parts: " + " ".join(st)
+        n = norm(" ".join(args))
+        if not n:
+            return "usage: who NAME"
+        has = lambda t: f" {n} " in f" {norm(t)} "  # whole words: "ana" must not pick "susana"
+        ids = [i for i in st["identities"] if any(has(m["name"]) for m in i["names"]) or has(i["entity"].replace("-", " "))]
+        keys = {norm(m["name"]) for i in ids for m in i["names"]} | {n}
+        def hit(x):  # whole words only: "sara" must not match "necesaria"
+            t = f" {norm(json.dumps(x, ensure_ascii=False))} "
+            return any(f" {k} " in t for k in keys if k)
+        own = {i["entity"] for i in ids}
+        out = {"portrait": [p for p in st["portraits"] if p["entity"] in own] or [p for p in st["portraits"] if hit(p)][:1], "identity": ids,
+               "revealed_in": [r for r in st["reinterpretations"] if hit(r)],
+               "issues": [i for i in st["issues"] if hit(i)]}
+        return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
     if cmd == "search":
         ws = [norm(a) for a in args]
         hits = [(p, t) for p, t in paras.items() if all(w in norm(t) for w in ws)]

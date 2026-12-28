@@ -1,0 +1,75 @@
+{"chapter": "c06", "title": "Capítulo 6",
+ "pov": "tercera persona, ojos de Sara",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c06p001-c06p002", "mode": "real", "note": "la víspera del incendio, viernes; Sara cierra la caja sola"},
+  {"paras": "c06p003", "mode": "memory", "note": "recuerdo del padre y el cambio de hora; la televisión anuncia el cambio para el sábado"},
+  {"paras": "c06p004", "mode": "fear", "note": "fantasía de Rafa entrando en El Faro con el encendedor del padre; el texto la desmiente en c06p005"},
+  {"paras": "c06p005", "mode": "real", "note": "vuelta a la realidad: «Nada de eso pasó»; la puerta sigue cerrada"},
+  {"paras": "c06p006-c06p008", "mode": "letter", "note": "carta que no piensa enviar, firmada «Tu hija, J.»; la sección termina con el sobre sin pegar"},
+  {"paras": "c06p009-c06p010", "mode": "memory", "note": "visita del perito esa misma tarde, y lo que Sara pensó entonces"},
+  {"paras": "c06p011-c06p012", "mode": "real", "note": "decide que dirá algo si el perito vuelve; sale con el abrigo de su madre"}
+ ],
+ "when": {"anchor": "«La víspera del incendio, viernes» (c06p001); «la noche siguiente, la del sábado» (c06p003); «Llevaba seis meses en Puerto Vela» (c06p001); «tres semanas escribiendo» (c06p006); «hace doce años» (c06p012); «desde primeros de mes» (c06p009); «El miércoles» (c06p009)",
+          "relative": [
+            "Ocurre la víspera del incendio, un viernes: es anterior al incendio, que es en la noche del sábado.",
+            "Ocurre antes del cambio de hora de la noche del sábado, que el texto anuncia pero no muestra.",
+            "Ocurre después de que el perito llegara pálido con un sobre marrón el miércoles anterior (c06p009); la visita de esa tarde es la del viernes.",
+            "La visita del perito de esa tarde ocurre antes de que Sara salga de noche con el abrigo (c06p012)."
+          ]},
+ "names": [
+  {"name": "Sara", "who": "Julia (implícito: firma «J.» y se presenta como hija del padre)", "para": "c06p001"},
+  {"name": "J.", "who": "Julia (implícito)", "para": "c06p007"},
+  {"name": "hermanita", "who": "Sara", "para": "c06p004"},
+  {"name": "su hermano", "who": "Rafa", "para": "c06p004"},
+  {"name": "Papá", "who": "padre de Sara (sin nombre)", "para": "c06p007"},
+  {"name": "el perito", "who": "unknown (¿Tomás Ibarra, el perito de c05?)", "para": "c06p009"},
+  {"name": "Fermín", "who": "unknown", "para": "c06p007"},
+  {"name": "el abrigo de su madre", "who": "el abrigo verde que lleva Sara", "para": "c06p012"}
+ ],
+ "reveals": [
+  {"para": "c06p004", "what": "En la fantasía, Rafa tiene el encendedor del padre y llama a Sara «hermanita»: el texto lo presenta como miedo, pero une al hermano con el encendedor y con la hermana."},
+  {"para": "c06p007", "what": "La carta está firmada «Tu hija, J.»: quien escribe es hija del padre, dejó la casa hace doce años y vive con otro nombre en Puerto Vela. Cambia cómo se leen la «persona importante» y Julia del capítulo 5."},
+  {"para": "c06p007", "what": "Rafa habla alto cuando bebe, y Sara sabe por él que el padre planea algo con el almacén viejo: alguien de la familia sabe del plan."},
+  {"para": "c06p012", "what": "El abrigo verde que Sara lleva es el de su madre, lo único que se llevó de casa. Responde a la pregunta del capítulo 5 sobre el abrigo verde, que Rafa no sabía dónde estaba."}
+ ],
+ "knowledge": [
+  {"para": "c06p003", "who": "Sara", "act": "knows", "what": "El padre nunca atrasa los relojes hasta el lunes"},
+  {"para": "c06p005", "who": "Sara", "act": "knows", "what": "La puerta de El Faro está cerrada y el cerrojo echado"},
+  {"para": "c06p007", "who": "Sara", "act": "knows", "what": "Fermín duerme algunas noches en la garita"},
+  {"para": "c06p007", "who": "Sara", "act": "knows", "what": "Por Rafa, que habla alto cuando bebe, sabe lo que el padre quiere hacer con el almacén viejo"},
+  {"para": "c06p009", "who": "Sara", "act": "knows", "what": "Reconoce los sobres marrones de su padre"},
+  {"para": "c06p010", "who": "Sara", "act": "does not know", "what": "No sabe lo que quiere el perito; lo sospecha (\"este no quiere\")"},
+  {"para": "c06p011", "who": "Sara", "act": "acts on", "what": "Decide decirle algo al perito si vuelve al día siguiente"}
+ ],
+ "threads": [
+  {"para": "c06p001", "act": "opens", "what": "La caja de El Faro la víspera del incendio, con tres euros de más"},
+  {"para": "c06p003", "act": "opens", "what": "El cambio de hora de la noche del sábado"},
+  {"para": "c06p006", "act": "opens", "what": "Carta al padre que Sara no piensa enviar"},
+  {"para": "c06p007", "act": "opens", "what": "Advertencia de Sara: no firmar, no quemar nada, avisar a Fermín"},
+  {"para": "c06p009", "act": "opens", "what": "El sobre marrón del perito"},
+  {"para": "c06p010", "act": "opens", "what": "Lo que Sara quiere decirle al perito"},
+  {"para": "c06p010", "act": "opens", "what": "Dos monedas junto al plato del perito"},
+  {"para": "c06p005", "act": "closes", "what": "La fantasía de la llegada de Rafa: no ocurre"}
+ ],
+ "unshown": [
+  {"para": "c06p001", "what": "Los seis meses en Puerto Vela y el regreso anterior, que solo se cuentan"},
+  {"para": "c06p003", "what": "La costumbre del padre de atrasar los relojes hasta el lunes"},
+  {"para": "c06p007", "what": "Las cuatro ciudades, el año de matrimonio y la marcha de casa tras «mandabas tú»"},
+  {"para": "c06p009", "what": "Las visitas del perito desde primeros de mes"},
+  {"para": "c06p012", "what": "La salida de casa hace doce años con el abrigo de la madre"}
+ ],
+ "voice": [
+  {"who": "Sara", "traits": "En la narración, frases secas y de hecho; en la carta, tono directo e irónico, sin adornos, con correcciones a la vista (tacha «tu hija»); trata de tú al padre en la carta."},
+  {"who": "Rafa", "traits": "En la fantasía, tono burlón y tranquilo, sin prisa («Creías que con un corte de pelo»)."}
+ ],
+ "draft": [
+  {"para": "c06p008", "what": "Corrección a la vista: «tu hija» tachado y vuelto a escribir encima; la carta queda sin pegar"}
+ ],
+ "oddities": [
+  {"para": "c06p004", "what": "La fantasía de Rafa está escrita en presente y con detalles concretos, sin marca de sueño antes de c06p005; solo la negación posterior la desmiente"},
+  {"para": "c06p004", "what": "Aparece «el encendedor de su padre» en la fantasía, mientras c05p001 sitúa un encendedor de plata con iniciales E. A. en el almacén; el mismo objeto puede estar en dos sitios"},
+  {"para": "c06p009", "what": "El perito está en el bar el viernes por la tarde (víspera del incendio), con un sobre marrón; c05p020 lo sitúa ingresado tras un golpe, sin fecha: el orden entre bar, golpe e ingreso no está dicho"},
+  {"para": "c06p012", "what": "La madre de Sara tenía el abrigo; c05p030 dice que la madre de Rafa se enterró hace veinte años con el abrigo sin paradero. Mismo abrigo verde: hay que confirmar si es la misma madre"},
+  {"para": "c06p003", "what": "El cambio de hora es la noche del sábado, la misma noche del incendio según c05p012; el capítulo no da hora concreta"}
+ ]}

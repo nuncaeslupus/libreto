@@ -1,0 +1,66 @@
+{"chapter": "c04", "title": "# Capítulo 4",
+ "pov": "tercera persona cercana a Tomás (su confusión, su memoria y su sueño)",
+ "pov_slips": [
+  {"para": "c04p001", "what": "Anticipa un juicio que Tomás hará solo más tarde ('que él, más tarde, habría reconocido como la de quien ya ha contestado lo mismo por la mañana')"}
+ ],
+ "segments": [
+  {"paras": "c04p001-c04p011", "mode": "real", "note": "mañana en el hospital; Tomás cree que es miércoles; la neuróloga le pide la ficha de memoria (c04p007)"},
+  {"paras": "c04p013-c04p013", "mode": "dream", "note": "'En el sueño estaba otra vez en el despacho' (c04p013); se despierta en c04p014"},
+  {"paras": "c04p015-c04p015", "mode": "letter", "note": "nota doblada sin firma junto a la cama, dentro de la escena real"},
+  {"paras": "c04p015-c04p021", "mode": "real", "note": "tarde y noche en el hospital; visita de la chica, reconstrucción de la semana y televisión"}
+ ],
+ "when": {"anchor": "El tercer día desde el incendio (día de hospital); 'creyendo que era todavía el miércoles'; 'por la tarde'; 'de noche'",
+          "relative": ["El presente de la escena es el tercer día tras el incendio, es decir, posterior al incendio.", "Los recuerdos de Tomás llegan hasta el miércoles por la mañana, antes del incendio; el texto no dice cuántos días separan ese miércoles del incendio.", "La conversación en el faro de Punta Sable (según la nota) es anterior a la escena, pero no tiene fecha."]},
+ "names": [
+  {"name": "la mujer del abrigo verde", "who": "unknown", "para": "c04p010"},
+  {"name": "Arrieta", "who": "el viejo Arrieta (en el sueño de Tomás)", "para": "c04p013"},
+  {"name": "Rafa lo hizo", "who": "Rafa (acusado en el sueño por Arrieta)", "para": "c04p013"},
+  {"name": "perito", "who": "probablemente Tomás: así le llama Arrieta en el sueño; el texto no lo afirma fuera del sueño", "para": "c04p013"},
+  {"name": "la voz de Nuria", "who": "Nuria", "para": "c04p013"},
+  {"name": "una chica flaquita, pelo corto", "who": "unknown", "para": "c04p016"},
+  {"name": "la doctora", "who": "Irene Vidal", "para": "c04p008"},
+  {"name": "la neuróloga", "who": "Irene Vidal", "para": "c04p002"},
+  {"name": "su madre muerta", "who": "la madre de Tomás", "para": "c04p004"},
+  {"name": "la muchacha riéndose en un marco de plata", "who": "unknown", "para": "c04p020"},
+  {"name": "tú (nota: Como te gusta)", "who": "Tomás (destinatario de la nota)", "para": "c04p015"}
+ ],
+ "reveals": [
+  {"para": "c04p015", "what": "Tomás tuvo una conversación en el faro de Punta Sable que no recuerda, y alguien le escribe como si lo conociera bien. Cambia la lectura de la visita de c04p016: la chica puede ser quien habló con él allí."},
+  {"para": "c04p013", "what": "El sueño acusa a Rafa ('Rafa lo hizo') y pone a Arrieta con un revólver y latas de sardinas con humo: si Tomás lo recuerda bien o es un relleno del cerebro (c04p006), el texto no lo decide."}
+ ],
+ "knowledge": [
+  {"para": "c04p001", "who": "Tomás", "act": "does not know", "what": "Que el día es el tercero desde el incendio (cree que todavía es miércoles)"},
+  {"para": "c04p004", "who": "Tomás", "act": "knows", "what": "Su nombre, su oficio, el teléfono de su madre muerta y la tabla del siete"},
+  {"para": "c04p010", "who": "Irene Vidal", "act": "knows", "what": "Que hay una mujer del abrigo verde relevante; pregunta a Tomás si la recuerda"},
+  {"para": "c04p011", "who": "Tomás", "act": "does not know", "what": "Cualquier cosa sobre el abrigo o la noche del incendio"},
+  {"para": "c04p015", "who": "Tomás", "act": "does not know", "what": "La conversación con la nota en el faro de Punta Sable"},
+  {"para": "c04p020", "who": "Tomás", "act": "does not know", "what": "Todo lo ocurrido el sábado"}
+ ],
+ "threads": [
+  {"para": "c04p007", "act": "opens", "what": "La ficha de memoria que Tomás escribe con la derecha"},
+  {"para": "c04p010", "act": "opens", "what": "La mujer del abrigo verde, mencionada por la doctora"},
+  {"para": "c04p013", "act": "opens", "what": "El sueño con Arrieta, el revólver, las latas de sardinas y la acusación a Rafa"},
+  {"para": "c04p015", "act": "opens", "what": "La nota sin firma y la promesa de la conversación en el faro de Punta Sable"},
+  {"para": "c04p016", "act": "opens", "what": "La chica que estuvo sentada en silencio mientras Tomás dormía, sin nombre"},
+  {"para": "c04p020", "act": "opens", "what": "El hueco del sábado en la memoria de Tomás"},
+  {"para": "c04p021", "act": "opens", "what": "La investigación del incendio, que sigue abierta"}
+ ],
+ "unshown": [
+  {"para": "c04p015", "what": "Lo que hablaron en el faro de Punta Sable (citado en la nota, nunca mostrado)"},
+  {"para": "c04p020", "what": "El incendio y la noche del sábado, que Tomás ya no recuerda y que el capítulo no muestra"}
+ ],
+ "voice": [
+  {"who": "Irene Vidal", "traits": "Directa y didáctica; anuncia lo que va a decir ('Voy a explicarle una cosa'), usa frases cortas y metáforas técnicas (estructuras pequeñas que guardan el día)."},
+  {"who": "la enfermera", "traits": "Paciente, de trato cotidiano, con respuestas breves y coloquiales ('¿Y eso qué más da? Normal. Un jersey.')."},
+  {"who": "Tomás", "traits": "Pocas líneas dichas; pregunta por el trabajo y la oficina y se detiene; al despertar habla a trozos ('algo de unas latas')."},
+  {"who": "viejo Arrieta (en sueño)", "traits": "Repetitivo y autoritario: 'apúntelo, que mañana no se va a acordar'."}
+ ],
+ "draft": [
+  {"para": "c04p014", "what": "Frase repetida que parece error de edición: 'y antes de que pudiera contar el resto el resto ya no estaba'"}
+ ],
+ "oddities": [
+  {"para": "c04p007", "what": "Se llama 'la mano buena' a la izquierda, pero en c04p008 la quemada y vendada es la izquierda: contradicción interna."},
+  {"para": "c04p013", "what": "En el sueño, Arrieta llama 'perito' a alguien; si es Tomás, el texto no lo afirma fuera del sueño."},
+  {"para": "c04p016", "what": "La visita se describe como de una hora mientras Tomás dormía, pero Tomás se durmió 'por la tarde' y la enfermera habla después; no está claro cuándo llegó la chica y cuándo se fue."},
+  {"para": "c04p020", "what": "Tomás recuerda 'una muchacha riéndose en un marco de plata' y la chica del hospital es 'flaquita, pelo corto': el texto no dice si es la misma persona."}
+ ]}

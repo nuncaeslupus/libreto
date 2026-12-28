@@ -1,0 +1,75 @@
+{"chapter": "ch12", "title": "# Capítulo 11",
+ "pov": "narrador externo, con acceso a los pensamientos de Tomás (c12p001-c12p003, c12p020); los diálogos de Julia se reportan en primera persona dentro de la escena",
+ "pov_slips": [
+  {"para": "c12p003", "what": "Tomás reconoce a Julia en la foto por una memoria de 'antes del golpe', y el narrador escribe 'la tenía del miércoles', sin explicar qué golpe."},
+  {"para": "c12p020", "what": "El narrador sabe que el recuerdo de la chaqueta y el espigón 'no había de dónde sacar', pero el espigón pertenece a la otra orilla de ch11."}
+ ],
+ "segments": [
+  {"paras": "c12p001-c12p003", "mode": "real", "note": "La noche del vigésimo segundo día, Tomás busca cosas en la casa; encuentra la foto en el forro de la chaqueta."},
+  {"paras": "c12p004-c12p019", "mode": "told", "note": "La conversación en la pensión se cuenta como relato de Julia ('Subí a por él', 'Me reconociste'); la escena entera es una confesión."},
+  {"paras": "c12p017", "mode": "real", "note": "Clara Montes llega a las ocho, 'avisada por un mensaje que él no recordaba haber enviado'."},
+  {"paras": "c12p020", "mode": "memory", "note": "Tomás 'se acordó de ella descalza en el espigón': recuerdo del otro lado (ch11), no del presente."}
+ ],
+ "when": {"anchor": "'La noche del vigésimo segundo día' (c12p001); 'el miércoles, de antes del golpe' (c12p003); 'a las cuatro de la madrugada' (c12p004); 'a las ocho' (c12p017); 'Desde aquel martes' (c12p018)",
+  "relative": ["La escena es posterior al incendio (c12p002, c12p008): Julia dice que sacó a Tomás de él.", "La foto con 'Julia, veinte años. El último agosto' se sitúa antes de la vida actual (doce años después, c12p003).", "Julia dice que el sobre se dejó en casa de Tomás 'el día que te acompañé desde el hospital' (c12p010), posterior al incendio.", "'Desde aquel martes' (c12p018) fecha la noche del incendio en martes; 'el miércoles, de antes del golpe' (c12p003) va antes del golpe, así que el orden exacto no queda cerrado."]},
+ "names": [
+  {"name": "la del abrigo verde", "who": "Julia", "para": "c12p004"},
+  {"name": "la muchacha de la foto", "who": "Julia (la foto de su juventud, 'veinte años')", "para": "c12p002"},
+  {"name": "el viejo muerto", "who": "unknown: la foto lleva las iniciales E. A. (¿Evaristo Arrieta, de ch11?), y el texto no lo identifica", "para": "c12p011"},
+  {"name": "mi padre", "who": "el padre de Julia (no nombrado)", "para": "c12p006"},
+  {"name": "mi hermano", "who": "el hermano de Julia (no nombrado)", "para": "c12p008"},
+  {"name": "Clara", "who": "Clara Montes", "para": "c12p017"},
+  {"name": "la jueza", "who": "unknown", "para": "c12p017"},
+  {"name": "la del abrigo verde (quién soy)", "who": "Julia", "para": "c12p013"}
+ ],
+ "reveals": [
+  {"para": "c12p002", "what": "La foto con 'Julia, veinte años' y 'E. A.' en el forro de la chaqueta de Tomás: la muchacha de la foto es Julia, y la firma apunta a un anciano."},
+  {"para": "c12p006", "what": "Julia es la mujer del abrigo verde: fue ella quien subió a la conservera la noche del incendio y le dio la foto a Tomás."},
+  {"para": "c12p008", "what": "El incendio lo provocaron el hermano de Julia y el padre (que gritaba arriba): los bidones, no Tomás, eran el objetivo."},
+  {"para": "c12p013", "what": "El padre de Julia iba a quemar su propio almacén; el incendio tiene motivo de seguro y Tomás aparece como testigo que no recuerda."},
+  {"para": "c12p015", "what": "Tomás arrancó tres veces la hoja del cuaderno: ha preguntado tres veces y olvidado cada vez; el cuaderno explica por qué faltan páginas."}
+ ],
+ "knowledge": [
+  {"para": "c12p001", "who": "Tomás", "act": "acts on", "what": "Decide no acostarse y vaciar la casa en busca de algo no apuntado"},
+  {"para": "c12p004", "who": "Julia", "act": "knows", "what": "Reconoce la foto al verla, sin preguntar"},
+  {"para": "c12p010", "who": "Tomás", "act": "does not know", "what": "Que Julia lo acompañó desde el hospital; no lo recuerda"},
+  {"para": "c12p013", "who": "Tomás", "act": "does not know", "what": "Quién era la del abrigo verde y qué hacía allí"},
+  {"para": "c12p013", "who": "Julia", "act": "knows", "what": "Que el padre iba a quemar su almacén y que Tomás cogió el sobre"},
+  {"para": "c12p015", "who": "Tomás", "act": "does not know", "what": "Que ha preguntado tres veces; arranca la hoja cada vez"},
+  {"para": "c12p017", "who": "Tomás", "act": "does not know", "what": "Que envió el mensaje a Clara"},
+  {"para": "c12p018", "who": "Julia", "act": "does not know", "what": "Dormir una noche entera desde aquel martes"}
+ ],
+ "threads": [
+  {"para": "c12p002", "act": "opens", "what": "La foto con la inscripción 'E. A.' en el forro de la chaqueta"},
+  {"para": "c12p006", "act": "opens", "what": "El sobre con dinero, entregado a Tomás la noche del incendio"},
+  {"para": "c12p010", "act": "closes", "what": "Dónde quedó el sobre: debajo de la bandeja de los cubiertos en casa de Tomás"},
+  {"para": "c12p016", "act": "opens", "what": "Las hojas arrancadas del cuaderno, entre la página treinta y la treinta y cinco"},
+  {"para": "c12p017", "act": "opens", "what": "El mensaje que Tomás no recuerda haber enviado; Clara Montes y el niño"},
+  {"para": "c12p021", "act": "opens", "what": "La carta: ¿llegó a dársela al padre? (nota del autor, sin resolver)"}
+ ],
+ "unshown": [
+  {"para": "c12p003", "what": "El golpe: Tomás lo menciona como punto de referencia ('antes del golpe') sin mostrarlo"},
+  {"para": "c12p006", "what": "La discusión de Rafa y el padre arriba, antes del incendio: se cuenta, no se muestra"},
+  {"para": "c12p011", "what": "La historia de Zamora y la muñeca: se citan, no se cuentan"},
+  {"para": "c12p017", "what": "El mensaje que llegó a Clara: no se muestra su contenido"},
+  {"para": "c12p021", "what": "Lo que Julia dice sobre la carta: el propio autor marca que falta"}
+ ],
+ "voice": [
+  {"who": "Julia", "traits": "Frases cortas y cerradas, con tono confesional; dice 'tú' a Tomás y habla con pausas de acción ('—Subí a por él. —Se sentó en la cama—')."},
+  {"who": "Tomás", "traits": "Pregunta breve y directa ('¿Y luego?', '¿Y el sobre?', '¿Por qué no lo has dicho?'), sin rodeos."},
+  {"who": "Clara Montes", "traits": "Escucha sin interrumpir; pregunta de procedimiento ('si estaban dispuestos a repetirlo delante de la jueza')."}
+ ],
+ "draft": [
+  {"para": "c12p021", "what": "Nota del autor entre corchetes: '[XXX aquí falta que Julia hable de la carta. ¿Llegó a dársela al padre?]'. Escena sin terminar."},
+  {"para": "c12p001", "what": "Heading interno 'Capítulo 11' en un archivo llamado ch12 y en un texto cuyo capítulo anterior se titula '10'."}
+ ],
+ "oddities": [
+  {"para": "c12p001", "what": "El encabezado dice 'Capítulo 11' en el archivo ch12; ch11 era '10. La otra orilla': numeración desfasada."},
+  {"para": "c12p003", "what": "'La tenía del miércoles, de antes del golpe' frente a 'Desde aquel martes' (c12p018): la noche del incendio es martes y el día del reconocimiento un miércoles anterior; no hay un año."},
+  {"para": "c12p006", "what": "'Subí a por él' no dice a quién: podría ser Rafa, el padre o el hermano; el texto no lo aclara."},
+  {"para": "c12p008", "what": "'Solo pude con uno': no está claro si sacó a un hombre (Tomás) o a un bidón."},
+  {"para": "c12p013", "what": "Julia acompañó a Tomás desde el hospital (c12p010), pero en la foto ella tiene veinte años y 'doce años más' la separan (c12p003): cálculo de edades no cerrado."},
+  {"para": "c12p017", "what": "'Clara Montes' con un niño de dos meses. En ch11 aparece la 'subinspectora Montes': mismo apellido, ¿misma persona o distinta?"},
+  {"para": "c12p010", "what": "La carta nunca aparece en esta escena aunque el texto la menciona en la nota final (c12p021): el hilo de la carta no se cierra."},
+  {"para": "c12p020", "what": "Tomás recuerda a Julia 'descalza en el espigón' con el vestido amarillo: recuerdo de la otra orilla (ch11, c11p010) traído a esta realidad."}
+ ]}

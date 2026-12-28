@@ -1,0 +1,59 @@
+{"chapter": "c02", "title": "Capítulo 2",
+ "pov": "tercera persona, cerca de Tomás Ibarra",
+ "pov_slips": [
+  {"para": "c02p022", "what": "el narrador sabe retrospectivamente lo que Tomás no supo leer entonces ('que era, quizá, la de quien acaba de enterarse...')"},
+  {"para": "c02p025", "what": "el narrador afirma que el sobre está en la carpeta mientras Tomás se dice que no lo tocó"}
+ ],
+ "segments": [
+  {"paras": "c02p001-c02p025", "mode": "real", "note": "escena en pasado, tres días antes del incendio, marcada por 'Tres días antes del incendio' (c02p001); es un salto atrás respecto a c01"}
+ ],
+ "when": {"anchor": "Tres días antes del incendio, un miércoles de viento sur (c02p001); plazo: hasta el sábado (c02p024)",
+          "relative": ["Ocurre antes del incendio de la conservera Arrieta, y c01 ocurre doce días después", "Por inferencia, el incendio cae en sábado (miércoles más tres días), que es el día del plazo de Arrieta; el texto no lo dice"]},
+ "names": [
+  {"name": "el Patrón", "who": "Evaristo Arrieta", "para": "c02p005"},
+  {"name": "el guarda", "who": "Fermín", "para": "c02p003"},
+  {"name": "el viejo", "who": "ambiguo: Fermín en c02p003 y Arrieta en c02p012", "para": "c02p003"},
+  {"name": "su hijo", "who": "Rafa", "para": "c02p006"},
+  {"name": "la muchacha de la fotografía", "who": "la hija de Arrieta (sugerido por el texto, sin nombre)", "para": "c02p011"},
+  {"name": "su hija", "who": "la hija de Arrieta", "para": "c02p008"},
+  {"name": "Zurdo", "who": "Tomás Ibarra", "para": "c02p007"}
+ ],
+ "reveals": [
+  {"para": "c02p011", "what": "la hija de Arrieta tiene pelo negro muy largo y ojos verdes, rasgos que pueden leerse en paralelo con Sara (c01: ojos verdes, pelo teñido), aunque el texto no las vincula"},
+  {"para": "c02p010", "what": "la hija de Arrieta se fue hace doce años, y Arrieta la da por perdida"},
+  {"para": "c02p025", "what": "el sobre acaba dentro de la carpeta de Tomás: ha aceptado el soborno aunque se lo niegue a sí mismo"}
+ ],
+ "knowledge": [
+  {"para": "c02p008", "who": "Evaristo Arrieta", "act": "knows", "what": "que Tomás es zurdo"},
+  {"para": "c02p015", "who": "Rafa", "act": "knows", "what": "que hay un revólver en el cajón"},
+  {"para": "c02p022", "who": "Rafa", "act": "knows", "what": "el valor del sobre"},
+  {"para": "c02p018", "who": "Tomás Ibarra", "act": "does not know", "what": "si la maquinaria del almacén es nueva"},
+  {"para": "c02p021", "who": "Evaristo Arrieta", "act": "acts on", "what": "pide a Tomás que firme que ha visto la maquinaria, aunque Tomás aún no ha entrado al almacén"},
+  {"para": "c02p025", "who": "Tomás Ibarra", "act": "knows", "what": "que el sobre está en su carpeta"}
+ ],
+ "threads": [
+  {"para": "c02p002", "act": "opens", "what": "por qué se triplicó la póliza del almacén viejo"},
+  {"para": "c02p011", "act": "opens", "what": "quién es la muchacha de la fotografía"},
+  {"para": "c02p012", "act": "opens", "what": "el revólver del cajón"},
+  {"para": "c02p016", "act": "opens", "what": "las iniciales E. A. del encendedor"},
+  {"para": "c02p018", "act": "opens", "what": "la inspección del almacén viejo que Tomás promete"},
+  {"para": "c02p020", "act": "opens", "what": "el sobre marrón y lo que contiene"},
+  {"para": "c02p024", "act": "opens", "what": "la cita del sábado a las once por la puerta del muelle"}
+ ],
+ "unshown": [
+  {"para": "c02p002", "what": "la subida de la póliza del almacén viejo en junio, solo referida"},
+  {"para": "c02p010", "what": "la marcha de la hija de Arrieta hace doce años, solo referida"},
+  {"para": "c02p020", "what": "la pensión de la exmujer de Tomás y el alquiler que debe, solo mencionados"}
+ ],
+ "voice": [
+  {"who": "Evaristo Arrieta", "traits": "frases cortas e imperativas, humor seco y autoritario; se presenta con dicho y ostentación ('el único que se queda de pie es el que me debe dinero')"},
+  {"who": "Fermín", "traits": "habla rural y entrañable, con 'criatura' y 'digo yo'; expresiones de despedida religiosas"},
+  {"who": "Rafa", "traits": "lacónico; frases de orden breves ('Papá, guarda eso'); mira el teléfono y no participa"},
+  {"who": "Tomás Ibarra", "traits": "formal con Arrieta ('usted'); frases medidas, evita comprometerse ('Lo tengo que pensar')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c02p018", "what": "Tomás dice que va a comprobar el almacén, y en c02p021 Arrieta afirma que ya lo ha visto: la afirmación de Arrieta contradice lo que Tomás ha hecho hasta ahora"},
+  {"para": "c02p025", "what": "'No tocó el sobre, o eso se dijo' contradice el hecho narrado de que el sobre está en la carpeta"}
+ ]
+}

@@ -1,0 +1,57 @@
+{"chapter": "c08", "title": "7. La noche de la riada (otra manera)",
+ "pov": "first person: Inés (narradora adulta, que vuelve atrás en el tiempo)",
+ "pov_slips": [
+  {"para": "c08p002", "what": "Inés sabe que el padre tiene treinta y seis años y no tiene canas, y que era 'más joven que yo', una comparación que solo se entiende desde un presente posterior"}
+ ],
+ "segments": [
+  {"paras": "c08p001-c08p011", "mode": "alternate", "note": "es la misma noche de la riada de c07 contada de otra manera; el título dice '(otra manera)'"},
+  {"paras": "c08p012", "mode": "alternate", "note": "la narradora escribe esta noche las dos versiones; reconoce que ninguna es segura: 'una es la que hice y la otra la que necesito haber hecho'"}
+ ],
+ "when": {"anchor": "las once (c08p001); 'dentro de un cuarto de hora' (c08p003); octubre (c08p010); 'esta noche' (c08p012)",
+          "relative": ["Es la misma noche que c07 (las once, el puente, el reloj gemelo), y ocurre antes del salto de tiempo", "La escritura de c08p012 es posterior a la escena", "La versión de c07 marca el final con el reloj parado a las once y veinte; aquí el padre le entrega su reloj parado, que se detiene en otro momento"]},
+ "names": [
+  {"name": "Inés", "who": "la narradora (sin nombre en c07, nombrada aquí)", "para": "c08p005"},
+  {"name": "mi padre", "who": "el padre de Inés", "para": "c08p001"},
+  {"name": "él", "who": "el padre de Inés", "para": "c08p008"},
+  {"name": "mi hermano", "who": "el niño", "para": "c08p011"},
+  {"name": "su hijo", "who": "el niño (dicho por Inés al padre)", "para": "c08p003"},
+  {"name": "mi propia cara", "who": "la niña de la ventana: Inés de pequeña", "para": "c08p011"}
+ ],
+ "reveals": [
+  {"para": "c08p005", "what": "el padre llama a la narradora 'Inés': la mujer del impermeable es Inés, y la niña de la ventana de c07 es ella de pequeña"},
+  {"para": "c08p011", "what": "la mancha pálida de la ventana es la propia cara de Inés de pequeña, lo que explica la niña que 'dejó de verla' en c07"},
+  {"para": "c08p012", "what": "las dos versiones coexisten: en una no avisa al padre por cobardía; en la otra lo avisa y él elige; en ambas el padre muere en el agua y el hermano queda en el granero"}
+ ],
+ "knowledge": [
+  {"para": "c08p003", "who": "el padre", "act": "knows", "what": "lo que Inés le dice (que el niño saldrá, que el padre no volverá si baja al molino) y lo cree por el reloj"},
+  {"para": "c08p004", "who": "el padre", "act": "knows", "what": "que Inés viene de otro tiempo, por la abolladura del reloj que él mismo se hizo esa mañana"},
+  {"para": "c08p006", "who": "el padre", "act": "acts on", "what": "lleva al niño al granero, echa la aldaba y entrega su reloj parado a Inés"},
+  {"para": "c08p007", "who": "el padre", "act": "acts on", "what": "va a la presa a cerrar las compuertas, a pesar de lo que Inés le dice"},
+  {"para": "c08p008", "who": "Inés", "act": "knows", "what": "que el padre vivió en el otro lado, envejeció y tuvo el pelo blanco"},
+  {"para": "c08p009", "who": "el padre", "act": "knows", "what": "que el agua va a arrancar la pasarela, y se señala la muñeca como diciendo que ya era hora"}
+ ],
+ "threads": [
+  {"para": "c08p004", "act": "closes", "what": "la abolladura de los dos relojes gemelos, que prueba que Inés es la hija del padre"},
+  {"para": "c08p006", "act": "closes", "what": "el reloj del padre que se entrega parado a Inés"},
+  {"para": "c08p008", "act": "opens", "what": "el 'otro lado' donde el padre vivió, envejeció y tuvo el pelo blanco"},
+  {"para": "c08p011", "act": "closes", "what": "la niña de la ventana, que resulta ser Inés de pequeña"},
+  {"para": "c08p012", "act": "opens", "what": "cuál de las dos versiones es la real, sin resolver"}
+ ],
+ "unshown": [
+  {"para": "c08p008", "what": "los inviernos del padre sentado frente al aparador, como ya conocidos"},
+  {"para": "c08p004", "what": "la abolladura del reloj que el padre se hizo contra el volante de la compuerta"},
+  {"para": "c08p009", "what": "la pasarela de vuelta que se rompe: se da por sabido el momento en que Inés salió de la escena"}
+ ],
+ "voice": [
+  {"who": "Inés", "traits": "frases largas, reflexivas, con incisos y comentarios sobre la memoria; registro preciso y algo frío; en c08p003 habla de forma directa y en orden de mando"},
+  {"who": "el padre", "traits": "frases cortas y secas, de hombre de mecanismos (Las compuertas no se cierran solas); en c08p008 pregunta por la felicidad, algo fuera de su registro"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c08p002", "what": "el padre tiene treinta y seis años y es 'más joven que yo', mientras Inés es su hija; la edad no encaja con que Inés sea la hija de un padre de 36 años"},
+  {"para": "c08p001", "what": "la puerta de la casa es verde aquí (c08p001) y azul después del salto (c08p010)"},
+  {"para": "c08p010", "what": "tras el salto, el hermano está vivo y la puerta es azul, pero el texto no dice en qué versión se ha vuelto; el lector no sabe si es la versión real o la deseada"},
+  {"para": "c08p006", "what": "el padre entrega a Inés su reloj 'parado' y en c08p011 sostiene 'el suyo y el del padre, que ya no sonaban'; en c08p004 el reloj de Inés es el gemelo del padre, así que hay dos relojes de la misma marca y abolladura"},
+  {"para": "c08p003", "what": "en c08p003 Inés dice al padre que el niño 'va a salir dentro de un cuarto de hora' y en c08p009 el padre se queda en la pasarela; el texto no dice si el aviso cambió algo, y c08p012 lo deja abierto"},
+  {"para": "c08p009", "what": "el padre se señala la muñeca 'donde no llevaba nada', pero en c08p006 le ha dado su reloj a Inés; es una contradicción dentro del capítulo o un gesto con sentido"}
+ ]}
