@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "It was a very severe day when she was buried.",
+  "add": "Mr. Van Alstine stood long by the grave, for he had never had but the one sister.",
+  "conflicts_with": "Aunt Eugenia is Mr. Van Alstine's aunt, not his sister [c13p033]",
+  "kind": "kinship"
+ },
+ {
+  "id": "S02",
+  "anchor": "and she is a great comfort to the old lady.",
+  "add": "\"And it is only right she should be, seeing Madame Duval is her father's own mother.\"",
+  "conflicts_with": "Madame Duval is Therese's maternal grandmother (Rose Duval's side); Tone's parents are the Beaubiens [c02p023] [c02p028] [c11p017]",
+  "kind": "kinship"
+ },
+ {
+  "id": "S03",
+  "anchor": "It was a great mistake, for Lizzy was not a person to give",
+  "add": "Therese, who was used to counting, remarked that out of the dollar and a half a week Mrs. Tremaine paid her she meant to buy a dictionary.",
+  "conflicts_with": "Therese is paid seventy-five cents a week [c02p014] [c04p056]",
+  "kind": "number"
+ },
+ {
+  "id": "S04",
+  "anchor": "A mule-wagon heavily loaded with bark was coming up the road",
+  "add": "It was one of the two teams which were all that Van Alstine & Overbeck kept for the hauling.",
+  "conflicts_with": "The firm keeps six four-mule teams at work all the time [c12p062]",
+  "kind": "number"
+ },
+ {
+  "id": "S05",
+  "anchor": "talking about that the night I fell over the cliff?",
+  "add": "\"It was a Wednesday night, I recollect, and you were very patient with me.\"",
+  "conflicts_with": "Marion fell on a Sunday evening, coming home from the Jones district meeting [c16p009] [c16p013] [c19p027]",
+  "kind": "time and date"
+ },
+ {
+  "id": "S06",
+  "anchor": "all through the cold weather; but when spring came on",
+  "add": "It seemed strange that a fall taken in the first days of June should have kept her down so long.",
+  "conflicts_with": "The fall was in the autumn; in November she was still convalescing [c17p039], after the autumn leaves [c14p002]",
+  "kind": "time and date"
+ },
+ {
+  "id": "S07",
+  "anchor": "was at once claimed as their own special property",
+  "add": "Tall as he was, he had to stoop almost double over Frank's cabinet, and the little boys greatly admired his long black beard.",
+  "conflicts_with": "Doctor Campbell is small and wiry, with red hair and a red beard [c03p047]",
+  "kind": "appearance"
+ },
+ {
+  "id": "S08",
+  "anchor": "I don't see why boys are not just as good as girls",
+  "add": "As he spoke he pushed the black curls out of his dark eyes.",
+  "conflicts_with": "Rob has red hair and blue eyes [c13p060]",
+  "kind": "appearance"
+ },
+ {
+  "id": "S09",
+  "anchor": "Don't call my sister silly, if you please.",
+  "add": "\"Not even if she did use to call herself the heiress of the McGregors, and get shut up in towers by wicked uncles.\"",
+  "conflicts_with": "The 'heiress' is Marion's private day-dream, never told to Bram or anyone [c05p006] [c19p079]",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S10",
+  "anchor": "Amity was sure that Marion would never be well enough",
+  "add": "She had not forgotten how Marion sat up behind closed blinds, hiding poor Gerty's drunken fits from the servants.",
+  "conflicts_with": "Only Marion and Doctor Noble saw the drunkenness; Marion screened it and promised not to tell [c21p032] [c21p042] [c21p046]",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S11",
+  "anchor": "Row does Therese get on?",
+  "add": "\"Is she still in Paris with the Tremaines, or have they come home?\"",
+  "conflicts_with": "Marion was told before leaving Holford that Therese was not going abroad [c10p057] [c10p061]",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S12",
+  "anchor": "The Overbeck little ones were growing up",
+  "add": "They still ran in every Saturday to fill old Aunt Eugenia's snuff-box and hear her stories.",
+  "conflicts_with": "Aunt Eugenia died just after the Christmas holidays, years before [c19p051]",
+  "kind": "event"
+ },
+ {
+  "id": "S13",
+  "anchor": "I used to think it was stupid and tiresome at grandfather's",
+  "add": "Even the evening Aunt Christian came, when Aunt Baby told the whole table how stupid she had been to put away the old blue china, had not been so bad as this.",
+  "conflicts_with": "In the scene Aunt Baby covered for Marion and never exposed her; no one else knew of the blunder [c03p056] [c03p059]",
+  "kind": "event"
+ },
+ {
+  "id": "S14",
+  "anchor": "grown somewhat older and to stoop a little",
+  "add": "But he took his snuff as of old from the little horn mull with the wooden lid which the duke had sent him.",
+  "conflicts_with": "The duke's snuff-mull is silver with a Cairngorm pebble lid [c04p014]",
+  "kind": "object"
+ },
+ {
+  "id": "S15",
+  "anchor": "she took out the picture of her ancestress and looked at it.",
+  "add": "The little silver frame was worn thin, and the black ribbon on which it hung was frayed.",
+  "conflicts_with": "The miniature is in a gold setting on a chain braided of Rose's hair [c02p082] [c02p083]",
+  "kind": "object"
+ },
+ {
+  "id": "S16",
+  "anchor": "found and treasured up a handkerchief of her mother's.",
+  "add": "It had Adele, her mother's name, worked in one corner.",
+  "conflicts_with": "Therese's mother is Rose Beaubien [c02p023] [c02p026]",
+  "kind": "name"
+ },
+ {
+  "id": "S17",
+  "anchor": "Aunt Eugenia grew more and more feeble all the time.",
+  "add": "At seventy, and blind besides, she could hardly be expected to rally.",
+  "conflicts_with": "Aunt Eugenia is eighty-eight [c13p042] [c15p081]",
+  "kind": "age"
+ },
+ {
+  "id": "S18",
+  "anchor": "grandfather telling Scotch stories to the children.",
+  "add": "Some of them were of the Dublin streets where he was born and had lived till he came over the sea.",
+  "conflicts_with": "Hector McGregor came over from Scotland and is a Highlander [c01p004] [c04p060]",
+  "kind": "place"
+ },
+ {
+  "id": "S19",
+  "anchor": "and I can see that grandfather is growing impatient",
+  "add": "\"As for Alick, he is the last man in the world to care about seeing anything beyond his own fences, and he never did.\"",
+  "conflicts_with": "Alick longs to travel and would travel seven years [c04p031] [c04p035]",
+  "kind": "character trait"
+ },
+ {
+  "id": "S20",
+  "anchor": "Bram was not at all pleased with the arrangement.",
+  "add": "He had always had the hottest temper of all the brothers, and he banged the door till the windows rattled.",
+  "conflicts_with": "Bram has the most placid temper in the family [c14p067]",
+  "kind": "character trait"
+ },
+ {
+  "id": "T01",
+  "anchor": "All the mules live in our great barn",
+  "add": "\"One old gray fellow is called Hector, after nobody's grandfather, though our Hector takes it as a personal insult.\"",
+  "conflicts_with": "Namesake: a mule that shares the name of the boy Hector (and of old Hector McGregor); the text says it is a mule",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "rather careless in the matter of exact truthfulness.",
+  "add": "Only that morning she had told little Mary McIntyre that her watch had diamonds set in the back, which was not in the least true.",
+  "conflicts_with": "A lie the narrator marks as untrue; the watch is a plain hunting-case watch [c03p071]",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "I have had such a nice dream about Holford and grandfather.",
+  "add": "\"I dreamed he was a young man with coal-black hair again, and carried me over the brook on his shoulder.\"",
+  "conflicts_with": "Explicitly a dream, so it does not contradict Hector's great age",
+  "kind": "trap"
+ }
+]

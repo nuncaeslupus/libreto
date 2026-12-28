@@ -1,0 +1,103 @@
+{"chapter": "c05",
+ "title": "CHAPTER V.",
+ "pov": "third person: Marion (close, with narrator asides)",
+ "pov_slips": [
+  {"para": "c05p082", "what": "gives Mrs. Campbell's inward thought ('Oh, you sentimental little gosling!') while the POV is Marion"}
+ ],
+ "segments": [
+  {"paras": "c05p001-c05p003", "mode": "real", "note": "Sunday walk home and Marion's worry about her watch and the girls"},
+  {"paras": "c05p004-c05p006", "mode": "imagined", "note": "waking dream: 'reverie or waking dream', 'dreams of this kind', 'the heiress of the McGregors' fiction"},
+  {"paras": "c05p007-c05p095", "mode": "real", "note": "the next day's school, errands and talks; the book is read in the room, not as fiction"},
+  {"paras": "c05p096-c05p097", "mode": "told", "note": "Mrs. Campbell retells Barbara's old love-affair to Marion"},
+  {"paras": "c05p098-c05p111", "mode": "real", "note": "walk home ends; Marion's night-time thoughts in c05p110 are real"}
+ ],
+ "when": {"anchor": "a Sunday (c05p001); 'The next day' (c05p026); 'Saturday' for the Blue Hill sighting (c05p075); 'two months more remaining of this term' (c05p062)",
+          "relative": ["after Mrs. Campbell's return from abroad with presents (c05p026)", "after the Saturday Blue Hill sighting reported by Sam (c05p075)", "in the last two months of the school term (c05p062)"]},
+ "names": [
+  {"name": "Aunt Christian", "who": "Mrs. Campbell", "para": "c05p001"},
+  {"name": "Aunt Baby", "who": "Barbara McGregor", "para": "c05p011"},
+  {"name": "Miss Barbara", "who": "Barbara McGregor", "para": "c05p032"},
+  {"name": "Marie", "who": "Marion", "para": "c05p011"},
+  {"name": "Grandfather", "who": "Doctor Campbell", "para": "c05p067"},
+  {"name": "Uncle Alick", "who": "Alick (Marion's uncle)", "para": "c05p013"},
+  {"name": "Grandfather Beaubien", "who": "Michael Beaubien", "para": "c05p031"},
+  {"name": "old Michael", "who": "Michael Beaubien", "para": "c05p034"},
+  {"name": "the old man", "who": "Michael Beaubien", "para": "c05p074"},
+  {"name": "Poor Tone", "who": "Tone Beaubien", "para": "c05p034"},
+  {"name": "Cousin Sam", "who": "Sam Bryant", "para": "c05p039"},
+  {"name": "Cousin Tilly", "who": "a cousin of the Tremaines, not otherwise identified", "para": "c05p047"},
+  {"name": "the little Syrian maiden", "who": "unknown; a girl kept at school in Beiruyt for two years, not named", "para": "c05p038"},
+  {"name": "the duke", "who": "unknown; Marion claims he is a kind of cousin of hers", "para": "c05p003"},
+  {"name": "the heiress of the McGregors", "who": "Marion's own invented heroine, inside her daydreams", "para": "c05p006"},
+  {"name": "the wicked uncle", "who": "unknown; inside the heiress fiction", "para": "c05p006"},
+  {"name": "Barton", "who": "a shopkeeper, not further identified", "para": "c05p029"},
+  {"name": "the Boneless", "who": "a figure in grandfather's story", "para": "c05p089"}
+ ],
+ "reveals": [
+  {"para": "c05p096", "what": "Barbara McGregor's old engagement to Fergus Kerr, whose ship was lost; this explains her self-sacrifice and why Mrs. Campbell is so moved"},
+  {"para": "c05p037", "what": "Marion admits to a false claim (diamonds in her watch), so her earlier boasts and suspicions are unreliable"}
+ ],
+ "knowledge": [
+  {"para": "c05p015", "who": "Uncle Alick", "act": "knows", "what": "that Mrs. Tremaine and Miss Oliver usually buy the Sunday school books"},
+  {"para": "c05p018", "who": "Uncle Alick", "act": "knows", "what": "that Mrs. Tremaine stopped the circulation of Madeline Trevor"},
+  {"para": "c05p039", "who": "the schoolgirls", "act": "learns", "what": "that Sam saw Tone (possibly) on Blue Hill"},
+  {"para": "c05p043", "who": "Laura Bryant", "act": "knows", "what": "the Blue Hill story, which she passes on"},
+  {"para": "c05p044", "who": "Kitty Tremaine", "act": "does not know", "what": "whether the man seen on Blue Hill is really Tone; she calls it maybe a mistake"},
+  {"para": "c05p067", "who": "Marion", "act": "does not know", "what": "how she could be moved to another school"},
+  {"para": "c05p074", "who": "Mrs. Campbell", "act": "does not know", "what": "what is on Michael Beaubien's mind; she only fancies he has something"},
+  {"para": "c05p075", "who": "Marion", "act": "knows", "what": "that Sam has told Michael Beaubien the Blue Hill story (a guess: 'I dare say')"},
+  {"para": "c05p096", "who": "Marion", "act": "learns", "what": "that Aunt Baby once had a love-affair with Fergus Kerr"},
+  {"para": "c05p096", "who": "Mrs. Campbell", "act": "knows", "what": "the whole story of Barbara's engagement to Fergus Kerr"}
+ ],
+ "secrets": [
+  {"para": "c05p041", "what": "Tone (if it was Tone) dodges into the bushes out of sight of Sam", "seen_by": ["Sam Bryant (briefly, then lost)"]},
+  {"para": "c05p005", "what": "Marion's private daydreams in which she is always the heroine", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c05p039", "who": "Tone Beaubien", "change": "returns (possibly) to the neighbourhood, according to a sighting"},
+  {"para": "c05p096", "who": "Fergus Kerr", "change": "is lost at sea (his vessel never heard of again)"},
+  {"para": "c05p043", "who": "Mrs. Beaubien", "change": "is to be no longer engaged to wash for the Bryants, per Laura's mother"},
+  {"para": "c05p062", "who": "Marion", "change": "may be removed from the school if no marked improvement"},
+  {"para": "c05p110", "who": "Marion's father", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c05p096", "who": "Mrs. Campbell", "of": "Barbara's engagement to Fergus Kerr", "says": "Fergus was to make one more voyage before marrying, with promotion to command a new vessel; the ship sailed and was never heard of again; Barbara settled into cheerful sacrifice"},
+  {"para": "c05p093", "who": "Mrs. Campbell", "of": "her own youth on the family farm", "says": "times were hard, the farm produced little, she had to earn her living; she expected to come home when Aunt Baby married, but after Barbara's disappointment Eiley came home to be cared for"},
+  {"para": "c05p018", "who": "Uncle Alick", "of": "the arrival of Madeline Trevor last summer", "says": "a summer visitor gave the book; it went through several hands before Mrs. Tremaine stopped it"}
+ ],
+ "threads": [
+  {"para": "c05p001", "act": "opens", "what": "Marion's resolve to ask Aunt Christian about Rachel 'and all the rest of it'"},
+  {"para": "c05p022", "act": "opens", "what": "Marion's suggestion that Aunt Christian write a Sunday school book about the schools out there"},
+  {"para": "c05p025", "act": "opens", "what": "Mrs. Campbell says she will think the book matter over"},
+  {"para": "c05p029", "act": "opens", "what": "Aunt Baby's errand list for Barton's at noon"},
+  {"para": "c05p031", "act": "opens", "what": "the olive-wood beads Mrs. Campbell must carry to Grandfather Beaubien"},
+  {"para": "c05p039", "act": "opens", "what": "whether the man on Blue Hill is Tone Beaubien"},
+  {"para": "c05p062", "act": "opens", "what": "Miss Oliver's two-month ultimatum: removal from school without marked improvement"},
+  {"para": "c05p067", "act": "opens", "what": "Marion's wish to go to another school, blocked by the cost of French lessons"},
+  {"para": "c05p074", "act": "opens", "what": "Michael Beaubien's trouble on his mind"},
+  {"para": "c05p076", "act": "opens", "what": "whether Sam is mistaken about Tone"},
+  {"para": "c05p110", "act": "opens", "what": "Marion's wish for a chance to show 'what was in me'"},
+  {"para": "c05p070", "act": "closes", "what": "Mrs. Campbell did come down to meet Marion, as she had said she would"}
+ ],
+ "unshown": [
+  {"para": "c05p026", "what": "Mrs. Campbell's journey home and the presents she brought back from Turkey"},
+  {"para": "c05p032", "what": "Tone's disgrace and earlier absence, referred to as already known"},
+  {"para": "c05p016", "what": "'Madeline Trevor' taken out of the library last summer, referred to as told"},
+  {"para": "c05p076", "what": "'our last country station' and the rough neighbours there, referred to as known"},
+  {"para": "c05p096", "what": "Barbara McGregor's love-affair with Fergus Kerr, told retrospectively and never shown"}
+ ],
+ "voice": [
+  {"who": "Marion", "traits": "girlish and self-pitying: 'Oh dear!', 'Oh what a plague', 'pettishly', 'I really will', very much talk about herself; fond of grand phrases"},
+  {"who": "Mrs. Campbell", "traits": "calm, wry and warm; homely similes (milk and molasses, bones and flesh); addresses Marion as 'Marie' and 'my lassie'; scriptural turns of phrase"},
+  {"who": "Miss Oliver", "traits": "formal and grave; long moralising sentences with rhetorical questions and triads ('time and opportunity')"},
+  {"who": "Barbara McGregor", "traits": "indulgent and protective; quick to excuse Marion ('always ready to excuse and shield her darling')"},
+  {"who": "Uncle Alick", "traits": "measured and cautious; judges books plainly ('I must confess I have my doubts')"},
+  {"who": "Kitty Tremaine", "traits": "gentle, polite and firm ('Mother is not easily scared'); light teasing"},
+  {"who": "Laura Bryant", "traits": "chatty, gossipy and eager ('I wouldn't do it', 'awful scared')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c05p010", "what": "'the work your uncle has been describing' is ambiguous: Doctor Campbell is 'grandfather' to Marion elsewhere, and 'uncle' could mean Uncle Alick"},
+  {"para": "c05p082", "what": "narrator enters Mrs. Campbell's inner thought in a Marion-POV chapter (see pov_slips)"},
+  {"para": "c05p053", "what": "narrator aside to the reader about Rabat-Lookoom ('For the benefit of such unfortunate people...') breaks the scene"}
+ ]}

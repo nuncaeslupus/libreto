@@ -2,6 +2,7 @@
 
 usage: python3 meta.py <workdir> cast        -> cast-input.json
        python3 meta.py <workdir> dossiers    -> dossiers/*.md, sweep-batches.json (needs resolution.json)
+       python3 meta.py <workdir> pairs       -> pairs.md: passages to set side by side (needs structure/)
 """
 import json, re, sys
 from collections import defaultdict
@@ -58,6 +59,40 @@ def owner(subject, scene, bych, byname):
     return None
 
 
+def mentioned(text, byname, common):
+    """Entities named in a claim's text: 'X killed Y' must reach Y's dossier too."""
+    low = text.lower()
+    words = set(re.findall(r"\w{4,}", low))
+    hits = {eid for key, eid in byname.items()
+            if (key in words and key not in common) or (" " in key and len(key) > 6 and key in low)}
+    return hits
+
+
+def echoes(lines, names, rare, most=3):
+    """Rare words shared by claims of different entities in different chapters, with the rows.
+    The sweep reads one dossier at a time; an object described under its owner in one chapter
+    and under the room in another only meets here."""
+    by, rows = defaultdict(set), {}
+    for eid, rs in lines.items():
+        if eid == "tiempo-y-cifras":
+            continue
+        for r in rs:
+            if r.endswith(")") and "(sobre: " in r:
+                continue  # a copy under a mentioned entity, already compared there
+            para = r.split(" | ")[0]
+            rows[para, eid] = r
+            for st in stems(r.split(" | ")[1]) & rare:
+                by[st].add((para, eid))
+    out, seen = [], set()
+    for st, hits in sorted(by.items()):
+        paras = frozenset(p for p, _ in hits)
+        if 2 <= len(paras) <= most and len({p[:3] for p in paras}) > 1 and len({e for _, e in hits}) > 1 \
+                and paras not in seen:
+            seen.add(paras)
+            out.append(f"### {st}…\n" + "\n".join(f"{rows[h]} [{names.get(h[1], h[1])}]" for h in sorted(hits)))
+    return "\n\n".join(out)
+
+
 def relational(name):
     """'la madre de X' describes someone by X; 'María de la Cruz' is a name."""
     return bool(REL.search(name)) and name[:1].islower()
@@ -81,6 +116,13 @@ def dossiers(work):
             byname.setdefault(w, next(iter(ids)))
     lines = defaultdict(list)
     unresolved = 0
+    freq = defaultdict(int)  # a name word found in many claims ("casa", "señor") links nothing
+    for ch in chapters(work):
+        for c in ch["claims"]:
+            for w in set(re.findall(r"\w{4,}", c["text"].lower())):
+                freq[w] += 1
+    total = sum(len(ch["claims"]) for ch in chapters(work)) or 1
+    mention_common = {w for w, n in freq.items() if n > total / 100}
     for ch in chapters(work):
         for c in ch["claims"]:
             eid = who.get((ch["scene"], c["subject"]))
@@ -90,8 +132,9 @@ def dossiers(work):
             said = "" if c.get("said_by") in (None, "", "narrator", "narrador") else f" [dice: {c['said_by']}]"
             row = f"{c['para']} | {c['text']} | «{c.get('quote', '')}»{said}"
             lines[eid].append(row)
-            other = owner(c["subject"], ch["scene"], bych, byname)  # "the wife of X": X must see it too
-            if other and other != eid:
+            others = {owner(c["subject"], ch["scene"], bych, byname)}  # "the wife of X": X must see it too
+            others |= mentioned(c["text"] + " " + c.get("quote", ""), byname, mention_common)  # "X killed Y": Y too
+            for other in sorted(o for o in others if o and o != eid):
                 lines[other].append(f"{row} (sobre: {c['subject']})")
             if c.get("kind") in ("time", "count"):
                 lines["tiempo-y-cifras"].append(f"{row} ({c['subject']})")
@@ -111,6 +154,12 @@ def dossiers(work):
         head = ("## Same topic in different chapters (compare these first)\n" + "\n".join(same) + "\n\n## All claims\n") if same else ""
         text = f"# {names.get(eid, eid)}\n\n" + head + "\n".join(rows) + "\n"
         (d / f"{eid}.md").write_text(text, encoding="utf-8"); sizes[eid] = len(text)
+    rare = {st for st, n in count.items() if n <= 3}
+    allnames = set().union(*(stems(n) for n in names.values())) if names else set()
+    echo = echoes(lines, names, rare - allnames)  # one thing told in two places under two entities
+    if echo:
+        text = "# Mismo detalle bajo entidades distintas (compare these first)\n\n" + echo
+        (d / "mismo-detalle.md").write_text(text, encoding="utf-8"); sizes["mismo-detalle"] = len(text)
     batches, cur, n = [], [], 0
     for eid in sorted(sizes, key=sizes.get, reverse=True):
         if cur and n + sizes[eid] > BATCH:
@@ -120,5 +169,60 @@ def dossiers(work):
     (work / "sweep-batches.json").write_text(json.dumps(batches, indent=0), encoding="utf-8")
     print("dossiers", len(lines), "unresolved claims", unresolved, "batches", len(batches), "chars", sum(sizes.values()))
 
+def pairs(work, most=4):
+    """Code finds the passages the story step must compare: what follows a change of state,
+    where a secret shows up again, what scene a retelling retells. No word lists: rarity only."""
+    paras = {}
+    for f in sorted((work / "book").glob("ch*.txt")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            m = re.match(r"\[(c\d+p\d+)\]\s*(.*)", line)
+            if m: paras[m.group(1)] = m.group(2)
+    low = {p: t.lower() for p, t in paras.items()}
+    pst = {p: stems(t) for p, t in paras.items()}
+    df = defaultdict(int)
+    for ss in pst.values():
+        for st in ss: df[st] += 1
+    rare = {st for st, n in df.items() if n <= max(3, len(paras) // 100)}  # in at most 1% of paragraphs
+    def name_word(who):  # the rarest word of a name finds it ("Aunt Eugenia" -> "eugenia")
+        ws = [w for w in re.findall(r"[^\W\d_]{4,}", who.lower())]
+        hits = {w: sum(w in t for t in low.values()) for w in ws}
+        ws = [w for w in ws if hits[w]]
+        return min(ws, key=hits.get) if ws else None
+    def short(p, keys):  # the words around the first match, not the paragraph's start
+        t = paras[p]
+        if len(t) <= 240: return t
+        i = min((low[p].find(k) for k in keys if low[p].find(k) >= 0), default=0)
+        a = max(0, i - 100)
+        return ("…" if a else "") + t[a:a + 240] + "…"
+    def near(ref, keys, later, need=2):
+        cand = [(len(keys & pst[p]), p) for p in paras if (p > ref if later else p < ref)]
+        return [p for n, p in sorted(cand, key=lambda x: (-x[0], x[1])) if n >= need][:most]
+    out = {"state": [], "secret": [], "recall": []}
+    for f in sorted((work / "structure").glob("ch*.json")):
+        s = json.loads(f.read_text(encoding="utf-8"))
+        for x in s.get("states", []):
+            w = name_word(x.get("who", ""))
+            if not w or x.get("para") not in paras: continue
+            later = [p for p in paras if p > x["para"] and w in low[p]][:most]
+            if later:
+                out["state"].append(f"{x['para']} {x['who']}: {x['change']}\n" + "\n".join(f"  {p} {short(p, [w])}" for p in later))
+        for x in s.get("secrets", []):
+            if x.get("para") not in paras: continue
+            keys = stems(x["what"]) & rare
+            later = near(x["para"], keys, True)
+            if later:
+                out["secret"].append(f"{x['para']} {x['what']} (seen by: {', '.join(x.get('seen_by', [])) or 'nobody'})\n" + "\n".join(f"  {p} {short(p, keys)}" for p in later))
+        for x in s.get("recalls", []):
+            if x.get("para") not in paras: continue
+            keys = stems(x.get("of", "") + " " + x.get("says", "")) & rare
+            earlier = near(x["para"], keys, False)
+            if earlier:
+                out["recall"].append(f"{x['para']} {x['who']} retells {x['of']}: {x['says']}\n" + "\n".join(f"  {p} {short(p, keys)}" for p in earlier))
+    head = {"state": "After a change (does a later passage ignore it?)", "secret": "A secret shows up again (does someone know it who was not there and was not told?)",
+            "recall": "A retelling and the scene it retells (do they agree?)"}
+    text = "".join(f"## {head[k]}\n\n" + "\n\n".join(v) + "\n\n" for k, v in out.items() if v)
+    (work / "pairs.md").write_text(text, encoding="utf-8")
+    print("pairs", {k: len(v) for k, v in out.items()}, "chars", len(text))
+
 if __name__ == "__main__":
-    {"cast": cast, "dossiers": dossiers}[sys.argv[2]](Path(sys.argv[1]))
+    {"cast": cast, "dossiers": dossiers, "pairs": pairs}[sys.argv[2]](Path(sys.argv[1]))

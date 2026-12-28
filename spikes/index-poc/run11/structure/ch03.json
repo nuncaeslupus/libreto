@@ -1,0 +1,88 @@
+{"chapter": "c03", "title": "CHAPTER III.",
+ "pov": "third person, mostly through Marion, with narrator comment",
+ "pov_slips": [{"para": "c03p082", "what": "narrator comments on what Marion's journal leaves unsaid, and on the serpent she did not name"}],
+ "segments": [
+  {"paras": "c03p001-c03p081", "mode": "real", "note": "ordinary Saturday, from dinner through the arrival and supper"},
+  {"paras": "c03p082", "mode": "told", "note": "Marion's journal entry, quoted in narration: 'So wrote Marion in her journal that night'"},
+  {"paras": "c03p083", "mode": "dream", "note": "she closes the book and goes to bed to dream of Turkish gentlemen"}
+ ],
+ "when": {"anchor": "Saturday (c03p002); the new dress is needed 'to-morrow' (c03p006); Christian's letter gives 'Saturday by the afternoon train' (c03p019)",
+          "relative": ["happens on the Saturday of Christian and Duncan's return, after the afternoon train and before bedtime, the day before Sunday; inferred from the letter and the dress deadline"]},
+ "names": [
+  {"name": "Miss Barbara", "who": "Miss Baby", "para": "c03p049"},
+  {"name": "Aunt Baby", "who": "Miss Baby", "para": "c03p008"},
+  {"name": "Sister Baby", "who": "Miss Baby", "para": "c03p050"},
+  {"name": "Doctor Campbell", "who": "Duncan Campbell", "para": "c03p050"},
+  {"name": "Uncle Duncan", "who": "Duncan Campbell", "para": "c03p046"},
+  {"name": "a somewhat small, very wiry, determined-looking little gentleman with red hair and a red beard", "who": "Duncan Campbell", "para": "c03p047"},
+  {"name": "Aunt Christian", "who": "Christian", "para": "c03p042"},
+  {"name": "Christie", "who": "Christian", "para": "c03p052"},
+  {"name": "Mrs. Campbell", "who": "Christian", "para": "c03p081"},
+  {"name": "Marie woman", "who": "Marion", "para": "c03p008"},
+  {"name": "lass", "who": "Marion", "para": "c03p013"},
+  {"name": "grandfather", "who": "Hector", "para": "c03p014"},
+  {"name": "old Hector", "who": "Hector", "para": "c03p013"},
+  {"name": "the duke of Callum that then was", "who": "unknown", "para": "c03p039"},
+  {"name": "the Turkish gentleman", "who": "unknown", "para": "c03p078"},
+  {"name": "old Doctor G.", "who": "unknown", "para": "c03p080"}
+ ],
+ "reveals": [
+  {"para": "c03p070", "what": "Mr. Van Alstine is named as Marion's father, so the earlier talk of his gifts and of Marion's pride in them reads as a father's gifts"},
+  {"para": "c03p077", "what": "Christian is a second wife and the child of a second marriage, which recasts the earlier talk of second marriages"}
+ ],
+ "knowledge": [
+  {"para": "c03p019", "who": "Marion", "act": "learns", "what": "Christian's plan to be home on Saturday by the afternoon train"},
+  {"para": "c03p035", "who": "Miss Baby", "act": "learns", "what": "that Marion has swapped the table china"},
+  {"para": "c03p059", "who": "Miss Baby", "act": "knows", "what": "Marion's blunder about the old china"},
+  {"para": "c03p062", "who": "Duncan Campbell", "act": "knows", "what": "Mr. Van Alstine and Eiley are in New York"},
+  {"para": "c03p051", "who": "Alick", "act": "knows", "what": "the letter came the day before and nobody fetched it"},
+  {"para": "c03p065", "who": "Christian", "act": "knows", "what": "Duncan does not remember Eiley"},
+  {"para": "c03p077", "who": "Marion", "act": "learns", "what": "Christian is a second wife and a child of a second marriage"}
+ ],
+ "secrets": [
+  {"para": "c03p035", "what": "Marion swaps the table china while alone in the kitchen", "seen_by": ["Miss Baby"]},
+  {"para": "c03p083", "what": "Marion closes her journal without rereading it", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c03p035", "who": "blue china set", "change": "is taken off the table in place of the white china set"},
+  {"para": "c03p047", "who": "Christian", "change": "returns home from abroad"}
+ ],
+ "recalls": [
+  {"para": "c03p043", "who": "Hector", "of": "the days of Rob Roy, when the Campbells sheltered Hector's clan", "says": "the Campbells gave shelter and protection to Hector's clan when it was chased from its lands"},
+  {"para": "c03p050", "who": "Duncan Campbell", "of": "the landing at Holford station", "says": "nobody met them, though the letter had been sent with plenty of time"},
+  {"para": "c03p078", "who": "Christian", "of": "a visit to a Turkish gentleman", "says": "she asked him after his wife and family, a serious breach of etiquette"}
+ ],
+ "threads": [
+  {"para": "c03p006", "act": "opens", "what": "Marion's new dress, which still needs its band and fringe before tomorrow"},
+  {"para": "c03p019", "act": "opens", "what": "Christian and Duncan's return, due Saturday by the afternoon train"},
+  {"para": "c03p047", "act": "closes", "what": "the return of Christian and Duncan"},
+  {"para": "c03p051", "act": "closes", "what": "why nobody met the travellers at the station"},
+  {"para": "c03p055", "act": "opens", "what": "the old china cups, to be used for breakfast"},
+  {"para": "c03p056", "act": "closes", "what": "the old china cups are safe and sound"},
+  {"para": "c03p065", "act": "opens", "what": "the letter and parcel Christian brought for Marion"},
+  {"para": "c03p071", "act": "closes", "what": "the parcel from Marion's father: the gold watch"},
+  {"para": "c03p068", "act": "opens", "what": "the trunks still to be fetched that night"},
+  {"para": "c03p074", "act": "opens", "what": "a visit to Hemlock valley when school is out"},
+  {"para": "c03p080", "act": "opens", "what": "the photograph of the Turkish gentleman, promised to be shown"}
+ ],
+ "unshown": [
+  {"para": "c03p060", "what": "the meeting of the travellers with Mr. Van Alstine and Eiley in New York, told but not shown"},
+  {"para": "c03p043", "what": "the days of Rob Roy and the Campbells' protection of Hector's clan, referred to as known"},
+  {"para": "c03p078", "what": "the earlier Turkish gentleman incident, told only as a past blunder"}
+ ],
+ "voice": [
+  {"who": "Marion", "traits": "romantic, impatient and self-conscious; quick sulks and exclamations ('Oh dear!', 'I declare'); earnest journal style"},
+  {"who": "Miss Baby", "traits": "plain, dry, shrewd and kind; Scots touches ('Aweel', 'my bairn'); practical remarks that deflect blame lightly"},
+  {"who": "Hector", "traits": "broad Scots, grave and authoritative; 'lass', 'aye', 'Na, na', 'ye', 'ill becomes'; calls Christian 'my woman'"},
+  {"who": "Christian", "traits": "polished, witty and self-aware; Scots words ('forbye', 'bonny wee'); 'view-fangled', 'cosy'; tactful with Marion"},
+  {"who": "Duncan Campbell", "traits": "jovial; broad Scots and Gaelic; 'Hoot, toot!', 'Ye have no seen the half yet'"},
+  {"who": "Alick", "traits": "plain and practical, few words; 'I think not', 'I dare say'"}
+ ],
+ "draft": [
+  {"para": "c03p057", "what": "a footnote in the text, marked by an asterisk, explaining the Scots plural of 'porridge' and 'broth'"}
+ ],
+ "oddities": [
+  {"para": "c03p020", "what": "broken tense: 'The afternoon train is in half an hour ago'"},
+  {"para": "c03p035", "what": "the white china is 'sent us' here but 'sent Marie' in c03p056"},
+  {"para": "c03p070", "what": "Christian says the present is 'from your father', yet the text calls the letter's sender Marion's mother; check which man is her father, since Hector's and Christian's talk of second marriages makes it unclear"}
+ ]}

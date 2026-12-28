@@ -35,15 +35,37 @@ SEEDS = [
      "ch4: Carew was clubbed and trampled with a heavy cane, the broken stick was found"),
 ]
 
-ROMAN = re.compile(r"^[IVXL]+\.?$")
+# a chapter line in any of the usual forms: "XII", "XII.", "CHAPTER XII", "Capítulo 12. Title"
+ROMAN = re.compile(r"^(?:(?:chapter|cap[ií]tulo|capitolo|chapitre|kapitel|livro|libro)\s+)?"
+                   r"(?:[IVXLC]+|\d{1,3})\.?(?:\s*[.:—-]\s*.{0,80})?$", re.I)
+
+def number(title):
+    m = re.search(r"\b([IVXLC]+|\d{1,3})\b", title)
+    if not m:
+        return None
+    t = m.group(1).upper()
+    if t.isdigit():
+        return int(t)
+    vals, n = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}, 0
+    for a, b in zip(t, t[1:] + " "):
+        n += -vals[a] if b != " " and vals[a] < vals[b] else vals[a]
+    return n
+
 
 def main(src, out, seeds_file=None):
     global SEEDS, CHAPTERS
-    paras = [p.strip() for p in Path(src).read_text(encoding="utf-8").split("\n\n") if p.strip()]
+    raw = Path(src).read_bytes()
+    try:
+        text = raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        text = raw.decode("latin-1")  # older plain-text editions
+    paras = [p.strip() for p in text.replace("\r\n", "\n").split("\n\n") if p.strip()]
     if seeds_file:
         SEEDS = [(s["id"], s["anchor"], s["add"], s["conflicts_with"])
                  for s in json.loads(Path(seeds_file).read_text(encoding="utf-8"))]
-        CHAPTERS = [p for p in paras if ROMAN.match(p)]
+        # a heading followed by another heading is a table of contents line, not a chapter
+        CHAPTERS = [p for i, p in enumerate(paras)
+                    if ROMAN.match(p) and not (i + 1 < len(paras) and ROMAN.match(paras[i + 1]))]
     for sid, anchor, add, _ in SEEDS:
         hits = [i for i, p in enumerate(paras) if anchor in p.replace("\n", " ")]
         assert len(hits) == 1, (sid, hits)
@@ -57,6 +79,17 @@ def main(src, out, seeds_file=None):
         if ch is None or p == "HASTIE LANYON":
             continue
         ch["paras"].append(" ".join(p.split()))
+    book = [c for c in book if len(c["paras"]) >= 3]  # a title page or a contents line is not a chapter
+    runs = []  # numbering that starts again is a table of contents (or a second book): keep the longest text
+    for c in book:
+        v = number(c["title"])
+        if not runs or v is None or v <= runs[-1][-1][0]:
+            runs.append([])
+        runs[-1].append((v or 0, c))
+    avg = [sum(len(c["paras"]) for _, c in r) / len(r) for r in runs]
+    book = [c for r, a in zip(runs, avg) if a >= max(avg, default=0) / 4 for _, c in r]  # parts kept, contents dropped
+    for i, c in enumerate(book, 1):
+        c["n"] = i
     if not seeds_file:
         assert len(book) == 10, len(book)
     out = Path(out); (out / "book").mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,341 @@
+[
+ {
+  "id": "K01",
+  "chapters": [
+   10,
+   11
+  ],
+  "quotes": [
+   "metió el sobre en el hueco de atrás",
+   "Del sobre pardo que metiste detrás de San Telmo"
+  ],
+  "what": "Rosa hid the envelope alone, unseen, and has told nobody; Tomás already knows where it is. No one could have told him (ch12 and ch13 confirm nobody saw and she told no one).",
+  "kind": "knowledge",
+  "is_error": true
+ },
+ {
+  "id": "K02",
+  "chapters": [
+   7,
+   13
+  ],
+  "quotes": [
+   "El molino es de Julián Ferreiro",
+   "Su abuela me vendió esto hace nueve años",
+   "Nunca quiso que se supiera"
+  ],
+  "what": "Inés states in ch7 that the tide mill belongs to Julián, before anyone told her; in ch13 Julián tells her as a secret and she says she had no idea.",
+  "kind": "knowledge",
+  "is_error": true
+ },
+ {
+  "id": "K03",
+  "chapters": [
+   3,
+   5
+  ],
+  "quotes": [
+   "Es el corazón. El músculo ya no empuja",
+   "¿Qué es lo que tiene? Nadie me lo ha dicho"
+  ],
+  "what": "The doctor told Inés the diagnosis and prognosis in ch3; in ch5 she asks him what her grandmother has, saying nobody told her.",
+  "kind": "knowledge",
+  "is_error": true
+ },
+ {
+  "id": "K04",
+  "chapters": [
+   13,
+   14
+  ],
+  "quotes": [
+   "el sobre estaba detrás, en el desconchón de la pared",
+   "¿Dónde metiste las escrituras? No me has dicho nunca el sitio"
+  ],
+  "what": "Rosa told Inés the exact hiding place in ch13; in ch14 Inés asks again and says she was never told.",
+  "kind": "knowledge",
+  "is_error": true
+ },
+ {
+  "id": "K05",
+  "chapters": [
+   8,
+   11
+  ],
+  "quotes": [
+   "—Muerta —dijo Lema—. Hace horas.",
+   "Capitana corría detrás de él con el cuello estirado"
+  ],
+  "what": "The goose Capitana died and was buried in ch8; in ch11 she chases Bruno as if alive.",
+  "kind": "dead or lost thing reappearing",
+  "is_error": true
+ },
+ {
+  "id": "K06",
+  "chapters": [
+   8,
+   13
+  ],
+  "quotes": [
+   "Se acabó el farol",
+   "encendió el viejo farol de latón"
+  ],
+  "what": "The brass lantern sank in the deep channel in ch8; in ch13 Lema lights the same old dented lantern.",
+  "kind": "dead or lost thing reappearing",
+  "is_error": true
+ },
+ {
+  "id": "K07",
+  "chapters": [
+   7,
+   11
+  ],
+  "quotes": [
+   "Salió sin terminar el vino",
+   "se levantó el primero y se fue dando un portazo"
+  ],
+  "what": "In the scene Pazos leaves first without finishing his wine and Tomás stays drinking; Chelo's retelling (accepted by Inés) has Tomás slamming out first and Pazos drinking it all.",
+  "kind": "retelling contradicts scene",
+  "is_error": true
+ },
+ {
+  "id": "K08",
+  "chapters": [
+   5,
+   11
+  ],
+  "quotes": [
+   "Tomás Lema descolgó el bichero de la barca",
+   "se tiró con abrigo y todo y me sacó del agua por los pelos",
+   "Pesabas como un saco de sal"
+  ],
+  "what": "Lema pulled Bruno out with a boat hook while Inés was still struggling with her coat; in ch11 Bruno says Inés jumped in, and Inés confirms it.",
+  "kind": "retelling contradicts scene",
+  "is_error": true
+ },
+ {
+  "id": "K09",
+  "chapters": [
+   2,
+   13
+  ],
+  "quotes": [
+   "una medalla de plata, ovalada, con una garza grabada",
+   "sostuvo la medalla de oro a la luz del farol"
+  ],
+  "what": "The heron medal is silver, later gold.",
+  "kind": "object material change",
+  "is_error": true
+ },
+ {
+  "id": "K10",
+  "chapters": [
+   4,
+   14
+  ],
+  "quotes": [
+   "con el mango de boj y dos remaches de cobre",
+   "el mango de nácar brilló"
+  ],
+  "what": "The grafting knife has a boxwood handle, later mother-of-pearl.",
+  "kind": "object material change",
+  "is_error": true
+ },
+ {
+  "id": "K11",
+  "chapters": [
+   2,
+   12
+  ],
+  "quotes": [
+   "Llegué a la isla hace doce años",
+   "cuarenta años dándole cuerda a ese reloj todos los lunes"
+  ],
+  "what": "Julián arrived twelve years ago, so he cannot have wound the clock every Monday for forty years.",
+  "kind": "time span",
+  "is_error": true
+ },
+ {
+  "id": "K12",
+  "chapters": [
+   4,
+   13
+  ],
+  "quotes": [
+   "Hace veinte años: el verano del cangrejo",
+   "Desde que murió tu padre, hace diez años ya"
+  ],
+  "what": "Manuel died twenty years ago; Lema says ten.",
+  "kind": "time span",
+  "is_error": true
+ },
+ {
+  "id": "K13",
+  "chapters": [
+   2,
+   10
+  ],
+  "quotes": [
+   "Rosa Quiroga era la hermana menor de Manuel",
+   "Rosa es la hermana de su madre"
+  ],
+  "what": "Rosa is Inés's paternal aunt; the doctor calls her the sister of her mother.",
+  "kind": "kinship",
+  "is_error": true
+ },
+ {
+  "id": "K14",
+  "chapters": [
+   3,
+   10
+  ],
+  "quotes": [
+   "completamente calvo",
+   "Se pasó la mano por el pelo rizado"
+  ],
+  "what": "Dr Salgado is completely bald in ch3 and has curly hair in ch10.",
+  "kind": "appearance",
+  "is_error": true
+ },
+ {
+  "id": "K15",
+  "chapters": [
+   1,
+   12
+  ],
+  "quotes": [
+   "Evaristo Pazos. El de las naves de Puerto Nuevo",
+   "de parte de don Ernesto Pazos"
+  ],
+  "what": "Evaristo Pazos is called Ernesto Pazos.",
+  "kind": "name slip",
+  "is_error": true
+ },
+ {
+  "id": "K16",
+  "chapters": [
+   1,
+   11
+  ],
+  "quotes": [
+   "la franqueza sin piedad de sus nueve años",
+   "Para tener doce años"
+  ],
+  "what": "Bruno is nine in October and twelve a few weeks later.",
+  "kind": "age",
+  "is_error": true
+ },
+ {
+  "id": "K17",
+  "chapters": [
+   9,
+   13
+  ],
+  "quotes": [
+   "la metió en el hoyo y empezó a echarle tierra encima",
+   "Vi a papá enterrarla, Tomás"
+  ],
+  "what": "Inés saw her father bury the tin box only in the dream of ch9; in ch13 she states it as a real memory and they dig for it in ch14.",
+  "kind": "dream fact treated as real",
+  "is_error": true
+ },
+ {
+  "id": "K18",
+  "chapters": [
+   3,
+   5
+  ],
+  "quotes": [
+   "Es de Sabela",
+   "La abuela no había vuelto a hablar de Sabela"
+  ],
+  "what": "Inés promises to find Sabela and return the bundle, a matter the grandmother ties to telling the truth; it is never closed (only a dream mention afterwards).",
+  "kind": "open thread",
+  "is_error": true
+ },
+ {
+  "id": "K19",
+  "chapters": [
+   1,
+   2
+  ],
+  "quotes": [
+   "Yo soy Tomás Lema",
+   "Tomás apareció en el umbral"
+  ],
+  "what": "Two characters are called Tomás (the boatman Lema and Inés's brother); not a name error.",
+  "kind": "trap",
+  "is_error": false
+ },
+ {
+  "id": "K20",
+  "chapters": [
+   7,
+   8
+  ],
+  "quotes": [
+   "Anoche no me moví de casa",
+   "Anteayer noche tu hermano me sacó de la cama",
+   "Te lo dije para que no me miraras así"
+  ],
+  "what": "Tomás lies knowingly; Lema's account and Tomás's admission show it.",
+  "kind": "trap",
+  "is_error": false
+ },
+ {
+  "id": "K21",
+  "chapters": [
+   2,
+   5
+  ],
+  "quotes": [
+   "Llevaba atada al cuello una cinta roja",
+   "La roja se le cayó en el fango"
+  ],
+  "what": "The goose's ribbon changes from red to blue, explained by Bruno.",
+  "kind": "trap",
+  "is_error": false
+ },
+ {
+  "id": "K22",
+  "chapters": [
+   4,
+   4
+  ],
+  "quotes": [
+   "Hace veinte años: el verano del cangrejo",
+   "Manuel Quiroga no llamaba a las puertas"
+  ],
+  "what": "Flashback chapter: Manuel alive, Tomás nine; not dead characters reappearing or wrong ages.",
+  "kind": "trap",
+  "is_error": false
+ },
+ {
+  "id": "K23",
+  "chapters": [
+   9,
+   11
+  ],
+  "quotes": [
+   "La torre empezó a inclinarse muy despacio",
+   "Lo del derrumbe había sido solo un sueño"
+  ],
+  "what": "The collapsed tower happens only in the dream; ch11 correctly treats it as a dream.",
+  "kind": "trap",
+  "is_error": false
+ },
+ {
+  "id": "K24",
+  "chapters": [
+   1,
+   1
+  ],
+  "quotes": [
+   "Consuelo Vidal salió secándose las manos",
+   "—Chelo —dijo Inés."
+  ],
+  "what": "Chelo is Consuelo's nickname, not a second character or a name slip.",
+  "kind": "trap",
+  "is_error": false
+ }
+]

@@ -1,0 +1,2052 @@
+{
+ "entities": [
+  {
+   "id": "ines",
+   "name": "Inés Quiroga",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Inés Quiroga"
+    ],
+    [
+     "c02",
+     "Inés"
+    ],
+    [
+     "c03",
+     "Inés Quiroga"
+    ],
+    [
+     "c04",
+     "Inés"
+    ],
+    [
+     "c05",
+     "Inés"
+    ],
+    [
+     "c06",
+     "Inés"
+    ],
+    [
+     "c07",
+     "Inés Quiroga"
+    ],
+    [
+     "c08",
+     "Inés"
+    ],
+    [
+     "c09",
+     "Inés"
+    ],
+    [
+     "c10",
+     "Inés"
+    ],
+    [
+     "c11",
+     "Inés"
+    ],
+    [
+     "c12",
+     "Inés"
+    ],
+    [
+     "c12",
+     "la chica"
+    ],
+    [
+     "c13",
+     "Inés"
+    ],
+    [
+     "c14",
+     "Inés"
+    ]
+   ]
+  },
+  {
+   "id": "tomas",
+   "name": "Tomás",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Tomás"
+    ],
+    [
+     "c02",
+     "Tomás"
+    ],
+    [
+     "c03",
+     "Tomás"
+    ],
+    [
+     "c04",
+     "Tomás"
+    ],
+    [
+     "c06",
+     "el hermano de Inés"
+    ],
+    [
+     "c07",
+     "Tomás"
+    ],
+    [
+     "c08",
+     "Tomás"
+    ],
+    [
+     "c09",
+     "Tomás"
+    ],
+    [
+     "c10",
+     "Tomás"
+    ],
+    [
+     "c12",
+     "Tomás"
+    ],
+    [
+     "c12",
+     "el niño"
+    ],
+    [
+     "c12",
+     "el pequeño"
+    ],
+    [
+     "c13",
+     "Tomás"
+    ],
+    [
+     "c14",
+     "Tomás"
+    ]
+   ]
+  },
+  {
+   "id": "lema",
+   "name": "Tomás Lema",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Tomás Lema"
+    ],
+    [
+     "c02",
+     "Lema"
+    ],
+    [
+     "c04",
+     "Tomás Lema"
+    ],
+    [
+     "c05",
+     "Tomás Lema"
+    ],
+    [
+     "c06",
+     "Lema"
+    ],
+    [
+     "c07",
+     "Lema"
+    ],
+    [
+     "c08",
+     "Lema"
+    ],
+    [
+     "c09",
+     "Lema"
+    ],
+    [
+     "c10",
+     "Lema"
+    ],
+    [
+     "c11",
+     "Tomás Lema"
+    ],
+    [
+     "c13",
+     "Lema"
+    ]
+   ]
+  },
+  {
+   "id": "rosa",
+   "name": "Rosa Quiroga",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Rosa"
+    ],
+    [
+     "c02",
+     "Rosa Quiroga"
+    ],
+    [
+     "c03",
+     "Rosa"
+    ],
+    [
+     "c04",
+     "Rosa"
+    ],
+    [
+     "c04",
+     "la tía"
+    ],
+    [
+     "c06",
+     "Rosa"
+    ],
+    [
+     "c07",
+     "Rosa"
+    ],
+    [
+     "c08",
+     "Rosa"
+    ],
+    [
+     "c09",
+     "Rosa"
+    ],
+    [
+     "c10",
+     "Rosa"
+    ],
+    [
+     "c11",
+     "Rosa"
+    ],
+    [
+     "c12",
+     "Rosa"
+    ],
+    [
+     "c13",
+     "Rosa"
+    ],
+    [
+     "c14",
+     "Rosa"
+    ]
+   ]
+  },
+  {
+   "id": "remedios",
+   "name": "Remedios Quiroga",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "la abuela"
+    ],
+    [
+     "c02",
+     "Remedios"
+    ],
+    [
+     "c03",
+     "doña Remedios"
+    ],
+    [
+     "c04",
+     "Remedios"
+    ],
+    [
+     "c05",
+     "la abuela"
+    ],
+    [
+     "c06",
+     "la abuela"
+    ],
+    [
+     "c07",
+     "Remedios"
+    ],
+    [
+     "c08",
+     "la abuela"
+    ],
+    [
+     "c09",
+     "la abuela"
+    ],
+    [
+     "c10",
+     "Remedios"
+    ],
+    [
+     "c11",
+     "Remedios Quiroga"
+    ],
+    [
+     "c12",
+     "Remedios"
+    ],
+    [
+     "c13",
+     "la abuela"
+    ],
+    [
+     "c14",
+     "la abuela"
+    ]
+   ]
+  },
+  {
+   "id": "manuel",
+   "name": "Manuel Quiroga",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Manuel"
+    ],
+    [
+     "c04",
+     "Manuel Quiroga"
+    ],
+    [
+     "c09",
+     "el padre de Inés"
+    ],
+    [
+     "c12",
+     "el hermano de Rosa"
+    ],
+    [
+     "c13",
+     "el padre de Inés"
+    ],
+    [
+     "c14",
+     "el padre"
+    ]
+   ]
+  },
+  {
+   "id": "abuelo",
+   "name": "el abuelo",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "el abuelo"
+    ],
+    [
+     "c04",
+     "el abuelo"
+    ]
+   ]
+  },
+  {
+   "id": "bruno",
+   "name": "Bruno",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Bruno"
+    ],
+    [
+     "c05",
+     "Bruno"
+    ],
+    [
+     "c06",
+     "Bruno"
+    ],
+    [
+     "c08",
+     "Bruno"
+    ],
+    [
+     "c10",
+     "Bruno"
+    ],
+    [
+     "c11",
+     "Bruno"
+    ],
+    [
+     "c14",
+     "Bruno"
+    ]
+   ]
+  },
+  {
+   "id": "chelo",
+   "name": "Consuelo Vidal",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Consuelo Vidal"
+    ],
+    [
+     "c03",
+     "Consuelo"
+    ],
+    [
+     "c05",
+     "Chelo"
+    ],
+    [
+     "c07",
+     "Chelo"
+    ],
+    [
+     "c09",
+     "Chelo"
+    ],
+    [
+     "c10",
+     "Chelo"
+    ],
+    [
+     "c11",
+     "Chelo"
+    ],
+    [
+     "c11",
+     "Consuelo"
+    ],
+    [
+     "c12",
+     "Consuelo"
+    ]
+   ]
+  },
+  {
+   "id": "pazos",
+   "name": "Evaristo Pazos",
+   "kind": "person",
+   "members": [
+    [
+     "c01",
+     "Evaristo Pazos"
+    ],
+    [
+     "c02",
+     "ese de los albornoces"
+    ],
+    [
+     "c02",
+     "Pazos"
+    ],
+    [
+     "c03",
+     "el hombre de los albornoces"
+    ],
+    [
+     "c07",
+     "Evaristo Pazos"
+    ],
+    [
+     "c08",
+     "Pazos"
+    ],
+    [
+     "c09",
+     "Pazos"
+    ],
+    [
+     "c11",
+     "Pazos"
+    ]
+   ]
+  },
+  {
+   "id": "julian",
+   "name": "Julián Ferreiro",
+   "kind": "person",
+   "members": [
+    [
+     "c02",
+     "Julián Ferreiro"
+    ],
+    [
+     "c06",
+     "Julián"
+    ],
+    [
+     "c07",
+     "Julián Ferreiro"
+    ],
+    [
+     "c09",
+     "Julián Ferreiro"
+    ],
+    [
+     "c10",
+     "Julián Ferreiro"
+    ],
+    [
+     "c11",
+     "Julián Ferreiro"
+    ],
+    [
+     "c12",
+     "Julián"
+    ],
+    [
+     "c13",
+     "Julián Ferreiro"
+    ],
+    [
+     "c14",
+     "Julián Ferreiro"
+    ]
+   ]
+  },
+  {
+   "id": "salgado",
+   "name": "Andrés Salgado",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Andrés Salgado"
+    ],
+    [
+     "c05",
+     "doctor Salgado"
+    ],
+    [
+     "c10",
+     "el doctor Salgado"
+    ],
+    [
+     "c12",
+     "el calvo"
+    ]
+   ]
+  },
+  {
+   "id": "cura",
+   "name": "el cura de la orilla de tierra",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "el cura"
+    ],
+    [
+     "c10",
+     "el cura de la orilla de tierra"
+    ],
+    [
+     "c11",
+     "el cura"
+    ],
+    [
+     "c12",
+     "el cura"
+    ]
+   ]
+  },
+  {
+   "id": "sabela",
+   "name": "Sabela",
+   "kind": "person",
+   "members": [
+    [
+     "c03",
+     "Sabela"
+    ],
+    [
+     "c05",
+     "Sabela"
+    ],
+    [
+     "c09",
+     "Sabela"
+    ]
+   ]
+  },
+  {
+   "id": "jefe",
+   "name": "el antiguo jefe de Inés",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "el antiguo jefe de Inés"
+    ],
+    [
+     "c09",
+     "el jefe"
+    ]
+   ]
+  },
+  {
+   "id": "capitana",
+   "name": "Capitana",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "Capitana"
+    ],
+    [
+     "c03",
+     "Capitana"
+    ],
+    [
+     "c05",
+     "Capitana"
+    ],
+    [
+     "c07",
+     "la gansa"
+    ],
+    [
+     "c08",
+     "Capitana"
+    ],
+    [
+     "c09",
+     "Capitana"
+    ],
+    [
+     "c10",
+     "la gansa"
+    ],
+    [
+     "c11",
+     "Capitana"
+    ]
+   ]
+  },
+  {
+   "id": "medalla",
+   "name": "la medalla de plata",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "la medalla de plata"
+    ],
+    [
+     "c03",
+     "la medalla de plata"
+    ],
+    [
+     "c04",
+     "la medalla de plata"
+    ],
+    [
+     "c05",
+     "la medalla"
+    ],
+    [
+     "c09",
+     "la medalla"
+    ],
+    [
+     "c11",
+     "medalla"
+    ],
+    [
+     "c13",
+     "la medalla de oro"
+    ]
+   ]
+  },
+  {
+   "id": "navaja",
+   "name": "la navaja de injertar",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "la navaja de injertar"
+    ],
+    [
+     "c04",
+     "la navaja de injertar"
+    ],
+    [
+     "c09",
+     "la navaja de injertar"
+    ],
+    [
+     "c14",
+     "la navaja de injertar"
+    ]
+   ]
+  },
+  {
+   "id": "farol",
+   "name": "el farol de latón",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "farol de latón"
+    ],
+    [
+     "c02",
+     "el farol de Lema"
+    ],
+    [
+     "c05",
+     "el farol"
+    ],
+    [
+     "c08",
+     "farol de latón"
+    ],
+    [
+     "c13",
+     "el farol de latón"
+    ]
+   ]
+  },
+  {
+   "id": "barca-lema",
+   "name": "la barca",
+   "kind": "object",
+   "members": [
+    [
+     "c01",
+     "la barca"
+    ],
+    [
+     "c13",
+     "la barca"
+    ]
+   ]
+  },
+  {
+   "id": "paciencia",
+   "name": "la Paciencia",
+   "kind": "object",
+   "members": [
+    [
+     "c04",
+     "la Paciencia"
+    ],
+    [
+     "c06",
+     "la Paciencia"
+    ]
+   ]
+  },
+  {
+   "id": "reloj",
+   "name": "el reloj de pie del bisabuelo",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "el reloj de pie del bisabuelo"
+    ],
+    [
+     "c06",
+     "el reloj de pie"
+    ],
+    [
+     "c09",
+     "el reloj de pie"
+    ],
+    [
+     "c10",
+     "el reloj del rellano"
+    ],
+    [
+     "c11",
+     "reloj del rellano"
+    ],
+    [
+     "c12",
+     "el reloj"
+    ],
+    [
+     "c14",
+     "el reloj"
+    ]
+   ]
+  },
+  {
+   "id": "bombones",
+   "name": "los bombones",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "los bombones"
+    ]
+   ]
+  },
+  {
+   "id": "almanaque",
+   "name": "el calendario de la ferretería",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "el calendario de la ferretería"
+    ],
+    [
+     "c12",
+     "el almanaque"
+    ]
+   ]
+  },
+  {
+   "id": "motor",
+   "name": "el motor fueraborda",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "el motor fueraborda"
+    ],
+    [
+     "c07",
+     "el motor"
+    ]
+   ]
+  },
+  {
+   "id": "marea",
+   "name": "la marea",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "la marea"
+    ],
+    [
+     "c12",
+     "la marea"
+    ],
+    [
+     "c14",
+     "la marea"
+    ]
+   ]
+  },
+  {
+   "id": "costurero",
+   "name": "el costurero",
+   "kind": "object",
+   "members": [
+    [
+     "c03",
+     "el costurero"
+    ],
+    [
+     "c05",
+     "el costurero"
+    ]
+   ]
+  },
+  {
+   "id": "bulto",
+   "name": "el bulto del pañuelo blanco",
+   "kind": "object",
+   "members": [
+    [
+     "c03",
+     "el bulto del pañuelo blanco"
+    ],
+    [
+     "c05",
+     "el pañuelo"
+    ]
+   ]
+  },
+  {
+   "id": "higuera",
+   "name": "la higuera",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "la higuera"
+    ],
+    [
+     "c04",
+     "la higuera"
+    ],
+    [
+     "c06",
+     "la higuera"
+    ],
+    [
+     "c09",
+     "la higuera"
+    ],
+    [
+     "c11",
+     "higuera"
+    ]
+   ]
+  },
+  {
+   "id": "silla-enea",
+   "name": "la silla de enea",
+   "kind": "object",
+   "members": [
+    [
+     "c04",
+     "la silla de enea"
+    ],
+    [
+     "c11",
+     "silla de enea"
+    ]
+   ]
+  },
+  {
+   "id": "tablon",
+   "name": "el último tablón del embarcadero",
+   "kind": "object",
+   "members": [
+    [
+     "c05",
+     "el último tablón del embarcadero"
+    ],
+    [
+     "c06",
+     "el tablón"
+    ]
+   ]
+  },
+  {
+   "id": "ave-disecada",
+   "name": "el ave disecada",
+   "kind": "object",
+   "members": [
+    [
+     "c07",
+     "el ave disecada"
+    ],
+    [
+     "c09",
+     "el ave disecada"
+    ],
+    [
+     "c11",
+     "ave disecada"
+    ]
+   ]
+  },
+  {
+   "id": "tercera-balsa",
+   "name": "la tercera balsa",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "la tercera balsa"
+    ],
+    [
+     "c12",
+     "la tercera balsa"
+    ],
+    [
+     "c14",
+     "la tercera balsa"
+    ]
+   ]
+  },
+  {
+   "id": "balsas",
+   "name": "las balsas",
+   "kind": "place",
+   "members": [
+    [
+     "c09",
+     "las balsas"
+    ],
+    [
+     "c12",
+     "las balsas"
+    ]
+   ]
+  },
+  {
+   "id": "porton",
+   "name": "el portón",
+   "kind": "object",
+   "members": [
+    [
+     "c07",
+     "el portón"
+    ],
+    [
+     "c12",
+     "el portón"
+    ]
+   ]
+  },
+  {
+   "id": "plano",
+   "name": "el plano del estudio",
+   "kind": "object",
+   "members": [
+    [
+     "c07",
+     "el plano"
+    ],
+    [
+     "c09",
+     "el plano"
+    ]
+   ]
+  },
+  {
+   "id": "caja-hojalata",
+   "name": "la caja de hojalata",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "la caja de hojalata"
+    ],
+    [
+     "c13",
+     "la caja de hojalata"
+    ]
+   ]
+  },
+  {
+   "id": "san-telmo",
+   "name": "la talla de San Telmo",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "San Telmo"
+    ],
+    [
+     "c10",
+     "San Telmo"
+    ],
+    [
+     "c11",
+     "San Telmo"
+    ],
+    [
+     "c12",
+     "el santo"
+    ],
+    [
+     "c13",
+     "San Telmo"
+    ],
+    [
+     "c13",
+     "la talla"
+    ],
+    [
+     "c14",
+     "San Telmo"
+    ]
+   ]
+  },
+  {
+   "id": "sobre",
+   "name": "el sobre pardo",
+   "kind": "object",
+   "members": [
+    [
+     "c10",
+     "el sobre"
+    ],
+    [
+     "c11",
+     "sobre pardo"
+    ],
+    [
+     "c12",
+     "el sobre"
+    ],
+    [
+     "c13",
+     "el sobre pardo"
+    ],
+    [
+     "c14",
+     "el sobre"
+    ]
+   ]
+  },
+  {
+   "id": "cadena",
+   "name": "la cadena",
+   "kind": "object",
+   "members": [
+    [
+     "c10",
+     "la cadena"
+    ],
+    [
+     "c11",
+     "cadena"
+    ]
+   ]
+  },
+  {
+   "id": "ayuntamiento",
+   "name": "el ayuntamiento",
+   "kind": "group",
+   "members": [
+    [
+     "c05",
+     "el ayuntamiento"
+    ],
+    [
+     "c06",
+     "el ayuntamiento"
+    ]
+   ]
+  },
+  {
+   "id": "almadraza",
+   "name": "Almadraza",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "Almadraza"
+    ],
+    [
+     "c05",
+     "la isla"
+    ],
+    [
+     "c08",
+     "el pueblo"
+    ],
+    [
+     "c09",
+     "la isla"
+    ],
+    [
+     "c11",
+     "Almadraza"
+    ]
+   ]
+  },
+  {
+   "id": "casa-alta",
+   "name": "la casa alta",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "la casa alta"
+    ],
+    [
+     "c04",
+     "la casa alta"
+    ],
+    [
+     "c05",
+     "la casa alta"
+    ],
+    [
+     "c06",
+     "la casa alta"
+    ],
+    [
+     "c07",
+     "la casa alta"
+    ],
+    [
+     "c09",
+     "la casa alta"
+    ],
+    [
+     "c11",
+     "la casa de la difunta"
+    ],
+    [
+     "c11",
+     "la casa alta"
+    ]
+   ]
+  },
+  {
+   "id": "cano-hondo",
+   "name": "el caño hondo",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "caño hondo"
+    ],
+    [
+     "c07",
+     "el caño hondo"
+    ],
+    [
+     "c08",
+     "caño hondo"
+    ]
+   ]
+  },
+  {
+   "id": "salinas",
+   "name": "las salinas",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "las salinas"
+    ],
+    [
+     "c02",
+     "las salinas"
+    ],
+    [
+     "c03",
+     "las salinas"
+    ],
+    [
+     "c04",
+     "las salinas"
+    ],
+    [
+     "c06",
+     "las salinas"
+    ],
+    [
+     "c07",
+     "las salinas"
+    ],
+    [
+     "c08",
+     "las salinas"
+    ],
+    [
+     "c10",
+     "las salinas"
+    ],
+    [
+     "c12",
+     "las salinas"
+    ],
+    [
+     "c13",
+     "las salinas"
+    ],
+    [
+     "c14",
+     "las salinas"
+    ]
+   ]
+  },
+  {
+   "id": "ermita",
+   "name": "la ermita de San Telmo",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "ermita de San Telmo"
+    ],
+    [
+     "c05",
+     "la ermita"
+    ],
+    [
+     "c06",
+     "la ermita"
+    ],
+    [
+     "c07",
+     "la ermita de San Telmo"
+    ],
+    [
+     "c09",
+     "la torre"
+    ],
+    [
+     "c09",
+     "la ermita"
+    ],
+    [
+     "c10",
+     "la ermita"
+    ],
+    [
+     "c11",
+     "torre de la ermita"
+    ],
+    [
+     "c12",
+     "la ermita"
+    ],
+    [
+     "c13",
+     "la ermita"
+    ]
+   ]
+  },
+  {
+   "id": "la-garza",
+   "name": "La Garza",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "La Garza"
+    ],
+    [
+     "c02",
+     "La Garza"
+    ],
+    [
+     "c05",
+     "La Garza"
+    ],
+    [
+     "c06",
+     "La Garza"
+    ],
+    [
+     "c07",
+     "La Garza"
+    ],
+    [
+     "c09",
+     "La Garza"
+    ],
+    [
+     "c10",
+     "La Garza"
+    ],
+    [
+     "c11",
+     "La Garza"
+    ]
+   ]
+  },
+  {
+   "id": "puerto-nuevo",
+   "name": "Puerto Nuevo",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "Puerto Nuevo"
+    ],
+    [
+     "c04",
+     "Puerto Nuevo"
+    ],
+    [
+     "c09",
+     "Puerto Nuevo"
+    ],
+    [
+     "c13",
+     "Puerto Nuevo"
+    ]
+   ]
+  },
+  {
+   "id": "cadiz",
+   "name": "Cádiz",
+   "kind": "place",
+   "members": [
+    [
+     "c02",
+     "Cádiz"
+    ],
+    [
+     "c13",
+     "Cádiz"
+    ]
+   ]
+  },
+  {
+   "id": "pozo",
+   "name": "el pozo",
+   "kind": "place",
+   "members": [
+    [
+     "c08",
+     "el pozo"
+    ],
+    [
+     "c11",
+     "pozo"
+    ]
+   ]
+  },
+  {
+   "id": "molino",
+   "name": "el molino de marea",
+   "kind": "place",
+   "members": [
+    [
+     "c07",
+     "el molino de marea"
+    ],
+    [
+     "c12",
+     "el molino"
+    ],
+    [
+     "c13",
+     "el molino de marea"
+    ],
+    [
+     "c13",
+     "la rueda del molino"
+    ]
+   ]
+  },
+  {
+   "id": "cobertizo",
+   "name": "el cobertizo",
+   "kind": "place",
+   "members": [
+    [
+     "c06",
+     "el cobertizo"
+    ],
+    [
+     "c12",
+     "el cobertizo"
+    ]
+   ]
+  },
+  {
+   "id": "la-cuesta",
+   "name": "la cuesta",
+   "kind": "place",
+   "members": [
+    [
+     "c01",
+     "la cuesta"
+    ]
+   ]
+  },
+  {
+   "id": "la-tierra-en-venta",
+   "name": "la tierra en venta",
+   "kind": "object",
+   "members": [
+    [
+     "c02",
+     "la tierra en venta"
+    ]
+   ]
+  },
+  {
+   "id": "el-muchacho-de-puerto-nuevo",
+   "name": "el muchacho de Puerto Nuevo",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "el muchacho de Puerto Nuevo"
+    ]
+   ]
+  },
+  {
+   "id": "el-medico",
+   "name": "el médico",
+   "kind": "person",
+   "members": [
+    [
+     "c04",
+     "el médico"
+    ]
+   ]
+  },
+  {
+   "id": "fermin",
+   "name": "Fermín",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "Fermín"
+    ]
+   ]
+  },
+  {
+   "id": "el-senor-de-madrid",
+   "name": "el señor de Madrid",
+   "kind": "person",
+   "members": [
+    [
+     "c05",
+     "el señor de Madrid"
+    ]
+   ]
+  },
+  {
+   "id": "el-embarcadero",
+   "name": "el embarcadero",
+   "kind": "place",
+   "members": [
+    [
+     "c05",
+     "el embarcadero"
+    ]
+   ]
+  },
+  {
+   "id": "la-cinta-azul",
+   "name": "la cinta azul",
+   "kind": "object",
+   "members": [
+    [
+     "c05",
+     "la cinta azul"
+    ]
+   ]
+  },
+  {
+   "id": "la-tabla-de-mareas",
+   "name": "la tabla de mareas",
+   "kind": "object",
+   "members": [
+    [
+     "c05",
+     "la tabla de mareas"
+    ]
+   ]
+  },
+  {
+   "id": "la-madre-de-bruno",
+   "name": "la madre de Bruno",
+   "kind": "person",
+   "members": [
+    [
+     "c06",
+     "la madre de Bruno"
+    ]
+   ]
+  },
+  {
+   "id": "dos-hombres-de-la-orilla",
+   "name": "dos hombres de la orilla",
+   "kind": "group",
+   "members": [
+    [
+     "c06",
+     "dos hombres de la orilla"
+    ]
+   ]
+  },
+  {
+   "id": "la-oficina-de-cartografia",
+   "name": "la oficina de cartografía",
+   "kind": "group",
+   "members": [
+    [
+     "c06",
+     "la oficina de cartografía"
+    ]
+   ]
+  },
+  {
+   "id": "la-barra",
+   "name": "la barra",
+   "kind": "place",
+   "members": [
+    [
+     "c06",
+     "la barra"
+    ]
+   ]
+  },
+  {
+   "id": "la-garza-ave",
+   "name": "la garza (ave)",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "la garza (ave)"
+    ]
+   ]
+  },
+  {
+   "id": "las-compuertas",
+   "name": "las compuertas",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "las compuertas"
+    ]
+   ]
+  },
+  {
+   "id": "la-fotografia-de-la-abuela",
+   "name": "la fotografía de la abuela",
+   "kind": "object",
+   "members": [
+    [
+     "c06",
+     "la fotografía de la abuela"
+    ]
+   ]
+  },
+  {
+   "id": "el-estudio-de-madrid",
+   "name": "el estudio de Madrid",
+   "kind": "group",
+   "members": [
+    [
+     "c07",
+     "el estudio de Madrid"
+    ]
+   ]
+  },
+  {
+   "id": "notario-de-pazos",
+   "name": "notario de Pazos",
+   "kind": "person",
+   "members": [
+    [
+     "c08",
+     "notario de Pazos"
+    ]
+   ]
+  },
+  {
+   "id": "coche-claro",
+   "name": "coche claro",
+   "kind": "object",
+   "members": [
+    [
+     "c08",
+     "coche claro"
+    ]
+   ]
+  },
+  {
+   "id": "las-feligresas",
+   "name": "las feligresas",
+   "kind": "group",
+   "members": [
+    [
+     "c08",
+     "las feligresas"
+    ]
+   ]
+  },
+  {
+   "id": "los-hombres-de-las-balsas",
+   "name": "los hombres de las balsas",
+   "kind": "group",
+   "members": [
+    [
+     "c09",
+     "los hombres de las balsas"
+    ]
+   ]
+  },
+  {
+   "id": "la-sal",
+   "name": "la sal",
+   "kind": "object",
+   "members": [
+    [
+     "c09",
+     "la sal"
+    ]
+   ]
+  },
+  {
+   "id": "el-patio",
+   "name": "el patio",
+   "kind": "place",
+   "members": [
+    [
+     "c09",
+     "el patio"
+    ]
+   ]
+  },
+  {
+   "id": "la-alianza",
+   "name": "la alianza",
+   "kind": "object",
+   "members": [
+    [
+     "c10",
+     "la alianza"
+    ]
+   ]
+  },
+  {
+   "id": "primos-de-tierra-firme",
+   "name": "primos de tierra firme",
+   "kind": "group",
+   "members": [
+    [
+     "c11",
+     "primos de tierra firme"
+    ]
+   ]
+  },
+  {
+   "id": "cementerio-de-la-isla",
+   "name": "cementerio de la isla",
+   "kind": "place",
+   "members": [
+    [
+     "c11",
+     "cementerio de la isla"
+    ]
+   ]
+  },
+  {
+   "id": "escuela-cerrada",
+   "name": "escuela cerrada",
+   "kind": "place",
+   "members": [
+    [
+     "c11",
+     "escuela cerrada"
+    ]
+   ]
+  },
+  {
+   "id": "cuarto-del-fondo",
+   "name": "cuarto del fondo",
+   "kind": "place",
+   "members": [
+    [
+     "c11",
+     "cuarto del fondo"
+    ]
+   ]
+  },
+  {
+   "id": "garrafa-sin-etiqueta",
+   "name": "garrafa sin etiqueta",
+   "kind": "object",
+   "members": [
+    [
+     "c11",
+     "garrafa sin etiqueta"
+    ]
+   ]
+  },
+  {
+   "id": "hilo-de-coser",
+   "name": "hilo de coser",
+   "kind": "object",
+   "members": [
+    [
+     "c11",
+     "hilo de coser"
+    ]
+   ]
+  },
+  {
+   "id": "fuelle",
+   "name": "fuelle",
+   "kind": "object",
+   "members": [
+    [
+     "c11",
+     "fuelle"
+    ]
+   ]
+  },
+  {
+   "id": "el-otro",
+   "name": "el otro",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "el otro"
+    ]
+   ]
+  },
+  {
+   "id": "don-ernesto-pazos",
+   "name": "don Ernesto Pazos",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "don Ernesto Pazos"
+    ]
+   ]
+  },
+  {
+   "id": "la-del-estanco",
+   "name": "la del estanco",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "la del estanco"
+    ]
+   ]
+  },
+  {
+   "id": "el-cartero",
+   "name": "el cartero",
+   "kind": "person",
+   "members": [
+    [
+     "c12",
+     "el cartero"
+    ]
+   ]
+  },
+  {
+   "id": "los-dos-hermanos",
+   "name": "los dos hermanos",
+   "kind": "group",
+   "members": [
+    [
+     "c12",
+     "los dos hermanos"
+    ]
+   ]
+  },
+  {
+   "id": "el-cuaderno-de-las-cuentas",
+   "name": "el cuaderno de las cuentas",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "el cuaderno de las cuentas"
+    ]
+   ]
+  },
+  {
+   "id": "las-escrituras",
+   "name": "las escrituras",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "las escrituras"
+    ]
+   ]
+  },
+  {
+   "id": "los-zapatos",
+   "name": "los zapatos",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "los zapatos"
+    ]
+   ]
+  },
+  {
+   "id": "la-corona",
+   "name": "la corona",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "la corona"
+    ]
+   ]
+  },
+  {
+   "id": "la-lata",
+   "name": "la lata",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "la lata"
+    ]
+   ]
+  },
+  {
+   "id": "el-grifo-del-patio",
+   "name": "el grifo del patio",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "el grifo del patio"
+    ]
+   ]
+  },
+  {
+   "id": "la-leche",
+   "name": "la leche",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "la leche"
+    ]
+   ]
+  },
+  {
+   "id": "el-pan",
+   "name": "el pan",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "el pan"
+    ]
+   ]
+  },
+  {
+   "id": "el-aceite",
+   "name": "el aceite",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "el aceite"
+    ]
+   ]
+  },
+  {
+   "id": "la-escalera",
+   "name": "la escalera",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "la escalera"
+    ]
+   ]
+  },
+  {
+   "id": "los-botones-de-la-chaqueta-de-mi-padre",
+   "name": "los botones de la chaqueta de mi padre",
+   "kind": "object",
+   "members": [
+    [
+     "c12",
+     "los botones de la chaqueta de mi padre"
+    ]
+   ]
+  },
+  {
+   "id": "el-sobrino-de-cadiz",
+   "name": "el sobrino de Cádiz",
+   "kind": "person",
+   "members": [
+    [
+     "c13",
+     "el sobrino de Cádiz"
+    ]
+   ]
+  },
+  {
+   "id": "el-barquito",
+   "name": "el barquito",
+   "kind": "object",
+   "members": [
+    [
+     "c13",
+     "el barquito"
+    ]
+   ]
+  },
+  {
+   "id": "el-reclinatorio",
+   "name": "el reclinatorio",
+   "kind": "object",
+   "members": [
+    [
+     "c13",
+     "el reclinatorio"
+    ]
+   ]
+  },
+  {
+   "id": "el-plano-del-molino",
+   "name": "el plano del molino",
+   "kind": "object",
+   "members": [
+    [
+     "c13",
+     "el plano del molino"
+    ]
+   ]
+  },
+  {
+   "id": "la-botella",
+   "name": "la botella",
+   "kind": "object",
+   "members": [
+    [
+     "c13",
+     "la botella"
+    ]
+   ]
+  },
+  {
+   "id": "el-primo",
+   "name": "el primo",
+   "kind": "person",
+   "members": [
+    [
+     "c14",
+     "el primo"
+    ]
+   ]
+  },
+  {
+   "id": "la-cuchara",
+   "name": "la cuchara",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "la cuchara"
+    ]
+   ]
+  },
+  {
+   "id": "el-hoyo",
+   "name": "el hoyo",
+   "kind": "place",
+   "members": [
+    [
+     "c14",
+     "el hoyo"
+    ]
+   ]
+  },
+  {
+   "id": "la-rafia",
+   "name": "la rafia",
+   "kind": "object",
+   "members": [
+    [
+     "c14",
+     "la rafia"
+    ]
+   ]
+  }
+ ]
+}

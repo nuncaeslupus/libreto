@@ -295,3 +295,54 @@ the large model varies by a seed or two, so one run per book cannot tell 15 from
 stays missed on both books is the same kind: knowledge (who knows what, and when), events
 told twice, small objects. Fewer issues overall on La Puchera came with fewer real extras.
 Rebuild: `prepare.py <utf-8 source> WORK run10/seeds-planned.json`.
+
+## Runs 11 and 12: generic fixes, a book the model does not know, a new trap novel
+
+Generic changes after the run 10 misses (each is code or a placeholder-only prompt line):
+
+- **One small-model call per chapter** does claims and structure together (half the calls).
+- **Mention links** (`meta.py`): a claim also goes to the dossier of every entity named in
+  its text ("X killed Y" reaches Y), not only its subject's.
+- **Same-detail dossier** (`mismo-detalle.md`): rare words shared by claims of different
+  entities in different chapters (one object told twice under two owners).
+- **Structure records** `secrets` (who saw it), `states` (dies, leaves, breaks) and
+  `recalls` (a retelling of an earlier scene); story-step checks each.
+- **Pairs by code** (`meta.py WORK pairs` → `pairs.md`): for each state, the later
+  paragraphs naming that entity; for each secret, later paragraphs sharing its rare words;
+  for each recall, the earlier ones. Story-step judges pairs instead of searching.
+- `prepare.py` finds chapters in any language (roman or arabic, with or without a word),
+  drops tables of contents and keeps a book's parts; `ix.py search` takes a start paragraph.
+- story-step leaves out what it checked and found consistent, and checks two characters
+  with one name before calling it an error.
+
+Run 11, **The Heiress of McGregor** (Lucy Ellen Guernsey, 1875; English, 22 chapters,
+2,358 paragraphs). Chosen because the model could not answer a self-quiz on it.
+Independent examiner: 20 seeds, 3 traps, a wider mix of kinds (knowledge, reappearance,
+retelling, trait, minor relative's name). Cost: 288 entities, 25 sweep batches (766k
+characters of dossiers). Sweep: 13/20, 0 traps. Full path, blind grader:
+
+| Story step | Found | Traps | Other issues (real / arguable / false) |
+|------------|-------|-------|----------------------------------------|
+| v1 (`story-v1.json`, `story-score-v1.json`) | 15/20 | 1 | 17 / 12 / 12 |
+| v2, with `pairs.md` (`story-v2.json`, `story-score-v2.json`) | 15/20 | 0 | 17 / 8 / 5 |
+
+v2 found the reappearance after a death (through a pair) and lost one other seed
+(variance). Still missed: a secret known by someone who was not there, a retelling, a
+trait reversed, a minor relative's name. The 17 real extras are slips of the 1875 text.
+
+Run 12, **trap novel 5** (Spanish, 14 chapters, 19k words), written blind by another
+model with its key: 18 errors, 6 traps (`run12/key.json`). 108 entities, 11 batches.
+
+| Story step | Found | Traps | Other issues (real / arguable / false) |
+|------------|-------|-------|----------------------------------------|
+| v1 | 18/18 | 1 | 4 / 7 / 1 |
+| v2 | 18/18 | 1 | 1 / 4 / 1 |
+
+The flagged trap is two characters who share a first name; the story-step line about it
+was added after v2 and is not yet measured.
+
+Launch prompts used for runs 11 and 12 (placeholders `__W__` work dir, `__N__` chapter,
+`__I__` batch): `launch/chapter-call.txt` (small model, claims + structure),
+`launch/sweep-call.txt` (large model, one batch). Order: `prepare.py` → chapter calls →
+`meta.py WORK cast` → resolve-step → `meta.py WORK dossiers` and `checks.py` → sweep calls
+→ `meta.py WORK pairs` → story-step.

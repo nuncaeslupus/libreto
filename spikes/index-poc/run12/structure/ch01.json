@@ -1,0 +1,79 @@
+{"chapter": "c01", "title": "La barca de Lema",
+ "pov": "tercera persona, ojos de Inés Quiroga",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c01p001-c01p059", "mode": "real", "note": "escena presente en pasado, sin marcas de sueño ni deseo; empieza al anochecer con la llegada de Inés"},
+  {"paras": "c01p002-c01p002", "mode": "memory", "note": "recuerdo de la infancia de Inés en el camino: 'Había hecho ese camino cientos de veces de niña'"},
+  {"paras": "c01p027-c01p027", "mode": "memory", "note": "recuerdo de la última Navidad en Almadraza, hace ocho años: 'Hacía ocho años que no pisaba Almadraza'"},
+  {"paras": "c01p012-c01p012", "mode": "memory", "note": "Inés recuerda una lección de niña con Lema: 'Usted me enseñó a achicar agua'"}
+ ],
+ "when": {"anchor": "anochecer ('Todavía hay luz'); 'hace ocho años' (última visita); 'Este año' (cosecha); 'Lleva tres días preguntando por la marea'; 'mañana' (pan, farol, comida con Chelo)",
+          "relative": ["Ocurre el día de la llegada de Inés, en el anochecer, después de la carta de su tía; el 'tres días' de la abuela y los 'mañana' apuntan a que es el primer día del regreso."]},
+ "names": [
+  {"name": "la de Manuel", "who": "Inés Quiroga", "para": "c01p009"},
+  {"name": "la del mapa", "who": "Inés Quiroga", "para": "c01p041"},
+  {"name": "Lema", "who": "Tomás Lema", "para": "c01p005"},
+  {"name": "el barquero", "who": "Tomás Lema", "para": "c01p005"},
+  {"name": "el viejo", "who": "Tomás Lema", "para": "c01p014"},
+  {"name": "Tomás", "who": "el hermano de Inés (no el barquero Tomás Lema, aunque ambos se llamen Tomás)", "para": "c01p027"},
+  {"name": "tu hermano", "who": "Tomás (hermano de Inés)", "para": "c01p029"},
+  {"name": "el niño", "who": "Bruno", "para": "c01p037"},
+  {"name": "la tía", "who": "Rosa", "para": "c01p003"},
+  {"name": "tu abuela", "who": "la abuela", "para": "c01p003"},
+  {"name": "Pazos", "who": "Evaristo Pazos", "para": "c01p022"},
+  {"name": "Chelo", "who": "Consuelo Vidal", "para": "c01p053"}
+ ],
+ "reveals": [],
+ "knowledge": [
+  {"para": "c01p010", "who": "Tomás Lema", "act": "learns", "what": "reconoce a Inés como la niña de Manuel"},
+  {"para": "c01p015", "who": "Tomás Lema", "act": "knows", "what": "la abuela sabe que Inés viene"},
+  {"para": "c01p022", "who": "Tomás Lema", "act": "knows", "what": "Pazos ha visitado dos veces la casa este mes"},
+  {"para": "c01p023", "who": "Inés Quiroga", "act": "does not know", "what": "quién es Evaristo Pazos"},
+  {"para": "c01p024", "who": "Inés Quiroga", "act": "learns", "what": "Pazos quiere las salinas para un balneario"},
+  {"para": "c01p027", "who": "Inés Quiroga", "act": "does not know", "what": "la causa de la discusión de hace ocho años"},
+  {"para": "c01p035", "who": "Inés Quiroga", "act": "knows", "what": "cree que Tomás no jugaba antes"},
+  {"para": "c01p043", "who": "Bruno", "act": "knows", "what": "que Inés hace mapas en la ciudad, por lo que dice su madre"},
+  {"para": "c01p047", "who": "Tomás Lema", "act": "acts on", "what": "enciende el farol para que Inés suba la cuesta"},
+  {"para": "c01p059", "who": "Inés Quiroga", "act": "does not know", "what": "quién está al otro lado de la puerta"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c01p001", "who": "Inés Quiroga", "change": "regresa a Almadraza tras ocho años"},
+  {"para": "c01p014", "who": "el camino de grava", "change": "desaparece con la marea alta dos veces al día"},
+  {"para": "c01p028", "who": "las salinas", "change": "ya no tienen ningún montón blanco de sal recogida"},
+  {"para": "c01p050", "who": "la cuesta", "change": "tiene dos escalones rotos que antes no tenía"},
+  {"para": "c01p051", "who": "la campana de la ermita", "change": "tiene cuerda nueva"}
+ ],
+ "recalls": [
+  {"para": "c01p002", "who": "Inés Quiroga", "of": "sus caminos de niña por los cañaverales", "says": "los hacía casi siempre corriendo; ahora le parecen más largos"},
+  {"para": "c01p012", "who": "Inés Quiroga", "of": "la barca de niña, con Lema al remo", "says": "Lema le enseñó a achicar agua con una lata de tomate; lo hacía fatal"},
+  {"para": "c01p027", "who": "narrador", "of": "la última Navidad en Almadraza, hace ocho años", "says": "hubo una discusión, un plato contra la pared y Inés se fue en el primer barco de la mañana; Tomás, de veintiún años, no tomó partido"},
+  {"para": "c01p054", "who": "narrador", "of": "la escuela de la isla, a los once años", "says": "Inés y Chelo compartían pupitre y juraron marcharse juntas; Chelo se quedó"}
+ ],
+ "threads": [
+  {"para": "c01p003", "act": "opens", "what": "la abuela está mal y Rosa pide a Inés que venga"},
+  {"para": "c01p024", "act": "opens", "what": "Pazos quiere comprar las salinas para un balneario"},
+  {"para": "c01p026", "act": "opens", "what": "la opinión de Tomás sobre Pazos, aún sin decir"},
+  {"para": "c01p027", "act": "opens", "what": "la causa de la discusión de hace ocho años, sin explicar"},
+  {"para": "c01p041", "act": "opens", "what": "el mapa de la isla que Inés dice que hará algún día"},
+  {"para": "c01p048", "act": "opens", "what": "el farol de latón que Inés debe devolver mañana"},
+  {"para": "c01p055", "act": "opens", "what": "la comida con Chelo al día siguiente"},
+  {"para": "c01p059", "act": "opens", "what": "quién está al otro lado de la puerta"},
+  {"para": "c01p037", "act": "closes", "what": "el viaje: Inés llega a la isla en barca"}
+ ],
+ "unshown": [
+  {"para": "c01p027", "what": "la discusión de la última Navidad, mencionada pero no mostrada"},
+  {"para": "c01p022", "what": "las dos visitas de Pazos a la casa, contadas por Lema y no mostradas"}
+ ],
+ "voice": [
+  {"who": "Tomás Lema", "traits": "frases cortas y secas; no contesta nada que pueda esperar; habla de mar, tiempo y marea; risa seca y gruñidos"},
+  {"who": "Inés Quiroga", "traits": "frases breves y contenidas, con preguntas; se presenta por el nombre del padre"},
+  {"who": "Bruno", "traits": "nueve años, directo y sin filtro; repite lo que dice su madre con 'mi madre dice que'"},
+  {"who": "Consuelo Vidal", "traits": "voz ronca y alegre; tutea y da órdenes cariñosas ('Ven mañana a comer')"},
+  {"who": "Rosa", "traits": "por carta: escribe sin puntos, sin párrafos y sin saludos; frases encadenadas por 'y'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c01p011", "what": "dos personajes se llaman Tomás: el barquero Tomás Lema (c01p011) y el hermano de Inés, Tomás (c01p027, c01p029, c01p034); el texto no los distingue por el apellido en esos pasajes"},
+  {"para": "c01p034", "what": "'pierde a las cartas en La Garza': giro ambiguo, no se sabe si pierde dinero jugando o las partidas"}
+ ]}

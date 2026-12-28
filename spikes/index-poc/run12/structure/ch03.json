@@ -1,0 +1,84 @@
+{"chapter": "c03", "title": "Las cuentas del corazón",
+ "pov": "third person: Inés Quiroga",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c03p001-c03p023", "mode": "real", "note": "present afternoon: the doctor's Wednesday visit, then Inés alone at the door"},
+  {"paras": "c03p024", "mode": "memory", "note": "childhood learning of the salt-pan colours ('De niña le había gustado'), then back in the doorway"},
+  {"paras": "c03p025", "mode": "real", "note": "Remedios with the sewing box open on the bed"},
+  {"paras": "c03p026", "mode": "memory", "note": "Inés's childhood sorting buttons, then Remedios's habits with the needle"},
+  {"paras": "c03p027-c03p052", "mode": "real", "note": "the sewing box, the medal and the bundle, then lunch with Tomás"}
+ ],
+ "when": {"anchor": "'los miércoles' (the doctor's day, 'la barca de las diez'); 'tres, cuatro' semanas (the doctor's estimate); 'mañana' (Remedios's promised story); Inés 'llegó hace dos días' (p052)",
+          "relative": ["Happens on the doctor's Wednesday, two days after Inés arrived (p052), before the story Remedios promises for 'mañana' (p042), and before lunch with Tomás (p048).", "The Wednesday is inferred from 'llegaba los miércoles' (p001) and is not stated for this visit."]},
+ "names": [
+  {"name": "señorita Quiroga", "who": "Inés Quiroga", "para": "c03p013"},
+  {"name": "el doctor Andrés Salgado", "who": "Andrés Salgado", "para": "c03p001"},
+  {"name": "el calvo", "who": "Andrés Salgado", "para": "c03p027"},
+  {"name": "la abuela", "who": "doña Remedios", "para": "c03p006"},
+  {"name": "Su tía", "who": "Rosa", "para": "c03p011"},
+  {"name": "la tía", "who": "Rosa", "para": "c03p012"},
+  {"name": "Su abuela", "who": "doña Remedios", "para": "c03p018"},
+  {"name": "el cura", "who": "unknown", "para": "c03p047"},
+  {"name": "el hombre de los albornoces", "who": "unknown", "para": "c03p047"},
+  {"name": "Pazos", "who": "unknown; a person or a place, not said", "para": "c03p018"},
+  {"name": "Capitana", "who": "a hen in the yard", "para": "c03p014"},
+  {"name": "alguien a quien le debo mucho", "who": "Sabela", "para": "c03p038"}
+ ],
+ "reveals": [
+  {"para": "c03p013", "what": "Remedios is dying: the heart is failing and she has weeks left, so the 'good day' and her calm talk of sewing read differently"},
+  {"para": "c03p038", "what": "the bundle belongs to Sabela, a woman who has been in the house longer than Inés, and Remedios owes her a debt"}
+ ],
+ "knowledge": [
+  {"para": "c03p013", "who": "Inés Quiroga", "act": "learns", "what": "Remedios has weeks to live"},
+  {"para": "c03p016", "who": "doña Remedios", "act": "knows", "what": "more about her condition than the doctor tells"},
+  {"para": "c03p018", "who": "doña Remedios", "act": "acts on", "what": "keeps the prognosis from Tomás, because she thinks he would do something foolish with Pazos"},
+  {"para": "c03p018", "who": "Tomás", "act": "does not know", "what": "that his grandmother has only weeks left"},
+  {"para": "c03p047", "who": "Rosa", "act": "does not know", "what": "the prognosis; she fears it and avoids hearing it confirmed"},
+  {"para": "c03p038", "who": "doña Remedios", "act": "knows", "what": "what the bundle is and who Sabela is"},
+  {"para": "c03p049", "who": "Inés Quiroga", "act": "acts on", "what": "tells Tomás a half-truth about the doctor's words"},
+  {"para": "c03p050", "who": "Tomás", "act": "knows", "what": "claims he already knew about her heart without being told"},
+  {"para": "c03p052", "who": "Inés Quiroga", "act": "acts on", "what": "lies to Tomás about the doctor's visit"}
+ ],
+ "secrets": [
+  {"para": "c03p036", "what": "Inés wears the medal where Remedios cannot see it", "seen_by": ["Inés Quiroga"]},
+  {"para": "c03p018", "what": "Remedios asks the doctor to keep her prognosis from Tomás", "seen_by": ["Andrés Salgado", "doña Remedios"]},
+  {"para": "c03p046", "what": "Inés locks the sewing box and keeps the key in her pocket", "seen_by": ["Inés Quiroga"]}
+ ],
+ "states": [
+  {"para": "c03p013", "who": "doña Remedios", "change": "dies (prognosis: weeks)"},
+  {"para": "c03p033", "who": "la medalla de plata", "change": "is given to Inés"},
+  {"para": "c03p046", "who": "el costurero", "change": "is locked away in the bedroom wardrobe"}
+ ],
+ "recalls": [
+  {"para": "c03p024", "who": "Inés Quiroga", "of": "learning the colours of the salt pans as a child", "says": "the colours were easy to learn and her father named a tiny creature the gamba tonta"},
+  {"para": "c03p026", "who": "Inés Quiroga", "of": "sorting buttons by size when she was ill", "says": "the grandmother let her sort them, and the buttons had special categories"}
+ ],
+ "threads": [
+  {"para": "c03p020", "act": "opens", "what": "Salgado's order to call him if the ankles swell or she cannot sleep lying down"},
+  {"para": "c03p018", "act": "opens", "what": "Tomás does not know the prognosis, and Remedios's fear about Pazos"},
+  {"para": "c03p023", "act": "opens", "what": "how many weeks 'three weeks' really are, and from when"},
+  {"para": "c03p032", "act": "opens", "what": "Remedios's 'two things and one request'"},
+  {"para": "c03p034", "act": "opens", "what": "why the medal's heron (patience) matters, and Inés's lack of it"},
+  {"para": "c03p038", "act": "opens", "what": "finding Sabela and returning the bundle, before or after Remedios dies"},
+  {"para": "c03p042", "act": "opens", "what": "Remedios's promised story about who Sabela is, for tomorrow"},
+  {"para": "c03p047", "act": "opens", "what": "the man in the albornoces asking about lindes at the gestoría"},
+  {"para": "c03p049", "act": "closes", "what": "Tomás's question about what the doctor said, answered with a half-truth"}
+ ],
+ "unshown": [
+  {"para": "c03p011", "what": "Rosa's earlier request to the doctor that he talk to Inés"},
+  {"para": "c03p018", "what": "Remedios's earlier request that the prognosis be kept from Tomás"},
+  {"para": "c03p026", "what": "the grandfather of unknown origin behind the war buttons"},
+  {"para": "c03p038", "what": "the debt Remedios owes Sabela, referred to but not explained"}
+ ],
+ "voice": [
+  {"who": "Andrés Salgado", "traits": "dry, blunt and practical; short sentences; rural-doctor familiarity with his patients; ironic jokes ('Pues que coma menos casa')"},
+  {"who": "doña Remedios", "traits": "gruff and commanding; short orders ('Calla', 'Siéntate', 'Prométemelo'); sharp, tough humour ('Eso ya me lo cobra')"},
+  {"who": "Inés Quiroga", "traits": "reserved and short in speech, deflecting with brief replies ('Le agradezco que me lo diga.', 'Te lo prometo.'); her inner narration is more reflective"},
+  {"who": "Tomás", "traits": "laconic and pointed; mocks a reply ('Eso lo sabía yo sin estudiar.'); deliberate, slow gestures"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c03p052", "what": "Inés arrived two days ago, yet p026 says she has known the sewing box since childhood and knows its buttons; probably a return home, but the text does not say so"},
+  {"para": "c03p011", "what": "'Su tía' is said to Inés by the doctor; the text never names which aunt, so the reader must infer Rosa"},
+  {"para": "c03p023", "what": "Inés's count of 'tres semanas' is raised as a question but not answered; the doctor's estimate is given as a span, not a date"}
+ ]}

@@ -1,0 +1,85 @@
+{"chapter": "c10", "title": "El último lunes",
+ "pov": "third person, close to Inés (c10p001-c10p024), then close to Rosa (c10p025-c10p029)",
+ "pov_slips": [
+  {"para": "c10p010", "what": "narrates a whisper that 'nadie más oyó' and reports Tomás's reaction, which Inés could not know the content of"},
+  {"para": "c10p013", "what": "says Julián understood 'antes de llegar al rellano' from the faces seen on the stairs, an inner state Inés cannot see"}
+ ],
+ "segments": [
+  {"paras": "c10p001-c10p024", "mode": "real", "note": "the day of the death, Inés's view; a memory of kneading and plucking in c10p005 ('recordaba') is marked within it"},
+  {"paras": "c10p025-c10p029", "mode": "real", "note": "the same night, Rosa's view: 'Por la noche, cuando los demás dormían, Rosa se levantó'"}
+ ],
+ "when": {"anchor": "'un lunes' (c10p001); 'domingo, todavía' said before midnight (c10p004); 'como todos los lunes' (c10p013); 'dos veranos atrás' (c10p026)",
+          "relative": ["The chapter happens on the Monday Remedios dies, from before dawn to the night of that day, so it comes after the doctor's visit of the evening before and before any funeral. 'Dos veranos atrás' is the earlier notary signing. 'Como todos los lunes' places Julián's visit as routine, so the death is set against an ordinary day."]},
+ "names": [
+  {"name": "la abuela", "who": "Remedios", "para": "c10p001"},
+  {"name": "doña Remedios", "who": "Remedios", "para": "c10p015"},
+  {"name": "la difunta", "who": "Remedios", "para": "c10p024"},
+  {"name": "el médico", "who": "el doctor Salgado", "para": "c10p003"},
+  {"name": "el doctor", "who": "el doctor Salgado", "para": "c10p016"},
+  {"name": "su tía", "who": "Rosa", "para": "c10p021"},
+  {"name": "la sobrina", "who": "Inés", "para": "c10p026"},
+  {"name": "Julián", "who": "Julián Ferreiro", "para": "c10p013"},
+  {"name": "el cura de la orilla de tierra", "who": "unknown", "para": "c10p023"},
+  {"name": "Bruno", "who": "Bruno", "para": "c10p023"},
+  {"name": "Chelo", "who": "Chelo", "para": "c10p023"},
+  {"name": "Lema", "who": "Lema", "para": "c10p001"},
+  {"name": "el santo", "who": "San Telmo (a statue, la talla)", "para": "c10p027"}
+ ],
+ "reveals": [
+  {"para": "c10p015", "what": "Julián says Remedios asked that the clock stop on the day she died, which explains the stopped pendulum"},
+  {"para": "c10p021", "what": "the doctor says Rosa is the sister of Inés's mother and that he saw her worse than she thinks"},
+  {"para": "c10p026", "what": "a sealed envelope in the chest holds the deeds of the salinas and a paper Remedios signed before a notary"},
+  {"para": "c10p027", "what": "Rosa hides that envelope in the ermita behind San Telmo, so the night walk changes how the earlier scenes read"}
+ ],
+ "knowledge": [
+  {"para": "c10p010", "who": "Remedios", "act": "knows", "what": "Inés wears a chain at her neck; Remedios looks at it and is satisfied"},
+  {"para": "c10p010", "who": "Tomás", "act": "learns", "what": "a private message from Remedios whose content the text does not give"},
+  {"para": "c10p013", "who": "Julián Ferreiro", "act": "learns", "what": "Remedios has died, from the faces he sees on arrival"},
+  {"para": "c10p015", "who": "Julián Ferreiro", "act": "knows", "what": "Remedios's wish that the clock stop on the day she dies"},
+  {"para": "c10p021", "who": "el doctor Salgado", "act": "knows", "what": "Rosa is in worse health than Rosa herself thinks"},
+  {"para": "c10p026", "who": "Rosa", "act": "knows", "what": "what the sealed envelope holds: the salinas deeds and Remedios's signed paper"},
+  {"para": "c10p026", "who": "Rosa", "act": "acts on", "what": "takes the envelope from the chest at night to hide it"}
+ ],
+ "secrets": [
+  {"para": "c10p010", "what": "Remedios whispers a line to Tomás that nobody else hears", "seen_by": ["Tomás", "Remedios"]},
+  {"para": "c10p026", "what": "Rosa takes the sealed envelope out of the chest at night, without a light", "seen_by": []},
+  {"para": "c10p027", "what": "Rosa hides the envelope in the hornacina of the ermita, behind San Telmo", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c10p011", "who": "Remedios", "change": "dies"},
+  {"para": "c10p013", "who": "el reloj del rellano", "change": "stops (Julián stops the pendulum)"},
+  {"para": "c10p003", "who": "la gansa", "change": "is dead and buried (already done before this chapter)"},
+  {"para": "c10p027", "who": "el sobre", "change": "is moved from the chest to the ermita"}
+ ],
+ "recalls": [
+  {"para": "c10p005", "who": "Inés", "of": "kneading and plucking with Remedios", "says": "Remedios gave a slap and smoothed the hair in the same movement"},
+  {"para": "c10p015", "who": "Julián Ferreiro", "of": "his talk with Remedios about the clock", "says": "Remedios said the clock should stop the day she died; he answered that it was a good clock"},
+  {"para": "c10p026", "who": "Rosa", "of": "Remedios signing a paper before a notary", "says": "Remedios signed it in her own hand two summers earlier"},
+  {"para": "c10p026", "who": "Rosa", "of": "her own proposal of marriage", "says": "it was her first and only proposal, and the linen sheets stayed unused since"}
+ ],
+ "threads": [
+  {"para": "c10p010", "act": "opens", "what": "Remedios's private whisper to Tomás, its content unknown"},
+  {"para": "c10p010", "act": "opens", "what": "the chain at Inés's neck, which Remedios looks at with satisfaction, without saying why"},
+  {"para": "c10p010", "act": "opens", "what": "Remedios's instruction to Rosa: no coles at the wake"},
+  {"para": "c10p011", "act": "closes", "what": "Remedios's last breathing: the question of how the night ends is answered by her death"},
+  {"para": "c10p015", "act": "closes", "what": "Julián's clock, which stops as Remedios asked"},
+  {"para": "c10p021", "act": "opens", "what": "the doctor's request that Inés take care of Rosa, who is worse than she thinks"},
+  {"para": "c10p026", "act": "opens", "what": "the sealed envelope with the salinas deeds and the notarised paper: what they mean and who gets them"},
+  {"para": "c10p027", "act": "opens", "what": "the envelope hidden behind San Telmo in the ermita"},
+  {"para": "c10p029", "act": "opens", "what": "Rosa's feeling that she has begun something she does not know how to end"}
+ ],
+ "unshown": [
+  {"para": "c10p001", "what": "the doctor's arrival the evening before, told only as a summary"},
+  {"para": "c10p003", "what": "the burial of the goose, referred to as already done"},
+  {"para": "c10p026", "what": "Remedios's signing of the paper before the notary two summers earlier"},
+  {"para": "c10p026", "what": "Rosa's only proposal of marriage, referred to as already past"}
+ ],
+ "voice": [
+  {"who": "Remedios", "traits": "short, dry, commanding lines ('Acercaos.', 'Qué caras'); speaks slowly with pauses but never misspeaks; sharp about practical matters"},
+  {"who": "Inés", "traits": "speaks little and plainly; corrects others softly ('No ha sido tranquilo')"},
+  {"who": "Rosa", "traits": "tart and blunt ('Es que nos tienes en vela'); settles disputes by decree, as with the shoes"},
+  {"who": "el doctor Salgado", "traits": "formal and careful; uses usted with Inés ('Cuide de su tía')"},
+  {"who": "Julián Ferreiro", "traits": "plain speech; reports Remedios's words in direct quotes; calls her doña Remedios"}
+ ],
+ "draft": [],
+ "oddities": []}

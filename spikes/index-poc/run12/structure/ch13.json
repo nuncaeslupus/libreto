@@ -1,0 +1,110 @@
+{"chapter": "c13", "title": "Lo que Rosa contó", "pov": "third person: Inés",
+ "pov_slips": [
+  {"para": "c13p019", "what": "narra cuánto tiempo lleva Julián calculando el coste, algo que Inés no puede saber"}
+ ],
+ "segments": [
+  {"paras": "c13p001-c13p002", "mode": "real", "note": "llegada a la ermita con la tía"},
+  {"paras": "c13p003-c13p010", "mode": "told", "note": "Rosa cuenta a Inés lo de la noche del lunes de la abuela"},
+  {"paras": "c13p011-c13p013", "mode": "real", "note": "Inés se queda con la talla y camina hacia el molino"},
+  {"paras": "c13p014-c13p016", "mode": "told", "note": "Julián cuenta la venta del molino"},
+  {"paras": "c13p017-c13p023", "mode": "real", "note": "visita al molino y cruce en barca con Lema"},
+  {"paras": "c13p024", "mode": "memory", "note": "'De niña' y 'solía cerrar los ojos': recuerdo de infancia"},
+  {"paras": "c13p025-c13p028", "mode": "told", "note": "Lema cuenta lo que preguntaba la abuela"},
+  {"paras": "c13p029-c13p039", "mode": "real", "note": "Inés y Tomás en la casa; propuesta de cavar el domingo"}
+ ],
+ "when": {
+  "anchor": "el sábado (c13p001); el lunes de la abuela (c13p003); en septiembre (c13p008); hace nueve años (c13p014); hace diez años (c13p025); aquel verano (c13p038); el domingo (c13p039)",
+  "relative": [
+   "El capítulo ocurre el sábado, después de la noche del lunes de la abuela (c13p003) y antes del domingo en que quieren cavar (c13p039).",
+   "La abuela habla siempre en pasado ('firmó', 'no esperó nada en su vida'): probablemente ya ha muerto cuando ocurre el capítulo; es inferencia."
+  ]
+ },
+ "names": [
+  {"name": "la tía", "who": "Rosa", "para": "c13p001"},
+  {"name": "tu hermano", "who": "Tomás", "para": "c13p008"},
+  {"name": "el santo", "who": "San Telmo", "para": "c13p011"},
+  {"name": "el relojero", "who": "Julián Ferreiro", "para": "c13p019"},
+  {"name": "un sobrino de Cádiz", "who": "sobrino de Julián Ferreiro (no nombrado)", "para": "c13p016"},
+  {"name": "usted", "who": "Inés", "para": "c13p018"},
+  {"name": "tu padre", "who": "el padre de Inés", "para": "c13p025"},
+  {"name": "la vieja", "who": "la abuela", "para": "c13p031"},
+  {"name": "la garza", "who": "unknown", "para": "c13p026"}
+ ],
+ "reveals": [
+  {"para": "c13p003", "what": "Rosa es quien se levantó de noche, el lunes de la abuela, mientras Inés y Tomás dormían"},
+  {"para": "c13p006", "what": "la abuela firmó ante notario sobre las salinas, que son de los dos a medias"},
+  {"para": "c13p014", "what": "la abuela vendió el molino de marea a Julián hace nueve años, en secreto"},
+  {"para": "c13p035", "what": "el padre de Inés enterró una caja de hojalata con un barco en la tapa, y Inés lo vio"}
+ ],
+ "knowledge": [
+  {"para": "c13p004", "who": "Rosa", "act": "knows", "what": "dónde estaba el sobre pardo: detrás, en el desconchón de la pared"},
+  {"para": "c13p006", "who": "Inés", "act": "learns", "what": "que la abuela firmó un papel y que las salinas son de los dos"},
+  {"para": "c13p008", "who": "la abuela", "act": "acts on", "what": "pidió a Rosa que guardara el sobre hasta ver de qué pie cojeaba Tomás"},
+  {"para": "c13p009", "who": "Tomás", "act": "knows", "what": "lo del sobre (según Inés)"},
+  {"para": "c13p010", "who": "Rosa", "act": "knows", "what": "que Tomás sabe lo del sobre"},
+  {"para": "c13p011", "who": "Inés", "act": "acts on", "what": "pide que no se toque nada hasta hablar con Tomás"},
+  {"para": "c13p014", "who": "Julián Ferreiro", "act": "knows", "what": "la venta del molino y las razones de la abuela"},
+  {"para": "c13p015", "who": "Inés", "act": "does not know", "what": "que el molino se había vendido"},
+  {"para": "c13p016", "who": "Julián Ferreiro", "act": "knows", "what": "que el molino vuelve a la casa cuando él muera, según lo tiene escrito"},
+  {"para": "c13p018", "who": "Julián Ferreiro", "act": "knows", "what": "que Inés sabe dibujar la rueda"},
+  {"para": "c13p020", "who": "Julián Ferreiro", "act": "acts on", "what": "da a Inés el plano antiguo y le pide devolverlo un lunes"},
+  {"para": "c13p025", "who": "Lema", "act": "knows", "what": "que la abuela preguntaba por Inés cada invierno"},
+  {"para": "c13p029", "who": "Tomás", "act": "knows", "what": "que alguien le ha contado lo del sobre (no pregunta quién)"},
+  {"para": "c13p029", "who": "Inés", "act": "does not know", "what": "cómo sabe Tomás lo del sobre"},
+  {"para": "c13p031", "who": "la abuela", "act": "knows", "what": "lo de los cinco años de la venta de las salinas (según Tomás)"},
+  {"para": "c13p035", "who": "Inés", "act": "knows", "what": "que su padre enterró la caja de hojalata aquí mismo"},
+  {"para": "c13p039", "who": "Tomás", "act": "acts on", "what": "cavar el domingo con la marea baja"}
+ ],
+ "secrets": [
+  {"para": "c13p004", "what": "Rosa se levantó de noche y sacó el sobre del cajón de las sábanas", "seen_by": []},
+  {"para": "c13p008", "what": "la abuela pidió a Rosa, en septiembre, que guardara el sobre", "seen_by": ["la abuela", "Rosa"]},
+  {"para": "c13p014", "what": "la venta del molino, que la abuela quiso mantener oculta", "seen_by": ["la abuela", "Julián Ferreiro"]},
+  {"para": "c13p016", "what": "lo que Julián tiene escrito sobre el molino", "seen_by": []},
+  {"para": "c13p035", "what": "el padre de Inés enterró una caja de hojalata bajo la higuera", "seen_by": ["Inés"]}
+ ],
+ "states": [
+  {"para": "c13p013", "who": "la rueda del molino", "change": "se pudre (la última pala)"},
+  {"para": "c13p014", "who": "el molino de marea", "change": "is sold"},
+  {"para": "c13p025", "who": "el padre de Inés", "change": "dies"},
+  {"para": "c13p030", "who": "la botella", "change": "is hidden"},
+  {"para": "c13p035", "who": "la caja de hojalata", "change": "is buried"}
+ ],
+ "recalls": [
+  {"para": "c13p003", "who": "Rosa", "of": "la noche del lunes de la abuela", "says": "se levantó, arrastró el reclinatorio, y el sobre quedó detrás, en el desconchón de la pared"},
+  {"para": "c13p014", "who": "Julián Ferreiro", "of": "la venta del molino hace nueve años", "says": "pagó al contado y la abuela le obligó a regatear para abajo"},
+  {"para": "c13p024", "who": "Inés", "of": "el cruce del caño de niña", "says": "solía cerrar los ojos para que el cambio la pillara desprevenida"},
+  {"para": "c13p025", "who": "Lema", "of": "las preguntas de la abuela cada invierno", "says": "le preguntaba si había visto a Inés en la otra orilla"},
+  {"para": "c13p035", "who": "Inés", "of": "aquel verano", "says": "vio a papá enterrar una caja de hojalata con un barco en la tapa"}
+ ],
+ "threads": [
+  {"para": "c13p004", "act": "opens", "what": "el contenido del sobre pardo, con lacre, sin revelar"},
+  {"para": "c13p008", "act": "closes", "what": "la pregunta de Inés: por qué lo escondió Rosa"},
+  {"para": "c13p011", "act": "opens", "what": "el barquito torcido en la mano de San Telmo, que nadie debe tocar"},
+  {"para": "c13p016", "act": "opens", "what": "el molino vuelve a la casa cuando Julián muera"},
+  {"para": "c13p020", "act": "opens", "what": "devolver el plano del molino un lunes"},
+  {"para": "c13p031", "act": "opens", "what": "Tomás quiere marcharse; Inés dice que se aburrirá"},
+  {"para": "c13p035", "act": "opens", "what": "la caja de hojalata enterrada aquí mismo"},
+  {"para": "c13p038", "act": "closes", "what": "la pregunta de Tomás: cuándo se enterró la caja (aquel verano)"},
+  {"para": "c13p039", "act": "opens", "what": "cavar el domingo con la marea baja"}
+ ],
+ "unshown": [
+  {"para": "c13p003", "what": "el lunes de la abuela y la noche en que Rosa se levantó: ocurre antes del capítulo"},
+  {"para": "c13p014", "what": "la venta del molino hace nueve años, como la cuenta Julián"},
+  {"para": "c13p025", "what": "la muerte del padre de Inés, hace diez años"},
+  {"para": "c13p029", "what": "las escrituras de las que hablan Inés y Tomás, no mostradas"}
+ ],
+ "voice": [
+  {"who": "Rosa", "traits": "frases ordenadas como un recibo; se corrige volviendo atrás; habla poco de algo que no sea comida"},
+  {"who": "Inés", "traits": "breve y directa; pregunta sin rodeos; respuestas cortas ('Julián, no hace falta')"},
+  {"who": "Julián Ferreiro", "traits": "formal, usa 'usted' con Inés; precisión y monólogos sobre el molino; ironía contenida"},
+  {"who": "Lema", "traits": "directo y seco, tutea; frases cortas; afecto contenido al hablar de la abuela"},
+  {"who": "Tomás", "traits": "respuestas cortas y evasivas; 'No me aburro'; sequedad al preguntar"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c13p003", "what": "'El lunes de tu abuela' es ambiguo: no se dice qué lunes (¿muerte, funeral, otro?)"},
+  {"para": "c13p019", "what": "'Llevaba años calculando' se cuenta desde dentro de Inés, que no puede saberlo (ver pov_slips)"},
+  {"para": "c13p020", "what": "'sin ninguna zona de meditación' es una frase extraña para un plano de molino; ¿error o nota deliberada?"},
+  {"para": "c13p024", "what": "'la barca había girado sola' no se explica; puede ser simbólico o un error"},
+  {"para": "c13p035", "what": "'Aquí mismo, debajo' no dice el punto exacto del patio; la ubicación queda sin precisar"}
+ ]}

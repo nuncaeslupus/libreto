@@ -1,0 +1,74 @@
+{"chapter": "c09", "title": "El sueño de la higuera",
+ "pov": "third person: Inés",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c09p001-c09p001", "mode": "real", "note": "frame: Inés se queda dormida en la silla junto a la cama de la abuela; 'Lo que sigue lo soñó Inés'"},
+  {"paras": "c09p002-c09p035", "mode": "dream", "note": "marked by 'lo soñó Inés' (c09p001) and 'En el sueño era verano' (c09p002); ends when she wakes in c09p036"},
+  {"paras": "c09p036-c09p042", "mode": "real", "note": "she wakes: 'Se había dado contra el quicio de la ventana'; the grandmother speaks; she goes to the patio and to the kitchen"}
+ ],
+ "when": {"anchor": "'la madrugada del jueves' (c09p001); 'Hoy es jueves' said inside the dream (c09p028); 'Navidad' as a future return (c09p033)",
+          "relative": ["The waking frame happens during the same night, before dawn: the light is grey on waking (c09p036). The dream is set in August ('un calor de agosto', c09p003) and is not dated in the real frame. 'Navidad' is in the future, so the frame is before Christmas."]},
+ "names": [
+  {"name": "la abuela", "who": "la abuela de Inés, the woman in the bed", "para": "c09p001"},
+  {"name": "su padre", "who": "el padre de Inés; in the dream he is told he is dead ('Papá, estás muerto')", "para": "c09p002"},
+  {"name": "Papá", "who": "el padre de Inés", "para": "c09p006"},
+  {"name": "su tía", "who": "Rosa", "para": "c09p014"},
+  {"name": "su hermano", "who": "Tomás", "para": "c09p031"},
+  {"name": "su jefe", "who": "el jefe de Inés en la oficina de Puerto Nuevo", "para": "c09p017"},
+  {"name": "Julián", "who": "Julián Ferreiro", "para": "c09p025"},
+  {"name": "el hombre de las balsas", "who": "unknown (in the dream, all the men are 'el mismo hombre')", "para": "c09p004"},
+  {"name": "Sabela", "who": "unknown; Inés gives 'el pañuelo' as identification", "para": "c09p021"},
+  {"name": "Capitana", "who": "unknown; a creature with a red ribbon, in the dream", "para": "c09p025"}
+ ],
+ "reveals": [
+  {"para": "c09p036", "what": "The whole dream sat beside the grandmother's bed: Inés was asleep in the chair, the grandmother is in the bed, breathing hard, so the earlier scenes are read as a dream of that vigil"}
+ ],
+ "knowledge": [
+  {"para": "c09p004", "who": "Inés", "act": "knows", "what": "in the dream, the men on the rafts are all one man, and shouting would turn them all around"},
+  {"para": "c09p011", "who": "Inés", "act": "does not know", "what": "what is inside the tin box"},
+  {"para": "c09p017", "who": "el jefe", "act": "knows", "what": "that Inés goes barefoot"},
+  {"para": "c09p019", "who": "Inés", "act": "does not know", "what": "whether her grandmother suffers, whether her father saw her below, whether the house will last the winter; she can form only one question"},
+  {"para": "c09p022", "who": "la abuela", "act": "does not know", "what": "who Sabela is"},
+  {"para": "c09p025", "who": "Julián Ferreiro", "act": "knows", "what": "that the wind has a loose spring, which is why it blows at the wrong time"},
+  {"para": "c09p035", "who": "Tomás", "act": "knows", "what": "that Inés will not return at Christmas (he says 'Mentira')"},
+  {"para": "c09p041", "who": "Inés", "act": "acts on", "what": "decides not to tell anyone about the dream"}
+ ],
+ "secrets": [
+  {"para": "c09p008", "what": "the father buries a tin box in a hole in the patio", "seen_by": ["Inés"]},
+  {"para": "c09p042", "what": "Inés burns the margin where she wrote the dream words, in the kitchen fire", "seen_by": ["Inés"]}
+ ],
+ "states": [
+  {"para": "c09p013", "who": "la torre", "change": "falls into the road below ('se vino abajo sobre la cuesta'), in the dream"},
+  {"para": "c09p018", "who": "la abuela", "change": "has gills in the neck, in the dream"},
+  {"para": "c09p030", "who": "el padre de Inés", "change": "is gone from the patio ('ya no estaba'), in the dream"},
+  {"para": "c09p036", "who": "la abuela", "change": "is breathing in gasps on a pile of pillows (the real frame)"}
+ ],
+ "recalls": [
+  {"para": "c09p040", "who": "Inés", "of": "the father whistling the two notes in the dream", "says": "she still hears the two notes, the long and the short"},
+  {"para": "c09p042", "who": "Inés", "of": "the dream", "says": "she writes higuera, branquias and jefe on the margin of a bill"}
+ ],
+ "threads": [
+  {"para": "c09p008", "act": "opens", "what": "the tin box buried under the fig tree, 'es para el que sepa injertar' (c09p012)"},
+  {"para": "c09p017", "act": "opens", "what": "the plan the boss asks for before noon, with a line that escapes the paper"},
+  {"para": "c09p021", "act": "opens", "what": "the question of Sabela and her handkerchief, never answered"},
+  {"para": "c09p030", "act": "opens", "what": "the grafting knife stuck on the grave; Tomás says it belongs to the house"},
+  {"para": "c09p033", "act": "opens", "what": "whether Inés returns at Christmas: 'Vuelves en Navidad' / 'Claro' / 'Mentira'"},
+  {"para": "c09p036", "act": "closes", "what": "the dream ends: Inés wakes in the chair beside the grandmother"}
+ ],
+ "unshown": [
+  {"para": "c09p042", "what": "'como había leído que se hacía': the habit of writing down dreams is mentioned as something she read about, not shown earlier"}
+ ],
+ "voice": [
+  {"who": "el padre de Inés", "traits": "dry and terse, in the dream: 'Lo que tiene que haber.'; 'Es para el que sepa injertar.'"},
+  {"who": "la abuela", "traits": "short, tender, almost childish questions and statements: 'Mira. Ya no me ahogo.' 'Estabas hablando.'"},
+  {"who": "Tomás", "traits": "teasing, short sentences: 'Vuelves en Navidad.' 'Mentira.'"},
+  {"who": "Julián Ferreiro", "traits": "patient, absurd, logical in its own way: 'Todo se puede arreglar los lunes.' 'Entonces no.'"},
+  {"who": "Inés", "traits": "short questions and replies; in the dream she stays quiet ('así que no gritó')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c09p030", "what": "the fig tree is bare, without a single leaf, and the grandmother's voice in c09p037 sits in the same frame as c09p040, where the tree still has yellow leaves; the change is within the dream-to-waking shift, so it reads as a deliberate contrast, not a fixed fact"},
+  {"para": "c09p021", "what": "'Sabela' is a name, but c09p023 treats it as a handkerchief ('El pañuelo'); the name is unclear"},
+  {"para": "c09p025", "what": "'Capitana' is capitalised like a character but is a bird with a red ribbon; kind unclear"},
+  {"para": "c09p013", "what": "San Telmo, a statue in a niche, speaks in the first person complaint 'se quejaba de reúma'; the dream logic is unexplained"}
+ ]}

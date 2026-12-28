@@ -1,0 +1,312 @@
+[
+{
+"entity": "marion-mcgregor",
+"paras": [
+"c14p002",
+"c20p003"
+],
+"what": "Marion's fall is dated to the first days of June, but the woods were already turning autumn colours weeks before the fall, and Thanksgiving comes during her recovery.",
+"confidence": "high"
+},
+{
+"entity": "marion-mcgregor",
+"paras": [
+"c16p014",
+"c17p012",
+"c19p027",
+"c20p021"
+],
+"what": "The night of Marion's fall is a Sunday (the prayer-meeting expedition), but Bram later recollects it as a Wednesday night.",
+"confidence": "high"
+},
+{
+"entity": "marion-mcgregor",
+"paras": [
+"c01p007",
+"c20p092",
+"c20p094",
+"c20p116"
+],
+"what": "Marion was born in Coaltown and lived there as a little girl, yet says she never lived anywhere but at Holford and in the valley.",
+"confidence": "medium"
+},
+{
+"entity": "marion-mcgregor",
+"paras": [
+"c22p006",
+"c22p015"
+],
+"what": "Marion has been training for foreign missionary work for three years, yet the idea is said to have been in her mind for two years past.",
+"confidence": "medium"
+},
+{
+"entity": "mismo-detalle",
+"paras": [
+"c13p042",
+"c18p003"
+],
+"what": "Aunt Eugenia is eighty-eight, but later 'at seventy, and blind besides'",
+"confidence": "high"
+},
+{
+"entity": "mismo-detalle",
+"paras": [
+"c14p002",
+"c18p001",
+"c20p003"
+],
+"what": "Marion's fall comes in the autumn, before Thanksgiving, but later it is 'a fall taken in the first days of June'",
+"confidence": "high"
+},
+{
+"entity": "rose-adele-beaubien",
+"paras": [
+"c01p018",
+"c01p061"
+],
+"what": "Rose's husband, Therese's father, is called \"Tom Beaubien\" in one place and \"Tone Beaubien\" everywhere else.",
+"confidence": "medium"
+},
+{
+"entity": "madame-duval",
+"paras": [
+"c11p017",
+"c19p035",
+"c02p026"
+],
+"what": "Madame Duval is the mother of Therese's mother (and Therese's grandmother on that side), but c19p035 says she is Therese's father's own mother.",
+"confidence": "high"
+},
+{
+"entity": "madame-duval",
+"paras": [
+"c11p024"
+],
+"what": "The martyr is called Therese's great-grandfather, but Madame Duval says in the same speech that it was her own grandfather who was shot (her father escaped).",
+"confidence": "high"
+},
+{
+"entity": "madame-duval",
+"paras": [
+"c02p071",
+"c11p018"
+],
+"what": "Therese says her grandmother always asks many questions about her mother and prays for her, but later it is the first time grand-mère has mentioned her mother to Therese.",
+"confidence": "medium"
+},
+{
+"entity": "antoine-tone-beaubien",
+"paras": [
+"c01p018",
+"c02p022"
+],
+"what": "The narrator calls Therese's father \"Tom Beaubien\", but he is Antoine, usually called Tone (and \"Tone Beaubien's daughter\" elsewhere).",
+"confidence": "medium"
+},
+{
+"entity": "hector-mcgregor",
+"paras": [
+"c01p004",
+"c18p131"
+],
+"what": "Hector McGregor came over from Scotland (a Highlander), yet later he was born in the Dublin streets and lived there until he came over the sea",
+"confidence": "high"
+},
+{
+"entity": "abraham-bram",
+"paras": [
+"c14p033",
+"c21p069"
+],
+"what": "Bram has the most placid temper in the family, yet later he had always had the hottest temper of all the brothers",
+"confidence": "high"
+},
+{
+"entity": "the-voice-in-the-night",
+"paras": [
+"c16p009",
+"c17p012",
+"c20p021"
+],
+"what": "The expedition on which Marion fell over the cliff was on a Sunday (evening), but Bram later recalls that the night she fell was a Wednesday.",
+"confidence": "high"
+},
+{
+"entity": "aunt-eugenia",
+"paras": [
+"c13p042",
+"c14p081",
+"c18p003"
+],
+"what": "Aunt Eugenia is said to be eighty-eight (c13p042, c14p081), but the narrator later gives her age as seventy (c18p003).",
+"confidence": "high"
+},
+{
+"entity": "duke-of-callum",
+"paras": [
+"c04p014",
+"c18p113"
+],
+"what": "The duke's gift to Hector is a silver snuff-mull with a Cairngorm pebble lid (c04p014), but later it is a little horn mull with a wooden lid (c18p113).",
+"confidence": "high"
+},
+{
+"entity": "snuff-mull",
+"paras": [
+"c04p014",
+"c18p113"
+],
+"what": "The duke's gift to Grandfather is a fine silver snuff-mull with a Cairngorm pebble lid, but later the mull the duke sent him is a little horn one with a wooden lid.",
+"confidence": "high"
+},
+{
+"entity": "therese-beaubien",
+"paras": [
+"c19p034",
+"c10p057",
+"c19p036"
+],
+"what": "Marion asks whether Therese is still in Paris with the Tremaines, although Therese never went (Kitty told them so, and the talk then says she did not go).",
+"confidence": "medium"
+},
+{
+"entity": "therese-beaubien",
+"paras": [
+"c04p056",
+"c06p036"
+],
+"what": "Therese says she works for seventy-five cents a week, later Mrs. Tremaine pays her a dollar and a half a week, with no raise mentioned.",
+"confidence": "medium"
+},
+{
+"entity": "robert-rob-roy-campbell",
+"paras": [
+"c13p060",
+"c18p102"
+],
+"what": "Rob alone has red hair and blue eyes, yet later he pushes black curls out of his dark eyes",
+"confidence": "high"
+},
+{
+"entity": "van-alstine-overbeck",
+"paras": [
+"c12p062",
+"c14p090"
+],
+"what": "Van Alstine & Overbeck keep six four-mule teams at work, yet later two teams are all they keep for hauling",
+"confidence": "medium"
+},
+{
+"entity": "the-martyr",
+"paras": [
+"c11p024",
+"c11p043"
+],
+"what": "Madame Duval calls the martyr Therese's great-grandfather and then says it was her own grandfather who was shot dead, though she is Therese's grandmother.",
+"confidence": "medium"
+},
+{
+"entity": "the-miniature",
+"paras": [
+"c02p082",
+"c11p044"
+],
+"what": "The miniature Therese was given is a gold setting on a hair chain, but later it has a worn silver frame and hangs on a frayed black ribbon.",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c13p042",
+"c14p081",
+"c18p003"
+],
+"what": "Aunt Eugenia is eighty-eight, but later she is said to be seventy.",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c16p009",
+"c16p016",
+"c20p021"
+],
+"what": "Marion's fall happens on the outing set out for on a Sunday, yet Bram recalls the night she fell over the cliff as a Wednesday.",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c12p062",
+"c14p090"
+],
+"what": "Van Alstine & Overbeck keep six four-mule teams at work all the time, but later two teams are all they keep for hauling.",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c01p004",
+"c18p131"
+],
+"what": "Hector McGregor came over from Scotland and tells Scotch stories, yet he is said to have been born and lived in Dublin until he came over the sea.",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c01p004",
+"c08p051",
+"c08p053"
+],
+"what": "Aunt Baby (Barbara) is fifty-five, but Mrs. Campbell calls her a woman of forty.",
+"confidence": "medium"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c02p014",
+"c04p056",
+"c06p036"
+],
+"what": "Therese earns seventy-five cents a week, then is said to be paid a dollar and a half a week, with no raise mentioned.",
+"confidence": "medium"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c10p076",
+"c14p002",
+"c18p121"
+],
+"what": "Aunt Baby sent Marion away 'six months before', but Marion left in summer and it is only Thanksgiving.",
+"confidence": "medium"
+},
+{
+"entity": "reverend-doctor-duncan-campbell",
+"paras": [
+"c03p047",
+"c18p120"
+],
+"what": "Doctor Campbell is a somewhat small, little gentleman on arrival, but later is so tall he has to stoop almost double over Frank's cabinet.",
+"confidence": "high"
+},
+{
+"entity": "reverend-doctor-duncan-campbell",
+"paras": [
+"c03p047",
+"c18p120"
+],
+"what": "Doctor Campbell has a flowing red beard on arrival, but later a long black beard.",
+"confidence": "high"
+},
+{
+"entity": "barbara-mcgregor",
+"paras": [
+"c01p004",
+"c08p053"
+],
+"what": "Barbara (Aunt Baby) is fifty-five, yet Mrs. Campbell later calls her \"a woman of forty\".",
+"confidence": "high"
+}
+]

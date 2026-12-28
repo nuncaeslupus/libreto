@@ -1,0 +1,121 @@
+{"chapter": "c11", "title": "\"THE CLEAR CALL.\"",
+ "pov": "third person, close to Therese (her thoughts and prayers are given directly)",
+ "pov_slips": [
+  {"para": "c11p025", "what": "narrator steps out of the story with a footnote on Romanist persecution and Protestant pastors in the galleys"},
+  {"para": "c11p057", "what": "narrator refers to a twilight talk with Hector McGregor 'recorded in a past chapter', which only the author's view can see"}
+ ],
+ "segments": [
+  {"paras": "c11p001-c11p003", "mode": "real", "note": "present scene: Therese's hesitation and Mrs. Tremaine's plan, given as the background"},
+  {"paras": "c11p004", "mode": "memory", "note": "Kitty's childhood recollections of Paris, 'juvenile recollections', told by Kitty"},
+  {"paras": "c11p024-c11p027", "mode": "told", "note": "Madame Duval tells the family history of the martyr, the carried-off girl and the flight to Canada"},
+  {"paras": "c11p033-c11p034", "mode": "told", "note": "Madame Duval tells the story of the great-grandmother in the miniature"},
+  {"paras": "c11p054", "mode": "hypothetical", "note": "'If I went abroad and learned French at Paris...' Therese imagines the other road"},
+  {"paras": "c11p055", "mode": "real", "note": "Therese's reasoning, spoken aloud after she has sat down on the steps of the little farm: 'I believe it is a clear call'"}
+ ],
+ "when": {"anchor": "'I am eighty years old this month'; 'for a day or two'; 'for more than a year past'; Kitty's scholarship 'has only two years to run'; Miss Oliver's school opening (future)",
+          "relative": ["This chapter happens after Mrs. Tremaine's plan is settled and before Miss Oliver's school opens, because Therese is still preparing for the school (c11p073).",
+                       "It follows the twilight talk with Hector McGregor from an earlier chapter (c11p057), and the Doctor's warning to Therese (c11p010-c11p012), which it does not directly show.",
+                       "The afternoon walk to the little farm (c11p047-c11p056) falls on a day when the sun is low, and the decision is made the day before the talk with Mrs. Tremaine (c11p062-c11p063)."]},
+ "names": [
+  {"name": "Grand-mère", "who": "Madame Duval", "para": "c11p013"},
+  {"name": "grandmother", "who": "Madame Duval", "para": "c11p023"},
+  {"name": "the old lady", "who": "Madame Duval", "para": "c11p015"},
+  {"name": "the old man", "who": "Grandfather Beaubien", "para": "c11p005"},
+  {"name": "the doctor", "who": "Doctor Gates", "para": "c11p008"},
+  {"name": "Madame (for Mrs. Tremaine)", "who": "Mrs. Tremaine", "para": "c11p006"},
+  {"name": "Madame (for Madame Duval's house)", "who": "Madame Duval", "para": "c11p007"},
+  {"name": "Marion", "who": "unknown: probably Marion McGregor, but this chapter does not say so", "para": "c11p003"},
+  {"name": "Mr. McGregor", "who": "unknown: the will-keeper, not said to be Hector McGregor", "para": "c11p023"},
+  {"name": "the child (ten years old)", "who": "unknown: not named as Great-grandmother Therese, though she is likely", "para": "c11p024"},
+  {"name": "the martyr", "who": "unknown; called 'thy great-grandfather' and 'my grandfather' in the same paragraph", "para": "c11p024"},
+  {"name": "cousin", "who": "unknown: Mrs. Tremaine's 'cousin' (c11p060) and Cousin Tilly are not explicitly linked", "para": "c11p060"},
+  {"name": "mother's old house", "who": "Adele's house, the little farm", "para": "c11p047"},
+  {"name": "poor mamma", "who": "Adele", "para": "c11p022"}
+ ],
+ "reveals": [
+  {"para": "c11p024", "what": "The stain on the Bible is the blood of a martyr who was shot at a preaching in the family's past."},
+  {"para": "c11p033", "what": "The miniature shows Therese's great-grandmother, from a noble family, who fled the family for her faith and was sheltered by Pastor Rabant."},
+  {"para": "c11p035", "what": "Madame Duval says Therese looks just like that great-grandmother, which explains Therese's earlier feeling that she had seen someone like her."}
+ ],
+ "knowledge": [
+  {"para": "c11p010", "who": "Doctor Gates", "act": "learns", "what": "Madame Duval is not well and is not fit to live alone (from Madeline Lenoir)"},
+  {"para": "c11p012", "who": "Therese", "act": "learns", "what": "Madame Duval can no longer make her own fire or cook; Madeline Lenoir visits as often as she can"},
+  {"para": "c11p018", "who": "Therese", "act": "learns", "what": "Madame Duval had a youngest child, Adele, who is Therese's mother"},
+  {"para": "c11p023", "who": "Therese", "act": "learns", "what": "Madame Duval's will is with Mr. McGregor, and Therese will inherit the house"},
+  {"para": "c11p033", "who": "Therese", "act": "learns", "what": "The miniature shows Therese's great-grandmother, namesake of Therese"},
+  {"para": "c11p041", "who": "Madame Duval", "act": "knows", "what": "The cheese recipe: nobody else here knows how to make it"},
+  {"para": "c11p050", "who": "Mrs. Tremaine", "act": "knows", "what": "She has a fear of Adele's house"},
+  {"para": "c11p066", "who": "Mrs. Tremaine", "act": "learns", "what": "Therese's reasons for staying with her grandmother"},
+  {"para": "c11p063", "who": "Kitty", "act": "learns", "what": "Therese is staying in Holford with her grandmother, not going to Paris"},
+  {"para": "c11p027", "who": "Therese", "act": "does not know", "what": "What became of the girl carried off: nobody knows"},
+  {"para": "c11p071", "who": "Mrs. Tremaine", "act": "acts on", "what": "She arranges Therese's nomination to Cousin Tilly's scholarship, using Marion McGregor's withdrawal"}
+ ],
+ "secrets": [
+  {"para": "c11p044", "what": "Therese prays and searches her Bible alone at night", "seen_by": []},
+  {"para": "c11p053", "what": "Therese unlocks the little farm and goes through its rooms alone, taking a handkerchief", "seen_by": []},
+  {"para": "c11p062", "what": "Therese makes her decision alone on the steps of the little farm", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c11p003", "who": "Mrs. Tremaine's late husband", "change": "dies"},
+  {"para": "c11p024", "who": "the martyr", "change": "dies"},
+  {"para": "c11p024", "who": "the girl carried off", "change": "is carried away"},
+  {"para": "c11p027", "who": "the martyr's wife", "change": "dies"},
+  {"para": "c11p027", "who": "Madame Duval's father", "change": "leaves for good (to Canada)"},
+  {"para": "c11p053", "who": "the little farm", "change": "is sealed and emptied: windows nailed up, furniture removed"},
+  {"para": "c11p058", "who": "Adele", "change": "forsakes Therese (left as an absence)"},
+  {"para": "c11p062", "who": "Therese", "change": "stays in Holford with her grandmother instead of going abroad"},
+  {"para": "c11p071", "who": "Marion McGregor", "change": "withdraws from the school"},
+  {"para": "c11p003", "who": "Mrs. Tremaine", "change": "closes her house in Holford and goes abroad"}
+ ],
+ "recalls": [
+  {"para": "c11p004", "who": "Kitty", "of": "her childhood in Paris", "says": "walks under the trees in the Champs Elysees, and beautiful shops and bonbons; her childhood was happy"},
+  {"para": "c11p024", "who": "Madame Duval", "of": "the martyr's death at a preaching and the carried-off girl", "says": "the martyr was shot down and died; her uncle and father escaped with the news and the Bible; the girl was carried away and never seen again"},
+  {"para": "c11p027", "who": "Madame Duval", "of": "her father's sons' flight to Canada", "says": "they lurked in dens and caves, then escaped to Canada where they had relations and friends"},
+  {"para": "c11p033", "who": "Madame Duval", "of": "Great-grandmother Therese's flight from her family", "says": "she was cast off for the Reformed faith and sheltered by Pastor Rabant, where the great-grandfather found and married her"},
+  {"para": "c11p057", "who": "narrator", "of": "Therese's twilight talk with old Hector McGregor (earlier chapter)", "says": "it changed Therese's life; her religious feeling became real to her"},
+  {"para": "c11p058", "who": "Therese", "of": "her mother's abandonment", "says": "the mother who had been her one object in life forsook her; she felt adrift"},
+  {"para": "c11p003", "who": "Mrs. Tremaine", "of": "the old relative's inheritance near Paris", "says": "the estate came unexpectedly from an old relative of her late husband, on condition she live there two or three years"}
+ ],
+ "threads": [
+  {"para": "c11p002", "act": "opens", "what": "Therese's choice between Mrs. Tremaine's plan and staying with her grandmother"},
+  {"para": "c11p006", "act": "opens", "what": "Grandfather Beaubien's request: lay flowers on the graves of Therese's kindred in Normandy"},
+  {"para": "c11p022", "act": "opens", "what": "whether Adele (poor mamma) will return"},
+  {"para": "c11p024", "act": "opens", "what": "the heirlooms to keep: the clock, the old bureau, the carved chest and the Bible"},
+  {"para": "c11p026", "act": "opens", "what": "the fate of the girl carried off: nobody knows"},
+  {"para": "c11p030", "act": "opens", "what": "the story behind the miniature, which Madame Duval promised to tell"},
+  {"para": "c11p033", "act": "closes", "what": "the story of the miniature is told"},
+  {"para": "c11p037", "act": "opens", "what": "whether Madame Duval will take someone to stay with her, as the doctor advised"},
+  {"para": "c11p039", "act": "closes", "what": "Joujou Lenoir rejected: Madame Duval cannot bear a stranger about her"},
+  {"para": "c11p041", "act": "opens", "what": "the promised recipe for the cream-cheese"},
+  {"para": "c11p062", "act": "closes", "what": "Therese's decision to stay with her grandmother is made"},
+  {"para": "c11p067", "act": "opens", "what": "Kitty's promise that Therese must come to the Tremaines if anything happens"},
+  {"para": "c11p070", "act": "opens", "what": "Kitty's scholarship offered to Therese"},
+  {"para": "c11p071", "act": "closes", "what": "Mrs. Tremaine arranges the nomination: Cousin Tilly will give it to Therese"},
+  {"para": "c11p073", "act": "opens", "what": "Therese's preparation for Miss Oliver's school opening"},
+  {"para": "c11p073", "act": "opens", "what": "Kitty's promise to write often"}
+ ],
+ "unshown": [
+  {"para": "c11p003", "what": "'as she had told Marion': Mrs. Tremaine's plan was told to Marion earlier"},
+  {"para": "c11p057", "what": "'the twilight talk with old Hector McGregor recorded in a past chapter'"},
+  {"para": "c11p061", "what": "'such a plan as had been made for her' and 'such a career as had been opened for her': shown in earlier chapters"},
+  {"para": "c11p070", "what": "Kitty's scholarship, and its two years to run, are not shown before this chapter"}
+ ],
+ "voice": [
+  {"who": "Madame Duval", "traits": "formal and biblical, few words, many 'thou' and 'thee'; short French exclamations ('Bah!', 'grand-mère'); speaks of the dead with resignation"},
+  {"who": "Grandfather Beaubien", "traits": "old-fashioned, pious, 'Thou hast been a dutiful daughter', 'For me, I have...'; warm and generous"},
+  {"who": "Doctor Gates", "traits": "brisk, practical, plain, says 'Good-bye' at once; speaks of facts"},
+  {"who": "Kitty", "traits": "lively and spoiled, exclamations ('After we have it all so nicely arranged!'), 'too bad', 'mustn't she, mamma?'"},
+  {"who": "Mrs. Tremaine", "traits": "calm, gentle, decisive, 'Hush, dear!'; practical about education and money"},
+  {"who": "Therese", "traits": "earnest and devout, speaks aloud in prayer; 'I believe'; modest"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c11p024", "what": "Generation mismatch: the martyr is 'thy great-grandfather' (Therese's) and also 'my grandfather' (Madame Duval's), which cannot both be true of the same man"},
+  {"para": "c11p024", "what": "The carried-off girl is not named; the link to Great-grandmother Therese (c11p033) is only likely, not stated"},
+  {"para": "c11p069", "what": "Therese says Madame Duval 'doesn't really need a great deal done for her', contradicting the doctor (c11p010-c11p012) and Therese's own worry (c11p011, c11p055); it reads as Therese minimising, not as a fact"},
+  {"para": "c11p005", "what": "Grandfather Beaubien is 'far above' jealousy, but c11p061 says 'the Beaubiens had always felt some lurking jealousy' of Madame Duval; the two claims are about different people but the text reads as a contradiction"},
+  {"para": "c11p006", "what": "'Madame' is used for Mrs. Tremaine, while 'Madame Duval' is also called 'Madame' in c11p007 and c11p061, a naming ambiguity"},
+  {"para": "c11p060", "what": "'Mrs. Tremaine and her cousin': the cousin is unnamed here, and Cousin Tilly (c11p071) is not clearly linked"},
+  {"para": "c11p003", "what": "'as she had told Marion': Marion is not introduced in this chapter; Marion McGregor (c11p071) is probably the same, but this is not stated"},
+  {"para": "c11p013", "what": "The Bible is 'an heirloom of many generations', but c11p024 says the Bible came with the father, and the stain is from the martyr; no real conflict, but the age of the Bible is unclear"}
+ ]}

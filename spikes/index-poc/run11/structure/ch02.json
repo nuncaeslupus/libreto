@@ -1,0 +1,90 @@
+{"chapter": "c02", "title": "# CHAPTER II.",
+ "pov": "third person, mostly through Therese Beaubien",
+ "pov_slips": [
+  {"para": "c02p020", "what": "narrator gives the Frenchtown and Beaubien family background, which Therese could not know as a whole"},
+  {"para": "c02p025", "what": "narrator reports the robbery, the alibi and Alick McGregor's testimony, none of which Therese witnesses"},
+  {"para": "c02p089", "what": "the man and woman on the Blue Hill road are shown, outside Therese's sight"},
+  {"para": "c02p093", "what": "the man goes into the house alone; the narrator shows what the woman at the stile cannot see"}
+ ],
+ "segments": [
+  {"paras": "c02p001-c02p019", "mode": "real", "note": "Therese's arrival at the little red house on a June evening"},
+  {"paras": "c02p020-c02p030", "mode": "memory", "note": "backstory: Frenchtown, the Beaubiens, Tone's crimes, Rose's marriage, Therese's childhood"},
+  {"paras": "c02p031-c02p042", "mode": "memory", "note": "backstory: the decision to send Therese to Mrs. Tremaine's, past tense ('one day informed her')"},
+  {"paras": "c02p043-c02p053", "mode": "real", "note": "this visit: the evening, Miss Kitty's Testament, the parable of the sower"},
+  {"paras": "c02p054-c02p055", "mode": "dream", "note": "'she thought or dreamed' she heard people talking about money at night"},
+  {"paras": "c02p056-c02p087", "mode": "real", "note": "Saturday and Sunday morning: Rose's questions, the curl, the miniature, the parting at the stile"},
+  {"paras": "c02p088-c02p095", "mode": "real", "note": "Sunday evening: Therese misses the Testament; the man and woman on the Blue Hill road, not in Therese's view"}
+ ],
+ "when": {"anchor": "a June evening (c02p008); 'Saturday' (c02p059); 'Sunday morning' (c02p076); 'Next Saturday, perhaps' (c02p086)",
+          "relative": ["happens in June, after a winter at Mrs. Tremaine's (c02p043); the strangers and storm come on the Sunday evening after Therese leaves (c02p089), so the chapter's present ends that day"]},
+ "names": [
+  {"name": "madame", "who": "Mrs. Tremaine", "para": "c02p015"},
+  {"name": "the lady", "who": "Mrs. Tremaine", "para": "c02p032"},
+  {"name": "Mrs. Beaubien", "who": "Rose Beaubien", "para": "c02p013"},
+  {"name": "Rose Duval", "who": "Rose Beaubien", "para": "c02p023"},
+  {"name": "Tone", "who": "Antoine Beaubien", "para": "c02p022"},
+  {"name": "the old man", "who": "Grandfather Beaubien", "para": "c02p022"},
+  {"name": "the little girl", "who": "Therese Beaubien", "para": "c02p028"},
+  {"name": "Tone Beaubien's girl", "who": "Therese Beaubien", "para": "c02p030"},
+  {"name": "the old gentleman", "who": "unknown", "para": "c02p025"},
+  {"name": "the man on the Blue Hill road", "who": "unknown", "para": "c02p089"},
+  {"name": "his companion", "who": "unknown (the woman)", "para": "c02p090"}
+ ],
+ "reveals": [
+  {"para": "c02p055", "what": "a rough voice in the night demands 'the money' and says 'she' can get more; with c02p024, this suggests Rose was paying someone, probably Tone, and that her 'noise among the hens' excuse (c02p046) covered a secret visit"},
+  {"para": "c02p093", "what": "a stranger goes into the house alone and lights a lamp, then says all is 'safe' (c02p092, c02p094): the two may be after something in the house, which recasts the 'safe' and the missing Testament"}
+ ],
+ "knowledge": [
+  {"para": "c02p011", "who": "Therese Beaubien", "act": "knows", "what": "Mrs. Tremaine wants her to stay all summer"},
+  {"para": "c02p024", "who": "Rose Beaubien", "act": "knows", "what": "Tone's absences are not voyages, though she tells the sailor story"},
+  {"para": "c02p025", "who": "Alick McGregor", "act": "knows", "what": "that Tone was near the robbery's neighbourhood on the day of the murder"},
+  {"para": "c02p026", "who": "the people of Holford", "act": "does not know", "what": "Rose's share in her husband's misdeeds"},
+  {"para": "c02p061", "who": "Therese Beaubien", "act": "does not know", "what": "anything her mother has said about her father"},
+  {"para": "c02p063", "who": "Therese Beaubien", "act": "knows", "what": "her grandfather's account: Tone was led away by drink and bad company"},
+  {"para": "c02p069", "who": "Therese Beaubien", "act": "knows", "what": "Grandmother Duval prays for Rose and asks about her"},
+  {"para": "c02p073", "who": "Rose Beaubien", "act": "knows", "what": "that she has been unkind to her own mother and wants a blessing"},
+  {"para": "c02p095", "who": "the man", "act": "knows", "what": "that the house is left 'safe' and that they must be gone by morning"}
+ ],
+ "secrets": [
+  {"para": "c02p054", "what": "a secret night talk in the house about money, held in subdued tones", "seen_by": ["Therese Beaubien (asleep, unsure whether she dreamed it)"]},
+  {"para": "c02p093", "what": "the man goes into the house alone, out of sight, and lights a lamp", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c02p024", "who": "Gabriel Duval", "change": "dies"},
+  {"para": "c02p025", "who": "the old gentleman", "change": "is shot and robbed"},
+  {"para": "c02p025", "who": "Antoine Beaubien", "change": "leaves for good"},
+  {"para": "c02p031", "who": "Therese Beaubien", "change": "leaves home to live with Mrs. Tremaine"},
+  {"para": "c02p044", "who": "Michelle", "change": "is born"},
+  {"para": "c02p081", "who": "the black curl", "change": "is cut away from Therese's hair"},
+  {"para": "c02p082", "who": "the gold miniature", "change": "is given to Therese"},
+  {"para": "c02p088", "who": "French Testament", "change": "is lost"}
+ ],
+ "recalls": [
+  {"para": "c02p063", "who": "Therese Beaubien", "of": "Grandfather Beaubien's telling about Tone", "says": "Tone was led away by bad company and drink, and Therese promised to avoid drink"},
+  {"para": "c02p069", "who": "Therese Beaubien", "of": "Grandmother Duval's words about Tone", "says": "wherever Tone wandered, God saw him, so prayers can still reach him"}
+ ],
+ "threads": [
+  {"para": "c02p039", "act": "opens", "what": "Rose's unexplained reasons for sending Therese away"},
+  {"para": "c02p039", "act": "closes", "what": "Therese's wish to stay on at home with her mother, refused"},
+  {"para": "c02p050", "act": "opens", "what": "Therese's promise to Miss Kitty to read the French Testament every night"},
+  {"para": "c02p073", "act": "opens", "what": "Rose's message to her mother, asking for a blessing and her prayers"},
+  {"para": "c02p082", "act": "opens", "what": "the gold miniature, whose history Rose sends Therese to hear from her mother"},
+  {"para": "c02p086", "act": "opens", "what": "Therese's possible return home next Saturday"},
+  {"para": "c02p088", "act": "opens", "what": "the missing French Testament"},
+  {"para": "c02p095", "act": "opens", "what": "the strangers' errand and what they leave behind before morning"}
+ ],
+ "unshown": [
+  {"para": "c02p083", "what": "the history of the gold miniature, which Rose says her mother will tell (not told here)"}
+ ],
+ "voice": [
+  {"who": "Rose Beaubien", "traits": "short, clipped sentences; swings from sharp to tender ('my own darling'); calls Therese 'child'; evasive when asked about Tone"},
+  {"who": "Therese Beaubien", "traits": "cheerful, earnest and chatty; 'Oh' and 'mother'; quotes story-books and the Bible; builds hopes aloud"},
+  {"who": "the man on the Blue Hill road", "traits": "practical and reassuring: 'never fear', 'not unkindly'; terse about the errand"},
+  {"who": "the voice in the night", "traits": "rough and curt about money: 'Nonsense!'; 'you can make excuses enough'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c02p002", "what": "'antediluvean' is a misspelling of 'antediluvian'"},
+  {"para": "c02p089", "what": "the storm and the strangers come to Rose's house on Sunday evening, but Rose is never placed there that night"},
+  {"para": "c02p093", "what": "a stranger lights a lamp in the house while Rose, who should be there, is not mentioned"}
+ ]}

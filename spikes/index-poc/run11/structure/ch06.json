@@ -1,0 +1,91 @@
+{"chapter": "c06", "title": "CHAPTER VI.",
+ "pov": "third person, mostly through Marion",
+ "pov_slips": [
+  {"para": "c06p002", "what": "the narrator speaks directly to the reader about teachers who hide poetry from pupils"},
+  {"para": "c06p102", "what": "the narrator states what the fire's history was, which no one in the scene has yet worked out"}
+ ],
+ "segments": [
+  {"paras": "c06p001-c06p003", "mode": "told", "note": "narrator summarises the past weeks of lessons and Miss Oliver's school"},
+  {"paras": "c06p004-c06p124", "mode": "real", "note": "present-time scene on the walk home, at tea, then the search of the little house"},
+  {"paras": "c06p125", "mode": "letter", "note": "the mother's note, found in the cupboard, quoted in full"},
+  {"paras": "c06p126-c06p133", "mode": "real", "note": "Therese carried to the farm; she does not respond"}
+ ],
+ "when": {"anchor": "for two or three weeks; the Thursday evening before the missionary meeting; 'last Sunday'; 'last Saturday'; 'last week'; 'on Saturday'",
+  "relative": ["The walk and tea happen on the Thursday before the missionary meeting, which is on Saturday, when the Rachel story is to be told; the search of the house happens the same evening, after the mother has been missing since last week, and the note says she has left after the eight dollars were given last Saturday."]},
+ "names": [
+  {"name": "Queen Log", "who": "Miss Parsons", "para": "c06p004"},
+  {"name": "Miss Tilly", "who": "Miss Crocker", "para": "c06p027"},
+  {"name": "Miss Baby", "who": "Miss Barbara", "para": "c06p043"},
+  {"name": "Aunt Christian", "who": "Mrs. Campbell", "para": "c06p006"},
+  {"name": "Uncle Duncan", "who": "Doctor Campbell", "para": "c06p006"},
+  {"name": "Doctor Duncan", "who": "Doctor Campbell", "para": "c06p118"},
+  {"name": "the heiress of McGregor", "who": "Therese Beaubien", "para": "c06p041"},
+  {"name": "the doctor's daughter", "who": "Lizzy Gates", "para": "c06p041"},
+  {"name": "Mr. McGregor", "who": "Alick McGregor", "para": "c06p094"},
+  {"name": "Doctor Henry", "who": "unknown", "para": "c06p026"},
+  {"name": "the doctor", "who": "unknown", "para": "c06p041"}
+ ],
+ "reveals": [
+  {"para": "c06p114", "what": "Therese's father has been seen twice in the last week, on Blue Hill and near the village, so his return is known to the family before the search"},
+  {"para": "c06p125", "what": "the note shows the mother left of her own will, which changes the 'murder' fear voiced at c06p103 and c06p115 into desertion"}
+ ],
+ "knowledge": [
+  {"para": "c06p009", "who": "Therese Beaubien", "act": "does not know", "what": "the story of her father being about"},
+  {"para": "c06p027", "who": "Miss Crocker", "act": "learns", "what": "that her injury was serious and that Dr. Gates was right"},
+  {"para": "c06p050", "who": "Lizzy Gates", "act": "knows", "what": "that Matty McRae insulted Therese about her father"},
+  {"para": "c06p058", "who": "Lizzy Gates", "act": "knows", "what": "that Mrs. Campbell wants nothing said about Rachel until Saturday"},
+  {"para": "c06p114", "who": "Alick McGregor", "act": "knows", "what": "that Tone Beaubien has been seen twice in the last week"},
+  {"para": "c06p116", "who": "Alick McGregor", "act": "acts on", "what": "his guess that the mother went away with Tone Beaubien, not that she was murdered"},
+  {"para": "c06p117", "who": "Therese Beaubien", "act": "does not know", "what": "whether her mother went with her father"},
+  {"para": "c06p124", "who": "Therese Beaubien", "act": "learns", "what": "that her mother has deserted her"},
+  {"para": "c06p125", "who": "Therese Beaubien", "act": "learns", "what": "the mother's reasons and that she will never come back"}
+ ],
+ "secrets": [
+  {"para": "c06p123", "what": "the mother took her money and her things out of the house, leaving the cupboard empty", "seen_by": []},
+  {"para": "c06p114", "what": "Tone Beaubien seen on Blue Hill and near the village while he is supposed to be away", "seen_by": ["Sam Bryant", "Alick McGregor"]},
+  {"para": "c06p120", "what": "someone moved the cat's basket from upstairs to the shed", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c06p110", "who": "Therese's mother's hat, shawl and waterproof cloak", "change": "is lost"},
+  {"para": "c06p110", "who": "Therese's photograph", "change": "is lost"},
+  {"para": "c06p110", "who": "the large basket", "change": "is lost"},
+  {"para": "c06p125", "who": "Therese's mother", "change": "leaves for good"},
+  {"para": "c06p131", "who": "Therese Beaubien", "change": "is lost in a stupor, not dead, but unresponsive"}
+ ],
+ "recalls": [
+  {"para": "c06p019", "who": "Marion", "of": "her own earlier words about never having a chance", "says": "she had said she had no chance, which pricks her conscience"},
+  {"para": "c06p035", "who": "Lizzy Gates", "of": "her own music lessons", "says": "she found she never felt like doing scales, so she goes at them as at a clothes-wringer"},
+  {"para": "c06p045", "who": "Mrs. Campbell", "of": "school days with Lizzy Webb", "says": "Lizzy Webb looked exactly as she did when they went to school together"}
+ ],
+ "threads": [
+  {"para": "c06p001", "act": "opens", "what": "the question WHERE CAN SHE BE: the whereabouts of Therese's mother"},
+  {"para": "c06p058", "act": "opens", "what": "the Rachel story, promised for Saturday, held back until the lecture"},
+  {"para": "c06p021", "act": "opens", "what": "whether Miss Crocker will get well after going to the Cure"},
+  {"para": "c06p114", "act": "opens", "what": "where Tone Beaubien is now, and whether he had a part in this"},
+  {"para": "c06p120", "act": "opens", "what": "who moved the cat's basket and why"},
+  {"para": "c06p036", "act": "opens", "what": "Therese's plan to buy a dictionary with her wages"},
+  {"para": "c06p069", "act": "closes", "what": "the tatting lesson, which Mrs. Campbell has now learned"}
+ ],
+ "unshown": [
+  {"para": "c06p008", "what": "Therese's father supposed to be about, as already told before this chapter"},
+  {"para": "c06p058", "what": "the Rachel story and the school, which the characters assume the reader already knows"}
+ ],
+ "voice": [
+  {"who": "Lizzy Gates", "traits": "blunt, cheerful, a little rough; says 'ma' and 'as ma says'; homely images such as 'clothes-wringer' and 'nineteen to the dozen'"},
+  {"who": "Marion", "traits": "fretful and self-pitying; 'Oh dear!'; 'Was there ever any one so unlucky'; sarcastic in company"},
+  {"who": "Therese Beaubien", "traits": "earnest and polite; 'Yes, indeed'; 'famously'; proud of her chances and her family's skill"},
+  {"who": "Doctor Campbell", "traits": "measured and moralising; 'my dear'; calls drudgery 'cant'; brisk commands in a crisis"},
+  {"who": "Miss Barbara", "traits": "direct, Scots touch ('lassie'); checks forwardness; calls Therese's mother 'misguided'"},
+  {"who": "Mrs. Campbell", "traits": "dry and sharp; 'I assure you'; says little, but to the point"},
+  {"who": "Alick McGregor", "traits": "plain and short; reports what he has seen, and withholds the rest"}
+ ],
+ "draft": [
+  {"para": "c06p097", "what": "an illustration caption stands in the text ('Heiress of McGregor' and an unfinished dash), which reads as an artwork marker rather than prose"},
+  {"para": "c06p109", "what": "a line of dialogue, 'I'm afraid so.', has no speaker named"}
+ ],
+ "oddities": [
+  {"para": "c06p012", "what": "'home' is used for the mother's house, but at c06p013-014 Therese's home is Mrs. Tremaine's, and the French Testament is later not found in the mother's house (c06p110); the use of 'home' is ambiguous"},
+  {"para": "c06p118", "what": "Doctor Campbell is called 'Doctor Duncan' here and 'Doctor Campbell' elsewhere; the same man under two names"},
+  {"para": "c06p127", "what": "Dr. Gates's daughter Lizzy is called 'the doctor's daughter' while the doctor of the scene is Doctor Campbell, which could confuse a reader"},
+  {"para": "c06p041", "what": "'the heiress of McGregor' is an odd title for Therese, who is a girl of a Beaubien family in this chapter"}
+ ]}

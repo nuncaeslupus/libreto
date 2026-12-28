@@ -1,0 +1,90 @@
+{"chapter": "c01",
+ "title": "CHAPTER I.",
+ "pov": "third person: Marion McGregor",
+ "pov_slips": [
+  {"para": "c01p004-c01p009", "what": "Narration gives Barbara's old romance, Eileen's marriage and Mrs. Van Alstine's household, which Marion does not know"}
+ ],
+ "segments": [
+  {"paras": "c01p001-c01p002", "mode": "real", "note": "opening: Marion walks home, her grand phrasing corrected by the narrator"},
+  {"paras": "c01p003-c01p009", "mode": "told", "note": "family backstory in summary, outside Marion's scene: 'Eiley', 'Mrs. Van Alstine', 'Hemlock Valley'"},
+  {"paras": "c01p010-c01p014", "mode": "real", "note": "kept after school; Miss Oliver locks up and leaves"},
+  {"paras": "c01p015-c01p038", "mode": "real", "note": "walk home with Therese; Marion's jealousy and unfair thoughts"},
+  {"paras": "c01p039-c01p040", "mode": "wish", "note": "Marion's day-dream of patronising Therese: 'I would sit in my private box'"},
+  {"paras": "c01p041-c01p086", "mode": "real", "note": "supper, medicine errand cancelled, chess, talk of Tom Beaubien's return"}
+ ],
+ "when": {"anchor": "a school afternoon when Therese goes home until Monday; the mail and the medicine are due that evening",
+          "relative": ["Opens the story: happens before any later event, since the chapter sets up Christian and Duncan's expected return and Tom Beaubien's possible return", "Late summer or early autumn: the harvest is still to come ('if harvest comes in well')"]},
+ "names": [
+  {"name": "the heiress of McGregor", "who": "Marion McGregor", "para": "c01p001"},
+  {"name": "Baby McGregor", "who": "Barbara McGregor", "para": "c01p004"},
+  {"name": "Eiley", "who": "Eileen McGregor", "para": "c01p006"},
+  {"name": "Tone Beaubien", "who": "Tom Beaubien", "para": "c01p061"},
+  {"name": "Tom Beaubien's daughter", "who": "Therese Beaubien", "para": "c01p018"},
+  {"name": "Marie", "who": "Marion McGregor", "para": "c01p045"},
+  {"name": "the gude father", "who": "Hector McGregor", "para": "c01p053"},
+  {"name": "a man who went away to sea and never came home", "who": "unknown", "para": "c01p004"},
+  {"name": "a man with a beard seen on Blue Hill", "who": "Tom Beaubien (Alick's guess)", "para": "c01p081"}
+ ],
+ "reveals": [
+  {"para": "c01p005", "what": "Barbara's romance was a sailor who never came home; her spinsterhood and her indulgence of Marion have a hidden cause"},
+  {"para": "c01p009", "what": "Marion's mother Eiley lives in Hemlock Valley, and the family has kept Marion from her for years"},
+  {"para": "c01p079", "what": "Tom Beaubien, Therese's father, may be back in hiding near the McGregors, which gives Therese's trip home a hidden edge"}
+ ],
+ "knowledge": [
+  {"para": "c01p005", "who": "Barbara McGregor", "act": "knows", "what": "her own old romance, which few others know"},
+  {"para": "c01p009", "who": "Marion McGregor", "act": "knows", "what": "her mother lives in Hemlock Valley; she has never visited"},
+  {"para": "c01p037", "who": "Therese Beaubien", "act": "knows", "what": "why Marion was kept after school"},
+  {"para": "c01p042", "who": "Barbara McGregor", "act": "does not know", "what": "why Marion was late, and that Marion's account is untrue"},
+  {"para": "c01p079", "who": "Alick McGregor", "act": "learns", "what": "a suspicion that Tom Beaubien has been back"},
+  {"para": "c01p080", "who": "Barbara McGregor", "act": "does not know", "what": "whether Tom Beaubien has come back"},
+  {"para": "c01p082", "who": "Barbara McGregor", "act": "knows", "what": "Tom Beaubien bears Alick a special grudge"},
+  {"para": "c01p084", "who": "Barbara McGregor", "act": "does not know", "what": "whether Therese's mother knows her husband is back"},
+  {"para": "c01p048", "who": "Barbara McGregor", "act": "acts on", "what": "plans to fetch the medicine and paper herself with old Ball"},
+  {"para": "c01p051", "who": "Hector McGregor", "act": "acts on", "what": "forbids Barbara to go out that night"}
+ ],
+ "secrets": [
+  {"para": "c01p079", "what": "Tom Beaubien has come back to the district unseen", "seen_by": ["Alick McGregor"]},
+  {"para": "c01p042", "what": "Marion's detention and her untrue account of it", "seen_by": ["Marion McGregor"]}
+ ],
+ "states": [
+  {"para": "c01p004", "who": "Barbara McGregor", "change": "remains unmarried, waiting for the man who went to sea"},
+  {"para": "c01p007", "who": "Eileen McGregor's husband", "change": "dies"},
+  {"para": "c01p007", "who": "Mrs. Van Alstine", "change": "dies"},
+  {"para": "c01p008", "who": "Eileen McGregor", "change": "returns to Mr. Van Alstine's household as a mother to his children"}
+ ],
+ "recalls": [
+  {"para": "c01p005", "who": "narrator", "of": "Barbara's old courtship", "says": "she waited for a sailor who never came home"},
+  {"para": "c01p009", "who": "narrator", "of": "the repeated requests to claim Marion from Hemlock Valley", "says": "Barbara begged off each time"},
+  {"para": "c01p081", "who": "Alick McGregor", "of": "his search for the colt on Blue Hill", "says": "he saw a bearded man, probably Tom Beaubien"}
+ ],
+ "threads": [
+  {"para": "c01p013", "act": "opens", "what": "Marion may not return to school until the lesson is written out"},
+  {"para": "c01p035", "act": "opens", "what": "Therese's wish to go to school to Miss Oliver"},
+  {"para": "c01p051", "act": "closes", "what": "the medicine and paper errand is called off for that night"},
+  {"para": "c01p069", "act": "opens", "what": "French lessons wait on a good harvest and a good butter price"},
+  {"para": "c01p076", "act": "opens", "what": "Barbara will talk with Miss Oliver about French lessons"},
+  {"para": "c01p078", "act": "opens", "what": "whether Tom Beaubien will ever come back"},
+  {"para": "c01p081", "act": "opens", "what": "Alick's sighting of a bearded man on Blue Hill, left unresolved"},
+  {"para": "c01p070", "act": "opens", "what": "Duncan and Christian are expected home"}
+ ],
+ "unshown": [
+  {"para": "c01p011", "what": "Marion's earlier fit of sulks, referred to but not shown"},
+  {"para": "c01p009", "what": "Mrs. Van Alstine's two visits home and the earlier claims on Marion, as already told"},
+  {"para": "c01p078", "what": "Tom Beaubien's earlier absence and return, referred to without being shown"}
+ ],
+ "voice": [
+  {"who": "Marion McGregor", "traits": "bookish and sulky; grand and romantic phrasing, short petulant replies, calls herself the heiress"},
+  {"who": "Barbara McGregor", "traits": "brisk and practical; proverbs ('Wild kittens make solemn cats'), a dismissive word for worries ('fashes'), mild Scots"},
+  {"who": "Hector McGregor", "traits": "broad Scots: 'lassie', 'gude', 'ye ken', 'no a child the day', 'yon'; calls Marion 'Marie, my woman'"},
+  {"who": "Alick McGregor", "traits": "terse and dry; short sentences, blunt warnings ('Never fear')"},
+  {"who": "Therese Beaubien", "traits": "cheerful and quick, exclamations ('Oh'), French phrases and song, 'gayly'"},
+  {"who": "Miss Oliver", "traits": "no direct speech in this chapter; spoken of as firm and exacting"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c01p018", "what": "The father is named 'Tom Beaubien' here, but 'Tone Beaubien' in c01p061 and c01p077"},
+  {"para": "c01p005", "what": "Christian is said to live in Beyrout, Syria; c01p063 says she is now in Scotland (could be travel, but unexplained)"},
+  {"para": "c01p021", "what": "The girl's name is spelt 'Theresa' here and 'Therese' everywhere else"},
+  {"para": "c01p047", "what": "Barbara (c01p045) and Hector (c01p051) call Marion 'Marie' though she asks not to be called so (c01p047); intended by the text, but worth checking"},
+  {"para": "c01p079", "what": "Alick says he 'has been back' (c01p079) while Barbara in c01p078 wonders whether he will ever come back; unclear which is the state of things"}
+ ]}

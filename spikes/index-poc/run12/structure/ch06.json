@@ -1,0 +1,86 @@
+{"chapter": "c06", "title": "Abril, seis meses después",
+ "pov": "third person: Inés",
+ "pov_slips": [
+  {"para": "c06p028", "what": "'Los dos lo sabían y ninguno dijo nada' sobre la Paciencia: el narrador da por sabido un secreto de Lema y otro personaje, y no está claro que Inés lo sepa"}
+ ],
+ "segments": [
+  {"paras": "c06p001-c06p036", "mode": "real", "note": "escena continua en el presente de la historia; no hay marcas de sueño, recuerdo ni versión; la foto de la abuela (c06p034) es descripción presente, sus escenas de octubre son conjetura de Inés"}
+ ],
+ "when": {"anchor": "'la primavera siguiente' y 'seis meses después' (título); 'En abril'; 'octubre' (Inés llegó, Julián tomó la foto un lunes); 'los primeros días de noviembre' (muerte de la abuela); 'diciembre' (regreso a Puerto Nuevo); 'febrero' (vuelta con dos maletas); 'Al caer el sol' y 'las ocho' (reloj de pie); 'veinte años atrás' (la Paciencia)",
+  "relative": ["Ocurre en abril, unos seis meses después de octubre, después de la muerte de la abuela en noviembre y de la vuelta de Inés en febrero; la carta a su antiguo jefe habla de 'en verano' como futuro, así que el capítulo es antes del verano."]},
+ "names": [
+  {"name": "el niño", "who": "Bruno", "para": "c06p003"},
+  {"name": "la tía", "who": "Rosa", "para": "c06p016"},
+  {"name": "el barquero", "who": "Lema", "para": "c06p023"},
+  {"name": "el viejo", "who": "Lema", "para": "c06p028"},
+  {"name": "su hermano", "who": "el hermano de Inés (sin nombre en este capítulo)", "para": "c06p036"},
+  {"name": "mi madre", "who": "la madre de Bruno (sin nombre)", "para": "c06p018"},
+  {"name": "su antiguo jefe", "who": "unknown", "para": "c06p029"},
+  {"name": "la abuela", "who": "la abuela (sin nombre en este capítulo)", "para": "c06p014"},
+  {"name": "el otro hombre de la orilla", "who": "unknown", "para": "c06p019"},
+  {"name": "Capitana", "who": "unknown", "para": "c06p034"},
+  {"name": "el médico", "who": "unknown", "para": "c06p034"}
+ ],
+ "reveals": [
+  {"para": "c06p014", "what": "La abuela ha muerto en noviembre, y la oficina cree que Inés volverá en verano: Inés no lo ha dicho a nadie y eso cambia cómo se leen sus escenas en la casa y en el muelle"},
+  {"para": "c06p028", "what": "La Paciencia volcó en la barra hace veinte años, y hay algo que Lema (y quizá Inés) saben y callan"},
+  {"para": "c06p029", "what": "La carta a su antiguo jefe no dice que Inés se queda: la decisión de quedarse en las salinas está tomada, aunque no se haya dicho"}
+ ],
+ "knowledge": [
+  {"para": "c06p014", "who": "la oficina de cartografía", "act": "does not know", "what": "que Inés no volverá en verano"},
+  {"para": "c06p023", "who": "Lema", "act": "knows", "what": "que Inés llegó en octubre sin saber qué era una compuerta"},
+  {"para": "c06p024", "who": "Inés", "act": "knows", "what": "qué es una compuerta, pero no cómo se arregla"},
+  {"para": "c06p028", "who": "Lema", "act": "knows", "what": "lo que pasó con la Paciencia, y no lo dice"},
+  {"para": "c06p028", "who": "Inés", "act": "knows", "what": "lo de la Paciencia (el texto dice 'los dos lo sabían'; no es seguro que Inés lo sepa)"},
+  {"para": "c06p029", "who": "Rosa", "act": "learns", "what": "la primera línea de la carta de Inés, que no dice que se queda"},
+  {"para": "c06p030", "who": "Inés", "act": "learns", "what": "costumbres de Rosa: la copla sin segunda estrofa, los guantes para las cartas del banco, el regateo, las frases cortas"},
+  {"para": "c06p031", "who": "Rosa", "act": "knows", "what": "que la carta de Inés miente"},
+  {"para": "c06p034", "who": "Inés", "act": "does not know", "what": "de qué se reía la abuela en la foto"},
+  {"para": "c06p035", "who": "Inés", "act": "does not know", "what": "si sabrá injertar la higuera"}
+ ],
+ "secrets": [
+  {"para": "c06p011", "what": "Inés pasa a limpio sus notas de las salinas por la noche, sola, en el hule de la cocina", "seen_by": []},
+  {"para": "c06p028", "what": "Lema y el silencio sobre la Paciencia: nadie dice nada", "seen_by": ["Bruno"]},
+  {"para": "c06p029", "what": "Inés escribe la carta a su antiguo jefe y la deja sin sobre sobre el hule", "seen_by": ["Rosa"]}
+ ],
+ "states": [
+  {"para": "c06p014", "who": "la abuela", "change": "dies"},
+  {"para": "c06p014", "who": "el cobertizo", "change": "is destroyed"},
+  {"para": "c06p008", "who": "la tercera balsa", "change": "leaks"},
+  {"para": "c06p021", "who": "el tablón podrido del embarcadero", "change": "is replaced"},
+  {"para": "c06p028", "who": "la Paciencia", "change": "overturns (hace veinte años, en la barra)"},
+  {"para": "c06p029", "who": "la carta de Inés", "change": "is left unsent"},
+  {"para": "c06p036", "who": "el último trozo de pan", "change": "is eaten"}
+ ],
+ "recalls": [
+  {"para": "c06p023", "who": "Lema", "of": "la llegada de Inés en octubre", "says": "viniste sin saber lo que era una compuerta"},
+  {"para": "c06p028", "who": "narrador", "of": "el hallazgo de la Paciencia volcada en la barra", "says": "la encontraron volcada hace veinte años"}
+ ],
+ "threads": [
+  {"para": "c06p008", "act": "opens", "what": "la fuga de la tercera balsa, junto a la compuerta, anotada y sin arreglar"},
+  {"para": "c06p011", "act": "opens", "what": "el mapa de las salinas que Inés levanta, pensado para quien venga después"},
+  {"para": "c06p021", "act": "closes", "what": "el tablón podrido del embarcadero, cambiado por fin"},
+  {"para": "c06p022", "act": "opens", "what": "la licencia que pide el ayuntamiento por el tablón; Lema invita a arrancarlo con la marea alta"},
+  {"para": "c06p028", "act": "opens", "what": "lo que pasó con la Paciencia en la barra, sin decir"},
+  {"para": "c06p029", "act": "opens", "what": "si Inés se queda en las salinas: la carta no lo dice y la oficina cree que vuelve en verano"},
+  {"para": "c06p034", "act": "opens", "what": "de qué se reía la abuela en la foto, sin respuesta"},
+  {"para": "c06p035", "act": "opens", "what": "injertar la higuera antes de que corra la savia, o esperar otro año"}
+ ],
+ "unshown": [
+  {"para": "c06p014", "what": "el invierno de dos temporales, el tejado del cobertizo y la muerte de la abuela, referidos como ya ocurridos"},
+  {"para": "c06p023", "what": "la llegada de Inés en octubre, referida como ya ocurrida"},
+  {"para": "c06p028", "what": "el naufragio de la Paciencia hace veinte años, referido como ya conocido"},
+  {"para": "c06p034", "what": "la foto de la abuela tomada por Julián en octubre, referida como ya ocurrida"}
+ ],
+ "voice": [
+  {"who": "Bruno", "traits": "frases cortas y directas, preguntas de niño ('¿Ya es el mapa?'), tono de juego; habla más deprisa que antes"},
+  {"who": "Inés", "traits": "frases breves y sobrias; irónica con Rosa; registro formal al escribir ('Es una carta de trabajo')"},
+  {"who": "Rosa", "traits": "directa y mordaz; sentencias y dichos populares ('Mientes muy mal por escrito'; 'que de eso vive mucha gente')"},
+  {"who": "Lema", "traits": "habla poco y en sentencias de mar; repite con insistencia ('Es lo mismo' / 'No es lo mismo')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c06p015", "what": "'el humo de la chimenea de su casa' no dice de quién es la casa (¿de Inés, de Rosa?)"},
+  {"para": "c06p028", "what": "'Los dos lo sabían' no dice quiénes son 'los dos' (¿Lema e Inés? ¿Lema y Bruno?)"},
+  {"para": "c06p034", "what": "'Capitana' y 'el médico' aparecen sin explicación en la conjetura de Inés sobre la foto"}
+ ]}

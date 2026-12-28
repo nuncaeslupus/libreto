@@ -1,0 +1,212 @@
+[
+{
+"entity": "mismo-detalle",
+"paras": [
+"c02p038",
+"c14p029"
+],
+"what": "El mango de la navaja de injertar es de boj amarillento en un sitio y de nácar blanco en otro",
+"confidence": "high"
+},
+{
+"entity": "ines",
+"paras": [
+"c05p030",
+"c11p014",
+"c11p015"
+],
+"what": "Lema saca a Bruno del caño con el bichero sin meterse en el agua, pero después Bruno cuenta que Inés se tiró con abrigo y todo, y ella recuerda el agua helada y cómo lo izó.",
+"confidence": "high"
+},
+{
+"entity": "ines",
+"paras": [
+"c03p013",
+"c05p047"
+],
+"what": "Salgado ya le explicó a Inés que es el corazón y que le quedan semanas, pero después ella le pregunta qué tiene la abuela porque «nadie me lo ha dicho».",
+"confidence": "high"
+},
+{
+"entity": "la-barra",
+"paras": [
+"c04p035",
+"c06p028"
+],
+"what": "La Paciencia aparece volcada contra las rocas del faro, pero luego se dice que la encontraron volcada allí, en la barra",
+"confidence": "medium"
+},
+{
+"entity": "remedios",
+"paras": [
+"c03p013",
+"c05p047",
+"c05p049",
+"c05p051"
+],
+"what": "En c03 Salgado ya explicó a Inés que la abuela tiene un fallo del corazón, con los pulmones encharcados, y le quedan semanas; en c05 Inés le pregunta qué tiene porque «nadie me lo ha dicho» y él se lo cuenta como algo nuevo.",
+"confidence": "high"
+},
+{
+"entity": "rosa",
+"paras": [
+"c02p005",
+"c10p021"
+],
+"what": "Rosa es hermana de Manuel, el padre de Inés, pero el médico le dice a Inés que Rosa es la hermana de su madre",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c01p040",
+"c11p017"
+],
+"what": "Bruno tiene nueve años al llegar Inés y doce en el velatorio, pocas semanas después",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c02p012",
+"c12p009"
+],
+"what": "Julián llegó a la isla hace doce años, pero dice llevar cuarenta dando cuerda al reloj de la casa todos los lunes",
+"confidence": "high"
+},
+{
+"entity": "tiempo-y-cifras",
+"paras": [
+"c13p025",
+"c04p004",
+"c04p035",
+"c02p005"
+],
+"what": "Lema dice que el padre de Inés murió hace diez años, pero murió cuando ella era niña (Rosa tenía 36 y ahora tiene 56: unos veinte años)",
+"confidence": "high"
+},
+{
+"entity": "lema",
+"paras": [
+"c05p030",
+"c11p014",
+"c11p015"
+],
+"what": "A Bruno lo saca Lema con el bichero sin meterse en el agua; luego se cuenta (y lo recuerda Inés) que ella se tiró con abrigo y lo sacó",
+"confidence": "high"
+},
+{
+"entity": "julian",
+"paras": [
+"c02p012",
+"c12p009"
+],
+"what": "Julián llegó a la isla hace doce años, pero dice que lleva cuarenta años dando cuerda al reloj todos los lunes.",
+"confidence": "high"
+},
+{
+"entity": "capitana",
+"paras": [
+"c08p016",
+"c08p026",
+"c11p027"
+],
+"what": "Capitana muere y es enterrada junto al pozo, pero después del entierro de la abuela persigue a Bruno y vuelve a su rincón.",
+"confidence": "high"
+},
+{
+"entity": "manuel",
+"paras": [
+"c12p007",
+"c13p025"
+],
+"what": "Rosa escribe que su hermano (el padre de Inés) lleva veinte años muerto; Lema dice que el padre de Inés murió hace diez años.",
+"confidence": "high"
+},
+{
+"entity": "salgado",
+"paras": [
+"c03p001",
+"c10p016"
+],
+"what": "El doctor Salgado es completamente calvo, pero después se pasa la mano por el pelo rizado",
+"confidence": "high"
+},
+{
+"entity": "bruno",
+"paras": [
+"c01p040",
+"c11p017"
+],
+"what": "Bruno tiene nueve años y unos meses después, ese mismo invierno, tiene doce",
+"confidence": "high"
+},
+{
+"entity": "bruno",
+"paras": [
+"c05p030",
+"c11p014",
+"c11p015"
+],
+"what": "A Bruno lo saca del agua Lema con el bichero sin meterse, pero luego se cuenta (e Inés lo recuerda) que Inés se tiró al agua y lo sacó",
+"confidence": "high"
+},
+{
+"entity": "la-garza",
+"paras": [
+"c04p010",
+"c13p026"
+],
+"what": "La medalla de la garza es de plata y luego Inés sostiene una medalla de oro",
+"confidence": "high"
+},
+{
+"entity": "pazos",
+"paras": [
+"c07p031",
+"c11p010",
+"c11p011"
+],
+"what": "Pazos se va primero sin terminar el vino y Tomás se queda; luego Chelo e Inés recuerdan que Tomás se fue dando un portazo y Pazos se quedó solo bebiéndose el vino entero",
+"confidence": "high"
+},
+{
+"entity": "medalla",
+"paras": [
+"c02p019",
+"c03p033",
+"c13p026"
+],
+"what": "La medalla de la garza es de plata, pero en c13p026 Inés sostiene a la luz la medalla de oro.",
+"confidence": "high"
+},
+{
+"entity": "farol",
+"paras": [
+"c08p020",
+"c08p024",
+"c13p021"
+],
+"what": "El farol de latón se hunde en el caño hondo y se da por perdido, pero después el viejo farol, con su abolladura, sigue colgado en la proa de la barca.",
+"confidence": "high"
+},
+{
+"entity": "navaja",
+"paras": [
+"c02p038",
+"c04p016",
+"c14p029"
+],
+"what": "La navaja de injertar tiene el mango de boj amarillento, pero más tarde el mango es de nácar, blanco y tornasolado",
+"confidence": "high"
+},
+{
+"entity": "pozo",
+"paras": [
+"c08p026",
+"c11p027"
+],
+"what": "Capitana fue enterrada junto al pozo, pero tras el funeral de Remedios corre detrás de Bruno y vuelve a su rincón junto al pozo",
+"confidence": "high"
+}
+]

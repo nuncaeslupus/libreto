@@ -1,0 +1,448 @@
+{
+ "chapter": "c19",
+ "title": "CHAPTER XIX.",
+ "pov": "third person, omniscient narrator who moves between Marion, Aunt Baby, the doctors and the children",
+ "pov_slips": [],
+ "segments": [
+  {
+   "paras": "c19p001-c19p034",
+   "mode": "real",
+   "note": "sickroom talk after the doctors' verdict; Marion and Aunt Baby talk about lessons and Bram"
+  },
+  {
+   "paras": "c19p035-c19p043",
+   "mode": "told",
+   "note": "news of Therese, Lizzy Gates and Eliza Bridgeman passed on by Aunt Baby and Marion"
+  },
+  {
+   "paras": "c19p044-c19p050",
+   "mode": "real",
+   "note": "grandfather and Aunt Baby leave; the house settles into winter routines"
+  },
+  {
+   "paras": "c19p051-c19p052",
+   "mode": "real",
+   "note": "Aunt Eugenia found dead; Henry and his mother leave for a warmer climate"
+  },
+  {
+   "paras": "c19p053-c19p067",
+   "mode": "real",
+   "note": "evening plans of Uncle Duncan and the children"
+  },
+  {
+   "paras": "c19p068-c19p073",
+   "mode": "real",
+   "note": "magic-lantern shows, then the plan for a missionary society at Hemlock Valley"
+  },
+  {
+   "paras": "c19p074-c19p100",
+   "mode": "real",
+   "note": "Marion and Bram talk while she paints and he carves; ends with an errand to Abner Angel's"
+  }
+ ],
+ "when": {
+  "anchor": "'Just after the Christmas holidays' (Aunt Eugenia's death); 'The next week' (grandfather and Aunt Baby leave); 'We have been here two weeks already'; 'next week' (planned departure); 'WINTER IN THE VALLEY'",
+  "relative": [
+   "Happens in winter, after the Christmas holidays: the text says 'Just after the Christmas holidays' and the title gives the season.",
+   "Happens after the doctors' verdict on Marion (c19p002) and while her health is improving (c19p049).",
+   "Happens before Harry returns to college, which the text puts in spring (c19p049)."
+  ]
+ },
+ "names": [
+  {
+   "name": "Master Betty",
+   "who": "Betsy (Elizabeth Margaretta)",
+   "para": "c19p016"
+  },
+  {
+   "name": "Aunt Barbara",
+   "who": "Aunt Baby",
+   "para": "c19p026"
+  },
+  {
+   "name": "Duncan",
+   "who": "Doctor Campbell",
+   "para": "c19p011"
+  },
+  {
+   "name": "Uncle Duncan",
+   "who": "Doctor Campbell",
+   "para": "c19p055"
+  },
+  {
+   "name": "Doctor Duncan",
+   "who": "Doctor Campbell (probably; same surname and trade)",
+   "para": "c19p049"
+  },
+  {
+   "name": "Marie",
+   "who": "Marion",
+   "para": "c19p011"
+  },
+  {
+   "name": "Robin",
+   "who": "Rob",
+   "para": "c19p058"
+  },
+  {
+   "name": "Rob Roy",
+   "who": "Rob",
+   "para": "c19p059"
+  },
+  {
+   "name": "Christian",
+   "who": "Aunt Christian",
+   "para": "c19p048"
+  },
+  {
+   "name": "Mrs. Campbell",
+   "who": "Aunt Christian (probably; the same paragraph pairs them)",
+   "para": "c19p048"
+  },
+  {
+   "name": "the old lady",
+   "who": "Aunt Eugenia",
+   "para": "c19p051"
+  },
+  {
+   "name": "Cousin Helen",
+   "who": "Mrs. Andrews (probably; the same chapter pairs them when painting the slides)",
+   "para": "c19p060"
+  },
+  {
+   "name": "the tall lass of Mrs. Overbeck's",
+   "who": "unknown (probably Betsy, whose lessons Aunt Baby is asking about)",
+   "para": "c19p017"
+  },
+  {
+   "name": "old Madame Duval",
+   "who": "Madame Duval",
+   "para": "c19p037"
+  },
+  {
+   "name": "old Father Hollenbeck",
+   "who": "Father Hollenbeck; unknown whether he is the old Mr. Hollenbeck of c19p073",
+   "para": "c19p088"
+  },
+  {
+   "name": "the old woman",
+   "who": "Miss Wilkins",
+   "para": "c19p041"
+  },
+  {
+   "name": "Eliza",
+   "who": "Eliza Bridgeman",
+   "para": "c19p039"
+  },
+  {
+   "name": "Harry",
+   "who": "Henry (probably; Harry is said to be gone with the travellers, c19p053)",
+   "para": "c19p053"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c19p027",
+   "what": "Gerty's account blames Bram's carelessness on a Sabbath evening, while Marion's account blames the rains; the cause of the accident is now disputed"
+  },
+  {
+   "para": "c19p041",
+   "what": "Eliza Bridgeman was worked and underfed to the point of cold and hunger, which the earlier talk only hinted at"
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c19p027",
+   "who": "Aunt Baby",
+   "act": "learns",
+   "what": "the account of Marion's misfortune, as Gerty tells it: Bram's carelessness on a Sabbath evening"
+  },
+  {
+   "para": "c19p028",
+   "who": "Marion",
+   "act": "knows",
+   "what": "that Gerty has visited the house"
+  },
+  {
+   "para": "c19p039",
+   "who": "Marion",
+   "act": "learns",
+   "what": "that Eliza Bridgeman has left Miss Wilkins"
+  },
+  {
+   "para": "c19p040",
+   "who": "Marion",
+   "act": "knows",
+   "what": "that Miss Wilkins used Eliza badly, before Aunt Baby's news"
+  },
+  {
+   "para": "c19p043",
+   "who": "Doctor Gates",
+   "act": "knows",
+   "what": "that Miss Wilkins tried to buy his silence"
+  },
+  {
+   "para": "c19p002",
+   "who": "Doctor Campbell",
+   "act": "knows",
+   "what": "Marion's condition after the consultation with Doctor Fenn"
+  }
+ ],
+ "secrets": [
+  {
+   "para": "c19p051",
+   "what": "Aunt Eugenia died in her chair while Marion was away for half an hour",
+   "seen_by": []
+  },
+  {
+   "para": "c19p043",
+   "what": "Miss Wilkins tried to buy Doctor Gates's silence",
+   "seen_by": [
+    "Doctor Gates"
+   ]
+  }
+ ],
+ "states": [
+  {
+   "para": "c19p051",
+   "who": "Aunt Eugenia",
+   "change": "dies"
+  },
+  {
+   "para": "c19p043",
+   "who": "Eliza Bridgeman",
+   "change": "is taken away from Miss Wilkins and her indenture cancelled"
+  },
+  {
+   "para": "c19p043",
+   "who": "Miss Wilkins",
+   "change": "leaves town for a while"
+  },
+  {
+   "para": "c19p048",
+   "who": "grandfather",
+   "change": "leaves for home (not for good)"
+  },
+  {
+   "para": "c19p048",
+   "who": "Aunt Baby",
+   "change": "leaves for home (not for good)"
+  },
+  {
+   "para": "c19p052",
+   "who": "Henry",
+   "change": "leaves for a warmer climate with his mother"
+  },
+  {
+   "para": "c19p053",
+   "who": "Harry",
+   "change": "is gone away with the travellers"
+  },
+  {
+   "para": "c19p049",
+   "who": "Marion",
+   "change": "health improves so she can sit up"
+  }
+ ],
+ "recalls": [
+  {
+   "para": "c19p030",
+   "who": "Marion",
+   "of": "the accident that hurt her",
+   "says": "it was caused by rains that had loosened the ground, and Bram was not to blame"
+  },
+  {
+   "para": "c19p027",
+   "who": "Gerty",
+   "of": "the accident that hurt Marion",
+   "says": "it was caused by Bram's carelessness and giddiness on a Sabbath evening"
+  },
+  {
+   "para": "c19p079",
+   "who": "Marion",
+   "of": "her own earlier self",
+   "says": "she spent hours dreaming of the great things she would do and be admired for"
+  },
+  {
+   "para": "c19p078",
+   "who": "unattributed",
+   "of": "Marion's childhood games",
+   "says": "she used to call herself the heiress of the McGregors and be shut up in towers by wicked uncles"
+  }
+ ],
+ "threads": [
+  {
+   "para": "c19p015",
+   "act": "opens",
+   "what": "Doctor Campbell's promise to talk to Betsy and Marion's lessons by the clock"
+  },
+  {
+   "para": "c19p024",
+   "act": "opens",
+   "what": "Cousin Helen's aim to make a girl of Betsy"
+  },
+  {
+   "para": "c19p027",
+   "act": "opens",
+   "what": "whose fault the accident was: Gerty's account against Marion's"
+  },
+  {
+   "para": "c19p030",
+   "act": "closes",
+   "what": "Aunt Baby is satisfied with Marion's account of the accident"
+  },
+  {
+   "para": "c19p037",
+   "act": "opens",
+   "what": "whether Therese goes back with the Tremaines if Madame Duval dies"
+  },
+  {
+   "para": "c19p047",
+   "act": "opens",
+   "what": "Aunt Baby's plan to take in Eliza Bridgeman"
+  },
+  {
+   "para": "c19p043",
+   "act": "closes",
+   "what": "Eliza is taken away from Miss Wilkins and her indenture cancelled"
+  },
+  {
+   "para": "c19p049",
+   "act": "opens",
+   "what": "Harry's return to college in spring"
+  },
+  {
+   "para": "c19p060",
+   "act": "opens",
+   "what": "Doctor Campbell's lectures with the magic-lantern in the school-house and horse-barn"
+  },
+  {
+   "para": "c19p068",
+   "act": "closes",
+   "what": "the magic-lantern shows were given at the valley, Ivanhoe and Rock Bottom"
+  },
+  {
+   "para": "c19p069",
+   "act": "opens",
+   "what": "a missionary society at Hemlock Valley"
+  },
+  {
+   "para": "c19p084",
+   "act": "opens",
+   "what": "an elephant team for Dot's birthday, built by Frank and Bram"
+  },
+  {
+   "para": "c19p096",
+   "act": "opens",
+   "what": "Marion's habit of watching herself spiritually, which Bram calls self-seeking"
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c19p017",
+   "what": "Marion's past school-days, which Aunt Baby remembers"
+  },
+  {
+   "para": "c19p026",
+   "what": "the accident that hurt Marion, caused by the rains that loosened the ground"
+  },
+  {
+   "para": "c19p096",
+   "what": "Uncle Duncan scolding Harry for feeling his pulse"
+  },
+  {
+   "para": "c19p098",
+   "what": "one of Uncle Duncan's books, which Bram quotes"
+  },
+  {
+   "para": "c19p089",
+   "what": "Father Hollenbeck's talk with Bram about battles to fight"
+  }
+ ],
+ "voice": [
+  {
+   "who": "Aunt Baby",
+   "traits": "older and affectionate; 'my lamb', 'my dear', 'Marie dear'; fussy about health; says 'Don't excite yourself, child'; says 'I dare say' and 'I wonder if'"
+  },
+  {
+   "who": "Doctor Campbell",
+   "traits": "teasing and jocular; calls the boys 'my countrymen' and 'my young folks'; quotes his own books; formal in verdicts"
+  },
+  {
+   "who": "Doctor Fenn",
+   "traits": "short and practical; talks in terms of patients and cures"
+  },
+  {
+   "who": "Marion",
+   "traits": "earnest and self-critical; exclamations like 'Oh' and 'Oh, Aunt Baby'; pleads when she wants something"
+  },
+  {
+   "who": "Bram",
+   "traits": "plain and shrewd; 'I'll tell you what, Marie'; brotherly teasing; quotes sayings"
+  },
+  {
+   "who": "Frank",
+   "traits": "quick, witty teasing with his brothers"
+  },
+  {
+   "who": "Rob",
+   "traits": "childish; echoes Hector; 'horrid' and 'dreadful'"
+  },
+  {
+   "who": "Hector",
+   "traits": "childish; 'We shall have a dreadful dull time'; speaks for the household"
+  }
+ ],
+ "draft": [
+  {
+   "para": "c19p034",
+   "what": "the paragraph joins two speakers' lines with no break ('Row does Therese get on?' and 'Is she still in Paris'); probably a missing paragraph break"
+  },
+  {
+   "para": "c19p035",
+   "what": "the paragraph joins two speakers' lines with no break ('Very finely, I hear' and 'And it is only right'); probably a missing paragraph break"
+  },
+  {
+   "para": "c19p045",
+   "what": "the paragraph joins two speakers' lines with no break ('We have been here two weeks already' and 'As for Alick')"
+  },
+  {
+   "para": "c19p078",
+   "what": "the paragraph joins two speakers' lines with no break ('I say!' and 'Not even if she did use to call herself')"
+  }
+ ],
+ "oddities": [
+  {
+   "para": "c19p034",
+   "what": "typo: 'Row does Therese get on?' (probably 'How')"
+  },
+  {
+   "para": "c19p053",
+   "what": "Hector says the family's 'father and mother and Harry' are all gone, but c19p052 says Mrs. Andrews stays to keep house; the two passages do not match"
+  },
+  {
+   "para": "c19p050",
+   "what": "Mrs. Van Alstine keeps house in c19p050, yet c19p052 does not say whether she is the mother who travels with Henry; who the travelling mother is stays unclear"
+  },
+  {
+   "para": "c19p049",
+   "what": "'Harry' and 'Henry' appear as two names; c19p052 has Henry leaving and c19p053 has Harry gone; they may be the same person"
+  },
+  {
+   "para": "c19p049",
+   "what": "'Doctor Duncan' is Frank's teacher here, while the same chapter calls the same man Doctor Campbell and Uncle Duncan"
+  },
+  {
+   "para": "c19p088",
+   "what": "'old Father Hollenbeck' and 'old Mr. and Mrs. Hollenbeck' (c19p073) may be the same man; the chapter does not say"
+  },
+  {
+   "para": "c19p060",
+   "what": "'Cousin Helen' and Mrs. Andrews appear side by side as the painters, so they may be one person; the chapter does not say"
+  },
+  {
+   "para": "c19p052",
+   "what": "Aunt Eugenia is called dead in c19p051, but c19p052 says Mr. Van Alstine had only one sister; the text never says whether Aunt Eugenia is that sister"
+  }
+ ]
+}

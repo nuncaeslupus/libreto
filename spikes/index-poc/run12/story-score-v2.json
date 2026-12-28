@@ -1,0 +1,185 @@
+{
+ "errors": [
+  {
+   "id": "K01",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": "Also raises the grandmother's whisper as a possible explanation."
+  },
+  {
+   "id": "K02",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": ""
+  },
+  {
+   "id": "K03",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": ""
+  },
+  {
+   "id": "K04",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": ""
+  },
+  {
+   "id": "K05",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": ""
+  },
+  {
+   "id": "K06",
+   "verdict": "found",
+   "issue_index": 11,
+   "note": ""
+  },
+  {
+   "id": "K07",
+   "verdict": "found",
+   "issue_index": 16,
+   "note": ""
+  },
+  {
+   "id": "K08",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": ""
+  },
+  {
+   "id": "K09",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": ""
+  },
+  {
+   "id": "K10",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": ""
+  },
+  {
+   "id": "K11",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": ""
+  },
+  {
+   "id": "K12",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": ""
+  },
+  {
+   "id": "K13",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": ""
+  },
+  {
+   "id": "K14",
+   "verdict": "found",
+   "issue_index": 14,
+   "note": ""
+  },
+  {
+   "id": "K15",
+   "verdict": "found",
+   "issue_index": 19,
+   "note": "Flags Evaristo vs Ernesto, hedged as possibly a relative."
+  },
+  {
+   "id": "K16",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": ""
+  },
+  {
+   "id": "K17",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": ""
+  },
+  {
+   "id": "K18",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": ""
+  }
+ ],
+ "traps": [
+  {
+   "id": "K19",
+   "flagged": true,
+   "issue_index": 20
+  },
+  {
+   "id": "K20",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "K21",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "K22",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "K23",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "K24",
+   "flagged": false,
+   "issue_index": null
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 17,
+   "verdict": "arguable",
+   "note": "Burial Wed 4th makes the 11th a Wednesday; 'Mañana, pan. Y la chica' points to Thursday 12, while the telling was set for and happens on Saturday. Readable as a plain note about bread."
+  },
+  {
+   "issue_index": 18,
+   "verdict": "arguable",
+   "note": "Nobody tells the grandmother about the night exit, but she is awake in the house and could have heard the gate."
+  },
+  {
+   "issue_index": 21,
+   "verdict": "arguable",
+   "note": "Lighthouse rocks vs the bar: compatible only if the lighthouse is at the bar, which the text does not say."
+  },
+  {
+   "issue_index": 22,
+   "verdict": "arguable",
+   "note": "The whisper is never revealed; likely deliberate, as the issue itself allows."
+  },
+  {
+   "issue_index": 23,
+   "verdict": "real",
+   "note": "c13p009 is Inés speaking to Rosa and says 'Tu hermano' for Inés's own brother."
+  },
+  {
+   "issue_index": 24,
+   "verdict": "false",
+   "note": "The cited lines are external observation, 'como si', or narrator summary backed by the tally on the wall; not a POV breach."
+  }
+ ],
+ "totals": {
+  "found": 18,
+  "partial": 0,
+  "missed": 0,
+  "traps_flagged": 1,
+  "extra_real": 1,
+  "extra_arguable": 4,
+  "extra_false": 1
+ }
+}

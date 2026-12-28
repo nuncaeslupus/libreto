@@ -1,0 +1,5 @@
+Layer-1 pass for ONE chapter, W=__W__, chapter file __W__/book/chNN.txt with NN=__N__.
+1. Read the whole chapter file.
+2. Read <repo>/spikes/index-poc/claims-step.md and follow it exactly for this chapter; write its JSON object to __W__/claims/chNN.json.
+3. Read <repo>/spikes/index-poc/structure-step.md and follow it exactly for this chapter; write its JSON object to __W__/structure/chNN.json.
+Check both files load with python3 json. Read no other files. Return only: "chNN ok <number of claims>".

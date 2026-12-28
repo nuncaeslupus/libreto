@@ -1,0 +1,82 @@
+{"chapter": "c02", "title": "La casa alta",
+ "pov": "tercera persona cercana: Inés",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c02p001-c02p047", "mode": "real", "note": "escena presente: llegada, cena en la cocina"},
+  {"paras": "c02p048", "mode": "told", "note": "Julián cuenta la anécdota del reloj de bolsillo de Cádiz"},
+  {"paras": "c02p049-c02p058", "mode": "real", "note": "sobremesa, patio, cierre de noche en la casa"}
+ ],
+ "when": {"anchor": "sin fecha explícita; la llegada de Inés, una noche; 'hace doce años' (Julián); 'se habían separado en primavera' (Inés)",
+          "relative": ["ocurre tras la llamada de Rosa a Inés (c02p034), en la noche de su llegada", "ocurre mientras Remedios rechaza la oferta de Pazos (c02p053) y se va apagando (c02p054)"]},
+ "names": [
+  {"name": "la gansa", "who": "Capitana", "para": "c02p001"},
+  {"name": "la tía", "who": "Rosa Quiroga", "para": "c02p034"},
+  {"name": "el relojero", "who": "Julián Ferreiro", "para": "c02p011"},
+  {"name": "la abuela", "who": "Remedios", "para": "c02p014"},
+  {"name": "papá", "who": "Manuel", "para": "c02p039"},
+  {"name": "el de los albornoces", "who": "unknown: 'ese de los albornoces', visitó la casa dos veces; no identificado", "para": "c02p021"},
+  {"name": "Pazos", "who": "unknown: quien paga por la tierra; no se dice si es persona o empresa", "para": "c02p052"},
+  {"name": "el abuelo", "who": "unknown: retrato de boda en la habitación; no se dice que sea marido de Remedios", "para": "c02p015"},
+  {"name": "el bisabuelo", "who": "unknown: dueño original del reloj de pie", "para": "c02p009"},
+  {"name": "el mismo de la escalera", "who": "Tomás", "para": "c02p032"}
+ ],
+ "reveals": [
+  {"para": "c02p043", "what": "Tomás dice que papá no está: el padre de Inés (Manuel) ya no está en la casa, lo que da otro sentido a la navaja y a los silencios de Rosa"},
+  {"para": "c02p054", "what": "Tomás revela que Remedios se muere: las escenas anteriores (pastillas, frascos, olor a alcanfor, la pregunta de Rosa 'no le digas que la ves delgada') se leen como enfermedad terminal"}
+ ],
+ "knowledge": [
+  {"para": "c02p022", "who": "Inés", "act": "learns", "what": "Lema le ha dicho que ese de los albornoces ha estado en la casa"},
+  {"para": "c02p028", "who": "Remedios", "act": "does not know", "what": "la separación de Inés; Inés no lo cuenta"},
+  {"para": "c02p033", "who": "Inés", "act": "knows", "what": "Rosa la ha llamado para que vuelva"},
+  {"para": "c02p035", "who": "Tomás", "act": "knows", "what": "Rosa le ha escrito a él también"},
+  {"para": "c02p039", "who": "Inés", "act": "knows", "what": "la navaja era de Manuel"},
+  {"para": "c02p041", "who": "Tomás", "act": "acts on", "what": "reclama la navaja para la casa y no para Manuel"},
+  {"para": "c02p053", "who": "Inés", "act": "knows", "what": "Remedios rechazó la oferta de Pazos"},
+  {"para": "c02p054", "who": "Inés", "act": "learns", "what": "Remedios se está muriendo"}
+ ],
+ "secrets": [
+  {"para": "c02p028", "what": "Inés guarda para sí la ruptura de su relación de tres años", "seen_by": ["Inés"]}
+ ],
+ "states": [
+  {"para": "c02p012", "who": "Julián Ferreiro", "change": "llega a la isla hace doce años para un verano y se queda"},
+  {"para": "c02p050", "who": "las salinas", "change": "dejan de dar: ya no hay tres hombres para rastrillarlas"},
+  {"para": "c02p054", "who": "Remedios", "change": "se muere (estado terminal anunciado por Tomás)"},
+  {"para": "c02p043", "who": "Manuel", "change": "ya no está en la casa"}
+ ],
+ "recalls": [
+  {"para": "c02p048", "who": "Julián Ferreiro", "of": "el reloj de bolsillo parado a la hora de la muerte de su dueño, en su tienda de Cádiz", "says": "lo arregló dejándolo andar por dentro con el minutero suelto; la viuda lloró de contento y no le pagó"},
+  {"para": "c02p050", "who": "Tomás", "of": "las salinas cuando trabajaban tres hombres", "says": "daban; ahora solo está él"}
+ ],
+ "threads": [
+  {"para": "c02p009", "act": "opens", "what": "Julián está arreglando el reloj de pie y dice que no lo encontrará 'hasta Semana Santa' si se le cae un resorte"},
+  {"para": "c02p019", "act": "opens", "what": "la medalla de plata con la garza, descrita con cuidado, que Remedios lleva al cuello"},
+  {"para": "c02p021", "act": "opens", "what": "la pregunta de si la medalla se venderá a ese de los albornoces"},
+  {"para": "c02p022", "act": "opens", "what": "la visita misteriosa de ese de los albornoces, sin explicar a qué vino"},
+  {"para": "c02p038", "act": "opens", "what": "la navaja de injertar con mango de boj y remaches de cobre, reclamada por Inés y Tomás"},
+  {"para": "c02p043", "act": "opens", "what": "la higuera 'no se injerta sola': el injerto queda pendiente"},
+  {"para": "c02p052", "act": "opens", "what": "la oferta de Pazos por la tierra"},
+  {"para": "c02p053", "act": "closes", "what": "Remedios rechazó la oferta de Pazos (contado por Inés, no mostrado; cierra solo en el relato)"}
+ ],
+ "unshown": [
+  {"para": "c02p005", "what": "Rosa y Manuel como hermanos, 'como cuando era niña' (Inés) y la infancia de Inés buscando brea, mencionadas sin escena"},
+  {"para": "c02p022", "what": "la visita de ese de los albornoces que Lema comunicó, no mostrada"},
+  {"para": "c02p023", "what": "las dos visitas de ese de los albornoces y los bombones, contadas por Remedios"},
+  {"para": "c02p032", "what": "la caída de Tomás del muro de la salina tras un cangrejo, a la que se alude como ya ocurrida"},
+  {"para": "c02p032", "what": "Tomás 'el mismo de la escalera', sin escena anterior"},
+  {"para": "c02p035", "what": "la carta que Rosa escribió a Tomás, mencionada sin mostrarse"}
+ ],
+ "voice": [
+  {"who": "Rosa Quiroga", "traits": "registro coloquial y mandón, con humor seco; regaña y consuela a la vez ('No le hagas caso, no muerde a la familia'; 'Bueno')"},
+  {"who": "Remedios", "traits": "seca e irónica, dominante; frases cortas que cierran la discusión ('Eran malísimos. Con licor. Me los comí por educación.')"},
+  {"who": "Julián Ferreiro", "traits": "pausado, de artesano, con anécdotas largas y tono de quien piensa en las piezas ('Si la saco ahora, se me cae un resorte')"},
+  {"who": "Tomás", "traits": "brusco y de monosílabos, provocador ('No empiezo. Saludo.'; 'La higuera no se injerta sola')"},
+  {"who": "Inés", "traits": "escueta y evasiva con su vida ('vaguedades a las demás'), pregunta con ironía ('¿Que la venda a ese de los albornoces?')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c02p020", "what": "Remedios dice 'Todavía la llevas' a Inés, pero la medalla es de Remedios (c02p019): no está claro quién la lleva"},
+  {"para": "c02p021", "what": "Inés responde como si la medalla fuera suya ('¿Qué quieres que haga con ella?'), lo que contradice que la lleve Remedios"},
+  {"para": "c02p002", "what": "Rosa dice que la gansa no muerde a la familia y en c02p003 la gansa muerde a Inés, a quien Rosa acaba de llamar familia (c02p004)"},
+  {"para": "c02p049", "what": "la línea '—Daban.' no indica con claridad quién la dice; la atribución a Inés es inferencia"},
+  {"para": "c02p032", "what": "'siendo el mismo de la escalera' remite a algo no mostrado en el capítulo"}
+ ]}

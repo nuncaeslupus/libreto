@@ -1,0 +1,98 @@
+{"chapter": "c14", "title": "CHAPTER XIV.",
+ "pov": "third person, close to Marion McGregor, with the narrator's own asides in first person ('I may say', 'I once read')",
+ "pov_slips": [
+  {"para": "c14p070", "what": "enters Eiley's head: 'who began to wish that she had left Marion where she was'"},
+  {"para": "c14p071", "what": "enters Stanley's head: 'She was fully prepared to find a pleasant companion in Marion'"},
+  {"para": "c14p076", "what": "scene in Aunt Eugenia's room with Mr. Van Alstine, where Marion is not present"}
+ ],
+ "segments": [
+  {"paras": "c14p001-c14p058", "mode": "real", "note": "continuous scene in Hemlock Valley: the breakfast quarrel, the woodpile, the afternoon walk offer"},
+  {"paras": "c14p059-c14p060", "mode": "told", "note": "narrator: 'I once read in a Roman Catholic book of devotion' (a maxim, not a scene)"},
+  {"paras": "c14p061", "mode": "real", "note": "Marion's self-review after the quarrel"},
+  {"paras": "c14p062", "mode": "imagined", "note": "Marion 'kept turning it over and imagining a scene in which she was the aggrieved party'"},
+  {"paras": "c14p063-c14p092", "mode": "real", "note": "Stanley arrives; Marion and the snuff and Overbeck material; ends with Gertrude's carriage on the hill"}
+ ],
+ "when": {"anchor": "'Six weeks had passed since the date of our last chapter' (c14p002); Stanley comes 'to-morrow' (c14p055)",
+          "relative": ["this chapter happens six weeks after the last chapter (c14p002)", "it is autumn: woods turning, flowers in bloom (c14p002)", "before Stanley's arrival (set up in c14p055, shown in c14p063)"]},
+ "names": [
+  {"name": "Abram", "who": "Bram", "para": "c14p019"},
+  {"name": "Betsy", "who": "Bessy", "para": "c14p067"},
+  {"name": "Stannie", "who": "Stanley Andrews", "para": "c14p055"},
+  {"name": "Marie", "who": "Marion McGregor", "para": "c14p042"},
+  {"name": "Aunt Marion", "who": "Marion McGregor", "para": "c14p067"},
+  {"name": "Ezra", "who": "Mr. Van Alstine", "para": "c14p078"},
+  {"name": "grandfather", "who": "unknown (Marion's grandfather; not named)", "para": "c14p091"},
+  {"name": "the Scotchman", "who": "unknown (someone who could fetch snuff)", "para": "c14p078"},
+  {"name": "Professor G.", "who": "unknown (a professor of Pennsylvania woods; not on stage)", "para": "c14p034"},
+  {"name": "Rob Roy", "who": "not a character in this book (Marion's forbear, per Frank)", "para": "c14p044"},
+  {"name": "Eiley", "who": "unknown: addressed as the adult who comforts Marion (c14p070), but a child in the school-room (c14p048, c14p091)", "para": "c14p070"},
+  {"name": "Mrs. Andrews", "who": "unknown: Marion's mother is named Mrs. Van Alstine elsewhere in the chapter", "para": "c14p010"}
+ ],
+ "reveals": [],
+ "knowledge": [
+  {"para": "c14p033", "who": "Bram", "act": "knows", "what": "Marion has thrown Frank's native woods into the kitchen wood-box"},
+  {"para": "c14p041", "who": "Frank", "act": "learns", "what": "Maggy kept the wood pieces from the stove and laid them aside"},
+  {"para": "c14p042", "who": "Mrs. Van Alstine", "act": "learns", "what": "Frank's collection was saved"},
+  {"para": "c14p079", "who": "Aunt Eugenia", "act": "acts on", "what": "Marion's view that snuff is a bad habit; she stops taking it"},
+  {"para": "c14p081", "who": "Mr. Van Alstine", "act": "knows", "what": "Marion talked to Overbeck about selling tobacco at the store"},
+  {"para": "c14p083", "who": "Mr. Van Alstine", "act": "acts on", "what": "refills Aunt Eugenia's snuff-box, undoing Marion's advice"},
+  {"para": "c14p054", "who": "Marion McGregor", "act": "does not know", "what": "whether her mother and brothers think her silly; she only fears it"}
+ ],
+ "secrets": [
+  {"para": "c14p019", "what": "Marion tidies Frank's and Abram's rooms while the boys are out", "seen_by": ["Marion McGregor"]},
+  {"para": "c14p083", "what": "Mr. Van Alstine refills Aunt Eugenia's snuff-box in her room", "seen_by": ["Mr. Van Alstine", "Aunt Eugenia"]}
+ ],
+ "states": [
+  {"para": "c14p033", "who": "Frank's native woods", "change": "is thrown into the kitchen wood-box"},
+  {"para": "c14p042", "who": "Frank's collection", "change": "is saved"},
+  {"para": "c14p050", "who": "Marion McGregor", "change": "threatens to leave Hemlock Valley"},
+  {"para": "c14p063", "who": "Stanley Andrews", "change": "arrives at Hemlock Valley"},
+  {"para": "c14p079", "who": "Aunt Eugenia", "change": "stops taking snuff"}
+ ],
+ "recalls": [
+  {"para": "c14p036", "who": "Mrs. Van Alstine", "of": "Frank's year of work on his collection", "says": "a year's work, complete and valuable"},
+  {"para": "c14p041", "who": "Frank", "of": "Maggy's rescue of the wood pieces from the stove", "says": "she put two or three in the stove, then saw they were not kindling and set the rest aside"},
+  {"para": "c14p048", "who": "Marion McGregor", "of": "Rob's fishing trip", "says": "Marion forbade it because of likely rain, but Mrs. Van Alstine let him go"}
+ ],
+ "threads": [
+  {"para": "c14p050", "act": "opens", "what": "Marion's threat to leave Hemlock Valley"},
+  {"para": "c14p051", "act": "opens", "what": "Mrs. Van Alstine will speak to Marion's father unless she improves"},
+  {"para": "c14p055", "act": "opens", "what": "the tea-party up the Cedar Run when Stanley comes"},
+  {"para": "c14p055", "act": "opens", "what": "the little waterfall on the Cedar Run, described with care"},
+  {"para": "c14p034", "act": "opens", "what": "Frank's native-wood collection made for Professor G. of Pennsylvania"},
+  {"para": "c14p075", "act": "opens", "what": "the doctor to be sent for Aunt Eugenia; she refuses him"},
+  {"para": "c14p041", "act": "closes", "what": "whether Frank's collection survived: Maggy saved the pieces"},
+  {"para": "c14p063", "act": "closes", "what": "Stanley's arrival promised in c14p055"}
+ ],
+ "unshown": [
+  {"para": "c14p002", "what": "the events of the last chapter, six weeks earlier"},
+  {"para": "c14p003", "what": "Marion's life at Holford, before Hemlock Valley"},
+  {"para": "c14p004", "what": "Marion's castles in the air about Hemlock Valley ('We have seen how baseless')"},
+  {"para": "c14p005", "what": "Marion's first lesson on respect after her arrival ('She had never forgotten')"},
+  {"para": "c14p091", "what": "the evening Aunt Christian came, when Aunt Baby told the table about the old blue china"}
+ ],
+ "voice": [
+  {"who": "Marion McGregor", "traits": "sulky and self-defending; short protests ('Nonsense, mother!', 'I am not coming down'); asserts rank by age ('I am her aunt')"},
+  {"who": "Frank", "traits": "quick-tempered then warm; boyish slang ('Fiddle!', 'old boy', 'boy-fashion'); calls Marion 'sis' and 'Marie' in jest"},
+  {"who": "Bram", "traits": "calm, measured, dryly witty ('There is no danger of any want of sauce where you are')"},
+  {"who": "Bessy", "traits": "blunt and teasing, demure in mockery ('the uncompromising young woman'); calls Marion's rank into question"},
+  {"who": "Mr. Van Alstine", "traits": "dry, few words, teasing with authority ('my girl', 'auntie'); ironic about Marion"},
+  {"who": "Mrs. Van Alstine", "traits": "brisk, anxious for order, sharp when rushed ('Christian humility'); 'my dear', 'my son'"},
+  {"who": "Aunt Eugenia", "traits": "old, blind, peevish but kind; calls her nephew 'Ezra'"},
+  {"who": "Stanley Andrews", "traits": "plain and direct; contractions in speech ('doesn't', 'didn't')"},
+  {"who": "Maggy", "traits": "reported through Frank only: non-standard grammar ('They was some of Mr. Frank's curiosities')"},
+  {"who": "Eiley", "traits": "gentle, uncertain; 'I don't think I would mind, dear'"}
+ ],
+ "draft": [
+  {"para": "c14p044", "what": "typo: 'MeGregors' for 'McGregors'"},
+  {"para": "c14p063", "what": "missing comma in 'a pleasant fresh, unaffected girl' (probably meant 'pleasant, fresh')"}
+ ],
+ "oddities": [
+  {"para": "c14p005", "what": "the mother is named Mrs. Van Alstine here, but Mrs. Andrews is the adult who comes to fix Marion's temper (c14p010) and who sets her school (c14p016)"},
+  {"para": "c14p070", "what": "Eiley talks to Marion as a grown woman comforting her, yet c14p048 and c14p091 treat Eiley as a child in the school-room"},
+  {"para": "c14p071", "what": "Stanley Andrews shares a surname with Mrs. Andrews, but her 'mother' is never named; the text does not say whether Mrs. Andrews is Stanley's mother"},
+  {"para": "c14p015", "what": "Marion says she is 'a great deal older' than Bessy, but Bessy says they are 'so nearly of an age' (c14p065)"},
+  {"para": "c14p065", "what": "Bessy says Bram and Frank are six months older than Marion, yet Marion has seen herself as ahead of her brothers (c14p018)"},
+  {"para": "c14p044", "what": "'MeGregors' spelled differently from Marion's surname elsewhere; likely typo, kept as written"},
+  {"para": "c14p035", "what": "the collection was seasoned in the factory loft and brought upstairs only the day before; Marion's tidying (c14p019) found it there, so the timing is tight but consistent"}
+ ]}
