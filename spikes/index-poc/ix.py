@@ -82,14 +82,24 @@ def run(work, cmd, args):
     return "unknown command"
 
 def answer(work, cmd, args):
-    res = run(work, cmd, args)
+    try:
+        res = run(work, cmd, args)
+    except Exception as e:  # in a batch, one bad question must not lose the others
+        res = f"error: {type(e).__name__}: {e}"
     return res[:LIMIT] + ("\n[cut: result over the size limit]" if len(res) > LIMIT else "")
 
 
 if __name__ == "__main__":
     work = Path(sys.argv[1])
     if sys.argv[2] == "batch":  # one call, one block per question, each under its own limit
-        parts = [shlex.split(q) for q in sys.argv[3:] if q.strip()]
+        def words(q):
+            try:
+                return shlex.split(q)
+            except ValueError:  # an apostrophe in a name: O'Brien
+                return q.split()
+        parts = [words(q) for q in sys.argv[3:] if q.strip()]
+        if not parts:
+            sys.exit('usage: batch "CMD ARGS" "CMD ARGS"...')
         out = "\n\n".join(f"== {' '.join(p)}\n" + answer(work, p[0], p[1:]) for p in parts)
     else:
         out = answer(work, sys.argv[2], sys.argv[3:])
