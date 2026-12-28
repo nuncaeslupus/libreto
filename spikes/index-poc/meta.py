@@ -100,6 +100,30 @@ def relational(name):
     return bool(REL.search(name)) and name[:1].islower()
 
 
+GROUPS = {"look": "looks", "trait": "traits-habits", "habit": "traits-habits", "place": "places",
+          "object": "things", "relation": "relations", "knowledge": "knowledge", "time": "time-counts",
+          "count": "time-counts", "event": "events", "cause": "events"}  # any other kind: states-opinions
+
+
+def split(eid, rows, kinds):
+    """A dossier over BATCH skims in one call (dense claims make 150k-char dossiers): split it by
+    kind of fact, so looks meet looks and habits meet habits, then by book order within a kind."""
+    if sum(len(r) + 1 for r in rows) <= BATCH:
+        return [(eid, rows)]
+    groups = defaultdict(list)
+    for r in rows:
+        groups[GROUPS.get(kinds.get(r, ""), "states-opinions")].append(r)
+    out = []
+    for g, rs in sorted(groups.items()):
+        chunk, n, i = [], 0, 0
+        for r in rs:
+            if chunk and n + len(r) > BATCH:
+                out.append((f"{eid}--{g}{i or ''}", chunk)); chunk, n, i = [], 0, i + 1
+            chunk.append(r); n += len(r) + 1
+        out.append((f"{eid}--{g}{i or ''}", chunk))
+    return out
+
+
 def dossiers(work):
     res = json.loads((work / "resolution.json").read_text(encoding="utf-8"))
     who, bych = {}, {}
@@ -117,6 +141,7 @@ def dossiers(work):
         if len(ids) == 1:
             byname.setdefault(w, next(iter(ids)))
     lines = defaultdict(list)
+    kinds = {}  # row -> claim kind, to split an entity too big for one sweep call
     unresolved = 0
     freq = defaultdict(int)  # a name word found in many claims ("casa", "señor") links nothing
     for ch in chapters(work):
@@ -133,13 +158,13 @@ def dossiers(work):
                 eid = "otros"
             said = "" if c.get("said_by") in (None, "", "narrator", "narrador") else f" [dice: {c['said_by']}]"
             row = f"{c['para']} | {c['text']} | «{c.get('quote', '')}»{said}"
-            lines[eid].append(row)
+            lines[eid].append(row); kinds[row] = c.get("kind", "")
             others = {owner(c["subject"], ch["scene"], bych, byname)}  # "the wife of X": X must see it too
             others |= mentioned(c["text"] + " " + c.get("quote", ""), byname, mention_common)  # "X killed Y": Y too
             for other in sorted(o for o in others if o and o != eid):
-                lines[other].append(f"{row} (sobre: {c['subject']})")
+                lines[other].append(f"{row} (sobre: {c['subject']})"); kinds[lines[other][-1]] = c.get("kind", "")
             if c.get("kind") in ("time", "count"):
-                lines["tiempo-y-cifras"].append(f"{row} ({c['subject']})")
+                lines["tiempo-y-cifras"].append(f"{row} ({c['subject']})"); kinds[lines["tiempo-y-cifras"][-1]] = c["kind"]
     d = work / "dossiers"; d.mkdir(exist_ok=True)
     for old in d.glob("*.md"):
         old.unlink()  # an entity gone from resolution.json must not keep its dossier
@@ -151,17 +176,29 @@ def dossiers(work):
     common = {st for st, n in count.items() if n > len(allrows) / 100}
     sizes = {}
     for eid, rows in lines.items():
-        skip = stems(names.get(eid, eid))
-        same = topics(rows, common, skip, most=6)
-        head = ("## Same topic in different chapters (compare these first)\n" + "\n".join(same) + "\n\n## All claims\n") if same else ""
-        text = f"# {names.get(eid, eid)}\n\n" + head + "\n".join(rows) + "\n"
-        (d / f"{eid}.md").write_text(text, encoding="utf-8"); sizes[eid] = len(text)
+        same_all = topics(rows, common, stems(names.get(eid, eid)), most=6)  # whole entity: a pair split
+        for part, prow in split(eid, rows, kinds):                          # across parts stays visible
+            ids = {r.split(" | ")[0] for r in prow}
+            same = [t for t in same_all if ids & set(t.split(": ", 1)[1].split(", "))]
+            head = ("## Same topic in different chapters (compare these first)\n" + "\n".join(same) + "\n\n## All claims\n") if same else ""
+            title = names.get(eid, eid) + (f" ({part.split('--')[1]})" if "--" in part else "")
+            text = f"# {title}\n\n" + head + "\n".join(prow) + "\n"
+            (d / f"{part}.md").write_text(text, encoding="utf-8"); sizes[part] = len(text)
     rare = {st for st, n in count.items() if n <= 3}
     allnames = set().union(*(stems(n) for n in names.values())) if names else set()
     echo = echoes(lines, names, rare - allnames)  # one thing told in two places under two entities
     if echo:
-        text = "# Mismo detalle bajo entidades distintas (compare these first)\n\n" + echo
-        (d / "mismo-detalle.md").write_text(text, encoding="utf-8"); sizes["mismo-detalle"] = len(text)
+        parts, cur = [], ""
+        for i, block in enumerate(echo.split("\n### ")):  # one detail per group; keep each group whole
+            block = block if i == 0 else "### " + block
+            if cur and len(cur) + len(block) > BATCH:
+                parts.append(cur); cur = ""
+            cur += block + ("" if block.endswith("\n") else "\n")
+        parts.append(cur)
+        for i, part in enumerate(parts):
+            name = f"mismo-detalle{i or ''}"
+            text = "# Mismo detalle bajo entidades distintas (compare these first)\n\n" + part
+            (d / f"{name}.md").write_text(text, encoding="utf-8"); sizes[name] = len(text)
     batches, cur, n = [], [], 0
     for eid in sorted(sizes, key=sizes.get, reverse=True):
         if cur and n + sizes[eid] > BATCH:

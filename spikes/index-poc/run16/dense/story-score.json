@@ -1,0 +1,177 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 17,
+   "note": "Same conflict: speaker knows of the rejected doctor without any scene showing how"
+  },
+  {
+   "id": "S02",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Not reported: Marianne claims to have seen Agnes Elisabeth on the floorboards"
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 16,
+   "note": "Asks whether Craner is unmarried despite the engagement announcement"
+  },
+  {
+   "id": "S04",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": "Hektor dead yet runs to meet her"
+  },
+  {
+   "id": "S05",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": "Marianne vs Julie carrying the caterpillar"
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 11,
+   "note": "Green vs red book"
+  },
+  {
+   "id": "S07",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": "Cherry wood vs ebony"
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": "Open windows"
+  },
+  {
+   "id": "S09",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": "Aversion to doctors; low importance, suggests possible irony"
+  },
+  {
+   "id": "S10",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Nora vs Rena not reported (only a Reni/Rena word-shape mention in the typo list, a different thing)"
+  },
+  {
+   "id": "S11",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Thekla vs Laura Bassemann not reported"
+  },
+  {
+   "id": "S12",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": "Age 26 vs 23"
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": "Engagement date"
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": "Brother vs nephew"
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 2,
+   "note": "Eldest sister"
+  },
+  {
+   "id": "S16",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": "Nollendorfplatz vs Savignyplatz"
+  },
+  {
+   "id": "S17",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Mentone vs St. Raphaël not reported"
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": "South Africa vs China"
+  },
+  {
+   "id": "S19",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": "Christmas vs March birth"
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": "Four vs five sisters"
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 14,
+   "verdict": "arguable",
+   "note": "Sitting in the garden then going into the garden is literally in the original, but easily read as moving further in"
+  },
+  {
+   "issue_index": 15,
+   "verdict": "arguable",
+   "note": "Summer-day wedding vs honeymoon around 17 May; examiner notes mention a summer wedding, but a warm May day could pass"
+  },
+  {
+   "issue_index": 18,
+   "verdict": "real",
+   "note": "'lehrte' for 'kehrte', in the original"
+  },
+  {
+   "issue_index": 19,
+   "verdict": "real",
+   "note": "'Damm' typo, in the original"
+  },
+  {
+   "issue_index": 20,
+   "verdict": "false",
+   "note": "Word-shape list of ordinary words that itself says no change is needed; noise, not an inconsistency"
+  }
+ ],
+ "totals": {
+  "found": 16,
+  "partial": 0,
+  "missed": 4,
+  "traps_flagged": 0,
+  "extra_real": 2,
+  "extra_arguable": 2,
+  "extra_false": 1
+ }
+}
