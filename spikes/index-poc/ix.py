@@ -32,6 +32,8 @@ def run(work, cmd, args):
         return "\n\n".join(parts[int(a)] for a in args if a.isdigit() and int(a) < len(parts))
     if cmd in ("who", "story"):  # answers written once by story-step.md, joined by code
         st = json.loads((work / "story.json").read_text(encoding="utf-8"))
+        if (work / "final.json").exists():  # the writer's list: story issues plus flags added back
+            st["issues"] = json.loads((work / "final.json").read_text(encoding="utf-8"))["issues"]
         if cmd == "story":
             part = args[0] if args else ""
             if part == "notes":
