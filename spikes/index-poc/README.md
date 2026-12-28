@@ -428,3 +428,28 @@ knowledge seeds); ledgers found 2 of them (+1 kinship seed), 0 false; full path
 (story step with sweep and ledger flags, blind grader `run14/story-score.json`):
 **16/20, 0 traps**, extras 5 real / 2 arguable / 2 false. Knowledge 3/3; missed: one
 event, two traits, one name. Cost: 160 entities, 11 sweep + 5 ledger batches.
+
+## Traits, names, events: the sweep looked, but not at words (round 6)
+
+The misses left after the knowledge ledgers (13 across the Portuguese, French and Italian
+books: traits, names, events, objects, places) were traced one by one. In almost every case
+both claims were extracted, and often they sat in the same dossier, even in the same "same
+topic" group; the sweep compared numbers and ages but passed over words. Twice the sweep
+had found the error and the story step dropped the flag.
+
+Fixes (generic, placeholders only):
+- `sweep-step.md` now names the kinds it was missing: habits and traits ("always",
+  "never"), who did something, two names for one role or relation, what a thing is made of
+  or its kind, how someone arrived (vehicle, weather, state), where a place is.
+- The story step lists any flag it drops under `dismissed`, with quotes; `final.py` builds
+  the writer's list and adds back every flag neither reported nor dismissed.
+
+| Book | Sweep before → after | Full path before → after (blind grader) | Traps | Extras after (real / arguable / false) |
+|------|------|------|------|------|
+| Italian (`run14/`) | 12 → 15 | 16 → **19/20** (`story-score-v3.json`) | 0 | 4 / 4 / 1 |
+| French (`run15/`) | 12 → 15 | 11 → **16/20** (`story-score-v3.json`) | 0 | 5 / 3 / 1 |
+
+Same cost (one sweep, one story call). These two books were used to find the fix, so they
+are no longer held out: a new book is the clean check. Tried and dropped: a second sweep
+over differently cut dossiers (+1 seed for 50% more calls), and code-matched candidate
+pairs (covered 4 to 7 of 20 seeds).

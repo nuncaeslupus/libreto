@@ -1,0 +1,883 @@
+{
+ "timeline": [
+  {
+   "chapter": "c01",
+   "when": "sera di Carnevale, «la settimana grassa»; «stamattina» il giorno del Santo",
+   "why": "festa di San Corrado; apre la storia"
+  },
+  {
+   "chapter": "c02",
+   "when": "la stessa sera, a cena",
+   "why": "segue direttamente il cap. I"
+  },
+  {
+   "chapter": "c03",
+   "when": "la stessa notte, fino alle due (il «sogno» racconta fatti di oltre un mese prima)",
+   "why": "cornice nella notte di c01; il contenuto è l'acquisto dei capelli, ripreso in c10"
+  },
+  {
+   "chapter": "c04",
+   "when": "la stessa notte fino all'alba",
+   "why": "la comitiva se n'è andata; il mazzolino è di «ieri»"
+  },
+  {
+   "chapter": "c05",
+   "when": "«il mezzodì è suonato da poco», il giorno dopo",
+   "why": "Corrado ha dormito fino a mezzogiorno"
+  },
+  {
+   "chapter": "c06",
+   "when": "lo stesso giorno; «il veglione d'ieri»",
+   "why": "dal parrucchiere dopo il risveglio"
+  },
+  {
+   "chapter": "c07",
+   "when": "poco dopo, sui giornali «dal 10 al 15 gennaio»",
+   "why": "ricerca nei necrologi del giorno 9"
+  },
+  {
+   "chapter": "c08",
+   "when": "stessa giornata",
+   "why": "Antonio riferisce, Corrado va in via Solferino"
+  },
+  {
+   "chapter": "c09",
+   "when": "stesso pomeriggio, «suonarono le quattro»",
+   "why": "prosegue la visita ad Agnese"
+  },
+  {
+   "chapter": "c10",
+   "when": "«un bel giorno di febbraio», subito dopo",
+   "why": "segue Grazietta sulla porta"
+  },
+  {
+   "chapter": "c11",
+   "when": "«oggi è sabato», poi «il giorno dopo»",
+   "why": "la casetta di via Lesmi"
+  },
+  {
+   "chapter": "c12",
+   "when": "lo stesso giorno, «poco manca alle due»",
+   "why": "Grazietta ha sloggiato «stamane»"
+  },
+  {
+   "chapter": "c13",
+   "when": "stesso giorno (la storia di Agnese risale al '59)",
+   "why": "prosegue il colloquio"
+  },
+  {
+   "chapter": "c14",
+   "when": "«il giorno dopo verso il tramonto» e il mattino seguente",
+   "why": "arrivo in via Lesmi"
+  },
+  {
+   "chapter": "c15",
+   "when": "«verso il mezzodì», fine febbraio",
+   "why": "visita di Agnese e Corrado"
+  },
+  {
+   "chapter": "c16",
+   "when": "sera, «da otto giorni» non va al Circolo",
+   "why": "pranzo e Circolo"
+  },
+  {
+   "chapter": "c17",
+   "when": "«il giorno successivo, verso il mezzodì»",
+   "why": "segue c16"
+  },
+  {
+   "chapter": "c18",
+   "when": "«quella sera», dopo il compleanno di Aniceto",
+   "why": "alberi ancora nudi"
+  },
+  {
+   "chapter": "c19",
+   "when": "«da oltre un mese»; «il domani» della scoperta",
+   "why": "Corrado capisce di amare Grazietta"
+  },
+  {
+   "chapter": "c20",
+   "when": "una domenica di marzo",
+   "why": "l'aiuola"
+  },
+  {
+   "chapter": "c21",
+   "when": "almeno otto giorni dopo il pranzo di c20",
+   "why": "prima lettera di Agnese"
+  },
+  {
+   "chapter": "c22",
+   "when": "aprile, «pochi giorni» a maggio",
+   "why": "risposta alla lettera; il pittore"
+  },
+  {
+   "chapter": "c23",
+   "when": "«quella sera medesima»",
+   "why": "segue c22"
+  },
+  {
+   "chapter": "c24",
+   "when": "fine aprile, vigilia dell'ultimo del mese",
+   "why": "gita e compleanno"
+  },
+  {
+   "chapter": "c25",
+   "when": "primo maggio e giorni seguenti",
+   "why": "biglietto «MAGGIO I»"
+  },
+  {
+   "chapter": "c26",
+   "when": "maggio; nozze «fra una settimana»",
+   "why": "Filiberto e il messaggio del pittore"
+  },
+  {
+   "chapter": "c27",
+   "when": "«il giorno successivo», alcuni giorni",
+   "why": "la rottura e la partenza"
+  },
+  {
+   "chapter": "c28",
+   "when": "venti giorni e «un altro mese»; ritorno in luglio",
+   "why": "viaggi e ritorno"
+  },
+  {
+   "chapter": "c29",
+   "when": "lo stesso giorno del ritorno",
+   "why": "al capezzale"
+  },
+  {
+   "chapter": "c30",
+   "when": "«il giorno successivo»",
+   "why": "morte di Grazietta"
+  },
+  {
+   "chapter": "c31",
+   "when": "la notte fino all'alba",
+   "why": "veglia"
+  },
+  {
+   "chapter": "c32",
+   "when": "il mattino e «il domani» (funerale)",
+   "why": "sepoltura"
+  },
+  {
+   "chapter": "c33",
+   "when": "lo stesso giorno del funerale",
+   "why": "Agnese in casa di Corrado"
+  },
+  {
+   "chapter": "c34",
+   "when": "alcuni giorni o settimane dopo",
+   "why": "ritorno agli amici"
+  },
+  {
+   "chapter": "c35",
+   "when": "il «domani» previsto in c34",
+   "why": "seconda lettera di Agnese"
+  },
+  {
+   "chapter": "c36",
+   "when": "dalla partenza di Agnese, per mesi (inizio in parte prima di c37)",
+   "why": "«Vita nuova»"
+  },
+  {
+   "chapter": "c37",
+   "when": "«V*** marzo», venti giorni dopo la nascita del figlio",
+   "why": "terza lettera"
+  },
+  {
+   "chapter": "c38",
+   "when": "stesso marzo",
+   "why": "viaggio e morte di Agnese"
+  },
+  {
+   "chapter": "c39",
+   "when": "al tramonto, poi «è passato un anno», «altri anni volano»",
+   "why": "epilogo"
+  }
+ ],
+ "versions": [],
+ "modes": [
+  {
+   "paras": "c02p103-c02p103",
+   "mode": "imagined",
+   "what": "Corrado dice di sognare «ad occhi aperti» il sogno di Domenico"
+  },
+  {
+   "paras": "c03p003-c03p040",
+   "mode": "told",
+   "what": "presentato come sogno di Domenico: è in realtà l'incontro di Corrado con Grazietta dal parrucchiere (lo confermano c06, c10)"
+  },
+  {
+   "paras": "c13p018-c13p023",
+   "mode": "told",
+   "what": "la «storiella» di Agnese: la sua vita e quella di Grazietta"
+  },
+  {
+   "paras": "c22p065-c22p066",
+   "mode": "wish",
+   "what": "l'idea pazza di salire da Grazietta, respinta"
+  },
+  {
+   "paras": "c23p005-c23p043",
+   "mode": "imagined",
+   "what": "la nuvola e le voci degli amici e della coscienza"
+  },
+  {
+   "paras": "c28p005-c28p006",
+   "mode": "imagined",
+   "what": "Corrado immagina Grazietta sposata"
+  },
+  {
+   "paras": "c31p016-c31p030",
+   "mode": "wish",
+   "what": "Corrado si illude che Grazietta dorma"
+  },
+  {
+   "paras": "c32p014-c32p014",
+   "mode": "dream",
+   "what": "sogna Grazietta viva"
+  },
+  {
+   "paras": "c38p009-c38p012",
+   "mode": "fear",
+   "what": "la voce beffarda: «ancora non è morta»"
+  }
+ ],
+ "identities": [
+  {
+   "entity": "corrado",
+   "names": [
+    {
+     "name": "Corrado",
+     "from": "c01p003"
+    },
+    {
+     "name": "il conte Germinati",
+     "from": "c09p022"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c22p002",
+     "what": "l'uomo alla cancellata è Corrado"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Agnese",
+     "from": "c09p022"
+    }
+   ]
+  },
+  {
+   "entity": "figlio",
+   "names": [
+    {
+     "name": "Corrado (Corraduccio)",
+     "from": "c37p003"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c33p019",
+     "what": "Agnese aspetta un figlio da Corrado"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Corrado",
+     "from": "c33p019"
+    },
+    {
+     "who": "Narcisa",
+     "from": "c38p052"
+    }
+   ]
+  },
+  {
+   "entity": "agnese",
+   "names": [
+    {
+     "name": "Agnese",
+     "from": "c08p033"
+    },
+    {
+     "name": "la cortigiana",
+     "from": "c10p007"
+    },
+    {
+     "name": "la signora contessa",
+     "from": "c38p061"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c12p094",
+     "what": "Agnese è la sorella di Grazietta"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Corrado",
+     "from": "c12p094"
+    },
+    {
+     "who": "Filiberto",
+     "from": "c26p032"
+    }
+   ]
+  },
+  {
+   "entity": "aniceto",
+   "names": [
+    {
+     "name": "Aniceto",
+     "from": "c01p002"
+    },
+    {
+     "name": "Aniceto L....",
+     "from": "c21p005"
+    },
+    {
+     "name": "il vecchietto",
+     "from": "c21p005"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c21p005",
+     "what": "l'amante «ricco» che lascia Agnese è Aniceto"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Corrado",
+     "from": "c21p005"
+    }
+   ]
+  },
+  {
+   "entity": "Nina",
+   "names": [
+    {
+     "name": "Nina (un amore passato di Corrado)",
+     "from": "c04p059"
+    },
+    {
+     "name": "Nina (cameriera di Agnese)",
+     "from": "c17p012"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  }
+ ],
+ "reinterpretations": [
+  {
+   "reveal": "c10p138",
+   "rereads": [
+    "c04p061",
+    "c03p037"
+   ],
+   "what": "la ciocca tra le viole è di Grazietta: il «sogno» di Domenico era la storia vera di Corrado"
+  },
+  {
+   "reveal": "c12p094",
+   "rereads": [
+    "c09p037",
+    "c09p039",
+    "c10p087"
+   ],
+   "what": "l'«amica bruna» era una finzione per nascondere la sorella"
+  },
+  {
+   "reveal": "c22p002",
+   "rereads": [
+    "c21p004"
+   ],
+   "what": "l'uomo fuggito alla cancellata era Corrado"
+  },
+  {
+   "reveal": "c31p033",
+   "rereads": [
+    "c30p041",
+    "c30p065"
+   ],
+   "what": "Grazietta sapeva di morire"
+  },
+  {
+   "reveal": "c33p019",
+   "rereads": [
+    "c27p040"
+   ],
+   "what": "Agnese aspetta un figlio dalla relazione"
+  }
+ ],
+ "threads": [
+  {
+   "what": "chi ha mandato il mazzolino di viole",
+   "opened": "c04p036",
+   "closed": "c10p138"
+  },
+  {
+   "what": "la treccia promessa a Fanny",
+   "opened": "c01p028",
+   "closed": null
+  },
+  {
+   "what": "l'uomo alla cancellata",
+   "opened": "c21p004",
+   "closed": "c22p002"
+  },
+  {
+   "what": "la proposta del pittore a Grazietta e le nozze",
+   "opened": "c22p049",
+   "closed": "c30p094"
+  },
+  {
+   "what": "la sorpresa di Valentina (il canarino che chiama Grazietta)",
+   "opened": "c20p117",
+   "closed": "c31p036"
+  },
+  {
+   "what": "la partenza di Agnese e la sua sorte",
+   "opened": "c35p002",
+   "closed": "c38p112"
+  },
+  {
+   "what": "il riconoscimento del figlio",
+   "opened": "c37p004",
+   "closed": "c39p003"
+  }
+ ],
+ "chapter_notes": [
+  {
+   "chapter": "c03",
+   "notes": [
+    "Il «sogno di Domenico» è un fatto vero accaduto a Corrado oltre un mese prima; lui lo sa, gli amici no."
+   ]
+  },
+  {
+   "chapter": "c09",
+   "notes": [
+    "Agnese è la sorella di Grazietta (si saprà in c12): quando parla di una Grazietta bruna mente."
+   ]
+  },
+  {
+   "chapter": "c12",
+   "notes": [
+    "Corrado non sa ancora che Agnese e Grazietta sono sorelle fino all'ultima riga."
+   ]
+  },
+  {
+   "chapter": "c21",
+   "notes": [
+    "L'uomo alla cancellata è Corrado (lo confessa in c22)."
+   ]
+  },
+  {
+   "chapter": "c25",
+   "notes": [
+    "I pensieri di Agnese qui non sono noti a Corrado."
+   ]
+  },
+  {
+   "chapter": "c31",
+   "notes": [
+    "Grazietta è morta davvero: i paragrafi in cui «dorme» sono l'illusione di Corrado."
+   ]
+  },
+  {
+   "chapter": "c33",
+   "notes": [
+    "Prima di qui Corrado non sa che Agnese è incinta."
+   ]
+  },
+  {
+   "chapter": "c36",
+   "notes": [
+    "Copre mesi: Corrado non sa dov'è Agnese né che partorirà; lo saprà in c37."
+   ]
+  }
+ ],
+ "portraits": [
+  {
+   "entity": "corrado",
+   "text": "Corrado, conte Germinati, gentiluomo milanese ricco e annoiato, ha trentasette anni all'inizio (quarantuno a fine aprile: da correggere). Compra per pietà i capelli di Grazietta (raccontandolo come sogno dell'amico Domenico, c. III), la cerca, la sistema in via Lesmi presso Valentina, sorella del suo servitore Antonio, e se ne innamora. Intanto diventa l'amante di Agnese, che si rivela sorella di Grazietta (c. XII). Lasciata Agnese per Grazietta e poi rinunciando a entrambe, parte; al ritorno Grazietta muore. Respinge Agnese, incinta di suo figlio (c. XXXIII), torna alla vita sfrenata; chiamato a V*** (c. XXXVIII), riconosce il bambino, vede morire Agnese e diventa un padre raccolto."
+  },
+  {
+   "entity": "grazietta",
+   "text": "Grazietta Nobili, «la biondina», orfana di un pittore e di Valeria Nobili. Vende i capelli per la madre malata; a comprarli è Corrado. Lo riconosce, gli manda viole con una sua ciocca (svelato in c. X) e accetta la casa di via Lesmi, dove vive con la signora Valentina e il canarino Mario. È sorella, per parte di padre, di Agnese (c. XII-XIII), di cui ignora il mestiere. Un giovane pittore la chiede in moglie, ma lei ama Corrado. Si ammala, sa di morire e lo confida solo a Valentina (svelato in c. XXXI); muore in estate dopo il ritorno di Corrado (c. XXX)."
+  },
+  {
+   "entity": "agnese",
+   "text": "Agnese, sorella maggiore di Grazietta (stesso padre pittore, madri diverse), mantenuta da un protettore vecchio che Grazietta crede uno zio. Vive in via Solferino. Si prende gioco di Corrado, ne diventa l'amante e solo dopo circa due mesi si accorge di amarlo (c. XXXIII). Rinuncia a lui perché sposi la sorella, poi se ne pente. Ha avuto anche una relazione con Aniceto (c. XXI). Dopo la morte di Grazietta rivela di aspettare un figlio da Corrado; respinta, parte. Partorisce in montagna, affida il bambino alla mugnaia Narcisa, richiama Corrado e si getta nel torrente Varaita (c. XXXVIII)."
+  },
+  {
+   "entity": "antonio",
+   "text": "Antonio, vecchio servitore di Corrado, ex caporale del generale suo padre, baffuto, ligio e brontolone, amante del valpolicella. Fa le commissioni delicate: cerca tra i portinai la madre e la figlia (c. VII-VIII), prepara il trasferimento di Grazietta presso sua sorella Valentina (c. XI), si vanta delle buone azioni del padrone e si commuove con lui. Nell'epilogo giura di non invecchiare per servire ancora, ed è il primo a dichiarare che il bambino è figlio di Corrado."
+  },
+  {
+   "entity": "valentina",
+   "text": "La signora Valentina, sorella di Antonio, vedova senza figli, placida e sentenziosa, «educatrice» di canarini a cui dà nomi e lezioni. Accoglie Grazietta in via Lesmi e diventa per lei «mamma Valentina»; dà in segreto lezioni al canarino Mario. Favorisce il matrimonio col pittore, poi capisce l'intenzione di Corrado. Raccoglie le ultime volontà di Grazietta e la veglia. Nell'epilogo vive con Corrado, il bambino e i suoi uccelli."
+  },
+  {
+   "entity": "aniceto",
+   "text": "Aniceto L., il più maturo degli amici del Circolo, figlio di un droghiere (altrove di un notaio: da correggere), fabbricante di bisticci, malato di gotta. Si presenta come povero con gli amici, ma è «ricco e avaro» secondo Corrado, mentre ad Agnese si era dato arie di ricco (c. XXI-XXII). La lascia; infine sposa Martina, che lo cura (c. XXXVI)."
+  }
+ ],
+ "issues": [
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c02p035",
+    "c03p008",
+    "c23p042",
+    "c24p137",
+    "c25p001",
+    "c36p030"
+   ],
+   "what": "L'età di Corrado: 37 anni a Carnevale, 41 al compleanno di fine aprile.",
+   "why": "«tu hai trentasette anni sonati» e «trentasette suonati» contro «li ha compiti i quarantuno», «quarant'un anno»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c22p046",
+    "c10p065"
+   ],
+   "what": "La madre di Grazietta, morta da mesi, è presente e fila accanto al focolare: forse si intendeva Valentina.",
+   "why": "«La madre di Grazietta, che filava accanto al focolare, si levò per fargli un inchino»; è morta (c10p065)."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c10p074",
+    "c30p087"
+   ],
+   "what": "Il canarino Mario è di Grazietta, ma qui è quello che Agnese aveva allevato fin da bambina.",
+   "why": "c30p087 «Era il canarino che Agnese aveva allevato per sè»: probabilmente va scritto Grazietta."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c13p016",
+    "c13p020",
+    "c15p065",
+    "c35p007"
+   ],
+   "what": "Nella lettera Agnese scrive che lei e Grazietta avevano la stessa madre e padri diversi: è l'opposto.",
+   "why": "«La madre di Grazietta non era mia madre», padre comune; contro «figlie della stessa madre e di due padri diversi»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c12p020",
+    "c17p010",
+    "c27p032",
+    "c36p003",
+    "c36p005"
+   ],
+   "what": "La casa di Agnese in via Solferino è al numero 9, ma una volta al 14.",
+   "why": "c27p032 «Il numero 14 di via Solferino, dipinto sopra la porta»; altrove N. 9."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c22p060",
+    "c22p061",
+    "c26p021",
+    "c23p042",
+    "c29p016"
+   ],
+   "what": "Grazietta non ha ancora diciassette anni in primavera, ma in estate «moriva a vent'anni».",
+   "why": "c22p061 «va incontro ai diciasette», c26p021 «non ne ha diciasette», c29p016 «moriva a vent'anni»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c07p049",
+    "c08p039",
+    "c10p125",
+    "c11p003",
+    "c20p068",
+    "c22p061"
+   ],
+   "what": "L'età di Grazietta oscilla tra diciassette, diciotto e sedici.",
+   "why": "c07p049 «17 anni», c08p039 «i diciotto anni», c10p125 e c20p068 «sedici», c22p061 non ancora diciassette."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c07p050",
+    "c16p005"
+   ],
+   "what": "Antonio ha «sessant'anni suonati», poi «quarantacinque appena compiuti».",
+   "why": "c07p050 contro c16p005."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c22p055",
+    "c26p045",
+    "c32p023"
+   ],
+   "what": "Il pittore ha ventiquattro anni, al funerale ne ha trentacinque.",
+   "why": "«ventiquattro anni compiuti», «ventiquattro anni al più», poi «Quel pittore di trentacinque anni»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c02p010",
+    "c34p038"
+   ],
+   "what": "Il padre di Aniceto è droghiere, poi notaio.",
+   "why": "«la buon'anima del droghiere che m'ha messo al mondo» / «mio padre, che era notaio»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c03p037",
+    "c10p065",
+    "c31p017"
+   ],
+   "what": "I capelli di Grazietta sono pagati cento lire, poi Corrado ricorda trecento.",
+   "why": "«li pago cento lire», «le mie cento lire», poi «aveva pagato trecento lire»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c03p039",
+    "c12p040",
+    "c13p023"
+   ],
+   "what": "I capelli sono venduti per la medicina della madre viva, ma Corrado dice per seppellirla.",
+   "why": "c13p023 portò la medicina, la madre morì ore dopo; c12p040 «per seppellire sua madre»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c07p013",
+    "c08p012",
+    "c20p067"
+   ],
+   "what": "La madre di Grazietta è Valeria Nobili, ma la figlia la chiama «mamma Teresa».",
+   "why": "c07p013/c08p012 Valeria; c20p067 «La mia povera mamma Teresa!»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c07p024",
+    "c07p031",
+    "c07p071",
+    "c08p008"
+   ],
+   "what": "Via del Conservatorio: il numero è 10, poi Antonio va al 16.",
+   "why": "c07p031 «N. 10», c08p008 «N. 16»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c11p005",
+    "c11p006",
+    "c15p127",
+    "c16p022"
+   ],
+   "what": "Antonio ha una sorella, Valentina, ma cita «mia sorella Carolina».",
+   "why": "c16p022 «mia sorella Carolina»; in c11 parla di una sola sorella. Se sono due, va detto."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c28p003",
+    "c28p004",
+    "c33p014"
+   ],
+   "what": "Agnese ricorda quando Corrado era a Napoli, ma Napoli non è nel viaggio.",
+   "why": "Itinerario: Torino, Svizzera, Germania, Venezia, Trieste, Vienna."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c15p136",
+    "c17p077"
+   ],
+   "what": "Agnese sa che Corrado, solo in casa, ha pianto col viso nel cuscino: nessuno può averglielo detto.",
+   "why": "c15p136 pianto dopo che Antonio se n'è andato; c17p077 «avete pianto colla bocca in un cuscino». Serve dire chi lo ha riferito (es. Antonio) o farne un'intuizione dichiarata."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c32p026",
+    "c36p039"
+   ],
+   "what": "Angelino, conosciuto mesi dopo, sa che Corrado è andato a scrivere «addio!» coi sassolini su una tomba di nascosto.",
+   "why": "In c32p026 Corrado si accerta che nessuno lo veda; nessuna scena mostra Angelino venirlo a sapere. Serve una fonte o una confidenza."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c12p040",
+    "c17p043"
+   ],
+   "what": "Agnese chiede a Corrado se ha mai avuto una sorella «perchè non me ne avete mai detto nulla», ma gliel'aveva detto.",
+   "why": "c12p040 «mi morì fanciulla una sorella che avrei amata tanto», detto ad Agnese."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "low",
+   "paras": [
+    "c25p015",
+    "c27p002"
+   ],
+   "what": "Corrado riconosce che «aveva detto bene Agnese» su una frase che nel testo è solo un pensiero di lei, fatto in sua assenza.",
+   "why": "c25p015 è il monologo di Agnese mentre lo aspetta; nessuna scena mostra che glielo dica."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c08p044",
+    "c16p038",
+    "c19p053",
+    "c19p054"
+   ],
+   "what": "Agnese abita al secondo piano, poi è «la bionda del primo piano».",
+   "why": "c08p044 «Al secondo piano», c16p038 finestre del secondo piano, c19p052-54 primo piano."
+  },
+  {
+   "kind": "time",
+   "importance": "low",
+   "paras": [
+    "c19p054",
+    "c21p005"
+   ],
+   "what": "Aniceto non è mai riuscito a vedere Agnese in faccia, poche settimane dopo ha speso per lei tutti i risparmi e la lascia.",
+   "why": "c19p054 contro c21p005; serve più tempo, o far capire che in c19 Aniceto mente."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c09p028",
+    "c11p003",
+    "c13p022",
+    "c13p023"
+   ],
+   "what": "Agnese dice di avere ventidue anni ma è di nove anni maggiore di Grazietta (sedici): ne avrebbe almeno venticinque.",
+   "why": "«non se n'ha che ventidue»; «avevo nove anni più di essa». Se è civetteria, va fatto capire."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c24p071",
+    "c24p083",
+    "c30p040"
+   ],
+   "what": "Nel gioco a nascondino è Corrado a trovare Grazietta; poi ricorda che fu Agnese, e Grazietta non lo corregge.",
+   "why": "c24p071 «Fu Corrado che trovò Grazietta»; Agnese trova Corrado (c24p083); c30p040 «fu Agnese a trovarla per la prima»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c21p003",
+    "c24p026"
+   ],
+   "what": "Valentina «non si stupisce mai di nulla», poi «soleva stupirsi d'ogni nonnulla».",
+   "why": "c21p003 (lettera di Agnese) contro il narratore in c24p026."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c05p024",
+    "c08p013",
+    "c16p022",
+    "c36p008"
+   ],
+   "what": "Antonio è ex caporale, poi «vecchio sergente».",
+   "why": "c36p008 «Da vecchio sergente qual era»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c19p020",
+    "c36p044"
+   ],
+   "what": "La ciocca è in uno scatolino d'ebano, poi d'argento.",
+   "why": "«scatolino d'ebano» / «scatolino d'argento»."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c29p007"
+   ],
+   "what": "«Le fanciulla» invece di «La fanciulla».",
+   "why": "Errore di accordo."
+  }
+ ],
+ "dismissed": [
+  {
+   "paras": [
+    "c20p109",
+    "c31p036"
+   ],
+   "why": "Ripetizione voluta: in c20p109 Grazietta riferisce il richiamo di Mario («buone nuove! il buio è scomparso…»), in c31p036 il canarino lo canta davanti alla morta."
+  },
+  {
+   "paras": [
+    "c01p002"
+   ],
+   "why": "«Sant’Ambrogio … tra Santi»: è «Sant’» di Sant’Ambrogio, non un nome proprio errato."
+  },
+  {
+   "paras": [
+    "c01p016",
+    "c10p065"
+   ],
+   "why": "«Sarà un mese», «Sarà contenta»: è il verbo «sarà»."
+  },
+  {
+   "paras": [
+    "c09p035"
+   ],
+   "why": "«Di Graziette ne ho conosciute»: plurale voluto."
+  },
+  {
+   "paras": [
+    "c18p023"
+   ],
+   "why": "«non si chiami Crazietta o Cristina»: gioco di parole voluto."
+  },
+  {
+   "paras": [
+    "c36p039"
+   ],
+   "why": "«ci sono due Corradi in te»: plurale del nome."
+  }
+ ]
+}

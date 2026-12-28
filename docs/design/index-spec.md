@@ -894,6 +894,12 @@ knowledge errors in three books (Portuguese, French, Italian) that the sweep had
 with no false flag; the held-out Italian book went to 16 of 20 with all 3 knowledge
 errors found.
 
+(v3) **Sweep kinds and no silent drops.** The sweep must be told which word facts to
+compare (habits and traits, who did what, two names for one role, materials, arrivals,
+places), or it compares numbers only. Every flag reaches the writer unless a later step
+dismisses it with quotes, checked by code. Italian 16 → 19 and French 11 → 16 of 20,
+no trap flagged (not held out: these books showed the gap).
+
 (v3) **Variance.** One large-model call varies by about 2 of 20 either way, so a quality
 claim needs repeated runs; one run per book cannot tell 15 from 17.
 

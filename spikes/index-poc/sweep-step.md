@@ -13,6 +13,14 @@ Find EVERY pair (or group) of claims that cannot both be true in the story. Comp
 claim with every other one in the same dossier, whatever kind of fact it is: age with age
 and with dates, birthplace with a later mention of where someone comes from, a cause with what is
 found later, a family size with the relatives named, a count with a list.
+Numbers are the easy part; the misses are words. Give the same care to:
+- a habit or trait ("always", "never", "used to", "as usual") and any claim of the opposite;
+- who did something, against another account of who did it;
+- a name for a role or a relation (a servant, a doctor, someone's mother) and another name
+  for the same role;
+- what a thing is made of, its kind, colour, size or owner, told twice;
+- how and in what state someone arrived or travelled (vehicle, weather, clothes, wounds);
+- where a place is, or where someone lives, told twice.
 
 Not a contradiction: a change over time (something that wears out or is replaced, a new job), something a
 character says that the narrator shows false or that is clearly a lie or a joke, a figure

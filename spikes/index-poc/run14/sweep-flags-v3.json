@@ -1,0 +1,273 @@
+[
+ {
+  "entity": "corrado",
+  "paras": [
+   "c02p035",
+   "c03p008",
+   "c24p137",
+   "c25p001",
+   "c36p030"
+  ],
+  "what": "Corrado ha trentasette anni in inverno, ma pochi mesi dopo, al compleanno, ne compie quarantuno.",
+  "confidence": "high"
+ },
+ {
+  "entity": "corrado",
+  "paras": [
+   "c28p003",
+   "c28p004",
+   "c33p014"
+  ],
+  "what": "Agnese dice «Quando tu eri a Napoli», ma l'itinerario del viaggio di Corrado (Torino, Svizzera, Germania, Venezia, Trieste, Vienna) non comprende Napoli.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "via-conservatorio",
+  "paras": [
+   "c07p024",
+   "c07p071",
+   "c08p008"
+  ],
+  "what": "Felicita Garulli abita in via del Conservatorio al numero 10 (giornale e Antonio), ma Corrado dice di andare al numero 16 per cercarla.",
+  "confidence": "high"
+ },
+ {
+  "entity": "agnese",
+  "paras": [
+   "c13p016",
+   "c13p020",
+   "c15p065",
+   "c35p007"
+  ],
+  "what": "Agnese e Grazietta hanno madri diverse (stesso padre pittore), ma nella lettera Agnese scrive che erano figlie della stessa madre e di due padri diversi.",
+  "confidence": "high"
+ },
+ {
+  "entity": "agnese",
+  "paras": [
+   "c27p032",
+   "c36p003",
+   "c36p005"
+  ],
+  "what": "La casa di Agnese in via Solferino è al numero 14, altrove al numero 9.",
+  "confidence": "high"
+ },
+ {
+  "entity": "agnese",
+  "paras": [
+   "c08p044",
+   "c19p054"
+  ],
+  "what": "Agnese abita al secondo piano, ma viene poi indicata come la bionda del primo piano.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "agnese",
+  "paras": [
+   "c09p028",
+   "c13p022",
+   "c13p023"
+  ],
+  "what": "Agnese dice di avere ventidue anni, ma è di nove anni più grande di Grazietta, che ne aveva già quattordici prima della morte della madre: dovrebbe averne almeno ventitré o più.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "agnese",
+  "paras": [
+   "c24p071",
+   "c30p040"
+  ],
+  "what": "Nel gioco a nascondersi è Corrado a trovare Grazietta, ma poi Corrado ricorda che fu Agnese a trovarla per prima, dietro la siepe.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "grazietta",
+  "paras": [
+   "c22p060",
+   "c26p021",
+   "c23p042",
+   "c29p016"
+  ],
+  "what": "Grazietta ha sedici anni, non ancora diciassette, ma alla sua morte, pochi mesi dopo, muore a vent'anni.",
+  "confidence": "high"
+ },
+ {
+  "entity": "grazietta",
+  "paras": [
+   "c07p049",
+   "c08p039",
+   "c11p003",
+   "c22p061"
+  ],
+  "what": "L'età di Grazietta è diciassette anni, poi diciotto, poi sedici con i diciassette ancora da compiere.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c02p035",
+   "c03p008",
+   "c24p137",
+   "c25p001",
+   "c36p030"
+  ],
+  "what": "Corrado ha 37 anni a febbraio (carnevale), ma al compleanno di fine aprile ne compie 41",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c07p050",
+   "c16p005"
+  ],
+  "what": "Antonio ha sessant'anni suonati, poi quarantacinque appena compiuti",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c09p028",
+   "c13p022",
+   "c11p003"
+  ],
+  "what": "Agnese dice di avere ventidue anni, ma ne ha nove più di Grazietta che ne ha sedici (quindi circa venticinque)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c22p060",
+   "c26p021",
+   "c29p016"
+  ],
+  "what": "Grazietta ha sedici anni (non ancora diciassette), ma muore 'a vent'anni'",
+  "confidence": "medium"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c03p037",
+   "c10p065",
+   "c31p017"
+  ],
+  "what": "I capelli di Grazietta sono stati pagati cento lire, poi Corrado ricorda di averne pagate trecento",
+  "confidence": "high"
+ },
+ {
+  "entity": "valentina",
+  "paras": [
+   "c21p003",
+   "c24p026"
+  ],
+  "what": "La mamma Valentina 'non si stupisce mai di nulla', ma poi 'soleva stupirsi d'ogni nonnulla'",
+  "confidence": "high"
+ },
+ {
+  "entity": "antonio",
+  "paras": [
+   "c07p050",
+   "c16p005"
+  ],
+  "what": "Antonio ha sessant'anni suonati, poi quarantacinque appena compiuti",
+  "confidence": "high"
+ },
+ {
+  "entity": "antonio",
+  "paras": [
+   "c05p024",
+   "c08p013",
+   "c16p022",
+   "c36p008"
+  ],
+  "what": "Antonio è un ex caporale, poi è detto 'vecchio sergente'",
+  "confidence": "high"
+ },
+ {
+  "entity": "antonio",
+  "paras": [
+   "c11p006",
+   "c15p127",
+   "c16p022"
+  ],
+  "what": "La sorella di Antonio è Valentina, ma poi nomina 'mia sorella Carolina'",
+  "confidence": "medium"
+ },
+ {
+  "entity": "aniceto",
+  "paras": [
+   "c02p010",
+   "c34p038"
+  ],
+  "what": "Il padre di Aniceto era droghiere, poi è detto notaio",
+  "confidence": "high"
+ },
+ {
+  "entity": "pittore",
+  "paras": [
+   "c22p055",
+   "c26p045",
+   "c32p023"
+  ],
+  "what": "Il pittore ha ventiquattro anni, poi è 'quel pittore di trentacinque anni'",
+  "confidence": "high"
+ },
+ {
+  "entity": "madre-grazietta",
+  "paras": [
+   "c07p013",
+   "c08p012",
+   "c20p067"
+  ],
+  "what": "La madre di Grazietta risulta Valeria Nobili dal giornale, ma Grazietta la chiama 'mamma Teresa'",
+  "confidence": "medium"
+ },
+ {
+  "entity": "ciocca",
+  "paras": [
+   "c19p020",
+   "c36p044"
+  ],
+  "what": "La ciocca è custodita in uno scatolino d'ebano, poi in uno scatolino d'argento",
+  "confidence": "high"
+ },
+ {
+  "entity": "parrucchiere",
+  "paras": [
+   "c03p037",
+   "c10p065",
+   "c31p017"
+  ],
+  "what": "I capelli di Grazietta sono stati pagati cento lire, poi Corrado ricorda di averne pagate trecento",
+  "confidence": "high"
+ },
+ {
+  "entity": "via-solferino",
+  "paras": [
+   "c12p020",
+   "c17p010",
+   "c27p032",
+   "c36p005"
+  ],
+  "what": "La casa di Agnese è al numero 9 di via Solferino, ma in c27p032 il numero dipinto sopra la sua porta è il 14.",
+  "confidence": "high"
+ },
+ {
+  "entity": "mario",
+  "paras": [
+   "c10p074",
+   "c14p025",
+   "c30p087"
+  ],
+  "what": "Mario è il canarino di Grazietta, con cui viveva sola, ma in c30p087 è il canarino che Agnese aveva allevato per sé fin da bambina.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "scatolino-d-ebano-c19",
+  "paras": [
+   "c19p020",
+   "c36p044"
+  ],
+  "what": "Lo scatolino in cui Corrado conserva la ciocca di capelli biondi è d'ebano in c19p020, ma d'argento in c36p044.",
+  "confidence": "high"
+ }
+]
