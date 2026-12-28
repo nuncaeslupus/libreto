@@ -3,7 +3,8 @@ step neither reported nor dismissed with quotes (a model call can drop flags sil
 
 Flag ids: "<file stem>#<index>", e.g. "b3#0" is the first flag of sweep/b3.json, "k1#2" the
 third of knowledge/k1.json. The story step cites them in `flags` on issues and dismissals.
-A dismissal without a quote in `why` does not count. A story output without ids falls back
+A dismissal without a quote in `why` (double, guillemet or paired single quotes; a bare
+apostrophe is not a quote) does not count. A story output without ids falls back
 to paragraphs: a flag counts as covered when one issue or dismissal cites all of its paragraphs.
 
 usage: python3 final.py <workdir>   -> <workdir>/final.json
@@ -11,7 +12,7 @@ usage: python3 final.py <workdir>   -> <workdir>/final.json
 import json, re, sys
 from pathlib import Path
 
-QUOTE = re.compile(r"[«»“”\"„]")
+QUOTE = re.compile(r"[«»“”\"„]|(?<!\w)['‘][^'‘’]{3,}['’](?!\w)")
 
 work = Path(sys.argv[1])
 story = json.loads((work / "story.json").read_text(encoding="utf-8"))

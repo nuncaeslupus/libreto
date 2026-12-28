@@ -1,0 +1,438 @@
+[
+ {
+  "entity": "marianne--states-opinions",
+  "paras": [
+   "c05p029",
+   "c21p028"
+  ],
+  "what": "Marianne hatte eine Abneigung gegen alle Ärzte und dachte bei ihnen immer an Operationen, rote Narben und Karbolgeruch (c05p029); c21p028 sagt, Ärzte und Karbolgeruch habe sie von jeher besonders gern gehabt.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "peter-owen",
+  "paras": [
+   "c27p034"
+  ],
+  "what": "Peter sagt, er habe vor acht Tagen nur einen alten Schulfreund in Holstein, jetzt spricht er von seinen Freunden (\"Von denen wirst du mancherlei Anregung haben\", \"Du kennst auch meine Freunde noch gar nicht\")",
+  "confidence": "high"
+ },
+ {
+  "entity": "evelyn-hellwege--states-opinions",
+  "paras": [
+   "c07p008",
+   "c14p007"
+  ],
+  "what": "Farbe des Buches: in Kapitel 7 liegt «dieses grüne Buch» im Baum (Evelyns Geheimnis); in Kapitel 14 trägt sie «das rote Buch von Marie Grubbe» bei sich. Dasselbe Buch? Der Text nennt den Titel nicht, daher nur mittlere Sicherheit.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "julie-hellwege--knowledge",
+  "paras": [
+   "c26p068",
+   "c24p025",
+   "c25p036"
+  ],
+  "what": "c26p068: «jetzt zum ersten Male dachte sie an Peter Owen» – aber c24p025 sagt schon, dass sie Peter Owen liebt, und c25p036 zeigt sie mit ihm im Tiergarten.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "wilhelm-craner",
+  "paras": [
+   "c02p039",
+   "c17p052"
+  ],
+  "what": "Wilhelm sagt in Kap. 2 zu den Schwestern auf dem Lande: «Euch fehlt jede Anregung!»; in Kap. 17 heißt es, Julie werde in der Heide «vielleicht allerhand innere Anregung finden» (Wilhelms Meinung, zwar-aber-Satz).",
+  "confidence": "medium"
+ },
+ {
+  "entity": "heinrich-craner--states-opinions",
+  "paras": [
+   "c08p008",
+   "c08p018"
+  ],
+  "what": "Craner schreibt im selben Brief «Ich liebe Sie.» und später «Keine amour, aber ein treues, ehrliches Empfinden»",
+  "confidence": "medium"
+ },
+ {
+  "entity": "julie-hellwege--traits-habits",
+  "paras": [
+   "c03p024",
+   "c18p001"
+  ],
+  "what": "Julie muss im Zimmer immer offene Fenster haben (c03p024) / in ihrem Zimmer hat sie offene Fenster nie leiden können (c18p001); c31p099 und c31p016 bestätigen die offenen Fenster zu Hause",
+  "confidence": "high"
+ },
+ {
+  "entity": "julie-hellwege--traits-habits",
+  "paras": [
+   "c27p052",
+   "c31p011"
+  ],
+  "what": "Der Hund Hektor ist gestorben (c27p052, Kindheit im Haus der Großeltern) und läuft doch als alter Hektor im Hof herum (c31p011)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "julie-hellwege--traits-habits",
+  "paras": [
+   "c13p012",
+   "c03p096"
+  ],
+  "what": "Julie ist ohne Hochmut (c13p012) / sie sagt etwas mit Hochmut (c03p096)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "julie-hellwege--traits-habits",
+  "paras": [
+   "c26p066",
+   "c20p034"
+  ],
+  "what": "Achtung vor den Anschauungen des Professors war stets in ihren Worten (c26p066) / sie sucht nach spitzen Entgegnungen im Gespräch bei Stockmanns (c20p034)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "doktor-johannes-stockmann",
+  "paras": [
+   "c19p010",
+   "c20p001"
+  ],
+  "what": "Habituell \"fühlte sich immer auf der Höhe überlegener Milde\" (c19p010) gegenüber der Situation, in der er sich vor Julie \"befangen\" fühlt und Überlegenheit bei ihr bemerkt (c20p001); eher Situation als Gegensatz, daher nur mittlere Sicherheit",
+  "confidence": "medium"
+ },
+ {
+  "entity": "die Schwester",
+  "paras": [
+   "c10p050",
+   "c10p051"
+  ],
+  "what": "Heinrich: die Schwestern »sind doch erwachsen«; Agnes Elisabeth: »Noch nicht.« Über das Volljährigsein wird widersprochen, und die Erzählung entscheidet nicht.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "heinrich-craner--events",
+  "paras": [
+   "c10p026",
+   "c10p039",
+   "c21p023"
+  ],
+  "what": "Craner gab Agnes Elisabeth damals Sicherheit und war da, als sie ihn brauchte (c10p026, c10p039), doch sein Brief sagt, er hätte ihr nie geben können, was sie brauchte (c21p023)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "professor-stockmann",
+  "paras": [
+   "c19p011",
+   "c26p070"
+  ],
+  "what": "c19p011: über die Kinder heißt es, es habe »keinen Widerspruch gegen seine Anschauungen« gegeben; c26p070: Johannes berichtet »eine lebhafte Auseinandersetzung« mit dem Vater über die Ehe.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "das-leben",
+  "paras": [
+   "c36p036",
+   "c36p050"
+  ],
+  "what": "Der Pastor sagt, Gott habe das Leben der Lehrersfrau reich gesegnet; der Erzähler sagt, die Lehrersfrau sei auch im Leben allein gewesen.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "agnes-elisabeth-hellwege--states-opinions",
+  "paras": [
+   "c21p023",
+   "c23p003"
+  ],
+  "what": "Agnes erhält die Anzeige von Heinrich Craners Verlobung mit Ellinor Grünhagen, doch in einem späteren Brief fragt sie, ob er wohl noch ledig ist",
+  "confidence": "medium"
+ },
+ {
+  "entity": "agnes-elisabeth-hellwege--relations",
+  "paras": [
+   "c21p018",
+   "c21p010",
+   "c34p015"
+  ],
+  "what": "Der Wirt nennt Agnes Elisabeth «Die Älteste von Hellweges»; der Erzähler sagt aber zweimal, Marianne sei älter als Agnes Elisabeth («älter als die Schwester») und die älteste der vier Schwestern.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "hinrich-teetje",
+  "paras": [
+   "c09p048",
+   "c09p050"
+  ],
+  "what": "Teetje sagt, er wisse noch nicht genau, ob er das Lernen aufgeben muss; der Erzähler sagt wenig später, für ihn sei die Frage geklärt («Da war kein Zweifel»).",
+  "confidence": "medium"
+ },
+ {
+  "entity": "hinrich-teetje",
+  "paras": [
+   "c09p047",
+   "c31p006"
+  ],
+  "what": "Teetjes Stimme ist «schön» und füllt den Raum (c09p047), später ist sie «barsch» (c31p006); vielleicht nur Stimmung, aber die Eigenschaft widerspricht sich.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "hinrich-teetje",
+  "paras": [
+   "c10p068",
+   "c09p060"
+  ],
+  "what": "Der Bauernhof «gehörte Hinrich Teetje» (c10p068), doch nach c09p060 soll er erst die Arbeit seines Vaters übernehmen; wem der Hof gehört, wird unterschiedlich erzählt.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "julie-hellwege--looks",
+  "paras": [
+   "c01p060",
+   "c09p026"
+  ],
+  "what": "Kleid: Julie trägt ein blaßblaues Leinenkleid (Kap. 1), später ist ihr Kleid holzbraun (Kap. 9)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "die-menschen",
+  "paras": [
+   "c05p033",
+   "c05p037"
+  ],
+  "what": "Julie will nicht für andere Menschen arbeiten (c05p033), freut sich aber, wenn andere von ihrer Arbeit profitieren (c05p037)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "frau-hellwege",
+  "paras": [
+   "c10p038",
+   "c34p008"
+  ],
+  "what": "Die Mutter war nie da, wenn Agnes Elisabeth nach ihr rief (c10p038), gepflegt hat sie Agnes Elisabeth aber, als die krank war (c34p008)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "frau-hellwege",
+  "paras": [
+   "c01p002",
+   "c02p088"
+  ],
+  "what": "Frau Hellwege sollte das Landhaus verlassen (c01p002), doch sie konnte von ihrem kleinen Haus nicht lassen, das ihr gehörte (c02p088)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "agnes-elisabeth-hellwege--time-counts",
+  "paras": [
+   "c02p061",
+   "c12p029"
+  ],
+  "what": "Agnes Elisabeth ist sechsundzwanzig Jahre alt (c02p061), später sagt Craner “Mit deinen dreiundzwanzig Jahren” (c12p029)",
+  "confidence": "high"
+ },
+ {
+  "entity": "lukas-allm--traits-habits",
+  "paras": [
+   "c11p019",
+   "c04p004",
+   "c04p005"
+  ],
+  "what": "Lukas wurde immer nur kommandiert und hat gehorcht (c11p019), gegen: er setzte viel bei sich durch (c04p004) und vertraute instinktiv der Weisung seines Gemüts (c04p005)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "familie-stockmann",
+  "paras": [
+   "c26p066",
+   "c27p013"
+  ],
+  "what": "Julie war oft bei Stockmanns (c26p066), gegen: Julie war bei Stockmanns einmal (c27p013)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "fenster",
+  "paras": [
+   "c03p024",
+   "c18p001"
+  ],
+  "what": "Julie muss in ihrem Zimmer immer offene Fenster haben (c03p024) / offene Fenster hatte sie in ihrem Zimmer nie leiden (c18p001)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "julie-hellwege--states-opinions1",
+  "paras": [
+   "c31p042",
+   "c27p008",
+   "c27p012"
+  ],
+  "what": "Julie empfindet laut c31p042 \"zum ersten Male Angst\", doch in c27p008 wird \"aus der Freude ein Bangen\" und dergleichen kannte sie \"noch nicht\"; c27p012 spricht von ihrem \"bangen Gefühl\" schon vor dieser Stelle.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "marianne--relations",
+  "paras": [
+   "c06p079",
+   "c34p015"
+  ],
+  "what": "Marianne ist die dritte Tochter des Rechtsanwalts Hellwege (c06p079), aber laut c34p015 die älteste der vier Schwestern.",
+  "confidence": "high"
+ },
+ {
+  "entity": "lukas-allm--relations",
+  "paras": [
+   "c06p079",
+   "c11p023"
+  ],
+  "what": "Lukas hat sich am 5. August mit Marianne verlobt (c06p079), doch in c11p023 sagt er zur Schwester: «Wir haben uns ja verlobt» – zwei Verlobungen zur selben Zeit, solange er nicht mit einer davon gebrochen hat.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "frau-marie-grubbe-das-rote-gruene-buch",
+  "paras": [
+   "c07p008",
+   "c14p007"
+  ],
+  "what": "Das Buch Frau Marie Grubbe ist grün (c07p008: »dieses grüne Buch« im Baum) und rot (c14p007: »das rote Buch von Marie Grubbe«, das Evelyn bei sich trägt)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "heinrich-craner--relations",
+  "paras": [
+   "c05p007",
+   "c17p009"
+  ],
+  "what": "c05p007 nennt Craner den Bruder von Wilhelm, dem Vormund (vgl. c16p001); c17p009 nennt ihn einen Neffen des Vormunds von Julie. Widerspruch, wenn Wilhelm der Vormund ist; kann auch Julies eigener Irrtum sein.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "die-angst",
+  "paras": [
+   "c30p006",
+   "c31p042"
+  ],
+  "what": "Julie hat schon in c30 Angst (sie müsste nicht mehr immer in Angst sein, dass Peters Augen sich mit Nachsicht abwenden), c31 sagt aber, sie empfinde da zum ersten Male Angst",
+  "confidence": "medium"
+ },
+ {
+  "entity": "mr-clave",
+  "paras": [
+   "c22p009",
+   "c22p010"
+  ],
+  "what": "c22p009: Tennis mit Racket-Flirt, Evelyn wartet am Wasser auf ihn (»Denn sie wartete auf ihn«); c22p010: sie ermutigt ihn nicht und spielt nicht mit ihm",
+  "confidence": "medium"
+ },
+ {
+  "entity": "marianne--time-counts",
+  "paras": [
+   "c06p079",
+   "c13p006"
+  ],
+  "what": "Die Verlobung von Marianne und Lukas Allm ist am 5. August in der Heide (c06p079), aber am dritten Juni (c13p006).",
+  "confidence": "high"
+ },
+ {
+  "entity": "marianne--time-counts",
+  "paras": [
+   "c06p079",
+   "c34p015"
+  ],
+  "what": "Marianne ist die dritte Tochter des Rechtsanwalts Hellwege (c06p079), aber die älteste der vier Schwestern (c34p015).",
+  "confidence": "medium"
+ },
+ {
+  "entity": "evelyn-hellwege--relations",
+  "paras": [
+   "c22p004",
+   "c29p015"
+  ],
+  "what": "Evelyn wohnt in einer Villa dicht bei St. Raphaël (c22p004), das Meer rauscht aber vor der Villa in Mentone (c29p015).",
+  "confidence": "medium"
+ },
+ {
+  "entity": "die-kirchgaenger",
+  "paras": [
+   "c36p004",
+   "c36p012"
+  ],
+  "what": "c36p004: die Kirchgänger drängen sich an den Wagen und wollen sehen, was nicht richtig ist (Neugier); c36p012: „Es war kein neugieriges Gedränge“",
+  "confidence": "medium"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c06p079",
+   "c13p006"
+  ],
+  "what": "Die Verlobung von Marianne Hellwege fand am 5. August statt (c06p079: „Also am 5. August … hatte er sich … verlobt“), aber am 3. Juni (c13p006: „Den Tag ihrer Verlobung, den dritten Juni“).",
+  "confidence": "high"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c02p061",
+   "c12p029"
+  ],
+  "what": "Agnes Elisabeths Alter: „sechsundzwanzig Jahre“ (c02p061, sie selbst, bei der Beerdigung) gegen „dreiundzwanzig Jahren“ (c12p029, Craner, später im Buch).",
+  "confidence": "medium"
+ },
+ {
+  "entity": "huegel",
+  "paras": [
+   "c06p014",
+   "c35p034"
+  ],
+  "what": "Die Birke steht allein an der Hügelbrust (Marianne, Heide) — auf dem Hügel im Eis stehen dagegen Erlen, ein paar Weiden und noch ein anderer Baum; gilt nur, wenn es derselbe Hügel ist.",
+  "confidence": "medium"
+ },
+ {
+  "entity": "raupe",
+  "paras": [
+   "c01p049",
+   "c34p012"
+  ],
+  "what": "Wer nimmt die Raupe von Mamas Sarg und trägt sie in den Garten: Marianne (c01p049) oder Julie (so Evelyn in c34p012)?",
+  "confidence": "medium"
+ },
+ {
+  "entity": "gertelmann",
+  "paras": [
+   "c31p027"
+  ],
+  "what": "Brandursache: »bei den Gertelmanns hat der Blitz eingeschlagen« gegen »er selbst habe es angesteckt« (beide Gerüchte in derselben Rede von Agnes Elisabeth)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "hecke",
+  "paras": [
+   "c02p001",
+   "c05p068"
+  ],
+  "what": "c02p001: die Hecke hat harte stachlige Blätter; c05p068: an derselben Hecke am Seitenweg riecht es nach Buchsbaum (Buchsbaum, nicht stachlig)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "hektor",
+  "paras": [
+   "c27p052",
+   "c31p011"
+  ],
+  "what": "Hektor ist in der Erinnerung gestorben (»vom Hektor, der dann gestorben war«), kommt aber später lebend vor (»der alte Hektor« läuft aus der Küche)",
+  "confidence": "medium"
+ },
+ {
+  "entity": "die-vier-hellwege-schwestern",
+  "paras": [
+   "c12p031",
+   "c21p018",
+   "c34p015"
+  ],
+  "what": "Wer ist die Älteste der Schwestern: Agnes Elisabeth (c12p031 «wie sich die Älteste für sie opfert», c21p018 «Die Älteste von Hellweges») oder Marianne (c34p015 «Als die älteste der vier Schwestern fühlte Marianne sich dazu auch verpflichtet»)?",
+  "confidence": "medium"
+ },
+ {
+  "entity": "die-vier-hellwege-schwestern",
+  "paras": [
+   "c04p039",
+   "c13p026"
+  ],
+  "what": "Ausflüge: Der Lehrer sagt, die Schwestern machen Ausflüge «nur bei Regen und Sturm» (c04p039), doch c13p026 erzählt regelmäßige Schlittschuhausflüge bei klarem Eis («wenn die Nebel zerrissen»), vom Morgen bis zum späten Abend.",
+  "confidence": "medium"
+ }
+]
