@@ -21,4 +21,4 @@ total = sum(1 for i in seeds.values() if i.startswith("S"))
 print(json.dumps({"flags": len(flags), "planted_found": f"{len(S)}/{total}", "missed": sorted(set(i for i in seeds.values() if i.startswith('S')) - set(S)),
                   "traps_flagged": T, "unplanted_flags": len(other)}, ensure_ascii=False))
 for f in other:
-    print(" -", f.get("paras"), (f.get("what") or "")[:110])
+    print(" -", f.get("paras"), (f.get("what") or "")[:110], file=sys.stderr)

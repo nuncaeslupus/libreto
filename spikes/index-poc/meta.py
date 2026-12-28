@@ -205,6 +205,9 @@ def pairs(work, most=4):
     out = {"state": [], "secret": [], "recall": [], "knows": []}
     for f in sorted((work / "structure").glob("ch*.json")):
         s = json.loads(f.read_text(encoding="utf-8"))
+        for k in ("states", "secrets", "recalls", "knowledge"):  # "c06p005-c06p007" -> its first paragraph
+            for x in s.get(k, []):
+                if isinstance(x, dict) and isinstance(x.get("para"), str): x["para"] = re.split(r"[-–, ]", x["para"])[0]
         for x in s.get("states", []):
             w = name_word(x.get("who", ""))
             if not w or x.get("para") not in paras: continue

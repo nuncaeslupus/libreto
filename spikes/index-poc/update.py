@@ -170,7 +170,7 @@ def delta(work, size=30000):
     print("delta dossiers", len(sizes), "batches", len(batches), "chars", sum(sizes.values()), "old flags dropped", dropped)
 
 def merge(work):
-    seen = {frozenset(x.get("paras", [])) for f in (work / "sweep").glob("b*.json")
+    seen = {frozenset(x.get("paras", [])) for f in (work / "sweep").glob("*.json")
             for x in json.loads(f.read_text(encoding="utf-8"))}
     n, k = 0, len(list((work / "sweep").glob("d*.json")))  # new names: earlier deltas stay
     for f in sorted((work / "delta" / "sweep").glob("b*.json")):
