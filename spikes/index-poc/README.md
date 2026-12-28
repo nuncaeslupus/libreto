@@ -110,6 +110,12 @@ claims share a rare word, found by code, so the model compares those first.
 | v2 + topic groups, 30k batches | La Montálvez | 12/20 | 0/3 | 0 |
 | whole book in one call (run 2) | El maestrante | 19/20 | 0/3 | 0 |
 
+**Read these numbers with care.** The v2 prompts used for El maestrante had examples
+taken from its own planted contradictions (an eye colour, an order's cross, "thirty
+years", a native town, an only child), so its 17/20 is inflated. The clean figure is the
+held-out first pass on La Montálvez, 7/20; its 12/20 was reached after looking at that
+book's misses, so it is no longer held out. The examples are now generic.
+
 The La Montálvez misses (`run3/`): 3 planted sentences were never extracted (claims were
 made three chapters per call, a lighter density than run 2), 2 sit under a different
 entity than the fact they break (the title "la marquesa" names two women), and 3 were in
@@ -149,7 +155,10 @@ the line). By case: everything found for flashbacks, lies, aliases, reveals, ope
 typos, notes, repeats, POV and voice, contradictions, impossible spans, parallel scenes
 and reinterpretations. Weak: knowledge (2/5: a character acting on what he cannot know
 yet), the missing chapter (0/1), one hypothesis not marked as such, one ambiguous name.
-Caveat: the novel and its key were written by the same model family that reads it.
+Caveats: the novel and its key were written by the same model family that reads it, and
+the structure and story prompts used in this run quoted three of its own answers (a time
+anchor, the woman in the green coat, a reveal), so 41/48 is inflated. Those examples are
+now generic; run 5 did not share them.
 
 After run 4, `story-step.md` got four explicit checks (knowledge in story order, unshown
 references, mode leaks, shared names). On the same novel (`run4/results-b/`): 39 found,
@@ -159,9 +168,11 @@ chapter was now found, knowledge stayed at 2/5. The totals moved within run-to-r
 ## Run 5: a second trap novel, held out (2026-12-28)
 
 `run5/book/`: a new original novel (14 chapters, 9k words; two narrators, a journey back
-in time that leaves two versions of the past), with 35 planted cases and 3 traps, written
-after the steps were fixed. Same pipeline, nothing tuned for it.
+in time that leaves two versions of the past), with 35 scored entries (3 of them traps), written
+after the steps were fixed. The steps' examples did not come from this novel. Same pipeline, nothing tuned for it.
 
 Blind grader: **29 found, 4 partial, 1 missed, 1 false alarm**; story order 88 of 89
 chapter pairs right; 7 extra issues, 3 of them real problems the key did not list, 4
-false. Weakest: open threads, one name typo, one contradiction, one parallel-reality leak.
+false. Not found in full: a title passing to an heir, an open thread, a reinterpretation and
+one trap (partial); one name typo (missed); one trap flagged as an error (the false
+alarm).

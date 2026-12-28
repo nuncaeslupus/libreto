@@ -9,8 +9,8 @@ claim per checkable statement. There is no upper limit: a long chapter may give 
 claims. Checkable = a later chapter could confirm or contradict it: names and titles,
 ages, looks (hair, eyes, height, build), birthplace, where someone lives or studied or
 served, profession and past professions, family (parents, siblings, children, how many,
-marriages), dates, seasons, durations ("thirty years in..."), counts, causes (of death,
-of illness, of injury), objects and their kind (an order's cross, a ring), who owns what,
+marriages), dates, seasons, durations ("N years in..."), counts, causes (of death,
+of illness, of injury), objects and their kind (a medal, a ring), who owns what,
 who knows what, what happened to whom.
 
 Also record the speaker when a claim is only something a character says or believes,
@@ -22,7 +22,7 @@ Output one JSON object, nothing else:
  "cast": [{"name": "<fullest name used in this chapter>", "kind": "person|place|object|group",
            "forms": ["<every other form used for the same one here: titles, nicknames, 'el conde'>"]}],
  "claims": [{"para": "c03p012", "subject": "<name exactly as in cast>",
-             "text": "<short self-contained statement, e.g. 'Fernanda tiene los ojos negrísimos'>",
+             "text": "<short self-contained statement, e.g. '<Name> tiene los ojos grises'>",
              "quote": "<the words of the text, max 12>",
              "kind": "trait|state|event|relation|time|count|place|cause|object|knowledge",
              "said_by": "<narrator, or the character who says or believes it>"}]}

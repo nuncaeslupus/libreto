@@ -2,7 +2,7 @@
 
 usage: python3 ix.py <workdir> reading [SECTION...] | search WORDS... | scene cNN | entry NAME | facts NAME [PROPERTY]
                                | paragraphs ID... | book
-                               | who NAME | story [timeline|versions|modes|identities|threads|issues|notes cNN...]
+                               | who NAME | story [timeline|versions|modes|identities|threads|issues [KIND|IMPORTANCE...]|notes cNN...]
 """
 import json, re, sys, time
 from pathlib import Path
@@ -35,13 +35,16 @@ def run(work, cmd, args):
             part = args[0] if args else ""
             if part == "notes":
                 return json.dumps([c for c in st["chapter_notes"] if not args[1:] or c["chapter"] in args[1:]], ensure_ascii=False, indent=0)
+            if part == "issues" and args[1:]:  # by kind or importance, so no list is cut at the limit
+                return json.dumps([i for i in st["issues"] if i.get("kind") in args[1:] or i.get("importance") in args[1:]], ensure_ascii=False, separators=(",", ":"))
             if part in st:
-                return json.dumps(st[part], ensure_ascii=False, indent=0)
+                return json.dumps(st[part], ensure_ascii=False, separators=(",", ":"))
             return "parts: " + " ".join(st)
         n = norm(" ".join(args))
         if not n:
             return "usage: who NAME"
-        ids = [i for i in st["identities"] if any(n in norm(m["name"]) for m in i["names"]) or n in norm(i["entity"])]
+        has = lambda t: f" {n} " in f" {norm(t)} "  # whole words: "ana" must not pick "susana"
+        ids = [i for i in st["identities"] if any(has(m["name"]) for m in i["names"]) or has(i["entity"].replace("-", " "))]
         keys = {norm(m["name"]) for i in ids for m in i["names"]} | {n}
         def hit(x):  # whole words only: "sara" must not match "necesaria"
             t = f" {norm(json.dumps(x, ensure_ascii=False))} "

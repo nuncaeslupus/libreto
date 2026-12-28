@@ -11,8 +11,8 @@ one, then compare the rest.
 
 Find EVERY pair (or group) of claims that cannot both be true in the story. Compare each
 claim with every other one in the same dossier, whatever kind of fact it is: age with age
-and with dates, birthplace with "his native ...", a cause of death with how the body was
-found, "only child" with a sister, a count with a list.
+and with dates, birthplace with a later mention of where someone comes from, a cause with what is
+found later, a family size with the relatives named, a count with a list.
 
 Not a contradiction: a change over time (hair that grows back, a new job), something a
 character says that the narrator shows false or that is clearly a lie or a joke, a figure

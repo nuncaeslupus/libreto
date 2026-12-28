@@ -27,8 +27,9 @@ case can also be an error the writer has not fixed yet.
 
 ## How a question uses it
 
-- "Who is Carlos?" is one call (`who`) that returns the entity with every name, the
-  reveal links, relations, first and last scene, and what changes about him. The parts
+- "Who is Carlos?" is one call (`who`) that returns his portrait (written once at index
+  time: relations, what changes), every name with where it starts, the reveals that
+  concern him and the issues that mention him. The parts
   come from different stores; joining them is code, not a model.
 - "Find every error" runs the stores in order (code checks, then the sweep, then the
   structure pass) and the app sorts the results by kind and importance.
