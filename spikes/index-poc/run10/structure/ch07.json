@@ -1,0 +1,77 @@
+{"chapter": "c07", "title": "Il sol de l'ánima",
+ "pov": "third person, close to Octavio (free indirect); c07p067 shows the countess's alarm from inside her",
+ "pov_slips": [
+  {"para": "c07p041", "what": "narrator gives Carmen's own preferences in a suitor, which Octavio cannot know"},
+  {"para": "c07p067", "what": "the countess's fear ('como si imaginase que le estaban apuntando') is rendered from her side, not Octavio's"}
+ ],
+ "segments": [
+  {"paras": "c07p001-c07p002", "mode": "real", "note": "narrator opens with Octavio's nightly walks to la Segada; 'como ya sabemos' refers back to earlier chapters"},
+  {"paras": "c07p003-c07p003", "mode": "told", "note": "the father's talk to his friends, quoted as reported ('solía decir á sus amigos íntimos')"},
+  {"paras": "c07p004-c07p014", "mode": "real", "note": "background: father, mother, Octavio's garden and reading; father's remarks in c07p005-008 are dialogue in the present of the summary"},
+  {"paras": "c07p015-c07p015", "mode": "imagined", "note": "Octavio's invented scenes marked 'ahora se veía' / 'ahora se encontraba': duchess, duel, boar hunt, suicide letter"},
+  {"paras": "c07p016-c07p036", "mode": "real", "note": "imitation of novel manners, fencing and hunting attempts; the flower-throwing scene with the children ('¿Queréis una flor?')"},
+  {"paras": "c07p037-c07p043", "mode": "real", "note": "retrospect: Carmen's growth and the two-year courtship; c07p042 summarises the countess's arrival as earlier than this scene"},
+  {"paras": "c07p044-c07p068", "mode": "real", "note": "present-time balcony scene with the countess; ends with her playing 'il sol de l'ánima' and Octavio's 'esto es hecho'"}
+ ],
+ "names": [
+  {"name": "Octavio / nuestro joven / el señorito / nuestro héroe / el hijo de D. Baltasar", "who": "Octavio, about twenty, son of D. Baltasar and D.ª Rosario", "para": "c07p002"},
+  {"name": "pagador Antuña", "who": "a paymaster killed for eight thousand reales; mentioned only, not in the scene", "para": "c07p002"},
+  {"name": "criado de la casa", "who": "unnamed servant who walks Octavio to the bridge with a lantern", "para": "c07p002"},
+  {"name": "D. Baltasar Rodríguez / el padre del héroe", "who": "Octavio's father, D. Baltasar Rodríguez", "para": "c07p003"},
+  {"name": "D. Agapito de las Regueras", "who": "a man said to have eaten his nephews' fortune (in the father's talk)", "para": "c07p003"},
+  {"name": "Modesto Fernández", "who": "a tenant who has not paid rent for eight years (in the father's talk)", "para": "c07p003"},
+  {"name": "D. Marcelino", "who": "Carmen's father; keeps a shop (tienda) in c07p038; described as rich in c07p003", "para": "c07p003"},
+  {"name": "D. Rodrigo / el hijo de D. Rodrigo", "who": "a local man who holds the posts of both town doctors (in the father's talk)", "para": "c07p004"},
+  {"name": "D.ª Rosario", "who": "Octavio's mother", "para": "c07p010"},
+  {"name": "ingeniero belga", "who": "unnamed Belgian engineer who taught Octavio French", "para": "c07p013"},
+  {"name": "Alfonso Karr, Julio Janin, Teófilo Gauthier, Octavio Feuillet", "who": "real French novelists Octavio read; not characters in this story (Feuillet shares Octavio's first name)", "para": "c07p013"},
+  {"name": "Julia Trecœur / la Petite comtesse; Sibila; Monsieur de Camors", "who": "characters of Feuillet's novels, fictional; Octavio fancies himself in their world", "para": "c07p014"},
+  {"name": "Carmen / la niña / la corza", "who": "D. Marcelino's daughter, Octavio's sweetheart", "para": "c07p026"},
+  {"name": "los niños / los nenes / los chiquillos", "who": "Carmen's younger siblings, D. Marcelino's children", "para": "c07p019"},
+  {"name": "el conde / los condes de Trevia", "who": "the count of Trevia", "para": "c07p042"},
+  {"name": "la condesa", "who": "the countess of Trevia (named Laura only in c08)", "para": "c07p042"},
+  {"name": "miss Florencia", "who": "a foreign woman who walks in the garden with the children; probably their governess (inferred)", "para": "c07p044"}
+ ],
+ "reveals": [
+  {"para": "c07p042", "what": "Octavio's courtship with Carmen was already losing its hold before the countess arrived; the earlier courtship scenes read as an attachment already fading"},
+  {"para": "c07p066", "what": "Octavio's declared love is for someone present at the balcony, which implies the countess and not Carmen"},
+  {"para": "c07p067", "what": "the count is watching his wife and Octavio with cold eyes, and Miss Florencia watches too; the balcony scene is observed, not private"}
+ ],
+ "knowledge": [
+  {"para": "c07p050", "who": "la condesa", "act": "learns", "what": "that Octavio is in love, read from his manner"},
+  {"para": "c07p052", "who": "la condesa", "act": "knows", "what": "that Octavio's beloved is Carmen, shown to her the day before ('Ayer me la han enseñado')"},
+  {"para": "c07p037", "who": "Octavio", "act": "does not know", "what": "that Carmen had grown up; he had not noticed her 'sin que nuestro joven lo echase de ver'"},
+  {"para": "c07p066", "who": "Octavio", "act": "knows", "what": "that he is in love, and withholds who it is"},
+  {"para": "c07p067", "who": "la condesa", "act": "learns", "what": "that the count and Miss Florencia are watching them"},
+  {"para": "c07p068", "who": "la condesa", "act": "acts on", "what": "plays 'il sol de l'ánima' as a signal to Octavio, who understands it"}
+ ],
+ "when": {"anchor": "'Trascurrieron bastantes días' (c07p002); 'cerca de dos años' of courtship (c07p042); 'Una tarde' (c07p044); 'Ayer me la han enseñado' (c07p052)",
+          "relative": ["the balcony scene (c07p044-068) comes after several days of Octavio's nightly visits to la Segada (c07p002) and after the countess's arrival, which c07p042 gives as after two years of courtship; c07p052 ('ayer') places the countess's sight of Carmen the day before this scene"]},
+ "threads": [
+  {"para": "c07p002", "act": "opens", "what": "Octavio promises to carry a weapon on his night walks; the promise is never kept"},
+  {"para": "c07p016", "act": "opens", "what": "fencing foils and masks sent from Madrid, with no fencing master to use them"},
+  {"para": "c07p024", "act": "opens", "what": "the rosa de Alejandría thrown from the hidden gallery, a token from the unseen Carmen"},
+  {"para": "c07p033", "act": "opens", "what": "Carmen refuses to show herself to Octavio; he wants to see her"},
+  {"para": "c07p038", "act": "closes", "what": "the courtship with Carmen is settled: 'se entendieron perfectamente'"},
+  {"para": "c07p042", "act": "opens", "what": "the countess's arrival threatens the marriage that Octavio and Carmen were close to"},
+  {"para": "c07p066", "act": "opens", "what": "Octavio says he is in love but not with whom; unanswered"},
+  {"para": "c07p068", "act": "opens", "what": "Octavio's 'esto es hecho': he takes the signal as a conquest; not yet shown"}
+ ],
+ "unshown": [
+  {"para": "c07p002", "what": "the road between Vegalora and la Segada, 'como ya sabemos', shown in an earlier chapter"},
+  {"para": "c07p039", "what": "the lover's habits of Octavio ('Algo de ello ha visto ya el lector en uno de los anteriores capítulos')"},
+  {"para": "c07p042", "what": "the countess's arrival in Vegalora ('la aparición inopinada'), told only as already past"},
+  {"para": "c07p052", "what": "the countess's viewing of Carmen ('Ayer me la han enseñado'), not shown"}
+ ],
+ "voice": [
+  {"who": "Octavio", "traits": "ornate, romance-novel register: 'metafísicas amorosas', 'zalamerías aristocráticas', French-flavoured phrases, long exclamatory speeches ('¡Oh! Es el amor con que sueña la juventud')"},
+  {"who": "la condesa", "traits": "light, teasing, direct; brief replies and ironic questions ('¿Y si no perdiese?'); childlike laughter, 'alegría infantil'"},
+  {"who": "D. Baltasar", "traits": "bitter and sardonic, exclamations and ellipses ('¡Si no puede ser!'), declares 'yo no creo en la conciencia'"},
+  {"who": "Carmen", "traits": "speaks only once, through the children's relay: 'Esa es mejor' (c07p023), sweet and resonant, then withdraws"},
+  {"who": "los niños", "traits": "shouted chorus, insistent repetition ('dame otro, dame otro')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c07p003", "what": "D. Marcelino is described as a rich man enjoying his wealth, yet c07p038 has his family keep a shop; may be a different man or an unexplained change of status"},
+  {"para": "c07p013", "what": "the novelist 'Octavio Feuillet' shares the protagonist's first name; recorded only, not an error"}
+ ]}

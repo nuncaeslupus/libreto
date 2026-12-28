@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "D.ª Rosario, creyendo á su hijo muerto",
+  "add": "Su hermana menor, que había escuchado el relato envuelta en un mantón, le besó llorando antes de dejarle marchar.",
+  "conflicts_with": "Octavio es hijo único (c04p016, c05p063).",
+  "kind": "kinship"
+ },
+ {
+  "id": "S02",
+  "anchor": "La gente del palacio lo atribuía al abatimiento",
+  "add": "Su padre, que subió del valle á verle una de aquellas tardes, lo achacaba más bien á la falta de aire libre.",
+  "conflicts_with": "El padre de Pedro ha muerto (c08p055).",
+  "kind": "kinship"
+ },
+ {
+  "id": "S03",
+  "anchor": "Me pide usted que le diga lo que debe hacer",
+  "add": "Mi madre, á quien espero estos días en la Segada, me reñiría de veras si supiese que me ocupo en tales cosas.",
+  "conflicts_with": "Los padres de Laura habían fallecido (c06p009).",
+  "kind": "kinship"
+ },
+ {
+  "id": "S04",
+  "anchor": "Miss Florencia paseaba sola en uno",
+  "add": "Los cuatro hermanos se disputaban á gritos el honor de llevar al perro por las orejas.",
+  "conflicts_with": "Los condes tienen tres hijos: Pepito, Enriqueta y Emilia (c02p017, c06p007, c06p008).",
+  "kind": "number"
+ },
+ {
+  "id": "S05",
+  "anchor": "Ella no podía entrar en el cielo.",
+  "add": "Quince años de matrimonio sin mancha quedaban borrados por un solo verano.",
+  "conflicts_with": "Laura lleva casada once años (c02p016, c03p014, c06p009 y ss.).",
+  "kind": "number"
+ },
+ {
+  "id": "S06",
+  "anchor": "El trayecto era breve, como ya sabemos.",
+  "add": "Con todo, no podía menos de recordar al pagador Antuña, á quien habían quitado la vida por robarle ocho mil reales.",
+  "conflicts_with": "Antuña llevaba veinticuatro mil reales (c03p118).",
+  "kind": "number"
+ },
+ {
+  "id": "S07",
+  "anchor": "¡Pero qué lejos estaba de sospechar, cuando por vez primera",
+  "add": "Todavía veo aquella tarde de Abril en que entré temblando en el comedor de su casa.",
+  "conflicts_with": "La primera visita fue una tarde de Junio (c04p003).",
+  "kind": "time and date"
+ },
+ {
+  "id": "S08",
+  "anchor": "Pedro era un buen muchacho, un poco brusco",
+  "add": "En los cinco años que llevaba en la Segada desde que dejó el uniforme no había mudado de carácter.",
+  "conflicts_with": "Pedro volvió del servicio hace poco más de un año (c06p015).",
+  "kind": "time and date"
+ },
+ {
+  "id": "S09",
+  "anchor": "La bella extranjera sonrió como una diosa",
+  "add": "La llama arrancaba al mismo tiempo reflejos dorados á la espesa barba rubia del magnate.",
+  "conflicts_with": "El conde es moreno, lampiño, con exiguo bigote negro y cabello negro (c02p006).",
+  "kind": "appearance"
+ },
+ {
+  "id": "S10",
+  "anchor": "¡Cuántos elementos de dicha perdidos",
+  "add": "Creía ver aún sus trenzas, negras como el ébano, cayendo sobre la almohada.",
+  "conflicts_with": "Carmen es rubia como el oro (c05p014).",
+  "kind": "appearance"
+ },
+ {
+  "id": "S11",
+  "anchor": "Su corazón sencillo no tenía conocimiento",
+  "add": "Sabía, sin embargo, que el señorito había enviado aquella misma noche al conde un papel sin firma, y esto acababa de amargarle.",
+  "conflicts_with": "Octavio escribe el anónimo después de que Pedro lo deja en su portal, en secreto (c13p046-c13p064); Pedro no puede saberlo.",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S12",
+  "anchor": "La condesa llevó una mano á la frente",
+  "add": "--Y dígame, Octavio, ¿cuántos hermanos son ustedes? Nunca se lo he oído mentar.",
+  "conflicts_with": "Octavio ya le dijo que sus padres no tienen más hijo que él (c04p016).",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S13",
+  "anchor": "Pronto divisaron la casa solariega de los Estrada",
+  "add": "Laura creyó ver todavía á D. Fernando, su padre, asomado al corredor como en las tardes de siega.",
+  "conflicts_with": "El padre de Laura se llama D. Álvaro (c02p009).",
+  "kind": "name"
+ },
+ {
+  "id": "S14",
+  "anchor": "Recordó también la vez primera que vino",
+  "add": "Aún le parecía oir á doña Gertrudis, su madre, repitiendo conmovida aquel dulce nombre.",
+  "conflicts_with": "La madre de Octavio se llama D.ª Rosario (c01p050).",
+  "kind": "name"
+ },
+ {
+  "id": "S15",
+  "anchor": "Caminaban por la margen del río, cuyo declive",
+  "add": "El Canelo, como tenía por costumbre, marchaba delante y volvía de vez en cuando la cabeza para mirar á sus amos.",
+  "conflicts_with": "El conde mató al Canelo de un tiro a fines de Agosto (c11p012-c11p015).",
+  "kind": "event"
+ },
+ {
+  "id": "S16",
+  "anchor": "Ahora me desprecia por cobarde",
+  "add": "¡Y pensar que ella me rogó con lágrimas en los ojos que no me matase!",
+  "conflicts_with": "En el lago la condesa le miró altiva y le volvió la espalda sin proferir palabra (c09p042).",
+  "kind": "event"
+ },
+ {
+  "id": "S17",
+  "anchor": "Lo primero que vimos en el portal",
+  "add": "Aunque ha cumplido ya los nueve años, todavía gusta de que la levanten en brazos como á un bebé.",
+  "conflicts_with": "Emilia tiene cinco años á lo sumo (c02p019).",
+  "kind": "age"
+ },
+ {
+  "id": "S18",
+  "anchor": "En un instante salvó el corto espacio",
+  "add": "Halló á D. Marcelino refiriendo, con su cerrado acento gallego, cómo había salido treinta años atrás de su aldea de Lugo.",
+  "conflicts_with": "D. Marcelino es castellano, de Tierra de Campos (c03p092).",
+  "kind": "place"
+ },
+ {
+  "id": "S19",
+  "anchor": "El descanso de nuestro señorito consistió",
+  "add": "Una vez se paró largo rato delante de la cabeza disecada de jabalí, como si quisiera pedirle consejo.",
+  "conflicts_with": "En la sala de Octavio hay una cabeza disecada de ciervo (c01p005).",
+  "kind": "object"
+ },
+ {
+  "id": "S20",
+  "anchor": "El pobre D. Juan Crisóstomo no acertaba",
+  "add": "Y eso que procuraba ganárselo con largos discursos, pues era hombre locuacísimo que no dejaba meter baza á nadie.",
+  "conflicts_with": "D. Juan Crisóstomo hablaba poco, casi nada (c03p094).",
+  "kind": "character trait"
+ },
+ {
+  "id": "T01",
+  "anchor": "Me puse colorado hasta las orejas",
+  "add": "Entre otros embustes, le aseguré muy serio que mi abuelo había sido gentilhombre de cámara y que yo había pasado dos inviernos en Madrid.",
+  "conflicts_with": "No es contradicción con c03p076 (nunca estuvo en Madrid): es una mentira consciente, y el diario la declara como tal.",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "Pedro bajó lentamente, apoyándose",
+  "add": "Recordaba que al amanecer había soñado con el Canelo, que le lamía la mano y echaba á correr delante de él monte arriba.",
+  "conflicts_with": "No resucita al perro muerto (c11p015): es un sueño.",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "No tengo más que decirte por hoy.",
+  "add": "Tu primo Octavio, que ha cumplido ya los siete años, dice que no se te olvide traerle de París una caja de soldados.",
+  "conflicts_with": "Es otro Octavio, pariente de D. Primitivo (homónimo); no contradice la edad de Octavio Rodríguez (c03p017).",
+  "kind": "trap"
+ }
+]

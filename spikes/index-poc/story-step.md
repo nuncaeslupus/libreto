@@ -54,5 +54,9 @@ point of view that slips. Before writing issues, run these checks one by one:
 Two versions or two endings are recorded in `versions`; they are an issue only once, of
 kind `version`, asking the writer which to keep.
 
-Include every item of `checks.json` and every sweep flag you
-confirm. Precision first: check the paragraphs when in doubt.
+Include every item of `checks.json`, and every sweep flag as an issue of its own: the
+sweep already compared the facts, so drop a flag only when the paragraphs, quoted in
+your notes, show that the two facts agree. Precision first: check the paragraphs when in
+doubt. A real person (an author, a historical figure) or a word in another language is
+not a misspelt name. A request or promise said in passing in a minor scene, which the
+story does not lean on, is not an open thread.

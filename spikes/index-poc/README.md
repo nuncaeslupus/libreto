@@ -264,3 +264,34 @@ threads a finished novel leaves open) and 5 false alarms (a deliberate fantasy, 
 closed nearby, a footnote, an index entry). The 2 misses are a look the sweep attributed
 to another character and the name of a minor relative. `checks.py` now skips markup that
 repeats through a book (`[Ilustración]`), footnote marks, bare chapter numerals and plurals.
+
+## Run 10: a second held-out book for the full path (2026-12-28)
+
+**El señorito Octavio** (Palacio Valdés 1881, 17 chapters, 1,298 paragraphs, about 68k
+words, never used before). 20 contradictions and 3 traps planted by an independent
+examiner (`run10/seeds-planned.json`, `run10/examiner-notes.md`); same prompts as run 9.
+
+- Sweep (`run10/sweep-flags.json`, `run10/score.json`): **15 of 20, 0 traps, 0 false
+  alarms**; the 2 unplanted flags are 1 real slip of the original and 1 arguable. Same as
+  La Puchera. Misses: 2 knowledge, 2 events, 1 object.
+- Full path, held out (`run10/story.json`, `run10/story-score.json`, blind grader):
+  **15 of 20, 0 traps**; of the 17 other issues, 2 real, 6 arguable, 9 false. Run 9's
+  18 of 20 is **not** confirmed. Misses: 1 knowledge, 1 event, 1 object, and 2 (a count,
+  an age) that the sweep had found and story-step dropped.
+
+Fixes, generic, after looking at these misses (so the numbers below are not held out):
+story-step now keeps every sweep flag as an issue unless quoted paragraphs show the facts
+agree, and no longer counts real people, foreign words or passing requests as names or
+threads; `prepare.py` stops at the end of the Project Gutenberg text (its licence gave
+false notes). Re-run of story-step only:
+
+| Book | Full path before | After | Other issues before (real / arguable / false) | After |
+|------|------------------|-------|-----------------------------------------------|-------|
+| El señorito Octavio (`run10/story-v2.json`, `story-score-v2.json`) | 15/20 | 15/20 + 1 partial | 2 / 6 / 9 | 2 / 4 / 8 |
+| La Puchera (`run9/story-v2.json`, `story-score-v2.json`) | 18/20 | 18/20 | 11 / 3 / 5 | 4 / 1 / 6 |
+
+The dropped sweep flags came back, but two other seeds moved the other way: one call of
+the large model varies by a seed or two, so one run per book cannot tell 15 from 17. What
+stays missed on both books is the same kind: knowledge (who knows what, and when), events
+told twice, small objects. Fewer issues overall on La Puchera came with fewer real extras.
+Rebuild: `prepare.py <utf-8 source> WORK run10/seeds-planned.json`.

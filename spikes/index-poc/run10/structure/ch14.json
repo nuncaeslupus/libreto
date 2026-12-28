@@ -1,0 +1,72 @@
+{"chapter": "c14", "title": "Á medianoche.", "pov": "external third person: an unnamed narrator watching the red study, entering the minds of Miss Florencia (c14p066) and the conde only lightly",
+ "pov_slips": [
+  {"para": "c14p066", "what": "narrator reads Florencia's hidden unease ('cierta inquietud, algo triste y siniestro que brotaba á la frente') that the conde, the one in the scene, does not notice; it is then framed as what 'un hombre más observador que el conde hubiera notado'"}
+ ],
+ "segments": [
+  {"paras": "c14p001-c14p005", "mode": "real", "note": "setting at midnight: the fire in the red study, autumn ('AÚN no ha caído la última hoja')"},
+  {"paras": "c14p006-c14p007", "mode": "fear", "note": "the empty room as a frightened fancy would see it: a black stain on the walls, 'fantasmas' waiting for the fire to die; 'Una fantasía algo viva, espoleada por el miedo'"},
+  {"paras": "c14p008-c14p072", "mode": "real", "note": "the midnight scene: the institutriz enters; the conde and Miss Florencia quarrel, reconcile, and she asks what he will do after the anonymous letter"},
+  {"paras": "c14p059-c14p059", "mode": "wish", "note": "Florencia's wish to take her clothes, flee and hide ('resuelvo tomar mi ropa, huir de tu lado'); it is a daydream of a flight she does not take"}
+ ],
+ "when": {"anchor": "'Á medianoche' (c14p001); 'AÚN no ha caído la última hoja de los árboles' (c14p002) : late autumn, midnight",
+  "relative": ["Same autumn as ch13 (the yellowing trees, c13p002) but not stated as the same night. The conde has just received 'un anónimo' (c14p023), so this is after the anonymous letter arrived and before whatever he does with it, which the chapter leaves open (c14p068-c14p072)."]},
+ "names": [
+  {"name": "miss Florencia / la institutriz / el aya", "who": "the governess of the Trevia household and the conde's lover ('una pobre institutriz', c14p037)", "para": "c14p009"},
+  {"name": "la bella extranjera / la blonda extranjera", "who": "Miss Florencia, described as a foreigner", "para": "c14p054"},
+  {"name": "D. Carlos / el conde de Trevia / el magnate / su noble amante", "who": "the conde de Trevia", "para": "c14p013"},
+  {"name": "la condesa", "who": "the conde's wife, the condesa de Trevia (c14p037, c14p040)", "para": "c14p037"},
+  {"name": "Romeo / el Romeo", "who": "unknown here: the condesa's young lover; Florencia and the conde both know him (c14p045, c14p046). Probably the young man of ch13; not named in this chapter", "para": "c14p044"},
+  {"name": "un anónimo", "who": "unknown author, delivered to the conde (c14p023-c14p025); probably the anonymous letter of ch13, not stated here", "para": "c14p023"},
+  {"name": "lo que te han escrito", "who": "the same anonymous letter, referred to by Florencia", "para": "c14p068"},
+  {"name": "los niños", "who": "the children of the house", "para": "c14p052"},
+  {"name": "un hombre más observador que el conde", "who": "unidentified hypothetical observer; the narrator's device", "para": "c14p066"}
+ ],
+ "reveals": [
+  {"para": "c14p040", "what": "Florencia says the condesa will not suffer forever without seeking revenge: the wife has her own lover, which recasts the conde's grievance"},
+  {"para": "c14p045", "what": "Florencia knows the 'Romeo' and says the conde knows him too: the conde is involved with the affair in a way he does not admit"}
+ ],
+ "knowledge": [
+  {"para": "c14p023", "who": "the conde", "act": "learns", "what": "that an anonymous note has been delivered to him"},
+  {"para": "c14p025", "who": "Miss Florencia", "act": "knows", "what": "that the paper is an anonymous letter, and she reads it"},
+  {"para": "c14p027", "who": "Miss Florencia", "act": "knows", "what": "the conde is upset about the loss of his wife's affection"},
+  {"para": "c14p040", "who": "Miss Florencia", "act": "knows", "what": "that the condesa is taking revenge on her husband"},
+  {"para": "c14p042", "who": "the conde", "act": "acts on", "what": "threatens a duel: 'al final de esos desquites es fácil tropezar con una bala'"},
+  {"para": "c14p044", "who": "the conde", "act": "does not know", "what": "the identity of the Romeo; he asks her"},
+  {"para": "c14p045", "who": "Miss Florencia", "act": "knows", "what": "who the Romeo is, and says the conde knows him too"},
+  {"para": "c14p046", "who": "the conde", "act": "does not know", "what": "why she has not told him anything till now"},
+  {"para": "c14p050", "who": "the conde", "act": "knows", "what": "that her affection has cooled ('Te encuentro muy fría')"},
+  {"para": "c14p068", "who": "Miss Florencia", "act": "knows", "what": "the content of the anonymous letter, which she calls 'lo que te han escrito'"},
+  {"para": "c14p071", "who": "the conde", "act": "acts on", "what": "he will not decide in advance: 'Obedezco á la inspiración del momento'"}
+ ],
+ "threads": [
+  {"para": "c14p023", "act": "opens", "what": "the anonymous letter in the conde's hands and what he will do with it"},
+  {"para": "c14p030", "act": "opens", "what": "the conde's threat: 'Si no lo respeta... nos veremos'"},
+  {"para": "c14p042", "act": "opens", "what": "a bullet at the end of a revenge; a duel is promised"},
+  {"para": "c14p044", "act": "opens", "what": "the identity of the Romeo, which the conde asks about and Florencia will not name"},
+  {"para": "c14p059", "act": "opens", "what": "Florencia's wish to flee the house and hide"},
+  {"para": "c14p062", "act": "opens", "what": "her 'la vuelta final', a foreboding of a last turn of the wheel"},
+  {"para": "c14p066", "act": "opens", "what": "an unease in Florencia that the conde does not see"},
+  {"para": "c14p068", "act": "opens", "what": "the question of what the conde will do about the letter; he refuses to answer"},
+  {"para": "c14p023", "act": "closes", "what": "the arrival of the anonymous letter at the conde's hands (the delivery, not what it says)"}
+ ],
+ "unshown": [
+  {"para": "c14p023", "what": "the content of the anonymous paper, referred to as already delivered; not shown here"},
+  {"para": "c14p040", "what": "the condesa's earlier suffering in a marriage that is only 'legal' (c14p030), referred to as known"},
+  {"para": "c14p044", "what": "the earlier affair with 'el Romeo' which both characters know but the reader does not"},
+  {"para": "c14p050", "what": "the earlier cruelty and coldness that the conde complains of ('hace ya algún tiempo que me tratas con mucha crueldad')"}
+ ],
+ "voice": [
+  {"who": "the conde (D. Carlos)", "traits": "blustering, proud, tetchy: '¡No es eso, no es eso!', 'Dí el amor propio', sudden threats and sudden tenderness; speaks of honour ('la honra') and 'desquites'"},
+  {"who": "Miss Florencia", "traits": "cold, ironic, sardonic: '¡Es gracioso!', 'Siéntate. ¿Qué mala hierba has pisado hoy?', the conde calls her remarks 'la gotita de hiel'; she answers his threats with formal reserve: 'No merezco ser tratada con tanta confianza'; a fierce pride in her self-image ('no tengo porte de condesa')"},
+  {"who": "narrator", "traits": "florid, ornate, with extended similes ('como una gata', 'como una diosa que percibe el olor del incienso', 'semejan un congreso constituído en sesión permanente')"}
+ ],
+ "draft": [
+  {"para": "c14p072", "what": "the chapter ends mid-scene with no closing paragraph; the text may be unfinished"}
+ ],
+ "oddities": [
+  {"para": "c14p023", "what": "the conde has the anonymous letter in hand at midnight, but the letter's content is never quoted; it is only referred to as 'lo que te han escrito'"},
+  {"para": "c14p009", "what": "the governess is called 'institutriz de los Trevia' and 'el aya' interchangeably; the narrator's 'la blonda institutriz' (c14p010) is the same Florencia"},
+  {"para": "c14p005", "what": "the chairs are first described as empty and in conversation ('en actitud de conversar'), then the two people sit in them"},
+  {"para": "c14p052", "what": "the conde lists 'la condesa' among those who watch his wife's face; the wife's presence in the house is implied, though she is absent from the scene"}
+ ]
+}

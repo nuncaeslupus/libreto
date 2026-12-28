@@ -1,0 +1,240 @@
+{
+ "seeds": [
+  {
+   "id": "S01",
+   "verdict": "found",
+   "issue_index": 9,
+   "note": "Nombra c13p047 y choca la hermana menor con el hijo único."
+  },
+  {
+   "id": "S02",
+   "verdict": "found",
+   "issue_index": 6,
+   "note": "Padre de Pedro muerto (c08p055) frente a la visita (c10p029)."
+  },
+  {
+   "id": "S03",
+   "verdict": "found",
+   "issue_index": 4,
+   "note": "Padres de Laura fallecidos frente a la madre esperada."
+  },
+  {
+   "id": "S04",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "Ninguna incidencia sobre los cuatro hermanos."
+  },
+  {
+   "id": "S05",
+   "verdict": "found",
+   "issue_index": 3,
+   "note": "Once años de matrimonio frente a quince."
+  },
+  {
+   "id": "S06",
+   "verdict": "found",
+   "issue_index": 16,
+   "note": "Veinticuatro mil reales frente a ocho mil."
+  },
+  {
+   "id": "S07",
+   "verdict": "found",
+   "issue_index": 10,
+   "note": "Abril frente a la primera visita en junio."
+  },
+  {
+   "id": "S08",
+   "verdict": "found",
+   "issue_index": 7,
+   "note": "Poco más de un año frente a cinco años."
+  },
+  {
+   "id": "S09",
+   "verdict": "found",
+   "issue_index": 8,
+   "note": "Barba rubia frente a conde moreno y lampiño."
+  },
+  {
+   "id": "S10",
+   "verdict": "found",
+   "issue_index": 12,
+   "note": "Trenzas negras frente a Carmen rubia."
+  },
+  {
+   "id": "S11",
+   "verdict": "found",
+   "issue_index": 1,
+   "note": "Pedro no puede saber del anónimo."
+  },
+  {
+   "id": "S12",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No se señala la pregunta por los hermanos; la incidencia 9 no cita ese párrafo."
+  },
+  {
+   "id": "S13",
+   "verdict": "found",
+   "issue_index": 5,
+   "note": "D. Álvaro frente a D. Fernando."
+  },
+  {
+   "id": "S14",
+   "verdict": "found",
+   "issue_index": 13,
+   "note": "Señala que doña Gertrudis (c13p011) no es D.ª Rosario."
+  },
+  {
+   "id": "S15",
+   "verdict": "found",
+   "issue_index": 0,
+   "note": "El Canelo muerto reaparece en c16p026."
+  },
+  {
+   "id": "S16",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No se señala el ruego con lágrimas."
+  },
+  {
+   "id": "S17",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No se señala la edad de nueve años."
+  },
+  {
+   "id": "S18",
+   "verdict": "found",
+   "issue_index": 14,
+   "note": "Castellano frente a acento gallego y aldea de Lugo."
+  },
+  {
+   "id": "S19",
+   "verdict": "missed",
+   "issue_index": null,
+   "note": "No se señala el jabalí frente al ciervo."
+  },
+  {
+   "id": "S20",
+   "verdict": "found",
+   "issue_index": 15,
+   "note": "Poco hablador frente a locuacísimo, aunque admite posible ironía."
+  }
+ ],
+ "traps": [
+  {
+   "id": "T01",
+   "flagged": false,
+   "issue_index": null,
+   "note": "No se denuncia la mentira declarada."
+  },
+  {
+   "id": "T02",
+   "flagged": false,
+   "issue_index": null,
+   "note": "No se denuncia el sueño con el Canelo."
+  },
+  {
+   "id": "T03",
+   "flagged": false,
+   "issue_index": null,
+   "note": "No se denuncia la edad; la incidencia 25 toca el párrafo solo por la fusión con la firma."
+  }
+ ],
+ "extra": [
+  {
+   "issue_index": 2,
+   "verdict": "arguable",
+   "note": "El salto de «no sabe quién es» a «lo sabe todo» puede ser urgencia de Octavio; el texto no lo aclara."
+  },
+  {
+   "issue_index": 11,
+   "verdict": "real",
+   "note": "Recogido en las notas del examinador: quince frente a dieciocho años."
+  },
+  {
+   "issue_index": 17,
+   "verdict": "real",
+   "note": "Recogido en las notas del examinador: Matilde habita la casa de Estrada."
+  },
+  {
+   "issue_index": 18,
+   "verdict": "arguable",
+   "note": "El destino de Carmen queda abierto, pero puede ser deliberado."
+  },
+  {
+   "issue_index": 19,
+   "verdict": "false",
+   "note": "Petición incidental y cómica del cura; no es un hilo que deba cerrarse."
+  },
+  {
+   "issue_index": 20,
+   "verdict": "false",
+   "note": "Misterio deliberado que c06p004 insinúa."
+  },
+  {
+   "issue_index": 21,
+   "verdict": "false",
+   "note": "Promesa devota dicha al pasar; no requiere escena posterior."
+  },
+  {
+   "issue_index": 22,
+   "verdict": "false",
+   "note": "Detalle propio de la carta costumbrista de D. Primitivo."
+  },
+  {
+   "issue_index": 23,
+   "verdict": "false",
+   "note": "El final por carta deja fuera a personajes secundarios sin que sea defecto."
+  },
+  {
+   "issue_index": 24,
+   "verdict": "arguable",
+   "note": "Es cierto que el archivo trae índice y licencia tras FIN, pero no es un problema de la novela."
+  },
+  {
+   "issue_index": 25,
+   "verdict": "arguable",
+   "note": "La fusión existe (la causa la inserción de T03), pero la firma no falta: está en c12p023."
+  },
+  {
+   "issue_index": 26,
+   "verdict": "arguable",
+   "note": "«serbido» parece errata, aunque puede ser grafía de la edición."
+  },
+  {
+   "issue_index": 27,
+   "verdict": "arguable",
+   "note": "La frase suelta al inicio de c15p013 es rara, sin prueba de que sea un error."
+  },
+  {
+   "issue_index": 28,
+   "verdict": "false",
+   "note": "Alfonso Karr es un autor real; la propia incidencia lo reconoce."
+  },
+  {
+   "issue_index": 29,
+   "verdict": "false",
+   "note": "Julio Janin es un autor real."
+  },
+  {
+   "issue_index": 30,
+   "verdict": "false",
+   "note": "«Paris» está en una dirección en francés."
+  },
+  {
+   "issue_index": 31,
+   "verdict": "false",
+   "note": "Texto inglés de la licencia de Gutenberg."
+  }
+ ],
+ "totals": {
+  "found": 15,
+  "partial": 0,
+  "missed": 5,
+  "traps_flagged": 0,
+  "extra_real": 2,
+  "extra_arguable": 6,
+  "extra_false": 9
+ }
+}

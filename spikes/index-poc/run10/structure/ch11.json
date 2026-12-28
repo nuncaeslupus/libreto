@@ -1,0 +1,53 @@
+{"chapter": "c11", "title": "XI. Lo que cuesta un perro de caza.",
+ "pov": "narrador omnisciente en tercera persona; sigue sobre todo al Canelo, luego a la condesa, a Pedro y a una figura blanca",
+ "pov_slips": [
+  {"para": "c11p018", "what": "el reloj del salón tiene vida interior: 'se había estremecido dentro de su armadura... como si quisiera despertar de algún sueño triste'"},
+  {"para": "c11p019", "what": "el reloj 'no la dijo una palabra' y mira a la figura blanca desde su rincón: un objeto que ve y juzga como si tuviera perspectiva propia"},
+  {"para": "c11p013", "what": "la mirada del perro moribundo 'pareció decirles': el narrador pone una pregunta en los ojos de un animal"}],
+ "segments": [
+  {"paras": "c11p001-c11p007", "mode": "told", "note": "resumen del carácter y costumbres del Canelo; cierra con 'Y basta de noticia biográfica' (c11p007)"},
+  {"paras": "c11p008-c11p015", "mode": "real", "note": "la pomarada y el tiro; 'Acaeció que una mañana de los últimos días del mes de Agosto'"},
+  {"paras": "c11p016-c11p017", "mode": "real", "note": "dos separadores con asteriscos, sin contenido propio"},
+  {"paras": "c11p018-c11p030", "mode": "real", "note": "'Acababan de sonar las dos de la noche'; la figura blanca entra en la habitación de Pedro; el texto no marca sueño"}],
+ "when": {"anchor": "'una mañana de los últimos días del mes de Agosto' (c11p008); 'Acababan de sonar las dos de la noche' (c11p018)",
+  "relative": ["la noche de c11p018 sigue, por el orden del relato, al tiro y la muerte del perro (c11p012-c11p015) de ese mismo día; el texto no lo dice con palabras",
+   "el capítulo va después de la llegada de los condes a la Segada (c11p007): 'Desde la llegada de los condes á la Segada'"]},
+ "names": [
+  {"name": "el Canelo", "who": "el perro de caza de Pedro", "para": "c11p002"},
+  {"name": "Pedro", "who": "mayordomo de la casa ('el mayordomo', c11p015); 'el joven' en c11p026", "para": "c11p005"},
+  {"name": "el conde", "who": "el conde de Trevia", "para": "c11p010"},
+  {"name": "la condesa", "who": "la condesa de Trevia (c11p009)", "para": "c11p007"},
+  {"name": "el licenciado Velasco de la Cueva", "who": "D. Juan Crisóstomo; el mismo hombre que el licenciado del párrafo", "para": "c11p005"},
+  {"name": "D. Juan Crisóstomo", "who": "el licenciado Velasco de la Cueva (c11p005)", "para": "c11p005"},
+  {"name": "miss Florencia", "who": "la institutriz o dama inglesa de los niños; el texto no la define más", "para": "c11p008"},
+  {"name": "los cuatro hermanos / los niños", "who": "hijos del conde y de la condesa", "para": "c11p008"},
+  {"name": "la figura blanca", "who": "unknown: la llama 'señorita' Pedro (c11p027), sale de las habitaciones de la condesa, y no se la nombra", "para": "c11p019"},
+  {"name": "el reloj", "who": "el reloj del salón principal (objeto)", "para": "c11p018"}],
+ "reveals": [
+  {"para": "c11p013", "what": "el conde disparó a propósito contra el perro: 'Veo que aún no he perdido enteramente la puntería', dicho después de apuntarle mientras corría; cambia cómo leer el tiro de c11p010-c11p012"},
+  {"para": "c11p009", "what": "la condesa parece enamorada ('¿Estaría la condesa enamorada?'); el narrador lo anuncia sin decir de quién"},
+  {"para": "c11p028", "what": "la figura blanca pide a Pedro que se venga de 'ese infame': hay una ofensa que Pedro debe vengar, sin que se diga cuál"}],
+ "knowledge": [
+  {"para": "c11p012", "who": "conde", "act": "acts on", "what": "dirige el cañón hacia el perro, que corre, y dispara"},
+  {"para": "c11p013", "who": "Pedro", "act": "knows", "what": "que el conde disparó a propósito (lo muestran su '¡Señor!' y la lágrima)"},
+  {"para": "c11p019", "who": "la figura blanca", "act": "acts on", "what": "va de noche a la habitación de Pedro para pedirle venganza"},
+  {"para": "c11p028", "who": "la figura blanca", "act": "knows", "what": "que Pedro tiene motivo para vengarse de 'ese infame'; el texto no dice cuál"}],
+ "threads": [
+  {"para": "c11p028", "act": "opens", "what": "la venganza que la figura blanca pide a Pedro: 'quiero que te vengues de ese infame'"},
+  {"para": "c11p009", "act": "opens", "what": "la pregunta de si la condesa está enamorada: 'Dejemos que los acontecimientos... vengan á esclarecerlo'"},
+  {"para": "c11p005", "act": "opens", "what": "el bastón de estoque del licenciado y la ofensa del perro: 'Era una ofensa que sólo podía lavarse con sangre'"},
+  {"para": "c11p015", "act": "closes", "what": "la muerte del Canelo y el cuidado de la condesa hacia él"}],
+ "unshown": [
+  {"para": "c11p009", "what": "'aquella aciaga y melancólica del tiempo en que por primera vez la vimos' (la condesa al llegar)"},
+  {"para": "c11p007", "what": "'ya conocemos la generosidad y limpieza de su corazón' (el carácter del Canelo, mostrado antes)"},
+  {"para": "c11p010", "what": "'los tiros de pistola y salas de armas de París y Madrid' del conde"}],
+ "voice": [
+  {"who": "Pedro", "traits": "lacónico y sumiso: 'Hace falta agua.'; '¡Señor!' dicho casi sin voz; 'Pedro dijo sordamente'"},
+  {"who": "la figura blanca (la señorita)", "traits": "susurros y frases cortadas, tono tembloroso y feroz: 'Quiero... ¡quiero que te vengues de ese infame!'"},
+  {"who": "el conde", "traits": "ironía fría y breve: 'Veo que aún no he perdido enteramente la puntería'"},
+  {"who": "el licenciado Velasco de la Cueva", "traits": "no habla en el capítulo; el narrador lo llama 'hombre locuacísimo que no dejaba meter baza á nadie'"}],
+ "draft": [],
+ "oddities": [
+  {"para": "c11p018", "what": "el reloj 'vacilado' y con 'ruido sedicioso': un objeto que actúa con voz propia en un capítulo sin otro elemento fantástico"},
+  {"para": "c11p027", "what": "la figura blanca es 'señorita' y entra de noche en el cuarto de Pedro, y el texto no dice quién es; el narrador sigue a 'la condesa' aparte"},
+  {"para": "c11p019", "what": "la figura sale 'de las habitaciones de la condesa de Trevia' y recorre el palacio sin que el capítulo diga quién es; el paso no tiene explicación"}]}

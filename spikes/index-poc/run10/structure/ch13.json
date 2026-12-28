@@ -1,0 +1,105 @@
+{"chapter": "c13", "title": "El cáliz.", "pov": "third person close: Octavio",
+ "pov_slips": [
+  {"para": "c13p045", "what": "Pedro's own deliberation while Octavio lies unconscious ('No era posible pedir auxilio... ¿Qué hacer?...'): Octavio cannot see or hear it"},
+  {"para": "c13p046", "what": "Pedro's carrying of Octavio, his route through the village and his flight after leaving him at the door: no POV the chapter holds at that point could witness it"}
+ ],
+ "segments": [
+  {"paras": "c13p001-c13p002", "mode": "real", "note": "title line, then Octavio at his desk after signing the letter"},
+  {"paras": "c13p003-c13p007", "mode": "real", "note": "present action: closes the window, packs a trunk, finds Carmen's gift"},
+  {"paras": "c13p008-c13p008", "mode": "memory", "note": "'saltaron á su memoria de improviso' : the happy early days with Carmen"},
+  {"paras": "c13p009-c13p010", "mode": "real", "note": "back in the present, anger at fate and at his own lack of love for Carmen"},
+  {"paras": "c13p011-c13p011", "mode": "memory", "note": "'Recordó con enternecimiento': first kiss, her illness, first visit to her mother"},
+  {"paras": "c13p012-c13p035", "mode": "real", "note": "resolves to say goodbye to Carmen; in the shop with Carmen and Paco Ruiz; the scene ends with Octavio leaving"},
+  {"paras": "c13p036-c13p036", "mode": "imagined", "note": "'Empezó á soñar despierto': the fantasy of the condesa's love and an elopement by boat; ends with 'Sacóle de su desvariado ensueño' in c13p037"},
+  {"paras": "c13p037-c13p047", "mode": "real", "note": "walk back to the Segada, the garden, the overheard talk, the fight with Pedro, the carrying home"},
+  {"paras": "c13p047-c13p047", "mode": "told", "note": "the invented story of a robber with a dagger that Octavio tells his parents"},
+  {"paras": "c13p048-c13p050", "mode": "real", "note": "rage in his room; the anonymous plan; decides to write the letter"},
+  {"paras": "c13p051-c13p053", "mode": "letter", "note": "the anonymous letter to the conde, handwriting disguised"},
+  {"paras": "c13p054-c13p065", "mode": "real", "note": "sends Juan with the letter; sleepless night until dawn"}
+ ],
+ "when": {"anchor": "'era noche de lotería' (c13p014); 'Puesto que mañana parto' (c13p038); 'Mañana salen de caza' (c13p049); 'Si mañana sales á cazar con tu señora' (c13p052)",
+  "relative": ["The night before the hunt and before Octavio's planned departure (c13p038, c13p049, c13p052), after the afternoon in his room (c13p034) and after 'una tarde reciente' (c13p036), ending at dawn (c13p065)."]},
+ "names": [
+  {"name": "Octavio / nuestro señorito", "who": "Octavio, the narrator's focus", "para": "c13p002"},
+  {"name": "Carmen / la niña blonda / la niña", "who": "Carmen, Octavio's fiancée, daughter of D. Marcelino", "para": "c13p015"},
+  {"name": "D. Marcelino", "who": "Carmen's father, shopkeeper, from Lugo", "para": "c13p013"},
+  {"name": "Paco Ruiz", "who": "a card-circle regular, the 'ídolo de la tertulia', who flirts with D.ª Demetria and sits close to Carmen", "para": "c13p014"},
+  {"name": "D.ª Demetria / la vieja", "who": "a woman of the card circle, seated beside Carmen", "para": "c13p016"},
+  {"name": "D.ª Faustina", "who": "a woman of the card circle, 'la afortunada'", "para": "c13p024"},
+  {"name": "D.ª Feliciana", "who": "a woman of the card circle who hates D.ª Faustina", "para": "c13p024"},
+  {"name": "D. Lino Pereda / D. Ignacio Valcárcel", "who": "men of the circle; Pereda's son is in Madrid receiving proofs", "para": "c13p014"},
+  {"name": "la condesa / ella (the one he loves)", "who": "the condesa de Trevia, wife of the conde", "para": "c13p035"},
+  {"name": "el conde / Excmo. Sr. Conde de Trevia", "who": "the condesa's husband, the letter's addressee", "para": "c13p051"},
+  {"name": "el mayordomo / Pedro / el hombre / gañán", "who": "Pedro, the condesa's steward and lover", "para": "c13p041"},
+  {"name": "la figura breve y gentil", "who": "the condesa leaving the garden", "para": "c13p040"},
+  {"name": "un hombre de barba con traje de obrero", "who": "unknown; a robber invented by Octavio, not Pedro", "para": "c13p047"},
+  {"name": "UN AMIGO", "who": "unknown; Octavio, disguising his hand", "para": "c13p053"},
+  {"name": "Juan / el hermano de la criada", "who": "the maid's brother, new from Castilla, sent with the letter", "para": "c13p058"},
+  {"name": "D.ª Rosario", "who": "Octavio's mother", "para": "c13p047"},
+  {"name": "D. Baltasar", "who": "Octavio's father", "para": "c13p047"},
+  {"name": "doña Gertrudis, su madre", "who": "probably Carmen's mother (the one who embraced her as 'hija'), but 'su' is ambiguous; see oddities", "para": "c13p011"},
+  {"name": "su hermana menor", "who": "Octavio's younger sister", "para": "c13p047"},
+  {"name": "los duques de Hernán-Pérez", "who": "a couple whose soirées Octavio mentions", "para": "c13p049"}
+ ],
+ "reveals": [
+  {"para": "c13p040", "what": "the condesa is secretly meeting a man in the garden: the voices of a woman and a man, and her leaving the garden"},
+  {"para": "c13p041", "what": "the man is Pedro, the mayordomo: the affair is with a servant, which recasts the condesa's earlier words and the flight plan"},
+  {"para": "c13p049", "what": "Octavio's own account that the condesa's lover is the steward, and that the two are to go hunting together the next day"}
+ ],
+ "knowledge": [
+  {"para": "c13p012", "who": "Octavio", "act": "acts on", "what": "resolves to say goodbye to Carmen and to give his trip a family pretext"},
+  {"para": "c13p035", "who": "Octavio", "act": "knows", "what": "the condesa's letter in his pocket says he must flee or die"},
+  {"para": "c13p031", "who": "Octavio", "act": "learns", "what": "Carmen and Paco Ruiz are holding hands"},
+  {"para": "c13p038", "who": "Octavio", "act": "knows", "what": "the condesa does not know he is leaving that night"},
+  {"para": "c13p040", "who": "Octavio", "act": "learns", "what": "someone is with the condesa in the garden"},
+  {"para": "c13p041", "who": "Octavio", "act": "learns", "what": "the man is Pedro"},
+  {"para": "c13p042", "who": "Octavio", "act": "acts on", "what": "confronts Pedro and strikes him with his cane for his 'honour' claim"},
+  {"para": "c13p047", "who": "D.ª Rosario and D. Baltasar", "act": "does not know", "what": "the true cause of Octavio's injury; they accept the invented robber story"},
+  {"para": "c13p049", "who": "Octavio", "act": "knows", "what": "the condesa and Pedro are lovers; the hunt is tomorrow"},
+  {"para": "c13p050", "who": "Octavio", "act": "acts on", "what": "writes the anonymous letter to the conde, disguising his hand"},
+  {"para": "c13p061", "who": "Juan", "act": "does not know", "what": "what the letter says, and that it comes from Octavio"}
+ ],
+ "threads": [
+  {"para": "c13p006", "act": "opens", "what": "a relojera Carmen embroidered for him, shown with care, put on the table"},
+  {"para": "c13p012", "act": "opens", "what": "a promise to say goodbye to Carmen in person and to explain the trip gradually"},
+  {"para": "c13p030", "act": "opens", "what": "Octavio's warning that the separation may begin 'quizá mañana mismo'"},
+  {"para": "c13p035", "act": "opens", "what": "the condesa's letter kept in his pocket, its perfume, its message that he must flee"},
+  {"para": "c13p036", "act": "opens", "what": "the imagined elopement by boat to a foreign shore"},
+  {"para": "c13p038", "act": "opens", "what": "Octavio's departure, 'mañana parto', and what the condesa will think"},
+  {"para": "c13p041", "act": "opens", "what": "the quarrel with Pedro and Octavio's fury"},
+  {"para": "c13p047", "act": "opens", "what": "D. Baltasar's report to the court about a robber"},
+  {"para": "c13p049", "act": "opens", "what": "the hunt the next day and the 'rayo' Octavio is sending"},
+  {"para": "c13p053", "act": "opens", "what": "the anonymous letter to the conde: will he read it at the hunt"},
+  {"para": "c13p061", "act": "opens", "what": "Juan's errand to the Segada: will the letter reach the conde"},
+  {"para": "c13p045", "act": "closes", "what": "what to do with the wounded Octavio: Pedro carries him home to the door"}
+ ],
+ "unshown": [
+  {"para": "c13p008", "what": "the first time Carmen threw him a rose of Alejandría in the garden, and the night she pinched him"},
+  {"para": "c13p011", "what": "the first kiss, her illness, and her first meeting with the mother 'que la recibió en la escalera'"},
+  {"para": "c13p035", "what": "the condesa's letter itself, referred to as already written and read"},
+  {"para": "c13p036", "what": "the condesa's earlier words, 'Escucha, Octavio; tengo miedo...', and the plan to flee made in a previous scene"},
+  {"para": "c13p034", "what": "the painful thoughts that assailed him in his room that afternoon, as the sun set"}
+ ],
+ "voice": [
+  {"who": "Octavio", "traits": "grandiloquent, melodramatic, Romantic register; long inner monologues in quotation marks; ironic when cold ('Ya está usted servido, don Caprichoso' is Carmen's, not his); bitter epithets: 'villanos', 'casta', 'gañán', 'víboras'"},
+  {"who": "Carmen", "traits": "childlike, playful and quick: '¡Qué tonto eres!', '¡Pero, hombre, qué matraca eres!', 'Vamos, no digas disparates'; teasing diminutives and nicknames ('don Caprichoso')"},
+  {"who": "Paco Ruiz", "traits": "bold, jocular, mock-gallant: 'Doña Demetria, yo no puedo vivir sin usted'; the card-circle's idol"},
+  {"who": "Pedro / the mayordomo", "traits": "rustic and emotional in the garden: 'Oh, qué bárbaro, le he matado... ¡Es un chico tan débil!'; short, tender, unpolished"},
+  {"who": "Juan", "traits": "terse, plain, country speech: 'No lo creo, señorito'; 'No es cosa difícil.'"},
+  {"who": "D. Marcelino", "traits": "narrated only: a thick Galician accent ('su cerrado acento gallego')"},
+  {"who": "the anonymous letter", "traits": "formal, cold, mock-respectful: 'Excmo. Sr.'; the writer disguises his hand"}
+ ],
+ "draft": [
+  {"para": "c13p022", "what": "typo: 'serbido' for 'servido' in Carmen's line"},
+  {"para": "c13p036", "what": "archaic spelling 'trasporte' for 'transporte' in the narration of the fantasy"},
+  {"para": "c13p049", "what": "sentence cut off on purpose: 'Buen papel me han hecho jugar ese par de...' (left unfinished; check if intended)"},
+  {"para": "c13p049", "what": "Octavio's speech trails off in ellipses several times ('Pues bien... Buen papel me han hecho jugar ese par de...'): probably intended, but check"}
+ ],
+ "oddities": [
+  {"para": "c13p011", "what": "'su madre' is ambiguous: 'vino á visitar á su madre, quien la recibió en la escalera... llamándola hija' seems to mean Carmen's mother, Gertrudis; Octavio's mother is D.ª Rosario (c13p047)"},
+  {"para": "c13p014", "what": "narrator voice steps into first person plural: 'como la vez primera que le vimos'"},
+  {"para": "c13p032", "what": "narrator voice steps into first person plural: 'nuestro señorito'; the narrator here addresses the reader, which the close third otherwise avoids"},
+  {"para": "c13p041", "what": "'el hombre aún estaba allí, á su lado' versus 'el hombre salía del cenador': Octavio is behind a tree and then beside the man; check the staging"},
+  {"para": "c13p047", "what": "the invented robber 'de barba con traje de obrero' is unlike Pedro and is not connected to him, though the robbery tale is drawn from the events"}
+ ]
+}

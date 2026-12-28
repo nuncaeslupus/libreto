@@ -50,6 +50,8 @@ def main(src, out, seeds_file=None):
         paras[hits[0]] += " " + add
     book, ch = [], None
     for p in paras:
+        if re.match(r"(\*\*\* ?)?END OF (THE |THIS )?PROJECT GUTENBERG|End of (the )?Project Gutenberg", p, re.I):
+            break  # the licence that follows is not the novel
         if p in CHAPTERS:
             ch = {"n": len(book) + 1, "title": p, "paras": []}; book.append(ch); continue
         if ch is None or p == "HASTIE LANYON":
