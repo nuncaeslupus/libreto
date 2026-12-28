@@ -1,0 +1,763 @@
+{
+ "timeline": [
+  {
+   "chapter": "c05",
+   "when": "Invierno de 1979 («veinte años antes»); termina en octubre (muerte de Amalia), con un resumen hasta enero de 1999",
+   "why": "c05p001, c05p016, c05p019"
+  },
+  {
+   "chapter": "c01",
+   "when": "Un lunes de febrero de 1999: llegada",
+   "why": "c01; oferta de enero en c05p019"
+  },
+  {
+   "chapter": "c02",
+   "when": "La noche de ese lunes",
+   "why": "cena y pensión tras la llegada"
+  },
+  {
+   "chapter": "c03",
+   "when": "El martes",
+   "why": "c03p001"
+  },
+  {
+   "chapter": "c04",
+   "when": "El miércoles",
+   "why": "c04p001"
+  },
+  {
+   "chapter": "c06",
+   "when": "El jueves",
+   "why": "c06p001"
+  },
+  {
+   "chapter": "c07",
+   "when": "El viernes (c07p001 es un sueño de la noche anterior)",
+   "why": "c07p004"
+  },
+  {
+   "chapter": "c08",
+   "when": "El sábado del estreno",
+   "why": "c08p001"
+  },
+  {
+   "chapter": "c09",
+   "when": "El domingo, hasta las doce menos cinco y la mención de la función de la tarde",
+   "why": "c09p001, c09p027, c09p028"
+  }
+ ],
+ "versions": [],
+ "modes": [
+  {
+   "paras": "c05p001-c05p019",
+   "mode": "told",
+   "what": "Retrospección a la temporada de 1979 y resumen de los veinte años siguientes, contada por un narrador que ya sabe lo que vino después."
+  },
+  {
+   "paras": "c07p001",
+   "mode": "dream",
+   "what": "Tobías sueña que el telón arde en plena función y no consigue gritar «fuego»."
+  }
+ ],
+ "identities": [
+  {
+   "entity": "Clara Vidal",
+   "names": [
+    {
+     "name": "Inesita",
+     "from": "c05p005"
+    },
+    {
+     "name": "Clara Vidal",
+     "from": "c01p004"
+    },
+    {
+     "name": "Inés",
+     "from": "c06p018"
+    },
+    {
+     "name": "la muchacha",
+     "from": "c08p012"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c08p015",
+     "what": "«la muchacha» Clara es Inés, la hija de Evaristo y Amalia (la Inesita de 1979)"
+    },
+    {
+     "para": "c08p018",
+     "what": "«Vidal» era el apellido de su madre en los carteles"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Nieves Arce (la llama Inés sin explicación)",
+     "from": "c06p018"
+    },
+    {
+     "who": "Evaristo Pombo",
+     "from": "c08p013"
+    },
+    {
+     "who": "Tobías Ferrán",
+     "from": "c08p015"
+    },
+    {
+     "who": "Julián y los presentes",
+     "from": "c08p015"
+    },
+    {
+     "who": "Remedios Alcázar",
+     "from": "c08p024"
+    }
+   ]
+  },
+  {
+   "entity": "Amalia Pombo",
+   "names": [
+    {
+     "name": "Amalia",
+     "from": "c05p003"
+    },
+    {
+     "name": "una mujer que se hacía llamar costurera",
+     "from": "c03p025"
+    },
+    {
+     "name": "Vidal (en los carteles)",
+     "from": "c08p018"
+    },
+    {
+     "name": "Madre",
+     "from": "c08p023"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c05p009",
+     "what": "quien cosió el remiendo en forma de media luna fue Amalia"
+    }
+   ],
+   "knowers": [
+    {
+     "who": "Remedios Alcázar",
+     "from": "c05p009"
+    },
+    {
+     "who": "Tobías Ferrán (oyó trozos; no consta que la relacione con la «costurera»)",
+     "from": "c05p009"
+    }
+   ]
+  },
+  {
+   "entity": "Remedios Alcázar",
+   "names": [
+    {
+     "name": "Remedios Alcázar",
+     "from": "c01p002"
+    },
+    {
+     "name": "doña Remedios",
+     "from": "c01p013"
+    },
+    {
+     "name": "la Alcázar",
+     "from": "c05p001"
+    },
+    {
+     "name": "la directora",
+     "from": "c03p007"
+    },
+    {
+     "name": "la señora (así la llama la niña)",
+     "from": "c05p006"
+    }
+   ],
+   "revealed": [],
+   "knowers": []
+  },
+  {
+   "entity": "Evaristo Pombo",
+   "names": [
+    {
+     "name": "don Evaristo",
+     "from": "c01p008"
+    },
+    {
+     "name": "Evaristo Pombo",
+     "from": "c02p004"
+    },
+    {
+     "name": "el dueño",
+     "from": "c02p014"
+    },
+    {
+     "name": "el viejo",
+     "from": "c02p021"
+    },
+    {
+     "name": "padre",
+     "from": "c08p015"
+    }
+   ],
+   "revealed": [
+    {
+     "para": "c08p015",
+     "what": "es el padre de Clara/Inés"
+    }
+   ],
+   "knowers": []
+  }
+ ],
+ "reinterpretations": [
+  {
+   "reveal": "c05p009",
+   "rereads": [
+    "c03p024",
+    "c03p025",
+    "c07p001"
+   ],
+   "what": "El remiendo del telón lo cosió Amalia a escondidas de su marido; la «costurera mejor actriz que yo» es ella."
+  },
+  {
+   "reveal": "c05p010",
+   "rereads": [
+    "c01p002"
+   ],
+   "what": "Remedios ya estuvo en el teatro («Huele igual») y guarda desde 1979 una carta de Amalia que juró no abrir hasta volver."
+  },
+  {
+   "reveal": "c08p015",
+   "rereads": [
+    "c01p024",
+    "c01p025",
+    "c02p022",
+    "c02p025",
+    "c02p026",
+    "c03p006",
+    "c03p026",
+    "c06p018",
+    "c07p021"
+   ],
+   "what": "Clara se crio en este teatro: por eso lo imaginaba más grande, sabe dónde está la llave, esquiva el escalón y aprende tan deprisa; su «nunca había pisado un teatro» era mentira."
+  },
+  {
+   "reveal": "c08p025",
+   "rereads": [
+    "c03p028",
+    "c05p007"
+   ],
+   "what": "Remedios hablaba con la niña a la que en 1979 enseñó a colocar las manos, y no la reconoció."
+  },
+  {
+   "reveal": "c09p008",
+   "rereads": [
+    "c01p005",
+    "c03p016",
+    "c06p007",
+    "c06p008",
+    "c07p016",
+    "c09p006"
+   ],
+   "what": "La vigilancia de Matías, su miedo a los guardias y su silencio con Tobías vienen de cuatro años en el penal de Burgos por abrir cajas."
+  },
+  {
+   "reveal": "c09p022",
+   "rereads": [
+    "c06p023",
+    "c05p019"
+   ],
+   "what": "Lo que Remedios escondía en el forro del neceser es el sobre de Amalia, aún sin abrir; Evaristo reconoce la letra."
+  }
+ ],
+ "threads": [
+  {
+   "what": "El revólver de la compañía, con las iniciales R. A.",
+   "opened": "c01p006",
+   "closed": null
+  },
+  {
+   "what": "La trampilla floja y las dos tablas sueltas (aguanta en el estreno porque Julián la rodea; sigue sin arreglar)",
+   "opened": "c01p011",
+   "closed": null
+  },
+  {
+   "what": "Los cuatro meses de sueldo de Nieves",
+   "opened": "c01p016",
+   "closed": null
+  },
+  {
+   "what": "Los ochenta duros de la pensión y el baúl en prenda",
+   "opened": "c02p001",
+   "closed": null
+  },
+  {
+   "what": "Remedios promete escuchar el monólogo de Lucía",
+   "opened": "c02p007",
+   "closed": null
+  },
+  {
+   "what": "Las siete bombillas",
+   "opened": "c02p012",
+   "closed": "c07p004"
+  },
+  {
+   "what": "Julián devuelve las tijeras a Nieves antes del estreno",
+   "opened": "c02p015",
+   "closed": "c08p003"
+  },
+  {
+   "what": "La madre de Julián en el hospital y su viaje",
+   "opened": "c02p018",
+   "closed": null
+  },
+  {
+   "what": "La fotografía del joven con frac y sombrero de copa en el camerino",
+   "opened": "c02p027",
+   "closed": null
+  },
+  {
+   "what": "La llave escondida y cómo la conocía Clara",
+   "opened": "c02p022",
+   "closed": "c08p023"
+  },
+  {
+   "what": "La nota: «Si se levanta el telón, arde el teatro» (no arde nada en el estreno; el autor sigue sin saberse)",
+   "opened": "c04p006",
+   "closed": null
+  },
+  {
+   "what": "La cita del faro: lo que Evaristo quiere enseñar a Tobías",
+   "opened": "c04p008",
+   "closed": null
+  },
+  {
+   "what": "La venta del teatro y la demolición en abril",
+   "opened": "c07p005",
+   "closed": null
+  },
+  {
+   "what": "El robo de la recaudación (la llave aparece; el dinero no)",
+   "opened": "c06p001",
+   "closed": null
+  },
+  {
+   "what": "La oferta de la hermana de Remedios en Valladolid",
+   "opened": "c06p011",
+   "closed": null
+  },
+  {
+   "what": "Julián y Clara tras el beso del muelle",
+   "opened": "c06p020",
+   "closed": null
+  },
+  {
+   "what": "La ruptura entre Matías y Tobías por la acusación",
+   "opened": "c06p007",
+   "closed": "c09p008"
+  },
+  {
+   "what": "El sobre de Amalia con lacre verde",
+   "opened": "c05p010",
+   "closed": null
+  },
+  {
+   "what": "La carta de la señora de Burgos que preocupa a Julián",
+   "opened": "c07p018",
+   "closed": null
+  },
+  {
+   "what": "Si Inés se queda en la compañía",
+   "opened": "c09p018",
+   "closed": null
+  },
+  {
+   "what": "Salir del pueblo sin dinero suficiente",
+   "opened": "c09p027",
+   "closed": null
+  }
+ ],
+ "chapter_notes": [
+  {
+   "chapter": "c01",
+   "notes": [
+    "Ocurre veinte años después de c05, aunque va antes en el libro: Remedios, Tobías y Evaristo ya conocen el teatro.",
+    "Clara es Inés, hija de Evaristo; aún no se sabe (c08p015)."
+   ]
+  },
+  {
+   "chapter": "c02",
+   "notes": [
+    "La llave y el escalón: Clara los conoce porque se crio allí, no por casualidad.",
+    "Tobías aún no sabe quién es ella."
+   ]
+  },
+  {
+   "chapter": "c03",
+   "notes": [
+    "La «costurera» del remiendo es Amalia (c05p009).",
+    "Remedios no sabe que habla con Inesita."
+   ]
+  },
+  {
+   "chapter": "c04",
+   "notes": [
+    "La venta del teatro que Tobías ya menciona no se le cuenta hasta c07p005, que ocurre después.",
+    "La cita del faro se aplaza en c06 y c07."
+   ]
+  },
+  {
+   "chapter": "c05",
+   "notes": [
+    "Va después de c04 en el libro, pero ocurre veinte años antes que todo lo demás.",
+    "Inesita es la Clara del presente (no se sabe hasta c08)."
+   ]
+  },
+  {
+   "chapter": "c06",
+   "notes": [
+    "Nieves llama «Inés» a Clara antes de la revelación de c08.",
+    "Tobías acusa a Matías de haber estado preso (no al revés); no se muestra cómo lo sabe.",
+    "El teléfono está cortado, aunque Remedios habla de una llamada."
+   ]
+  },
+  {
+   "chapter": "c07",
+   "notes": [
+    "El primer párrafo (el incendio) es un sueño.",
+    "«Me robáis desde octubre» (Nieves) se refiere a sueldos atrasados, no a un robo."
+   ]
+  },
+  {
+   "chapter": "c08",
+   "notes": [
+    "La llave de la concha (la de la caja) y la de la puerta lateral son dos llaves distintas.",
+    "La voz que sopla en el monólogo no es la de Tobías; todo apunta a Inés."
+   ]
+  },
+  {
+   "chapter": "c09",
+   "notes": [
+    "El manuscrito se corta aquí con hilos abiertos: cita de las doce, carta, dinero, pago a Lucía.",
+    "Quien estuvo en el penal es Matías; el «tú lo dijiste» remite a c06p007."
+   ]
+  }
+ ],
+ "portraits": [
+  {
+   "entity": "Tobías Ferrán",
+   "text": "El apuntador de la Compañía Almenara, por cuyos ojos se cuenta casi todo. En 1979 tenía veintidós años, era el último mono y ascendió a apuntador (c05p002); se quedó veinte años, lleva las cuentas y guarda la caja. Cuida de los objetos porque «están o no están». Debe ochenta duros a la pensión. Recibe la nota amenazante y la calla (c04p006). Al desaparecer la recaudación acusa a Matías de haber estado preso por abrir cerraduras (c06p007); el domingo Matías se lo confirma y le asegura que no fue él (c09p006, c09p008). En el estreno descubre que Clara, a quien enseñaba el oficio, es Inés, la niña de 1979, y que otra voz puede apuntar tan bien como la suya (c08p028)."
+  },
+  {
+   "entity": "Remedios Alcázar",
+   "text": "Primera actriz, directora y única que firma contratos; en 1979 era «la Alcázar», con treinta y ocho años (c05p001); ahora tiene cincuenta y ocho (c01p003), aunque en c08p002 dice cincuenta y uno. En 1979 fue confidente de Amalia Pombo, enseñó a la niña a colocar las manos y juró no abrir una carta hasta volver al teatro (c05p011). Evitó Puerto Calvo durante años y vuelve en 1999 porque no le queda otro sitio. Debe sueldos, promete pagos que aplaza y sostiene la función pese al robo. Reconoce tarde a Inés (c08p024). El domingo rasga el forro del neceser, saca el sobre intacto y vuelve a guardarlo sin leer (c09p022-c09p027)."
+  },
+  {
+   "entity": "Clara Vidal",
+   "text": "Clara Vidal, o Inés: ayudante de apuntador incorporada en otoño. Es la Inesita que con cuatro años se sentaba en la concha en 1979, hija de Evaristo Pombo y de Amalia, cuyo apellido de cartel, Vidal, usa (c08p018). Dice no haber pisado un teatro, pero conoce la llave escondida y el escalón (c02p022, c02p026). Julián la besa en el muelle (c06p020). En el estreno saluda a Evaristo como «padre» (c08p015): ha vuelto a ver el teatro antes de que lo derriben. Todo indica que es la voz que rescata a Remedios en el monólogo (c08p027). El domingo recorre la sala con su padre y no dice si se quedará (c09p018)."
+  },
+  {
+   "entity": "Evaristo Pombo",
+   "text": "Dueño del teatro de Puerto Calvo: en 1979 recibía a las autoridades con bigote negro y su mujer, Amalia, a la que no consentía volver a actuar pese a estar enferma (c05p009). En enero de 1999 envía la oferta que trae de vuelta a la compañía. Ha vendido el teatro a la conservera, que lo derribará en abril, y pide secreto (c07p005). Cita a Tobías en el faro para enseñarle algo, y la cita se aplaza sin cumplirse. La noche del estreno reconoce a su hija Inés, a la que creía en Barcelona (c08p013-c08p017). El domingo le enseña las vigas podridas y reconoce la letra del sobre (c09p022)."
+  },
+  {
+   "entity": "Matías",
+   "text": "Carpintero de la compañía, unos cincuenta años, incorporado el verano anterior. Seco, no cuenta nada de antes, vigila salidas y guardias. Promete arreglar la trampilla antes del estreno, pero le falta madera y la deja sin terminar. Sabe leer las sirenas del puerto. Cuando desaparece la caja, Tobías le echa en cara cuatro años de cárcel por abrir cerraduras (c06p007) y Matías deja de hablarle. El domingo, bebiendo en el escenario, niega el robo y confiesa que estuvo cuatro años en el penal de Burgos abriendo cajas para otro, y que juró dejar cerrada la primera que viera (c09p008)."
+  },
+  {
+   "entity": "Julián Ossorio",
+   "text": "El galán, veinticuatro años, con más mandíbula que voz. Frívolo, siempre sin dinero, teme que le culpen si falta algo de la caja. Pide las tijeras de Nieves y se las devuelve antes del estreno. Su madre ingresa por el pulmón (c04p003), aunque Nieves ya lo comentaba el lunes (c02p018); aplaza el viaje y escribe a su hermana cartas que no pueden salir. Nieves bromea con sus besos a Clara y el jueves él la besa en el muelle, contado como la primera vez (c06p020). Le preocupa una carta de una señora de Burgos. Rodea la trampilla en el estreno."
+  },
+  {
+   "entity": "Nieves Arce",
+   "text": "La sastra, en la compañía desde 1988, con las tijeras de ojos dorados que eran de su madre. Directa y mordaz, lleva cuatro meses sin cobrar y reclama una y otra vez. Trata a Julián como a un hijo y bromea con él y Clara. Llama «Inés» a Clara antes de que se sepa quién es (c06p018) y señala dónde está la llave de la caja antes de que aparezca (c07p019), sin que se explique ninguna de las dos cosas. El domingo aconseja a Inés que aprenda a cobrar antes que a soplar."
+  },
+  {
+   "entity": "Amalia Pombo",
+   "text": "Mujer de Evaristo, actriz antes de casarse, que cosía para no perder el olor de la ropa de escena. En 1979 quería volver a actuar; él no lo consentía y los análisis eran malos. Rasgó el telón y lo remendó de noche (c05p009). Entregó a Remedios un sobre con lacre verde para abrirlo al volver al teatro. Murió en octubre. Es la madre de Inés y actuaba como «Vidal»."
+  }
+ ],
+ "issues": [
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c04p011",
+    "c07p005"
+   ],
+   "what": "Tobías sabe el miércoles que Evaristo ha vendido el teatro, pero Evaristo se lo confiesa el viernes.",
+   "why": "El viernes dice «No lo sabe nadie» y Tobías reacciona como ante una noticia."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c06p013",
+    "c04p006"
+   ],
+   "what": "Remedios cita palabra por palabra la nota que Tobías no ha enseñado a nadie.",
+   "why": "Tobías «decidió no decir nada a nadie»; si ella la escribió o la vio, el texto tiene que prepararlo."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c06p018",
+    "c08p013",
+    "c08p015"
+   ],
+   "what": "Nieves llama «Inés» a Clara dos días antes de que se sepa quién es.",
+   "why": "Nadie lo ha dicho aún y nadie reacciona. Hay que decidir si Nieves lo sabe (y cómo) o cambiar el nombre."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c06p007",
+    "c09p008"
+   ],
+   "what": "Tobías sabe que Matías estuvo cuatro años preso sin que se muestre cómo.",
+   "why": "Matías dice que no se lo ha contado a nadie desde que salió; c03p016 dice que no contaba nada."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c07p019",
+    "c07p020",
+    "c08p007"
+   ],
+   "what": "Nieves dice dónde está la llave de la caja y allí aparece al día siguiente.",
+   "why": "No se muestra cómo lo sabe ni quién la dejó; nadie vuelve a preguntárselo. Si es pista sobre el robo, necesita continuación."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c01p008",
+    "c02p005",
+    "c02p006"
+   ],
+   "what": "Tobías saluda a Lucía por su nombre al llegar y por la noche se la presentan como desconocida.",
+   "why": "En la cena él le da su nombre y le estrecha la mano."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c02p018",
+    "c04p001",
+    "c04p003"
+   ],
+   "what": "Nieves lamenta el lunes que la madre de Julián esté en el hospital, pero la ingresan el miércoles de madrugada.",
+   "why": "La llamada del miércoles es la que trae la noticia."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c06p011",
+    "c04p020",
+    "c06p002"
+   ],
+   "what": "Remedios dice que su hermana la llamó «anoche a las once», pero el pueblo está sin teléfono desde las seis de la tarde.",
+   "why": "c06p002 y c07p004 confirman que no hay línea."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c04p013",
+    "c06p020"
+   ],
+   "what": "Nieves vio a Julián besando a Clara el martes, y el jueves el narrador dice que nunca la había besado.",
+   "why": "Las dos cosas se dan como hechos; si Nieves exagera, hay que mostrarlo."
+  },
+  {
+   "kind": "time",
+   "importance": "high",
+   "paras": [
+    "c06p021",
+    "c04p011",
+    "c01p017"
+   ],
+   "what": "«Llevaban ya dos semanas largas en Puerto Calvo», pero es jueves y llegaron el lunes.",
+   "why": "La cronología de capítulos da cuatro días; el propio texto habla de «una renta de cuatro días»."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c08p002",
+    "c01p003",
+    "c05p001"
+   ],
+   "what": "Remedios tiene 58 años al principio y dice 51 en el estreno.",
+   "why": "38 en 1979 más veinte años son 58. Si es coquetería, conviene que se note."
+  },
+  {
+   "kind": "missing",
+   "importance": "medium",
+   "paras": [
+    "c06p017"
+   ],
+   "what": "Se recuerda lo que Remedios le gritó a Evaristo en el ensayo del miércoles, una escena que no existe.",
+   "why": "El miércoles (c04) no contiene ningún grito ni enfrentamiento."
+  },
+  {
+   "kind": "thread",
+   "importance": "high",
+   "paras": [
+    "c06p001",
+    "c08p010",
+    "c08p011"
+   ],
+   "what": "El robo de la recaudación no se resuelve.",
+   "why": "Aparece la llave, no los 430 duros; Matías niega haber sido. Puede ser porque el libro está sin terminar."
+  },
+  {
+   "kind": "thread",
+   "importance": "high",
+   "paras": [
+    "c04p006",
+    "c06p013",
+    "c08p027"
+   ],
+   "what": "No se sabe quién escribió la nota que amenaza con quemar el teatro.",
+   "why": "El estreno pasa sin fuego y nadie vuelve sobre el autor."
+  },
+  {
+   "kind": "thread",
+   "importance": "high",
+   "paras": [
+    "c05p010",
+    "c09p022",
+    "c09p027"
+   ],
+   "what": "La carta de Amalia sigue sin abrir aunque Remedios ya ha vuelto al teatro.",
+   "why": "El sobre se saca y se vuelve a guardar; es probablemente el hilo que falta por escribir."
+  },
+  {
+   "kind": "thread",
+   "importance": "medium",
+   "paras": [
+    "c04p008",
+    "c06p015",
+    "c07p007",
+    "c09p028"
+   ],
+   "what": "La cita del faro se aplaza dos veces y no llega a ocurrir.",
+   "why": "El libro se corta a las doce menos cinco del domingo, con Tobías sin recordar adónde iba."
+  },
+  {
+   "kind": "thread",
+   "importance": "medium",
+   "paras": [
+    "c01p006"
+   ],
+   "what": "El revólver con las iniciales R. A. no vuelve a aparecer.",
+   "why": "Se presenta con mucho detalle y se deja «donde pudiera encontrarlo sin buscar»."
+  },
+  {
+   "kind": "thread",
+   "importance": "medium",
+   "paras": [
+    "c02p027",
+    "c02p029"
+   ],
+   "what": "No se dice quién es el hombre de la fotografía del camerino.",
+   "why": "Tobías la mira largo rato y Julián se ve parecido; nadie lo aclara."
+  },
+  {
+   "kind": "thread",
+   "importance": "medium",
+   "paras": [
+    "c01p011",
+    "c07p016",
+    "c08p027",
+    "c09p010"
+   ],
+   "what": "La trampilla prometida para antes del estreno sigue sin arreglar.",
+   "why": "Se sortea con un rodeo; el domingo Matías aún habla de ir por madera."
+  },
+  {
+   "kind": "thread",
+   "importance": "medium",
+   "paras": [
+    "c01p016",
+    "c07p013",
+    "c09p020",
+    "c09p021"
+   ],
+   "what": "El sueldo atrasado de Nieves y la deuda de la pensión quedan sin pagar.",
+   "why": "Se aplazan con «luego lo vemos»; la patrona apunta al baúl como prenda."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c02p007",
+    "c09p014",
+    "c09p015"
+   ],
+   "what": "Lucía sigue sin que escuchen su monólogo.",
+   "why": "Aplazado al lunes, que no llega en el manuscrito."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c07p018"
+   ],
+   "what": "La carta de la señora de Burgos que preocupa a Julián no vuelve.",
+   "why": "Solo se menciona una vez."
+  },
+  {
+   "kind": "draft-note",
+   "importance": "high",
+   "paras": [
+    "c03p017"
+   ],
+   "what": "Queda en el texto una nota tuya: «¿el barco correo sale martes o miércoles?».",
+   "why": "El capítulo 4 no habla de barco correo ni fija su día; solo «el correo no sale» (c04p017)."
+  },
+  {
+   "kind": "repeat",
+   "importance": "high",
+   "paras": [
+    "c07p021",
+    "c07p022"
+   ],
+   "what": "El mismo párrafo aparece dos veces seguidas.",
+   "why": "Las palabras son idénticas; hay que borrar uno."
+  },
+  {
+   "kind": "voice",
+   "importance": "medium",
+   "paras": [
+    "c06p021"
+   ],
+   "what": "En mitad de un párrafo en tercera persona se pasa a «Yo sabía… me callo siempre».",
+   "why": "No está marcado como pensamiento."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c04p004"
+   ],
+   "what": "«Remdios» en lugar de «Remedios».",
+   "why": "Errata."
+  },
+  {
+   "kind": "pov",
+   "importance": "low",
+   "paras": [
+    "c01p005"
+   ],
+   "what": "La mirada pasa de Tobías a la cabeza de Matías.",
+   "why": "«Tenía la manía de saber por dónde se salía» es algo que Tobías no observa; decide si el narrador puede saltar así."
+  }
+ ]
+}

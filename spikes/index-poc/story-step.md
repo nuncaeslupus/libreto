@@ -34,12 +34,23 @@ point of view that slips. Before writing issues, run these checks one by one:
 1. Knowledge: put every `knowledge` record in STORY order (your timeline). For each
    "knows" or "acts on", find where that person learns it. Learned later, or never shown:
    an issue, unless the text explains it.
+   Use every "knows" record, not only "acts on": a character who names, hints at or
+   answers to something before the scene where they learn it is an issue. Do not explain
+   it away yourself: a hunch, a premonition or "he must have guessed" is the writer's call,
+   so report it and say which explanation the text would need. Also check HOW each
+   person learns: a message, a letter or a visit needs someone to send or bring it.
 2. Unshown: for each `unshown` reference, find the scene that shows it. None: `missing`.
    A thread closed only by a reference to an unshown scene is still `missing`.
 3. Modes: for each fact from a dream, wish, fear or hypothesis, check later scenes do not
    use it as real. A hypothesis a character states is a hypothesis, not a fact.
 4. Names: every name that two people could carry (two people with one first name, a title several people hold) goes to
    identities with each holder, and every ambiguous use is an issue.
+5. Threads: match every `opens` with a later `closes`. One with none by the last
+   chapter is an issue of kind `thread` (importance by how much the story leans on it),
+   unless the ending makes the absence deliberate. A thread is closed only by a scene
+   that shows it done (the promise kept, the secret told, the object used); name that
+   scene. Mentioned again, remembered or postponed is not closed. A greeting, a letter or
+   a question that gets no answer is a thread too.
 Two versions or two endings are recorded in `versions`; they are an issue only once, of
 kind `version`, asking the writer which to keep.
 

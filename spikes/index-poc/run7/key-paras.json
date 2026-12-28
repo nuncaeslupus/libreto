@@ -1,0 +1,1149 @@
+[
+ {
+  "id": "K01",
+  "case": 1,
+  "chapters": [
+   2
+  ],
+  "quotes": [
+   "Muchos años antes de que hubiera testamento"
+  ],
+  "what": "Flashback a los nueve años de Pilar, anterior a todo salvo la boda de ch03.",
+  "is_error": false,
+  "paras": [
+   "c02p001"
+  ]
+ },
+ {
+  "id": "K02",
+  "case": 1,
+  "chapters": [
+   3
+  ],
+  "quotes": [
+   "faltaba casi un año para que yo naciera"
+  ],
+  "what": "Analepsis anterior al nacimiento de la narradora, contada de oídas.",
+  "is_error": false,
+  "paras": [
+   "c03p001"
+  ]
+ },
+ {
+  "id": "K03",
+  "case": 1,
+  "chapters": [
+   12
+  ],
+  "quotes": [
+   "Cuando empecé a grabar a mi abuela Pilar"
+  ],
+  "what": "Marco: la nieta Nuria narra décadas después y da contexto al resto del libro.",
+  "is_error": false,
+  "paras": [
+   "c12p001"
+  ]
+ },
+ {
+  "id": "K04",
+  "case": 2,
+  "chapters": [
+   3
+  ],
+  "quotes": [
+   "era Ramiro quien la esperaba en la iglesia"
+  ],
+  "what": "Sueño de Amparo: se casa con Ramiro; no ocurrió.",
+  "is_error": false,
+  "paras": [
+   "c03p003"
+  ]
+ },
+ {
+  "id": "K05",
+  "case": 2,
+  "chapters": [
+   5
+  ],
+  "quotes": [
+   "Lo vi todo tan entero",
+   "No ardió nada."
+  ],
+  "what": "Miedo materializado: el incendio de la casa que Pilar ve no ocurre.",
+  "is_error": false,
+  "paras": [
+   "c05p006",
+   "c05p006"
+  ]
+ },
+ {
+  "id": "K06",
+  "case": 2,
+  "chapters": [
+   5,
+   8
+  ],
+  "quotes": [
+   "abría el arca de nogal y me daba la llave",
+   "La abrí con la llave que me dio el abuelo"
+  ],
+  "what": "La llave que el abuelo da en un sueño se trata después como real.",
+  "is_error": true,
+  "paras": [
+   "c05p009",
+   "c08p005"
+  ]
+ },
+ {
+  "id": "K07",
+  "case": 2,
+  "chapters": [
+   10
+  ],
+  "quotes": [
+   "que en el sueño mi abuelo la descolgaba"
+  ],
+  "what": "Sueño de Julián con la escopeta; no ocurrió.",
+  "is_error": false,
+  "paras": [
+   "c10p010"
+  ]
+ },
+ {
+  "id": "K08",
+  "case": 2,
+  "chapters": [
+   6
+  ],
+  "quotes": [
+   "me ponía a mí misma con un vestido blanco"
+  ],
+  "what": "Deseo de Pilar de verse en el boulevard de Rosario.",
+  "is_error": false,
+  "paras": [
+   "c06p009"
+  ]
+ },
+ {
+  "id": "K09",
+  "case": 3,
+  "chapters": [
+   6,
+   9
+  ],
+  "quotes": [
+   "Tengo veintiocho operarios",
+   "no había habido nunca ninguna fábrica"
+  ],
+  "what": "Las cartas de Julián mienten sobre la fábrica; Sebastián Gil lo desvela.",
+  "is_error": false,
+  "paras": [
+   "c06p003",
+   "c09p002"
+  ]
+ },
+ {
+  "id": "K10",
+  "case": 3,
+  "chapters": [
+   6
+  ],
+  "quotes": [
+   "la conservo",
+   "La copio tal como está"
+  ],
+  "what": "Historia dentro de la historia: carta de Julián transcrita.",
+  "is_error": false,
+  "paras": [
+   "c06p002",
+   "c06p002"
+  ]
+ },
+ {
+  "id": "K11",
+  "case": 3,
+  "chapters": [
+   14
+  ],
+  "quotes": [
+   "preguntó si el ceibo estaba ya colorado",
+   "Era marzo. Le dije que sí."
+  ],
+  "what": "Mentira piadosa de Nuria: el ceibo no está en flor en marzo.",
+  "is_error": false,
+  "paras": [
+   "c14p009",
+   "c14p009"
+  ]
+ },
+ {
+  "id": "K12",
+  "case": 4,
+  "chapters": [
+   7
+  ],
+  "quotes": [
+   "mi madre dejó de ser la viuda Lanuza",
+   "firmó Amparo C. de Ortal"
+  ],
+  "what": "Amparo pasa de «la viuda Lanuza» a «la señora Ortal» al volver a casarse.",
+  "is_error": false,
+  "paras": [
+   "c07p006",
+   "c07p006"
+  ]
+ },
+ {
+  "id": "K13",
+  "case": 4,
+  "chapters": [
+   8
+  ],
+  "quotes": [
+   "yo veía a la viuda Lanuza apretar la hoja"
+  ],
+  "what": "Se llama «viuda Lanuza» a Amparo cuando ya es la señora Ortal.",
+  "is_error": true,
+  "paras": [
+   "c08p012"
+  ]
+ },
+ {
+  "id": "K14",
+  "case": 4,
+  "chapters": [
+   1,
+   2
+  ],
+  "quotes": [
+   "que Fermín Oliete era Candil",
+   "decía que el otro se le había gastado"
+  ],
+  "what": "Candil es el apodo de Fermín Oliete, usado durante décadas.",
+  "is_error": false,
+  "paras": [
+   "c01p007",
+   "c02p013"
+  ]
+ },
+ {
+  "id": "K15",
+  "case": 4,
+  "chapters": [
+   3,
+   6
+  ],
+  "quotes": [
+   "le llamaban el Pardal",
+   "el Marqués de los Mosaicos"
+  ],
+  "what": "Julián Cebrián es el Pardal y también el Marqués de los Mosaicos.",
+  "is_error": false,
+  "paras": [
+   "c03p005",
+   "c06p008",
+   "c06p010"
+  ]
+ },
+ {
+  "id": "K16",
+  "case": 5,
+  "chapters": [
+   8
+  ],
+  "quotes": [
+   "es de mi marido, que me lo ha confesado de rodillas"
+  ],
+  "what": "Revelación: Candil (Fermín Oliete) es hijo de Baltasar y medio hermano de Amparo.",
+  "is_error": false,
+  "paras": [
+   "c08p006"
+  ]
+ },
+ {
+  "id": "K17",
+  "case": 5,
+  "chapters": [
+   1,
+   8
+  ],
+  "quotes": [
+   "había estado un hombre con abrigo gris",
+   "el del abrigo gris, el del entierro"
+  ],
+  "what": "Revelación: el hombre del abrigo gris del entierro era Julián.",
+  "is_error": false,
+  "paras": [
+   "c01p002",
+   "c08p015"
+  ]
+ },
+ {
+  "id": "K18",
+  "case": 5,
+  "chapters": [
+   14
+  ],
+  "quotes": [
+   "un señor mayor con abrigo oscuro"
+  ],
+  "what": "Hombre no identificado en el entierro de Pilar; eco sin resolver del abrigo gris.",
+  "is_error": false,
+  "paras": [
+   "c14p010"
+  ]
+ },
+ {
+  "id": "K19",
+  "case": 6,
+  "chapters": [
+   1,
+   8
+  ],
+  "quotes": [
+   "A mi abuelo Baltasar Cebrián lo enterramos",
+   "se llevó el nombre de mi abuelo"
+  ],
+  "what": "Dos Baltasar: el abuelo y Balta, hijo de Pilar.",
+  "is_error": false,
+  "paras": [
+   "c01p001",
+   "c08p016"
+  ]
+ },
+ {
+  "id": "K20",
+  "case": 6,
+  "chapters": [
+   1,
+   9
+  ],
+  "quotes": [
+   "Don Cosme nos recibió en el despacho",
+   "don Cosme hijo, que había heredado la mesa"
+  ],
+  "what": "Dos notarios don Cosme, padre e hijo.",
+  "is_error": false,
+  "paras": [
+   "c01p003",
+   "c09p012"
+  ]
+ },
+ {
+  "id": "K21",
+  "case": 6,
+  "chapters": [
+   10
+  ],
+  "quotes": [
+   "Candil cogió el candil"
+  ],
+  "what": "Candil (persona) y candil (lámpara).",
+  "is_error": false,
+  "paras": [
+   "c10p003"
+  ]
+ },
+ {
+  "id": "K22",
+  "case": 7,
+  "chapters": [
+   4,
+   9
+  ],
+  "quotes": [
+   "A un sereno de almacén no le hace falta",
+   "sereno en un almacén de cereales"
+  ],
+  "what": "Amparo sabe que Julián fue sereno antes de que Sebastián Gil lo cuente (ch09).",
+  "is_error": true,
+  "paras": [
+   "c04p005",
+   "c09p002"
+  ]
+ },
+ {
+  "id": "K23",
+  "case": 7,
+  "chapters": [
+   4,
+   8
+  ],
+  "quotes": [
+   "Gracias, tío Candil"
+  ],
+  "what": "Pilar llama «tío» a Candil antes de descubrir el parentesco (ch08).",
+  "is_error": true,
+  "paras": [
+   "c04p012"
+  ]
+ },
+ {
+  "id": "K24",
+  "case": 7,
+  "chapters": [
+   5,
+   1
+  ],
+  "quotes": [
+   "cuando la Hondonada sea de la niña",
+   "No lo sabe ni mi sombra"
+  ],
+  "what": "Amparo sabe que la Hondonada será de Pilar antes de abrirse el testamento secreto.",
+  "is_error": true,
+  "paras": [
+   "c05p005",
+   "c01p005"
+  ]
+ },
+ {
+  "id": "K25",
+  "case": 7,
+  "chapters": [
+   6,
+   5
+  ],
+  "quotes": [
+   "la acompaño en el sentimiento por lo de Eusebio"
+  ],
+  "what": "Carta escrita antes del granizo da el pésame por Eusebio, que aún vive y muere después.",
+  "is_error": true,
+  "paras": [
+   "c06p003"
+  ]
+ },
+ {
+  "id": "K26",
+  "case": 7,
+  "chapters": [
+   8
+  ],
+  "quotes": [
+   "Una cuna, ¿no lo ves?",
+   "decidida a no decírselo a nadie"
+  ],
+  "what": "Candil hace la cuna antes de que Pilar haya contado el embarazo.",
+  "is_error": true,
+  "paras": [
+   "c08p003",
+   "c08p001"
+  ]
+ },
+ {
+  "id": "K27",
+  "case": 7,
+  "chapters": [
+   9,
+   8
+  ],
+  "quotes": [
+   "que firme también tu hermano"
+  ],
+  "what": "Julián alude a que Candil es hermano de Amparo antes de la revelación, sin explicar cómo lo sabe.",
+  "is_error": true,
+  "paras": [
+   "c09p005"
+  ]
+ },
+ {
+  "id": "K28",
+  "case": 7,
+  "chapters": [
+   10
+  ],
+  "quotes": [
+   "No hace falta que me contés lo de los almendros",
+   "Nadie le había dicho todavía una palabra"
+  ],
+  "what": "Julián sabe el contenido del testamento sin que nadie se lo haya dicho.",
+  "is_error": true,
+  "paras": [
+   "c10p011",
+   "c10p011"
+  ]
+ },
+ {
+  "id": "K29",
+  "case": 7,
+  "chapters": [
+   4
+  ],
+  "quotes": [
+   "el telegrama pasó por sus manos un lunes"
+  ],
+  "what": "Parece que Candil adivina la llegada; lo sabe por su prima de la estafeta.",
+  "is_error": false,
+  "paras": [
+   "c04p001"
+  ]
+ },
+ {
+  "id": "K30",
+  "case": 7,
+  "chapters": [
+   1,
+   5
+  ],
+  "quotes": [
+   "se sabía cada cifra sin mirar el cuaderno",
+   "la había apuntado ella misma"
+  ],
+  "what": "Amparo conoce la deuda al céntimo porque lleva las cuentas.",
+  "is_error": false,
+  "paras": [
+   "c01p011",
+   "c05p002"
+  ]
+ },
+ {
+  "id": "K31",
+  "case": 7,
+  "chapters": [
+   4
+  ],
+  "quotes": [
+   "el tiro de la chimenea pasaba por detrás"
+  ],
+  "what": "Pilar sabe lo hablado en la cocina porque lo oye por el tiro de la chimenea.",
+  "is_error": false,
+  "paras": [
+   "c04p014"
+  ]
+ },
+ {
+  "id": "K32",
+  "case": 7,
+  "chapters": [
+   8
+  ],
+  "quotes": [
+   "Padre me lo dijo cuando hice los quince"
+  ],
+  "what": "Candil sabía desde los quince que era hijo de Baltasar: explica sus alusiones.",
+  "is_error": false,
+  "paras": [
+   "c08p013"
+  ]
+ },
+ {
+  "id": "K33",
+  "case": 8,
+  "chapters": [
+   4,
+   10
+  ],
+  "quotes": [
+   "la víspera de San Roque",
+   "Mi tío volvió una noche de finales de septiembre"
+  ],
+  "what": "Dos versiones del regreso de Julián (agosto en coche de línea / septiembre en taxi).",
+  "is_error": false,
+  "paras": [
+   "c04p002",
+   "c10p002"
+  ]
+ },
+ {
+  "id": "K34",
+  "case": 8,
+  "chapters": [
+   13,
+   14
+  ],
+  "quotes": [
+   "Si este es el final del libro, se acaba con ella",
+   "Si este es el final del libro, se acaba con su voz"
+  ],
+  "what": "Dos finales alternativos: la escritura quemada / la confesión grabada.",
+  "is_error": false,
+  "paras": [
+   "c13p011",
+   "c14p012"
+  ]
+ },
+ {
+  "id": "K35",
+  "case": 9,
+  "chapters": [
+   5
+  ],
+  "quotes": [
+   "de lo del molino, que fue peor y que ya he contado"
+  ],
+  "what": "Se da por contado lo del molino, que no aparece en ningún capítulo.",
+  "is_error": true,
+  "paras": [
+   "c05p012"
+  ]
+ },
+ {
+  "id": "K36",
+  "case": 9,
+  "chapters": [
+   7,
+   11,
+   14
+  ],
+  "quotes": [
+   "la tarde de Barbastro, de la que ya hablaré",
+   "En esa vida tampoco hace falta la tarde de Barbastro"
+  ],
+  "what": "La tarde de Barbastro se menciona dos veces y no se narra.",
+  "is_error": true,
+  "paras": [
+   "c07p003",
+   "c11p006"
+  ]
+ },
+ {
+  "id": "K37",
+  "case": 10,
+  "chapters": [
+   3,
+   6,
+   9
+  ],
+  "quotes": [
+   "campana nueva a la ermita",
+   "No he olvidado lo de la campana",
+   "La campana no salió en la conversación"
+  ],
+  "what": "La campana prometida por Julián no llega nunca.",
+  "is_error": true,
+  "paras": [
+   "c03p006",
+   "c06p005",
+   "c09p014"
+  ]
+ },
+ {
+  "id": "K38",
+  "case": 10,
+  "chapters": [
+   2,
+   7,
+   12
+  ],
+  "quotes": [
+   "Un día habrá que descargarla",
+   "La escopeta sigue encima de la chimenea"
+  ],
+  "what": "La escopeta cargada nunca se descarga ni se dispara.",
+  "is_error": true,
+  "paras": [
+   "c02p012",
+   "c12p007"
+  ]
+ },
+ {
+  "id": "K39",
+  "case": 10,
+  "chapters": [
+   3,
+   14
+  ],
+  "quotes": [
+   "para cuando Pilar tenga un hijo",
+   "Sigue cerrado."
+  ],
+  "what": "El sobre de Amparo nunca se abre pese a que Pilar tuvo un hijo.",
+  "is_error": true,
+  "paras": [
+   "c03p010",
+   "c14p013",
+   "c14p013"
+  ]
+ },
+ {
+  "id": "K40",
+  "case": 10,
+  "chapters": [
+   10,
+   13
+  ],
+  "quotes": [
+   "que traía cosida en el forro de la gabardina",
+   "qué llevaba cosido en el forro"
+  ],
+  "what": "Nunca se sabe qué llevaba cosido Julián en la gabardina.",
+  "is_error": true,
+  "paras": [
+   "c10p015",
+   "c13p002"
+  ]
+ },
+ {
+  "id": "K41",
+  "case": 10,
+  "chapters": [
+   5,
+   12
+  ],
+  "quotes": [
+   "¿dónde está la aventadora, Eusebio?"
+  ],
+  "what": "No se aclara qué fue del dinero ni de la aventadora de Eusebio.",
+  "is_error": true,
+  "paras": [
+   "c05p003"
+  ]
+ },
+ {
+  "id": "K42",
+  "case": 10,
+  "chapters": [
+   11
+  ],
+  "quotes": [
+   "todavía no me ha contestado"
+  ],
+  "what": "Felicitación sin respuesta (además a una persona imaginaria).",
+  "is_error": true,
+  "paras": [
+   "c11p012"
+  ]
+ },
+ {
+  "id": "K43",
+  "case": 10,
+  "chapters": [
+   4,
+   12
+  ],
+  "quotes": [
+   "Las traigo en primavera",
+   "no vinieron, ni aquella primavera ni ninguna"
+  ],
+  "what": "Celina y la niña anunciadas para primavera: se cierra años después (no vinieron).",
+  "is_error": false,
+  "paras": [
+   "c04p009",
+   "c12p006"
+  ]
+ },
+ {
+  "id": "K44",
+  "case": 10,
+  "chapters": [
+   1,
+   12
+  ],
+  "quotes": [
+   "sería para el primer hijo que yo tuviera",
+   "El reloj lo tiene mi padre"
+  ],
+  "what": "Resuelto: el reloj llega a Balta.",
+  "is_error": false,
+  "paras": [
+   "c01p010",
+   "c12p003"
+  ]
+ },
+ {
+  "id": "K45",
+  "case": 10,
+  "chapters": [
+   1,
+   12
+  ],
+  "quotes": [
+   "el cuarto de encima de la cuadra mientras viviera",
+   "Candil murió en el cuarto de encima de la cuadra"
+  ],
+  "what": "Resuelto: Candil conserva el cuarto hasta morir.",
+  "is_error": false,
+  "paras": [
+   "c01p006",
+   "c12p004"
+  ]
+ },
+ {
+  "id": "K46",
+  "case": 10,
+  "chapters": [
+   4,
+   12
+  ],
+  "quotes": [
+   "cuando floreciera sabríamos que ya era de aquí",
+   "Floreció el verano en que yo nací"
+  ],
+  "what": "Resuelto: el ceibo florece décadas después.",
+  "is_error": false,
+  "paras": [
+   "c04p007",
+   "c12p005"
+  ]
+ },
+ {
+  "id": "K47",
+  "case": 11,
+  "chapters": [
+   9
+  ],
+  "quotes": [
+   "Ramrio, que estaba delante"
+  ],
+  "what": "Errata: «Ramrio» por Ramiro.",
+  "is_error": true,
+  "paras": [
+   "c09p003"
+  ]
+ },
+ {
+  "id": "K48",
+  "case": 11,
+  "chapters": [
+   8
+  ],
+  "quotes": [
+   "Amapro, mi madre,"
+  ],
+  "what": "Errata: «Amapro» por Amparo.",
+  "is_error": true,
+  "paras": [
+   "c08p014"
+  ]
+ },
+ {
+  "id": "K49",
+  "case": 11,
+  "chapters": [
+   11
+  ],
+  "quotes": [
+   "ni Candíl que acompañarla"
+  ],
+  "what": "Grafía inconsistente: «Candíl» por Candil.",
+  "is_error": true,
+  "paras": [
+   "c11p006"
+  ]
+ },
+ {
+  "id": "K50",
+  "case": 12,
+  "chapters": [
+   10
+  ],
+  "quotes": [
+   "[Pilar, repasar: no sé si va esta"
+  ],
+  "what": "Nota de autora sin borrar sobre qué versión dejar.",
+  "is_error": true,
+  "paras": [
+   "c10p001"
+  ]
+ },
+ {
+  "id": "K51",
+  "case": 12,
+  "chapters": [
+   5
+  ],
+  "quotes": [
+   "[TODO: meter aquí lo que dijo el hombre"
+  ],
+  "what": "Nota TODO en el texto.",
+  "is_error": true,
+  "paras": [
+   "c05p011"
+  ]
+ },
+ {
+  "id": "K52",
+  "case": 12,
+  "chapters": [
+   9
+  ],
+  "quotes": [
+   "[REVISAR: ¿fue viernes?"
+  ],
+  "what": "Nota REVISAR sobre la fecha de la venta.",
+  "is_error": true,
+  "paras": [
+   "c09p011"
+  ]
+ },
+ {
+  "id": "K53",
+  "case": 12,
+  "chapters": [
+   14
+  ],
+  "quotes": [
+   "[XXX aquí falta contar lo de la tarde"
+  ],
+  "what": "Nota XXX: falta narrar la tarde de Barbastro.",
+  "is_error": true,
+  "paras": [
+   "c14p014"
+  ]
+ },
+ {
+  "id": "K54",
+  "case": 13,
+  "chapters": [
+   6
+  ],
+  "quotes": [
+   "Mi abuelo guardaba aquellas cartas en una caja",
+   "En el café acabaron llamando a mi tío"
+  ],
+  "what": "Párrafo de la caja de membrillo repetido casi igual en el mismo capítulo.",
+  "is_error": true,
+  "paras": [
+   "c06p008",
+   "c06p010",
+   "c06p008",
+   "c06p010"
+  ]
+ },
+ {
+  "id": "K55",
+  "case": 14,
+  "chapters": [
+   7
+  ],
+  "quotes": [
+   "Pensaba Ramiro que la muchacha tenía razón"
+  ],
+  "what": "Salto de la primera persona de Pilar a pensamientos de Ramiro.",
+  "is_error": true,
+  "paras": [
+   "c07p009"
+  ]
+ },
+ {
+  "id": "K56",
+  "case": 14,
+  "chapters": [
+   8
+  ],
+  "quotes": [
+   "he considerado siempre preferible conservar un techo"
+  ],
+  "what": "Candil habla de pronto en registro culto, impropio de él.",
+  "is_error": true,
+  "paras": [
+   "c08p013"
+  ]
+ },
+ {
+  "id": "K57",
+  "case": 14,
+  "chapters": [
+   1,
+   4,
+   10
+  ],
+  "quotes": [
+   "¡Ojo al parche! —soltó Candil",
+   "Che, la torre —dijo—"
+  ],
+  "what": "Rasgos de habla: «¡Ojo al parche!» de Candil, voseo de Julián tras volver.",
+  "is_error": false,
+  "paras": [
+   "c01p004",
+   "c04p003"
+  ]
+ },
+ {
+  "id": "K58",
+  "case": 14,
+  "chapters": [
+   12,
+   13
+  ],
+  "quotes": [
+   "Me llamo Nuria Soler",
+   "La última tarde que grabamos, mi abuela me pidió"
+  ],
+  "what": "Cambio intencionado de narradora: de Pilar a su nieta Nuria.",
+  "is_error": false,
+  "paras": [
+   "c12p001",
+   "c13p001",
+   "c14p001"
+  ]
+ },
+ {
+  "id": "K59",
+  "case": 15,
+  "chapters": [
+   2,
+   5
+  ],
+  "quotes": [
+   "Tenía los ojos verdes, unos ojos de gato",
+   "Levantó sus ojos negros, muy negros"
+  ],
+  "what": "Ojos de Eusebio: verdes en ch02, negros en ch05.",
+  "is_error": true,
+  "paras": [
+   "c02p007",
+   "c05p004"
+  ]
+ },
+ {
+  "id": "K60",
+  "case": 15,
+  "chapters": [
+   2,
+   9
+  ],
+  "quotes": [
+   "Le salían cuarenta y dos.",
+   "Los conté. Había cuarenta."
+  ],
+  "what": "Cuarenta y dos almendros frente a cuarenta tras la venta, sin explicación.",
+  "is_error": true,
+  "paras": [
+   "c02p002",
+   "c09p015"
+  ]
+ },
+ {
+  "id": "K61",
+  "case": 16,
+  "chapters": [
+   8
+  ],
+  "quotes": [
+   "anuncié en la mesa que estaba de dos meses",
+   "Balta nació en la vendimia del año siguiente"
+  ],
+  "what": "Embarazo imposible: dos meses en junio y parto en la vendimia del año siguiente (unos 17 meses).",
+  "is_error": true,
+  "paras": [
+   "c08p016",
+   "c08p016"
+  ]
+ },
+ {
+  "id": "K62",
+  "case": 17,
+  "chapters": [
+   11
+  ],
+  "quotes": [
+   "Me la sé tan bien que a veces tengo que pararme",
+   "En esa vida hay campana."
+  ],
+  "what": "Realidad alternativa imaginada (Julián no embarca): no son hechos.",
+  "is_error": false,
+  "paras": [
+   "c11p001",
+   "c11p004"
+  ]
+ },
+ {
+  "id": "K63",
+  "case": 17,
+  "chapters": [
+   11
+  ],
+  "quotes": [
+   "A mi prima Inés, por cierto, le mandé"
+  ],
+  "what": "Fuga entre realidades: la prima Inés, que solo existe en la vida imaginada, aparece como real.",
+  "is_error": true,
+  "paras": [
+   "c11p012"
+  ]
+ },
+ {
+  "id": "K64",
+  "case": 18,
+  "chapters": [
+   2,
+   8
+  ],
+  "quotes": [
+   "le mandó a buscar agua",
+   "se la hizo Dolores tirándolo contra la pared"
+  ],
+  "what": "La nota de Dolores reinterpreta la abolladura del reloj, el poyo, la higuera y la risa del abuelo.",
+  "is_error": false,
+  "paras": [
+   "c02p008",
+   "c08p009"
+  ]
+ },
+ {
+  "id": "K65",
+  "case": 18,
+  "chapters": [
+   1,
+   9,
+   12
+  ],
+  "quotes": [
+   "Yo nunca firmé un papel contra esa tierra",
+   "Vendedora: doña Pilar Lanuza Cebrián"
+  ],
+  "what": "Narradora no fiable: la escritura prueba que Pilar vendió la Hondonada ella misma.",
+  "is_error": false,
+  "paras": [
+   "c01p014",
+   "c12p009"
+  ]
+ },
+ {
+  "id": "K66",
+  "case": 18,
+  "chapters": [
+   9,
+   12
+  ],
+  "quotes": [
+   "usaba una tinta violeta que olía a vinagre",
+   "La escritura está ahí, once folios, tinta violeta"
+  ],
+  "what": "Indicio: Pilar recuerda la tinta y el borrón de un despacho al que dice no haber ido.",
+  "is_error": false,
+  "paras": [
+   "c09p012",
+   "c12p009"
+  ]
+ },
+ {
+  "id": "ORDER",
+  "case": "order",
+  "chapters": [
+   3,
+   2,
+   6,
+   5,
+   1,
+   4,
+   10,
+   7,
+   9,
+   8,
+   12,
+   13,
+   14,
+   11
+  ],
+  "quotes": [],
+  "what": "Orden de historia: ch03 (boda), ch02 (Pilar 9 años), ch06 (carta, primavera antes del granizo), ch05 (granizo, muerte de Eusebio), ch01 (testamento), ch04 = ch10 (versiones del regreso), ch07 (boda Ortal), ch09 (venta), ch08 (primavera siguiente y nacimiento de Balta), ch12 (Nuria, tras la muerte de Pilar); ch13 = ch14 (finales alternativos; narran la última tarde y la muerte de Pilar, anteriores a la visita al archivo de ch12). ch11 es hipotético, fuera de la línea temporal.",
+  "versions": [
+   [
+    4,
+    10
+   ]
+  ],
+  "alternative_endings": [
+   [
+    13,
+    14
+   ]
+  ],
+  "hypothetical": [
+   11
+  ],
+  "is_error": false,
+  "paras": []
+ }
+]

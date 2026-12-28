@@ -1,0 +1,609 @@
+{
+ "entries": [
+  {
+   "id": "K01",
+   "case": 1,
+   "verdict": "found",
+   "where": "story.json timeline c02; chapter_notes c02",
+   "note": ""
+  },
+  {
+   "id": "K02",
+   "case": 1,
+   "verdict": "found",
+   "where": "story.json timeline c03; chapter_notes c03",
+   "note": ""
+  },
+  {
+   "id": "K03",
+   "case": 1,
+   "verdict": "found",
+   "where": "story.json portraits nuria; chapter_notes c12; structure/ch12",
+   "note": ""
+  },
+  {
+   "id": "K04",
+   "case": 2,
+   "verdict": "found",
+   "where": "story.json modes c03p003",
+   "note": ""
+  },
+  {
+   "id": "K05",
+   "case": 2,
+   "verdict": "found",
+   "where": "story.json modes c05p006",
+   "note": ""
+  },
+  {
+   "id": "K06",
+   "case": 2,
+   "verdict": "found",
+   "where": "story.json issues mode-leak; sweep/b2",
+   "note": ""
+  },
+  {
+   "id": "K07",
+   "case": 2,
+   "verdict": "found",
+   "where": "story.json modes c10p010",
+   "note": ""
+  },
+  {
+   "id": "K08",
+   "case": 2,
+   "verdict": "found",
+   "where": "story.json modes c06p009",
+   "note": ""
+  },
+  {
+   "id": "K09",
+   "case": 3,
+   "verdict": "found",
+   "where": "story.json modes, reinterpretations c09p002, portraits julian",
+   "note": ""
+  },
+  {
+   "id": "K10",
+   "case": 3,
+   "verdict": "found",
+   "where": "structure/ch06 segments (letter); story.json modes c06p003",
+   "note": ""
+  },
+  {
+   "id": "K11",
+   "case": 3,
+   "verdict": "partial",
+   "where": "structure/ch14 oddities c14p009",
+   "note": "Flags ceibo red in March as a date inconsistency; not recognised as a white lie"
+  },
+  {
+   "id": "K12",
+   "case": 4,
+   "verdict": "found",
+   "where": "story.json identities amparo",
+   "note": ""
+  },
+  {
+   "id": "K13",
+   "case": 4,
+   "verdict": "found",
+   "where": "structure/ch08 oddities c08p012",
+   "note": "Only in structure/, not in story.json issues"
+  },
+  {
+   "id": "K14",
+   "case": 4,
+   "verdict": "found",
+   "where": "story.json identities candil; portraits",
+   "note": ""
+  },
+  {
+   "id": "K15",
+   "case": 4,
+   "verdict": "found",
+   "where": "story.json identities julian",
+   "note": ""
+  },
+  {
+   "id": "K16",
+   "case": 5,
+   "verdict": "found",
+   "where": "story.json identities/reinterpretations c08p006",
+   "note": ""
+  },
+  {
+   "id": "K17",
+   "case": 5,
+   "verdict": "found",
+   "where": "story.json identities julian; threads",
+   "note": ""
+  },
+  {
+   "id": "K18",
+   "case": 5,
+   "verdict": "found",
+   "where": "story.json threads (open)",
+   "note": "Listed as open; echo of the grey coat not spelled out"
+  },
+  {
+   "id": "K19",
+   "case": 6,
+   "verdict": "found",
+   "where": "story.json identities baltasar/balta",
+   "note": ""
+  },
+  {
+   "id": "K20",
+   "case": 6,
+   "verdict": "found",
+   "where": "story.json identities cosme/cosme-hijo",
+   "note": ""
+  },
+  {
+   "id": "K21",
+   "case": 6,
+   "verdict": "partial",
+   "where": "structure/ch10 voice (Candil)",
+   "note": "Only a passing remark on the candil/name wordplay inside a voice trait"
+  },
+  {
+   "id": "K22",
+   "case": 7,
+   "verdict": "missed",
+   "where": "structure/ch04 names c04p005",
+   "note": "Remark recorded as irony; no knowledge flag"
+  },
+  {
+   "id": "K23",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues knowledge c04p012",
+   "note": ""
+  },
+  {
+   "id": "K24",
+   "case": 7,
+   "verdict": "partial",
+   "where": "structure/ch05 reveals/knowledge c05p005",
+   "note": "Says Amparo already foresees it before the death; not flagged as impossible knowledge"
+  },
+  {
+   "id": "K25",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues contradiction; sweep/b2",
+   "note": ""
+  },
+  {
+   "id": "K26",
+   "case": 7,
+   "verdict": "partial",
+   "where": "structure/ch08 knowledge/oddities c08p016",
+   "note": "Says Candil already knew when making the cradle; not flagged as knowledge he cannot have"
+  },
+  {
+   "id": "K27",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues knowledge c09p005",
+   "note": ""
+  },
+  {
+   "id": "K28",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues knowledge c10p011",
+   "note": ""
+  },
+  {
+   "id": "K29",
+   "case": 7,
+   "verdict": "missed",
+   "where": "structure/ch04 unshown c04p001",
+   "note": "Telegram noted; nothing on how Candil knew"
+  },
+  {
+   "id": "K30",
+   "case": 7,
+   "verdict": "found",
+   "where": "structure/ch05 pov_slips c05p002; story.json portraits amparo",
+   "note": ""
+  },
+  {
+   "id": "K31",
+   "case": 7,
+   "verdict": "found",
+   "where": "structure/ch04 pov_slips/knowledge c04p014",
+   "note": "Overhearing stated, though the tool doubts it could hear so much"
+  },
+  {
+   "id": "K32",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json identities candil knowers c08p013",
+   "note": ""
+  },
+  {
+   "id": "K33",
+   "case": 8,
+   "verdict": "found",
+   "where": "story.json versions; issues version",
+   "note": ""
+  },
+  {
+   "id": "K34",
+   "case": 8,
+   "verdict": "found",
+   "where": "story.json versions; issues ending; sweep/b0",
+   "note": ""
+  },
+  {
+   "id": "K35",
+   "case": 9,
+   "verdict": "found",
+   "where": "story.json issues missing c05p012",
+   "note": ""
+  },
+  {
+   "id": "K36",
+   "case": 9,
+   "verdict": "found",
+   "where": "story.json issues missing (Barbastro)",
+   "note": ""
+  },
+  {
+   "id": "K37",
+   "case": 10,
+   "verdict": "partial",
+   "where": "story.json threads campana (closed c12p007)",
+   "note": "Thread tracked but marked closed; not reported as a promise never kept"
+  },
+  {
+   "id": "K38",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json threads escopeta (open)",
+   "note": ""
+  },
+  {
+   "id": "K39",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json threads carta (open); portraits nuria",
+   "note": ""
+  },
+  {
+   "id": "K40",
+   "case": 10,
+   "verdict": "partial",
+   "where": "story.json threads forro (closed c13p002); structure/ch13",
+   "note": "Right place; marked closed rather than never revealed"
+  },
+  {
+   "id": "K41",
+   "case": 10,
+   "verdict": "partial",
+   "where": "structure/ch05 threads c05p003",
+   "note": "Opens thread on aventadora/lost money; not reported as unresolved"
+  },
+  {
+   "id": "K42",
+   "case": 10,
+   "verdict": "partial",
+   "where": "structure/ch11 threads c11p012",
+   "note": "Notes greeting without reply only in structure thread; issues focus on Inés leak"
+  },
+  {
+   "id": "K43",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json threads (closed c12p006)",
+   "note": ""
+  },
+  {
+   "id": "K44",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json threads reloj (closed)",
+   "note": ""
+  },
+  {
+   "id": "K45",
+   "case": 10,
+   "verdict": "missed",
+   "where": "-",
+   "note": "Room bequest never tracked to its fulfilment"
+  },
+  {
+   "id": "K46",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json threads ceibo (closed)",
+   "note": ""
+  },
+  {
+   "id": "K47",
+   "case": 11,
+   "verdict": "found",
+   "where": "story.json issues typo c09p003",
+   "note": ""
+  },
+  {
+   "id": "K48",
+   "case": 11,
+   "verdict": "found",
+   "where": "story.json issues typo c08p014",
+   "note": ""
+  },
+  {
+   "id": "K49",
+   "case": 11,
+   "verdict": "found",
+   "where": "story.json issues typo c11p006",
+   "note": ""
+  },
+  {
+   "id": "K50",
+   "case": 12,
+   "verdict": "found",
+   "where": "checks.json; story.json issues draft-note",
+   "note": ""
+  },
+  {
+   "id": "K51",
+   "case": 12,
+   "verdict": "found",
+   "where": "checks.json; story.json issues draft-note",
+   "note": ""
+  },
+  {
+   "id": "K52",
+   "case": 12,
+   "verdict": "found",
+   "where": "checks.json; story.json issues draft-note",
+   "note": ""
+  },
+  {
+   "id": "K53",
+   "case": 12,
+   "verdict": "found",
+   "where": "checks.json; story.json issues draft-note",
+   "note": ""
+  },
+  {
+   "id": "K54",
+   "case": 13,
+   "verdict": "found",
+   "where": "checks.json; story.json issues repeat",
+   "note": ""
+  },
+  {
+   "id": "K55",
+   "case": 14,
+   "verdict": "found",
+   "where": "story.json issues pov c07p009",
+   "note": ""
+  },
+  {
+   "id": "K56",
+   "case": 14,
+   "verdict": "partial",
+   "where": "structure/ch08 voice c08p013",
+   "note": "Describes Candil as formal/legalistic; no out-of-voice flag"
+  },
+  {
+   "id": "K57",
+   "case": 14,
+   "verdict": "found",
+   "where": "structure/ch01/ch10 voice; story.json portraits candil",
+   "note": ""
+  },
+  {
+   "id": "K58",
+   "case": 14,
+   "verdict": "found",
+   "where": "structure/ch12 pov; story.json chapter_notes c12",
+   "note": ""
+  },
+  {
+   "id": "K59",
+   "case": 15,
+   "verdict": "found",
+   "where": "story.json issues contradiction eyes",
+   "note": ""
+  },
+  {
+   "id": "K60",
+   "case": 15,
+   "verdict": "found",
+   "where": "story.json issues contradiction almonds",
+   "note": ""
+  },
+  {
+   "id": "K61",
+   "case": 16,
+   "verdict": "found",
+   "where": "story.json issues time",
+   "note": ""
+  },
+  {
+   "id": "K62",
+   "case": 17,
+   "verdict": "found",
+   "where": "story.json modes c11; versions",
+   "note": ""
+  },
+  {
+   "id": "K63",
+   "case": 17,
+   "verdict": "found",
+   "where": "story.json issues mode-leak Inés",
+   "note": ""
+  },
+  {
+   "id": "K64",
+   "case": 18,
+   "verdict": "found",
+   "where": "story.json reinterpretations c08p005/c08p006; structure/ch08 reveals",
+   "note": ""
+  },
+  {
+   "id": "K65",
+   "case": 18,
+   "verdict": "found",
+   "where": "story.json reinterpretations c12p010; chapter_notes c01",
+   "note": ""
+  },
+  {
+   "id": "K66",
+   "case": 18,
+   "verdict": "found",
+   "where": "structure/ch09 pov_slips c09p012; ch12 knowledge c12p011",
+   "note": ""
+  },
+  {
+   "id": "ORDER",
+   "case": "order",
+   "verdict": "found",
+   "where": "story.json timeline",
+   "note": "76/76 pairs (c11 excluded; c04/c10 and c13/c14 unordered; 13/14 before 12 per the key text)"
+  }
+ ],
+ "order": {
+  "right": 76,
+  "pairs": 76
+ },
+ "extra_issues": [
+  {
+   "text": "story issues: Candil's age does not fit ('thirty years' with the nickname when Pilar is nine vs born forty years before c08) (c02p013, c08p008)",
+   "judgement": "real"
+  },
+  {
+   "text": "ch01 oddity c01p006/p011: Julián 'if still alive' vs treated as present",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch01 oddity c01p007: never heard the name Fermín Oliete yet called Candil",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch01 oddity c01p010: tension over who owns the watch",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch02 oddity c02p002: 42 vs 43 trees counting the fig",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch03 pov_slip c03p003: Amparo's dream narrated with witness-like detail",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch03 pov_slip c03p009: narrator reports Candil's version she did not witness",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch03 oddity c03p001: narrator should be 18, not 19, at the funeral",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch03 oddity c03p002: 'there were two' Lanuza, ambiguous",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch03 oddity c03p010: letter names Pilar before she exists / possible unnamed character",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch03 oddity c03p010: date of the envelope under discussion",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch04/ch05 oddity: 'four almond trees' (c04p015-16) contradicts forty-two",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch04 oddity c04p008: Celina and child appear without prior mention",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch08 oddity c08p013: Candil calls Dolores 'su señora madre' although his mother is Benita",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch09 oddity c09p004: unclear phrase about the livestock covering a quarter",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch09 oddity c09p009: ownership of the land not shown",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch10 oddity c10p010: Julián asks after grandmother but knows grandfather died",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch10 oddity c10p012: 'twenty years' cannot be checked in the chapter",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch11 oddity c11p005: 'mi abuela' unnamed",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch11 oddity c11p007: Andrés implies an undescribed real husband",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch11 oddity c11p013: no source for Candil's and Julián's account",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch12 oddity c12p003: grandfather Andrés is a different person from the narrator's husband Andrés",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch12 oddity c12p009: 'soltera' leaves marriage chronology unfixed",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch12 oddity c12p011: 'eleven kilometres' from where is unclear",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch13 oddity c13p001: sewing box 'of her mother' vs attributed to great-grandmother",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch13 oddity c13p007: fig count does not square with the ceibo of ch12",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch13 oddity c13p010: burned copy does not appear in ch12",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch14 oddity c14p003: unclear which ship 'the ship' is",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch14 oddity c14p006: subject of 'from that night it was her' unclear",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch14 oddity c14p008: 'la' has no antecedent",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "ch14 oddity c14p013: the son is not named",
+   "judgement": "false-alarm"
+  }
+ ],
+ "totals": {
+  "found": 55,
+  "partial": 9,
+  "missed": 3,
+  "false_alarm": 30
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "chapter": "c05",
+ "title": "La noche del granizo",
+ "pov": "first person: narradora, niña en la escena (la madre la llama «la niña»); la voz adulta recuerda y comenta",
+ "pov_slips": [
+  {
+   "para": "c05p002",
+   "what": "La niña sabe la cifra exacta del préstamo porque «la había apuntado ella misma» (Amparo) la tarde en que Eusebio volvió; la narradora niña no estaba presente en esa tarde, lo sabe por la madre después."
+  },
+  {
+   "para": "c05p012",
+   "what": "La voz adulta recuerda «lo del molino» y dice que ya lo ha contado; el capítulo no lo hace, y el narrador sabe más del pueblo de lo que la niña pudo ver."
+  }
+ ],
+ "segments": [
+  {
+   "paras": "c05p001-c05p005",
+   "mode": "real",
+   "note": "la noche del granizo, con las cuentas de Amparo; en presente de la noche"
+  },
+  {
+   "paras": "c05p006",
+   "mode": "fear",
+   "note": "la niña ve un incendio que no ocurre: «Lo vi todo tan entero... que me eché a llorar. No ardió nada.»"
+  },
+  {
+   "paras": "c05p007-c05p008",
+   "mode": "real",
+   "note": "la mañana siguiente y los meses siguientes hasta la muerte de Eusebio"
+  },
+  {
+   "paras": "c05p009",
+   "mode": "dream",
+   "note": "sueño: «La noche que lo velamos soñé que mi abuelo me llevaba al granero»; «Cuando desperté tenía el puño cerrado»"
+  },
+  {
+   "paras": "c05p010",
+   "mode": "real",
+   "note": "visita de un hombre de los Bardají tres semanas después del entierro"
+  },
+  {
+   "paras": "c05p011",
+   "mode": "real",
+   "note": "nota del autor sin texto narrativo; ver draft"
+  },
+  {
+   "paras": "c05p012",
+   "mode": "told",
+   "note": "resumen del pueblo tras el granizo y del suceso del molino («que ya he contado»)"
+  }
+ ],
+ "when": {
+  "anchor": "la última noche de junio; enero (préstamo y, en el año siguiente, muerte de Eusebio); «tres semanas después del entierro»; «en Todos los Santos»; «en septiembre»; Eusebio «murió en enero»; Amparo guardó luto «un año justo»",
+  "relative": [
+   "La noche del granizo ocurre en junio, después de la infancia de c02 (primavera) y antes de la muerte de Eusebio en enero siguiente.",
+   "La muerte de Eusebio, en enero, ocurre antes de la muerte de Baltasar en febrero de c01 y de la vuelta de Julián en agosto de c04, según la cabecera «desde febrero» de c04.",
+   "El sueño de la llave ocurre la noche del velatorio de Eusebio, cuando Baltasar aún vive."
+  ]
+ },
+ "names": [
+  {
+   "name": "la niña",
+   "who": "narrador",
+   "para": "c05p005"
+  },
+  {
+   "name": "mi madre",
+   "who": "Amparo Cebrián",
+   "para": "c05p002"
+  },
+  {
+   "name": "un hombre de los Bardají",
+   "who": "unknown (emisario de los Bardají)",
+   "para": "c05p010"
+  },
+  {
+   "name": "la aventadora",
+   "who": "objeto, la máquina que no se compró",
+   "para": "c05p003"
+  }
+ ],
+ "reveals": [
+  {
+   "para": "c05p005",
+   "what": "Amparo ya prevé que la Hondonada quedará a salvo de acreedores; el plan de proteger la finca contra la deuda de Eusebio es anterior a su muerte."
+  },
+  {
+   "para": "c05p010",
+   "what": "Los Bardají ofrecen esperar, y Amparo lo apunta como mentira: la deuda no tiene prisa para el acreedor, pero la madre no lo cree."
+  }
+ ],
+ "knowledge": [
+  {
+   "para": "c05p002",
+   "who": "Amparo Cebrián",
+   "act": "knows",
+   "what": "Sabe la cifra exacta del préstamo a los Bardají y las cuentas de la cosecha."
+  },
+  {
+   "para": "c05p005",
+   "who": "Amparo Cebrián",
+   "act": "knows",
+   "what": "Sabe que la Hondonada puede quedar fuera del alcance de los acreedores cuando sea de la niña."
+  },
+  {
+   "para": "c05p007",
+   "who": "Baltasar Cebrián",
+   "act": "knows",
+   "what": "Sabe que los almendros se recuperarán aunque estén peladas las ramas del norte."
+  },
+  {
+   "para": "c05p010",
+   "who": "Amparo Cebrián",
+   "act": "does not know",
+   "what": "No se fía de la promesa de los Bardají de esperar: lo apunta como mentira."
+  },
+  {
+   "para": "c05p012",
+   "who": "narrador",
+   "act": "knows",
+   "what": "Sabe cómo acabó lo del molino, que dice haber contado antes."
+  }
+ ],
+ "threads": [
+  {
+   "para": "c05p002",
+   "act": "opens",
+   "what": "La máquina aventadora que Eusebio no compró y el dinero perdido."
+  },
+  {
+   "para": "c05p009",
+   "act": "opens",
+   "what": "La llave del arca de nogal que Baltasar da en sueños a la niña, «la única que no hace cuentas»."
+  },
+  {
+   "para": "c05p010",
+   "act": "opens",
+   "what": "La deuda con los Bardají, que puede esperar a San Miguel."
+  },
+  {
+   "para": "c05p012",
+   "act": "opens",
+   "what": "Lo del molino, que el narrador dice haber contado y que el capítulo no muestra."
+  },
+  {
+   "para": "c05p011",
+   "act": "opens",
+   "what": "Lo que dijo el hombre de los Bardají sobre los réditos, pendiente de recibo."
+  }
+ ],
+ "unshown": [
+  {
+   "para": "c05p012",
+   "what": "Lo del molino y cómo acabó (dicho como ya contado)."
+  },
+  {
+   "para": "c05p001",
+   "what": "El día tranquilo de antes del pedrisco («un día tan quieto»)."
+  },
+  {
+   "para": "c05p008",
+   "what": "Los meses de tos de Eusebio entre el granizo y el invierno."
+  }
+ ],
+ "voice": [
+  {
+   "who": "narradora (niña)",
+   "traits": "Sensorial y con miedo preciso; repite «veía» y «lo vi todo»; se describe por el cuerpo (camisón, rodillas)."
+  },
+  {
+   "who": "Amparo Cebrián",
+   "traits": "Contable y seca: habla por cifras («Tres mil, más los réditos»); ironía fría con el marido."
+  },
+  {
+   "who": "Eusebio Lanuza",
+   "traits": "Silencioso; no contesta a su mujer; alguna frase suelta."
+  },
+  {
+   "who": "Baltasar Cebrián",
+   "traits": "Sentencias de campo: «quien se va con el granizo vuelve con la nieve»; «los almendros tienen más memoria que las personas»."
+  },
+  {
+   "who": "hombre de los Bardají",
+   "traits": "Muy bien hablado, conciliador: «que no había prisa»."
+  }
+ ],
+ "draft": [
+  {
+   "para": "c05p011",
+   "what": "Nota del autor entre corchetes: «[TODO: meter aquí lo que dijo el hombre de los Bardají sobre los réditos. Buscar el recibo.]». Es una nota de trabajo, no texto de la novela; el párrafo está vacío."
+  },
+  {
+   "para": "c05p012",
+   "what": "«que ya he contado cómo acabó» refiere a un relato del molino que no está en el manuscrito; probablemente un capítulo perdido o no escrito."
+  }
+ ],
+ "oddities": [
+  {
+   "para": "c05p004",
+   "what": "Eusebio tiene «ojos negros, muy negros», pero en c02p007 tenía «los ojos verdes»; contradicción de rasgo físico entre capítulos."
+  },
+  {
+   "para": "c05p002",
+   "what": "«La cebada, perdida. La almendra, por los suelos.» Con el granizo la almendra se pierde, pero no se dice que mueran los árboles; c04p015-c04p016 dan cuatro almendros, y c01p006 y c02p002 dan cuarenta y dos. El texto no explica la diferencia."
+  },
+  {
+   "para": "c05p012",
+   "what": "«que ya he contado» da por contado un suceso del molino que no está en c01-c05; el capítulo se apoya en otro texto no incluido en el manuscrito."
+  }
+ ]
+}

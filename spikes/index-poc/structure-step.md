@@ -26,6 +26,12 @@ Output one JSON object, nothing else:
  "draft": [{"para": "...", "what": "<writer's notes, a version marker, a sentence cut off, a typo, a repeated passage>"}],
  "oddities": [{"para": "...", "what": "<anything that looks like an error: wrong name, impossible time, a character who knows too much, a voice that changes>"}]}
 
+Knowledge: record every time a character shows they know a secret, a name, a past event
+or another character's plan (they say it, hint it or act on it), and every time one finds
+out. Threads: record as `opens` every promise, plan, appointment, debt, threat, question
+left unanswered, object described with care or person said to be coming; as `closes`
+only what this chapter shows settled.
+
 Dreams, fears and wishes: mark them even when the text does not say "dream" (a scene that
 ends with waking up, or that cannot be real). A chapter titled as a version or a final
 ("version 2", "alternative ending") is `alternate`.

@@ -1,0 +1,71 @@
+{"chapter": "c05", "title": "Aquel invierno",
+ "pov": "narrador en tercera persona, retrospectivo; ojos de Tobías en c05p002, c05p009 y c05p015",
+ "pov_slips": [
+   {"para": "c05p009", "what": "Tobías duerme en sus sacos, pero la conversación completa de Amalia y Remedios hasta el amanecer se le atribuye como lo que oyó («oyó trozos», después se detalla el contenido)"}
+ ],
+ "segments": [{"paras": "c05p001-c05p019", "mode": "told", "note": "relato retrospectivo en pasado, con un narrador que sabe lo que vino después («tardó años en entender»); no hay sueño ni carta completa; el sobre de c05p010 queda sin leer"}],
+ "when": {"anchor": "«Veinte años antes, en el invierno de 1979» (c05p001); «En la tercera» semana (c05p009); «Amalia murió en octubre» (c05p016); «Nieves llegó en 1988» (c05p017); «En enero de 1999» (c05p019)",
+          "relative": ["ocurre en 1979, durante la temporada de Puerto Calvo, y termina en enero de 1999, cuando llega la oferta de Evaristo; es anterior al presente del capítulo 4, porque en ese presente Nieves, Julián, Matías y Clara ya están en la compañía, y «Veinte años antes» fija el pasado respecto de la fecha de la oferta"]},
+ "names": [
+   {"name": "la Alcázar", "who": "unknown", "para": "c05p001"},
+   {"name": "el último mono", "who": "Tobías", "para": "c05p002"},
+   {"name": "el titular", "who": "unknown", "para": "c05p002"},
+   {"name": "Tobías", "who": "Tobías", "para": "c05p002"},
+   {"name": "don Evaristo Pombo", "who": "Evaristo Pombo", "para": "c05p003"},
+   {"name": "Amalia", "who": "Amalia Pombo, mujer de Evaristo, antes actriz", "para": "c05p003"},
+   {"name": "la niña", "who": "Inesita, de cuatro años (hija de Evaristo y Amalia, por contexto)", "para": "c05p004"},
+   {"name": "Inesita", "who": "Inesita, la niña de cuatro años", "para": "c05p005"},
+   {"name": "la señora", "who": "la madre de Inesita, Amalia por contexto (ambiguo)", "para": "c05p006"},
+   {"name": "la suegra", "who": "unknown", "para": "c05p007"},
+   {"name": "Remedios", "who": "Remedios", "para": "c05p007"},
+   {"name": "la directora", "who": "Remedios, que más tarde dirige la compañía", "para": "c05p018"},
+   {"name": "la viuda de Ribadesella", "who": "unknown", "para": "c05p002"},
+   {"name": "Nieves", "who": "Nieves, llegada en 1988", "para": "c05p017"},
+   {"name": "Julián, Matías y Clara", "who": "Julián, Matías y Clara, llegados mucho después", "para": "c05p017"},
+   {"name": "Evaristo Pombo", "who": "Evaristo Pombo", "para": "c05p019"}
+ ],
+ "reveals": [
+   {"para": "c05p009", "what": "Amalia está enferma («un médico en la capital», «los análisis no decían nada bueno») y Evaristo no consiente que vuelva a actuar; cambia cómo se leen la secrecía y las cuentas de Evaristo en el capítulo 4"},
+   {"para": "c05p010", "what": "el sobre de lacre verde con el nombre de Remedios es una carta de Amalia que Remedios debe abrir solo al volver a este teatro; explica el juramento y el neceser de Remedios"},
+   {"para": "c05p017", "what": "Remedios ha evitado Puerto Calvo durante años con excusas; cambia cómo se lee que la compañía venga ahora a este pueblo y su actitud en el capítulo 4"},
+   {"para": "c05p019", "what": "la oferta de enero de 1999 viene de Evaristo Pombo, el mismo que vendió el teatro (capítulo 4); Remedios la acepta con el sobre todavía cerrado"}
+ ],
+ "knowledge": [
+   {"para": "c05p009", "who": "Tobías", "act": "learns", "what": "que Amalia quiere volver a actuar, que Evaristo no lo consiente, que hay un médico en la capital y que los análisis no son buenos"},
+   {"para": "c05p009", "who": "Remedios", "act": "knows", "what": "que Amalia está enferma y que su marido no lo consiente; le sostiene la lámpara y habla con ella hasta el amanecer"},
+   {"para": "c05p009", "who": "don Evaristo Pombo", "act": "does not know", "what": "que Amalia rasgó el telón con una escalera y que lo remienda por la noche para que él no lo vea"},
+   {"para": "c05p010", "who": "Remedios", "act": "does not know", "what": "qué contiene el sobre que le da Amalia"},
+   {"para": "c05p015", "who": "Tobías", "act": "does not know", "what": "qué lleva la carta que Remedios le pregunta si sabría guardar sin abrir"},
+   {"para": "c05p016", "who": "Remedios", "act": "learns", "what": "que Amalia ha muerto en octubre, por una tarjeta con orla negra que llega con dos meses de retraso"},
+   {"para": "c05p017", "who": "Remedios", "act": "acts on", "what": "encuentra una excusa cada vez que alguien propone pasar por Puerto Calvo"},
+   {"para": "c05p018", "who": "Tobías", "act": "acts on", "what": "se queda en la compañía, aprende las cuentas y el aforo y reconoce el humor de la directora por sus pasos"},
+   {"para": "c05p019", "who": "Remedios", "act": "learns", "what": "que Evaristo Pombo le hace una oferta de tres líneas y una cifra"},
+   {"para": "c05p019", "who": "Remedios", "act": "acts on", "what": "toca el sobre a través del forro del neceser y pide a Tobías que confirme las fechas"}
+ ],
+ "threads": [
+   {"para": "c05p010", "act": "opens", "what": "el sobre cerrado con tres gotas de lacre verde, dirigido a Remedios, que debe abrirse al volver a este teatro"},
+   {"para": "c05p011", "act": "opens", "what": "el juramento de Remedios de no abrir el sobre hasta volver al teatro; Amalia dice que puede tardar"},
+   {"para": "c05p015", "act": "opens", "what": "la pregunta de Remedios a Tobías: si sería capaz de guardar una carta sin abrirla"},
+   {"para": "c05p016", "act": "closes", "what": "si Amalia volverá a actuar: muere en octubre"},
+   {"para": "c05p017", "act": "opens", "what": "Puerto Calvo, al que Remedios evita volver por años"},
+   {"para": "c05p018", "act": "closes", "what": "si Tobías se marcha de la compañía: se queda"},
+   {"para": "c05p019", "act": "opens", "what": "la oferta de Evaristo de enero de 1999 y las fechas por confirmar"}
+ ],
+ "unshown": [
+   {"para": "c05p010", "what": "lo que contiene el sobre de Amalia, que nadie lee en este capítulo"},
+   {"para": "c05p002", "what": "la marcha del titular con una viuda de Ribadesella, dicha solo de pasada"},
+   {"para": "c05p008", "what": "las diecinueve noches llenas de la sala, con los pescadores y las mujeres de la conservera"},
+   {"para": "c05p019", "what": "las tres líneas y la cifra de la oferta de Evaristo, sin texto"}
+ ],
+ "voice": [
+   {"who": "Amalia", "traits": "suplicante y autoritaria, frases cortas de mando: «No lo abras hasta que vuelvas a este teatro», «Júramelo», «Mejor»"},
+   {"who": "Remedios", "traits": "parca y cortante: «Puedo tardar.»; con ironía seca: «Ella dijo que así cualquiera»; jura con gesto, no con palabras largas"},
+   {"who": "Inesita", "traits": "niña insistente y mandona: «Sopla más fuerte, que la señora no se entera»"},
+   {"who": "Tobías", "traits": "advertencia afectuosa y sencilla: «Inesita, que te van a oír.»"}
+ ],
+ "draft": [],
+ "oddities": [
+   {"para": "c05p007", "what": "«la señora» y «la suegra» no están claras: por el contexto la señora parece ser la madre de la niña (Amalia), pero el texto no lo dice; la peluca blanca de la suegra no tiene dueña identificada"},
+   {"para": "c05p001", "what": "«Veinte años antes» no dice respecto de qué fecha, aunque c05p019 lo sitúa en 1999; el capítulo debe leerse contra la fecha del presente"}
+ ]
+}

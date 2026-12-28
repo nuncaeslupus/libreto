@@ -1,0 +1,72 @@
+{"chapter": "c06", "title": "Cartas de Rosario",
+ "pov": "first person: la narradora (sin nombre; adolescente al recordar las cartas, adulta al narrar)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c06p001-c06p002", "mode": "real", "note": "narración retrospectiva en primera persona; las cartas llegan dos veces al año"},
+  {"paras": "c06p003", "mode": "letter", "note": "carta del tío (el Pardal) al padre; se abre con 'Querido padre'"},
+  {"paras": "c06p004", "mode": "real", "note": "reacción del abuelo y del padre a la carta"},
+  {"paras": "c06p005", "mode": "letter", "note": "continúa la carta: 'El año que viene... pienso ir'"},
+  {"paras": "c06p006-c06p008", "mode": "real", "note": "medida de la espadaña, fotografía, reacciones familiares"},
+  {"paras": "c06p009", "mode": "imagined", "note": "la narradora se imagina el boulevard con moreras y a sí misma en un balcón; 'habría dicho' marca deseo y hecho hipotético"},
+  {"paras": "c06p010", "mode": "real", "note": "repite casi literal c06p008; ver draft"},
+  {"paras": "c06p011", "mode": "real", "note": "la madre y el dinero; cierre abierto"}
+ ],
+ "when": {"anchor": "'una primavera, fuera de su tiempo, la primavera anterior al granizo'; 'Yo tenía quince años'; 'en cuanto cumpliera los dieciocho'",
+          "relative": ["La carta de la primavera llega fuera de la temporada habitual (Navidad y Virgen de agosto), en la primavera anterior al granizo, cuando la narradora tiene quince años: el granizo es el punto de referencia temporal que da el texto.", "La carta habla de 'lo de Eusebio' como algo reciente, así que la carta es posterior a esa muerte o suceso (no concretado).", "El plan de estudiar en Huesca se sitúa en el futuro de la narradora, a los dieciocho años."]},
+ "names": [
+  {"name": "mi tío", "who": "el Pardal", "para": "c06p001"},
+  {"name": "el Pardal", "who": "el Pardal", "para": "c06p008"},
+  {"name": "el Marqués de los Mosaicos", "who": "el Pardal", "para": "c06p008"},
+  {"name": "el fundidor de campanas", "who": "el Pardal (apodo dicho por la madre, enfadada)", "para": "c06p008"},
+  {"name": "Querido padre (destinatario de la carta)", "who": "el abuelo (implicado: padre del Pardal)", "para": "c06p003"},
+  {"name": "mi padre", "who": "el padre de la narradora", "para": "c06p004"},
+  {"name": "mi madre", "who": "la madre de la narradora", "para": "c06p007"},
+  {"name": "la nena", "who": "unknown (hija de Celina, implicado)", "para": "c06p003"},
+  {"name": "Candil", "who": "un hombre de la casa (criado o jornalero, no especificado)", "para": "c06p006"},
+  {"name": "la de la villa", "who": "unknown (la practicanta que va en bicicleta)", "para": "c06p009"}
+ ],
+ "reveals": [
+  {"para": "c06p007", "what": "La fotografía muestra al tío fuera de la verja de su establecimiento, y la madre lo interpreta así: quizá no está dentro de lo suyo. Cambia cómo leer el 'Marqués de los Mosaicos' y la fábrica 'de maravilla'."}
+ ],
+ "knowledge": [
+  {"para": "c06p001", "who": "el abuelo", "act": "acts on", "what": "finge no interesarse por las cartas y pide que las lea la narradora"},
+  {"para": "c06p004", "who": "el abuelo", "act": "learns", "what": "el número de operarios (veintiocho) y su cálculo de la era"},
+  {"para": "c06p007", "who": "la madre de la narradora", "act": "knows", "what": "que el tío no está dentro de lo suyo sino fuera de la reja (lo deduce de la foto)"},
+  {"para": "c06p008", "who": "el abuelo", "act": "knows", "what": "el contenido de las cartas, que lee él mismo cuando hay visitas"},
+  {"para": "c06p009", "who": "la narradora", "act": "knows", "what": "el coste de la pensión en Huesca"},
+  {"para": "c06p011", "who": "la madre de la narradora", "act": "knows", "what": "de dinero: sabe la cifra que se ha de apuntar"}
+ ],
+ "threads": [
+  {"para": "c06p005", "act": "opens", "what": "el tío dice que irá el año que viene o el otro, visita prometida"},
+  {"para": "c06p005", "act": "opens", "what": "la campana con el nombre del tío, pendiente de fundir"},
+  {"para": "c06p005", "act": "opens", "what": "la medida del hueco de la espadaña pedida por carta"},
+  {"para": "c06p003", "act": "opens", "what": "lo de Eusebio: suceso sin explicar, con el pésame a Amparo"},
+  {"para": "c06p006", "act": "opens", "what": "si la medida llegó a mandarse (la narradora no lo sabe)"},
+  {"para": "c06p007", "act": "opens", "what": "la fotografía y la pregunta de si el tío está dentro o fuera de su establecimiento"},
+  {"para": "c06p009", "act": "opens", "what": "el plan de estudiar en Huesca y embarcar a los dieciocho años"},
+  {"para": "c06p011", "act": "opens", "what": "la cifra apuntada, que la madre dice mirar después"}
+ ],
+ "unshown": [
+  {"para": "c06p002", "what": "el granizo, referencia temporal ('la primavera anterior al granizo') no mostrada"},
+  {"para": "c06p003", "what": "lo de Eusebio, suceso al que se alude como ya conocido"},
+  {"para": "c06p005", "what": "'lo de la campana': el encargo anterior a la carta, no mostrado"},
+  {"para": "c06p009", "what": "'la de la villa', la practicanta, no presentada"},
+  {"para": "c06p011", "what": "la cifra que la madre pide apuntar, no mostrada"}
+ ],
+ "voice": [
+  {"who": "la narradora", "traits": "prosa retrospectiva de primera persona, frases sencillas y reflexivas; cita textual de la carta ('La copio tal como está'); recuerda lo que le imaginaba de niña"},
+  {"who": "el Pardal (en la carta)", "traits": "epistolar y formal con usted; fórmulas de cortesía ('al recibo de la presente'); orgullo por el negocio; tono campechano ('gracias a Dios y a mis brazos')"},
+  {"who": "el abuelo", "traits": "indirecto: no dice lo que quiere, lo sugiere ('me decía que se le habían cansado los ojos'); aritmético ('con veintiocho hombres')"},
+  {"who": "la madre", "traits": "sentencias secas e irónicas ('la gente que está delante de lo suyo no suele ponerse del lado de fuera de la reja'); apodos cuando se enfada"}
+ ],
+ "draft": [
+  {"para": "c06p010", "what": "pasaje repetido: c06p010 es casi idéntico a c06p008 (caja de membrillo, Marqués de los Mosaicos, el fundidor de campanas); posible duplicado de edición"},
+  {"para": "c06p005", "what": "la carta dentro de la narración cierra sin comillas de cierre al final del párrafo de la carta (continúa 'seguía la carta')"}
+ ],
+ "oddities": [
+  {"para": "c06p010", "what": "duplicado literal de c06p008 (salvo 'los ojos' por 'nada los ojos')"},
+  {"para": "c06p001", "what": "el abuelo dice que se le cansan los ojos y por eso lee la narradora"},
+  {"para": "c06p008", "what": "contradice c06p001: el abuelo lee él mismo las cartas 'sin que se le cansaran nada los ojos'"},
+  {"para": "c06p007", "what": "la foto dice 'Frente a mi establecimiento' pero el tío aparece fuera de la verja: la contradicción o la ironía es la clave del capítulo, no un error seguro"},
+  {"para": "c06p002", "what": "las cartas llegan 'fuera de su tiempo' (primavera), no en Navidad ni agosto: excepción marcada, no error"}
+ ]}

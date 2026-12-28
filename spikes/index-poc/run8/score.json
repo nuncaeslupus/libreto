@@ -1,0 +1,270 @@
+{
+ "entries": [
+  {
+   "id": "K01",
+   "case": 7,
+   "verdict": "found",
+   "where": "issues: contradiction",
+   "note": ""
+  },
+  {
+   "id": "K02",
+   "case": 7,
+   "verdict": "partial",
+   "where": "structure/ch03.json knowledge+threads (c03p014); not in issues",
+   "note": "Noted that Julián anticipates the disappearance, never raised as an error"
+  },
+  {
+   "id": "K03",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K04",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K05",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K06",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K07",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K08",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K09",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K10",
+   "case": 7,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K11",
+   "case": 7,
+   "verdict": "ok",
+   "where": "no issue reports it as an error",
+   "note": ""
+  },
+  {
+   "id": "K12",
+   "case": 7,
+   "verdict": "ok",
+   "where": "no issue reports it as an error",
+   "note": ""
+  },
+  {
+   "id": "K13",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": "Covered jointly with the pensión debt issue"
+  },
+  {
+   "id": "K14",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K15",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K16",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K17",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K18",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K19",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": "Covered jointly with the salary issue (pensión debt, trunk as pledge)"
+  },
+  {
+   "id": "K20",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K21",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K22",
+   "case": 10,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K23",
+   "case": 10,
+   "verdict": "ok",
+   "where": "no issue reports it as an error",
+   "note": ""
+  },
+  {
+   "id": "K24",
+   "case": 10,
+   "verdict": "ok",
+   "where": "no issue reports it as an error",
+   "note": ""
+  },
+  {
+   "id": "K25",
+   "case": 1,
+   "verdict": "found",
+   "where": "timeline, modes, chapter_notes",
+   "note": ""
+  },
+  {
+   "id": "K26",
+   "case": 2,
+   "verdict": "found",
+   "where": "modes (dream), timeline, chapter_notes",
+   "note": ""
+  },
+  {
+   "id": "K27",
+   "case": 4,
+   "verdict": "found",
+   "where": "identities",
+   "note": ""
+  },
+  {
+   "id": "K28",
+   "case": 5,
+   "verdict": "found",
+   "where": "identities, reinterpretations",
+   "note": ""
+  },
+  {
+   "id": "K29",
+   "case": 9,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K30",
+   "case": 11,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K31",
+   "case": 12,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K32",
+   "case": 13,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K33",
+   "case": 14,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K34",
+   "case": 15,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  },
+  {
+   "id": "K35",
+   "case": 16,
+   "verdict": "found",
+   "where": "story.json issues",
+   "note": ""
+  }
+ ],
+ "order": {
+  "right": 36,
+  "pairs": 36
+ },
+ "extra_issues": [
+  {
+   "text": "La carta de la señora de Burgos que preocupa a Julián no vuelve (c07p018)",
+   "judgement": "false-alarm"
+  },
+  {
+   "text": "La mirada pasa de Tobías a la cabeza de Matías (c01p005, pov)",
+   "judgement": "false-alarm"
+  }
+ ],
+ "totals": {
+  "found": 30,
+  "partial": 1,
+  "missed": 0,
+  "traps_flagged": 0,
+  "false_alarm": 2
+ }
+}

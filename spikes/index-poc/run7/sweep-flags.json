@@ -1,0 +1,66 @@
+[
+ {
+  "entity": "pilar",
+  "paras": [
+   "c13p001",
+   "c14p001"
+  ],
+  "what": "En la última tarde de grabación la abuela pide que apague el aparato (c13) y pide que no lo apague (c14): dos versiones del final",
+  "confidence": "medium",
+  "batch": "b0"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c08p016"
+  ],
+  "what": "En San Juan Pilar está de dos meses, pero Balta nace en la vendimia del año siguiente (un embarazo de más de un año)",
+  "confidence": "high",
+  "batch": "b1"
+ },
+ {
+  "entity": "tiempo-y-cifras",
+  "paras": [
+   "c01p006",
+   "c02p002",
+   "c09p015",
+   "c13p007"
+  ],
+  "what": "Los almendros de la Hondonada son cuarenta y dos, pero en diciembre, tras la venta, hay cuarenta, sin explicación",
+  "confidence": "medium",
+  "batch": "b1"
+ },
+ {
+  "entity": "eusebio",
+  "paras": [
+   "c02p007",
+   "c05p004"
+  ],
+  "what": "Eusebio tiene los ojos verdes en c02 y negros, muy negros, en c05",
+  "confidence": "high",
+  "batch": "b2"
+ },
+ {
+  "entity": "eusebio",
+  "paras": [
+   "c06p002",
+   "c06p003",
+   "c06p004",
+   "c05p008"
+  ],
+  "what": "La carta de la primavera anterior al granizo da el pésame por Eusebio, que aún vive (está en la mesa al leerla y muere en el enero posterior al granizo)",
+  "confidence": "high",
+  "batch": "b2"
+ },
+ {
+  "entity": "balta",
+  "paras": [
+   "c08p005",
+   "c13p012",
+   "c05p009"
+  ],
+  "what": "Pilar abre el arca con la llave que le dio el abuelo (que antes solo le daba en un sueño), pero Balta dice que el arca nunca tuvo llave y la llave no aparece",
+  "confidence": "medium",
+  "batch": "b2"
+ }
+]

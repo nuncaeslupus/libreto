@@ -1,0 +1,56 @@
+{"chapter": "c04", "title": "Vuelve el Pardal",
+ "pov": "first person: narrador (sin nombre propio), que espía desde su cuarto la conversación de la cocina",
+ "pov_slips": [
+  {"para": "c04p014", "what": "El narrador refiere lo que se dijo en la cocina desde su cuarto, con las voces «como un tubo»; el pasaje es posible, pero los detalles de la conversación son más de los que se oyen a esa distancia (la frase «la tierra se compraba por leguas»)."}
+ ],
+ "segments": [
+  {"paras": "c04p001-c04p018", "mode": "real", "note": "escena del regreso de Julián en agosto (víspera de San Roque), narrada en pasado sin marcas de sueño"}
+ ],
+ "when": {"anchor": "la víspera de San Roque (agosto); «desde febrero nadie ocupaba» la cabecera; «desde que vendimos las mulas»; Julián promete volver «en primavera»",
+          "relative": ["Ocurre después de la muerte de Baltasar (febrero, c01) y después de la venta de las mulas, que en c01 aún era futura.", "Ocurre antes de la primavera siguiente, cuando Julián dice que traerá a Celina y a la nena."]},
+ "names": [
+  {"name": "el Pardal", "who": "Julián", "para": "c04p002"},
+  {"name": "tío Candil", "who": "Fermín Oliete", "para": "c04p012"},
+  {"name": "la chica", "who": "narrador", "para": "c04p016"},
+  {"name": "la criatura", "who": "narrador", "para": "c04p017"},
+  {"name": "esa criatura", "who": "la nena (hija de Julián)", "para": "c04p009"},
+  {"name": "un sereno de almacén", "who": "Julián (dicho por Amparo, irónico)", "para": "c04p005"}
+ ],
+ "reveals": [
+  {"para": "c04p009", "what": "Julián tiene una familia en la Argentina, con Celina y una hija (la nena), de la que no se hablaba en c01 ni c03."},
+  {"para": "c04p016", "what": "Amparo dice que «los cuatro almendros son de la chica»; si la Hondonada tenía cuarenta y dos almendros (c01p006), esa cifra cambia; ver oddities."}
+ ],
+ "knowledge": [
+  {"para": "c04p014", "who": "narrador", "act": "learns", "what": "Que Julián viene a quedarse, que la legítima le parece poca y que en la Argentina la tierra se compra por leguas, escuchando desde su cuarto."},
+  {"para": "c04p010", "who": "Fermín Oliete", "act": "knows", "what": "Sabe que la navaja de nácar no sirve para injertar."},
+  {"para": "c04p011", "who": "Fermín Oliete", "act": "knows", "what": "Sabe que la escopeta sigue cargada."},
+  {"para": "c04p012", "who": "narrador", "act": "knows", "what": "Entiende que Candil ha preparado la correa del reloj."},
+  {"para": "c04p013", "who": "Fermín Oliete", "act": "does not know", "what": "Aunque podría sentarse a la mesa por el testamento, no lo hace; no está claro si lo ignora o lo rechaza."}
+ ],
+ "threads": [
+  {"para": "c04p007", "act": "opens", "what": "Las semillas de ceibo junto a la balsa: «cuando floreciera sabríamos que ya era de aquí otra vez»."},
+  {"para": "c04p009", "act": "opens", "what": "La llegada prometida de Celina y la nena en primavera."},
+  {"para": "c04p014", "act": "opens", "what": "El plan de Julián de comprar tierra en la Argentina y su rechazo de la legítima en dinero."},
+  {"para": "c04p011", "act": "opens", "what": "La escopeta cargada de la escena de c02 sigue en la chimenea."},
+  {"para": "c04p013", "act": "opens", "what": "La cabecera de la mesa, vacía desde febrero, ocupada ahora por Julián."},
+  {"para": "c04p018", "act": "opens", "what": "El narrador planta las semillas sola, antes de que nadie decida otra cosa."}
+ ],
+ "unshown": [
+  {"para": "c04p011", "what": "La venta de las mulas («desde que vendimos las mulas»), dada por hecha."},
+  {"para": "c04p013", "what": "La muerte de Baltasar en febrero, dada como punto de partida («desde febrero»)."},
+  {"para": "c04p001", "what": "El telegrama de Julián, que pasó por la estafeta; no se muestra."}
+ ],
+ "voice": [
+  {"who": "Julián (el Pardal)", "traits": "Habla con voseo y expresiones del Río de la Plata («Che», «Vos vas a ver»); exagerado y jovial, con juicios sobre el dinero («hay que pensar en grande»)."},
+  {"who": "Amparo Cebrián", "traits": "Corta e irónica: «A un sereno de almacén no le hace falta tanto equipaje»; defiende a la hija en frases breves."},
+  {"who": "Candil", "traits": "Mismo registro coloquial de c01 y c02; desprecia los regalos con ironía («era de señorito»)."},
+  {"who": "narrador", "traits": "Observa con detalle y sin adornar; se describe a sí misma como la «chica» que los adultos tratan como niña."}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c04p016", "what": "Amparo dice «los cuatro almendros son de la chica», pero en c01p006 y c02p002 la Hondonada tiene cuarenta y dos almendros que pasan al narrador. Es una contradicción de cifra entre capítulos; puede ser una errata, o un movimiento de Amparo que restringe lo que es de la hija, o un dato que cambió. Hay que anotarlo."},
+  {"para": "c04p015", "what": "Julián habla de «cuatro almendros» como si fueran todo lo que hay, igual que Amparo; ver la misma cifra en c04p016."},
+  {"para": "c04p013", "what": "«Desde febrero nadie ocupaba» la cabecera: la muerte de Baltasar se sitúa en febrero, como en c01p001; la fecha es coherente, pero el capítulo no dice el año."},
+  {"para": "c04p012", "what": "El narrador llama «tío Candil» a Fermín Oliete, pero en c01 y c02 no hay parentesco; es apelativo de cariño o un parentesco no dicho. Conviene anotarlo."},
+  {"para": "c04p008", "what": "Celina y la nena aparecen por primera vez, sin que c01 a c03 las mencionen; tampoco se dice si Julián se casó antes o después de embarcar (c03p007)."}
+ ]}

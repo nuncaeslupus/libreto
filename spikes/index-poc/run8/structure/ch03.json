@@ -1,0 +1,76 @@
+{"chapter": "c03", "title": "Primer ensayo",
+ "pov": "tercera persona: mirada de Tobías Ferrán desde la concha del apuntador, con alguna entrada en la mirada de Matías (c03p016)",
+ "pov_slips": [
+  {"para": "c03p016", "what": "entra en la historia de Matías: «no contaba nada de antes» y «se ponía de pie cada vez que un guardia cruzaba la plaza», que Tobías no puede ver ni deducir del todo"}
+ ],
+ "segments": [
+  {"paras": "c03p001-c03p031", "mode": "real", "note": "ensayo del martes, de las diez a las ocho, y la noche en la pensión; no hay marcas de sueño ni recuerdo; el fragmento de c03p017 es una nota del autor, no un modo narrativo"}
+ ],
+ "when": {"anchor": "«El martes» (c03p001, primer ensayo); «El sábado» (c03p010 y c03p011, estreno y tablas); «los viernes» (c03p030, pago de la conservera); «Aquella noche» (c03p031)",
+          "relative": ["El ensayo ocurre el martes, después de la llegada y de la noche de c02, y antes del estreno del sábado; las promesas de madera y de caja quedan a la espera de ese día."]},
+ "names": [
+  {"name": "Remedios", "who": "Remedios Alcázar", "para": "c03p002"},
+  {"name": "la directora", "who": "Remedios Alcázar", "para": "c03p007"},
+  {"name": "la suegra (personaje de la obra)", "who": "personaje de La viuda del farero, interpretado por Nieves", "para": "c03p007"},
+  {"name": "Nieves", "who": "Nieves Arce", "para": "c03p007"},
+  {"name": "Julián", "who": "Julián Ossorio", "para": "c03p003"},
+  {"name": "Clara", "who": "Clara Vidal", "para": "c03p006"},
+  {"name": "Matías", "who": "Matías", "para": "c03p008"},
+  {"name": "Lucía", "who": "Lucía", "para": "c03p018"},
+  {"name": "la costurera que ya no vive", "who": "unknown", "para": "c03p025"},
+  {"name": "un guardia", "who": "unknown", "para": "c03p016"}
+ ],
+ "reveals": [
+  {"para": "c03p025", "what": "el remiendo en forma de media luna, a la altura de la cabeza de un hombre en el telón, lo cosió una costurera que ya no vive, a quien Remedios considera mejor actriz que ella"}
+ ],
+ "knowledge": [
+  {"para": "c03p006", "who": "Tobías Ferrán", "act": "does not know", "what": "si Clara dice la verdad al decir que nunca había pisado un teatro: lo sospecha por lo rápido que aprende"},
+  {"para": "c03p007", "who": "Remedios Alcázar", "act": "knows", "what": "que Nieves se ríe aunque la saquen de espaldas; lo usa para humillarla"},
+  {"para": "c03p009", "who": "Matías", "act": "knows", "what": "que falta madera y que el almacén del puerto abre cuando quiere"},
+  {"para": "c03p013", "who": "Tobías Ferrán", "act": "knows", "what": "que él guarda la caja de la compañía en el camerino, bajo llave"},
+  {"para": "c03p014", "who": "Julián Ossorio", "act": "knows", "what": "que no tiene llave de la caja, y ya prevé que el dinero desaparezca"},
+  {"para": "c03p023", "who": "Julián Ossorio", "act": "learns", "what": "que la taquilla no da dinero: el libro de cuentas de Tobías está lleno de restas"},
+  {"para": "c03p028", "who": "Remedios Alcázar", "act": "knows", "what": "que estuvo en Puerto Calvo hace mucho tiempo, «antes de que tú supieras andar»"},
+  {"para": "c03p030", "who": "Nieves Arce", "act": "knows", "what": "que en la conservera pagan los viernes"},
+  {"para": "c03p031", "who": "Tobías Ferrán", "act": "knows", "what": "que la deuda de ochenta duros sigue pendiente, aunque la tacha de la servilleta"}
+ ],
+ "threads": [
+  {"para": "c03p008", "act": "opens", "what": "dos tablas desmontadas junto a la trampilla, con una silla como aviso; Matías espera madera"},
+  {"para": "c03p010", "act": "opens", "what": "Remedios fija el plazo de la trampilla: «El sábado»"},
+  {"para": "c03p011", "act": "opens", "what": "Matías repite «el sábado está», una promesa sin madera"},
+  {"para": "c03p013", "act": "opens", "what": "la caja de la compañía, guardada por Tobías bajo llave, con el dinero del sábado"},
+  {"para": "c03p014", "act": "opens", "what": "Julián adelanta la desaparición de dinero: «que conste que yo no tengo llave»"},
+  {"para": "c03p016", "act": "opens", "what": "el pasado de Matías, que no cuenta nada, y su miedo a los guardias"},
+  {"para": "c03p017", "act": "opens", "what": "nota del autor sobre si el barco correo sale martes o miércoles, pendiente de revisar con lo escrito en el cap. 4"},
+  {"para": "c03p023", "act": "opens", "what": "Julián pide adelantos de la taquilla y Tobías no puede dárselos"},
+  {"para": "c03p024", "act": "opens", "what": "el telón granate con un remiendo en forma de media luna a la altura de una cabeza de hombre"},
+  {"para": "c03p026", "act": "opens", "what": "Clara pregunta cuándo estuvo Remedios en Puerto Calvo; Remedios no responde con precisión"},
+  {"para": "c03p029", "act": "opens", "what": "Clara no cree a Remedios («Seguro»)"},
+  {"para": "c03p031", "act": "opens", "what": "siete candilejas fundidas por reemplazar; la deuda de ochenta duros tachada pero no pagada"},
+  {"para": "c03p023", "act": "closes", "what": "el libro de cuentas muestra que la compañía no tiene dinero para adelantar a Julián"}
+ ],
+ "unshown": [
+  {"para": "c03p007", "what": "las veces anteriores en que la compañía ya había resuelto la escena de la suegra con una peluca y con Nieves de espaldas"},
+  {"para": "c03p016", "what": "lo que Matías hizo antes de entrar en la compañía el verano anterior: nunca se cuenta"},
+  {"para": "c03p025", "what": "la costurera del remiendo, que nadie nombra y que ya no vive"},
+  {"para": "c03p028", "what": "la estancia de Remedios en Puerto Calvo, «hace mucho», que no se muestra"},
+  {"para": "c03p001", "what": "que la obra La viuda del farero se ha representado más de doscientas veces, pero sin salir redonda"}
+ ],
+ "voice": [
+  {"who": "Remedios Alcázar", "traits": "sin levantar la voz para el ensayo; frases de corrección breve («Pues actúa», «Ayuda mirando», «Fuera los cocos»); cierra con mandatos"},
+  {"who": "Julián Ossorio", "traits": "hablador sobre el dinero; con ironía de cómico («Vengo de tres horas de sopa de ajo»); se queja de que nunca tiene dinero"},
+  {"who": "Matías", "traits": "seco, sin ganas de reír («se rió sin ganas»); corto, de oficio («Falta madera»)"},
+  {"who": "Nieves Arce", "traits": "irónica y de respuesta rápida («en otra compañía ya le habrían pagado»)"},
+  {"who": "Clara Vidal", "traits": "seca, con sarcasmo cortante («Seguro», y cierra el libreto de un golpe)"},
+  {"who": "Tobías Ferrán", "traits": "pocas palabras, ordenadas (de su oficio: «La caja la guardo yo»)"},
+  {"who": "Lucía", "traits": "defensiva y menuda («Es para ayudar»); se explica en vez de callar"}
+ ],
+ "draft": [
+  {"para": "c03p017", "what": "nota del autor entre corchetes: «[revisar: ¿el barco correo sale martes o miércoles? mirar lo que puse en el cap. 4]»; es una duda de dato y una remisión a un capítulo 4 que no está en esta versión"}
+ ],
+ "oddities": [
+  {"para": "c03p028", "what": "Remedios dice que estuvo en Puerto Calvo «antes de que tú supieras andar», lo que supone que Clara vivió aquí de niña; Clara dijo en c01p024 que el teatro era más pequeño de lo que se imaginaba, y en c03p006 que nunca había pisado un teatro"},
+  {"para": "c03p025", "what": "el remiendo lo cosió «una mujer que ya no vive», que se llamaba costurera; Nieves es ahora la sastra de la compañía, y no se dice si esa costurera tiene que ver con ella"},
+  {"para": "c03p023", "what": "el libro de cuentas se describe «todo en restas», pero el dinero de la taquilla del sábado no ha entrado aún: la frase es coherente, pero su sentido exacto no se aclara"}
+ ]
+}

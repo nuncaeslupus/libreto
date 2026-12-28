@@ -1,0 +1,79 @@
+{"chapter": "c04", "title": "La nota",
+ "pov": "tercera persona, centrada en Tobías (pensamientos suyos en c04p006, c04p011 y c04p024)",
+ "pov_slips": [],
+ "segments": [{"paras": "c04p001-c04p024", "mode": "real", "note": "todo el capítulo es presente de hechos; no hay sueño ni recuerdo; la nota de c04p006 aparece dentro de una escena real"}],
+ "when": {"anchor": "«El miércoles» (c04p001); «Mañana a las doce, en el faro» (c04p008, c04p010) fija el jueves; «ayer» (c04p013); «una renta de cuatro días» (c04p011)",
+          "relative": ["ocurre el miércoles, antes de la cita del jueves a las doce (c04p008); «ayer» (c04p013) es el martes, cuando Julián y Clara estuvieron juntos en el muelle; el temporal, la caída de los postes y el corte de carretera (c04p016 a c04p020) son del miércoles por la tarde y dejan el pueblo aislado antes de la cita"]},
+ "names": [
+   {"name": "señorito Ossorio", "who": "Julián Ossorio", "para": "c04p001"},
+   {"name": "la señora Baeza", "who": "la señora Baeza, patrona de la pensión", "para": "c04p001"},
+   {"name": "la patrona", "who": "la señora Baeza, patrona de la pensión", "para": "c04p005"},
+   {"name": "Julián", "who": "Julián Ossorio", "para": "c04p002"},
+   {"name": "mi hermana", "who": "hermana de Julián, sin nombre", "para": "c04p003"},
+   {"name": "mi madre", "who": "madre de Julián, ingresada esa madrugada", "para": "c04p003"},
+   {"name": "Remedios", "who": "Remedios, compañera de la compañía", "para": "c04p004"},
+   {"name": "Nieves", "who": "Nieves, compañera de la compañía", "para": "c04p005"},
+   {"name": "Tobías", "who": "Tobías", "para": "c04p006"},
+   {"name": "don Evaristo", "who": "don Evaristo", "para": "c04p007"},
+   {"name": "la Clarita", "who": "Clara, nombre de cariño en boca de Nieves", "para": "c04p013"},
+   {"name": "Clara", "who": "Clara", "para": "c04p015"},
+   {"name": "Matías", "who": "Matías, del equipo del teatro (con martillo)", "para": "c04p016"},
+   {"name": "el marinero", "who": "papel que Julián interpreta en la obra, implícito por el sombrero y la escena", "para": "c04p015"},
+   {"name": "la chica", "who": "Lucía", "para": "c04p022"},
+   {"name": "Lucía", "who": "Lucía, que pregunta si se suspende la función", "para": "c04p022"},
+   {"name": "los de la conservera", "who": "unknown", "para": "c04p011"}
+ ],
+ "reveals": [
+   {"para": "c04p013", "what": "Julián y Clara se besaron en la punta del muelle el día anterior; cambia cómo se leen la llamada de su hermana (c04p002-c04p003), la tristeza de Julián en el ensayo y el dedo de Clara quieto en c04p015"},
+   {"para": "c04p011", "what": "don Evaristo acaba de vender el teatro a los de la conservera; la «renta de cuatro días» que Tobías toma por un asunto menor es, en realidad, la venta de su propio teatro"}
+ ],
+ "knowledge": [
+   {"para": "c04p002", "who": "Julián", "act": "learns", "what": "su madre ha sido ingresada, por una llamada de su hermana"},
+   {"para": "c04p005", "who": "Tobías", "act": "learns", "what": "que la señora Baeza piensa cobrar por el uso del teléfono (lo deduce de la cara de la patrona)"},
+   {"para": "c04p006", "who": "Tobías", "act": "learns", "what": "que alguien le ha dejado una amenaza escrita: SI SE LEVANTA EL TELÓN, ARDE EL TEATRO"},
+   {"para": "c04p006", "who": "Tobías", "act": "does not know", "what": "quién escribe la nota; decide callar hasta saberlo"},
+   {"para": "c04p008", "who": "don Evaristo", "act": "knows", "what": "algo que quiere enseñar a Tobías y que no puede mostrar en el teatro"},
+   {"para": "c04p011", "who": "Tobías", "act": "knows", "what": "que Evaristo acaba de vender el teatro a la conservera"},
+   {"para": "c04p013", "who": "Nieves", "act": "knows", "what": "que Julián besuqueaba a Clara en el muelle el día anterior"},
+   {"para": "c04p015", "who": "Remedios", "act": "knows", "what": "la escena del marinero de memoria, sin libreto"},
+   {"para": "c04p017", "who": "Matías", "act": "knows", "what": "que el correo no sale, por la sirena del puerto"},
+   {"para": "c04p019", "who": "Matías", "act": "knows", "what": "el código de las sirenas de la costa: tres toques es puerto cerrado"},
+   {"para": "c04p021", "who": "señora Baeza", "act": "knows", "what": "que la riada de otros años dejó el pueblo cinco días sin teléfono ni carretera"},
+   {"para": "c04p022", "who": "Lucía", "act": "learns", "what": "que no se suspende nada por el temporal"},
+   {"para": "c04p024", "who": "Tobías", "act": "acts on", "what": "guarda el dinero de las entradas anticipadas en la caja de hojalata, la cierra con la llave pequeña y la deja en el armario del camerino"}
+ ],
+ "threads": [
+   {"para": "c04p004", "act": "opens", "what": "Julián no tiene dinero para el billete de tren; espera al estreno para viajar a ver a su madre"},
+   {"para": "c04p006", "act": "opens", "what": "la nota con la amenaza: quién la escribió y si es una broma"},
+   {"para": "c04p008", "act": "opens", "what": "cita de Evaristo mañana a las doce en el faro, con algo que enseñar"},
+   {"para": "c04p009", "act": "opens", "what": "la pregunta de Tobías, «¿Es por el alquiler?», sin respuesta"},
+   {"para": "c04p017", "act": "opens", "what": "el correo no sale, ni mañana; los envíos quedan suspendidos"},
+   {"para": "c04p020", "act": "opens", "what": "el pueblo sin teléfono ni carretera: cuánto durará el aislamiento"},
+   {"para": "c04p021", "act": "opens", "what": "la riada de otros años duró cinco días; queda por saber si esta también"},
+   {"para": "c04p023", "act": "opens", "what": "una vela a un palmo del telón, que Tobías aparta tres veces"},
+   {"para": "c04p024", "act": "opens", "what": "las cuentas: el dinero de las entradas no basta para pagar a Nieves, a la Baeza y las bombillas"},
+   {"para": "c04p019", "act": "closes", "what": "cómo sabe Matías que el correo no sale: las tres sirenas"},
+   {"para": "c04p020", "act": "closes", "what": "la predicción de Matías: el temporal entró antes de que terminaran"},
+   {"para": "c04p022", "act": "closes", "what": "la pregunta de Lucía: nada se suspende"}
+ ],
+ "unshown": [
+   {"para": "c04p003", "what": "la madre de Julián ya ingresada esa madrugada, por un problema de pulmón, contado solo de oídas"},
+   {"para": "c04p011", "what": "la venta del teatro de Evaristo a la conservera, ya cerrada antes de este día"},
+   {"para": "c04p013", "what": "Julián besuqueando a Clara en la punta del muelle, el día anterior, como se te veía ayer"},
+   {"para": "c04p021", "what": "la riada del año de la inundación, con cinco días sin teléfono ni carretera"},
+   {"para": "c04p022", "what": "la historia de la compañía Almenara: inundaciones, un gobernador de cuerpo presente y la gira de Toro con las almejas"}
+ ],
+ "voice": [
+   {"who": "Nieves", "traits": "coloquial y burlón, con tuteo y expresiones populares: «Alegra esa cara», «besuqueando a la Clarita», «que ayer bien contento se te veía»"},
+   {"who": "Julián", "traits": "habla poco y con frases cortas; repite palabras sueltas al teléfono («cuándo», «en qué sala»)"},
+   {"who": "Tobías", "traits": "seco y directo al preguntar: «¿Es por el alquiler?»; en sus pensamientos, irónico y calculador"},
+   {"who": "don Evaristo", "traits": "imperativo y hermético: «Tengo que enseñarle una cosa. Aquí no.»; mira a los dos lados al hablar"},
+   {"who": "señora Baeza", "traits": "habladora y sentenciosa, con refranes de pensión: «como en el año de la riada»; comentarios sobre la gente"},
+   {"who": "Matías", "traits": "marinero, sentencioso y breve: «Tres toques es puerto cerrado... no se mueve ni Dios»"},
+   {"who": "Remedios", "traits": "no habla en la escena; se expresa recitando el papel con voz de marinero, sin libreto"}
+ ],
+ "draft": [
+   {"para": "c04p004", "what": "«Remdios» escrito así una vez; en el resto del capítulo (c04p015) es «Remedios»"}
+ ],
+ "oddities": []
+}

@@ -1,0 +1,85 @@
+{
+ "chapter": "c09",
+ "title": "El domingo",
+ "pov": "tercera persona, desde Tobías (apuntador)",
+ "pov_slips": [
+  {"para": "c09p017", "what": "dice lo que Julián lleva en el bolsillo (dos cartas para su hermana), algo que Tobías no puede ver"},
+  {"para": "c09p022", "what": "dice que Evaristo, desde el escenario, reconoce la letra del sobre: una percepción que Tobías no comparte"},
+  {"para": "c09p027", "what": "da el motivo interior de Remedios («había que salir de aquel pueblo y todavía no tenían con qué»)"}
+ ],
+ "segments": [
+  {"paras": "c09p001-c09p028", "mode": "real", "note": "domingo por la mañana y mediodía, la víspera del lunes; sin marca de sueño, recuerdo ni deseo. Solo el lapso de c09p028 (Tobías no recuerda adónde ir) no es un hecho narrado"}
+ ],
+ "when": {
+  "anchor": "«El domingo amaneció sin viento» (c09p001); «Hoy es hoy» (c09p002); «Esta noche» (c09p003-c09p004); «Mañana» (c09p010); «A las once» (c09p012); «El lunes» (c09p015); «las doce menos cinco» (c09p028); «la función de la tarde» (c09p027)",
+  "relative": [
+   "ocurre el domingo, después del estreno del sábado («Con lo de anoche», c09p020) y antes del lunes que Remedios fija para pagar",
+   "el puente ya se está levantando (c09p001): se acerca la apertura que en c07p018 se temía por la policía"
+  ]
+ },
+ "names": [
+  {"name": "señora Baeza", "who": "la señora Baeza, la patrona de la pensión (la llaman «la Baeza» en c09p020 y «la patrona» en c09p011)", "para": "c09p001"},
+  {"name": "Matías", "who": "Matías, el carpintero", "para": "c09p005"},
+  {"name": "el carpintero", "who": "Matías", "para": "c09p006"},
+  {"name": "un señor", "who": "unknown (para quien Matías abría cajas)", "para": "c09p008"},
+  {"name": "Lucía", "who": "Lucía, la que vende entradas y recoge la recaudación", "para": "c09p011"},
+  {"name": "Remedios", "who": "Remedios, la actriz principal", "para": "c09p012"},
+  {"name": "Nieves", "who": "Nieves, la sastra", "para": "c09p018"},
+  {"name": "Julián", "who": "Julián, actor", "para": "c09p017"},
+  {"name": "padre", "who": "Evaristo", "para": "c09p017"},
+  {"name": "Inés", "who": "Inés (la muchacha que en c07 aparece como Clara y en c08 llama Evaristo Inés)", "para": "c09p017"},
+  {"name": "la muchacha nueva", "who": "Inés (la misma que en c08)", "para": "c09p018"},
+  {"name": "su hermana", "who": "unknown (destinataria de las dos cartas de Julián)", "para": "c09p017"}
+ ],
+ "reveals": [
+  {"para": "c09p008", "what": "Matías estuvo cuatro años en el penal de Burgos por abrir cajas para otro; cambia cómo se leen su silencio y su «No fui yo» de c09p006 y de c07p016."},
+  {"para": "c09p022", "what": "Remedios guarda un sobre amarillo sellado con su nombre; Evaristo reconoce la letra. Lleva sin abrirse unos veinte años (c09p026): puede relacionarse con Evaristo o con Inés, pero el texto no lo dice."}
+ ],
+ "knowledge": [
+  {"para": "c09p008", "who": "Tobías", "act": "learns", "what": "que Matías estuvo cuatro años en el penal de Burgos por abrir cajas"},
+  {"para": "c09p008", "who": "Matías", "act": "knows", "what": "que abre cajas y que dejó cerrada la de Tobías (la tuya la dejé)"},
+  {"para": "c09p011", "who": "Tobías", "act": "knows", "what": "lo que dio la recaudación de la noche anterior: para media sastra, o la patrona y cuatro de nueve billetes de autobús"},
+  {"para": "c09p018", "who": "Nieves", "act": "knows", "what": "que Inés soplaba y que cobra o puede cobrar: le dice que aprenda a cobrar antes que a soplar"},
+  {"para": "c09p022", "who": "Evaristo", "act": "knows", "what": "de quién es la letra del sobre amarillo"},
+  {"para": "c09p024", "who": "Remedios", "act": "knows", "what": "que el sobre es suyo"},
+  {"para": "c09p026", "who": "Remedios", "act": "does not know", "what": "lo que dice la carta: no la ha abierto en veinte años"},
+  {"para": "c09p011", "who": "Tobías", "act": "acts on", "what": "pone las bombillas primero en sus cuentas, por tenerlas ya pagadas"}
+ ],
+ "threads": [
+  {"para": "c09p004", "act": "opens", "what": "el baúl que estará en el cuarto de la señora Baeza esta noche"},
+  {"para": "c09p009", "act": "opens", "what": "Tobías quiere pedir perdón a Matías y no lo dice"},
+  {"para": "c09p010", "act": "opens", "what": "mañana abre el almacén (Matías)"},
+  {"para": "c09p011", "act": "closes", "what": "el gasto de las bombillas: ya estaban pagadas"},
+  {"para": "c09p014", "act": "opens", "what": "el pago a Lucía: Remedios había dicho «el domingo» y luego «el lunes»"},
+  {"para": "c09p017", "act": "opens", "what": "las dos cartas de Julián para su hermana, sin salir porque no ha pasado el correo"},
+  {"para": "c09p018", "act": "opens", "what": "si Inés se queda en la compañía: «se lo pensaría», sin decir cuál de las dos cosas"},
+  {"para": "c09p020", "act": "opens", "what": "el reparto del dinero de anoche: la mitad a Nieves, o a la Baeza y el viaje"},
+  {"para": "c09p022", "act": "opens", "what": "el sobre amarillo sellado con tres gotas de lacre verde: qué dice"},
+  {"para": "c09p027", "act": "opens", "what": "la salida del pueblo, que exige dinero que no tienen"}
+ ],
+ "unshown": [
+  {"para": "c09p004", "what": "el baúl ya mencionado antes en la casa de la señora Baeza"},
+  {"para": "c09p008", "what": "lo que Tobías dijo y que Matías llama «lo dicho» (no aparece aquí)"},
+  {"para": "c09p010", "what": "el almacén que Matías abre cada mañana, ya conocido"},
+  {"para": "c09p011", "what": "los nueve billetes de autobús que hacen falta, ya contados antes"},
+  {"para": "c09p014", "what": "la promesa de Remedios de pagar el domingo, dicha antes"},
+  {"para": "c09p017", "what": "la correspondencia de Julián con su hermana, de la que ya se habló"},
+  {"para": "c09p022", "what": "el sobre sellado recibido hace unos veinte años"}
+ ],
+ "voice": [
+  {"who": "Matías", "traits": "seco y reticente con «—No fui yo» y «—Ya»; cuando confiesa, habla en frases largas y con juramento («Juré que la primera que viera cerrada la dejaba cerrada»)"},
+  {"who": "señora Baeza", "traits": "breve y categórica: «—Hoy es hoy.»; «—Esta noche el baúl ya puede estar en mi cuarto.»"},
+  {"who": "Remedios", "traits": "autoritaria y maternal con las jóvenes («—Hoy no, hija. Hoy no oigo ni las campanas.»); cortante con el dinero («—Luego lo vemos.»; «—Eso es mío.»)"},
+  {"who": "Lucía", "traits": "formal y firme con Remedios («—Usted dijo el domingo.»); sin cambiar de tono aunque la despachen"},
+  {"who": "Tobías", "traits": "práctico en el dinero: «—Con lo de anoche se le paga a Nieves la mitad. O a la Baeza y el viaje.»"},
+  {"who": "Nieves", "traits": "mordaz y con consejos secos a la muchacha nueva: «aprendiera a cobrar antes que a soplar»"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c09p008", "what": "Matías dice «Tú lo dijiste» y «la tuya la dejé», pero en el capítulo no se muestra qué acusó Tobías ni qué dejó cerrado Matías: la frase queda ambigua"},
+  {"para": "c09p011", "what": "las bombillas «ya estaban pagadas», pero en c07p004 se cambiaron por cuatro invitaciones de palco; no se trataba de un pago en dinero"},
+  {"para": "c09p011", "what": "«para media sastra» es una expresión poco clara: el texto no dice si se refiere al salario de Nieves"},
+  {"para": "c09p022", "what": "«¿Eso es de ella?» no dice a quién se refiere «ella» (Inés, Nieves o la muchacha que trajo el sobre)"},
+  {"para": "c09p018", "what": "Nieves llama «muchacha nueva» a Inés, «aunque nueva no era»: la llamada es ambigua y no aclara desde cuándo está en la compañía"}
+ ]
+}
