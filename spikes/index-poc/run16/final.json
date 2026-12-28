@@ -1,0 +1,255 @@
+{
+ "issues": [
+  {
+   "kind": "knowledge",
+   "importance": "high",
+   "paras": [
+    "c21p023",
+    "c23p003"
+   ],
+   "flags": [],
+   "what": "Agnes fragt, ob Heinrich Craner noch ledig ist, obwohl sie schon seine Verlobungsanzeige erhalten hat.",
+   "why": "c21p023: Anzeige der Verlobung mit Fräulein Grünhagen samt Brief; c23p003 (Herbst, nach c21p028, da sie Mariannes Schwangerschaft kennt): „Ob Heinrich Craner wohl noch ledig ist, möchte ich gern wissen“. Falls Verdrängung oder Verwirrung gemeint ist, sollte der Text es andeuten."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c05p007",
+    "c05p015",
+    "c17p009"
+   ],
+   "flags": [
+    "b6#0",
+    "b7#1",
+    "k1#1"
+   ],
+   "what": "Heinrich ist einmal der Bruder, dann nur ein Neffe von Julies Vormund.",
+   "why": "c05p015: „dann sind Sie der Bruder von Onkel Wilhelm!“ (ebenso c16p001 „von seinem Bruder“); c17p009: „nur ein Neffe ihres Vormunds“. Julie war bei der Vorstellung dabei."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c02p061",
+    "c12p029"
+   ],
+   "flags": [
+    "b1#0"
+   ],
+   "what": "Agnes ist erst sechsundzwanzig, später dreiundzwanzig.",
+   "why": "c02p061: „Ich bin jetzt sechsundzwanzig Jahre“; c12p029: „Mit deinen dreiundzwanzig Jahren“."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c21p018",
+    "c34p015",
+    "c06p079",
+    "c12p031"
+   ],
+   "flags": [
+    "b1#1",
+    "b4#1",
+    "b7#0"
+   ],
+   "what": "Marianne heißt „die älteste der vier Schwestern“, obwohl Agnes die Älteste ist.",
+   "why": "c21p018: „Die Älteste von Hellweges“ ist Agnes; c06p079 nennt Marianne die dritte Tochter; c34p015: „Als die älteste der vier Schwestern fühlte Marianne …“. Falls nur die älteste Lebende im Gespräch oder die Verheiratete gemeint ist, muss das gesagt werden."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c01p049",
+    "c34p012"
+   ],
+   "flags": [
+    "b10#0",
+    "b2#0",
+    "k2#0"
+   ],
+   "what": "Die Raupe von Mamas Sarg trug Marianne hinaus, Evelyn schreibt es Julie zu.",
+   "why": "c01p049: „Marianne erhob sich … trug sie in den Garten“; c34p012: „wie Julie damals die haarige Raupe … in den Garten trug?“"
+  },
+  {
+   "kind": "contradiction",
+   "importance": "high",
+   "paras": [
+    "c06p079",
+    "c13p006"
+   ],
+   "flags": [
+    "b4#0"
+   ],
+   "what": "Zwei verschiedene Verlobungstage: 5. August und 3. Juni.",
+   "why": "c06p079: „am 5. August nach der Schule … verlobt“; c13p006: „Den Tag ihrer Verlobung, den dritten Juni“."
+  },
+  {
+   "kind": "time",
+   "importance": "medium",
+   "paras": [
+    "c21p028",
+    "c23p004",
+    "c32p030"
+   ],
+   "flags": [
+    "b5#0"
+   ],
+   "what": "Mariannes Kind wird zu Weihnachten erwartet, ist aber erst im März geboren.",
+   "why": "c21p028 und c23p004: „um Weihnachten“; c32p030: „Im März ist sie ja auf die Welt gekommen“. Drei Monate Abweichung ohne Erklärung."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c05p028",
+    "c05p042",
+    "c08p012",
+    "c16p003"
+   ],
+   "flags": [
+    "b6#1"
+   ],
+   "what": "Heinrich kommt aus Südafrika, dann ist von seinen Jahren in China die Rede.",
+   "why": "c05p042: Kapstadt; c08p012: Schlachtfelder Südafrikas; c16p003: „Die Jahre in China“. China kommt sonst nicht vor."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c20p007",
+    "c19p009",
+    "c05p024"
+   ],
+   "flags": [
+    "b8#0"
+   ],
+   "what": "„Ihr seid ja Ihrer fünf Schwestern“ passt weder zu den vier Hellweges noch zu den zwei Stockmann-Kindern.",
+   "why": "c05p024: „vier Schwestern“; c20p007 folgt auf „Sehen Sie meine Kinder an!“, c19p009/c19p010 nennen Martha und Johannes. Auch der Sprecher ist unklar."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c12p008",
+    "c22p003",
+    "c22p006"
+   ],
+   "flags": [
+    "b10#2"
+   ],
+   "what": "Sophies daheimgebliebenes Kind heißt Rena, dann Nora.",
+   "why": "c22p003: „Rena durfte ihre Stunden nicht versäumen“; c22p006: „ihrer kleinen Nora, die daheim beim Vater geblieben war“."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c16p001",
+    "c26p054"
+   ],
+   "flags": [
+    "b11#0",
+    "b2#1"
+   ],
+   "what": "Julies Pension liegt am Nollendorfplatz, dann am Savignyplatz.",
+   "why": "c16p001 und c26p054; ein Umzug wird nirgends erwähnt, die Mitbewohnerinnen sind dieselben."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "medium",
+   "paras": [
+    "c02p020",
+    "c15p039"
+   ],
+   "flags": [
+    "b11#1"
+   ],
+   "what": "Die Tante Bassemann heißt Laura, dann Thekla.",
+   "why": "c02p020 „Tante Laura“ (Fräulein Bassemann); c15p039 „Fräulein Thekla Bassemann, die Tante der Schwestern“. Falls zwei Tanten gemeint sind, sollte das deutlich werden."
+  },
+  {
+   "kind": "knowledge",
+   "importance": "medium",
+   "paras": [
+    "c10p008",
+    "c13p020"
+   ],
+   "flags": [
+    "k1#0"
+   ],
+   "what": "Beim Tischgespräch weiß jemand (vermutlich Julie), dass Agnes ihren Doktor am Moor selbst fortgeschickt hat.",
+   "why": "Die Begegnung am Moor hatten nur Agnes und Craner; keine Szene zeigt, wie die Schwestern davon erfahren. Der Sprecher in c13p020 ist zudem nicht genannt."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c05p029",
+    "c21p028"
+   ],
+   "flags": [
+    "b4#2"
+   ],
+   "what": "Mariannes Abneigung gegen Ärzte und Karbol wird zur Vorliebe „von jeher“.",
+   "why": "c05p029: „Abneigung gegen alle Ärzte“; c21p028: „von jeher besonders gern gehabt“. Wahrscheinlich Ironie; bitte bestätigen."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c07p008",
+    "c14p007"
+   ],
+   "flags": [
+    "b10#1"
+   ],
+   "what": "Das Marie-Grubbe-Buch ist grün, später rot.",
+   "why": "c07p008: „dieses grüne Buch“; c14p007: „das rote Buch von Marie Grubbe“. Prüfen, ob es dasselbe Buch ist."
+  },
+  {
+   "kind": "contradiction",
+   "importance": "low",
+   "paras": [
+    "c27p052",
+    "c31p011"
+   ],
+   "flags": [
+    "b11#2"
+   ],
+   "what": "Hektor ist als Kindheitshund gestorben, im Elternhaus läuft aber der alte Hektor herum.",
+   "why": "c27p052: „vom Hektor, der dann gestorben war“ (Haus der Großeltern); c31p011: „der alte Hektor“. Falls zwei Hunde, ist das unmarkiert."
+  },
+  {
+   "kind": "thread",
+   "importance": "low",
+   "paras": [
+    "c34p015"
+   ],
+   "flags": [],
+   "what": "Die Frage der Taufe des Kindes bleibt offen.",
+   "why": "c34p015: Marianne soll vermitteln; danach ist von einer Taufe nicht mehr die Rede."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c31p001"
+   ],
+   "flags": [],
+   "what": "„lehrte Julie nach Hause zurück“ statt „kehrte“.",
+   "why": "c31p001."
+  },
+  {
+   "kind": "typo",
+   "importance": "low",
+   "paras": [
+    "c15p001"
+   ],
+   "flags": [],
+   "what": "„Damm hatte sie“ vermutlich statt „Dann“ oder „Darum“.",
+   "why": "c15p001."
+  }
+ ]
+}

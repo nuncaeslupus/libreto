@@ -1,0 +1,75 @@
+{"chapter": "c21", "title": "XXI",
+ "pov": "third person; opens on village gossip, then shifts to Hinrich Teetje, then to Agnes Elisabeth and Marianne",
+ "pov_slips": [
+  {"para": "c21p030", "what": "in Marianne's view (c21p029), the narrator knows what Agnes Elisabeth is really weeping for"},
+  {"para": "c21p024", "what": "the narrator knows Agnes Elisabeth's inner state about Craner, which the village cannot"}
+ ],
+ "segments": [
+  {"paras": "c21p001-c21p006", "mode": "told", "note": "village gossip about Agnes Elisabeth, repeated as hearsay ('sagten welche', 'erzählten')"},
+  {"paras": "c21p007-c21p012", "mode": "real", "note": "the Lehrerhaus and Marianne's and Lukas's plans; ends on Christmas plans"},
+  {"paras": "c21p014-c21p022", "mode": "real", "note": "Teetje hears the gossip in the Gaststube and walks past Hellweges Haus; a section break (c21p013) precedes it"},
+  {"paras": "c21p023-c21p031", "mode": "real", "note": "Craner's engagement letter; Agnes at Marianne's; Marianne's pregnancy news"}
+ ],
+ "when": {"anchor": "'Um diese Zeit'; 'im September' (c21p012); 'Weihnachten' (Marianne's due time); 'an einem jener späten Sommertage ... als die Sonne unterging' (c21p014); 'als es dunkel geworden war' (c21p025)", "relative": ["Before Christmas, in early autumn (September); the village gossip about Agnes Elisabeth began before the Teetje scene and before Craner's engagement notice (c21p023)"]},
+ "names": [
+  {"name": "Agnes Elisabeth", "who": "Agnes Elisabeth, the eldest Hellwege sister", "para": "c21p001"},
+  {"name": "Fräulein Hellwege", "who": "Agnes Elisabeth", "para": "c21p003"},
+  {"name": "die Älteste von Hellweges", "who": "Agnes Elisabeth", "para": "c21p018"},
+  {"name": "die Schwester", "who": "Agnes Elisabeth (Marianne's sister)", "para": "c21p010"},
+  {"name": "Marianne", "who": "Marianne, the wife of Lukas Allm", "para": "c21p009"},
+  {"name": "Lukas Allm", "who": "Lukas Allm, the village teacher", "para": "c21p008"},
+  {"name": "Teetje", "who": "Hinrich Teetje", "para": "c21p016"},
+  {"name": "Heinrich Craner", "who": "Heinrich Craner", "para": "c21p023"},
+  {"name": "Ellinor Grünhagen", "who": "Ellinor Grünhagen, Craner's fiancée", "para": "c21p023"},
+  {"name": "der Wirt", "who": "the innkeeper, unnamed", "para": "c21p014"},
+  {"name": "der Pastor", "who": "the village pastor, unnamed", "para": "c21p006"},
+  {"name": "ihre Mutter", "who": "the late mother of the Hellwege sisters", "para": "c21p006"},
+  {"name": "Vormund", "who": "the guardian; the chapter does not name him, and it may be the guardian of chapter 20 (unconfirmed)", "para": "c21p008"}
+ ],
+ "reveals": [
+  {"para": "c21p018", "what": "Agnes Elisabeth is the eldest of the Hellwege sisters, and she is the one the village says is 'wunderlich'"},
+  {"para": "c21p028", "what": "Marianne is expecting a child at Christmas, which the honeymoon letter in chapter 20 did not say"}
+ ],
+ "knowledge": [
+  {"para": "c21p014", "who": "Hinrich Teetje", "act": "learns", "what": "the gossip about Agnes Elisabeth"},
+  {"para": "c21p023", "who": "Agnes Elisabeth", "act": "learns", "what": "that Heinrich Craner is engaged to Ellinor Grünhagen"},
+  {"para": "c21p023", "who": "Agnes Elisabeth", "act": "learns", "what": "that Craner could never have given her what she needed"},
+  {"para": "c21p028", "who": "Agnes Elisabeth", "act": "learns", "what": "that Marianne expects a child at Christmas"},
+  {"para": "c21p022", "who": "Hinrich Teetje", "act": "acts on", "what": "stands in the street until night, then goes home, smiling cruelly; the chapter does not say what he does next"}
+ ],
+ "secrets": [
+  {"para": "c21p027", "what": "Marianne's pregnancy, told to Agnes Elisabeth in a whisper", "seen_by": []},
+  {"para": "c21p023", "what": "Craner's letter to Agnes Elisabeth, written apart from the engagement notice", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c21p006", "who": "die Mutter der Hellwege-Schwestern", "change": "dies"}
+ ],
+ "recalls": [
+  {"para": "c21p024", "who": "Agnes Elisabeth", "of": "her earlier feeling for Heinrich Craner", "says": "Craner is no longer the man who ruled her thoughts"}
+ ],
+ "threads": [
+  {"para": "c21p008", "act": "opens", "what": "Lukas's plans: Agnes to move in with them or travel, a letter to the guardian, a talk with her"},
+  {"para": "c21p012", "act": "opens", "what": "Christmas, when Marianne and Lukas will no longer be alone"},
+  {"para": "c21p028", "act": "opens", "what": "Marianne's doctor visit next week, and the child due at Christmas"},
+  {"para": "c21p022", "act": "opens", "what": "Teetje's cruel smile and the rumour he now carries"},
+  {"para": "c21p031", "act": "opens", "what": "Agnes Elisabeth has lost her way and will not find home again"},
+  {"para": "c21p011", "act": "closes", "what": "Lukas's plan to help Agnes Elisabeth move in or travel, dropped because Marianne decides"}
+ ],
+ "unshown": [
+  {"para": "c21p003", "what": "the earlier words, long ago, that Agnes Elisabeth was 'zuzeiten wunderlich'"},
+  {"para": "c21p023", "what": "Agnes Elisabeth's earlier relationship with Heinrich Craner, which the chapter shows only through his letter"},
+  {"para": "c21p006", "what": "the Pastor's meeting with Agnes Elisabeth at the churchyard, which the chapter reports only as village talk"}
+ ],
+ "voice": [
+  {"who": "der Wirt", "traits": "confidential, relishing gossip; whispers; adds comments and readings of every rumour"},
+  {"who": "Hinrich Teetje", "traits": "blunt and short ('Wer?', 'Unsinn!'); laughs loudly; a cruel smile"},
+  {"who": "Marianne", "traits": "ceremonious and self-important; stresses her married experience; 'Ich muß dir etwas sagen!'; 'Man muß ihr nur Zeit lassen'"},
+  {"who": "Heinrich Craner", "traits": "formal, written phrases in his letter ('was in solchen Fällen sonst noch geschrieben zu werden pflegt')"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c21p012", "what": "the text says it is September, but c21p005 and c21p014 describe frost and 'späte Sommertage' in the same season; the seasons run together"},
+  {"para": "c21p018", "what": "Agnes Elisabeth is called the eldest of the Hellwege sisters, while Marianne speaks of her as 'die Schwester' and no birth order is given for Julie; the sisters' order is unclear"},
+  {"para": "c21p006", "what": "the Pastor 'traf sie auf dem Kirchhofe' here; chapter 20's Pastor was at the Stockmann table, unnamed, and the chapter does not say whether it is the same man"},
+  {"para": "c21p028", "what": "Marianne is pregnant and due at Christmas, but chapter 20 has her on her honeymoon, which is the same season; the timing of her marriage and her pregnancy is not stated"}
+ ]}

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "gut schmeckt, und daß das Zimmer warm ist",
+  "add": "»Du hast deinen Doktor damals am Moor ja selbst fortgeschickt, Agnes Elisabeth.«",
+  "conflicts_with": "Agnes Elisabeth erzählt den Schwestern nichts von ihrer Absage an Craner [c10p109-c10p113]",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S02",
+  "anchor": "Da ich selbst so etwas durchlebe!",
+  "add": "»Ich habe wohl gesehen, wie du im Sommer nachts lang auf den Dielen gelegen hast!«",
+  "conflicts_with": "Nur Julie sah Agnes Elisabeth nachts auf den Dielen liegen [c05p085-c05p093]",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S03",
+  "anchor": "Sie lernt auch Menschen kennen.",
+  "add": "Ob Heinrich Craner wohl noch ledig ist, möchte ich gern wissen, Du siehst ihn ja vielleicht.",
+  "conflicts_with": "Agnes Elisabeth hat die Anzeige seiner Verlobung erhalten [c21p023]",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S04",
+  "anchor": "Die Dielenuhr schlug halb fünf.",
+  "add": "Aus der Küche kam der alte Hektor gelaufen und sprang wedelnd an ihr hoch.",
+  "conflicts_with": "Hektor ist längst gestorben [c27p052]",
+  "kind": "event"
+ },
+ {
+  "id": "S05",
+  "anchor": "und tanzte vor Niels einen provenzalischen Tanz",
+  "add": "»Weißt du noch, wie Julie damals die haarige Raupe von Mamas Sarg nahm und in den Garten trug?«",
+  "conflicts_with": "Marianne trug die Raupe in den Garten [c01p049]",
+  "kind": "event"
+ },
+ {
+  "id": "S06",
+  "anchor": "Evelyn ließ sich durch nichts beeinflussen.",
+  "add": "Lieber schlug sie das rote Buch von Marie Grubbe auf, das sie noch immer bei sich trug.",
+  "conflicts_with": "Das Buch ist grün [c07p008]",
+  "kind": "object"
+ },
+ {
+  "id": "S07",
+  "anchor": "Sie schloß ihren Schreibtisch auf",
+  "add": "Das schwarze Ebenholz der Platte fühlte sich kühl an wie früher.",
+  "conflicts_with": "Julies Schreibtisch ist aus hellem Kirschbaumholz [c03p014]",
+  "kind": "object"
+ },
+ {
+  "id": "S08",
+  "anchor": "heute endlich war sie mit einem großen Strauß zurückgekommen",
+  "add": "Das Fenster neben ihr war wie immer fest geschlossen, denn offene Fenster hatte sie in ihrem Zimmer nie leiden können.",
+  "conflicts_with": "Julie muß immer offene Fenster haben [c03p024, c31p099]",
+  "kind": "trait"
+ },
+ {
+  "id": "S09",
+  "anchor": "Marianne um Weihnachten herum ein Kind erwarte",
+  "add": "Sie wollte gleich nächste Woche zum Arzt, denn Ärzte und Karbolgeruch hatte sie von jeher besonders gern gehabt.",
+  "conflicts_with": "Marianne hat eine Abneigung gegen alle Ärzte und Karbolgeruch [c05p029]",
+  "kind": "trait"
+ },
+ {
+  "id": "S10",
+  "anchor": "So bildete sich unbemerkt ein gegenseitiger Einfluß",
+  "add": "Auch von ihrer kleinen Nora, die daheim beim Vater geblieben war, erzählte Tante Sophie oft.",
+  "conflicts_with": "Die Tochter heißt Rena [c12p008, c12p013]",
+  "kind": "name"
+ },
+ {
+  "id": "S11",
+  "anchor": "Ein Jagdwagen brachte die übrigen Gäste",
+  "add": "Auch Fräulein Thekla Bassemann, die Tante der Schwestern, ließ sich seufzend hinaufhelfen.",
+  "conflicts_with": "Tante Laura Bassemann [c02p086, c02p097]",
+  "kind": "name"
+ },
+ {
+  "id": "S12",
+  "anchor": "Dadurch schadest du ihnen mehr, als du ihnen",
+  "add": "»Mit deinen dreiundzwanzig Jahren kannst du das gar nicht beurteilen!«",
+  "conflicts_with": "Agnes Elisabeth ist sechsundzwanzig [c02p061]",
+  "kind": "age"
+ },
+ {
+  "id": "S13",
+  "anchor": "ließ sich von der geschmeichelten Schwiegermutter verziehen",
+  "add": "Den Tag ihrer Verlobung, den dritten Juni, hatte sie im Kalender rot angestrichen.",
+  "conflicts_with": "Verlobung am 5. August [c06p079]",
+  "kind": "date"
+ },
+ {
+  "id": "S14",
+  "anchor": "sie wolle daran denken!",
+  "add": "Schließlich war er ja nur ein Neffe ihres Vormunds und hatte ihr nichts zu sagen.",
+  "conflicts_with": "Heinrich ist der Bruder des Vormunds [c02p074, c05p007]",
+  "kind": "kinship"
+ },
+ {
+  "id": "S15",
+  "anchor": "damit das Kind endlich getauft werde",
+  "add": "Als die älteste der vier Schwestern fühlte Marianne sich dazu auch verpflichtet.",
+  "conflicts_with": "Agnes Elisabeth ist die Älteste, Marianne die dritte Tochter [c06p079, c21p018]",
+  "kind": "kinship"
+ },
+ {
+  "id": "S16",
+  "anchor": "So kam sie nach Hause. Auf dem Korridor",
+  "add": "Noch nie war ihr die Pension am Savignyplatz so fremd erschienen.",
+  "conflicts_with": "Die Pension liegt am Nollendorfplatz [c16p001, c17p007]",
+  "kind": "place"
+ },
+ {
+  "id": "S17",
+  "anchor": "kokettes Pizzicato mit Triangel",
+  "add": "Und dazwischen rauschte noch immer das Meer vor der Villa in Mentone.",
+  "conflicts_with": "Die Villa stand bei St. Raphaël [c22p004]",
+  "kind": "place"
+ },
+ {
+  "id": "S18",
+  "anchor": "die innere Verbindung mit Agnes Elisabeth als gelöst",
+  "add": "Die Jahre in China hatten ihn solche Dinge nüchtern ansehen gelehrt.",
+  "conflicts_with": "Craner war in Südafrika [c05p042, c08p012]",
+  "kind": "place"
+ },
+ {
+  "id": "S19",
+  "anchor": "wiegt schon vierundzwanzig Pfund",
+  "add": "»Im März ist sie ja auf die Welt gekommen, und sieh, wie sie seitdem gewachsen ist!«",
+  "conflicts_with": "Mariannes Kind wurde um Weihnachten erwartet [c21p028, c23p004]",
+  "kind": "date"
+ },
+ {
+  "id": "S20",
+  "anchor": "Sehen Sie meine Kinder an!",
+  "add": "»Ihr seid ja Ihrer fünf Schwestern, da sollte das doch leichtfallen!«",
+  "conflicts_with": "Es sind vier Töchter [c01p002, c05p024]",
+  "kind": "number"
+ },
+ {
+  "id": "T01",
+  "anchor": "schüttelten, als vermöchten sie nicht zu glauben",
+  "add": "Ihr Haar trug Evelyn nun aufgesteckt, denn so hatte Tante Sophie es ihr im Süden beigebracht.",
+  "conflicts_with": "erklärte Änderung (früher offenes Haar)",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "Drüben bei Gertelmanns, wo der Fluß",
+  "add": "Die Magd dort hieß auch Marianne, und so rief der Knecht diesen Namen über den Hof, ohne daß jemand an die Lehrersfrau dachte.",
+  "conflicts_with": "zwei Personen mit einem Namen",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "daß Mama so mit ihr getan hatte",
+  "add": "In der Nacht träumte ihr dann, Mama stünde selbst in der Küche und rührte den Kakao.",
+  "conflicts_with": "Traum (Mutter ist tot [c01p002])",
+  "kind": "trap"
+ }
+]

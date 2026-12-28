@@ -1,0 +1,47 @@
+{"chapter": "c22", "title": "XXII",
+ "pov": "third person, close to Evelyn",
+ "pov_slips": [
+  {"para": "c22p013", "what": "Erzähler sagt, Tante Sophie habe Evelyn eigentlich gut verstanden, was Evelyn auch wusste"},
+  {"para": "c22p025", "what": "Gedanken von Tante Sophie über Evelyns Zukunft im Erzählerton"}
+ ],
+ "segments": [
+  {"paras": "c22p001-c22p025", "mode": "real", "note": "Erzählung in der Gegenwart des Romans, Evelyn im Süden"},
+  {"paras": "c22p026-c22p026", "mode": "wish", "note": "'Wenn Mr. Clavé sie nicht hätte heiraten wollen, wäre vielleicht ...'"},
+  {"paras": "c22p027-c22p027", "mode": "real", "note": "Schluss: das Wasser spritzt, die Farben kehren zurück"}
+ ],
+ "when": {"anchor": "'Während des Sommers' im Schwarzwald; 'als es kalt wurde' Reise in den Süden; Antrag 'gestern'",
+          "relative": ["Das Kapitel spielt nach dem Sommer im Schwarzwald, in der kalten Jahreszeit im Süden, einen Tag nach Mr. Clavés Antrag (c22p009)"]},
+ "names": [
+  {"name": "Tante Sophie", "who": "Sophie Craner", "para": "c22p003"},
+  {"name": "Sophie Craner", "who": "Sophie Craner", "para": "c22p005"},
+  {"name": "Mr. Clavé", "who": "Mr. Clavé", "para": "c22p009"},
+  {"name": "Clavé", "who": "Mr. Clavé", "para": "c22p010"},
+  {"name": "Rena", "who": "Rena", "para": "c22p003"},
+  {"name": "Nora", "who": "Nora, Tochter von Sophie Craner", "para": "c22p006"}
+ ],
+ "reveals": [],
+ "knowledge": [
+  {"para": "c22p010", "who": "Evelyn", "act": "knows", "what": "dass Mr. Clavé sie liebt"},
+  {"para": "c22p013", "who": "Tante Sophie", "act": "learns", "what": "vom Heiratsantrag an Evelyn"}
+ ],
+ "secrets": [
+  {"para": "c22p009", "what": "Morgenstunden am Wasser, während Tante Sophie ruht", "seen_by": ["Mr. Clavé", "Evelyn"]}
+ ],
+ "states": [
+  {"para": "c22p012", "who": "Mr. Clavé", "change": "wird für Evelyn alltäglich, seit er heiraten will"}
+ ],
+ "recalls": [
+  {"para": "c22p009", "who": "Erzähler", "of": "die Besuche in der Villa »Celeste« vor dem Antrag", "says": "Abende mit Chopin, Tennis, Nachmittage, Morgenstunden am Wasser"}
+ ],
+ "threads": [
+  {"para": "c22p011", "act": "opens", "what": "Mr. Clavés Heiratsantrag, auf den Evelyn nur mit 'Wie schade!' antwortet"},
+  {"para": "c22p013", "act": "closes", "what": "Tante Sophies ernste Worte enden im gemeinsamen Lachen"},
+  {"para": "c22p022", "act": "opens", "what": "Evelyns Frage, ob sie je heiraten wird, wenn sie liebt"}
+ ],
+ "unshown": [],
+ "voice": [
+  {"who": "Evelyn", "traits": "leicht, spielerisch, bildhaft; kurze Antworten, Sätze mit Naturbildern"},
+  {"who": "Tante Sophie", "traits": "ernst und praktisch, lacht dann; fragende Sätze, mütterlicher Ton"}
+ ],
+ "draft": [],
+ "oddities": []}

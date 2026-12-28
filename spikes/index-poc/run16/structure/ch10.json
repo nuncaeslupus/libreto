@@ -1,0 +1,80 @@
+{"chapter": "c10", "title": "X",
+ "pov": "Agnes Elisabeth (dritte Person, eng; im Mittelteil kurz Marianne)",
+ "pov_slips": [
+  {"para": "c10p008", "what": "Craner's Gedanken: »War er erschrocken darüber ...?« und »schien es ihm«, aus Agnes' Sicht nicht wissbar"},
+  {"para": "c10p036", "what": "Craners Empfindung beim Kuss: »mit der Empfindung eines einfachen, gesunden Mannes«"},
+  {"para": "c10p073", "what": "Mariannes Gewissen und Absichten (»das böse Gewissen«, »tollkühne Ausfälle«) aus ihrer Sicht"},
+  {"para": "c10p097", "what": "Mariannes Gefühl: »Sie kam sich mit einem Male wie verheiratet vor«"}
+ ],
+ "segments": [
+  {"paras": "c10p001-c10p069", "mode": "real", "note": "Moor, Wind, Begegnung mit Craner, Abend und Rückweg; Erzählzeit Präteritum"},
+  {"paras": "c10p070-c10p114", "mode": "real", "note": "Streitgespräch mit Marianne und Begegnung mit den Schwestern; Ende mit Weinen"}
+ ],
+ "when": {"anchor": "Herbst (c10p002, c10p008 »Herbstesherbheit«); Abend, nach Einbruch der Dunkelheit (c10p041); am folgenden Morgen geplant (c10p043 »Morgen«)",
+          "relative": ["Nach Craners Brief und dem Zusammentreffen am Bahnhofsweg (c10p012, c10p015); nach dem Sommer (c10p002, c10p097 »im Sommer«); die Szene mit Marianne und den Schwestern spielt am selben Abend, nach der Rückkehr (c10p069-c10p071)"]},
+ "names": [
+  {"name": "Craner", "who": "Heinrich Craner", "para": "c10p008"},
+  {"name": "Heinrich Craner", "who": "Heinrich Craner", "para": "c10p008"},
+  {"name": "der Mann, den sie erwartete", "who": "Heinrich Craner", "para": "c10p005"},
+  {"name": "der da neben ihr ging, ein fremder Mann", "who": "Heinrich Craner", "para": "c10p047"},
+  {"name": "Dorfschullehrer", "who": "unknown (vermutlich der Lehrer, Mariannes Verlobter)", "para": "c10p089"},
+  {"name": "der Lehrer", "who": "unknown (vermutlich Mariannes Verlobter)", "para": "c10p080"},
+  {"name": "Herr Allm", "who": "unknown (nicht eindeutig mit dem Lehrer gleichgesetzt)", "para": "c10p091"},
+  {"name": "Onkel Wilhelm", "who": "unknown", "para": "c10p091"},
+  {"name": "Hinrich Teetje", "who": "Hinrich Teetje (Besitzer des ersten Bauernhofs)", "para": "c10p068"},
+  {"name": "Gesche", "who": "Gesche (Plätten von Mariannes Kleid)", "para": "c10p100"},
+  {"name": "Mama", "who": "die Mutter der Schwestern", "para": "c10p053"}
+ ],
+ "reveals": [
+  {"para": "c10p080", "what": "Marianne trifft sich heimlich mit dem Lehrer; Agnes weiß davon, bevor Marianne es zugibt"},
+  {"para": "c10p085", "what": "Marianne ist mit dem Lehrer verlobt, Agnes hat das nicht gewusst; das Verlöbnis steht in Gegensatz zum Heimlichen"},
+  {"para": "c10p097", "what": "Marianne hat Agnes im Sommer nachts auf den Dielen liegen sehen; Agnes hat nachts ein Geheimnis gehabt"}
+ ],
+ "knowledge": [
+  {"para": "c10p043", "who": "Craners Bruder", "act": "does not know", "what": "Craners Bruder weiß noch nichts von der Verbindung zu Agnes"},
+  {"para": "c10p080", "who": "Agnes Elisabeth", "act": "knows", "what": "Marianne trifft sich heimlich mit dem Lehrer"},
+  {"para": "c10p097", "who": "Marianne", "act": "knows", "what": "Agnes lag im Sommer nachts lange auf den Dielen"},
+  {"para": "c10p097", "who": "Marianne", "act": "acts on", "what": "Marianne unterstellt Agnes Heimlichkeiten und lenkt damit das Gespräch"},
+  {"para": "c10p067", "who": "Agnes Elisabeth", "act": "learns", "what": "Zwei Gestalten gehen zusammen aus dem Moor in die Dorfstraße; Agnes sieht sie, ohne sie zu erkennen"}
+ ],
+ "secrets": [
+  {"para": "c10p036", "what": "Craner und Agnes küssen sich auf der Straße im Dunkeln", "seen_by": []},
+  {"para": "c10p067", "what": "Zwei Gestalten verschwinden unbemerkt zwischen den Kastanienstämmen (vermutlich Marianne und der Lehrer)", "seen_by": ["Agnes Elisabeth"]},
+  {"para": "c10p080", "what": "Marianne trifft sich heimlich mit dem Lehrer, nachts im Moor", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c10p037", "who": "Agnes Elisabeth", "change": "gibt sich Craner ganz hin (Liebesakt)"},
+  {"para": "c10p085", "who": "Marianne", "change": "verlobt sich mit dem Lehrer"},
+  {"para": "c10p114", "who": "Agnes Elisabeth", "change": "bricht am Tisch in Weinen aus; ihre Lage wird als Einsamkeit empfunden"}
+ ],
+ "recalls": [
+  {"para": "c10p038", "who": "Agnes Elisabeth", "of": "frühere Male, in denen sie nach Mutter und Schwestern rief", "says": "Mutter und Schwestern kamen nicht; sie blieb am Wege liegen, raffte sich wieder auf und ging allein weiter"},
+  {"para": "c10p097", "who": "Marianne", "of": "Sommernächte, in denen Agnes auf den Dielen lag", "says": "Marianne hat es gesehen"}
+ ],
+ "threads": [
+  {"para": "c10p043", "act": "opens", "what": "Craner will am nächsten Morgen mit seinem Bruder sprechen"},
+  {"para": "c10p053", "act": "opens", "what": "Agnes hat Mama versprochen, bei den Schwestern zu bleiben (Konflikt mit Craner)"},
+  {"para": "c10p062", "act": "opens", "what": "Agnes fragt, ob Craner wiederkommt; die Antwort ist unklar (»Ja« kommt spät)"},
+  {"para": "c10p091", "act": "opens", "what": "Marianne wartet darauf, dass Herr Allm zu ihr kommt oder an Onkel Wilhelm schreibt"},
+  {"para": "c10p085", "act": "opens", "what": "Verlobung Mariannes mit dem Lehrer, noch ohne Zustimmung der Verwandten"}
+ ],
+ "unshown": [
+  {"para": "c10p012", "what": "Craners Brief an Agnes, auf den er sich beruft, ist nicht gezeigt"},
+  {"para": "c10p015", "what": "Was Craner ihr geschrieben hat, wird nur angedeutet"},
+  {"para": "c10p097", "what": "Die Sommernächte, in denen Agnes auf den Dielen lag, sind nicht gezeigt"}
+ ],
+ "voice": [
+  {"who": "Heinrich Craner", "traits": "förmlich mit »Sie«, kurze Sätze, abgehackt und drängend (»Ja! Ich habe Sie lieb!«), wiederholt Bitten, Gedankenstriche und Abbrüche"},
+  {"who": "Agnes Elisabeth", "traits": "knapp, oft einsilbig (»Ja, o ja!«, »Nein!«, »Jetzt nicht.«), zögernd; spricht erst mit Verzögerung"},
+  {"who": "Marianne", "traits": "keck, spitz und lachend, mit Pathos (»Märtyrerin ihrer Liebe«), zieht Gesprächsfäden an sich, sticht gern zu"}
+ ],
+ "draft": [
+  {"para": "c10p001", "what": "Kapitelüberschrift nur »X«; offensichtlich Platzhalter für den Titel"}
+ ],
+ "oddities": [
+  {"para": "c10p008", "what": "Wort »Herbstesherbheit« sieht nach Tippfehler aus"},
+  {"para": "c10p005", "what": "Die Chaussee verschwindet »mit kreisrunder Öffnung in der Ferne«; die Formulierung ist unklar"},
+  {"para": "c10p091", "what": "Der Lehrer wird im Gespräch als »Herr Allm« angesprochen, die Verbindung ist nicht ausdrücklich gesagt"},
+  {"para": "c10p097", "what": "Zwei Redebeiträge (»Ich kann dich ja verstehen!« und »Ich habe wohl gesehen«) stehen im selben Absatz ohne klare Trennung"},
+  {"para": "c10p063", "what": "Craner spricht weiter, Agnes hört nicht zu; der Wechsel vom Gespräch zum Abschied ist knapp"}
+ ]}

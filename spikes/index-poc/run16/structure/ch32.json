@@ -1,0 +1,69 @@
+{"chapter": "c32", "title": "XXXII",
+ "pov": "Julie (personale Erzählsicht, Julies Blick)",
+ "pov_slips": [
+  {"para": "c32p014", "what": "Erzählerische Vorausschau: Das Leben hat Julie vergessen, was Julie selbst noch nicht wissen kann"},
+  {"para": "c32p017", "what": "Agnes Elisabeths innere Rede, Pläne und Ängste werden von innen erzählt, Julie kann sie nicht kennen"}
+ ],
+ "segments": [
+  {"paras": "c32p001-c32p014", "mode": "real", "note": "Spaziergang durch den Garten; Julie weint unter Agnes Elisabeths Streicheln"},
+  {"paras": "c32p015", "mode": "real", "note": "Sternchenzeile trennt die Abschnitte"},
+  {"paras": "c32p016", "mode": "real", "note": "Agnes Elisabeth kniet im Garten zwischen den Johannisbeeren"},
+  {"paras": "c32p017", "mode": "wish", "note": "Innere Rede: Wunsch, bei der Geburt dabei zu sein und das Kind zu haben, mit Angst vor dem Tod der Mutter und einer Zauberformel"},
+  {"paras": "c32p018", "mode": "real", "note": "Agnes Elisabeth steht auf; das Unkraut ist wieder eingepflanzt"},
+  {"paras": "c32p019", "mode": "real", "note": "Sternchenzeile trennt die Abschnitte"},
+  {"paras": "c32p020-c32p039", "mode": "real", "note": "Julie am Gartengitter; Marianne mit Kinderwagen; Gespräch mit Lukas"}
+ ],
+ "when": {"anchor": "an einem der nächsten Tage (c32p001); bei zunehmendem Mond, der jetzt voller wird (c32p017); Mariannes Tochter kam im März zur Welt (c32p030)",
+          "relative": ["Liegt nach der Ankunft Julies (Kapitel XXXI); Julies Schwangerschaft wird hier erst bekannt; der Sommer ist fortgeschritten"]},
+ "names": [
+  {"name": "die Kleine", "who": "Mariannes und Lukas’ Tochter", "para": "c32p030"},
+  {"name": "Prachtmädel", "who": "Mariannes und Lukas’ Tochter", "para": "c32p030"},
+  {"name": "der Doktor", "who": "unknown", "para": "c32p017"},
+  {"name": "Pastor Gerlach", "who": "Pastor Gerlach (Geistlicher, Lukas’ Partner bei der Schulbibliothek)", "para": "c32p035"},
+  {"name": "Lukas Allm", "who": "unknown (vermutlich Verschreibung für Lukas)", "para": "c32p038"}
+ ],
+ "reveals": [
+  {"para": "c32p001", "what": "Julie erwartet ein Kind; das ist Agnes Elisabeth erst in diesem Kapitel bekannt, und dadurch bekommen Agnes Elisabeths frühere Gesten (Unkraut, Streicheln) einen neuen Sinn"},
+  {"para": "c32p017", "what": "Agnes Elisabeth wünscht sich das Kind und fürchtet den Tod der Mutter; sie will bei der Geburt dabei sein"}
+ ],
+ "knowledge": [
+  {"para": "c32p001", "who": "Agnes Elisabeth", "act": "learns", "what": "Julie erwartet ein Kind"},
+  {"para": "c32p014", "who": "Julie", "act": "does not know", "what": "Dass das Leben sie vergessen hat (erzählerische Ankündigung)"},
+  {"para": "c32p017", "who": "Agnes Elisabeth", "act": "acts on", "what": "Sie sucht Blätter für eine Zauberformel und plant, auf den Boden zu gehen, um Wiege und Kindersachen zu holen"},
+  {"para": "c32p034", "who": "Julie", "act": "knows", "what": "Wie Marianne ist (sie kennt sie)"},
+  {"para": "c32p035", "who": "Lukas", "act": "acts on", "what": "Er richtet mit Pastor Gerlach eine Schulbibliothek ein"}
+ ],
+ "secrets": [
+  {"para": "c32p017", "what": "Agnes Elisabeth kniet allein zwischen den Johannisbeeren und plant ihre Zauberformel", "seen_by": []}
+ ],
+ "states": [
+  {"para": "c32p001", "who": "Julie", "change": "erwartet ein Kind"},
+  {"para": "c32p018", "who": "Unkraut", "change": "wird wieder eingepflanzt, nachdem es ausgerupft war"},
+  {"para": "c32p028", "who": "Lukas", "change": "hat Marianne ohne ihre Zustimmung verlassen"}
+ ],
+ "recalls": [
+  {"para": "c32p006", "who": "Julie", "of": "die Jahre, in denen Agnes Elisabeth Julie nie küsste", "says": "Agnes Elisabeth hat sie in all den Jahren nicht einmal geküßt"},
+  {"para": "c32p011", "who": "Julie", "of": "ihre frühere Rolle für die Familie", "says": "Julie war für alle wie eine Mutter"},
+  {"para": "c32p017", "who": "Agnes Elisabeth", "of": "Mariannes Geburt", "says": "Man hat sie bei Marianne nicht hineingelassen"}
+ ],
+ "threads": [
+  {"para": "c32p017", "act": "opens", "what": "Agnes Elisabeth will bei Julies Geburt dabei sein"},
+  {"para": "c32p017", "act": "opens", "what": "Der Doktor soll zur Geburt kommen"},
+  {"para": "c32p035", "act": "opens", "what": "Schulbibliothek: Lukas bittet Julie um alte Bücher"},
+  {"para": "c32p036", "act": "opens", "what": "Julie will nachsehen, ob sie alte Bücher hat"},
+  {"para": "c32p037", "act": "closes", "what": "Lukas nimmt jede Bücherspende mit Dank an"}
+ ],
+ "unshown": [
+  {"para": "c32p030", "what": "Lukas bricht seine Einladung ab: Du solltest … (der Satz bleibt unvollendet)"},
+  {"para": "c32p011", "what": "Agnes Elisabeths Tätigkeiten (Körbe, Seide, Unkraut) und ihr Verstecken vor Marianne, wie in Kapitel XXXI angedeutet"}
+ ],
+ "voice": [
+  {"who": "Agnes Elisabeth", "traits": "kurze, schwerfällige Sätze mit Auslassungen; wechselt unvermittelt das Thema; Ausrufe"},
+  {"who": "Lukas", "traits": "höflich, redselig, bricht Sätze ab, wird rot; bemüht um Harmonie; spricht von Marianne im Stil eines Bemühens um sie"},
+  {"who": "Julie", "traits": "ruhig, fragend, gelegentlich mit Ausrufen (Das war eine Demonstration!)"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c32p038", "what": "Der Name ‚Lukas Allm‘ ist unverständlich; wahrscheinlich ein Verschreiben, das im Text nicht erklärt wird"},
+  {"para": "c32p006", "what": "Die Person, die neben Julie ging und die Hände ausstreckte, bleibt unbenannt; es ist unklar, ob es Agnes Elisabeth oder Marianne ist"}
+ ]}

@@ -1,0 +1,31 @@
+{"chapter": "c30", "title": "# XXX",
+ "pov": "third person, close to Peter, then to Julie",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c30p001-c30p004", "mode": "wish", "note": "Peter's hopes for the time of waiting; 'Von dem allem geschah nichts' (c30p003) says they did not happen"},
+  {"paras": "c30p005-c30p006", "mode": "wish", "note": "Julie's reasons and her wish to go home; 'wollte' marks it as her plan"},
+  {"paras": "c30p007", "mode": "real", "note": "Peter gives way and lets her travel"}
+ ],
+ "when": {"anchor": "'wenn das Kind käme' (c30p002); 'während sie auf das Kind wartete' (c30p005)",
+          "relative": ["before the birth, while Julie is pregnant (see c29p010), when she leaves for home to wait"]},
+ "names": [
+  {"name": "Julie", "who": "Julie", "para": "c30p001"},
+  {"name": "Peter", "who": "Peter", "para": "c30p002"}
+ ],
+ "reveals": [],
+ "knowledge": [
+  {"para": "c30p006", "who": "Julie", "act": "knows", "what": "she fears Peter's eyes would turn away from her figure out of indulgence and emotion"},
+  {"para": "c30p007", "who": "Peter", "act": "acts on", "what": "lets Julie travel home"}
+ ],
+ "secrets": [],
+ "states": [{"para": "c30p005", "who": "Julie", "change": "leaves home for a while to wait for the child, away from Peter"}],
+ "recalls": [],
+ "threads": [
+  {"para": "c30p002", "act": "opens", "what": "the shared plans of waiting together and playing with the child"},
+  {"para": "c30p003", "act": "closes", "what": "the shared plans did not happen; Julie wanted it otherwise"},
+  {"para": "c30p005", "act": "opens", "what": "Julie's stay at home, where the child is to be born"}
+ ],
+ "unshown": [],
+ "voice": [],
+ "draft": [],
+ "oddities": []}

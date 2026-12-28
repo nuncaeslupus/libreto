@@ -1,0 +1,34 @@
+{"chapter": "c19", "title": "XIX",
+ "pov": "third person, narrator outside the family (retells the family history)",
+ "pov_slips": [],
+ "segments": [{"paras": "c19p001-c19p012", "mode": "real", "note": "narrator's family history, no dialogue or scene; ends on Julie Hellwege's arrival (c19p012)"}],
+ "when": {"anchor": "'Generationen hindurch'; 'vor zweihundert Jahren'; 'mit zwölf Jahren'; 'nach wenigen Jahren'; 'geraume Zeit darauf'", "relative": ["Before Julie Hellwege comes to the family (c19p012): the chapter is backstory on the Stockmann family and Mathilde's death"]},
+ "names": [
+  {"name": "Professor Stockmanns Vorfahren", "who": "the Stockmann ancestors, clergymen", "para": "c19p001"},
+  {"name": "Professor Stockmann", "who": "Professor Stockmann", "para": "c19p007"},
+  {"name": "der stille Gelehrte", "who": "Mathilde Dorn's father", "para": "c19p007"},
+  {"name": "Mathildens Vater", "who": "Mathilde Dorn's father", "para": "c19p007"},
+  {"name": "der selige Generalsuperintendent", "who": "unknown", "para": "c19p011"},
+  {"name": "Julie Hellwege", "who": "Julie Hellwege", "para": "c19p012"}
+ ],
+ "reveals": [{"para": "c19p008", "what": "Mathilde did not die of the heart illness the doctors gave, but of her husband's silent reproaches over her father's writings"}],
+ "knowledge": [{"para": "c19p008", "who": "Professor Stockmann", "act": "knows", "what": "that he reproached Mathilde over her father's writings"}, {"para": "c19p011", "who": "Professor Stockmann", "act": "knows", "what": "that the positive faith is not a matter of the heart for his children"}],
+ "secrets": [{"para": "c19p008", "what": "the silent reproaches Professor Stockmann made against his wife over her father's writings", "seen_by": []}],
+ "states": [
+  {"para": "c19p007", "who": "Mathildens Vater", "change": "dies"},
+  {"para": "c19p008", "who": "Mathilde Dorn", "change": "dies"}
+ ],
+ "recalls": [],
+ "threads": [
+  {"para": "c19p004", "act": "opens", "what": "storm winds that will break dead trunks and clear room for young trees, and the shoots under the rubble, which the family does not heed (c19p005)"},
+  {"para": "c19p012", "act": "opens", "what": "Julie Hellwege's arrival in the family"}
+ ],
+ "unshown": [
+  {"para": "c19p007", "what": "the writings of Mathilde's father, found after his death, on the freedom of natural-science research"},
+  {"para": "c19p011", "what": "the late Generalsuperintendent under whom the family customs were kept"}
+ ],
+ "voice": [],
+ "draft": [],
+ "oddities": [
+  {"para": "c19p012", "what": "the chapter stops on the one sentence introducing Julie Hellwege, with no scene that follows; the chapter looks unfinished"}
+ ]}

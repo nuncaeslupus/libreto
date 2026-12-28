@@ -1,0 +1,56 @@
+{"chapter": "c15", "title": "XV",
+ "pov": "auktorial; zuerst aus Tante Sophies Sicht im Garten, am Ende aus Evelyns und Julies Sicht",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c15p001-c15p030", "mode": "real", "note": "Hochzeitsgesellschaft im Garten: Tante Sophie, der Bahnassistent, Frau Hempel und Lenchen, Pastor"},
+  {"paras": "c15p031-c15p038", "mode": "real", "note": "Brautpaar, Abschied und Abfahrt der Kalesche"},
+  {"paras": "c15p039-c15p047", "mode": "real", "note": "Nach der Abfahrt: die Schwestern allein im Haus"}
+ ],
+ "when": {"anchor": "'Mariannes Hochzeit' (c15p001); 'nach Ablauf des Trauerjahrs' (c15p028); 'an einem Sommersonnentag' (c15p033); 'genau eine halbe Stunde nach der Abfahrt' (c15p039)",
+          "relative": ["Nach Ablauf des Trauerjahrs seit dem Tod der Mutter; der Hochzeitstag ist ein Sommertag am Nachmittag, nach dem Kapitel 14 (Frühling)."]},
+ "names": [
+  {"name": "Männchen", "who": "unknown (wohl der Bahnassistent; im Text nicht ausdrücklich benannt)", "para": "c15p012"},
+  {"name": "Lukas Allms Schwager", "who": "der Bahnassistent", "para": "c15p001"},
+  {"name": "Tante Sophie", "who": "Sophie Craner", "para": "c15p001"},
+  {"name": "Mutting", "who": "Frau Hempel", "para": "c15p018"},
+  {"name": "Frau Craner", "who": "Sophie Craner", "para": "c15p027"},
+  {"name": "die Selige", "who": "die verstorbene Mutter der Braut", "para": "c15p030"},
+  {"name": "die Tante der Schwestern", "who": "Fräulein Thekla Bassemann", "para": "c15p039"},
+  {"name": "Bauern Teetje", "who": "Bauer Teetje", "para": "c15p036"}
+ ],
+ "reveals": [
+  {"para": "c15p003", "what": "Lukas Allm hat Unterprima und glänzende Seminarzeugnisse; er bleibt draußen auf dem Land, obwohl er höher hinaus könnte"},
+  {"para": "c15p030", "what": "Die Selige, Mariannes Mutter, ist tot"}
+ ],
+ "knowledge": [
+  {"para": "c15p047", "who": "Evelyn", "act": "knows", "what": "Sie hätte ihn nicht geheiratet (sagt sie; wen genau, bleibt offen)"}
+ ],
+ "secrets": [],
+ "states": [
+  {"para": "c15p001", "who": "Marianne", "change": "marries"},
+  {"para": "c15p037", "who": "Marianne", "change": "leaves (Hochzeitsreise, nicht für immer)"},
+  {"para": "c15p021", "who": "die rosa Torte", "change": "is destroyed"}
+ ],
+ "recalls": [],
+ "threads": [
+  {"para": "c15p033", "act": "opens", "what": "die geheimnisvolle Biegung des Stroms im Wald, hinter der unbekannte Dinge warten"},
+  {"para": "c15p047", "act": "opens", "what": "Evelyns Satz 'Ich hätte ihn nicht geheiratet!' als offene Frage"},
+  {"para": "c15p036", "act": "closes", "what": "Abschied des Brautpaars: Marianne fährt mit Lukas Allm in der Kalesche ab"}
+ ],
+ "unshown": [
+  {"para": "c15p027", "what": "die 'traurige Veranlassung' des letzten Zusammentreffens (vermutlich ein Begräbnis): nur erwähnt, nicht gezeigt"}
+ ],
+ "voice": [
+  {"who": "Sophie Craner", "traits": "gehoben und höflich, mit Vorliebe für Familienregeln; freundlich-kühl: 'Wollen Sie sich nicht setzen?'"},
+  {"who": "der Bahnassistent", "traits": "unterwürfig und umständlich, überhöflich: 'Danke sehr! Danke verbindlichst!'; will weltmännisch wirken"},
+  {"who": "Frau Hempel", "traits": "bescheiden, kleinbürgerlich: 'Ach ja, gnädige Frau'; 'Aber unsereins!'"},
+  {"who": "Lenchen", "traits": "kindlich und weinerlich: 'Mutting, mir ist so übel!'"},
+  {"who": "der Pastor", "traits": "sentimental und kirchlich: 'Wie würde sich die Selige ... gefreut haben!'"},
+  {"who": "Julie", "traits": "knapp und kühl; 'Das war nicht schön!'"},
+  {"who": "Evelyn", "traits": "zaghaft in Gesellschaft; kurze Sätze: 'Ich hätte ihn nicht geheiratet!'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c15p001", "what": "Tippfehler 'Damm' (vermutlich 'Dann')"},
+  {"para": "c15p012", "what": "Anrede 'Männchen' wird eingeführt, ohne dass der Angesprochene benannt wird"}
+ ]}

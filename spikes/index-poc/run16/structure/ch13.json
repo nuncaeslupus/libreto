@@ -1,0 +1,49 @@
+{"chapter": "c13", "title": "XIII",
+ "pov": "auktorial (Erzähler, wechselt zwischen Marianne, Julie, Evelyn und Agnes Elisabeth)",
+ "pov_slips": [],
+ "segments": [
+  {"paras": "c13p001-c13p006", "mode": "real", "note": "Winter, Schnee im Dezember, Aussteuer nähen am Abend"},
+  {"paras": "c13p007-c13p010", "mode": "imagined", "note": "Mariannes Phantasie in ihrem Zimmer und im Bett: 'Alle Wirklichkeit stand dann weit, weit fort'"},
+  {"paras": "c13p011-c13p030", "mode": "real", "note": "Gespräche der Frauen über die Ehe, Schlittschuhlaufen, Lukas Allm im Zimmer, Weihnachten und Neujahr"}
+ ],
+ "when": {"anchor": "'es war schon im Dezember' (c13p003); Verlobung 'den dritten Juni' (c13p006); Weihnachten und 'das neue Jahr' (c13p003, c13p030)",
+          "relative": ["Vor der Hochzeit: die Aussteuer wird genäht und Marianne ist verlobt; das Kapitel endet mit dem Jahreswechsel."]},
+ "names": [
+  {"name": "die geschmeichelte Schwiegermutter", "who": "Frau Allm", "para": "c13p006"},
+  {"name": "Lukas", "who": "Lukas Allm", "para": "c13p007"},
+  {"name": "Heinrich Craner", "who": "Heinrich Craner", "para": "c13p024"},
+  {"name": "Doktor am Moor", "who": "unknown", "para": "c13p020"},
+  {"name": "der Mann", "who": "unknown", "para": "c13p012"},
+  {"name": "der Mann in der Ecke", "who": "unknown", "para": "c13p029"}
+ ],
+ "reveals": [
+  {"para": "c13p020", "what": "Agnes Elisabeth hat ihren Doktor am Moor selbst fortgeschickt (Julie sagt es vor allen)"}
+ ],
+ "knowledge": [
+  {"para": "c13p020", "who": "Julie", "act": "knows", "what": "Agnes Elisabeth hat ihren Doktor am Moor fortgeschickt"},
+  {"para": "c13p007", "who": "Marianne", "act": "knows", "what": "Lukas Allm liebt sie und will sie heiraten"}
+ ],
+ "secrets": [
+  {"para": "c13p009", "what": "Marianne stellt sich allein in ihrem Bett einen Kuss vor, nicht mit Lukas Allm", "seen_by": []}
+ ],
+ "states": [],
+ "recalls": [
+  {"para": "c13p020", "who": "Julie", "of": "Agnes Elisabeths Doktor am Moor", "says": "Agnes Elisabeth hat ihn selbst fortgeschickt"}
+ ],
+ "threads": [
+  {"para": "c13p021", "act": "opens", "what": "die alte Wiege, die auf dem Boden steht und mitgenommen werden soll"},
+  {"para": "c13p023", "act": "opens", "what": "Marianne denkt an ihre Kinder"},
+  {"para": "c13p024", "act": "opens", "what": "Agnes Elisabeths Frage, ob sie Heinrich Craner noch liebt"}
+ ],
+ "unshown": [
+  {"para": "c13p020", "what": "Agnes Elisabeths Doktor am Moor: der Vorgang wird nur erwähnt, nicht gezeigt"}
+ ],
+ "voice": [
+  {"who": "Julie", "traits": "nüchtern, knapp, scharf; kurze Behauptungen, ironische Direktheit"},
+  {"who": "Marianne", "traits": "würdevoll und schwärmerisch: 'die veredelnde Kraft der Liebe'"}
+ ],
+ "draft": [],
+ "oddities": [
+  {"para": "c13p029", "what": "Der Erzähler sagt, Lukas sei nicht der Mann gewesen, der aus der Ecke herübergeblickt hatte; diese Gestalt wird vorher nicht eingeführt"},
+  {"para": "c13p020", "what": "Zwei Sprechsätze stehen in einem Absatz ohne klare Sprechergrenze: unklar, ob 'Du hast deinen Doktor' noch Julie gehört"}
+ ]}

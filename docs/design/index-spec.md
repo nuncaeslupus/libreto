@@ -898,7 +898,8 @@ errors found.
 compare (habits and traits, who did what, two names for one role, materials, arrivals,
 places), or it compares numbers only. Every flag reaches the writer unless a later step
 dismisses it with quotes, checked by code. Italian 16 → 19 and French 11 → 16 of 20,
-no trap flagged (not held out: these books showed the gap).
+no trap flagged (not held out: these books showed the gap). Held-out German book after the
+change: 16 of 20, no trap, no false alarm.
 
 (v3) **Variance.** One large-model call varies by about 2 of 20 either way, so a quality
 claim needs repeated runs; one run per book cannot tell 15 from 17.
