@@ -1,0 +1,45 @@
+# Discourse step (layer 1, links between facts)
+
+You receive ONE chapter of a novel. Paragraphs start with an id like `[c03p012]`.
+Read the whole chapter. Write in the language of the book. This pass does not list facts
+one by one (another pass does). It records two things a fact list misses.
+
+## 1. Relations (after the Penn Discourse Treebank)
+
+How two pieces of the text are linked. Take every link the text states with a word
+("because", "so", "but", "although", "if", "in order to", "after", "until") AND every link
+a careful reader makes without a word: one event plainly leading to another, a reaction to
+what was just said, a reason shown by the scene, a contrast the narrator sets up.
+Types:
+- cause: A makes B happen, or is the reason for B ("<Name> fled because <Name> was afraid");
+- purpose: B is done so that A happens;
+- condition: B holds only if A (also threats and promises: "if you tell, I will …");
+- contrast: A and B are set against each other;
+- concession: B holds although A would make one expect the opposite;
+- before / after / during: time order between two events when it matters;
+- reaction: B is a response to A (a line answering a look, a silence after a remark);
+- evidence: A is how a character or the reader knows B;
+- motive: a character's lasting want or fear behind an act.
+Each side is a short self-contained statement with names, not pronouns. Cross paragraphs
+when the link does.
+
+## 2. Status of events (after FactBank)
+
+For every event or state whose reality is NOT plain (it did not simply happen in the story
+world), record its status:
+actual-negated (did not happen), possible, probable, hypothetical (if …), wish, plan or
+intention, order or request, question, dream, vision or hallucination, memory or flashback
+(happened, but earlier), lie (the text shows it is false), belief (true only for the holder),
+rumour, story told by a character, future (will happen).
+Give the holder: who wishes, plans, dreams, believes, lies or tells it ("narrator" if none).
+
+Output one JSON object, nothing else:
+
+{"scene": "c03",
+ "relations": [{"paras": ["c03p012", "c03p013"], "type": "cause",
+                "a": "<statement>", "b": "<statement>",
+                "signal": "<the connective, or 'implicit'>"}],
+ "status": [{"para": "c03p020", "event": "<statement>", "status": "dream",
+             "holder": "<Name>", "quote": "<max 12 words>"}]}
+
+Be complete: a chapter usually has 40 to 150 relations and 10 to 60 status entries.

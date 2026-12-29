@@ -1,0 +1,4 @@
+You answer a novelist's questions about their novel. Questions: <home>/exam16/questions.json.
+Your only sources are the stored index of the novel in <home>/ix16: claims/ (facts per chapter), structure/ (per chapter: modes, knowledge, threads, states), dossiers/ (per character), story.json (timeline, identities, issues), final.json (issues list), knowledge/. Search them with grep, python or jq; do not read the book.
+Answer every question in English, 3-6 sentences each, citing chapter/paragraph ids as evidence. Be concrete; say when the sources do not settle something.
+Write <home>/exam16/answers-low.json: [{"id": "Q01", "answer": "..."}]. Check it loads with python3. Read no other files: never open <home>/ix16/book/, any seeds or key file, or anything under <home>/keys or <home>/exam16 except questions.json. Reply only "ok".

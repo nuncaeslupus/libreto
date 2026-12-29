@@ -587,3 +587,57 @@ label; a blind grader checks each against the stored index. The sparse layer mis
 inferred facts marked) cuts that to 23 % (implicit 38 %). Causes, ellipsis and
 rhetorical questions stay the hardest for the small model; the large model on 4 chapters
 misses 7 % (implicit 15 %).
+
+## Round 10: linguistics for the gaps, and upper layers
+
+The writer asked to apply known linguistic techniques and to think of the Index as layers:
+direct facts at the bottom; scenes, arcs, rhythm and tone above, computed ahead so that
+advice is cheap.
+
+**Discourse relations and event status** (`discourse-step.md`, after the Penn Discourse
+Treebank and FactBank). One small-model call per chapter lists the links between facts
+(cause, purpose, condition, contrast, concession, time order, reaction, evidence, motive),
+stated or implicit. It also gives each event whose reality is not plain a status (dream,
+plan, wish, lie, belief, rumour, memory, hypothetical, negated…) and a holder. On the 4
+hardest chapters of the phenomena audit (411 facts, `run18/discourse/`, same blind grader):
+
+| Stored | Missing, all | Missing, implicit | Missing, implication devices |
+|--------|--------------|-------------------|------------------------------|
+| small model, implicit claims | 21 % | 41 % | 46 % |
+| + discourse pass (small model) | 12 % | 25 % | 21 % |
+| large model, implicit claims | 7 % | 15 % | 15 % |
+
+Two small-model passes get most of the way to one large-model pass. Event status is
+stored but not yet measured: it needs trap passages (a dream or a lie later contradicted).
+
+**Scene layer** (`scene-step.md`, after Swain, McKee and Genette). One small-model call per
+chapter splits it into scenes and records mode (scene, summary, sequel, description,
+letter, dream, flashback), point of view, time, place, people present, summary, goal,
+conflict, outcome ("yes", "no", "yes, but", "no, and"), value shift, tension 1–5, pace,
+tone, emotions, turning point, and questions opened and closed. German book: 36 calls,
+271 scenes (`run18/scenes/`).
+
+**Code over scenes** (`layers.py` → `layers.json`, `profile.md`, no model call). Per scene,
+chapter and book: words, sentence length and spread, words per paragraph, share of
+dialogue, questions and exclamations, tension curve, point-of-view and tone counts. Craft
+signals with their scenes: flat scenes (no outcome, no value shift), monotony (4+ scenes at
+the same tension and pace), long calm (6+ calm scenes without a turning point), characters
+absent for 8+ chapters. The signals are for judgment: in a quiet novel, long calm can be
+the intent.
+
+**Hard questions by layer** (`run18/exam/`). An examiner with the whole book wrote 24
+questions, 4 per level: L1 fact, L2 link (cause, motive, who knew), L3 scene (goal,
+conflict, change, pace, tone), L4 arc, L5 book (theme, structure, rhythm, tension peaks),
+L6 craft advice. Three answerers, one blind grader (0–2 each, max 8 per level):
+
+| Sources | L1 | L2 | L3 | L4 | L5 | L6 | Total /48 |
+|---------|----|----|----|----|----|----|-----------|
+| Index, lower layers (claims, structure, story) | 8 | 6 | 6 | 7 | 7 | 7 | 41 |
+| Index + scene layer + profile | 8 | 7 | 8 | 8 | 7 | 8 | **46** |
+| Whole book | 8 | 8 | 8 | 8 | 8 | 7 | 47 |
+
+The scene layer closes the scene and arc questions (L3 6 → 8, L4 7 → 8) and the craft
+advice (L6). The remaining gap is one cause (L2) and one theme (L5). This book is short
+(51k words), so the whole book fits a model's context; the Index's advantage grows with
+length and with each question asked. Here the answerers browsed the stored files freely;
+a fixed small package per question is the next measurement.
