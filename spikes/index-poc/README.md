@@ -761,3 +761,9 @@ so the result holds on a second book and language. The lost points are omissions
 errors: the loop stopped before reaching a detail the index has. Next: a "check the
 reference list" step (each answer lists what it did not look up), or a larger call budget
 for L1/L4. Files: `run19/` (exam key next to the results, never in a work folder during the run).
+
+**Self-check before answering** (`run19/exam/ans-look3.txt`). The answerer splits the question
+into its parts and makes one more call for each part not yet backed by a paragraph id. Graded
+blind side by side with the first loop: 45/48 vs 43/48 (L4 8 vs 6, L5 8 vs 7, L1 6 vs 7),
+reading ~14k chars per question instead of ~11k. A small gain, inside the ±4 grader variance
+seen before, so keep it as cheap and likely useful, not proven.

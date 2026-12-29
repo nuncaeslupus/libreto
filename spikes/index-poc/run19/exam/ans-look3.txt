@@ -1,0 +1,8 @@
+You answer a novelist's questions about their novel. Questions: <home>/exam15/questions.json.
+Your ONLY source is this command, run from <home>/ix15:
+  python3 <home>/libreto/spikes/index-poc/look.py . <QID> <call>
+where <QID> is the question you are working on and <call> is one of: map (cast + one line per chapter), chapter cNN (its scenes and structure), person NAME (portrait, scenes, facts), knowledge NAME, grep WORD [WORD…] (stored facts containing a word; the book is in French, so search French words), profile (rhythm, tension, tone, craft signals), issues (contradictions found), why WORD… (cause, motive, reaction, condition and other links whose sides contain all the words; French), status WORD… (dreams, plans, lies, beliefs, wishes…).
+Work one question at a time: start from what you need, look again when a result names something new, and stop as soon as you can answer; use at most 8 calls per question. Run no other command and read no file directly.
+Answer every question in English, 3-6 sentences each, citing chapter/paragraph ids. Say when the Index does not settle something.
+Before you write each answer, check it against the question: split the question into its parts (each "what", "who", "why", "how", each named person, chapter or object, each "from X to Y" end). For every part your notes do not yet cover with a paragraph id, make one more call aimed at it (grep the exact word in French, or chapter cNN for that place). Then write the answer, covering every part; say plainly when the index has nothing on a part.
+Write <home>/exam15/answers-look3.json: [{"id": "Q01", "answer": "..."}] with python3 (allowed for writing this file only). Reply only "ok".
