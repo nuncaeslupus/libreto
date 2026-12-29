@@ -762,6 +762,28 @@ errors: the loop stopped before reaching a detail the index has. Next: a "check 
 reference list" step (each answer lists what it did not look up), or a larger call budget
 for L1/L4. Files: `run19/` (exam key next to the results, never in a work folder during the run).
 
+One overrun: Q11 used 9 calls, one over the budget of 8 (`run19/look-log.jsonl`); it scored
+2/2. Scored as 1/2 the loop would be 42/48; the conclusion does not change.
+
+**Errors in the small model's layers (found by review).** An outside review of `run19/discourse`
+and `run19/scenes` found about 40 wrong records out of ~3,600 fields (~1 %). The files are kept
+exactly as produced, because the scores above were measured on them. The errors share a few
+patterns, worth a fix in the step prompts or a code check:
+
+| Pattern | Example (placeholders) | Count |
+|--|--|--|
+| `a`/`b` swapped in cause, purpose, condition | "A so that B" stored as "B so that A" | ~20 |
+| Wrong subject in a status event | holder X says "I will…", event names Y | ~7 |
+| Hypothetical, plan or wish stored as done | "X could have called" → "X called" | ~6 |
+| Scene question left open after the scene answers it | `open` instead of `closed` | 2 |
+| Paragraph outside every scene span | gap between two scenes | 1 |
+
+Code fixes made here: `layers.py` now counts a short name as the one longer name that starts
+with it (and drops notes in brackets), so main characters are no longer reported "absent";
+the outcome list in `profile.md` counts only the outcome kind, so the chapter table and the
+signals fit in what `look.py profile` returns (6k chars). `run19/profile.md` is regenerated;
+`run18/profile.md` was made before these fixes.
+
 **Self-check before answering** (`run19/exam/ans-look3.txt`). The answerer splits the question
 into its parts and makes one more call for each part not yet backed by a paragraph id. Graded
 blind side by side with the first loop: 45/48 vs 43/48 (L4 8 vs 6, L5 8 vs 7, L1 6 vs 7),
