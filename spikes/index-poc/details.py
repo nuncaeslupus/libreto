@@ -87,11 +87,11 @@ def main(work):
     # a group goes to the judge when its rows come from 2+ chapters, or from 2+ paragraphs
     # of one chapter far enough apart that the writer may have forgotten the first
     def judged(g):
-        paras = sorted(set(re.findall(r"^c\d+p\d+", g, re.MULTILINE)))
-        if len({p[:3] for p in paras}) >= 2:
+        ids = re.findall(r"^c(\d+)p(\d+)", g, re.MULTILINE)
+        if len({c for c, _ in ids}) >= 2:
             return True
-        nums = [int(p[4:]) for p in paras]
-        return bool(nums) and nums[-1] - nums[0] >= GAP
+        nums = [int(n) for _, n in ids]
+        return bool(nums) and max(nums) - min(nums) >= GAP
 
     multi = [g.lstrip("# ") for g in groups if judged(g)]
     chunks, size = [[]], 0

@@ -1162,12 +1162,23 @@ the run-20 book (`run21/examiner-call.txt`). One judge file per call, then verif
 
 | | Same-chapter seeds (run 21) | Run-20 seeds, same files | Traps |
 |-|---------------------------:|-------------------------:|------:|
-| Judge as before | 5/8 | 13/20 | 1 (a marked lie read as story) |
+| Judge as before | 5/8 | 12/20 | 1 (a marked lie read as story) |
 | Judge told to flag every doubtful pair | 5/8 | 13/20 | 1 |
 
 - 7 of the 8 seeds already had both sides in one group; most single-chapter facts belong to
   people who appear in other chapters too, so their groups were judged before. The new rule
   adds the rest at almost no cost.
 - Lowering the judge's bar (`run21/fact-judge-low.md`, wording written after seeing earlier
-  misses: disclosed) doubled the candidates (26 → 59) and found nothing more after the
-  verifier. The judge does not miss clashes it is unsure of; it does not see them. Dropped.
+  misses: disclosed) doubled the candidates (26 → 59) for +1 seed after the verifier (gains
+  two, loses one: within the ±2 a single call varies). One delegation doubt in
+  `flags-low/x21l-8.json` was merged into candidate C03 and never verified on its own.
+  The judge mostly does not miss clashes it is unsure of; it does not see them. Dropped.
+- Splitting the giant main-character group (1,551 rows) by meaning: one Haiku call put its
+  1,012 distinct properties into 30 topics, each row went to its topic's chunk (13 judge
+  files instead of 9). Both sides of 22 of the 25 seeds in that group still share a chunk,
+  but the judge found no seed the whole group had not given. Not adopted.
+- Why: the seeds missed with both sides grouped need a step of reasoning the rows do not
+  state: a man shown dead later seen smoking, a relative named differently in two places
+  where one row gives only "her daughter", a knowledge clash, an event retold, a habit
+  denied in other words; two had the clashing detail missing from the rows (extraction).
+  Smaller chunks do not help that.
