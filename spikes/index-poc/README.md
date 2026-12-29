@@ -702,3 +702,19 @@ list finds the caterpillar episode recalled at the end and "Schönheit" framing 
 both in the exam's reference answer for the opening/ending question; the motif list is
 noisier (verbs of motion, pronoun forms) and needs lemmas or a small-model filter to be
 useful as a layer. Output: `run18/motifs.md`.
+
+**Lie step** (`lie-step.md`, Haiku, once per book). The trap test showed lies are invisible to
+a one-chapter pass. One call over the stored claims and statuses of all chapters marks a
+character's words as `lie`, `false belief` or `unclear` when a stored fact shows them false.
+On the trap text: both lies found (each with the paragraph that exposes it), the false
+belief found, 1 false alarm (a character's account that is only loosely true). The first
+version also marked a real contradiction between two narrated facts as "unclear", which
+would have hidden an error; the prompt now says narration is never a lie, and the second run
+kept that contradiction out. Results: `run18/factuality/lies-v1.json`, `lies-v2.json`.
+
+**Language check** (`langcheck.py`, code). Flags stored text fields whose words are mostly
+outside the book's own vocabulary (words used 3+ times), so it needs no language list. German
+book: discourse 7 %, structure 8 % in English (re-run), scenes 0 %; Spanish trap text:
+discourse 48 % in English. Small models drift to English on non-English books often enough
+that every step's output should pass this check before it is stored, with a re-run of the
+flagged chapters.
