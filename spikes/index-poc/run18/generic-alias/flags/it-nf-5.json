@@ -1,0 +1,32 @@
+{
+ "flags": [
+  {
+   "a": "c11p003",
+   "b": "c18p068",
+   "what": "Casa del narratore: quattro stanze vs cinque",
+   "sure": false,
+   "group": "~casa"
+  },
+  {
+   "a": "c14p052",
+   "b": "c18p068",
+   "what": "Casa del narratore: quattro stanze vs cinque",
+   "sure": false,
+   "group": "~casa"
+  },
+  {
+   "a": "c51p019",
+   "b": "c67p009",
+   "what": "Narratore quando pensa molto: corre vs rallenta fino quasi a fermarsi",
+   "sure": true,
+   "group": "~narratore"
+  },
+  {
+   "a": "c67p009",
+   "b": "c70p050",
+   "what": "Narratore assorto: rallenta quasi fino a fermarsi vs corre quando fantastica",
+   "sure": true,
+   "group": "~narratore"
+  }
+ ]
+}

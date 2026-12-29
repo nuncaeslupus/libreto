@@ -1075,3 +1075,26 @@ Coloma, *Pequeñeces*, books I–II (66k words, 19 chapters). An independent exa
 - After this run the fact judge's time rule changed (review finding): differing `when` values
   only excuse a change when the times do not overlap (`always` overlaps every scene). Runs 18
   and 20 used the older wording.
+
+### Grouping by linked names (after run 20)
+
+Both books showed the same generic cause of misses: the two sides of a clash sat under
+different names ("<Nick>" in one row, "<Title> of <Surname>" in the other; a place as its own
+entity in one row and as a value of its owner in another), so they landed in different groups
+and no judge saw them together. `details.py` now groups by names, not by first word:
+
+- a row joins the group of every capitalised name in its subject **and in its value**;
+- names written together in one subject ("<Nick> (<Title> of <Surname>)") join one group;
+- a name seen beside many different names (a title, "Mister", "Countess") links nothing;
+- a subject with no name keeps its first-word group.
+
+Code-only check (both sides of a seed in one judge file): Spanish 12 → 15, Italian 14 → 14.
+One judge pass (5 group files per call, judge wording as in run 20) + verify:
+
+| Book | Old grouping | Linked names | Traps | Other kept pairs |
+|------|-------------:|-------------:|------:|-----------------:|
+| Spanish (run 20, held out) | 8/20 | 11/20 | 0 | 0 |
+| Italian (run 18) | ~10/20 (1 pass, before verify) | 11/20 | 0 | 3, all real (in examiner notes) |
+
+Cost: ~1.4× rows in the group files (a row with two names appears twice). Evidence in
+`run20/generic-alias/` and `run18/generic-alias/`.

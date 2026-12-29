@@ -8,12 +8,56 @@ sorted so that rows about the same thing or person sit together, for one judge c
 import json
 import re
 import sys
-from collections import Counter
+from collections import defaultdict
+from itertools import pairwise
 from pathlib import Path
 
 
 def words(s):
     return [w.lower().rstrip("s") for w in re.findall(r"\w{4,}", s)]
+
+
+def names(s):
+    """Capitalised words: the names a row mentions (any language with Latin script)."""
+    return [w.lower() for w in re.findall(r"\b[^\W\d_a-z]\w{2,}", s) if not w.isupper() or len(w) > 3]
+
+
+def group_rows(rows):
+    """Group rows so both sides of a clash meet, whatever name each side uses.
+
+    A row joins the group of every name it mentions in subject or value (a subject with no
+    name, or only titles: the group of its first word). Names that appear together in one subject
+    ("<Nick> (<Title> of <Surname>)") are the same group. Names seen beside many different
+    names are titles or common words and link nothing.
+    """
+    subj = [names(d["subject"]) for d in rows]
+    partners = defaultdict(set)
+    for ws in subj:
+        for w in ws:
+            partners[w].update(x for x in ws if x != w)
+    hub = {w for w, p in partners.items() if len(p) > 8}
+    known = set(partners)
+    parent = {}
+
+    def find(w):
+        parent.setdefault(w, w)
+        while parent[w] != w:
+            parent[w] = parent[parent[w]]
+            w = parent[w]
+        return w
+
+    for ws in subj:
+        ws = [w for w in ws if w not in hub]
+        for a, b in pairwise(ws):
+            parent[find(a)] = find(b)
+    groups = defaultdict(list)
+    for d, ws in zip(rows, subj):
+        first = words(d["subject"])
+        keys = {find(w) for w in ws if w not in hub} or {"~" + (first[0] if first else "?")}
+        keys |= {find(w) for w in names(d["value"]) if w in known and w not in hub}
+        for k in keys:
+            groups[k].append(d)
+    return groups
 
 
 def main(work):
@@ -25,24 +69,13 @@ def main(work):
             value = f"{r.get('value', '')} | {r.get('when', 'scene')} | {r.get('account', 'story')}"
             rows.append({"para": r["para"], "kind": "fact", "subject": r.get("entity", ""),
                          "attribute": r.get("property", ""), "value": value})
-    people = Counter(w for d in rows if d["kind"] in ("habit", "place", "relation", "saw") for w in words(d["subject"])[:1])
-
-    def key(d):
-        ws = words(d["subject"]) or ["?"]
-        if d["kind"] in ("thing", "holder"):
-            things = [w for w in ws if people[w] < 3] or ws
-            return ("thing", things[0], d["para"])
-        return ("person", ws[0], d["kind"], d["para"])
-
-    rows.sort(key=key)
-    out, last = [], None
-    for d in rows:
-        k = key(d)[:2]
-        if k != last:
-            out.append(f"\n## {k[1]}")
-            last = k
-        kind = "" if d["kind"] == "fact" else f" | {d['kind']}"
-        out.append(f"{d['para']}{kind} | {d['subject']} | {d['attribute']} | {d['value']}")
+    groups = group_rows(rows)
+    out = []
+    for name in sorted(groups):
+        out.append(f"\n## {name}")
+        for d in sorted(groups[name], key=lambda d: d["para"]):
+            kind = "" if d["kind"] == "fact" else f" | {d['kind']}"
+            out.append(f"{d['para']}{kind} | {d['subject']} | {d['attribute']} | {d['value']}")
     (work / "details.md").write_text("\n".join(out).strip() + "\n")
     groups = "\n".join(out).strip().split("\n## ")
     multi = [g.lstrip("# ") for g in groups if len({r[:3] for r in re.findall(r"^c\d+p\d+", g, re.MULTILINE)}) >= 2]
