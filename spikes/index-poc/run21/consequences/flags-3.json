@@ -1,0 +1,39 @@
+{
+ "flags": [
+  {
+   "a": "c17p072",
+   "b": "c17p097",
+   "what": "Gonzalo/Gonzalito: eldest son (primogénito) of the duchess de Bara vs youngest of her children, both story",
+   "sure": true,
+   "group": "gonzalito"
+  },
+  {
+   "a": "c05p016",
+   "b": "c09p020",
+   "what": "Kamschatka dog's coat: yellowish white vs black, both story",
+   "sure": true,
+   "group": "kamschatka"
+  },
+  {
+   "a": "c09p020",
+   "b": "c09p045",
+   "what": "Kamschatka dog's coat: black vs yellowish, both story",
+   "sure": true,
+   "group": "kamschatka"
+  },
+  {
+   "a": "c08p008",
+   "b": "c08p025",
+   "what": "Governor of Madrid's hands: long, dry and bony vs small and chubby, both story",
+   "sure": true,
+   "group": "madrid"
+  },
+  {
+   "a": "c03p084",
+   "b": "c08p008",
+   "what": "Governor of Madrid: very plump (rollizo) vs long, dry, bony hands",
+   "sure": false,
+   "group": "madrid"
+  }
+ ]
+}

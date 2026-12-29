@@ -1182,3 +1182,9 @@ the run-20 book (`run21/examiner-call.txt`). One judge file per call, then verif
   where one row gives only "her daughter", a knowledge clash, an event retold, a habit
   denied in other words; two had the clashing detail missing from the rows (extraction).
   Smaller chunks do not help that.
+- Telling the judge to compare consequences too (`run21/consequences/fact-judge-cons.md`,
+  one paragraph added; wording written after seeing these misses: disclosed): 31 flags vs
+  28, the same seeds before verify on both books. No gain.
+- Looking closer, most of those misses lack the clashing detail in the rows: the dead man's
+  later scene was stored as "is a dandy", not as an act; the second row gives "her daughter"
+  but no name. The next lever is extraction (what a row keeps), not the judge.
