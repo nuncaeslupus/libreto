@@ -1222,36 +1222,39 @@ Pipeline as it stands after runs 20–21: two fact passes and one acts pass (Hai
 | | Result |
 |-|-------:|
 | Both sides of a seed in one judged group | 15/15 |
-| Found by the judge | 6/15 + 1 trap |
-| Kept by the verifier | **5/15**, 0 traps |
-| Second judge pass | same seeds, nothing new |
-| Real issues not planted | 1 (a character says he never heard of someone he spoke of earlier) |
+| Found by the judge (other side within 3 paragraphs of the key's) | 8/15 + 1 trap |
+| Kept by the verifier | **6/15**, 0 traps (6/14 without S04, see below) |
+| Second judge pass | a subset of the first |
+| Real issues not planted | 0 |
 
-- Found: 1 knowledge (who would pay a ransom), 2 habits, 1 event (a dead man signing), 1 number. Missed: 2 places,
-  2 minor-relative names, 1 object, 1 event retold, 1 knowledge, 1 date, 1 kinship. The
-  verifier dropped one true seed (S03).
-- Grouping is no longer the problem: all 15 seeds are in a judged group. On the misses I looked
-  at, the rows hold the clash but the judge passes over it, mostly inside one 89k-character
-  group (black mule vs white-bellied mule; an order given at midday in the orchard vs at
-  midnight in bed). Once, the clash detail was never extracted ("La Coma cannot see the town"
-  became "far from the town").
-- A second judge pass found nothing new, so this is not chance: the judge misses the same
-  rows each time. Next lever: a judge step that compares pairs by entity and time inside a
-  big group (code builds the pairs, the model only answers yes or no), instead of one call
-  that reads the whole group. Trials since (`run22/judge-trials/`; all wording written after
-  seeing these misses: disclosed), each on the same tables:
+Scoring note (after CodeRabbit's review): an exact-paragraph match undercounted. A flag
+whose other side is a neighbouring paragraph, or another place that states the same fact,
+is the same clash: S02 (kept as C09) and S04 (flagged as C10 and C16). First count was 5/15
+with one "unplanted" issue, which was S02.
+
+- S04 is not a valid seed: "blanch-bragat" means white-bellied, and a black mule can be
+  white-bellied. The verifier rejected it for that reason; the key is kept as written.
+- Kept: 2 knowledge, 2 habits, 1 event (a dead man signing), 1 number. Missed: 2 places,
+  2 minor-relative names, 1 event retold, 1 date, 1 kinship, and 1 object (S03) that the
+  judge found but the verifier dropped.
+- Grouping is no longer the problem: all 15 seeds are in a judged group. Of the misses I
+  looked at, one has the clash in the rows and the judge passes over it, inside one
+  89k-character group (an order given at midday in the orchard vs at midnight in bed). In
+  another, the clash detail was never extracted ("La Coma cannot see the town" became "far
+  from the town").
+- Trials since (`run22/judge-trials/`; all wording written after seeing these misses:
+  disclosed), scored the same way, each on the same tables:
 
 | Trial | Seeds flagged before verify |
 |-|-:|
-| Judge as is (two passes) | 6, then the same 5 |
-| Opus instead of Sonnet on the big group | same as Sonnet |
-| A character's statement counts as reliable unless marked | same 6 |
-| "Same thing or event, in any field", not same entity and property | same 6 |
-| Big group sorted by a Haiku label per row ("the thing it is about") | 3 (worse) |
+| Judge as is (two passes) | 7, then 5 |
+| Opus instead of Sonnet, big group only | same as Sonnet on that file (6) |
+| A character's statement counts as reliable unless marked | 6 |
+| "Same thing or event, in any field", not same entity and property | 7 |
+| Big group sorted by a Haiku label per row ("the thing it is about") | 4 of that file's 6 (worse) |
 | Big group split by those labels | both sides together for 4/14 only: not judged |
 | Big group split by shared words (code) | 8/14 at best: not judged |
 
-  No change in wording or model reaches the 9 misses, and every split loses pairs. What stays
-  open: the clashing rows sit far apart in one large table and differ in wording; the fix is
-  probably in how rows are written (one row per detail, with the thing it is about as the
-  entity) rather than in the judge.
+  No change in wording or model reaches the remaining misses, and every split loses pairs.
+  The misses are mostly places, minor names and dates: details that sit in rows about other
+  things. The next lever is probably in how rows are written, not in the judge.
