@@ -1,0 +1,202 @@
+{
+ "scene": "c17",
+ "relations": [],
+ "status": [
+  {
+   "para": "c17p001",
+   "event": "Si Guy de Vieuvicq l’avait trouvée dans un autre moment, Jeanne de Cormeuilles aurait pu se laisser entraîner par son cœur",
+   "status": "hypothetical",
+   "holder": "narrator",
+   "quote": "si Vieuvicq l’avait trouvée dans un autre moment"
+  },
+  {
+   "para": "c17p003",
+   "event": "Jeanne de Cormeuilles croit encore n’aimer personne",
+   "status": "belief",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "elle croyait encore n’aimer personne"
+  },
+  {
+   "para": "c17p003",
+   "event": "Jeanne de Cormeuilles pourrait se marier selon son ambition",
+   "status": "hypothetical",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Il ne tenait qu’à elle de se marier selon son ambition"
+  },
+  {
+   "para": "c17p005",
+   "event": "Jeanne de Cormeuilles demande à Guy de Vieuvicq de venir déjeuner le lendemain",
+   "status": "order",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Venez déjeuner demain; c’est le seul moyen de nous voir."
+  },
+  {
+   "para": "c17p009",
+   "event": "Jeanne de Cormeuilles avait sept ans quand elle jouait à quatre mains avec Guy de Vieuvicq",
+   "status": "memory",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "J’avais sept ans alors"
+  },
+  {
+   "para": "c17p016",
+   "event": "Jeanne de Cormeuilles projette d’acheter une jument",
+   "status": "plan",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Nous sommes en marché pour une jument."
+  },
+  {
+   "para": "c17p016",
+   "event": "Le père de Jeanne de Cormeuilles veut voir la jument avant que sa fille ne conclue l’achat",
+   "status": "wish",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "veut absolument la voir avant que je conclue"
+  },
+  {
+   "para": "c17p019",
+   "event": "On viendra chercher Jeanne de Cormeuilles pour aller à l’Hôtel des ventes",
+   "status": "future",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "On vient me prendre pour aller à l’Hôtel des ventes."
+  },
+  {
+   "para": "c17p023",
+   "event": "Jeanne de Cormeuilles se demande pourquoi les journées sont si courtes",
+   "status": "question",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "pourquoi les journées sont-elles si courtes?"
+  },
+  {
+   "para": "c17p024",
+   "event": "Guy de Vieuvicq conseille à Jeanne de Cormeuilles de se lever à cinq heures",
+   "status": "order",
+   "holder": "Guy de Vieuvicq",
+   "quote": "essayez de vous lever à cinq."
+  },
+  {
+   "para": "c17p025",
+   "event": "Jeanne de Cormeuilles ne pourrait pas garder de femme de chambre",
+   "status": "hypothetical",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "je ne pourrais pas garder de femme de chambre"
+  },
+  {
+   "para": "c17p026",
+   "event": "Jeanne de Cormeuilles se demande si Guy de Vieuvicq peut garder des amis",
+   "status": "question",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Et vous pouvez garder des amis?"
+  },
+  {
+   "para": "c17p029",
+   "event": "Jeanne de Cormeuilles demande si Guy de Vieuvicq ne lui en veut pas",
+   "status": "question",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Alors vous ne m’en voulez pas?"
+  },
+  {
+   "para": "c17p030",
+   "event": "Guy de Vieuvicq ne lui en voudra jamais",
+   "status": "future",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Je ne vous en voudrai jamais."
+  },
+  {
+   "para": "c17p034",
+   "event": "Guy de Vieuvicq demande si Jeanne de Cormeuilles est bien certaine que ce n’est pas l’amazone",
+   "status": "question",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Êtes-vous bien certaine que ce n’est pas"
+  },
+  {
+   "para": "c17p037",
+   "event": "Jeanne de Cormeuilles et Guy de Vieuvicq doivent se retrouver le lendemain à neuf heures, porte du Bois",
+   "status": "future",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Demain matin, à neuf heures, porte du Bois."
+  },
+  {
+   "para": "c17p038",
+   "event": "Guy de Vieuvicq souhaite que la couturière ne vienne pas les déranger",
+   "status": "wish",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Pourvu que la couturière ne vienne pas nous déranger!"
+  },
+  {
+   "para": "c17p047",
+   "event": "On saurait où ramener Jeanne de Cormeuilles si elle se perdait dans Paris",
+   "status": "hypothetical",
+   "holder": "Guy de Vieuvicq",
+   "quote": "On saura où vous ramener si vous vous perdez dans Paris."
+  },
+  {
+   "para": "c17p049",
+   "event": "Guy de Vieuvicq aurait préféré voir Jeanne de Cormeuilles moins parfaite",
+   "status": "wish",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Il eût mieux aimé le voir moins."
+  },
+  {
+   "para": "c17p058",
+   "event": "Jeanne de Cormeuilles demande si Guy de Vieuvicq la trouve un peu jolie",
+   "status": "question",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "vous me trouvez un peu jolie?"
+  },
+  {
+   "para": "c17p064",
+   "event": "Guy de Vieuvicq veut oublier la réalité",
+   "status": "wish",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Quand je veux oublier la réalité"
+  },
+  {
+   "para": "c17p064",
+   "event": "Guy de Vieuvicq ne peut ni se plaindre ni blâmer personne",
+   "status": "actual-negated",
+   "holder": "Guy de Vieuvicq",
+   "quote": "je ne puis ni me plaindre ni blâmer personne"
+  },
+  {
+   "para": "c17p066",
+   "event": "Jeanne de Cormeuilles désire avoir Guy de Vieuvicq près d’elle",
+   "status": "wish",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "qu’elle désirait avoir près d’elle"
+  },
+  {
+   "para": "c17p066",
+   "event": "Guy de Vieuvicq aurait pu devenir l’homme à la mode de la saison, s’il n’avait eu mieux à faire",
+   "status": "hypothetical",
+   "holder": "Guy de Vieuvicq",
+   "quote": "il aurait pu, s’il n’avait eu mieux à faire"
+  },
+  {
+   "para": "c17p068",
+   "event": "Jeanne de Cormeuilles demande à Guy de Vieuvicq comment il la trouve ce soir",
+   "status": "question",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Comment me trouvez-vous, ce soir?"
+  },
+  {
+   "para": "c17p072",
+   "event": "Un célèbre médecin voudrait que Guy de Vieuvicq cesse de courir les salons",
+   "status": "order",
+   "holder": "un célèbre médecin",
+   "quote": "Vous devriez bien persuader ce jeune homme"
+  },
+  {
+   "para": "c17p075",
+   "event": "Guy de Vieuvicq était mieux dans le bruit où il voyait Jeanne sans penser",
+   "status": "memory",
+   "holder": "Guy de Vieuvicq",
+   "quote": "J’étais mieux dans ce bruit où je la voyais sans penser"
+  },
+  {
+   "para": "c17p074",
+   "event": "L’insomnie va tenailler Guy de Vieuvicq dans son petit lit",
+   "status": "future",
+   "holder": "Guy de Vieuvicq",
+   "quote": "la désespérante épreuve de l’insomnie qui allait le tenailler"
+  }
+ ]
+}

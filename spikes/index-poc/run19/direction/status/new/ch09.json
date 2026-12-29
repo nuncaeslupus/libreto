@@ -1,0 +1,216 @@
+{
+ "scene": "c09",
+ "relations": [],
+ "status": [
+  {
+   "para": "c09p001",
+   "event": "Guy de Vieuvicq ne parvient pas à fermer l’œil de la nuit",
+   "status": "actual-negated",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Il ne put fermer l’œil jusqu’au matin."
+  },
+  {
+   "para": "c09p002",
+   "event": "Guy de Vieuvicq croit que toutes les épreuves passées n’étaient qu’un songe",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "toutes les épreuves passées n’étaient qu’un songe"
+  },
+  {
+   "para": "c09p002",
+   "event": "Guy de Vieuvicq espère retrouver le toit paternel avec son amie d’enfance",
+   "status": "wish",
+   "holder": "Guy de Vieuvicq",
+   "quote": "n’allait-il pas retrouver le toit paternel"
+  },
+  {
+   "para": "c09p003",
+   "event": "Guy de Vieuvicq ne rentrera peut-être jamais à Vieuvicq",
+   "status": "possible",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Peut-être n’y rentrerait-il jamais."
+  },
+  {
+   "para": "c09p003",
+   "event": "Guy de Vieuvicq rentrerait à Vieuvicq pour s’y trouver seul, s’il y rentrait",
+   "status": "hypothetical",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Et s’il y rentrait, ce serait pour s’y trouver seul."
+  },
+  {
+   "para": "c09p005",
+   "event": "Guy de Vieuvicq se demande s’il doit se réjouir d’avoir trouvé la clef",
+   "status": "question",
+   "holder": "Guy de Vieuvicq",
+   "quote": "s’il devait se réjouir, pour son repos"
+  },
+  {
+   "para": "c09p009",
+   "event": "Guy de Vieuvicq suppose que Jeanne de Cormeuilles dort dans la chambre aux volets fermés",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Sans doute elle dormait là!"
+  },
+  {
+   "para": "c09p013",
+   "event": "Jeanne de Cormeuilles a promis une surprise à Guy de Vieuvicq la veille au soir",
+   "status": "memory",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "je vous ai promis une surprise, hier au soir"
+  },
+  {
+   "para": "c09p016",
+   "event": "Guy de Vieuvicq croit qu’on le mènera dans le break avec M. de la Hunaudaye",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Mais, dans ce break qu’on attelle"
+  },
+  {
+   "para": "c09p021",
+   "event": "Jeanne de Cormeuilles se rappelle avoir accusé Guy de Vieuvicq d’être ivre",
+   "status": "memory",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Moi qui vous ai accusé d’être ivre!"
+  },
+  {
+   "para": "c09p022",
+   "event": "Si Guy de Vieuvicq mourait demain, sa vieille Françoise s’occuperait de son rapatriement",
+   "status": "hypothetical",
+   "holder": "Guy de Vieuvicq",
+   "quote": "si je mourais demain, ce serait ma vieille Françoise"
+  },
+  {
+   "para": "c09p024",
+   "event": "Guy de Vieuvicq craint que sa solitude ne dure encore longtemps",
+   "status": "possible",
+   "holder": "Guy de Vieuvicq",
+   "quote": "J’ai peur que si, du moins"
+  },
+  {
+   "para": "c09p024",
+   "event": "Si Vieuvicq rouvre ses portes, Guy de Vieuvicq songera peut-être à se marier",
+   "status": "hypothetical",
+   "holder": "Guy de Vieuvicq",
+   "quote": "je songerai peut-être à faire pousser de jeunes branches"
+  },
+  {
+   "para": "c09p024",
+   "event": "Guy de Vieuvicq souhaite laisser après lui un fils de Jeanne de Cormeuilles à Vieuvicq",
+   "status": "wish",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Ce serait de laisser, après moi, un de vos fils"
+  },
+  {
+   "para": "c09p026",
+   "event": "Guy de Vieuvicq espère que Jeanne de Cormeuilles rentrera un jour à Vieuvicq",
+   "status": "wish",
+   "holder": "Guy de Vieuvicq",
+   "quote": "quel jour que celui où vous rentrerez à Vieuvicq"
+  },
+  {
+   "para": "c09p027",
+   "event": "Jeanne de Cormeuilles n’a pas d’enfant",
+   "status": "actual-negated",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Je n’ai pas de fils."
+  },
+  {
+   "para": "c09p027",
+   "event": "Jeanne de Cormeuilles est devenue veuve six mois après son mariage",
+   "status": "memory",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Six mois après mon mariage, j’étais veuve."
+  },
+  {
+   "para": "c09p028",
+   "event": "Le mari de Jeanne de Cormeuilles est mort de la fièvre de Rome",
+   "status": "memory",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "La fièvre de Rome avait, en quelques semaines, dévoré"
+  },
+  {
+   "para": "c09p030",
+   "event": "Guy de Vieuvicq n’a peut-être pas beaucoup écouté la seconde partie du récit",
+   "status": "possible",
+   "holder": "narrator",
+   "quote": "Peut-être n’écouta-t-il pas beaucoup la seconde partie"
+  },
+  {
+   "para": "c09p034",
+   "event": "Jeanne de Cormeuilles veut que Guy de Vieuvicq fasse un pont à Cormeuilles l’année prochaine",
+   "status": "wish",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "L’année prochaine, Guy, il faudra venir faire un pont à Cormeuilles."
+  },
+  {
+   "para": "c09p036",
+   "event": "Jeanne de Cormeuilles pense qu’ils trouveront autre chose à faire ensemble",
+   "status": "future",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Nous trouverons autre chose."
+  },
+  {
+   "para": "c09p037",
+   "event": "Guy de Vieuvicq se souvient des paroles de Jeanne de Cormeuilles du matin",
+   "status": "memory",
+   "holder": "Guy de Vieuvicq",
+   "quote": "il se sentait poursuivi par ces paroles dites le matin"
+  },
+  {
+   "para": "c09p039",
+   "event": "Guy de Vieuvicq affirme que l’État prendrait sa part de la dépense",
+   "status": "possible",
+   "holder": "Guy de Vieuvicq",
+   "quote": "l’État en prendrait sa part"
+  },
+  {
+   "para": "c09p044",
+   "event": "Jeanne de Cormeuilles demande à Guy de Vieuvicq de ne pas la croire seulement une poupée parisienne",
+   "status": "order",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "ne supposez pas qu’il y ait en moi uniquement une poupée parisienne"
+  },
+  {
+   "para": "c09p045",
+   "event": "Guy de Vieuvicq croit que Jeanne de Cormeuilles n’a pas de devoirs dans la vie",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "vous n’avez pas de devoirs dans la vie"
+  },
+  {
+   "para": "c09p046",
+   "event": "Jeanne de Cormeuilles se demande si l’indulgence de Guy de Vieuvicq l’oblige à être ce qu’il croit",
+   "status": "question",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "cela m’oblige-t-il à être ce que vous semblez croire?"
+  },
+  {
+   "para": "c09p050",
+   "event": "Jeanne de Cormeuilles aurait serré la main de Guy de Vieuvicq aux Aubrays, s’il l’avait appelée",
+   "status": "hypothetical",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "si vous m’aviez appelée, vous auriez vu"
+  },
+  {
+   "para": "c09p052",
+   "event": "Jeanne de Cormeuilles demande à Guy de Vieuvicq de venir la voir à Paris dans trois semaines",
+   "status": "order",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Dans trois semaines, venez me voir à Paris."
+  },
+  {
+   "para": "c09p056",
+   "event": "Jeanne de Cormeuilles devine que Guy de Vieuvicq va l’aimer de toute son âme",
+   "status": "future",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "cet homme allait l’aimer de toute son âme"
+  },
+  {
+   "para": "c09p059",
+   "event": "Jeanne de Cormeuilles veut que Guy de Vieuvicq mange",
+   "status": "order",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "_Je veux_ que vous mangiez"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "scene": "c30",
+ "relations": [],
+ "status": [
+  {
+   "para": "c30p003",
+   "event": "Jeanne de Cormeuilles demande à Guy de Vieuvicq de remettre ses beaux habits",
+   "status": "order",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Remettez vos beaux habits"
+  },
+  {
+   "para": "c30p011",
+   "event": "Jeanne de Cormeuilles sera bientôt madame Guy",
+   "status": "future",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "je serai bientôt madame Guy."
+  },
+  {
+   "para": "c30p015",
+   "event": "Un compositeur d’imprimerie répète que Guy de Vieuvicq fabrique des explosifs",
+   "status": "rumour",
+   "holder": "un compositeur d’imprimerie",
+   "quote": "Ça sent la dynamite, chez vous!"
+  },
+  {
+   "para": "c30p015",
+   "event": "Guy de Vieuvicq se réveillera en prison, selon le compositeur d’imprimerie",
+   "status": "future",
+   "holder": "un compositeur d’imprimerie",
+   "quote": "cet homme-là se réveillera en prison"
+  },
+  {
+   "para": "c30p017",
+   "event": "Madame Raymond, la concierge, croit que la police rôde autour de l’immeuble",
+   "status": "rumour",
+   "holder": "madame Raymond",
+   "quote": "la police rôde par ici"
+  },
+  {
+   "para": "c30p018",
+   "event": "Jeanne de Cormeuilles demande à la concierge de bien dormir",
+   "status": "order",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "dormez bien maintenant"
+  },
+  {
+   "para": "c30p021",
+   "event": "Jeanne de Cormeuilles va se compromettre d’une façon terrible en allant au Bois avec Guy de Vieuvicq",
+   "status": "future",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Vous allez vous compromettre d’une façon terrible."
+  },
+  {
+   "para": "c30p022",
+   "event": "Jeanne de Cormeuilles demande si la chose n’est pas irréparable",
+   "status": "question",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Mais point irréparable, je pense?"
+  },
+  {
+   "para": "c30p023",
+   "event": "Tout ceci ressemble à un rêve pour Guy de Vieuvicq",
+   "status": "dream",
+   "holder": "Guy de Vieuvicq",
+   "quote": "tout ceci ressemble trop à un rêve"
+  },
+  {
+   "para": "c30p026",
+   "event": "Javerlhac croit que Jeanne de Cormeuilles est une intrigante obligée de chercher fortune ailleurs",
+   "status": "belief",
+   "holder": "Javerlhac",
+   "quote": "une intrigante obligée de chercher fortune ailleurs"
+  },
+  {
+   "para": "c30p026",
+   "event": "Javerlhac fera son effet au cercle en racontant son histoire",
+   "status": "future",
+   "holder": "Javerlhac",
+   "quote": "C’est moi qui vais faire mon effet, au cercle"
+  },
+  {
+   "para": "c30p028",
+   "event": "Tout Paris connaîtra l’histoire de Jeanne de Cormeuilles et de Guy de Vieuvicq le lendemain",
+   "status": "future",
+   "holder": "Javerlhac",
+   "quote": "Tout Paris la connaîtra demain"
+  },
+  {
+   "para": "c30p031",
+   "event": "La petite-fille du baron de Champberteux savait que la liaison finirait ainsi",
+   "status": "belief",
+   "holder": "la petite-fille du baron de Champberteux",
+   "quote": "Je savais bien que cela finirait ainsi."
+  },
+  {
+   "para": "c30p033",
+   "event": "Guy de Vieuvicq croyait avoir bien caché son amour pour Jeanne de Cormeuilles",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Je croyais pourtant l’avoir bien caché."
+  },
+  {
+   "para": "c30p037",
+   "event": "Jeanne de Cormeuilles voudrait pouvoir battre madame Hémery",
+   "status": "wish",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "que ne puis-je la battre!"
+  },
+  {
+   "para": "c30p040",
+   "event": "Il ne tenait qu’à Guy de Vieuvicq d’en savoir plus sur madame Hémery",
+   "status": "hypothetical",
+   "holder": "Guy de Vieuvicq",
+   "quote": "il ne tenait qu’à moi d’en savoir plus encore"
+  },
+  {
+   "para": "c30p040",
+   "event": "Guy de Vieuvicq et Jeanne de Cormeuilles oublieront jusqu’au nom de madame Hémery",
+   "status": "future",
+   "holder": "Guy de Vieuvicq",
+   "quote": "nous oublierons jusqu’à son nom."
+  },
+  {
+   "para": "c30p042",
+   "event": "Jeanne de Cormeuilles demande que la voiture fasse demi-tour",
+   "status": "order",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "Dites que l’on retourne."
+  },
+  {
+   "para": "c30p045",
+   "event": "Jeanne de Cormeuilles n’aura plus qu’un ennemi, la mort",
+   "status": "future",
+   "holder": "Guy de Vieuvicq",
+   "quote": "vous n’aurez plus qu’un ennemi: la mort."
+  }
+ ]
+}

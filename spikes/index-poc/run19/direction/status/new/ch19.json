@@ -1,0 +1,209 @@
+{
+ "scene": "c19",
+ "relations": [],
+ "status": [
+  {
+   "para": "c19p006",
+   "event": "Jean-Pierre Morel ne croit pas avoir mal fait en tendant la corde",
+   "status": "belief",
+   "holder": "Jean-Pierre Morel",
+   "quote": "je n’avais pas cru mal faire"
+  },
+  {
+   "para": "c19p008",
+   "event": "S’il arrive de la peine à Jean-Pierre Morel, ce ne sera pas juste",
+   "status": "hypothetical",
+   "holder": "Jean-Pierre Morel",
+   "quote": "s’il m’arrive de la peine, ce ne sera pas juste"
+  },
+  {
+   "para": "c19p010",
+   "event": "Jean-Pierre Morel ne savait pas que c’était défendu",
+   "status": "belief",
+   "holder": "Jean-Pierre Morel",
+   "quote": "Je ne savais pas que c’était défendu"
+  },
+  {
+   "para": "c19p010",
+   "event": "Si Jean-Pierre Morel l’avait su, il n’aurait pas tendu la corde",
+   "status": "hypothetical",
+   "holder": "Jean-Pierre Morel",
+   "quote": "Si j’avais su..."
+  },
+  {
+   "para": "c19p016",
+   "event": "Supposez qu’un train siffle à l’aiguille et qu’on oublie de fermer le signal",
+   "status": "hypothetical",
+   "holder": "Jean-Pierre Morel",
+   "quote": "supposez qu’un train siffle à l’aiguille"
+  },
+  {
+   "para": "c19p016",
+   "event": "Jean-Pierre Morel demande qui ira en prison si le signal est oublié",
+   "status": "question",
+   "holder": "Jean-Pierre Morel",
+   "quote": "Qui est-ce qui va en prison, alors?"
+  },
+  {
+   "para": "c19p018",
+   "event": "Jean-Pierre Morel prend un bout de corde pour amarrer le levier au bras du signal",
+   "status": "plan",
+   "holder": "Jean-Pierre Morel",
+   "quote": "si tu prends un bout de corde"
+  },
+  {
+   "para": "c19p021",
+   "event": "Il faudrait casser la corde pour ouvrir la voie",
+   "status": "hypothetical",
+   "holder": "Jean-Pierre Morel",
+   "quote": "Il faudrait casser la corde."
+  },
+  {
+   "para": "c19p023",
+   "event": "Jean-Pierre Morel demande à Guy de Vieuvicq de ne pas le mettre dans la misère",
+   "status": "order",
+   "holder": "Jean-Pierre Morel",
+   "quote": "ne mettez pas dans la misère un pauvre diable"
+  },
+  {
+   "para": "c19p026",
+   "event": "Si Jean-Pierre Morel parle de l’affaire, il sera révoqué dans les vingt-quatre heures",
+   "status": "hypothetical",
+   "holder": "Guy de Vieuvicq",
+   "quote": "c’est votre révocation dans les vingt-quatre heures."
+  },
+  {
+   "para": "c19p029",
+   "event": "Jean-Pierre Morel veut qu’on le pende avec la corde, si elle reparaît",
+   "status": "hypothetical",
+   "holder": "Jean-Pierre Morel",
+   "quote": "Je veux qu’on me pende avec, si elle reparaît jamais."
+  },
+  {
+   "para": "c19p036",
+   "event": "Le directeur de la Compagnie se demande pourquoi l’on n’a pas songé à cela plus tôt",
+   "status": "question",
+   "holder": "le directeur de la Compagnie",
+   "quote": "Comment n’a-t-on pas songé à cela plus tôt?"
+  },
+  {
+   "para": "c19p040",
+   "event": "Le directeur de la Compagnie croit que Guy de Vieuvicq tient une grande fortune",
+   "status": "belief",
+   "holder": "le directeur de la Compagnie",
+   "quote": "Je crois que vous tenez une grande fortune."
+  },
+  {
+   "para": "c19p042",
+   "event": "Le Gouvernement imposera l’appareil à toutes les lignes françaises",
+   "status": "future",
+   "holder": "le directeur de la Compagnie",
+   "quote": "le Gouvernement imposera l’appareil à toutes les lignes françaises."
+  },
+  {
+   "para": "c19p041",
+   "event": "Guy de Vieuvicq croit lui aussi tenir une grande fortune",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Je le crois aussi"
+  },
+  {
+   "para": "c19p043",
+   "event": "Guy de Vieuvicq ne sera ému qu’en sachant que ses millions arriveront à temps",
+   "status": "hypothetical",
+   "holder": "Guy de Vieuvicq",
+   "quote": "J’attends, pour l’être, de savoir que mes millions arrivent à temps."
+  },
+  {
+   "para": "c19p044",
+   "event": "Le directeur de la Compagnie demande combien Guy de Vieuvicq lui donnera pour l’avoir empêché d’aller au Sénégal",
+   "status": "question",
+   "holder": "le directeur de la Compagnie",
+   "quote": "combien me donnerez-vous pour vous avoir"
+  },
+  {
+   "para": "c19p046",
+   "event": "Le directeur de la Compagnie demande si l’aiguilleur ne parlera pas",
+   "status": "question",
+   "holder": "le directeur de la Compagnie",
+   "quote": "L’aiguilleur ne parlera pas?"
+  },
+  {
+   "para": "c19p047",
+   "event": "Guy de Vieuvicq croit qu’il n’y a aucun risque que l’aiguilleur parle",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Il n’y a aucun risque."
+  },
+  {
+   "para": "c19p047",
+   "event": "Jean-Pierre Morel mourra propriétaire, car Guy de Vieuvicq lui fera sa part",
+   "status": "future",
+   "holder": "Guy de Vieuvicq",
+   "quote": "il mourra dans la peau d’un propriétaire"
+  },
+  {
+   "para": "c19p048",
+   "event": "Un brevet peut se voler plus facilement qu’une montre",
+   "status": "possible",
+   "holder": "le directeur de la Compagnie",
+   "quote": "un brevet se vole plus facilement qu’une montre."
+  },
+  {
+   "para": "c19p048",
+   "event": "Qu’un autre surprenne l’idée et aille plus vite, et les millions de Guy de Vieuvicq s’envolent",
+   "status": "hypothetical",
+   "holder": "le directeur de la Compagnie",
+   "quote": "Qu’un autre la surprenne et soit plus expéditif que vous"
+  },
+  {
+   "para": "c19p050",
+   "event": "Le directeur de la Compagnie va donner un congé en règle à Guy de Vieuvicq",
+   "status": "plan",
+   "holder": "le directeur de la Compagnie",
+   "quote": "Je vais vous donner un congé en règle"
+  },
+  {
+   "para": "c19p050",
+   "event": "Le directeur de la Compagnie ordonne à Guy de Vieuvicq de ne plus revenir avant que tout soit fini",
+   "status": "order",
+   "holder": "le directeur de la Compagnie",
+   "quote": "Ne remettez plus les pieds ici avant que tout soit fini."
+  },
+  {
+   "para": "c19p050",
+   "event": "Si le père de Guy de Vieuvicq vivait encore, il embrasserait son fils",
+   "status": "hypothetical",
+   "holder": "le directeur de la Compagnie",
+   "quote": "si nous avions le bonheur qu’il vécût encore"
+  },
+  {
+   "para": "c19p053",
+   "event": "Guy de Vieuvicq n’ira pas faire long feu à la Compagnie",
+   "status": "future",
+   "holder": "le directeur de la Compagnie",
+   "quote": "vous n’allez pas faire long feu chez nous."
+  },
+  {
+   "para": "c19p053",
+   "event": "Le directeur de la Compagnie doit chercher un successeur à Guy de Vieuvicq",
+   "status": "plan",
+   "holder": "le directeur de la Compagnie",
+   "quote": "Il faut que je vous cherche un successeur."
+  },
+  {
+   "para": "c19p054",
+   "event": "Guy de Vieuvicq aura peut-être encore besoin de travailler longtemps",
+   "status": "possible",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Peut-être aurai-je besoin de travailler encore longtemps."
+  },
+  {
+   "para": "c19p056",
+   "event": "Guy de Vieuvicq veut gagner l’oubli",
+   "status": "wish",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Pour gagner quelque chose de plus difficile: l’oubli."
+  }
+ ]
+}

@@ -799,8 +799,21 @@ and every status entry, ids shuffled across both versions.
 The tested prompt also had a status rule (keep the holder's subject and the "could", "if",
 "no" inside the event). It backfired: the model wrote bare statements ("X goes home") and
 left the modality to the label, which the judge marked as stated as done (49 of 77). The
-status rule is removed; the relation reading is kept. One seed, one judge: a direction
+status rule was replaced; the relation reading is kept. One seed, one judge: a direction
 signal, not a precise rate.
+
+Second status rule (`run19/direction/status/`): "write the event as a sentence that stays true
+read alone, with the holder and the verb of wishing, planning, fearing, doubting inside it,
+never the bare event". Same five chapters, status only, judged blind mixed with the old output:
+
+| Status entries | Old prompt | New prompt |
+|--|--|--|
+| Right | 54/84 (64 %) | 125/132 (95 %) |
+| Stated as done | 22 | 2 |
+| Wrong person | 3 | 2 |
+
+More entries too (132 vs 84). Kept in `discourse-step.md`. The old prompt scores 73 % and
+64 % under two judges: the ±9 points are judge variance, the gap is far larger.
 
 **Self-check before answering** (`run19/exam/ans-look3.txt`). The answerer splits the question
 into its parts and makes one more call for each part not yet backed by a paragraph id. Graded

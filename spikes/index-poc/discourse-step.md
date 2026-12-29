@@ -34,6 +34,10 @@ intention, order or request, question, dream, vision or hallucination, memory or
 (happened, but earlier), lie (the text shows it is false), belief (true only for the holder),
 rumour, story told by a character, future (will happen).
 Give the holder: who wishes, plans, dreams, believes, lies or tells it ("narrator" if none).
+Write the event as a sentence that stays true when read alone, without its label: put the
+holder and the verb of wishing, planning, fearing, doubting or saying inside it ("<Name> wants
+to leave", "<Name> plans to sell the house", "<Name> doubts that <Name> came", "<Name> could
+have called <Name>"), never the bare event ("<Name> leaves").
 
 Output one JSON object, nothing else:
 
