@@ -693,3 +693,12 @@ model for the contradiction check.
   which is enough here. The test is too easy to show a difference; harder traps next
   (a dream told without any hint until much later, a lie never exposed in words).
 - Again, part of the discourse output came out in English for a non-English book.
+
+**Motifs by code** (`motifs.py`, no model). Chapter keywords by TF-IDF, recurring images by
+residual IDF (Church & Gale: words in fewer chapters than their count predicts), and echoes
+(words in the first and last tenth of the book, rare in between). Stopwords are the book's
+own 150 most frequent words, so it works in any language. On the German book the echoes
+list finds the caterpillar episode recalled at the end and "Schönheit" framing the book,
+both in the exam's reference answer for the opening/ending question; the motif list is
+noisier (verbs of motion, pronoun forms) and needs lemmas or a small-model filter to be
+useful as a layer. Output: `run18/motifs.md`.
