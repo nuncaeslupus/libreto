@@ -3,16 +3,21 @@
 usage: python3 langcheck.py WORK [DIR ...]   (default DIR: discourse scenes structure)
 The book's own vocabulary (words used 3+ times) stands for its language. A text field of
 6+ words with under a quarter of its words in that vocabulary is flagged; a step whose share of flagged fields is
-over 5 % should be re-run with the language rule, since search at question time uses the
+over 5 % should be re-run (all flagged fields go to WORK/langcheck.json) with the language rule, since search at question time uses the
 book's own words.
 """
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
 WORD = re.compile(r"[^\W\d_]+", re.UNICODE)
+
+
+def words(s):
+    return [t.lower() for t in WORD.findall(unicodedata.normalize("NFC", s))]
 
 
 def strings(x):
@@ -29,27 +34,32 @@ def strings(x):
 def main(work, dirs):
     w = Path(work)
     text = " ".join(f.read_text(encoding="utf-8") for f in sorted((w / "book").glob("ch*.txt")))
-    top = {t for t, k in Counter(t.lower() for t in WORD.findall(text)).items() if k >= 3}
+    top = {t for t, k in Counter(words(text)).items() if k >= 3}
+    if not top:
+        sys.exit("no book text in WORK/book/ch*.txt: nothing to compare with")
+    report = {}
     for d in dirs or ["discourse", "scenes", "structure"]:
         files = sorted((w / d).glob("*.json"))
         if not files:
+            print(f"{d}: not checked (no files)")
             continue
         n = bad = 0
-        sample = []
+        flagged = []
         for f in files:
             for s in strings(json.loads(f.read_text(encoding="utf-8"))):
-                words = [t.lower() for t in WORD.findall(s)]
-                if len(words) < 6:
+                ws = words(s)
+                if len(ws) < 6:
                     continue
                 n += 1
-                if sum(t in top for t in words) < len(words) / 4:
+                if sum(t in top for t in ws) < len(ws) / 4:
                     bad += 1
-                    if len(sample) < 3:
-                        sample.append(f"{f.stem}: {s[:80]}")
+                    flagged.append(f"{f.stem}: {s}")
         share = bad / n if n else 0
         print(f"{d}: {bad}/{n} fields in another language ({share:.0%})" + (" RE-RUN" if share > 0.05 else ""))
-        for s in sample:
-            print("  ", s)
+        for s in flagged[:3]:
+            print("  ", s[:80])
+        report[d] = flagged
+    (w / "langcheck.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
