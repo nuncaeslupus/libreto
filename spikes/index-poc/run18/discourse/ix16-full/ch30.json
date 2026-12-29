@@ -1,0 +1,30 @@
+{"scene": "c30",
+ "relations": [
+  {"paras": ["c30p002", "c30p003"], "type": "contrast", "a": "Peter hofft auf gemeinsames Warten, gemeinsame Pläne und Spiel mit dem Kind", "b": "Von dem allem geschieht nichts", "signal": "implicit"},
+  {"paras": ["c30p003"], "type": "cause", "a": "Julie will es anders", "b": "Von Peters Hoffnungen geschieht nichts", "signal": "implicit"},
+  {"paras": ["c30p003", "c30p004"], "type": "cause", "a": "Julie will es anders", "b": "Peter muss Julie recht geben", "signal": "implicit"},
+  {"paras": ["c30p002", "c30p004"], "type": "concession", "a": "Peter hat sich auf die gemeinsame Zeit mit Julie gefreut", "b": "Peter kann nicht traurig darüber sein", "signal": "implicit"},
+  {"paras": ["c30p005"], "type": "purpose", "a": "Julie ist in dieser Zeit allein und lebt nur dem Kind", "b": "Julie reist nach Hause", "signal": "um ... zu"},
+  {"paras": ["c30p005"], "type": "purpose", "a": "Dem Kind kommt die heimatliche Schönheit zugute", "b": "Julie nimmt von der heimatlichen Schönheit, soviel sie kann", "signal": "damit"},
+  {"paras": ["c30p006"], "type": "cause", "a": "Der Lärm der Welt kann dort nicht eindringen", "b": "Julie kann dort ungestört sein", "signal": "implicit"},
+  {"paras": ["c30p005", "c30p006"], "type": "motive", "a": "Julie fürchtet, dass Peters Augen sich mit Nachsicht und Rührung von ihrer Gestalt abwenden", "b": "Julie reist nach Hause", "signal": "implicit"},
+  {"paras": ["c30p002"], "type": "condition", "a": "Das Kind kommt zur Welt", "b": "Peter will Julie pflegen und bei ihr sein", "signal": "wenn"},
+  {"paras": ["c30p002"], "type": "condition", "a": "Julie braucht Peter", "b": "Julie kann nach Peter greifen", "signal": "wenn"},
+  {"paras": ["c30p002", "c30p005"], "type": "contrast", "a": "Peter stellt sich gemeinsame Zeit mit Julie und dem Kind vor", "b": "Julie will allein zu Hause sein", "signal": "implicit"},
+  {"paras": ["c30p005", "c30p007"], "type": "reaction", "a": "Julie will nach Hause reisen", "b": "Peter widerspricht nicht und lässt sie reisen", "signal": "implicit"}
+ ],
+ "status": [
+  {"para": "c30p002", "event": "Peter wartet gemeinsam mit Julie", "status": "wish", "holder": "Peter", "quote": "Er hatte auf die Stunden gemeinsamen Wartens gehofft"},
+  {"para": "c30p002", "event": "Peter pflegt Julie, wenn das Kind kommt", "status": "hypothetical", "holder": "Peter", "quote": "wenn das Kind käme"},
+  {"para": "c30p002", "event": "Julie greift nach Peter, wenn sie ihn braucht", "status": "hypothetical", "holder": "Peter", "quote": "wenn sie ihn brauchte"},
+  {"para": "c30p002", "event": "Julie und Peter machen Pläne und spielen mit dem Kind", "status": "wish", "holder": "Peter", "quote": "daß sie an anderen Tagen Pläne machen würden"},
+  {"para": "c30p003", "event": "Gemeinsames Warten, Pläne und Spiel mit dem Kind geschehen", "status": "actual-negated", "holder": "narrator", "quote": "Von dem allem geschah nichts"},
+  {"para": "c30p003", "event": "Julie wünscht, dass es anders ist", "status": "wish", "holder": "Julie", "quote": "Julie wollte es anders"},
+  {"para": "c30p004", "event": "Peter ist traurig darüber", "status": "actual-negated", "holder": "narrator", "quote": "Er konnte nicht traurig darüber sein"},
+  {"para": "c30p005", "event": "Julie reist nach Hause", "status": "plan or intention", "holder": "Julie", "quote": "Julie wollte nach Hause, um in dieser Zeit allein zu sein"},
+  {"para": "c30p005", "event": "Julie lebt nur dem Kind", "status": "plan or intention", "holder": "Julie", "quote": "nur dem Kinde zu leben"},
+  {"para": "c30p005", "event": "Julie nimmt von der heimatlichen Schönheit, soviel sie kann", "status": "plan or intention", "holder": "Julie", "quote": "soviel sie nur konnte"},
+  {"para": "c30p005", "event": "Das Kind kommt in der heimatlichen Umgebung zur Welt", "status": "plan or intention", "holder": "Julie", "quote": "in dieser sollte das Kind zur Welt kommen"},
+  {"para": "c30p006", "event": "Peter würde Julies Andacht dort nicht stören", "status": "hypothetical", "holder": "Julie", "quote": "würde nicht einmal Peter ihre Andacht stören"},
+  {"para": "c30p006", "event": "Peters Augen wenden sich mit Nachsicht und Rührung von Julies Gestalt ab", "status": "hypothetical", "holder": "Julie", "quote": "Peters Augen sich mit Nachsicht und Rührung abwenden"}
+ ]}

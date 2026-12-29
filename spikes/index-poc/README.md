@@ -659,3 +659,21 @@ claims for a detail it had just learned the name of. That loop is what the quest
 So question time should be a short loop over the Index (map → fetch → read → fetch again),
 with a cap on steps, rather than one package. A second grader moved one set by 4 points,
 so differences under ~4 are noise.
+
+**A short loop over the Index** (`look.py`). Question time as tools a model calls: `map`,
+`chapter cNN`, `person NAME`, `knowledge NAME`, `grep WORD…`, `why WORD…` (discourse
+relations), `status WORD…` (event status), `profile`, `issues`; at most 8 calls per
+question, each output ≤ 6,000 chars and logged (`run18/exam/look*-log.jsonl`). Graded
+blind with the whole-book answers (`grades16e.json`):
+
+| Sources | L1 | L2 | L3 | L4 | L5 | L6 | Total /48 | Read per question |
+|---------|----|----|----|----|----|----|-----------|-------------------|
+| Loop, no `why` | 8 | 5 | 7 | 7 | 7 | 8 | 42 | ~19k chars |
+| Loop + `why`/`status` (discourse on all 36 chapters) | 8 | 7 | 7 | 6 | 7 | 8 | 43 | ~10k chars |
+| Whole book | 8 | 8 | 8 | 8 | 8 | 8 | 48 | ~330k chars |
+
+The loop reads 3–6 % of the book per question and keeps ~90 % of the score. `why` lifts
+the cause questions (L2 5 → 7) and halves what is read. Misses left: a trigger told in
+one line of dialogue, a pace judged from the prose itself, and one character's final view
+of the book's theme. Some discourse relations came out in English for a German book;
+`why` searches then miss them (the prompt says "language of the book"; enforce it in code).

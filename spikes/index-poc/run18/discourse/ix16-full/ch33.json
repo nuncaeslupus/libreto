@@ -1,0 +1,25 @@
+{"scene": "c33",
+ "relations": [
+  {"paras": ["c33p005", "c33p001"], "type": "cause", "a": "Die Glut des Sommers brütet zwischen den Hecken und lässt die Blumen lohen", "b": "Stockrosen, Geranien, Begonien und Nelken blühen brennend rot", "signal": "implicit"},
+  {"paras": ["c33p002", "c33p003"], "type": "cause", "a": "Sträucher und Stauden reichen nicht aus", "b": "Winden, wilde Rosen und Unkraut wuchern als Ersatz", "signal": "Wo ... nicht reichten"},
+  {"paras": ["c33p003", "c33p004"], "type": "cause", "a": "Ranken, Spinnfäden und Sommerhaar machen das Dickicht dichter", "b": "Die grünen Wände schließen sich, engen die Luft ein und lassen nur wenig Licht durch", "signal": "implicit"},
+  {"paras": ["c33p008", "c33p009"], "type": "during", "a": "Der Tag kommt herauf, steht seine Stunden und geht hinunter", "b": "Die Stille herrscht im Garten vom Morgen bis zum Abend", "signal": "vom Morgen bis zum Abend"},
+  {"paras": ["c33p009", "c33p010"], "type": "cause", "a": "Die Stille im Garten ist wie eine fremde Frau, die niemand stören soll", "b": "Keiner soll sprechen, denn Worte sind wie Steinwürfe in einen schweigenden See", "signal": "implicit"},
+  {"paras": ["c33p010", "c33p011"], "type": "evidence", "a": "Unter der glatten Fläche schlafen Angst und Entsetzen", "b": "Die da saßen wissen, dass niemand sprechen darf", "signal": "implicit"},
+  {"paras": ["c33p012"], "type": "concession", "a": "Die da saßen wollen diese Augen nicht sehen", "b": "Sie hängen ihre Blicke an die Augen und sehen sie überall", "signal": "doch"},
+  {"paras": ["c33p012", "c33p013"], "type": "cause", "a": "Die da saßen fühlen die Augen überall", "b": "Die Angst ist in ihnen selbst, tief in ihren Seelen", "signal": "implicit"},
+  {"paras": ["c33p014"], "type": "contrast", "a": "Die eine zittert vor dem Schatten, weil er dunkel ist", "b": "Dieselbe zittert vor der Helle, weil sie schreit", "signal": "weil ... und ... weil"},
+  {"paras": ["c33p014", "c33p015"], "type": "contrast", "a": "Die eine fürchtet Verstecke in den Büschen und die Dunkelheit", "b": "Die andere wartet auf Schmerzen und lacht ihrem Kinde zu", "signal": "implicit"},
+  {"paras": ["c33p015"], "type": "purpose", "a": "Die andere breitet die Hände aus", "b": "Der Tod soll das Kind nicht sehen", "signal": "damit"},
+  {"paras": ["c33p015", "c33p016"], "type": "after", "a": "Die Frauen fürchten und hoffen in der erstickenden Stille des Gartens", "b": "So geht der Sommer vorüber", "signal": "So"}
+ ],
+ "status": [
+  {"para": "c33p009", "event": "Keiner soll wagen, die Stille zu stören", "status": "order or request", "holder": "narrator", "quote": "Keiner sollte wagen, sie zu stören."},
+  {"para": "c33p010", "event": "Keiner soll im Garten sprechen", "status": "order or request", "holder": "narrator", "quote": "Keiner sollte sprechen."},
+  {"para": "c33p011", "event": "Angst und Blicke sind im Garten da", "status": "belief", "holder": "Die da saßen", "quote": "Die da saßen, wußten das."},
+  {"para": "c33p012", "event": "Die da saßen die Augen nicht sehen", "status": "wish", "holder": "Die da saßen", "quote": "Sie wollten sie nicht sehen"},
+  {"para": "c33p014", "event": "Jemand könnte sich in den Büschen verstecken", "status": "possible", "holder": "die eine", "quote": "fürchtete die Büsche, in denen sich einer verstecken könnte"},
+  {"para": "c33p015", "event": "Ungewisse Lichter der Zukunft erscheinen", "status": "vision or hallucination", "holder": "die andere", "quote": "sah ungewisse Lichter der Zukunft"},
+  {"para": "c33p015", "event": "Schmerzen werden kommen", "status": "future", "holder": "die andere", "quote": "wartete auf Schmerzen"},
+  {"para": "c33p015", "event": "Der Tod soll das Kind nicht sehen", "status": "plan or intention", "holder": "die andere", "quote": "damit der Tod es nicht sehe"}
+ ]}
