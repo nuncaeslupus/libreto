@@ -1,0 +1,22 @@
+{"scene": "c31",
+ "relations": [
+  {"paras": ["c31p001", "c31p001"], "type": "cause", "a": "Vieuvicq a inventé l'appareil de changement de voies", "b": "l'appareil a fait une grande fortune à son inventeur", "signal": "après avoir fait"},
+  {"paras": ["c31p001", "c31p001"], "type": "cause", "a": "l'appareil est en service dans les grandes gares", "b": "il évite chaque jour des accidents terribles", "signal": "évite chaque jour"},
+  {"paras": ["c31p002", "c31p002"], "type": "cause", "a": "le père Morel a reçu la fortune de l'invention", "b": "il ne met plus les pieds à la gare que pour toucher ses coupons", "signal": "devenu rentier"},
+  {"paras": ["c31p002", "c31p002"], "type": "reaction", "a": "le père Morel parle de sa corde", "b": "il ôte sa casquette", "signal": "sans ôter sa casquette"},
+  {"paras": ["c31p003", "c31p003"], "type": "after", "a": "le mariage de Jeanne est béni à Cormeuilles, durant l'été de 1880", "b": "Mawbray épouse peu après la belle de la season", "signal": "Peu de temps après"},
+  {"paras": ["c31p003", "c31p003"], "type": "contrast", "a": "Lady Rosamund est dame d'honneur, dont le portrait orne les vitrines", "b": "elle regrette de toute son âme le temps où elle n'était qu'une pauvre fille", "signal": "Mais on dit"},
+  {"paras": ["c31p004", "c31p004"], "type": "cause", "a": "la dame aux yeux verts a de belles relations parmi les hauts personnages", "b": "elle a fait son chemin dans le high life républicain", "signal": "a fait son chemin"},
+  {"paras": ["c31p004", "c31p004"], "type": "cause", "a": "la dame fréquente la roture", "b": "elle a senti le besoin de s'anoblir", "signal": "depuis qu'elle fréquente la roture"},
+  {"paras": ["c31p005", "c31p005"], "type": "cause", "a": "les Monguilhem ont été engloutis par le Krach", "b": "ils ont disparu", "signal": "engloutis par le Krach"},
+  {"paras": ["c31p005", "c31p005"], "type": "contrast", "a": "Javerlhac prétend avoir une pièce aux Français", "b": "ses amis du cercle affirment qu'elle est restée chez le concierge", "signal": "prétend ... affirment"},
+  {"paras": ["c31p006", "c31p006"], "type": "concession", "a": "madame de Rambure avait longtemps résisté", "b": "elle est venue passer l'automne à Vieuvicq", "signal": "après avoir résisté longtemps"},
+  {"paras": ["c31p006", "c31p006"], "type": "cause", "a": "madame de Rambure est venue à Vieuvicq", "b": "le château a repris l'aspect du début de l'histoire", "signal": "Le château a repris"},
+  {"paras": ["c31p006", "c31p006"], "type": "reaction", "a": "la nourrice berce un bébé rose", "b": "madame de Rambure embrasse l'enfant bien souvent", "signal": "quand personne ne la voyait"},
+  {"paras": ["c31p007", "c31p007"], "type": "evidence", "a": "la devise de la famille est gravée sur la façade", "b": "elle garde la vieille orthographe", "signal": "toujours"}
+ ],
+ "status": [
+  {"para": "c31p003", "event": "Lady Rosamund regrette le temps où elle n'était qu'une pauvre fille", "status": "rumour", "holder": "on", "quote": "elle regrette de toute son âme le temps"},
+  {"para": "c31p005", "event": "Javerlhac a une pièce aux Français", "status": "story told by a character", "holder": "Javerlhac", "quote": "Javerlhac prétend avoir une pièce aux Français"},
+  {"para": "c31p005", "event": "La pièce est restée chez le concierge", "status": "rumour", "holder": "amis du cercle", "quote": "qu'elle est restée chez le concierge"}
+ ]}

@@ -1,0 +1,33 @@
+{"scene": "c02",
+ "relations": [
+  {"paras": ["c02p002"], "type": "cause", "a": "Les enfants n'ont ni frère ni sœur", "b": "Les enfants s'adorent malgré la différence d'âge", "signal": "d'autant plus … qu'"},
+  {"paras": ["c02p003"], "type": "contrast", "a": "Les enfants sont élevés sévèrement dans leur famille", "b": "Les enfants sont gâtés par les parents de l'autre", "signal": "implicit"},
+  {"paras": ["c02p004", "c02p005"], "type": "reaction", "a": "Les deux ménages se reprochent de gâter les enfants", "b": "Le marquis se plaint de la faiblesse de son ami envers Guy", "signal": "implicit"},
+  {"paras": ["c02p006"], "type": "cause", "a": "Guy sait qu'il peut tout obtenir de Vieuvicq", "b": "Guy abuse de la faiblesse de Vieuvicq", "signal": "et il en abuse"},
+  {"paras": ["c02p007"], "type": "cause", "a": "Les Cormeuilles n'ont pas de fils", "b": "Le marquis gâte les enfants des autres", "signal": "voilà ce que c'est que de"},
+  {"paras": ["c02p008"], "type": "cause", "a": "Guy a mal aux yeux et ne peut plus s'amuser", "b": "Jeanne laisse ses jouets et ne quitte plus son ami", "signal": "dès lors"},
+  {"paras": ["c02p009", "c02p010"], "type": "condition", "a": "Guy ferme tout à fait les yeux", "b": "Jeanne le conduit dans le parc", "signal": "implicit"},
+  {"paras": ["c02p010", "c02p012"], "type": "reaction", "a": "Guy perd confiance et cherche à voir clair", "b": "Jeanne resserre le bandeau", "signal": "implicit"},
+  {"paras": ["c02p013", "c02p014"], "type": "purpose", "a": "Les deux mères donnent l'aumône", "b": "Jeanne entraîne Guy sur le passage des mères et joue la mendiante", "signal": "implicit"},
+  {"paras": ["c02p015"], "type": "contrast", "a": "La marquise rit des deux mendiants improvisés", "b": "Madame de Vieuvicq les considère longtemps avec mélancolie", "signal": "Quant à"},
+  {"paras": ["c02p016"], "type": "purpose", "a": "Dieu écoute la prière de madame de Vieuvicq", "b": "Madame de Vieuvicq dépose un baiser sur chaque front", "signal": "implicit"},
+  {"paras": ["c02p017", "c02p018"], "type": "during", "a": "Les parents causent autour de la table", "b": "Guy et Jeanne restent silencieux dans le salon", "signal": "implicit"},
+  {"paras": ["c02p018", "c02p019"], "type": "cause", "a": "C'est la dernière soirée avant le départ", "b": "Guy ne parle pas", "signal": "parce que"},
+  {"paras": ["c02p019", "c02p020"], "type": "concession", "a": "Jeanne ne sera plus là demain", "b": "ils se reverront l'année prochaine à Cormeuilles", "signal": "c'est vrai ; mais"},
+  {"paras": ["c02p021", "c02p022"], "type": "cause", "a": "Jeanne est absente", "b": "Le temps paraît long à Guy", "signal": "quand"},
+  {"paras": ["c02p022", "c02p023"], "type": "condition", "a": "Jeanne sera grande", "b": "Guy et Jeanne pourront se marier", "signal": "quand"},
+  {"paras": ["c02p025"], "type": "evidence", "a": "Claude, l'homme d'écurie, s'est marié avant d'avoir tiré au sort", "b": "Jeanne juge le mariage facile", "signal": "puisque"},
+  {"paras": ["c02p026", "c02p027"], "type": "after", "a": "Jeanne rejoint sa bonne pour aller au lit", "b": "Le lendemain à cinq heures, la voiture attend devant le perron", "signal": "Le lendemain"},
+  {"paras": ["c02p027", "c02p028"], "type": "during", "a": "Le marquis presse les derniers adieux", "b": "Les grandes personnes échangent baisers et poignées de mains", "signal": "implicit"},
+  {"paras": ["c02p028"], "type": "reaction", "a": "La voix sévère du marquis se fait entendre", "b": "Jeanne monte en voiture", "signal": "et sa fille se hâta"},
+  {"paras": ["c02p028", "c02p029"], "type": "during", "a": "L'équipage s'éloigne dans l'avenue", "b": "Une petite tête se penche à la portière", "signal": "tandis que"}
+ ],
+ "status": [
+  {"para": "c02p019", "event": "Jeanne ne sera plus là le lendemain", "status": "future", "holder": "Guy", "quote": "Demain, à la même heure, tu ne seras plus là"},
+  {"para": "c02p020", "event": "Ils se reverront l'année prochaine à Cormeuilles", "status": "future", "holder": "Jeanne", "quote": "nous nous reverrons l'année prochaine"},
+  {"para": "c02p022", "event": "Ils pourront se marier quand ils seront grands", "status": "possible", "holder": "Jeanne", "quote": "nous pourrons nous marier"},
+  {"para": "c02p025", "event": "Le mariage est facile", "status": "belief", "holder": "Jeanne", "quote": "ce doit être facile"},
+  {"para": "c02p025", "event": "Claude s'est marié parce que lui et sa future ont rendu la chose indispensable", "status": "story told by a character", "holder": "le marquis de Cormeuilles", "quote": "s'étaient arrangés pour rendre la chose indispensable"},
+  {"para": "c02p005", "event": "Le marquis veut savoir comment élever sa fille", "status": "question", "holder": "le marquis de Cormeuilles", "quote": "Comment veux-tu que j'élève ma fille"},
+  {"para": "c02p028", "event": "Guy veut se montrer homme et dominer son émotion", "status": "plan or intention", "holder": "Guy", "quote": "faisait tous ses efforts pour se montrer homme"}
+ ]}

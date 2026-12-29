@@ -1,0 +1,27 @@
+{"scene": "c05",
+ "relations": [
+  {"paras": ["c05p005", "c05p006"], "type": "reaction", "a": "Guy marche sous les ombrages, songeant aux tranchées", "b": "Manet interpelle Guy et lui demande s'il ne reconnaît plus les anciens", "signal": "implicit"},
+  {"paras": ["c05p008", "c05p009"], "type": "reaction", "a": "Manet ne reconnaît pas Guy", "b": "Guy rappelle qu'il était son voisin d'amphi", "signal": "implicit"},
+  {"paras": ["c05p010", "c05p011"], "type": "cause", "a": "Guy a disparu depuis deux ans", "b": "On croit Guy mort", "signal": "Mais tu as disparu"},
+  {"paras": ["c05p012", "c05p013"], "type": "after", "a": "Ils se rendent au buffet", "b": "Ils s'assoient pour déjeuner", "signal": "Quand ils furent assis"},
+  {"paras": ["c05p015", "c05p016"], "type": "reaction", "a": "Guy annonce qu'il est mécanicien de première classe", "b": "Manet fait un geste et continue de déguster son vin", "signal": "implicit"},
+  {"paras": ["c05p017", "c05p018"], "type": "contrast", "a": "Manet a reculé devant l'expatriation, dure", "b": "Guy a dû endurer bien pis comme apprenti", "signal": "encore pis"},
+  {"paras": ["c05p020"], "type": "cause", "a": "Il faut un an pour être bon chauffeur", "b": "Guy est maintenant un monsieur qui conduit les express", "signal": "Eh! mon cher, il faut un an"},
+  {"paras": ["c05p022", "c05p023"], "type": "contrast", "a": "On donne cent mille francs à un cheval de course", "b": "Manet préfère le cheval, qui est vivant", "signal": "Chacun son goût"},
+  {"paras": ["c05p024", "c05p025"], "type": "reaction", "a": "Guy vante le charme de commander une machine", "b": "Manet le traite de poète et refuse de voyager avec lui", "signal": "Le ciel m'en préserve"},
+  {"paras": ["c05p026", "c05p027"], "type": "contrast", "a": "Les fils des preux ont des préjugés agréables à leurs passagers", "b": "La chevalerie n'a rien à voir avec une locomotive", "signal": "Bah!"},
+  {"paras": ["c05p028"], "type": "cause", "a": "Le chauffeur a sauté à bas du tender", "b": "Guy est resté et a évité la collision", "signal": "Moi, j'ai trouvé que ces choses-là ne se font pas"},
+  {"paras": ["c05p030"], "type": "purpose", "a": "Guy observe le chauffage des machines", "b": "Il recueille des observations pour s'en servir un jour", "signal": "dont je me servirai un jour"},
+  {"paras": ["c05p031", "c05p032"], "type": "reaction", "a": "Manet dit que les croisés se voileraient la face", "b": "Guy répond que les nobles traitent les ouvriers d'inutiles puis crient qu'ils dérogent", "signal": "Vous êtes tous les mêmes"},
+  {"paras": ["c05p033"], "type": "after", "a": "Le chef de train annonce que l'express peut partir", "b": "Guy fait un signe d'adieu puis donne un coup de sifflet", "signal": "Un quart d'heure après"}
+ ],
+ "status": [
+  {"para": "c05p010", "event": "Guy est mort", "status": "belief", "holder": "Manet", "quote": "On te croit mort, mon bon"},
+  {"para": "c05p020", "event": "Guy conduira bientôt les express", "status": "plan or intention", "holder": "Guy", "quote": "Tout à l'heure nous irons la visiter"},
+  {"para": "c05p022", "event": "Guy sera à Orléans dans deux heures", "status": "future", "holder": "Guy", "quote": "dans deux heures, je serai à Orléans"},
+  {"para": "c05p024", "event": "Manet doit faire un voyage avec Guy", "status": "order or request", "holder": "Guy", "quote": "Viens avec moi, un jour"},
+  {"para": "c05p028", "event": "Guy aurait pu être renversé sans sa décision", "status": "hypothetical", "holder": "Guy", "quote": "j'ai pu éviter la capilotade"},
+  {"para": "c05p030", "event": "Guy sera ingénieur au matériel dans moins d'un an", "status": "future", "holder": "Guy", "quote": "Dans moins d'un an, je serai ingénieur au matériel"},
+  {"para": "c05p031", "event": "Les croisés se voileraient la face", "status": "hypothetical", "holder": "Manet", "quote": "Les croisés dont tu descends doivent se voiler la face"},
+  {"para": "c05p018", "event": "Manet aurait vu Guy apprenti, dans un passé difficile", "status": "hypothetical", "holder": "Guy", "quote": "Si tu m'avais connu apprenti!"}
+ ]}

@@ -742,3 +742,22 @@ final check (reads only the stored index).
   make impossible (a dead person acting, a destroyed thing used) as `unreal`; with that line
   the small model found the dream too (`lies-unreal.json`), and kept "a thousand times" as
   unclear rather than a lie.
+
+### Run 19: the question loop on a second book (French, held out)
+
+Same method as run 18 on *La meilleure part* (31 chapters, 45k words): scene and discourse
+layers by the small model, now four calls of eight chapters each with the book's language
+named (0 % of 3,600 text fields in another language); a new exam of 24 hard questions (L1–L6)
+written by another model that read the book; two answer sets, graded blind against the key.
+
+| Sources | Score /48 | Read per question |
+|--|--|--|
+| Whole book | 48 | ~283k chars |
+| `look.py` loop over the index | 43 | ~11k chars (~4 %) |
+
+Per level the loop lost points only on fine details and secondary points (L1 6/8, L4 6/8,
+L5 7/8); links, scenes and craft advice were 8/8. Same gap as the German book (43 vs 47–48),
+so the result holds on a second book and language. The lost points are omissions, not
+errors: the loop stopped before reaching a detail the index has. Next: a "check the
+reference list" step (each answer lists what it did not look up), or a larger call budget
+for L1/L4. Files: `run19/` (exam key next to the results, never in a work folder during the run).

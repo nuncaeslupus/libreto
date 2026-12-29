@@ -1,0 +1,26 @@
+{"scene": "c06",
+ "relations": [
+  {"paras": ["c06p001", "c06p002"], "type": "cause", "a": "La chaleur, la fumée et la vapeur ont collé la suie sur le visage de Guy", "b": "Guy est effrayant à voir", "signal": "Il eût été impossible de dire"},
+  {"paras": ["c06p002"], "type": "purpose", "a": "Guy rafraîchit ses tempes et ses mains au robinet", "b": "Profiter de la courte halte", "signal": "profitant de la courte halte"},
+  {"paras": ["c06p004", "c06p005"], "type": "reaction", "a": "Le chef de train ne peut pas donner le colis sans le signalement", "b": "La voyageuse dicte son nom", "signal": "Oui, sans doute, mon nom s'y trouve"},
+  {"paras": ["c06p006", "c06p007"], "type": "during", "a": "L'employé attend avec son calepin", "b": "La voyageuse dicte son nom : Madame Guillaume de Rambure", "signal": "lentement"},
+  {"paras": ["c06p007", "c06p008"], "type": "cause", "a": "Guy entend le nom de Madame Guillaume de Rambure", "b": "Guy étend les bras, un cri lui monte à la gorge", "signal": "Involontairement"},
+  {"paras": ["c06p009", "c06p010"], "type": "purpose", "a": "Guy veut que Jeanne se souvienne de lui", "b": "Il lui crie qu'il est Guy de Vieuvicq", "signal": "s'il lui criait"},
+  {"paras": ["c06p011"], "type": "cause", "a": "Guy a les mains et les vêtements couverts de suie", "b": "Jeanne ne pourrait le croire", "signal": "Comment pourrait-elle le croire?"},
+  {"paras": ["c06p011", "c06p012"], "type": "cause", "a": "Jeanne prendrait Guy pour un fou et s'enfuirait", "b": "Guy doit se taire", "signal": "Non! il fallait se taire"},
+  {"paras": ["c06p011", "c06p013"], "type": "condition", "a": "Le timbre du tender a sonné deux fois", "b": "Guy saute sur sa plate-forme", "signal": "D'ailleurs"},
+  {"paras": ["c06p012", "c06p013"], "type": "reaction", "a": "Le chef de train grommelle qu'on va coucher ici", "b": "Guy saute sur sa plate-forme et démarre", "signal": "D'un bond"},
+  {"paras": ["c06p013"], "type": "cause", "a": "Le coup de sifflet retentit, si long et si perçant", "b": "Jeanne porte les mains à ses oreilles", "signal": "si long et si perçant que"},
+  {"paras": ["c06p013", "c06p014"], "type": "after", "a": "La locomotive s'élance avec une saccade", "b": "Jeanne parle au chef de gare", "signal": "Pendant ce temps-là"},
+  {"paras": ["c06p015", "c06p016"], "type": "contrast", "a": "Jeanne croit que le mécanicien est ivre", "b": "Le chef de gare répond qu'il ne se grise pas", "signal": "Oh! madame, il n'est pas ivre"},
+  {"paras": ["c06p016", "c06p017"], "type": "reaction", "a": "Le mécanicien sera à l'amende", "b": "Jeanne trouve que ce sera bien fait", "signal": "Ce sera bien fait"},
+  {"paras": ["c06p016"], "type": "cause", "a": "Le mécanicien s'est mis en route brusquement", "b": "Il sera à l'amende", "signal": "Mais je ne sais pourquoi"}
+ ],
+ "status": [
+  {"para": "c06p009", "event": "La petite Jeanne d'autrefois", "status": "memory or flashback", "holder": "Guy", "quote": "la petite Jeanne d'autrefois"},
+  {"para": "c06p009", "event": "Jeanne ne le repousserait pas s'il lui criait son nom", "status": "hypothetical", "holder": "Guy", "quote": "elle ne le repousserait pas s'il lui criait"},
+  {"para": "c06p011", "event": "Jeanne prendrait Guy pour un fou et s'enfuirait", "status": "hypothetical", "holder": "Guy", "quote": "Elle le prendrait pour un fou"},
+  {"para": "c06p012", "event": "Ils vont coucher ici", "status": "question", "holder": "le chef de train", "quote": "Est-ce que nous allons coucher ici?"},
+  {"para": "c06p015", "event": "Le mécanicien est ivre", "status": "belief", "holder": "Jeanne", "quote": "Il a l'air d'un homme ivre"},
+  {"para": "c06p016", "event": "Le mécanicien sera à l'amende", "status": "future", "holder": "le chef de gare", "quote": "Il sera à l'amende"}
+ ]}
