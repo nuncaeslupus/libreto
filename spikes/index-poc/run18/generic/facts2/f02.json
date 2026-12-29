@@ -1,0 +1,484 @@
+{
+ "facts": [
+  {
+   "para": "c10p001",
+   "entity": "zia Simplicia",
+   "property": "ruolo",
+   "value": "madrina del battesimo di Augusto",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c10p001",
+   "entity": "zia Simplicia",
+   "property": "arrivo",
+   "value": "giunge la mattina della domenica",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "zia Simplicia",
+   "property": "desiderio",
+   "value": "avrebbe voluto una femmina",
+   "when": "prima della nascita",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "Augusto",
+   "property": "somiglianza",
+   "value": "ritratto parlante del nonno",
+   "when": "scena",
+   "account": "zia Simplicia afferma invocando il cielo"
+  },
+  {
+   "para": "c10p003",
+   "entity": "Augusto",
+   "property": "battesimo",
+   "value": "immerso nell'acqua benedetta",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c10p003",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "azione al battesimo",
+   "value": "rinuncia al demonio per Augusto, in latino",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c10p005",
+   "entity": "Augusto",
+   "property": "aspetto",
+   "value": "nasino non più grosso di un cece, labbruzzi rosei, pelle liscia",
+   "when": "scena",
+   "account": "i convitati lo vantano; Epaminonda lo riferisce con ironia"
+  },
+  {
+   "para": "c10p012",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "arrivo alla stazione",
+   "value": "cinque minuti prima della chiusura degli sportelli",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c10p015",
+   "entity": "Augusto",
+   "property": "cura consigliata",
+   "value": "un cucchiaino di sciroppo di cicoria ogni tanto",
+   "when": "scena",
+   "account": "suocero raccomanda a Epaminonda"
+  },
+  {
+   "para": "c10p015",
+   "entity": "Augusto",
+   "property": "precauzione",
+   "value": "non esporlo all'aria fredda",
+   "when": "scena",
+   "account": "suocero raccomanda a Epaminonda"
+  },
+  {
+   "para": "c10p016",
+   "entity": "treno del suocero",
+   "property": "destinazioni annunciate",
+   "value": "Sesto, Monza, Seregno, Como",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "Augusto",
+   "property": "età",
+   "value": "quindici giorni di vita",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "casa di Epaminonda",
+   "property": "numero di stanze",
+   "value": "quattro stanze",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c11p008",
+   "entity": "Augusto",
+   "property": "studi immaginati",
+   "value": "università di Pavia, diritto canonico",
+   "when": "futuro immaginato",
+   "account": "Epaminonda immagina"
+  },
+  {
+   "para": "c11p008",
+   "entity": "Augusto",
+   "property": "laurea immaginata",
+   "value": "addottorato in utroque, a Milano",
+   "when": "futuro immaginato",
+   "account": "Epaminonda immagina"
+  },
+  {
+   "para": "c11p008",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "opinione immaginata su Augusto",
+   "value": "lo crederebbe ingegnere",
+   "when": "futuro immaginato",
+   "account": "Epaminonda immagina"
+  },
+  {
+   "para": "c11p009",
+   "entity": "Epaminonda",
+   "property": "professione",
+   "value": "avvocato",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c12p002",
+   "entity": "Epaminonda",
+   "property": "malattie passate",
+   "value": "tisi, apoplessia, idropisia",
+   "when": "fino a pochi mesi prima",
+   "account": "story"
+  },
+  {
+   "para": "c12p002",
+   "entity": "Evangelina",
+   "property": "effetto sulla salute di Epaminonda",
+   "value": "lo ha guarito da molti morbi",
+   "when": "fino a pochi mesi prima",
+   "account": "story"
+  },
+  {
+   "para": "c12p003",
+   "entity": "Epaminonda",
+   "property": "testamento",
+   "value": "non ancora scritto; doveva essere olografo",
+   "when": "fino a poco prima",
+   "account": "story"
+  },
+  {
+   "para": "c12p004",
+   "entity": "Augusto",
+   "property": "erede",
+   "value": "erede legittimo di Epaminonda",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c12p006",
+   "entity": "Epaminonda",
+   "property": "abitudini",
+   "value": "esce dopo colazione e desinare; non va più al caffè",
+   "when": "da quando è nato Augusto",
+   "account": "story"
+  },
+  {
+   "para": "c12p007",
+   "entity": "Augusto",
+   "property": "carnagione e capelli",
+   "value": "probabilmente non biondo né bianco come neve, forse non ricciuto",
+   "when": "futuro immaginato",
+   "account": "Epaminonda immagina"
+  },
+  {
+   "para": "c12p009",
+   "entity": "bimbo sconosciuto per strada",
+   "property": "ricordo",
+   "value": "dice di aver visto Epaminonda l'anno scorso",
+   "when": "l'anno scorso",
+   "account": "Epaminonda immagina che il bimbo dica"
+  },
+  {
+   "para": "c12p010",
+   "entity": "Epaminonda",
+   "property": "paternità",
+   "value": "non era padre e non pensava a diventarlo prima di Augusto",
+   "when": "prima di Augusto",
+   "account": "story"
+  },
+  {
+   "para": "c12p010",
+   "entity": "Epaminonda",
+   "property": "attività",
+   "value": "aspetta un cliente che non viene",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c13p013",
+   "entity": "Evangelina",
+   "property": "latte",
+   "value": "non ne ha più da ieri; ne aveva poco la mattina",
+   "when": "da ieri",
+   "account": "Evangelina racconta a Epaminonda"
+  },
+  {
+   "para": "c13p017",
+   "entity": "madri in generale",
+   "property": "rimedio al latte che manca",
+   "value": "latte di un'altra donna oppure poppatoio",
+   "when": "in generale",
+   "account": "Epaminonda racconta a Evangelina"
+  },
+  {
+   "para": "c13p019",
+   "entity": "latte materno",
+   "property": "ritorno",
+   "value": "tornava, a volte nello stesso giorno",
+   "when": "in generale",
+   "account": "Epaminonda racconta a Evangelina"
+  },
+  {
+   "para": "c13p023",
+   "entity": "poppatoio",
+   "property": "proprietario",
+   "value": "il padre di Evangelina",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c13p027",
+   "entity": "Augusto",
+   "property": "alimentazione",
+   "value": "rifiuta il poppatoio dopo averne succhiato il latte",
+   "when": "primo tentativo col poppatoio",
+   "account": "story"
+  },
+  {
+   "para": "c13p036",
+   "entity": "latte del poppatoio",
+   "property": "composizione",
+   "value": "tale e quale a quello della mamma, anzi più dolce",
+   "when": "il giorno del poppatoio",
+   "account": "Epaminonda riferisce che Evangelina lo ha confessato"
+  },
+  {
+   "para": "c13p040",
+   "entity": "Augusto",
+   "property": "poppatoio",
+   "value": "non entra nelle grazie del bimbo",
+   "when": "dopo il secondo giorno",
+   "account": "story"
+  },
+  {
+   "para": "c13p046",
+   "entity": "medico",
+   "property": "abitazione",
+   "value": "terzo piano della nostra casa",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c13p046",
+   "entity": "medico, signora Geltrude, farmacista del canto della via",
+   "property": "promessa",
+   "value": "una balia per il giorno dopo",
+   "when": "la sera prima",
+   "account": "story"
+  },
+  {
+   "para": "c13p049",
+   "entity": "mia moglie",
+   "property": "giudizio del farmacista",
+   "value": "da compatire; quando si può è meglio",
+   "when": "scena",
+   "account": "il farmacista dice a Epaminonda"
+  },
+  {
+   "para": "c13p054",
+   "entity": "Epaminonda",
+   "property": "corporatura",
+   "value": "mette pancia",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c14p002",
+   "entity": "Benedetta Corti",
+   "property": "abbigliamento",
+   "value": "sei gonnelle, pezzuola di seta in capo, due grossi orecchini",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c14p003",
+   "entity": "Benedetta Corti",
+   "property": "chi l'ha mandata",
+   "value": "il farmacista",
+   "when": "scena",
+   "account": "Benedetta dice a Epaminonda"
+  },
+  {
+   "para": "c14p014",
+   "entity": "tende di casa",
+   "property": "materiale",
+   "value": "lana e cotone",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c14p018",
+   "entity": "marito di Benedetta Corti",
+   "property": "mestiere",
+   "value": "carrettiere, quasi mai in casa",
+   "when": "scena",
+   "account": "Benedetta racconta a Epaminonda"
+  },
+  {
+   "para": "c14p018",
+   "entity": "figlio di Benedetta Corti",
+   "property": "stato",
+   "value": "morto, preso dal Signore",
+   "when": "di recente",
+   "account": "Benedetta racconta a Epaminonda"
+  },
+  {
+   "para": "c14p018",
+   "entity": "Benedetta Corti",
+   "property": "esperienza come balia",
+   "value": "seconda volta in casa di signori",
+   "when": "scena",
+   "account": "Benedetta racconta a Epaminonda"
+  },
+  {
+   "para": "c14p021",
+   "entity": "Benedetta Corti",
+   "property": "figli persi",
+   "value": "anche la prima volta un figlio è morto",
+   "when": "prima volta come balia",
+   "account": "Benedetta conferma a Epaminonda"
+  },
+  {
+   "para": "c14p023",
+   "entity": "madri contadine",
+   "property": "frasario sulla mortalità infantile",
+   "value": "la croce che ci aiuta",
+   "when": "in generale",
+   "account": "Epaminonda generalizza"
+  },
+  {
+   "para": "c14p025",
+   "entity": "Benedetta Corti",
+   "property": "latte",
+   "value": "abbondante",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c14p034",
+   "entity": "Benedetta Corti",
+   "property": "richiesta di salario",
+   "value": "trentacinque lire al mese",
+   "when": "scena",
+   "account": "Benedetta chiede"
+  },
+  {
+   "para": "c14p034",
+   "entity": "altri signori",
+   "property": "salario pagato a Benedetta",
+   "value": "trentacinque lire al mese",
+   "when": "in passato",
+   "account": "Benedetta racconta"
+  },
+  {
+   "para": "c14p041",
+   "entity": "Benedetta Corti",
+   "property": "richiesta di compensi",
+   "value": "cento lire al primo dente, cento ai primi passi, cinquecento alla fine dell'allattamento",
+   "when": "scena",
+   "account": "Benedetta chiede"
+  },
+  {
+   "para": "c14p046",
+   "entity": "Benedetta Corti",
+   "property": "richiesta di vestiario e gioielli",
+   "value": "due abiti a stagione, orecchini, medaglione d'oro, argento nuovo in testa",
+   "when": "scena",
+   "account": "Benedetta chiede"
+  },
+  {
+   "para": "c15p005",
+   "entity": "famiglia di Epaminonda (i miei)",
+   "property": "luogo",
+   "value": "lontani, sa Dio dove",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p015",
+   "entity": "Epaminonda",
+   "property": "abitudine",
+   "value": "fuma il sigaro",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p027",
+   "entity": "farmacista del canto della via",
+   "property": "disponibilità",
+   "value": "ha una sposa di Musocco",
+   "when": "scena",
+   "account": "il farmacista riferisce a Epaminonda"
+  },
+  {
+   "para": "c15p029",
+   "entity": "Marianna",
+   "property": "età e aspetto",
+   "value": "giovine, fresca, bella",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p030",
+   "entity": "Marianna",
+   "property": "corporatura",
+   "value": "piccina, bianca, carnosa",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p034",
+   "entity": "Marianna",
+   "property": "distanza da Musocco",
+   "value": "quattro passi",
+   "when": "scena",
+   "account": "Marianna racconta a Epaminonda"
+  },
+  {
+   "para": "c15p036",
+   "entity": "Giuseppe",
+   "property": "spostamento",
+   "value": "va a Musocco e torna con la carriola a prendere moglie e figlio",
+   "when": "dopo due giorni",
+   "account": "story"
+  },
+  {
+   "para": "c15p036",
+   "entity": "Marianna",
+   "property": "permanenza in casa",
+   "value": "resta con loro un paio di giorni",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p041",
+   "entity": "marito di Marianna",
+   "property": "nome",
+   "value": "Giuseppe",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p051",
+   "entity": "Giuseppe",
+   "property": "carattere",
+   "value": "un po' timido, un buon figliuolo",
+   "when": "scena",
+   "account": "Marianna racconta a Epaminonda"
+  }
+ ]
+}

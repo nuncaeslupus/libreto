@@ -1,0 +1,492 @@
+{
+ "facts": [
+  {
+   "para": "c61p010",
+   "entity": "dottor Lelli",
+   "property": "statura",
+   "value": "\"lungo lungo\", \"non mai finito\"",
+   "when": "scene",
+   "account": "narratore (Epaminonda Placidi) tells Laura"
+  },
+  {
+   "para": "c61p010",
+   "entity": "dottor Lelli",
+   "property": "professione e nome",
+   "value": "dottore, si chiama Lelli",
+   "when": "scene",
+   "account": "narratore (Epaminonda Placidi) tells Laura"
+  },
+  {
+   "para": "c61p010",
+   "entity": "dottor Lelli",
+   "property": "sentimento verso Laurina",
+   "value": "le vuol bene, vorrebbe sposarla",
+   "when": "scene",
+   "account": "narratore (Epaminonda Placidi) tells Laura"
+  },
+  {
+   "para": "c61p010",
+   "entity": "Laura (Laurina)",
+   "property": "ballo",
+   "value": "ha ballato con il dottor Lelli l'altra sera",
+   "when": "the evening before the scene",
+   "account": "narratore (Epaminonda Placidi) tells Laura"
+  },
+  {
+   "para": "c61p019",
+   "entity": "dottor Lelli",
+   "property": "padre",
+   "value": "figlio d'un ottimo amico del Cavaliere",
+   "when": "scene",
+   "account": "il Cavaliere presents him"
+  },
+  {
+   "para": "c61p020",
+   "entity": "dottor Lelli",
+   "property": "conoscenza precedente",
+   "value": "già conosciuto dal nonno",
+   "when": "scene",
+   "account": "nonno exclaims"
+  },
+  {
+   "para": "c61p021",
+   "entity": "Signora Amalia",
+   "property": "visita dei Placidi",
+   "value": "dichiara di non essersi aspettata la visita",
+   "when": "scene",
+   "account": "Amalia lies to the visitors"
+  },
+  {
+   "para": "c61p022",
+   "entity": "Evangelina (moglie del narratore)",
+   "property": "programma della serata",
+   "value": "volevano andare a teatro, rinunciato all'ultimo momento",
+   "when": "scene",
+   "account": "Evangelina lies to Amalia (invented excuse)"
+  },
+  {
+   "para": "c61p027",
+   "entity": "Laurina (Laura)",
+   "property": "scuola",
+   "value": "non andrà più a scuola; studierà storia moderna in casa",
+   "when": "until spring",
+   "account": "nonno decides and announces it"
+  },
+  {
+   "para": "c61p027",
+   "entity": "nozze di Laurina e Lelli",
+   "property": "data",
+   "value": "a primavera",
+   "when": "future",
+   "account": "nonno pronounces it"
+  },
+  {
+   "para": "c61p031",
+   "entity": "signor De' Liberi (il signor Paolo)",
+   "property": "presenza in casa",
+   "value": "non si fa vedere per tutta la settimana dopo il sabato",
+   "when": "the week after the scene",
+   "account": "story"
+  },
+  {
+   "para": "c61p031",
+   "entity": "signor De' Liberi",
+   "property": "malattia",
+   "value": "non era ammalato",
+   "when": "the week of absence",
+   "account": "story"
+  },
+  {
+   "para": "c61p031",
+   "entity": "signor De' Liberi",
+   "property": "capelli",
+   "value": "biondi, tinti perché il parrucchiere lo ha persuaso",
+   "when": "on his return",
+   "account": "story"
+  },
+  {
+   "para": "c61p031",
+   "entity": "signor De' Liberi",
+   "property": "nozze",
+   "value": "annuncia le proprie nozze future",
+   "when": "on his return",
+   "account": "story"
+  },
+  {
+   "para": "c61p033",
+   "entity": "signorina Alice",
+   "property": "rapporto con Laurina",
+   "value": "compagna di scuola di Laurina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c61p034",
+   "entity": "signorina Alice",
+   "property": "età",
+   "value": "non ha ancora diciotto anni",
+   "when": "scene",
+   "account": "De' Liberi says it, with mock solemnity"
+  },
+  {
+   "para": "c61p037",
+   "entity": "signor De' Liberi (il signor Paolo)",
+   "property": "notti",
+   "value": "per alcune sere si aggira intorno alla casa del narratore, di notte",
+   "when": "the evenings after the announcement",
+   "account": "story"
+  },
+  {
+   "para": "c62p007",
+   "entity": "due vecchietti (compagni di vagone)",
+   "property": "numero",
+   "value": "sono solo due",
+   "when": "scene",
+   "account": "narratore is sure (he checked)"
+  },
+  {
+   "para": "c62p008",
+   "entity": "due vecchietti (compagni di vagone)",
+   "property": "biglietto",
+   "value": "hanno il biglietto per Parma",
+   "when": "scene",
+   "account": "narratore (Epaminonda Placidi) says in dialogue"
+  },
+  {
+   "para": "c62p009",
+   "entity": "viaggio di nozze di Laurina e Lelli",
+   "property": "destinazione",
+   "value": "Firenze, passando da Parma",
+   "when": "scene",
+   "account": "nonno jokes (says it in dialogue)"
+  },
+  {
+   "para": "c62p015",
+   "entity": "Augusto",
+   "property": "appellativo",
+   "value": "\"avvocatino\", avvocato in erba",
+   "when": "scene",
+   "account": "nonno calls him so"
+  },
+  {
+   "para": "c62p036",
+   "entity": "Augusto",
+   "property": "rapporto con la madre in pubblico",
+   "value": "si vergogna di baciare la madre in pubblico",
+   "when": "scene",
+   "account": "Evangelina says it"
+  },
+  {
+   "para": "c62p040",
+   "entity": "Augusto",
+   "property": "età",
+   "value": "ventidue anni",
+   "when": "scene",
+   "account": "Evangelina says it"
+  },
+  {
+   "para": "c62p023",
+   "entity": "Augusto",
+   "property": "modo di salutare i genitori",
+   "value": "saluta con un cenno del capo di sotto in su, imparato all'università",
+   "when": "scene",
+   "account": "narratore observes it"
+  },
+  {
+   "para": "c62p019",
+   "entity": "nonno (suocero del narratore)",
+   "property": "vita passata",
+   "value": "quasi tutta la vita a Como, con una filanda di bozzoli",
+   "when": "past",
+   "account": "story"
+  },
+  {
+   "para": "c63p001",
+   "entity": "cameretta di Laurina",
+   "property": "arredo",
+   "value": "putti rosei dipinti sul parato e sulle tende",
+   "when": "past",
+   "account": "story"
+  },
+  {
+   "para": "c63p004",
+   "entity": "Laurina",
+   "property": "biglietto alla madre",
+   "value": "scritto alla madre: l'ultimo pensiero di fanciulla è per lei",
+   "when": "scene",
+   "account": "Laurina writes it (story)"
+  },
+  {
+   "para": "c63p010",
+   "entity": "Laurina",
+   "property": "penultimo pensiero",
+   "value": "per il padre",
+   "when": "scene",
+   "account": "narratore (Epaminonda Placidi) guesses it"
+  },
+  {
+   "para": "c63p012",
+   "entity": "Laurina",
+   "property": "stato d'animo",
+   "value": "felice; il marito pensa che abbia dimenticato genitori e casa",
+   "when": "scene",
+   "account": "narratore (Epaminonda Placidi) says Lelli imagines it"
+  },
+  {
+   "para": "c63p020",
+   "entity": "dottor Lelli",
+   "property": "carattere",
+   "value": "uomo serio, anzi troppo serio",
+   "when": "scene",
+   "account": "Evangelina says it"
+  },
+  {
+   "para": "c63p027",
+   "entity": "dottor Lelli",
+   "property": "esperienza del mondo",
+   "value": "ha avuto molte curiosità e ci ha messo molto tempo a contentarle, prima del matrimonio",
+   "when": "before the marriage",
+   "account": "Lelli tells narratore (\"me lo diceva lui stesso\")"
+  },
+  {
+   "para": "c63p027",
+   "entity": "dottor Lelli",
+   "property": "esperienza del mondo",
+   "value": "conosce la sua parte di mondo",
+   "when": "before the marriage",
+   "account": "narratore (Epaminonda Placidi) guesses it"
+  },
+  {
+   "para": "c63p027",
+   "entity": "signor De' Liberi",
+   "property": "definizione delle proprie esperienze",
+   "value": "\"le curiosità contente dell'uomo maturo pel matrimonio\"",
+   "when": "before the marriage",
+   "account": "Lelli repeats it to narratore"
+  },
+  {
+   "para": "c63p036",
+   "entity": "gli sposi (treno)",
+   "property": "posizione",
+   "value": "a Codogno",
+   "when": "during the journey",
+   "account": "Evangelina says it"
+  },
+  {
+   "para": "c63p037",
+   "entity": "gli sposi (treno)",
+   "property": "posizione",
+   "value": "non ancora oltre Lodi",
+   "when": "during the journey",
+   "account": "narratore (Epaminonda Placidi) says it"
+  },
+  {
+   "para": "c63p040",
+   "entity": "gli sposi (treno)",
+   "property": "posizione",
+   "value": "fra Casalpusterlengo e Codogno, un po' più che a mezza via",
+   "when": "during the journey",
+   "account": "narratore (Epaminonda Placidi) says it, checking the timetable"
+  },
+  {
+   "para": "c63p042",
+   "entity": "orologio del narratore",
+   "property": "tipo",
+   "value": "un Vacheron con calotta d'argento annerita dagli anni",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c63p044",
+   "entity": "treno degli sposi",
+   "property": "ritardo",
+   "value": "due minuti a Codogno",
+   "when": "scene",
+   "account": "narratore (Epaminonda Placidi) says it"
+  },
+  {
+   "para": "c63p052",
+   "entity": "nastrino azzurro di Laurina",
+   "property": "luogo",
+   "value": "portato al collo la vigilia, ora sulla specchiera; il narratore se lo mette in tasca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c63p055",
+   "entity": "Augusto",
+   "property": "studi",
+   "value": "studia ed è concentrato solo sulla laurea",
+   "when": "scene",
+   "account": "nonno says it"
+  },
+  {
+   "para": "c63p060",
+   "entity": "Laurina e Lelli",
+   "property": "figli",
+   "value": "avranno presto dei figli, almeno uno",
+   "when": "future",
+   "account": "nonno predicts it"
+  },
+  {
+   "para": "c64p003",
+   "entity": "Laura (sposa)",
+   "property": "prima lettera",
+   "value": "arriva una mattina, scritta da moglie e da figlia",
+   "when": "after the wedding",
+   "account": "story (Laurina's letter)"
+  },
+  {
+   "para": "c64p004",
+   "entity": "sposi Laurina e Lelli",
+   "property": "ritorno a casa",
+   "value": "arrivano 24 ore prima dell'ora prefissa, senza avvisare",
+   "when": "after the honeymoon",
+   "account": "story"
+  },
+  {
+   "para": "c64p005",
+   "entity": "signor Paolo (De' Liberi)",
+   "property": "furto",
+   "value": "ha rubato a Laurina una pezzuola di seta e un guanto",
+   "when": "past",
+   "account": "Laurina tells her parents"
+  },
+  {
+   "para": "c64p005",
+   "entity": "nonno (suocero del narratore)",
+   "property": "incontro con Evangelina",
+   "value": "25 anni prima, alla stazione, aveva fatto arrossire sua figlia",
+   "when": "twenty-five years before",
+   "account": "story"
+  },
+  {
+   "para": "c64p006",
+   "entity": "Augusto",
+   "property": "studi",
+   "value": "studente all'università di Pavia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c64p006",
+   "entity": "il professore (presumibilmente dottor Lelli)",
+   "property": "incarico",
+   "value": "professore all'università di Pavia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c64p008",
+   "entity": "narratore e Evangelina",
+   "property": "trasferimento",
+   "value": "prima abitavano a Monza, poi si sono trasferiti a Milano",
+   "when": "past",
+   "account": "nonno says it"
+  },
+  {
+   "para": "c64p014",
+   "entity": "nonno (suocero del narratore)",
+   "property": "intenzione",
+   "value": "minaccia di andare a stare coi nipoti",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c64p023",
+   "entity": "nonno (suocero del narratore)",
+   "property": "età",
+   "value": "molti e troppi anni, non se ne sa il numero esatto",
+   "when": "scene",
+   "account": "nonno says it"
+  },
+  {
+   "para": "c65p002",
+   "entity": "narratore (Epaminonda Placidi)",
+   "property": "professione",
+   "value": "avvocato, con clienti e avversari",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c65p003",
+   "entity": "Augusto",
+   "property": "tesi di laurea",
+   "value": "la \"persona giuridica\" nel diritto romano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c65p004",
+   "entity": "Augusto",
+   "property": "opinione giuridica",
+   "value": "la persona fisica deve essere vitale, non solo nata viva",
+   "when": "scene",
+   "account": "Augusto argues it in his thesis"
+  },
+  {
+   "para": "c65p008",
+   "entity": "Augusto",
+   "property": "abito alla laurea",
+   "value": "mantellina nera da candidato",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c65p019",
+   "entity": "Augusto",
+   "property": "argomento in sede di laurea",
+   "value": "perfetto prima del termine di Ippocrate, secondo la fisiologia moderna e la medicina legale",
+   "when": "scene",
+   "account": "Augusto argues it at the defence"
+  },
+  {
+   "para": "c65p020",
+   "entity": "Fortunato Licetti",
+   "property": "nascita e morte",
+   "value": "nato dopo quattro mesi e mezzo di gestazione, morto a ottant'anni",
+   "when": "past",
+   "account": "Augusto cites him as an example"
+  },
+  {
+   "para": "c65p026",
+   "entity": "Augusto Placidi (figlio di Epaminonda)",
+   "property": "titolo",
+   "value": "dottore in utroque",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c65p027",
+   "entity": "zia Brigida",
+   "property": "rapporto con Augusto",
+   "value": "lo ha tenuto a battesimo",
+   "when": "past",
+   "account": "story"
+  },
+  {
+   "para": "c65p027",
+   "entity": "Augusto",
+   "property": "discendenza",
+   "value": "\"è di razza\"",
+   "when": "scene",
+   "account": "nonno says it, boasting"
+  },
+  {
+   "para": "c65p029",
+   "entity": "Augusto",
+   "property": "parentela",
+   "value": "fratello di Laurina",
+   "when": "scene",
+   "account": "narratore (Epaminonda Placidi) tells Laurina"
+  },
+  {
+   "para": "c65p031",
+   "entity": "Laurina (Laura)",
+   "property": "matrimonio",
+   "value": "ha preso marito per giocare con la bambola",
+   "when": "scene",
+   "account": "nonno says it"
+  }
+ ]
+}

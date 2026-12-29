@@ -1,0 +1,916 @@
+{
+ "facts": [
+  {
+   "para": "c64p003",
+   "entity": "Laura (Laurina), figlia del narratore",
+   "property": "stato civile",
+   "value": "sposa, appena sposata",
+   "when": "dopo il matrimonio",
+   "account": "story"
+  },
+  {
+   "para": "c64p004",
+   "entity": "Laura e il dottor Lelli, sposi",
+   "property": "ritorno a casa",
+   "value": "arrivati ventiquattro ore prima dell'ora prefissata",
+   "when": "al ritorno degli sposi",
+   "account": "story"
+  },
+  {
+   "para": "c64p005",
+   "entity": "il nonno (suocero del narratore)",
+   "property": "alla stazione, venticinque anni prima",
+   "value": "fece arrossire sua figlia Evangelina",
+   "when": "venticinque anni prima del ritorno degli sposi",
+   "account": "story"
+  },
+  {
+   "para": "c64p005",
+   "entity": "Paolo",
+   "property": "ha rubato a Laurina",
+   "value": "una pezzuola di seta e un guanto",
+   "when": "passato, non datato",
+   "account": "Laurina scherza davanti alla famiglia"
+  },
+  {
+   "para": "c64p006",
+   "entity": "dottor Lelli, genero del narratore",
+   "property": "professione",
+   "value": "professore di medicina all'università di Pavia",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c64p006",
+   "entity": "Augusto",
+   "property": "studia",
+   "value": "studente all'università di Pavia",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c64p008",
+   "entity": "il narratore ed Evangelina",
+   "property": "luogo di vita precedente",
+   "value": "Monza, poi Milano",
+   "when": "passato, prima del trasferimento a Milano",
+   "account": "il nonno dice al narratore"
+  },
+  {
+   "para": "c64p011",
+   "entity": "la casa del narratore",
+   "property": "stato dopo la partenza dei figli",
+   "value": "abbandonata e malinconica",
+   "when": "in quel tempo (dopo il ritorno degli sposi)",
+   "account": "story"
+  },
+  {
+   "para": "c64p012",
+   "entity": "Evangelina",
+   "property": "disposizione delle sedie",
+   "value": "le lascia dove capitano, non cura la simmetria",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c64p014",
+   "entity": "il nonno",
+   "property": "umore",
+   "value": "scontento di notizie contraddittorie da Pavia; minaccia di andare a stare coi nipoti",
+   "when": "in quel tempo",
+   "account": "story"
+  },
+  {
+   "para": "c64p023",
+   "entity": "il nonno",
+   "property": "età",
+   "value": "non si sa esattamente quanta",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c64p024",
+   "entity": "il nonno",
+   "property": "rifiuta di contare gli anni",
+   "value": "gli anni sono molti e troppi",
+   "when": "sempre",
+   "account": "il nonno dice"
+  },
+  {
+   "para": "c65p001",
+   "entity": "Augusto",
+   "property": "laurea",
+   "value": "si laurea a Pavia",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c65p002",
+   "entity": "il narratore, avvocato",
+   "property": "attività",
+   "value": "ha clienti e cause; chiede dodici rinvii",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c65p003",
+   "entity": "tesi di laurea di Augusto",
+   "property": "argomento",
+   "value": "la persona giuridica secondo il diritto romano",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c65p003",
+   "entity": "il narratore",
+   "property": "conosce le lingue morte",
+   "value": "sì, come il figlio",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c65p004",
+   "entity": "Augusto",
+   "property": "età alla laurea",
+   "value": "ventidue anni",
+   "when": "alla laurea",
+   "account": "story"
+  },
+  {
+   "para": "c65p006",
+   "entity": "dottor Lelli, cognato di Augusto",
+   "property": "presenza alla laurea",
+   "value": "presente",
+   "when": "alla laurea",
+   "account": "story"
+  },
+  {
+   "para": "c65p019",
+   "entity": "Fortunato Licetti",
+   "property": "nascita",
+   "value": "nato dopo quattro mesi e mezzo di gestazione",
+   "when": "passato (esempio citato)",
+   "account": "Augusto sostiene nella sua difesa di tesi"
+  },
+  {
+   "para": "c65p020",
+   "entity": "Fortunato Licetti",
+   "property": "morte",
+   "value": "morì a ottant'anni",
+   "when": "passato (esempio citato)",
+   "account": "Augusto sostiene nella sua difesa di tesi"
+  },
+  {
+   "para": "c65p026",
+   "entity": "Augusto Placidi",
+   "property": "titolo",
+   "value": "dottore in utroque",
+   "when": "dopo la laurea",
+   "account": "story"
+  },
+  {
+   "para": "c65p026",
+   "entity": "Augusto Placidi",
+   "property": "padre",
+   "value": "Epaminonda (il narratore, avvocato)",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c65p027",
+   "entity": "zia Brigida",
+   "property": "ruolo",
+   "value": "ha tenuto a battesimo Augusto",
+   "when": "passato",
+   "account": "story"
+  },
+  {
+   "para": "c65p027",
+   "entity": "Augusto",
+   "property": "giudizio sul suo valore",
+   "value": "'è di razza'",
+   "when": "alla laurea",
+   "account": "il nonno dice a chiunque lo voglia sentire"
+  },
+  {
+   "para": "c65p031",
+   "entity": "Laurina",
+   "property": "matrimonio",
+   "value": "sposata da pochi mesi",
+   "when": "dopo le nozze",
+   "account": "il nonno dice, rimproverandola"
+  },
+  {
+   "para": "c66p001",
+   "entity": "il nonno",
+   "property": "malattia",
+   "value": "si ammala nell'autunno successivo, dopo una passeggiata",
+   "when": "autunno successivo",
+   "account": "story"
+  },
+  {
+   "para": "c66p002",
+   "entity": "malattia del nonno",
+   "property": "diagnosi",
+   "value": "costipazione",
+   "when": "autunno della malattia",
+   "account": "il nonno sostiene"
+  },
+  {
+   "para": "c66p015",
+   "entity": "malattia del nonno",
+   "property": "terapia prescritta",
+   "value": "pozione calmante, una cucchiaiata ogni ora",
+   "when": "autunno della malattia",
+   "account": "story"
+  },
+  {
+   "para": "c66p021",
+   "entity": "il nonno",
+   "property": "età",
+   "value": "oltre i settanta, secondo il medico",
+   "when": "autunno della malattia",
+   "account": "il medico stima, come riferisce il narratore"
+  },
+  {
+   "para": "c66p023",
+   "entity": "Evangelina",
+   "property": "sa l'età del padre",
+   "value": "non la sa",
+   "when": "autunno della malattia",
+   "account": "story"
+  },
+  {
+   "para": "c66p031",
+   "entity": "dottor Lelli",
+   "property": "arrivo",
+   "value": "chiamato con telegramma da Pavia per un consulto",
+   "when": "durante la malattia",
+   "account": "story"
+  },
+  {
+   "para": "c66p031",
+   "entity": "Laurina",
+   "property": "matrimonio",
+   "value": "pochi mesi di matrimonio",
+   "when": "durante la malattia",
+   "account": "story"
+  },
+  {
+   "para": "c66p038",
+   "entity": "Augusto",
+   "property": "luogo",
+   "value": "a Pisa; poi Firenze, Roma e Napoli",
+   "when": "durante la malattia",
+   "account": "il narratore dice"
+  },
+  {
+   "para": "c66p041",
+   "entity": "la buona notizia portata da Laurina al nonno",
+   "property": "contenuto",
+   "value": "falsa: un inganno per il nonno",
+   "when": "durante la malattia",
+   "account": "Laurina ammette al narratore di averlo ingannato (c66p047)"
+  },
+  {
+   "para": "c66p081",
+   "entity": "Augusto",
+   "property": "informato della malattia del nonno",
+   "value": "i genitori gli hanno scritto che il nonno non sta bene",
+   "when": "durante la malattia",
+   "account": "Laurina dice al nonno (in presenza del narratore)"
+  },
+  {
+   "para": "c66p065",
+   "entity": "il nonno",
+   "property": "morte",
+   "value": "una mattina d'ottobre, dopo una notte più travagliata",
+   "when": "ottobre dell'autunno della malattia",
+   "account": "story"
+  },
+  {
+   "para": "c67p001",
+   "entity": "il nonno",
+   "property": "sepoltura",
+   "value": "all'aperto, con un rosaio piantato dal narratore e dal genero",
+   "when": "dopo la morte",
+   "account": "story"
+  },
+  {
+   "para": "c67p001",
+   "entity": "il nonno",
+   "property": "età alla morte",
+   "value": "ottant'anni",
+   "when": "alla morte",
+   "account": "story"
+  },
+  {
+   "para": "c67p002",
+   "entity": "passero",
+   "property": "posizione",
+   "value": "saltellava nel viale del cimitero il giorno della sepoltura",
+   "when": "giorno della sepoltura",
+   "account": "il narratore ricorda"
+  },
+  {
+   "para": "c67p004",
+   "entity": "Augusto",
+   "property": "luogo",
+   "value": "sul golfo di Napoli",
+   "when": "dopo la morte",
+   "account": "lettera di Augusto"
+  },
+  {
+   "para": "c67p005",
+   "entity": "Augusto",
+   "property": "proposta nella lettera al nonno",
+   "value": "se il nonno non manda telegramma, parte fra otto giorni",
+   "when": "dopo la morte",
+   "account": "lettera di Augusto"
+  },
+  {
+   "para": "c67p007",
+   "entity": "Augusto",
+   "property": "informato della malattia",
+   "value": "i genitori non gli avevano scritto nulla",
+   "when": "durante la malattia",
+   "account": "il narratore afferma (contrasta con c66p081)"
+  },
+  {
+   "para": "c67p011",
+   "entity": "avvocato Volli",
+   "property": "avversario del narratore",
+   "value": "nella questione di un prato irrigatorio",
+   "when": "in quel tempo",
+   "account": "story"
+  },
+  {
+   "para": "c67p011",
+   "entity": "scrivano dell'avvocato Volli",
+   "property": "ha scritto la prima facciata del foglio di Evangelina",
+   "value": "su un foglio sottoscritto dall'avvocato Volli con uno sgorbio",
+   "when": "dopo la morte",
+   "account": "story"
+  },
+  {
+   "para": "c67p014",
+   "entity": "il nonno",
+   "property": "stato di salute scritto ad Augusto",
+   "value": "un po' ammalato, può morire da un momento all'altro",
+   "when": "durante la malattia",
+   "account": "lettera del narratore ad Augusto"
+  },
+  {
+   "para": "c67p020",
+   "entity": "Augusto",
+   "property": "arrivo",
+   "value": "arriverà domani o stasera",
+   "when": "dopo la morte",
+   "account": "dottor Lelli dice"
+  },
+  {
+   "para": "c67p023",
+   "entity": "Augusto",
+   "property": "presenza",
+   "value": "è già arrivato, dietro l'uscio",
+   "when": "dopo la morte",
+   "account": "story"
+  },
+  {
+   "para": "c67p028",
+   "entity": "Augusto",
+   "property": "come ha saputo della morte",
+   "value": "da una lettera di sua sorella",
+   "when": "dopo la morte",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c67p029",
+   "entity": "ritratto del nonno",
+   "property": "posizione",
+   "value": "nella cameretta abbandonata dal nonno",
+   "when": "dopo la morte",
+   "account": "story"
+  },
+  {
+   "para": "c68p001",
+   "entity": "Augusto",
+   "property": "professione",
+   "value": "avvocato",
+   "when": "dopo la laurea",
+   "account": "story"
+  },
+  {
+   "para": "c68p002",
+   "entity": "consigliere Longhi",
+   "property": "rapporto con il narratore",
+   "value": "mio buon amico; davanti a lui Augusto giura",
+   "when": "all'iscrizione di Augusto",
+   "account": "story"
+  },
+  {
+   "para": "c68p003",
+   "entity": "Paolo (imputato)",
+   "property": "accusa",
+   "value": "furto qualificato",
+   "when": "al primo processo di Augusto",
+   "account": "story"
+  },
+  {
+   "para": "c68p003",
+   "entity": "Paolo (imputato)",
+   "property": "precedenti",
+   "value": "più volte recidivo",
+   "when": "prima del processo",
+   "account": "story"
+  },
+  {
+   "para": "c68p008",
+   "entity": "il narratore (avvocato Placidi seniore)",
+   "property": "presenza al processo",
+   "value": "in piedi contro il muro, senza farsi vedere da Augusto",
+   "when": "al processo",
+   "account": "story"
+  },
+  {
+   "para": "c68p009",
+   "entity": "garzone macellaio",
+   "property": "lavoro",
+   "value": "garzone di macellaio, con grembiale insanguinato",
+   "when": "al processo",
+   "account": "story"
+  },
+  {
+   "para": "c68p019",
+   "entity": "difesa di Augusto",
+   "property": "durata",
+   "value": "una buona mezz'ora",
+   "when": "al processo",
+   "account": "story"
+  },
+  {
+   "para": "c68p021",
+   "entity": "garzone macellaio",
+   "property": "uscita",
+   "value": "se ne va poco prima della perorazione, dopo aver guardato un orologio d'argento",
+   "when": "al processo",
+   "account": "story"
+  },
+  {
+   "para": "c68p022",
+   "entity": "primo cliente di Augusto",
+   "property": "esito del processo",
+   "value": "assolto",
+   "when": "primo processo di Augusto",
+   "account": "story"
+  },
+  {
+   "para": "c68p022",
+   "entity": "primo cliente di Augusto",
+   "property": "esito successivo",
+   "value": "condannato alla reclusione, dove si trova ancora",
+   "when": "dopo il processo",
+   "account": "story"
+  },
+  {
+   "para": "c68p023",
+   "entity": "primo cliente di Augusto",
+   "property": "gratitudine verso Augusto",
+   "value": "probabilmente ha serbato eterna gratitudine",
+   "when": "dopo il processo",
+   "account": "il narratore suppone, non ne è sicuro"
+  },
+  {
+   "para": "c69p001",
+   "entity": "studio del narratore",
+   "property": "cause in carico",
+   "value": "cinquanta cause vecchie o nuove",
+   "when": "quando Augusto entra nello studio",
+   "account": "story"
+  },
+  {
+   "para": "c69p002",
+   "entity": "Augusto",
+   "property": "ruolo in tribunale",
+   "value": "per lo più fa lui la parte orale davanti ai giudici e giurati",
+   "when": "da quando lavora con il padre",
+   "account": "story"
+  },
+  {
+   "para": "c69p003",
+   "entity": "voce di Augusto",
+   "property": "caratteristica",
+   "value": "baritonale, bella",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c69p003",
+   "entity": "voce del narratore",
+   "property": "caratteristica",
+   "value": "un po' velata da catarro",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c69p005",
+   "entity": "metodo oratorio del narratore",
+   "property": "stile",
+   "value": "pacato, poi melato nell'esordio, sarcastico nei fatti, tuono nella conclusione",
+   "when": "in quel periodo",
+   "account": "il narratore ricorda il proprio metodo"
+  },
+  {
+   "para": "c69p005",
+   "entity": "Angela",
+   "property": "liberata con un discorso di Augusto",
+   "value": "lasciata libera nel vano della finestra",
+   "when": "quel giorno",
+   "account": "il narratore ricorda parola per parola"
+  },
+  {
+   "para": "c69p008",
+   "entity": "il narratore",
+   "property": "durata di una sua difesa",
+   "value": "un'ora e un quarto",
+   "when": "il giorno prima",
+   "account": "story"
+  },
+  {
+   "para": "c69p012",
+   "entity": "Augusto",
+   "property": "giudizio sul padre",
+   "value": "parla meglio del padre",
+   "when": "un giorno, in tribunale",
+   "account": "l'usciere dice a un caporale; il narratore lo sente"
+  },
+  {
+   "para": "c69p016",
+   "entity": "agente di cambio, vicino di casa",
+   "property": "posizione",
+   "value": "abita dirimpetto al narratore, sullo stesso pianerottolo",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c69p021",
+   "entity": "il narratore",
+   "property": "decisione",
+   "value": "non parlare mai più in tribunale",
+   "when": "da quando Augusto diventa famoso",
+   "account": "il narratore racconta la propria decisione"
+  },
+  {
+   "para": "c69p023",
+   "entity": "Augusto",
+   "property": "frase che gli sente dire la gente",
+   "value": "'Bisognava sentir suo padre!'",
+   "when": "dopo le difese di Augusto",
+   "account": "la gente dice a Augusto; il narratore lo riferisce"
+  },
+  {
+   "para": "c70p003",
+   "entity": "Evangelina",
+   "property": "età alla prima idea di Augusto",
+   "value": "vent'anni",
+   "when": "quando venne la prima idea di Augusto",
+   "account": "il narratore dice a Evangelina"
+  },
+  {
+   "para": "c70p007",
+   "entity": "Laurina",
+   "property": "età",
+   "value": "vent'anni compiuti",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c70p007",
+   "entity": "Laurina",
+   "property": "figli",
+   "value": "nessun nipote ancora",
+   "when": "in quel periodo",
+   "account": "il narratore"
+  },
+  {
+   "para": "c70p011",
+   "entity": "Augusto",
+   "property": "stato civile",
+   "value": "non sposato",
+   "when": "in quel periodo",
+   "account": "il narratore"
+  },
+  {
+   "para": "c70p011",
+   "entity": "una bisnonna di Laurina",
+   "property": "figli",
+   "value": "sei",
+   "when": "passato",
+   "account": "il narratore"
+  },
+  {
+   "para": "c70p011",
+   "entity": "l'altra bisnonna di Laurina",
+   "property": "figli",
+   "value": "nove, due dei quali gemelli",
+   "when": "passato",
+   "account": "il narratore"
+  },
+  {
+   "para": "c70p015",
+   "entity": "Laurina",
+   "property": "gravidanza",
+   "value": "accertata tardi, dopo falsi indizi",
+   "when": "in quel periodo",
+   "account": "il narratore commenta il dottor Lelli"
+  },
+  {
+   "para": "c70p017",
+   "entity": "lettera del dottor Lelli",
+   "property": "contenuto",
+   "value": "dubitativa ('se... ma... però... potrebbe essere...'), minaccia un consulto",
+   "when": "in quel periodo",
+   "account": "lettera di Lelli ai suoceri"
+  },
+  {
+   "para": "c70p027",
+   "entity": "il narratore",
+   "property": "viaggio",
+   "value": "in treno omnibus, da Pavia verso Milano",
+   "when": "il giorno dopo la visita a Pavia",
+   "account": "story"
+  },
+  {
+   "para": "c70p029",
+   "entity": "i figli del narratore",
+   "property": "appartenenza",
+   "value": "appartengono più al nonno materno che al padre",
+   "when": "sempre",
+   "account": "teoria del narratore"
+  },
+  {
+   "para": "c70p035",
+   "entity": "il narratore",
+   "property": "destinazione dichiarata",
+   "value": "dice a Evangelina che va in tribunale",
+   "when": "quel giorno",
+   "account": "il narratore racconta la propria bugia"
+  },
+  {
+   "para": "c70p036",
+   "entity": "Evangelina",
+   "property": "destinazione",
+   "value": "non dice dove va",
+   "when": "quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c70p045",
+   "entity": "il narratore",
+   "property": "destinazione reale",
+   "value": "il cimitero, dalla tomba del suocero",
+   "when": "quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c70p043",
+   "entity": "il narratore ed Evangelina",
+   "property": "abitudine",
+   "value": "si voltano a salutarsi, come innamorati",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c70p047",
+   "entity": "il narratore",
+   "property": "visite alla tomba del suocero",
+   "value": "da un pezzo non le faceva più",
+   "when": "prima di quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c70p049",
+   "entity": "tomba del suocero",
+   "property": "decorazione",
+   "value": "cortine di mussola bianca",
+   "when": "quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c70p050",
+   "entity": "il narratore",
+   "property": "abitudine",
+   "value": "corre quando fantastica",
+   "when": "sempre",
+   "account": "Laurina lo ha avvertito"
+  },
+  {
+   "para": "c70p062",
+   "entity": "Evangelina",
+   "property": "mezzo di trasporto",
+   "value": "in carrozza",
+   "when": "quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c70p068",
+   "entity": "Evangelina",
+   "property": "porta sulla tomba",
+   "value": "un mazzolino di viole",
+   "when": "quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c70p070",
+   "entity": "colonnina sulla tomba del suocero",
+   "property": "copertura",
+   "value": "nascosta da un salice",
+   "when": "quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c70p070",
+   "entity": "due corone sul capitello",
+   "property": "dedica",
+   "value": "'a mio padre, a mio nonno' (chi parla non è chiaro)",
+   "when": "quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c70p077",
+   "entity": "la stagione",
+   "property": "mese",
+   "value": "maggio già passato",
+   "when": "quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c70p078",
+   "entity": "poca terra della tomba del suocero",
+   "property": "proprietà",
+   "value": "appartiene ancora oggi al suocero",
+   "when": "oggi",
+   "account": "story"
+  },
+  {
+   "para": "c70p084",
+   "entity": "bimba sepolta in una tomba",
+   "property": "età",
+   "value": "quattro anni",
+   "when": "passato",
+   "account": "story"
+  },
+  {
+   "para": "c70p086",
+   "entity": "i figli del narratore",
+   "property": "numero",
+   "value": "due già nati, il terzo ancora da nascere",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c70p089",
+   "entity": "il narratore",
+   "property": "desiderio per il nascituro",
+   "value": "un maschio",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c70p089",
+   "entity": "lettera del narratore a Laurina",
+   "property": "consigli",
+   "value": "nutrirsi bene, non correre, scendere le scale pacatamente, niente sforzi",
+   "when": "scena",
+   "account": "lettera del narratore"
+  },
+  {
+   "para": "c70p091",
+   "entity": "neonata figlia di Laurina e del dottor Lelli",
+   "property": "sesso",
+   "value": "femmina",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c70p091",
+   "entity": "neonata figlia di Laurina e del dottor Lelli",
+   "property": "madre",
+   "value": "Laurina",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c70p095",
+   "entity": "il nonno (narratore)",
+   "property": "figlio immaginato",
+   "value": "un bel maschio, robusto e panciuto come il nonno",
+   "when": "fino a poche ore prima",
+   "account": "story"
+  },
+  {
+   "para": "c70p100",
+   "entity": "neonata",
+   "property": "somiglianza",
+   "value": "tutta il nonno negli occhi, nella fronte e nel naso",
+   "when": "scena",
+   "account": "gli dicono per consolarlo"
+  },
+  {
+   "para": "c70p101",
+   "entity": "neonata",
+   "property": "somiglianza",
+   "value": "un po' alla nonna, un po' alla mamma, un pochino al padre",
+   "when": "scena",
+   "account": "il narratore ammette"
+  },
+  {
+   "para": "c70p101",
+   "entity": "neonata",
+   "property": "somiglianza col narratore",
+   "value": "somiglianza strana con lui",
+   "when": "scena",
+   "account": "il narratore: 'me lo dicono tutti'"
+  },
+  {
+   "para": "c70p106",
+   "entity": "Mio figlio!",
+   "property": "pubblicazione",
+   "value": "pubblicato in frammenti; tre edizioni dell'opera completa, Roux e Favale, Torino",
+   "when": "nota bibliografica",
+   "account": "nota bibliografica dell'editore"
+  },
+  {
+   "para": "c70p107",
+   "entity": "Mio figlio!",
+   "property": "edizione di lusso",
+   "value": "1881, con illustrazioni italiane dell'Edel",
+   "when": "nota bibliografica",
+   "account": "nota bibliografica dell'editore"
+  },
+  {
+   "para": "c70p107",
+   "entity": "Mio figlio!",
+   "property": "edizioni 3ª-6ª",
+   "value": "pubblicate da A. Brigola",
+   "when": "nota bibliografica",
+   "account": "nota bibliografica dell'editore"
+  },
+  {
+   "para": "c70p109",
+   "entity": "traduzione tedesca",
+   "property": "editore del volume",
+   "value": "Paetel, Berlino, 1884, traduttori Dohm e Offmann",
+   "when": "nota bibliografica",
+   "account": "nota bibliografica dell'editore"
+  },
+  {
+   "para": "c70p109",
+   "entity": "L'Intermezzo",
+   "property": "traduttore",
+   "value": "R. Hamerling, editore Prockasta, Vienna",
+   "when": "nota bibliografica",
+   "account": "nota bibliografica dell'editore"
+  },
+  {
+   "para": "c70p110",
+   "entity": "traduzione danese",
+   "property": "editore e traduttore",
+   "value": "Schubothes, Copenaghen; Winkel Horn",
+   "when": "nota bibliografica",
+   "account": "nota bibliografica dell'editore"
+  },
+  {
+   "para": "c70p111",
+   "entity": "traduzione belga",
+   "property": "editore e traduttore",
+   "value": "Gilon, Verviers; Gravrand",
+   "when": "nota bibliografica",
+   "account": "nota bibliografica dell'editore"
+  },
+  {
+   "para": "c70p112",
+   "entity": "traduzione francese",
+   "property": "pubblicazione",
+   "value": "F. Reynard, nel Temps, 1886; poi Charpentier, Parigi, 1886",
+   "when": "nota bibliografica",
+   "account": "nota bibliografica dell'editore"
+  },
+  {
+   "para": "c70p113",
+   "entity": "traduzione spagnola",
+   "property": "editore e traduttrice",
+   "value": "D. Cortezo, Barcellona, 1887; Maria de la Pena",
+   "when": "nota bibliografica",
+   "account": "nota bibliografica dell'editore"
+  },
+  {
+   "para": "c70p115",
+   "entity": "traduzione olandese",
+   "property": "editore e traduttori",
+   "value": "Rogge, 1882; Van der Venter e Epkema",
+   "when": "nota bibliografica",
+   "account": "nota bibliografica dell'editore"
+  }
+ ]
+}

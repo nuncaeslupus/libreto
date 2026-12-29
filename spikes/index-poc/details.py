@@ -1,4 +1,4 @@
-"""Detail table: rows from detail-step (things, holders, places, habits, relations, who saw)
+"""Detail table: rows from detail-step (or fact-step, in WORK/facts*/) (things, holders, places, habits, relations, who saw)
 sorted so that rows about the same thing or person sit together, for one judge call.
 
     python3 details.py WORK  ->  WORK/details.md (all groups, for one whole-table judge call)
@@ -19,6 +19,12 @@ def words(s):
 def main(work):
     work = Path(work)
     rows = [d for f in sorted(work.glob("details/*.json")) for d in json.loads(f.read_text())["details"]]
+    # fact-step rows (one or more passes in facts*/): entity, property, value, when, account
+    for f in sorted(work.glob("facts*/*.json")):
+        for r in json.loads(f.read_text()).get("facts", []):
+            value = f"{r.get('value', '')} | {r.get('when', 'scene')} | {r.get('account', 'story')}"
+            rows.append({"para": r["para"], "kind": "fact", "subject": r.get("entity", ""),
+                         "attribute": r.get("property", ""), "value": value})
     people = Counter(w for d in rows if d["kind"] in ("habit", "place", "relation", "saw") for w in words(d["subject"])[:1])
 
     def key(d):
@@ -35,7 +41,8 @@ def main(work):
         if k != last:
             out.append(f"\n## {k[1]}")
             last = k
-        out.append(f"{d['para']} | {d['kind']} | {d['subject']} | {d['attribute']} | {d['value']}")
+        kind = "" if d["kind"] == "fact" else f" | {d['kind']}"
+        out.append(f"{d['para']}{kind} | {d['subject']} | {d['attribute']} | {d['value']}")
     (work / "details.md").write_text("\n".join(out).strip() + "\n")
     groups = "\n".join(out).strip().split("\n## ")
     multi = [g.lstrip("# ") for g in groups if len({r[:3] for r in re.findall(r"^c\d+p\d+", g, re.MULTILINE)}) >= 2]

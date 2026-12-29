@@ -1,0 +1,676 @@
+{
+ "facts": [
+  {
+   "para": "c13p001",
+   "entity": "Augusto",
+   "property": "piange forte",
+   "value": "sì",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c13p001",
+   "entity": "Evangelina",
+   "property": "aspetto",
+   "value": "più pallida del solito, con gli occhi rossi",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c13p010",
+   "entity": "Augusto",
+   "property": "bisogno",
+   "value": "ha fame",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c13p013",
+   "entity": "Evangelina",
+   "property": "latte",
+   "value": "non le torna più; ne aveva ancora poco la mattina",
+   "when": "da ieri",
+   "account": "Evangelina racconta al narratore"
+  },
+  {
+   "para": "c13p023",
+   "entity": "poppatoio",
+   "property": "appartiene a",
+   "value": "padre di Evangelina",
+   "when": "scena",
+   "account": "narratore dice a Evangelina"
+  },
+  {
+   "para": "c13p036",
+   "entity": "Augusto",
+   "property": "età",
+   "value": "poche settimane",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c13p046",
+   "entity": "medico di casa",
+   "property": "abita",
+   "value": "terzo piano della nostra casa",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c13p046",
+   "entity": "medico, signora Geltrude e farmacista del canto della via",
+   "property": "hanno promesso",
+   "value": "una balia per il giorno dopo",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c14p002",
+   "entity": "Benedetta Corti",
+   "property": "indossa",
+   "value": "sei gonnelle, pezzuola di seta in capo, due grossi orecchini",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c14p003",
+   "entity": "Benedetta Corti",
+   "property": "è stata mandata da",
+   "value": "il farmacista",
+   "when": "scena",
+   "account": "Benedetta dice"
+  },
+  {
+   "para": "c14p007",
+   "entity": "narratore",
+   "property": "cognome",
+   "value": "Placidi",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c14p007",
+   "entity": "narratore",
+   "property": "cognome detto da Benedetta",
+   "value": "Acidi (errore, poi corretto in Placidi)",
+   "when": "scena",
+   "account": "Benedetta dice"
+  },
+  {
+   "para": "c14p010",
+   "entity": "narratore",
+   "property": "professione",
+   "value": "avvocato",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c14p014",
+   "entity": "tende di casa",
+   "property": "materiale",
+   "value": "lana e cotone",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c14p018",
+   "entity": "Benedetta Corti",
+   "property": "marito",
+   "value": "carrettiere, spesso non in casa",
+   "when": "scena",
+   "account": "Benedetta dice"
+  },
+  {
+   "para": "c14p018",
+   "entity": "figlio di Benedetta Corti",
+   "property": "stato",
+   "value": "morto",
+   "when": "prima della scena",
+   "account": "Benedetta dice"
+  },
+  {
+   "para": "c14p018",
+   "entity": "Benedetta Corti",
+   "property": "esperienza da balia",
+   "value": "seconda volta in casa di signori",
+   "when": "scena",
+   "account": "Benedetta dice"
+  },
+  {
+   "para": "c14p021",
+   "entity": "figlio di Benedetta Corti",
+   "property": "stato",
+   "value": "morto anche alla sua prima esperienza da balia",
+   "when": "prima della scena",
+   "account": "Benedetta dice"
+  },
+  {
+   "para": "c14p025",
+   "entity": "Benedetta Corti",
+   "property": "latte",
+   "value": "abbondante",
+   "when": "scena",
+   "account": "Benedetta dice"
+  },
+  {
+   "para": "c14p034",
+   "entity": "casa di Benedetta Corti",
+   "property": "descrizione",
+   "value": "piccola ma ben esposta",
+   "when": "scena",
+   "account": "Benedetta dice"
+  },
+  {
+   "para": "c14p034",
+   "entity": "Benedetta Corti",
+   "property": "compenso richiesto",
+   "value": "trentacinque lire al mese",
+   "when": "scena",
+   "account": "Benedetta chiede"
+  },
+  {
+   "para": "c14p034",
+   "entity": "Benedetta Corti",
+   "property": "compensi di altre balie",
+   "value": "gli altri signori le davano anche trentacinque lire",
+   "when": "scena",
+   "account": "Benedetta dice"
+  },
+  {
+   "para": "c14p041",
+   "entity": "Benedetta Corti",
+   "property": "premi richiesti",
+   "value": "100 lire al primo dente, 100 ai primi passi, 500 a fine allattamento",
+   "when": "scena",
+   "account": "Benedetta chiede"
+  },
+  {
+   "para": "c14p046",
+   "entity": "Benedetta Corti",
+   "property": "richieste in natura",
+   "value": "due abiti ogni stagione, orecchini, medaglione d'oro, argento in testa",
+   "when": "scena",
+   "account": "Benedetta chiede"
+  },
+  {
+   "para": "c14p052",
+   "entity": "casa del narratore",
+   "property": "numero di stanze",
+   "value": "quattro",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p005",
+   "entity": "genitori del narratore",
+   "property": "dove si trovano",
+   "value": "lontani, non si sa dove",
+   "when": "scena",
+   "account": "narratore dice a Evangelina"
+  },
+  {
+   "para": "c15p008",
+   "entity": "narratore ed Evangelina",
+   "property": "condizione economica",
+   "value": "non abbastanza ricchi",
+   "when": "scena",
+   "account": "Evangelina dice al bimbo"
+  },
+  {
+   "para": "c15p015",
+   "entity": "Benedetta Corti",
+   "property": "compenso ricordato",
+   "value": "trentacinque lire al mese",
+   "when": "scena",
+   "account": "narratore ricorda"
+  },
+  {
+   "para": "c15p028",
+   "entity": "farmacista del canto della via",
+   "property": "ha trovato",
+   "value": "una sposa di Musocco",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p030",
+   "entity": "Marianna",
+   "property": "statura",
+   "value": "piccina",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p030",
+   "entity": "Giuseppe",
+   "property": "rapporto con Marianna",
+   "value": "suo marito, la segue in casa",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p034",
+   "entity": "Musocco",
+   "property": "distanza da Milano",
+   "value": "quattro passi a piedi",
+   "when": "scena",
+   "account": "Marianna dice"
+  },
+  {
+   "para": "c15p036",
+   "entity": "Marianna",
+   "property": "permanenza in casa del narratore",
+   "value": "un paio di giorni",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p036",
+   "entity": "Giuseppe",
+   "property": "ritorno previsto",
+   "value": "con la carriola, per prendere moglie e figlio",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p041",
+   "entity": "Giuseppe",
+   "property": "nome",
+   "value": "Giuseppe",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c15p051",
+   "entity": "Giuseppe",
+   "property": "carattere",
+   "value": "un po' timido",
+   "when": "scena",
+   "account": "Marianna dice"
+  },
+  {
+   "para": "c16p001",
+   "entity": "Marianna",
+   "property": "permanenza in casa del narratore",
+   "value": "due giorni",
+   "when": "i due giorni",
+   "account": "story"
+  },
+  {
+   "para": "c16p002",
+   "entity": "stalla di Marianna",
+   "property": "animali",
+   "value": "un'unica giovenca bianca e un cavallo balzano",
+   "when": "scena",
+   "account": "narratore riferisce il racconto di Marianna"
+  },
+  {
+   "para": "c16p003",
+   "entity": "stalla di Marianna",
+   "property": "finestra",
+   "value": "un solo finestrino chiuso con carta da gazzette",
+   "when": "scena",
+   "account": "narratore riferisce il racconto di Marianna"
+  },
+  {
+   "para": "c16p008",
+   "entity": "Giuseppe",
+   "property": "campanello",
+   "value": "tirato appena, senza farlo suonare",
+   "when": "scena",
+   "account": "Giuseppe confessa a Marianna"
+  },
+  {
+   "para": "c16p009",
+   "entity": "cavallo balzano e carriola",
+   "property": "dove si trovano",
+   "value": "lasciati da un oste fuori porta",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p024",
+   "entity": "casa del narratore",
+   "property": "piano",
+   "value": "quarto piano",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p025",
+   "entity": "Augusto",
+   "property": "vestito",
+   "value": "vesticciola bianca con nastro azzurro",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p028",
+   "entity": "narratore",
+   "property": "nome detto da Evangelina",
+   "value": "Epaminonda",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p034",
+   "entity": "Musocco",
+   "property": "distanza da Milano",
+   "value": "pochi chilometri; dieci minuti con la strada ferrata",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p036",
+   "entity": "carta geografica dell'Italia",
+   "property": "contiene",
+   "value": "non riporta Musocco",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p037",
+   "entity": "Musocco",
+   "property": "posizione",
+   "value": "fra Rho e Milano",
+   "when": "scena",
+   "account": "narratore indica sulla carta"
+  },
+  {
+   "para": "c17p007",
+   "entity": "Augusto (in casa di Marianna)",
+   "property": "culla",
+   "value": "di vimini, accanto a un letto con coperta a scacchi rossi",
+   "when": "scena",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c17p012",
+   "entity": "viaggio a Musocco",
+   "property": "mezzo",
+   "value": "treno (strada ferrata)",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p024",
+   "entity": "Marianna",
+   "property": "tiene in braccio",
+   "value": "Augusto",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p029",
+   "entity": "culla in casa di Marianna",
+   "property": "materiale",
+   "value": "legno, non vimini",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p029",
+   "entity": "coperta del letto in casa di Marianna",
+   "property": "disegno",
+   "value": "grandi fiori gialli",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p029",
+   "entity": "casa di Marianna",
+   "property": "arredi",
+   "value": "un forziere enorme e un grosso mucchio di grano",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p031",
+   "entity": "Augusto",
+   "property": "comportamento della notte",
+   "value": "buono, docile, pieno di appetito",
+   "when": "notte appena passata",
+   "account": "Marianna dice"
+  },
+  {
+   "para": "c17p032",
+   "entity": "Augusto",
+   "property": "sonno della notte",
+   "value": "ha dormito e mangiato, senza piangere",
+   "when": "notte appena passata",
+   "account": "Marianna dice"
+  },
+  {
+   "para": "c17p042",
+   "entity": "cavallo balzano",
+   "property": "dove si trova",
+   "value": "con Giuseppe, al lavoro",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p055",
+   "entity": "fittaiuolo della bassa",
+   "property": "motivo della visita",
+   "value": "un caso complicato da esporre",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p056",
+   "entity": "fittaiuolo della bassa",
+   "property": "conosce",
+   "value": "nome e recapito del narratore",
+   "when": "scena",
+   "account": "narratore si chiede come lo sappia"
+  },
+  {
+   "para": "c17p058",
+   "entity": "fittaiuolo della bassa",
+   "property": "ruolo",
+   "value": "primo cliente del narratore",
+   "when": "scena",
+   "account": "narratore afferma"
+  },
+  {
+   "para": "c18p003",
+   "entity": "Venanzio Solera",
+   "property": "ruolo",
+   "value": "primo cliente del narratore",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p007",
+   "entity": "Venanzio Solera",
+   "property": "patria e professione",
+   "value": "da Cuggiono, possidente",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p011",
+   "entity": "Venanzio Solera",
+   "property": "disagio",
+   "value": "infissi del muro che gli fanno male, da un anno",
+   "when": "da un anno",
+   "account": "Solera dice"
+  },
+  {
+   "para": "c18p011",
+   "entity": "Luigi Magni del fu Pietro",
+   "property": "ha piantato",
+   "value": "infissi nel muro divisorio",
+   "when": "da un anno",
+   "account": "Solera dice"
+  },
+  {
+   "para": "c18p012",
+   "entity": "Venanzio Solera",
+   "property": "titolo sul muro",
+   "value": "atto notarile del nonno, codice e giurisprudenza a suo favore",
+   "when": "scena",
+   "account": "Solera sostiene"
+  },
+  {
+   "para": "c18p014",
+   "entity": "narratore",
+   "property": "stato professionale",
+   "value": "avvocato novellino",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p021",
+   "entity": "durata della lite",
+   "property": "previsione del narratore",
+   "value": "sarà cosa spiccia",
+   "when": "scena",
+   "account": "narratore mente a Venanzio Solera"
+  },
+  {
+   "para": "c18p034",
+   "entity": "suocero",
+   "property": "attività",
+   "value": "non si occupa di seta, bozzoli né bachi, e non ha mandato Solera",
+   "when": "scena",
+   "account": "suocero fa intendere al narratore"
+  },
+  {
+   "para": "c18p034",
+   "entity": "Venanzio Solera",
+   "property": "è stato a Monza",
+   "value": "no, mai",
+   "when": "scena",
+   "account": "Solera dice"
+  },
+  {
+   "para": "c18p034",
+   "entity": "suocero",
+   "property": "abitudine",
+   "value": "consiglia liti inutili ai conoscenti di Monza",
+   "when": "dal matrimonio di sua figlia",
+   "account": "narratore pensa"
+  },
+  {
+   "para": "c18p037",
+   "entity": "Venanzio Solera",
+   "property": "azione",
+   "value": "ha firmato la procura e versato le prime spese",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p040",
+   "entity": "somma versata da Venanzio Solera",
+   "property": "forma",
+   "value": "mucchietto di biglietti di banca, contati, ricevuta fatta",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p068",
+   "entity": "casa del narratore",
+   "property": "numero di stanze",
+   "value": "cinque",
+   "when": "scena",
+   "account": "narratore dice a Evangelina"
+  },
+  {
+   "para": "c18p080",
+   "entity": "Augusto",
+   "property": "motivo della partenza per Musocco",
+   "value": "mancanza di clienti del narratore",
+   "when": "passato",
+   "account": "Evangelina pensa"
+  },
+  {
+   "para": "c18p081",
+   "entity": "Benedetta Corti",
+   "property": "compenso richiesto",
+   "value": "cinquantacinque lire al mese",
+   "when": "scena",
+   "account": "narratore dice a Evangelina"
+  },
+  {
+   "para": "c18p084",
+   "entity": "tempo del racconto",
+   "property": "mese",
+   "value": "gennaio passato e più di metà febbraio",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p097",
+   "entity": "lettera al suocero",
+   "property": "tempo di impostazione",
+   "value": "meno di dieci minuti",
+   "when": "scena",
+   "account": "Evangelina dice al suocero"
+  },
+  {
+   "para": "c18p099",
+   "entity": "lettera al suocero",
+   "property": "tempo di impostazione",
+   "value": "mezz'ora buona",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p100",
+   "entity": "suocero",
+   "property": "mestiere",
+   "value": "allevatore di bachi",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p106",
+   "entity": "Giovanni Resta",
+   "property": "obbligo",
+   "value": "si era impegnato a comprare bozzoli a un dato prezzo, ora nega",
+   "when": "scena",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c18p110",
+   "entity": "contratto con Giovanni Resta",
+   "property": "forma",
+   "value": "solo verbale, nessuno scritto",
+   "when": "scena",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c18p110",
+   "entity": "suocero",
+   "property": "residenza",
+   "value": "Monza",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p112",
+   "entity": "testimone del contratto",
+   "property": "ricordo",
+   "value": "non ricorda nulla",
+   "when": "scena",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c18p125",
+   "entity": "Venanzio Solera e Luigi Magni",
+   "property": "residenza",
+   "value": "Cuggiono, vicini di casa con un muro divisorio comune",
+   "when": "scena",
+   "account": "narratore dice al suocero"
+  },
+  {
+   "para": "c18p131",
+   "entity": "suocero",
+   "property": "motivo della lite con Giovanni Resta",
+   "value": "per dare una causa al genero",
+   "when": "scena",
+   "account": "suocero ammette"
+  }
+ ]
+}

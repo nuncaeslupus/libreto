@@ -1,0 +1,39 @@
+{
+ "flags": [
+  {
+   "a": "c54p008",
+   "b": "c67p001",
+   "what": "Suocero age: just past sixty vs eighty at death shortly after",
+   "sure": true,
+   "group": "suocero"
+  },
+  {
+   "a": "c66p065",
+   "b": "c68p019",
+   "what": "Suocero died in October, yet sits in the front row at a later trial",
+   "sure": true,
+   "group": "suocero"
+  },
+  {
+   "a": "c54p008",
+   "b": "c56p005",
+   "what": "Suocero owns the Monza silk mill vs says he gave it up about a year earlier",
+   "sure": true,
+   "group": "suocero"
+  },
+  {
+   "a": "c62p019",
+   "b": "c54p008",
+   "what": "Suocero spent almost his whole life in Como with a cocoon mill vs mill (and residence) in Monza",
+   "sure": false,
+   "group": "suocero"
+  },
+  {
+   "a": "c19p009",
+   "b": "c63p042",
+   "what": "Narrator Vacheron watch: gold vs blackened silver case",
+   "sure": true,
+   "group": "orologio"
+  }
+ ]
+}

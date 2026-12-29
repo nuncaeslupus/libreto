@@ -1,0 +1,556 @@
+{
+  "facts": [
+    {
+      "para": "c40p001",
+      "entity": "Augusto, figlio del narratore",
+      "property": "figlio del narratore",
+      "value": "il narratore è suo padre",
+      "when": "sempre",
+      "account": "story"
+    },
+    {
+      "para": "c40p001",
+      "entity": "Augusto",
+      "property": "condizione di salute",
+      "value": "non sta peggio; il medico nota un leggero miglioramento",
+      "when": "da due giorni",
+      "account": "il narratore riferisce il giudizio del medico"
+    },
+    {
+      "para": "c40p002",
+      "entity": "Augusto",
+      "property": "sintomi",
+      "value": "sopore greve; si afferra la gola con tutte e due le mani e spasima",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c40p003",
+      "entity": "Augusto",
+      "property": "febbre",
+      "value": "volto acceso per la febbre",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c40p002",
+      "entity": "Evangelina",
+      "property": "rapporto con Augusto",
+      "value": "madre di Augusto",
+      "when": "sempre",
+      "account": "story"
+    },
+    {
+      "para": "c40p008",
+      "entity": "Evangelina",
+      "property": "stato d'animo",
+      "value": "non spera più nulla",
+      "when": "scena",
+      "account": "il narratore afferma"
+    },
+    {
+      "para": "c40p010",
+      "entity": "Augusto",
+      "property": "apparenza",
+      "value": "sembrava morto",
+      "when": "poc'anzi",
+      "account": "Evangelina dice al narratore"
+    },
+    {
+      "para": "c40p013",
+      "entity": "Augusto",
+      "property": "esito della malattia",
+      "value": "è sopravvissuto e vive",
+      "when": "dopo la crisi",
+      "account": "story"
+    },
+    {
+      "para": "c41p001",
+      "entity": "Augusto",
+      "property": "rapporto con il padre",
+      "value": "prendeva il narratore come confidente dei suoi pensieri",
+      "when": "un tempo, prima di studiare la storia antica",
+      "account": "story"
+    },
+    {
+      "para": "c41p001",
+      "entity": "Augusto",
+      "property": "materia di studio",
+      "value": "studia la storia antica",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c41p003",
+      "entity": "Evangelina",
+      "property": "rapporto con il narratore",
+      "value": "moglie del narratore",
+      "when": "sempre",
+      "account": "story"
+    },
+    {
+      "para": "c41p003",
+      "entity": "suocero del narratore",
+      "property": "rapporto",
+      "value": "suocero del narratore",
+      "when": "sempre",
+      "account": "story"
+    },
+    {
+      "para": "c41p006",
+      "entity": "Augusto",
+      "property": "dichiarazione",
+      "value": "dichiara d'aver capito, pur non avendo inteso",
+      "when": "finché andò alla scuola pubblica",
+      "account": "il narratore riferisce ciò che Augusto dichiara"
+    },
+    {
+      "para": "c41p006",
+      "entity": "Augusto",
+      "property": "scuola",
+      "value": "avviato alla scuola pubblica per studi più gravi",
+      "when": "in quel periodo",
+      "account": "story"
+    },
+    {
+      "para": "c41p010",
+      "entity": "Laurina, sorella di Augusto",
+      "property": "età",
+      "value": "piccola bambina",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c41p014",
+      "entity": "Augusto",
+      "property": "opinione",
+      "value": "le donne costano meno degli uomini",
+      "when": "scena",
+      "account": "Augusto afferma"
+    },
+    {
+      "para": "c41p016",
+      "entity": "Laurina",
+      "property": "opinione",
+      "value": "le donne costano più degli uomini",
+      "when": "scena",
+      "account": "Laurina afferma"
+    },
+    {
+      "para": "c41p023",
+      "entity": "Laurina",
+      "property": "condizione",
+      "value": "non ha ciò che serve per dare il latte",
+      "when": "scena",
+      "account": "Augusto allude"
+    },
+    {
+      "para": "c42p001",
+      "entity": "Laurina",
+      "property": "intenzione",
+      "value": "vuole sposare il babbo",
+      "when": "scena",
+      "account": "Laurina dichiara"
+    },
+    {
+      "para": "c42p003",
+      "entity": "Augusto",
+      "property": "precedente",
+      "value": "aveva detto in altri tempi di voler sposare il babbo",
+      "when": "in altri tempi",
+      "account": "story"
+    },
+    {
+      "para": "c42p009",
+      "entity": "narratore",
+      "property": "denti",
+      "value": "si farebbe rimettere i denti",
+      "when": "in futuro, ipotesi",
+      "account": "il narratore dichiara"
+    },
+    {
+      "para": "c42p017",
+      "entity": "sposarsi",
+      "property": "condizione",
+      "value": "richiede un uomo e una donna",
+      "when": "sempre",
+      "account": "Augusto afferma"
+    },
+    {
+      "para": "c42p024",
+      "entity": "Augusto",
+      "property": "classe scolastica",
+      "value": "scolaro di quarta elementare",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c42p029",
+      "entity": "narratore",
+      "property": "frase detta ad Augusto",
+      "value": "prima di sposarsi si fa l'amore",
+      "when": "un giorno, in passato",
+      "account": "Augusto riferisce che il narratore l'ha detto"
+    },
+    {
+      "para": "c42p034",
+      "entity": "Evangelina",
+      "property": "azione a tavola",
+      "value": "toglie lei stessa le spine dal pesce di Laurina",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c43p001",
+      "entity": "prima cotta di Augusto",
+      "property": "stato",
+      "value": "già spenta; nata e alimentata in segreto e soffocata",
+      "when": "prima della scoperta del biglietto",
+      "account": "story"
+    },
+    {
+      "para": "c43p003",
+      "entity": "lettera di Augusto a Giovanna",
+      "property": "contenuto",
+      "value": "Giovanna ride troppo, è troppo magra, non gli piace più; annuncia il tradimento",
+      "when": "prima della scoperta",
+      "account": "lettera di Augusto"
+    },
+    {
+      "para": "c43p003",
+      "entity": "lettera di Augusto a Giovanna",
+      "property": "firma",
+      "value": "AUGUSTO",
+      "when": "prima della scoperta",
+      "account": "lettera di Augusto"
+    },
+    {
+      "para": "c43p014",
+      "entity": "parola 'cara' nella lettera",
+      "property": "tratto",
+      "value": "sottolineata",
+      "when": "prima della scoperta",
+      "account": "Evangelina afferma"
+    },
+    {
+      "para": "c43p005",
+      "entity": "Giovanna",
+      "property": "identità",
+      "value": "il narratore non sa chi sia",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c43p018",
+      "entity": "Giovanna",
+      "property": "ruolo",
+      "value": "bambinaia del padrone di casa",
+      "when": "scena",
+      "account": "Evangelina dice al narratore"
+    },
+    {
+      "para": "c43p019",
+      "entity": "Giovanna",
+      "property": "età",
+      "value": "almeno vent'anni",
+      "when": "scena",
+      "account": "il narratore suppone"
+    },
+    {
+      "para": "c43p020",
+      "entity": "Giovanna",
+      "property": "età",
+      "value": "dichiara ventidue anni",
+      "when": "scena",
+      "account": "Giovanna confessa, secondo Evangelina"
+    },
+    {
+      "para": "c43p021",
+      "entity": "Giovanna",
+      "property": "aspetto",
+      "value": "lunga e magra, capelli rossi, musetto biricchino",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c43p022",
+      "entity": "Augusto e Giovanna",
+      "property": "rapporto",
+      "value": "si erano visti e amati in cortile al crepuscolo",
+      "when": "in passato",
+      "account": "story"
+    },
+    {
+      "para": "c43p023",
+      "entity": "Angela",
+      "property": "aspetto",
+      "value": "occhi chiari come spiragli di cielo",
+      "when": "scena",
+      "account": "il narratore dice volentieri (metafora)"
+    },
+    {
+      "para": "c43p023",
+      "entity": "narratore",
+      "property": "titolo",
+      "value": "avvocato Placidi",
+      "when": "scena",
+      "account": "il narratore si dà quel titolo con ironia"
+    },
+    {
+      "para": "c43p025",
+      "entity": "Angela",
+      "property": "età",
+      "value": "non ha ancora nove anni; è una bambina",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c43p025",
+      "entity": "Augusto",
+      "property": "rapporto con Angela",
+      "value": "non vuole fare l'amore con lei",
+      "when": "scena",
+      "account": "il narratore vede dalla finestra"
+    },
+    {
+      "para": "c43p026",
+      "entity": "Giovanna",
+      "property": "abitudine",
+      "value": "bacia a forza Augusto in cortile per punirlo",
+      "when": "spesso",
+      "account": "story"
+    },
+    {
+      "para": "c43p026",
+      "entity": "Giovanna",
+      "property": "azione",
+      "value": "ha recapitato un bigliettino di Augusto a Giulia",
+      "when": "una volta",
+      "account": "story"
+    },
+    {
+      "para": "c43p026",
+      "entity": "Giulia",
+      "property": "rapporto con Angela",
+      "value": "sorella maggiore di Angela",
+      "when": "sempre",
+      "account": "story"
+    },
+    {
+      "para": "c43p027",
+      "entity": "Giulia",
+      "property": "età",
+      "value": "diciotto anni compiuti",
+      "when": "in quel periodo",
+      "account": "story"
+    },
+    {
+      "para": "c43p027",
+      "entity": "Giulia",
+      "property": "promessa",
+      "value": "alla vigilia di sposare un ufficiale di cavalleria",
+      "when": "in quel periodo",
+      "account": "story"
+    },
+    {
+      "para": "c43p027",
+      "entity": "Augusto",
+      "property": "dichiarazione a Giulia",
+      "value": "la vuole sposare; la sciabola dell'ufficiale non gli fa paura",
+      "when": "appena la vide alla finestra",
+      "account": "lettera di Augusto a Giulia"
+    },
+    {
+      "para": "c43p028",
+      "entity": "Augusto",
+      "property": "azione",
+      "value": "aspetta Giulia sulle scale per baciarla, poi fugge",
+      "when": "una domenica",
+      "account": "story"
+    },
+    {
+      "para": "c43p029",
+      "entity": "Evangelina",
+      "property": "azione",
+      "value": "fa visita alla famiglia di Giulia",
+      "when": "una settimana prima della visita di Augusto",
+      "account": "story"
+    },
+    {
+      "para": "c43p029",
+      "entity": "Augusto",
+      "property": "dichiarazione all'ufficiale",
+      "value": "gli ha rubato la sposa",
+      "when": "una settimana dopo",
+      "account": "story"
+    },
+    {
+      "para": "c43p030",
+      "entity": "Augusto",
+      "property": "ruolo",
+      "value": "fa da legame tra i due fidanzati",
+      "when": "per un po'",
+      "account": "story"
+    },
+    {
+      "para": "c43p030",
+      "entity": "ufficiale di cavalleria",
+      "property": "abitudine",
+      "value": "lo chiama a sé quando Augusto bacia Giulia",
+      "when": "spesso",
+      "account": "story"
+    },
+    {
+      "para": "c43p037",
+      "entity": "ufficiale di cavalleria",
+      "property": "gelosia",
+      "value": "afferma di non essere geloso",
+      "when": "scena",
+      "account": "l'ufficiale afferma"
+    },
+    {
+      "para": "c44p001",
+      "entity": "Giulia e l'ufficiale",
+      "property": "matrimonio",
+      "value": "sposati in municipio e in chiesa",
+      "when": "una mattina, dopo settimane",
+      "account": "story"
+    },
+    {
+      "para": "c44p004",
+      "entity": "poesia di Augusto 'In questo giorno sospirato e bello'",
+      "property": "struttura",
+      "value": "quattordici versi endecasillabi",
+      "when": "in quel periodo",
+      "account": "story"
+    },
+    {
+      "para": "c44p005",
+      "entity": "rima velo / bello / anello",
+      "property": "rima",
+      "value": "non rima con 'bello' né con 'anello'",
+      "when": "quel giorno",
+      "account": "il narratore riferisce il proprio rifiuto"
+    },
+    {
+      "para": "c44p005",
+      "entity": "Augusto",
+      "property": "desiderio",
+      "value": "voleva farsi stampare la poesia",
+      "when": "quel giorno",
+      "account": "story"
+    },
+    {
+      "para": "c44p006",
+      "entity": "Augusto",
+      "property": "dichiarazione sulla poesia",
+      "value": "faceva 'per celia'",
+      "when": "dopo la partenza degli sposi",
+      "account": "Augusto afferma"
+    },
+    {
+      "para": "c44p009",
+      "entity": "Augusto",
+      "property": "lettura",
+      "value": "trova un vecchio arcade polveroso e ne fa il suo maestro",
+      "when": "per alcune settimane",
+      "account": "story"
+    },
+    {
+      "para": "c44p009",
+      "entity": "amore anonimo di Augusto",
+      "property": "nome",
+      "value": "chiamato Filli o Clori",
+      "when": "per alcune settimane",
+      "account": "story"
+    },
+    {
+      "para": "c44p010",
+      "entity": "Augusto",
+      "property": "età",
+      "value": "dieci anni",
+      "when": "in quel periodo",
+      "account": "story"
+    },
+    {
+      "para": "c44p011",
+      "entity": "Augusto",
+      "property": "scuola",
+      "value": "frequenta il ginnasio; esami finali superati con onore",
+      "when": "quell'anno",
+      "account": "story"
+    },
+    {
+      "para": "c44p019",
+      "entity": "narratore",
+      "property": "studio del latino",
+      "value": "l'ha studiato otto anni",
+      "when": "in passato",
+      "account": "story"
+    },
+    {
+      "para": "c45p007",
+      "entity": "Laurina",
+      "property": "lingua",
+      "value": "parlava il milanese benissimo",
+      "when": "a due anni e mezzo",
+      "account": "Augusto afferma"
+    },
+    {
+      "para": "c45p005",
+      "entity": "milanese",
+      "property": "statuto",
+      "value": "è un dialetto, non una lingua",
+      "when": "scena",
+      "account": "il narratore afferma"
+    },
+    {
+      "para": "c45p009",
+      "entity": "latino",
+      "property": "esercizio",
+      "value": "bisogna esercitarsi tutta la vita",
+      "when": "sempre",
+      "account": "il narratore afferma"
+    },
+    {
+      "para": "c45p017",
+      "entity": "duomo",
+      "property": "dimensioni",
+      "value": "più grande di una casa",
+      "when": "scena",
+      "account": "Augusto dice secondo Laurina; il narratore concorda"
+    },
+    {
+      "para": "c45p019",
+      "entity": "Laurina",
+      "property": "visita",
+      "value": "è stata in duomo",
+      "when": "in passato",
+      "account": "Laurina riferisce"
+    },
+    {
+      "para": "c45p019",
+      "entity": "quadro nel duomo",
+      "property": "contenuto",
+      "value": "Madonna con le mani giunte in mezzo a tanti angeli rotti",
+      "when": "durante la visita al duomo",
+      "account": "Laurina ricorda"
+    },
+    {
+      "para": "c45p020",
+      "entity": "'angeli rotti'",
+      "property": "significato",
+      "value": "testine alate",
+      "when": "scena",
+      "account": "il narratore interpreta"
+    },
+    {
+      "para": "c45p027",
+      "entity": "Laurina",
+      "property": "lingua",
+      "value": "sa l'italiano senza essere mai andata a scuola",
+      "when": "scena",
+      "account": "Augusto pensa"
+    }
+  ]
+}

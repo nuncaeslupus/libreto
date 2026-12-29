@@ -1,0 +1,604 @@
+{
+ "facts": [
+  {
+   "para": "c07p002",
+   "entity": "narratore",
+   "property": "clientela",
+   "value": "i clienti non arrivano, ma il narratore impara a rifornire il bagaglio scientifico",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c07p007",
+   "entity": "suocero",
+   "property": "arrivo previsto del nipote",
+   "value": "deve venire oggi o domani",
+   "when": "primi giorni di gennaio",
+   "account": "story"
+  },
+  {
+   "para": "c07p007",
+   "entity": "suocero",
+   "property": "carattere",
+   "value": "impaziente, non ha tempo da perdere",
+   "when": "primi giorni di gennaio",
+   "account": "story"
+  },
+  {
+   "para": "c07p008",
+   "entity": "Evangelina",
+   "property": "reazione alla notizia",
+   "value": "piange per la paura, poi si fa forza",
+   "when": "primi giorni di gennaio",
+   "account": "story"
+  },
+  {
+   "para": "c07p009",
+   "entity": "levatrice",
+   "property": "presenza",
+   "value": "in casa al momento del parto",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c07p009",
+   "entity": "medico",
+   "property": "presenza",
+   "value": "resta in salotto con loro durante il parto",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c07p010",
+   "entity": "medico",
+   "property": "azione",
+   "value": "legge un libro trovato sul tavolino",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c07p011",
+   "entity": "medico",
+   "property": "azione",
+   "value": "tocca il polso a narratore e suocero e li manda a passeggio per un quarto d'ora",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c07p013",
+   "entity": "medico",
+   "property": "giudizio",
+   "value": "se occorresse la sua opera, narratore e suocero sarebbero d'impiccio",
+   "when": "giorno del parto",
+   "account": "il medico dice a narratore e suocero"
+  },
+  {
+   "para": "c07p015",
+   "entity": "medico",
+   "property": "previsione",
+   "value": "il suo intervento non occorrerà di sicuro",
+   "when": "giorno del parto",
+   "account": "il medico dice a narratore e suocero"
+  },
+  {
+   "para": "c07p019",
+   "entity": "suocero",
+   "property": "previsione sul sesso",
+   "value": "sarà un maschio",
+   "when": "giorno del parto",
+   "account": "il suocero dice al narratore"
+  },
+  {
+   "para": "c07p021",
+   "entity": "ippocastani dei viali",
+   "property": "stato",
+   "value": "nudi e coperti di neve; sabbia dei viali indurita dal gelo",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c07p022",
+   "entity": "nido nell'acacia",
+   "property": "stato",
+   "value": "scomparso",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c07p023",
+   "entity": "Evangelina",
+   "property": "stato",
+   "value": "soffre crudelmente",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c07p025",
+   "entity": "suocero",
+   "property": "previsione",
+   "value": "il bambino è già nato",
+   "when": "giorno del parto",
+   "account": "il suocero dice al narratore"
+  },
+  {
+   "para": "c07p029",
+   "entity": "portinaia",
+   "property": "conoscenza della nascita",
+   "value": "non sa nulla",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c08p003",
+   "entity": "Augusto",
+   "property": "sesso",
+   "value": "maschio",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c08p011",
+   "entity": "Augusto",
+   "property": "aspetto",
+   "value": "corpicino minuscolo in fascia candida, faccia rossa nascosta in una cuffia troppo larga",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c08p013",
+   "entity": "neonato",
+   "property": "nome",
+   "value": "Augusto",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c08p013",
+   "entity": "Augusto",
+   "property": "indole",
+   "value": "paziente e rassegnata",
+   "when": "giorno del parto",
+   "account": "il narratore deduce dal fatto che non strilla"
+  },
+  {
+   "para": "c08p017",
+   "entity": "Augusto",
+   "property": "non gradisce",
+   "value": "i baci di gente baffuta",
+   "when": "giorno del parto",
+   "account": "il narratore interpreta il suo strillo"
+  },
+  {
+   "para": "c08p026",
+   "entity": "specchiera di Evangelina",
+   "property": "posizione",
+   "value": "accanto al narratore, in camera da letto",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c08p027",
+   "entity": "narratore",
+   "property": "aspetto",
+   "value": "porta i baffi",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c08p028",
+   "entity": "narratore",
+   "property": "professione",
+   "value": "avvocato",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c08p031",
+   "entity": "Evangelina",
+   "property": "da neonata",
+   "value": "faceva lo stesso gesto del nipote (cercava il naso del padre)",
+   "when": "in passato",
+   "account": "il suocero dice al narratore"
+  },
+  {
+   "para": "c08p036",
+   "entity": "signora Geltrude",
+   "property": "ruolo",
+   "value": "collaboratrice che prepara il poppatoio",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c08p036",
+   "entity": "poppatoio di tela",
+   "property": "preparazione",
+   "value": "tela immersa in acqua tiepida zuccherata",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c08p038",
+   "entity": "narratore",
+   "property": "allattamento",
+   "value": "allatta Augusto con il poppatoio",
+   "when": "giorno del parto",
+   "account": "story"
+  },
+  {
+   "para": "c09p001",
+   "entity": "narratore",
+   "property": "durata del ruolo di prima balia",
+   "value": "tre giorni",
+   "when": "primi giorni dopo la nascita",
+   "account": "story"
+  },
+  {
+   "para": "c09p002",
+   "entity": "Evangelina",
+   "property": "allattamento",
+   "value": "allatta Augusto al seno",
+   "when": "terzo giorno",
+   "account": "story"
+  },
+  {
+   "para": "c09p002",
+   "entity": "Augusto",
+   "property": "alimentazione",
+   "value": "al seno della madre",
+   "when": "terzo giorno",
+   "account": "story"
+  },
+  {
+   "para": "c09p004",
+   "entity": "suocero",
+   "property": "stato d'animo",
+   "value": "geloso del nipote",
+   "when": "dopo la nascita",
+   "account": "story"
+  },
+  {
+   "para": "c09p006",
+   "entity": "madre di Evangelina",
+   "property": "stato",
+   "value": "morta (buonanima)",
+   "when": "sempre",
+   "account": "narratore, scherzando, al suocero"
+  },
+  {
+   "para": "c09p010",
+   "entity": "suocero",
+   "property": "durata della visita",
+   "value": "doveva fermarsi due giorni, ne passano tre e resta ancora",
+   "when": "dopo la nascita",
+   "account": "story"
+  },
+  {
+   "para": "c09p011",
+   "entity": "medico",
+   "property": "visite",
+   "value": "non torna più dopo aver dato la regola",
+   "when": "dopo la nascita",
+   "account": "story"
+  },
+  {
+   "para": "c09p012",
+   "entity": "signora Geltrude",
+   "property": "permanenza",
+   "value": "resta alcuni giorni per dare lezioni a Evangelina",
+   "when": "dopo la nascita",
+   "account": "story"
+  },
+  {
+   "para": "c09p015",
+   "entity": "suocero",
+   "property": "partenza",
+   "value": "aveva deciso di lasciarli quel venerdì mattina",
+   "when": "venerdì della visita",
+   "account": "story"
+  },
+  {
+   "para": "c09p016",
+   "entity": "suocero",
+   "property": "residenza",
+   "value": "Monza",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c09p033",
+   "entity": "treno per Monza",
+   "property": "orario di partenza",
+   "value": "11:30 secondo l'orario",
+   "when": "venerdì della visita",
+   "account": "story"
+  },
+  {
+   "para": "c09p033",
+   "entity": "orologio a pendolo di casa",
+   "property": "ora segnata",
+   "value": "tre quarti",
+   "when": "venerdì della visita",
+   "account": "story"
+  },
+  {
+   "para": "c09p033",
+   "entity": "orologio da tasca del suocero",
+   "property": "ora segnata",
+   "value": "poco più della mezza",
+   "when": "venerdì della visita",
+   "account": "story"
+  },
+  {
+   "para": "c09p036",
+   "entity": "orologio di casa",
+   "property": "impostazione",
+   "value": "segna l'ora di Roma",
+   "when": "venerdì della visita",
+   "account": "Evangelina scherza"
+  },
+  {
+   "para": "c09p036",
+   "entity": "orologio di casa",
+   "property": "unicità",
+   "value": "è l'unico orologio della casa",
+   "when": "venerdì della visita",
+   "account": "story"
+  },
+  {
+   "para": "c09p040",
+   "entity": "suocero",
+   "property": "partenza",
+   "value": "arriva alla stazione in ritardo e perde il treno",
+   "when": "venerdì della visita",
+   "account": "story"
+  },
+  {
+   "para": "c09p048",
+   "entity": "battesimo di Augusto",
+   "property": "giorno",
+   "value": "domenica",
+   "when": "prossimo",
+   "account": "il suocero dice al narratore"
+  },
+  {
+   "para": "c09p049",
+   "entity": "zia Simplicia",
+   "property": "residenza",
+   "value": "Pavia",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c09p049",
+   "entity": "zia Simplicia",
+   "property": "salute",
+   "value": "guarita",
+   "when": "in quel periodo",
+   "account": "Evangelina riferisce"
+  },
+  {
+   "para": "c09p049",
+   "entity": "zia Simplicia",
+   "property": "ruolo",
+   "value": "madrina del battesimo, disposta a venire",
+   "when": "prossimo",
+   "account": "Evangelina riferisce"
+  },
+  {
+   "para": "c09p049",
+   "entity": "zia Simplicia",
+   "property": "relazione",
+   "value": "zia di Evangelina",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c09p048",
+   "entity": "suocero",
+   "property": "ruolo",
+   "value": "battezza il nipote",
+   "when": "domenica del battesimo",
+   "account": "il suocero promette al narratore"
+  },
+  {
+   "para": "c09p048",
+   "entity": "narratore",
+   "property": "nome",
+   "value": "Epaminonda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p053",
+   "entity": "confetti del battesimo",
+   "property": "pagati da",
+   "value": "suocero",
+   "when": "domenica del battesimo",
+   "account": "story"
+  },
+  {
+   "para": "c09p006",
+   "entity": "Evangelina",
+   "property": "relazione",
+   "value": "moglie del narratore e figlia del suocero",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c10p001",
+   "entity": "zia Simplicia",
+   "property": "arrivo",
+   "value": "domenica mattina",
+   "when": "domenica del battesimo",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "zia Simplicia",
+   "property": "desiderio",
+   "value": "avrebbe voluto una femmina",
+   "when": "prima del battesimo",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "Augusto",
+   "property": "somiglianza",
+   "value": "ritratto parlante del nonno",
+   "when": "domenica del battesimo",
+   "account": "zia Simplicia afferma"
+  },
+  {
+   "para": "c10p005",
+   "entity": "Augusto",
+   "property": "aspetto fisico",
+   "value": "nasino non più grosso di un cece, labbruzzi rosei, pelle liscia",
+   "when": "domenica del battesimo",
+   "account": "i convitati lodano il bambino"
+  },
+  {
+   "para": "c10p012",
+   "entity": "suocero",
+   "property": "partenza",
+   "value": "arriva alla stazione cinque minuti prima della chiusura degli sportelli",
+   "when": "giorno dopo il battesimo",
+   "account": "story"
+  },
+  {
+   "para": "c10p015",
+   "entity": "Augusto",
+   "property": "cura",
+   "value": "non esporlo all'aria fredda e dargli ogni tanto un cucchiaino di sciroppo di cicoria",
+   "when": "giorno dopo il battesimo",
+   "account": "il suocero raccomanda al narratore"
+  },
+  {
+   "para": "c11p003",
+   "entity": "casa del narratore",
+   "property": "numero di stanze",
+   "value": "quattro stanze",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "Augusto",
+   "property": "età",
+   "value": "quindici giorni",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p008",
+   "entity": "Augusto",
+   "property": "percorso futuro",
+   "value": "studia a Pavia, si laurea in utroque, sposa una diciottenne e fa nonno il narratore",
+   "when": "futuro immaginato",
+   "account": "il narratore immagina"
+  },
+  {
+   "para": "c11p008",
+   "entity": "suocero",
+   "property": "idea del nipote",
+   "value": "lo crederebbe sempre ingegnere",
+   "when": "futuro immaginato",
+   "account": "il narratore immagina"
+  },
+  {
+   "para": "c12p002",
+   "entity": "narratore",
+   "property": "malattie passate",
+   "value": "tisi, apoplessia, idropisia e altri mali cronici",
+   "when": "fino a pochi mesi prima della nascita",
+   "account": "story"
+  },
+  {
+   "para": "c12p003",
+   "entity": "narratore",
+   "property": "testamento",
+   "value": "voleva fare un testamento olografo e non l'ha ancora fatto",
+   "when": "prima della nascita",
+   "account": "story"
+  },
+  {
+   "para": "c12p004",
+   "entity": "narratore",
+   "property": "udienza",
+   "value": "alla vigilia di presentarsi in tribunale",
+   "when": "prima della nascita",
+   "account": "story"
+  },
+  {
+   "para": "c12p004",
+   "entity": "Augusto",
+   "property": "erede",
+   "value": "erede legittimo del narratore",
+   "when": "dopo la nascita",
+   "account": "il narratore ragiona"
+  },
+  {
+   "para": "c12p006",
+   "entity": "narratore",
+   "property": "abitudine",
+   "value": "esce dopo colazione e dopo cena, non frequenta più il caffè",
+   "when": "dopo la nascita",
+   "account": "story"
+  },
+  {
+   "para": "c12p007",
+   "entity": "Augusto",
+   "property": "aspetto",
+   "value": "non diventerà biondo né bianco come neve, forse nemmeno ricciuto",
+   "when": "presente",
+   "account": "il narratore ragiona, senza esempi in famiglia"
+  },
+  {
+   "para": "c12p008",
+   "entity": "passeggiata dei lattanti",
+   "property": "stagione",
+   "value": "sole di gennaio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p009",
+   "entity": "bambino sul marciapiede",
+   "property": "altezza",
+   "value": "alto due spanne",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p009",
+   "entity": "bambino sul marciapiede",
+   "property": "ricordo",
+   "value": "ha visto il narratore l'anno scorso",
+   "when": "scene",
+   "account": "il narratore immagina che il bambino lo dica"
+  },
+  {
+   "para": "c12p010",
+   "entity": "narratore",
+   "property": "lavoro",
+   "value": "aspetta un cliente che non viene",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p011",
+   "entity": "Evangelina",
+   "property": "aspetto",
+   "value": "pallida e sorridente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p011",
+   "entity": "Augusto",
+   "property": "colore",
+   "value": "color di rosa",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

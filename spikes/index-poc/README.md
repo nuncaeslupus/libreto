@@ -1016,3 +1016,41 @@ alarms** (13 with the first verdict). By kind: knowledge 3/3, place 2/3, object 
 2/3, kinship 1/1, event 1/2, minor names 1/2, numbers 1/3. The full path (claims, sweep,
 story) was not run on this book, so how much the two layers add to it there is not measured.
 
+## One general fact shape instead of lists of kinds (2026-12-29)
+
+The owner's concern: each fix so far named its cases (flashback, dream, lie, habit,
+window, holder...), and a book will bring cases nobody listed. So the detail layer was
+rebuilt around one shape that does not enumerate anything:
+
+`entity · property · value · when · account` (`fact-step.md`). `when` is the story time the
+fact holds for, as the text gives it. `account` is whose account the fact belongs to:
+`story` when the narration states it as true, otherwise the chain of whose words, mind or
+document it lives in and how, described in the model's own words ("X remembers", "X's
+letter", "narrator guesses", "X lies to Y"); there is no list to pick from. Flashbacks,
+dreams, lies, plans, letters, rumours and whatever a book invents are all just accounts and
+times. The judge (`fact-judge-step.md`) applies one rule: two rows clash only if same
+entity and property, overlapping times, incompatible values, and both accounts claim to
+describe the book's world; a row whose account could not exist (someone knows what no
+earlier row lets them know) is flagged too, so knowledge falls out of the same rule.
+
+Run 18 (Italian, same seeds; the generic prompts were written after the run-18 results
+above but name no case from it):
+
+| | Seeds | Traps flagged before verify | After verify (seeds, traps) |
+|--|--|--|--|
+| Detail layer (lists of kinds), 3 judge passes | 12 | 2 | 12, 0 |
+| Generic facts, 1 extraction pass, whole + groups | 10 | 0 | 10, 0 |
+| Generic facts, 2 extraction passes, groups only + pass 1 | 13 | 0 | **13, 0** |
+
+The general shape found kinds the lists never did (a habit reversed, a hair colour, two
+amounts, a memory of words never heard) and missed others the lists caught (kinship,
+minor names). With no trap list it flagged no trap even before the verifier. After the
+verifier, 6 other pairs were kept as real: 3 are inconsistencies already in the original
+(rooms, ages, in `examiner-notes.md`), 3 are unchecked. Union of everything (generic, lists,
+who-knew): 18 of 20 seeds.
+
+Cost of the 2-pass version: 24 small-model calls (two chapter splits, 920 and 991 rows)
+and 8 + 5 strong calls on ~190k chars of multi-chapter groups, then one verify call.
+`details.py` now also reads `WORK/facts*/` (one folder per pass). Evidence:
+`run18/generic/`. Next: the same on a book none of these prompts has seen.
+

@@ -1,0 +1,516 @@
+{
+ "facts": [
+  {
+   "para": "c46p002",
+   "entity": "Augusto",
+   "property": "rendimento in latino a scuola",
+   "value": "brutta figura (\"grama figura\")",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c46p005",
+   "entity": "Angela",
+   "property": "capelli",
+   "value": "biondi (\"la bionda Angela\")",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c46p005",
+   "entity": "Angela",
+   "property": "labbra",
+   "value": "\"labbruzzi di ciliegia\"",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c46p006",
+   "entity": "Angela",
+   "property": "ricci e viso",
+   "value": "ricciolini sfuggiti al pettine; viso rosso dal gioco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c46p006",
+   "entity": "Angela",
+   "property": "statura rispetto ad Augusto",
+   "value": "due buone dita più alta di Augusto",
+   "when": "scene",
+   "account": "Evangelina fa notare la cosa al narratore"
+  },
+  {
+   "para": "c46p007",
+   "entity": "Angela",
+   "property": "statura rispetto ad Augusto",
+   "value": "sembra più alta per la pettinatura",
+   "when": "scene",
+   "account": "narratore ipotizza (\"è la pettinatura\")"
+  },
+  {
+   "para": "c46p008",
+   "entity": "Angela",
+   "property": "statura rispetto ad Augusto",
+   "value": "era proprio così: più alta di Augusto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c46p027",
+   "entity": "Augusto",
+   "property": "azione verso Angela",
+   "value": "la bacia più volte sulla bocca, dopo averla afferrata per le mani",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c47p001",
+   "entity": "Laura",
+   "property": "figlia del narratore",
+   "value": "fa da mammina ai bimbi del cortile",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c47p002",
+   "entity": "bambino di tre anni (marioletto precoce)",
+   "property": "età",
+   "value": "tre anni appena",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c47p004",
+   "entity": "Augusto",
+   "property": "scrittura d'amore",
+   "value": "prova versi, rinuncia; scrive in prosa",
+   "when": "quella notte e i giorni seguenti",
+   "account": "story"
+  },
+  {
+   "para": "c47p006",
+   "entity": "Augusto",
+   "property": "stile di prosa",
+   "value": "da saltellante a gonfio di aggettivi e metafore",
+   "when": "due mesi",
+   "account": "story"
+  },
+  {
+   "para": "c47p006",
+   "entity": "Augusto",
+   "property": "posto in italiano",
+   "value": "primo della scuola per l'italiano",
+   "when": "in capo a due mesi",
+   "account": "story"
+  },
+  {
+   "para": "c48p001",
+   "entity": "Giulia",
+   "property": "rapporto con Angela",
+   "value": "cugina di Angela, sposa dell'ufficiale",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c48p001",
+   "entity": "Angela",
+   "property": "contegno",
+   "value": "forse imparato da sua cugina Giulia",
+   "when": "scene",
+   "account": "narratore ipotizza"
+  },
+  {
+   "para": "c48p003",
+   "entity": "Angela",
+   "property": "modo di scrivere",
+   "value": "laconica, poche parole",
+   "when": "durante la corrispondenza",
+   "account": "story"
+  },
+  {
+   "para": "c48p005",
+   "entity": "compagno di scuola di Augusto",
+   "property": "comportamento",
+   "value": "bacia impunemente le ragazze, dà scapaccioni ai maschi; più debole di Augusto nel latino, più forte a pugni",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c48p005",
+   "entity": "Augusto",
+   "property": "carattere",
+   "value": "geloso",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c48p007",
+   "entity": "Angela",
+   "property": "sentimento verso il compagno di scuola",
+   "value": "dice di non volergli bene",
+   "when": "dopo il bacio carpito",
+   "account": "Angela lo giura ad Augusto"
+  },
+  {
+   "para": "c48p012",
+   "entity": "Angela",
+   "property": "sentimento verso Augusto",
+   "value": "gli vuol proprio bene",
+   "when": "scene",
+   "account": "narratore pensa (\"gli vuol proprio bene\")"
+  },
+  {
+   "para": "c49p003",
+   "entity": "Angela",
+   "property": "età rispetto ad Augusto",
+   "value": "minore di due anni",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c49p003",
+   "entity": "Angela",
+   "property": "altezza rispetto ad Augusto",
+   "value": "quattro dita più alta di Augusto (in c46 erano due)",
+   "when": "più tardi",
+   "account": "story"
+  },
+  {
+   "para": "c49p004",
+   "entity": "Angela",
+   "property": "capelli",
+   "value": "neri come l'ebano (in c46 erano biondi)",
+   "when": "più tardi",
+   "account": "story"
+  },
+  {
+   "para": "c49p005",
+   "entity": "Augusto",
+   "property": "aspetto",
+   "value": "naso arrossato, fronte piena di bernoccoli, magro",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c49p008",
+   "entity": "Angela",
+   "property": "residenza",
+   "value": "lascia il cortile a Pasqua, va in un quartierino con finestre verso corte, in una via lontana",
+   "when": "a Pasqua",
+   "account": "story"
+  },
+  {
+   "para": "c49p010",
+   "entity": "Angela",
+   "property": "giuramento a Augusto",
+   "value": "sarà sua o di nessun altro, giurato su ciò che ha di più sacro",
+   "when": "nelle lettere",
+   "account": "Angela giura per iscritto ad Augusto"
+  },
+  {
+   "para": "c49p016",
+   "entity": "Angela",
+   "property": "ritorno a Milano",
+   "value": "torna a Milano in novembre dopo cinque mesi in campagna",
+   "when": "novembre",
+   "account": "story"
+  },
+  {
+   "para": "c49p018",
+   "entity": "Angela",
+   "property": "età",
+   "value": "tredici anni compiuti",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c49p018",
+   "entity": "Augusto",
+   "property": "età",
+   "value": "quindici anni",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c49p019",
+   "entity": "Augusto",
+   "property": "azione verso Angela",
+   "value": "le dice che è libera di accettare gli omaggi degli ufficiali",
+   "when": "un giorno in salotto",
+   "account": "narratore ipotizza (non ha sentito le parole)"
+  },
+  {
+   "para": "c49p021",
+   "entity": "termometro",
+   "property": "temperatura che segna",
+   "value": "non detta (pretesto: \"la temperatura si faceva rigida\")",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c49p023",
+   "entity": "Augusto",
+   "property": "azione",
+   "value": "scrive lettere A maiuscole sui vetri appannati",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c49p025",
+   "entity": "Augusto",
+   "property": "pretesto con Angela",
+   "value": "\"Nevica!\"",
+   "when": "scene",
+   "account": "Augusto lo dice ad Angela come pretesto; il narratore dubita"
+  },
+  {
+   "para": "c50p003",
+   "entity": "Angela",
+   "property": "comportamento dopo la licenza",
+   "value": "in pochi mesi nessuno ricorda il primo adoratore",
+   "when": "in pochi mesi",
+   "account": "story"
+  },
+  {
+   "para": "c50p006",
+   "entity": "Augusto",
+   "property": "latino",
+   "value": "da anni lotta con sintassi e prosodia",
+   "when": "da parecchi anni",
+   "account": "story"
+  },
+  {
+   "para": "c50p006",
+   "entity": "Angela",
+   "property": "stato civile",
+   "value": "sposa",
+   "when": "poco dopo",
+   "account": "story"
+  },
+  {
+   "para": "c50p009",
+   "entity": "Augusto",
+   "property": "distico latino scritto sulla scrivania",
+   "value": "\"Non tu, formosa... Te, pulcherrima... nuptiæ...\"",
+   "when": "la mattina dopo la notizia",
+   "account": "story"
+  },
+  {
+   "para": "c51p001",
+   "entity": "Laurina",
+   "property": "desiderio d'infanzia",
+   "value": "voleva sposare il babbo o la mamma",
+   "when": "da bambina",
+   "account": "Laurina lo dichiara"
+  },
+  {
+   "para": "c51p004",
+   "entity": "marito di Laurina",
+   "property": "luogo",
+   "value": "non si sa: forse a venti passi, forse agli antipodi",
+   "when": "adesso",
+   "account": "narratore ipotizza"
+  },
+  {
+   "para": "c51p004",
+   "entity": "marito di Laurina",
+   "property": "età",
+   "value": "non più giovane di Laurina",
+   "when": "adesso",
+   "account": "narratore crede"
+  },
+  {
+   "para": "c51p009",
+   "entity": "fidanzato ideale di Laurina",
+   "property": "descrizione",
+   "value": "dieci anni più di Laurina; alto, snello, bruno; baffi e mosca; famiglia borghese",
+   "when": "immaginato",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c51p011",
+   "entity": "nozze di Laurina",
+   "property": "programma",
+   "value": "fra dieci o dodici anni, una mattina di maggio, Sindaco poi chiesa, viaggio in Italia",
+   "when": "in futuro",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c51p012",
+   "entity": "fidanzato di Laurina",
+   "property": "rapporto con il narratore",
+   "value": "lo conosce, è diventato amico, lo chiama \"mio figlio\"",
+   "when": "presente",
+   "account": "story"
+  },
+  {
+   "para": "c51p013",
+   "entity": "fidanzato di Laurina",
+   "property": "visite allo studio",
+   "value": "nelle ore di ozio, poi sempre più rare e fuggitive",
+   "when": "nel passato recente",
+   "account": "story"
+  },
+  {
+   "para": "c51p014",
+   "entity": "fidanzato di Laurina",
+   "property": "addio",
+   "value": "saluta con un addio melanconico in un viale e volta le spalle per sempre",
+   "when": "un giorno nei giardini pubblici",
+   "account": "story"
+  },
+  {
+   "para": "c51p016",
+   "entity": "Laurina",
+   "property": "altezza",
+   "value": "arriva al mento del padre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c51p016",
+   "entity": "narratore",
+   "property": "corporatura",
+   "value": "comincia a mettere pancia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c51p017",
+   "entity": "Laurina",
+   "property": "età",
+   "value": "sedici anni",
+   "when": "scene",
+   "account": "narratore immagina il suo sfogo"
+  },
+  {
+   "para": "c51p017",
+   "entity": "due giovanotti",
+   "property": "opinione sui viandanti",
+   "value": "credono che siano inglesi in luna di miele",
+   "when": "scene",
+   "account": "narratore percepisce"
+  },
+  {
+   "para": "c51p019",
+   "entity": "narratore",
+   "property": "abitudine",
+   "value": "quando pensa molto corre senza accorgersene",
+   "when": "scene",
+   "account": "Laurina lo dice al narratore"
+  },
+  {
+   "para": "c51p021",
+   "entity": "fidanzato di Laurina",
+   "property": "aspetto",
+   "value": "più grave del solito, invecchiato di tre anni",
+   "when": "scene",
+   "account": "narratore osserva"
+  },
+  {
+   "para": "c51p025",
+   "entity": "vecchio signore",
+   "property": "professione",
+   "value": "forse capo d'ufficio o colonnello in pensione",
+   "when": "scene",
+   "account": "narratore ipotizza"
+  },
+  {
+   "para": "c51p026",
+   "entity": "vecchio signore",
+   "property": "frequenza",
+   "value": "passato due volte oggi e l'altro giorno in galleria",
+   "when": "oggi e l'altro giorno",
+   "account": "Laurina riferisce al narratore"
+  },
+  {
+   "para": "c51p029",
+   "entity": "narratore",
+   "property": "nome e fama",
+   "value": "avvocato Placidi, noto a Milano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c51p031",
+   "entity": "vecchio signore",
+   "property": "andatura",
+   "value": "passo frettoloso e saltellante, con stivali",
+   "when": "scene",
+   "account": "Laurina lo riconosce"
+  },
+  {
+   "para": "c51p034",
+   "entity": "vecchio signore",
+   "property": "comportamento",
+   "value": "guarda Laurina a lungo, passa oltre, torna indietro saltellando",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c51p036",
+   "entity": "vecchio signore",
+   "property": "identità",
+   "value": "parente lontano, emigrato in America, milionario",
+   "when": "scene",
+   "account": "narratore ipotizza"
+  },
+  {
+   "para": "c51p036",
+   "entity": "Laurina",
+   "property": "somiglianza",
+   "value": "uguale al ritratto della nonna a sedici anni",
+   "when": "scene",
+   "account": "narratore riferisce \"dicono\""
+  },
+  {
+   "para": "c51p038",
+   "entity": "vecchio signore",
+   "property": "ruolo",
+   "value": "padre di stampo antico che sceglie la sposa al figlio",
+   "when": "scene",
+   "account": "narratore ipotizza"
+  },
+  {
+   "para": "c51p039",
+   "entity": "vecchio signore",
+   "property": "comportamento",
+   "value": "civetta, occhi che brillano, testa piegata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c51p041",
+   "entity": "vecchio signore",
+   "property": "intenzione",
+   "value": "ha messo gli occhi su Laurina, cerca un erede legittimo",
+   "when": "scene",
+   "account": "narratore conclude"
+  },
+  {
+   "para": "c51p044",
+   "entity": "fidanzato di Laurina",
+   "property": "gesto",
+   "value": "saluta con la mano all'estremità del viale",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c51p045",
+   "entity": "vecchio signore",
+   "property": "salute",
+   "value": "soffre d'asma",
+   "when": "scene",
+   "account": "narratore ipotizza"
+  },
+  {
+   "para": "c51p047",
+   "entity": "vecchio signore",
+   "property": "mente",
+   "value": "è un matto",
+   "when": "scene",
+   "account": "narratore lo dice a Laurina per non spaventarla"
+  }
+ ]
+}

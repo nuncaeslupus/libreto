@@ -1,0 +1,628 @@
+{
+ "facts": [
+  {
+   "para": "c25p001",
+   "entity": "libri nuovi di Augusto",
+   "property": "numero e grandezza",
+   "value": "un'infinità di libri, ciascuno più grosso dell'altro",
+   "when": "quell'anno",
+   "account": "story"
+  },
+  {
+   "para": "c25p002",
+   "entity": "libri nuovi di Augusto",
+   "property": "costo",
+   "value": "costano un occhio del capo",
+   "when": "quell'anno",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c25p004",
+   "entity": "libri da comprare per Augusto",
+   "property": "elenco",
+   "value": "Compendio di Storia, Aritmetica, Diritti e doveri del cittadino, Storia Sacra, Grammatica",
+   "when": "quell'anno",
+   "account": "Augusto elenca"
+  },
+  {
+   "para": "c25p006",
+   "entity": "Grammatichetta di Augusto",
+   "property": "identità",
+   "value": "è la Grammatichetta, il libro precedente, ormai rovinato",
+   "when": "prima di quell'anno",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c25p008",
+   "entity": "Grammatichetta e Aritmetica vecchie di Augusto",
+   "property": "condizione",
+   "value": "rovinate: occhi e orecchi disegnati su ogni pagina, irriconoscibili; riposte in un cassetto da Evangelina",
+   "when": "prima di quell'anno",
+   "account": "story"
+  },
+  {
+   "para": "c25p008",
+   "entity": "Grammatichetta di Augusto",
+   "property": "posizione",
+   "value": "Augusto prima dice di averla nel cassetto, poi di non saperne dove sia",
+   "when": "scene",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c25p010",
+   "entity": "libri nuovi di Augusto",
+   "property": "trattamento previsto",
+   "value": "li terrà con mille riguardi, senza rovinarli",
+   "when": "quell'anno",
+   "account": "Augusto promette"
+  },
+  {
+   "para": "c25p015",
+   "entity": "il babbo (il narratore, avvocato)",
+   "property": "promessa d'acquisto",
+   "value": "andrà subito a comprare i libri nuovi",
+   "when": "scene",
+   "account": "Augusto annuncia alla mamma"
+  },
+  {
+   "para": "c25p016",
+   "entity": "libri nuovi di Augusto",
+   "property": "acquisto",
+   "value": "comprati dal narratore, con Augusto che li porta in un fascio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c25p018",
+   "entity": "Grammatica nuova di Augusto",
+   "property": "vicenda",
+   "value": "scivola dal braccio di Augusto sulla porta di casa e cade senza danni, sul pianerottolo pulito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c25p020",
+   "entity": "Augusto",
+   "property": "lettura dei libri",
+   "value": "forse non leggerà tutte le pagine",
+   "when": "quell'anno",
+   "account": "Evangelina dubita"
+  },
+  {
+   "para": "c25p022",
+   "entity": "libri nuovi di Augusto",
+   "property": "coperta",
+   "value": "entro una settimana avranno perduto la coperta",
+   "when": "la settimana dopo",
+   "account": "Evangelina prevede"
+  },
+  {
+   "para": "c25p039",
+   "entity": "vocabolario di Augusto",
+   "property": "proprietà",
+   "value": "è legato e più grosso degli altri libri",
+   "when": "scene",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c26p001",
+   "entity": "Laura (sorella di Augusto)",
+   "property": "statura",
+   "value": "alta due spanne",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c26p001",
+   "entity": "Laura (sorella di Augusto)",
+   "property": "capacità di lettura",
+   "value": "non sa ancora leggere",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c26p001",
+   "entity": "Laura (sorella di Augusto)",
+   "property": "rapporto con i libri",
+   "value": "ama i libri più di Augusto, con amore più cieco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c26p003",
+   "entity": "Laura (sorella di Augusto)",
+   "property": "azione",
+   "value": "tira il tappeto e fa cadere il Compendio di Storia, poi lo rialza illesa e lo porta al padre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c26p003",
+   "entity": "il babbo (il narratore, avvocato)",
+   "property": "reazione",
+   "value": "ha visto tutto e rideva",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c26p005",
+   "entity": "Compendio di Storia",
+   "property": "proprietà",
+   "value": "è di Augusto (libro del fratello)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c26p005",
+   "entity": "Compendio di Storia",
+   "property": "testo letto da Laura",
+   "value": "'Due più due quattro più due sei più due otto...', letto aperto alla rovescia e senza virgole",
+   "when": "scene",
+   "account": "Laura legge ad alta voce, per gioco"
+  },
+  {
+   "para": "c26p008",
+   "entity": "Laura (sorella di Augusto)",
+   "property": "lettura",
+   "value": "dice di aver letto tutto il Compendio",
+   "when": "scene",
+   "account": "Laura dice"
+  },
+  {
+   "para": "c27p009",
+   "entity": "il narratore (avvocato)",
+   "property": "fama",
+   "value": "è famoso",
+   "when": "scene",
+   "account": "Evangelina dice ad Augusto; il narratore lo dice una bugia enorme"
+  },
+  {
+   "para": "c27p018",
+   "entity": "Dario, re di Persia",
+   "property": "identità",
+   "value": "figlio d'Istaspe, detto anche Assuero",
+   "when": "al tempo della storia",
+   "account": "Augusto recita dal Compendio di Storia"
+  },
+  {
+   "para": "c27p018",
+   "entity": "Dario, re di Persia",
+   "property": "scelta",
+   "value": "volle scegliere una moglie tra le più oneste ed avvenenti",
+   "when": "al tempo della storia",
+   "account": "Augusto recita dal Compendio di Storia"
+  },
+  {
+   "para": "c27p035",
+   "entity": "Ester (moglie di Dario)",
+   "property": "condizione",
+   "value": "orfana, con uno zio di nome Mardocheo",
+   "when": "al tempo della storia",
+   "account": "Augusto racconta dal Compendio di Storia"
+  },
+  {
+   "para": "c27p035",
+   "entity": "Mardocheo",
+   "property": "parentela",
+   "value": "parente del re Dario, non si dà a conoscere al re",
+   "when": "al tempo della storia",
+   "account": "Augusto racconta dal Compendio di Storia"
+  },
+  {
+   "para": "c27p042",
+   "entity": "Amanno",
+   "property": "identità",
+   "value": "è quello di cui parlava Augusto ('quell'altro')",
+   "when": "al tempo della storia",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c28p004",
+   "entity": "capitis diminutio",
+   "property": "generi",
+   "value": "tre: massima, media, minima",
+   "when": "story",
+   "account": "le Istituzioni di Giustiniano, citate dal narratore"
+  },
+  {
+   "para": "c28p004",
+   "entity": "capitis diminutio",
+   "property": "diritti perduti",
+   "value": "libertà, cittadinanza, famiglia",
+   "when": "story",
+   "account": "le Istituzioni di Giustiniano, citate dal narratore"
+  },
+  {
+   "para": "c28p006",
+   "entity": "nota d'infamia",
+   "property": "formula",
+   "value": "'Infamia notatur', parole del pretore",
+   "when": "story",
+   "account": "formula del pretore, citata dal narratore"
+  },
+  {
+   "para": "c28p011",
+   "entity": "nasciturus",
+   "property": "status",
+   "value": "è considerato come già nato",
+   "when": "story",
+   "account": "le Pandette dicono"
+  },
+  {
+   "para": "c28p013",
+   "entity": "il narratore (avvocato)",
+   "property": "vita passata",
+   "value": "in tempi lontani non aveva né un figlio né un cliente",
+   "when": "tempi lontani",
+   "account": "story"
+  },
+  {
+   "para": "c28p020",
+   "entity": "il babbo (il narratore, avvocato)",
+   "property": "forza fisica",
+   "value": "è più forte di Augusto e dello spaccalegna",
+   "when": "scene",
+   "account": "Augusto dice, anche allo spaccalegna"
+  },
+  {
+   "para": "c28p021",
+   "entity": "il babbo (il narratore, avvocato)",
+   "property": "dottrina",
+   "value": "è un portento di dottrina",
+   "when": "prima di questa scena",
+   "account": "Augusto crede, guardando i volumi e i palchetti"
+  },
+  {
+   "para": "c28p022",
+   "entity": "il babbo (il narratore, avvocato)",
+   "property": "sapere",
+   "value": "sa tutto",
+   "when": "prima di questa scena",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c28p023",
+   "entity": "il babbo (il narratore, avvocato)",
+   "property": "sapere rispetto al maestro",
+   "value": "sa più del maestro",
+   "when": "scene",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c28p030",
+   "entity": "conoscenza di storia del narratore",
+   "property": "stato",
+   "value": "confusione di date e di regni; sa errori e non sa molto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c28p039",
+   "entity": "cliente del narratore",
+   "property": "rischio",
+   "value": "la roba è richiesta in sequestro dalla parte avversaria, citando una sentenza della Corte Suprema",
+   "when": "quel giorno in tribunale",
+   "account": "story"
+  },
+  {
+   "para": "c28p041",
+   "entity": "cliente del narratore",
+   "property": "esito",
+   "value": "la roba non viene sequestrata",
+   "when": "quel giorno in tribunale",
+   "account": "story"
+  },
+  {
+   "para": "c29p002",
+   "entity": "Augusto (lezione di storia)",
+   "property": "tappa dello studio",
+   "value": "passa dalla Persia (Dario III Codomano) all'Assiria",
+   "when": "quel mattino",
+   "account": "story"
+  },
+  {
+   "para": "c29p002",
+   "entity": "Augusto",
+   "property": "nomina",
+   "value": "Salmanassarre e Sennacheribbo, alla presenza del narratore",
+   "when": "la sera stessa",
+   "account": "story"
+  },
+  {
+   "para": "c29p006",
+   "entity": "conoscenza del narratore",
+   "property": "stato",
+   "value": "ricordi confusi e inesatti, con errori",
+   "when": "story",
+   "account": "story"
+  },
+  {
+   "para": "c29p008",
+   "entity": "Augusto",
+   "property": "fonte di autorità",
+   "value": "il maestro ha detto la cosa, non il padre",
+   "when": "scene",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c29p010",
+   "entity": "Augusto",
+   "property": "fiducia nel padre",
+   "value": "non crede più alla dottrina del padre",
+   "when": "ormai",
+   "account": "Augusto lascia intendere"
+  },
+  {
+   "para": "c30p002",
+   "entity": "problema di Augusto",
+   "property": "difficoltà",
+   "value": "non riesce a fare il compito, sta curvo tutta la mattina",
+   "when": "quella mattina",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c30p005",
+   "entity": "problema di Augusto",
+   "property": "contenuto",
+   "value": "richiede la geometria piana",
+   "when": "quella mattina",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c30p008",
+   "entity": "stanza del problema",
+   "property": "forma",
+   "value": "trapezoidale; deve essere ricoperta di mattoni",
+   "when": "quella mattina",
+   "account": "testo del problema, letto dal narratore"
+  },
+  {
+   "para": "c30p015",
+   "entity": "cliente del narratore",
+   "property": "richiesta",
+   "value": "vuole parlare con il narratore; questi rifiuta l'udienza",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c30p016",
+   "entity": "problema di Augusto",
+   "property": "soluzione",
+   "value": "risolto dal narratore in pochi minuti",
+   "when": "quella mattina",
+   "account": "il narratore dice a Evangelina"
+  },
+  {
+   "para": "c30p022",
+   "entity": "risultato del problema di Augusto",
+   "property": "mattoni",
+   "value": "dà 3916 mattoni invece dei 4526 richiesti",
+   "when": "quella mattina",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c30p024",
+   "entity": "Laurina",
+   "property": "lettura",
+   "value": "legge il codice di procedura",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c30p027",
+   "entity": "intermezzo",
+   "property": "narratore",
+   "value": "avvocato Epaminonda Placidi",
+   "when": "story",
+   "account": "story"
+  },
+  {
+   "para": "c30p028",
+   "entity": "pranzo della coppia Ermenegildo ed Ermenegilda",
+   "property": "fase",
+   "value": "alle frutta, in attesa del caffè",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c30p034",
+   "entity": "Ermenegildo (il marito)",
+   "property": "dove si trovava stamattina",
+   "value": "sul Corso, in uscita dalla bottega della guantaia",
+   "when": "stamattina",
+   "account": "Ermenegilda racconta"
+  },
+  {
+   "para": "c30p047",
+   "entity": "ultima visita dell'amico Santi",
+   "property": "quando",
+   "value": "circa due settimane fa",
+   "when": "l'ultima visita",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p048",
+   "entity": "ultima visita dell'amico Santi",
+   "property": "quando",
+   "value": "più di venti giorni fa",
+   "when": "l'ultima visita",
+   "account": "Ermenegilda corregge"
+  },
+  {
+   "para": "c30p060",
+   "entity": "ultima visita dell'amico Santi",
+   "property": "quanti giorni fa",
+   "value": "ventidue giorni fa",
+   "when": "l'ultima visita",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p062",
+   "entity": "ultima visita dell'amico Santi",
+   "property": "quanti giorni fa e giorno",
+   "value": "ventitré giorni fa, un mercoledì, con pioggia",
+   "when": "l'ultima visita",
+   "account": "Ermenegilda corregge"
+  },
+  {
+   "para": "c30p062",
+   "entity": "Ermenegildo e Santi",
+   "property": "uscita",
+   "value": "escono soli dopo il pranzo, a braccetto, in quell'ultima visita",
+   "when": "l'ultima visita",
+   "account": "Ermenegilda dice"
+  },
+  {
+   "para": "c30p062",
+   "entity": "Ermenegildo",
+   "property": "rientro",
+   "value": "tornò a casa dopo la mezzanotte",
+   "when": "l'ultima visita",
+   "account": "Ermenegilda dice"
+  },
+  {
+   "para": "c30p063",
+   "entity": "Ermenegildo",
+   "property": "rientro",
+   "value": "tornò a casa un quarto d'ora prima della mezzanotte",
+   "when": "l'ultima visita",
+   "account": "Ermenegildo corregge"
+  },
+  {
+   "para": "c30p063",
+   "entity": "Santi",
+   "property": "treno",
+   "value": "prese il treno delle undici e venti",
+   "when": "l'ultima visita",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p066",
+   "entity": "quel giorno",
+   "property": "tempo",
+   "value": "pioveva, la moglie era rimasta sola a casa",
+   "when": "l'ultima visita",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p066",
+   "entity": "Santi",
+   "property": "abitudine",
+   "value": "se la moglie sta a casa esce poco dopo il pranzo, poi legge e scrive",
+   "when": "story",
+   "account": "Santi dice a Ermenegildo"
+  },
+  {
+   "para": "c30p085",
+   "entity": "pittore Vaghi",
+   "property": "età",
+   "value": "sessantacinque anni",
+   "when": "scene",
+   "account": "Ermenegilda dice"
+  },
+  {
+   "para": "c30p086",
+   "entity": "pittore Vaghi",
+   "property": "speranza",
+   "value": "ha rinunciato dieci anni fa a trovare una moglie giovane e bella",
+   "when": "dieci anni fa",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p088",
+   "entity": "pittore Vaghi",
+   "property": "condizione",
+   "value": "ha i capelli bianchi e non è ricco",
+   "when": "scene",
+   "account": "Ermenegildo immagina"
+  },
+  {
+   "para": "c30p103",
+   "entity": "Santi",
+   "property": "affetto",
+   "value": "ha un affetto purissimo, segreto, per una donna lontana",
+   "when": "scene",
+   "account": "Santi confida a Ermenegildo, che lo riferisce"
+  },
+  {
+   "para": "c30p103",
+   "entity": "Santi",
+   "property": "effetto sulla moglie",
+   "value": "dopo le lettere di quella donna si sente più affettuoso con la moglie",
+   "when": "scene",
+   "account": "Santi confida a Ermenegildo, che lo riferisce"
+  },
+  {
+   "para": "c30p107",
+   "entity": "Santi",
+   "property": "dubbio",
+   "value": "chiede se smettere la corrispondenza",
+   "when": "scene",
+   "account": "Santi chiede a Ermenegildo, che lo riferisce"
+  },
+  {
+   "para": "c30p111",
+   "entity": "corrispondenza di Santi",
+   "property": "recapito",
+   "value": "le lettere arrivano con un recapito segreto",
+   "when": "scene",
+   "account": "Santi assicura a Ermenegildo, che lo riferisce"
+  },
+  {
+   "para": "c30p113",
+   "entity": "la donna dei sentimenti di Santi",
+   "property": "stato civile",
+   "value": "ha marito",
+   "when": "scene",
+   "account": "Santi riferisce a Ermenegildo"
+  },
+  {
+   "para": "c30p117",
+   "entity": "Santi e la donna",
+   "property": "incontri",
+   "value": "si vedono raramente, quando Santi viaggia",
+   "when": "scene",
+   "account": "Santi riferisce a Ermenegildo"
+  },
+  {
+   "para": "c30p131",
+   "entity": "corrispondenza di Santi",
+   "property": "destinataria",
+   "value": "è Ermenegilda, da un anno",
+   "when": "scene",
+   "account": "Ermenegilda confessa a Ermenegildo; affermazione non provata"
+  },
+  {
+   "para": "c30p134",
+   "entity": "Santi",
+   "property": "ultimo pranzo",
+   "value": "per poco non svelò il segreto, il mercoledì della visita con la pioggia",
+   "when": "l'ultima visita",
+   "account": "Ermenegilda afferma"
+  },
+  {
+   "para": "c30p143",
+   "entity": "foglio mostrato da Ermenegilda",
+   "property": "prova",
+   "value": "come prova della corrispondenza",
+   "when": "scene",
+   "account": "Ermenegilda afferma"
+  },
+  {
+   "para": "c30p150",
+   "entity": "foglio mostrato da Ermenegilda",
+   "property": "contenuto",
+   "value": "autografo della modista su un cappellino di paglia di Firenze non ancora saldato; non è una lettera di Santi",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c30p137",
+   "entity": "Ermenegildo",
+   "property": "credenza",
+   "value": "non crede alla confessione della moglie",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

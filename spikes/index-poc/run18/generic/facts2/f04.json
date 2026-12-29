@@ -1,0 +1,772 @@
+{
+ "facts": [
+  {
+   "para": "c22p003",
+   "entity": "Giuseppe (marito della balia)",
+   "property": "porta",
+   "value": "berretto in una mano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c22p005",
+   "entity": "Augusto (figlio)",
+   "property": "sta",
+   "value": "dormendo",
+   "when": "scene",
+   "account": "Evangelina says to narrator"
+  },
+  {
+   "para": "c22p011",
+   "entity": "avvocato Placidi (il narratore)",
+   "property": "si avvia con",
+   "value": "Evangelina verso il salotto illuminato dalla lampada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c22p013",
+   "entity": "visite (Augusto e i genitori)",
+   "property": "frequenza",
+   "value": "più frequenti dopo quel giorno",
+   "when": "dopo quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c22p013",
+   "entity": "Augusto (figlio)",
+   "property": "sa pronunciare",
+   "value": "babbo e mamma",
+   "when": "sul finire d'autunno",
+   "account": "story"
+  },
+  {
+   "para": "c22p015",
+   "entity": "Augusto (figlio)",
+   "property": "riconosce la madre da lontano e agita le braccia",
+   "value": "gioia",
+   "when": "sul finire d'autunno",
+   "account": "Evangelina says to narrator"
+  },
+  {
+   "para": "c22p016",
+   "entity": "Augusto (figlio)",
+   "property": "allunga le mani verso i grappoli d'uva",
+   "value": "tutte e due le mani",
+   "when": "sul finire d'autunno",
+   "account": "narrator says to Evangelina"
+  },
+  {
+   "para": "c22p017",
+   "entity": "Augusto (figlio)",
+   "property": "chiede il grappolo",
+   "value": "due, uno per mano",
+   "when": "sul finire d'autunno",
+   "account": "narrator explains Augusto's word 'due'"
+  },
+  {
+   "para": "c22p018",
+   "entity": "Augusto (figlio)",
+   "property": "conosce l'uva prima della vendemmia",
+   "value": "vendemmia non ancora cominciata",
+   "when": "sul finire d'autunno",
+   "account": "story"
+  },
+  {
+   "para": "c22p018",
+   "entity": "Augusto (figlio)",
+   "property": "misura le quantità con le mani",
+   "value": "mani che sono due",
+   "when": "sul finire d'autunno",
+   "account": "story"
+  },
+  {
+   "para": "c22p020",
+   "entity": "Augusto (figlio)",
+   "property": "istinto di proprietà",
+   "value": "afferra con due mani; ciò che afferra è suo",
+   "when": "un giorno",
+   "account": "narrator's observation, told to Evangelina"
+  },
+  {
+   "para": "c22p020",
+   "entity": "avvocato Placidi (il narratore)",
+   "property": "professione",
+   "value": "avvocato (toga)",
+   "when": "story",
+   "account": "story"
+  },
+  {
+   "para": "c22p027",
+   "entity": "Augusto (figlio)",
+   "property": "età",
+   "value": "compirà quattordici mesi in marzo",
+   "when": "in marzo",
+   "account": "parents' hopeful talk (speaker not named)"
+  },
+  {
+   "para": "c22p027",
+   "entity": "Augusto (figlio)",
+   "property": "denti",
+   "value": "ha messo quattro dentini, ne sta mettendo altri due",
+   "when": "scene",
+   "account": "parents' hopeful talk (speaker not named)"
+  },
+  {
+   "para": "c22p029",
+   "entity": "Augusto (figlio)",
+   "property": "porta mazzolini di viole",
+   "value": "un mazzolino in ogni mano, cioè due",
+   "when": "un bellissimo giorno d'aprile",
+   "account": "story"
+  },
+  {
+   "para": "c22p029",
+   "entity": "Evangelina (madre)",
+   "property": "piacere",
+   "value": "le viole le piacciono molto",
+   "when": "story",
+   "account": "story"
+  },
+  {
+   "para": "c22p029",
+   "entity": "Augusto (figlio)",
+   "property": "motivo delle due viole",
+   "value": "gli avrebbe detto qualcuno che le viole piacerebbero anche al babbo",
+   "when": "aprile",
+   "account": "narrator's guess (qualcuno forse aveva detto)"
+  },
+  {
+   "para": "c22p030",
+   "entity": "Augusto (figlio)",
+   "property": "si stabilisce in casa",
+   "value": "viene per non andarsene più",
+   "when": "quel giorno d'aprile",
+   "account": "story"
+  },
+  {
+   "para": "c22p031",
+   "entity": "Marianna (la balia)",
+   "property": "piange",
+   "value": "due grosse lacrime negli occhi",
+   "when": "quel giorno d'aprile",
+   "account": "story"
+  },
+  {
+   "para": "c22p049",
+   "entity": "Augusto (figlio)",
+   "property": "reazione alla prima sera nella nuova culla",
+   "value": "grida e piange molto",
+   "when": "la prima sera a casa",
+   "account": "story"
+  },
+  {
+   "para": "c22p049",
+   "entity": "camerone enorme",
+   "property": "luogo di vita di Augusto fino ad allora",
+   "value": "casa della balia, dove visse tutta la sua esistenza",
+   "when": "prima di quella sera",
+   "account": "story"
+  },
+  {
+   "para": "c22p054",
+   "entity": "casa dell'avvocato Placidi",
+   "property": "abitanti",
+   "value": "il narratore, Evangelina e Augusto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c22p059",
+   "entity": "vicino di casa",
+   "property": "domanda al narratore",
+   "value": "gli cavano la pelle?",
+   "when": "scene",
+   "account": "neighbour says it through the wall"
+  },
+  {
+   "para": "c22p060",
+   "entity": "narratore",
+   "property": "risposta ironica al vicino",
+   "value": "lo fasciamo appena",
+   "when": "scene",
+   "account": "narrator's quip to neighbour"
+  },
+  {
+   "para": "c22p064",
+   "entity": "Augusto (figlio)",
+   "property": "comportamento di giorno",
+   "value": "buono come il pane, mangia pappa e minestrine",
+   "when": "di giorno",
+   "account": "story"
+  },
+  {
+   "para": "c22p065",
+   "entity": "Augusto (figlio)",
+   "property": "sta in piedi",
+   "value": "senza cadere, appoggiato a una seggiola",
+   "when": "in quei giorni",
+   "account": "story"
+  },
+  {
+   "para": "c22p065",
+   "entity": "Augusto (figlio)",
+   "property": "gioco",
+   "value": "un bubbolino coi sonagli",
+   "when": "in quei giorni",
+   "account": "story"
+  },
+  {
+   "para": "c22p065",
+   "entity": "Augusto (figlio)",
+   "property": "si protende",
+   "value": "allunga la mano per afferrare la barba del padre",
+   "when": "in quei giorni",
+   "account": "story"
+  },
+  {
+   "para": "c23p001",
+   "entity": "Marianna (la balia)",
+   "property": "si trova",
+   "value": "in cucina, la mattina presto, a casa dei genitori",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c23p002",
+   "entity": "Marianna (la balia)",
+   "property": "è partita da Musocco all'alba con Giuseppe",
+   "value": "per vedere Augusto",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c23p002",
+   "entity": "Giuseppe (marito della balia)",
+   "property": "affari",
+   "value": "sta trattando semente di bachi, tornerà più tardi",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c23p006",
+   "entity": "Augusto (figlio)",
+   "property": "tempo dall'ultima visita della balia",
+   "value": "sono passati otto giorni",
+   "when": "quella mattina",
+   "account": "narrator tells Marianna"
+  },
+  {
+   "para": "c23p008",
+   "entity": "Augusto (figlio)",
+   "property": "pianto",
+   "value": "ha pianto ieri (non era vero: da due notti non piangeva)",
+   "when": "ieri",
+   "account": "narrator lies to Marianna"
+  },
+  {
+   "para": "c23p011",
+   "entity": "Augusto (figlio)",
+   "property": "vuole",
+   "value": "la balia, è avvezzo a lei",
+   "when": "quella mattina",
+   "account": "narrator says to Marianna"
+  },
+  {
+   "para": "c23p018",
+   "entity": "Marianna (la balia)",
+   "property": "decisione",
+   "value": "accetta di andarsene (persuasa da Evangelina)",
+   "when": "quella mattina",
+   "account": "Evangelina says to narrator"
+  },
+  {
+   "para": "c23p022",
+   "entity": "Giuseppe (marito della balia)",
+   "property": "si trova",
+   "value": "in casa, pronto a partire",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c23p025",
+   "entity": "Augusto (figlio)",
+   "property": "rivedere i genitori naturali",
+   "value": "tornino fra un mese o quindici giorni",
+   "when": "in futuro",
+   "account": "narrator says to Marianna"
+  },
+  {
+   "para": "c23p026",
+   "entity": "Evangelina (madre)",
+   "property": "promessa",
+   "value": "la balia vedrà Augusto lo stesso",
+   "when": "quella mattina",
+   "account": "Evangelina says to narrator"
+  },
+  {
+   "para": "c23p029",
+   "entity": "cucina",
+   "property": "posizione",
+   "value": "la balia dietro l'uscio, i genitori in salotto",
+   "when": "quella mattina",
+   "account": "Evangelina's plan"
+  },
+  {
+   "para": "c23p035",
+   "entity": "Marianna (la balia)",
+   "property": "guarda Augusto",
+   "value": "dal buco della serratura",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c23p038",
+   "entity": "Giuseppe (marito della balia)",
+   "property": "dice",
+   "value": "che era un destino fatto così",
+   "when": "quella mattina",
+   "account": "Giuseppe says to narrator"
+  },
+  {
+   "para": "c23p040",
+   "entity": "Augusto (figlio)",
+   "property": "non sa",
+   "value": "che la balia è lì a guardarlo",
+   "when": "quella mattina",
+   "account": "Marianna says"
+  },
+  {
+   "para": "c23p042",
+   "entity": "Augusto (figlio)",
+   "property": "incontro con la balia",
+   "value": "fra un mese o quindici giorni, non ora",
+   "when": "in futuro",
+   "account": "narrator says"
+  },
+  {
+   "para": "c23p045",
+   "entity": "Augusto (figlio)",
+   "property": "si stacca dalla seggiola",
+   "value": "sta in bilico, prova a camminare",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c23p049",
+   "entity": "Evangelina (madre)",
+   "property": "sostegno",
+   "value": "china davanti al figlio, mani protese",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c23p053",
+   "entity": "Augusto (figlio)",
+   "property": "corre",
+   "value": "dalle braccia del padre a quelle della madre",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c23p055",
+   "entity": "Augusto (figlio)",
+   "property": "primo passo",
+   "value": "fatto",
+   "when": "quella mattina",
+   "account": "narrator says to Augusto"
+  },
+  {
+   "para": "c24p001",
+   "entity": "Augusto (figlio)",
+   "property": "promessa",
+   "value": "studiare, essere uno dei primi della scuola",
+   "when": "quell'anno",
+   "account": "story"
+  },
+  {
+   "para": "c24p003",
+   "entity": "Augusto (figlio)",
+   "property": "paura",
+   "value": "il signor Panseri è troppo forte",
+   "when": "quell'anno",
+   "account": "story"
+  },
+  {
+   "para": "c24p003",
+   "entity": "signor Panseri",
+   "property": "ruolo",
+   "value": "il più forte, primo della scuola (rivale di Augusto)",
+   "when": "quell'anno",
+   "account": "Augusto says to parents"
+  },
+  {
+   "para": "c24p005",
+   "entity": "scuole comunali di Milano",
+   "property": "pratica",
+   "value": "non usano più i tornei di analisi grammaticale",
+   "when": "da tempo",
+   "account": "narrator states as fact"
+  },
+  {
+   "para": "c24p005",
+   "entity": "scuole comunali di Milano",
+   "property": "programma",
+   "value": "non si studia più il 'qui quae quod' in versi",
+   "when": "da tempo",
+   "account": "narrator states as fact"
+  },
+  {
+   "para": "c24p005",
+   "entity": "scuole comunali di Milano",
+   "property": "punizione",
+   "value": "non c'è più la ferula del maestro per chi non sa la lezione",
+   "when": "da tempo",
+   "account": "narrator states as fact"
+  },
+  {
+   "para": "c24p006",
+   "entity": "Augusto (figlio)",
+   "property": "corporatura",
+   "value": "piccino e gracile",
+   "when": "in quel periodo",
+   "account": "narrator's view"
+  },
+  {
+   "para": "c24p009",
+   "entity": "signor Panseri",
+   "property": "giudizio del narratore",
+   "value": "troppo forte; il narratore non lo poteva soffrire",
+   "when": "quell'anno",
+   "account": "narrator's view"
+  },
+  {
+   "para": "c25p001",
+   "entity": "Augusto (figlio)",
+   "property": "libri per l'anno",
+   "value": "tanti libri nuovi, grossi, da comprare",
+   "when": "quell'anno",
+   "account": "Augusto says to narrator"
+  },
+  {
+   "para": "c25p002",
+   "entity": "Evangelina (madre)",
+   "property": "ricordo",
+   "value": "terrori economici dei primi anni di matrimonio",
+   "when": "primi anni di matrimonio",
+   "account": "story"
+  },
+  {
+   "para": "c25p002",
+   "entity": "primo cliente del narratore",
+   "property": "comportamento",
+   "value": "non voleva chiamare in tribunale la parte avversaria",
+   "when": "primi anni di matrimonio",
+   "account": "story"
+  },
+  {
+   "para": "c25p004",
+   "entity": "libri nuovi di Augusto",
+   "property": "elenco",
+   "value": "Compendio di Storia, Aritmetica, Diritti e doveri del cittadino, Storia Sacra, Grammatica",
+   "when": "quell'anno",
+   "account": "Augusto says to narrator"
+  },
+  {
+   "para": "c25p006",
+   "entity": "Grammatichetta",
+   "property": "stato",
+   "value": "vecchia grammatica piccola, che Augusto ora chiama così",
+   "when": "prima del nuovo anno",
+   "account": "story"
+  },
+  {
+   "para": "c25p008",
+   "entity": "vecchia Grammatichetta e Aritmetica",
+   "property": "stato",
+   "value": "rovinate: occhi e orecchi disegnati su ogni pagina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c25p008",
+   "entity": "Evangelina (madre)",
+   "property": "azione",
+   "value": "ripone i due libriccini nel cassetto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c25p010",
+   "entity": "Augusto (figlio)",
+   "property": "promessa",
+   "value": "terrà i libri nuovi con mille riguardi",
+   "when": "quell'anno",
+   "account": "Augusto says to narrator"
+  },
+  {
+   "para": "c25p012",
+   "entity": "narratore",
+   "property": "promessa",
+   "value": "comprerà i libri domani",
+   "when": "scene",
+   "account": "narrator says to Augusto"
+  },
+  {
+   "para": "c25p015",
+   "entity": "narratore",
+   "property": "azione",
+   "value": "andrà subito a comprare i libri nuovi",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c25p016",
+   "entity": "Augusto (figlio)",
+   "property": "tiene i libri",
+   "value": "a braccetto, in un fascio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c25p018",
+   "entity": "nuova Grammatica",
+   "property": "evento",
+   "value": "cade dal braccio sul pianerottolo; non si fa male",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c25p020",
+   "entity": "Evangelina (madre)",
+   "property": "opinione",
+   "value": "si mettono troppi libri nelle mani della gioventù; dubita che Augusto li legga",
+   "when": "quell'anno",
+   "account": "Evangelina's opinion"
+  },
+  {
+   "para": "c25p024",
+   "entity": "libri nuovi",
+   "property": "previsione",
+   "value": "fra una settimana avranno perduta la coperta",
+   "when": "fra una settimana",
+   "account": "Evangelina predicts"
+  },
+  {
+   "para": "c25p027",
+   "entity": "Augusto (figlio)",
+   "property": "minaccia",
+   "value": "leggere tutti i libri nuovi d'un fiato",
+   "when": "scene",
+   "account": "Augusto says to Evangelina"
+  },
+  {
+   "para": "c25p029",
+   "entity": "amore delle coperte dei libri",
+   "property": "fondamento",
+   "value": "fondamento di ogni dottrina (affermazione scherzosa)",
+   "when": "scene",
+   "account": "narrator jokes to Augusto"
+  },
+  {
+   "para": "c25p037",
+   "entity": "vocabolario",
+   "property": "caratteristica",
+   "value": "non dà dispiaceri, amico discreto tutto l'anno; legato e più grosso",
+   "when": "scene",
+   "account": "narrator suggests to Augusto"
+  },
+  {
+   "para": "c25p038",
+   "entity": "vocabolario",
+   "property": "preferito di Augusto",
+   "value": "il libro che Augusto sceglie: è legato e più grosso",
+   "when": "scene",
+   "account": "Augusto says"
+  },
+  {
+   "para": "c25p041",
+   "entity": "Augusto (figlio)",
+   "property": "amore per i libri",
+   "value": "ama tutti i libri di scuola senza secondo fine",
+   "when": "quell'anno",
+   "account": "story"
+  },
+  {
+   "para": "c26p001",
+   "entity": "Laura (sorella di Augusto)",
+   "property": "età e capacità",
+   "value": "alta due spanne, cammina senza barcollare, non sa leggere",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c26p001",
+   "entity": "Laura (sorella di Augusto)",
+   "property": "amore per i libri",
+   "value": "più cieco di quello di Augusto",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c26p003",
+   "entity": "Laura (sorella di Augusto)",
+   "property": "azione",
+   "value": "tira il tappeto e fa cadere il Compendio di Storia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c26p003",
+   "entity": "narratore",
+   "property": "reazione",
+   "value": "ha visto tutto e rideva",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c26p005",
+   "entity": "Laura (sorella di Augusto)",
+   "property": "lettura",
+   "value": "legge il Compendio alla rovescia, senza virgole",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c26p008",
+   "entity": "Laura (sorella di Augusto)",
+   "property": "dichiarazione",
+   "value": "'l'ho letto tutto!'",
+   "when": "scene",
+   "account": "Laura says to narrator"
+  },
+  {
+   "para": "c27p001",
+   "entity": "scienza dei figli",
+   "property": "valutazione",
+   "value": "innocua, non ha mai fatto male",
+   "when": "fino ad allora",
+   "account": "narrator believes"
+  },
+  {
+   "para": "c27p004",
+   "entity": "Evangelina (madre)",
+   "property": "consiglio",
+   "value": "studia e diventerai come il babbo",
+   "when": "scene",
+   "account": "Evangelina says to Augusto"
+  },
+  {
+   "para": "c27p006",
+   "entity": "narratore",
+   "property": "previsione",
+   "value": "Augusto diventerà avvocato con magnifica clientela e famoso",
+   "when": "futuro",
+   "account": "narrator says to Augusto"
+  },
+  {
+   "para": "c27p008",
+   "entity": "narratore",
+   "property": "fama",
+   "value": "è famoso",
+   "when": "scene",
+   "account": "narrator confirms when Augusto says it"
+  },
+  {
+   "para": "c27p009",
+   "entity": "narratore",
+   "property": "fama",
+   "value": "'tu sei famoso' è una bugia enorme",
+   "when": "scene",
+   "account": "narrator says it is his wife's lie"
+  },
+  {
+   "para": "c27p011",
+   "entity": "studio per diventare avvocato",
+   "property": "quantità",
+   "value": "tanti libri",
+   "when": "scene",
+   "account": "narrator says to Augusto"
+  },
+  {
+   "para": "c27p013",
+   "entity": "Compendio di Storia",
+   "property": "richiesta",
+   "value": "va studiato anche quello per diventare avvocato",
+   "when": "scene",
+   "account": "narrator says to Augusto"
+  },
+  {
+   "para": "c27p015",
+   "entity": "libri da studiare",
+   "property": "richiesta",
+   "value": "bisogna saperli tutti",
+   "when": "scene",
+   "account": "narrator says to Augusto"
+  },
+  {
+   "para": "c27p017",
+   "entity": "Dario (re di Persia)",
+   "property": "identità",
+   "value": "figlio d'Istaspe, detto anche Assuero; volle scegliere una moglie tra le più oneste",
+   "when": "scene",
+   "account": "Augusto recites his school lesson"
+  },
+  {
+   "para": "c27p023",
+   "entity": "seguito di Dario",
+   "property": "presenza",
+   "value": "vi era gente di cui il narratore non sentiva parlare da tempo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c27p025",
+   "entity": "Augusto (figlio)",
+   "property": "dichiarazione",
+   "value": "'La so tutta!'",
+   "when": "scene",
+   "account": "Augusto says to narrator"
+  },
+  {
+   "para": "c27p034",
+   "entity": "moglie di Dario",
+   "property": "fatto",
+   "value": "è stata trovata",
+   "when": "scene",
+   "account": "Augusto asks narrator"
+  },
+  {
+   "para": "c27p035",
+   "entity": "moglie di Dario",
+   "property": "identità",
+   "value": "si chiama Ester, è orfana, ha uno zio chiamato Mardocheo",
+   "when": "scene",
+   "account": "Augusto tells narrator"
+  },
+  {
+   "para": "c27p035",
+   "entity": "Mardocheo",
+   "property": "fatto",
+   "value": "non si era fatto conoscere al re suo parente",
+   "when": "scene",
+   "account": "Augusto asks why"
+  },
+  {
+   "para": "c27p042",
+   "entity": "quell'altro (personaggio del racconto)",
+   "property": "nome",
+   "value": "si chiama Amanno",
+   "when": "scene",
+   "account": "Augusto tells narrator"
+  },
+  {
+   "para": "c27p042",
+   "entity": "narratore",
+   "property": "azione",
+   "value": "finge di essere immerso in un volume di Pandette",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

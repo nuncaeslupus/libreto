@@ -1,0 +1,492 @@
+{
+  "facts": [
+    {
+      "para": "c49p002",
+      "entity": "Augusto, figlio del narratore",
+      "property": "desiderio",
+      "value": "sposare Angela, non lasciarla più",
+      "when": "periodo dell'innamoramento",
+      "account": "story"
+    },
+    {
+      "para": "c49p003",
+      "entity": "Angela",
+      "property": "età rispetto ad Augusto",
+      "value": "minore di due anni",
+      "when": "periodo del racconto",
+      "account": "story"
+    },
+    {
+      "para": "c49p003",
+      "entity": "Angela",
+      "property": "statura rispetto ad Augusto",
+      "value": "quattro dita più alta di Augusto",
+      "when": "periodo del racconto",
+      "account": "story"
+    },
+    {
+      "para": "c49p004",
+      "entity": "Angela",
+      "property": "capelli",
+      "value": "neri come l'ebano",
+      "when": "periodo del racconto",
+      "account": "story"
+    },
+    {
+      "para": "c49p005",
+      "entity": "Augusto, figlio del narratore",
+      "property": "aspetto",
+      "value": "naso fiorito, fronte piena di bernoccoli, magro",
+      "when": "periodo del racconto",
+      "account": "story"
+    },
+    {
+      "para": "c49p008",
+      "entity": "Angela",
+      "property": "partenza",
+      "value": "lascia il cortile e la casa a Pasqua",
+      "when": "a Pasqua",
+      "account": "story"
+    },
+    {
+      "para": "c49p011",
+      "entity": "Angela",
+      "property": "nuova abitazione",
+      "value": "quartierino in una via lontana, con finestre verso corte",
+      "when": "dopo la partenza",
+      "account": "story"
+    },
+    {
+      "para": "c49p016",
+      "entity": "Angela",
+      "property": "ritorno a Milano",
+      "value": "torna in novembre dopo cinque mesi in campagna",
+      "when": "novembre",
+      "account": "story"
+    },
+    {
+      "para": "c49p018",
+      "entity": "Angela",
+      "property": "età",
+      "value": "tredici anni compiti",
+      "when": "novembre (scena)",
+      "account": "story"
+    },
+    {
+      "para": "c49p018",
+      "entity": "Augusto, figlio del narratore",
+      "property": "età",
+      "value": "quindici anni",
+      "when": "novembre (scena)",
+      "account": "story"
+    },
+    {
+      "para": "c49p025",
+      "entity": "Il tempo fuori dalla finestra",
+      "property": "neve",
+      "value": "nevica",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c49p029",
+      "entity": "Il tempo fuori dalla finestra",
+      "property": "temperatura",
+      "value": "rigida da alcuni giorni (valore del termometro non riportato)",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c50p001",
+      "entity": "Angela",
+      "property": "età",
+      "value": "tredici anni sonati",
+      "when": "poco dopo la scena precedente",
+      "account": "story"
+    },
+    {
+      "para": "c50p003",
+      "entity": "Angela",
+      "property": "comportamento",
+      "value": "in pochi mesi non si ricorda più il primo adoratore",
+      "when": "pochi mesi dopo",
+      "account": "story"
+    },
+    {
+      "para": "c50p006",
+      "entity": "Augusto, figlio del narratore",
+      "property": "studi",
+      "value": "studia latino da parecchi anni, lotta con sintassi e prosodia",
+      "when": "da parecchi anni",
+      "account": "story"
+    },
+    {
+      "para": "c50p006",
+      "entity": "Angela",
+      "property": "stato civile",
+      "value": "è sposa",
+      "when": "appena annunciato (poco prima della scena)",
+      "account": "story"
+    },
+    {
+      "para": "c51p001",
+      "entity": "Laura (Laurina), figlia del narratore",
+      "property": "desiderio infantile",
+      "value": "dichiara di voler sposare il babbo o la mamma",
+      "when": "in passato",
+      "account": "story"
+    },
+    {
+      "para": "c51p009",
+      "entity": "Futuro genero immaginato dal narratore",
+      "property": "età",
+      "value": "dieci anni più di Laurina; alto, snello, bruno, con baffi e mosca",
+      "when": "immaginato",
+      "account": "narrator imagines"
+    },
+    {
+      "para": "c51p011",
+      "entity": "Futuro genero immaginato dal narratore",
+      "property": "nozze previste",
+      "value": "una bella mattina di maggio, fra dieci o dodici anni",
+      "when": "immaginato",
+      "account": "narrator imagines"
+    },
+    {
+      "para": "c51p016",
+      "entity": "Laura (Laurina), figlia del narratore",
+      "property": "statura",
+      "value": "le arriva al mento",
+      "when": "scena (passeggiata nei giardini)",
+      "account": "story"
+    },
+    {
+      "para": "c51p016",
+      "entity": "Avvocato Placidi (il narratore)",
+      "property": "professione",
+      "value": "avvocato con molti clienti",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c51p026",
+      "entity": "Quel signore (poi Libero de' Liberi)",
+      "property": "comportamento",
+      "value": "è passato due volte accanto a loro e le ha guardate fissamente, anche l'altro giorno in galleria",
+      "when": "scena",
+      "account": "Laura tells narrator"
+    },
+    {
+      "para": "c51p025",
+      "entity": "Quel signore (poi Libero de' Liberi)",
+      "property": "mestiere",
+      "value": "forse capo d'ufficio o colonnello in pensione",
+      "when": "scena",
+      "account": "narrator guesses"
+    },
+    {
+      "para": "c51p031",
+      "entity": "Quel signore (poi Libero de' Liberi)",
+      "property": "riconoscibilità",
+      "value": "passo saltellante con stivali che fanno musica; Laura lo riconosce dal passo",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c51p033",
+      "entity": "Laura (Laurina), figlia del narratore",
+      "property": "incontri precedenti",
+      "value": "ha già sentito quel passo più di una volta",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c51p036",
+      "entity": "Quel signore (poi Libero de' Liberi)",
+      "property": "identità",
+      "value": "forse un parente lontano, cugino della madre della moglie, emigrato, milionario",
+      "when": "scena",
+      "account": "narrator guesses"
+    },
+    {
+      "para": "c51p038",
+      "entity": "Quel signore (poi Libero de' Liberi)",
+      "property": "intenzione",
+      "value": "forse un padre all'antica che sceglie la sposa del figlio",
+      "when": "scena",
+      "account": "narrator guesses"
+    },
+    {
+      "para": "c51p039",
+      "entity": "Quel signore (poi Libero de' Liberi)",
+      "property": "aspetto",
+      "value": "rughe intorno agli occhi, pupille lucide, atteggiamento civettuolo",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c51p041",
+      "entity": "Quel signore (poi Libero de' Liberi)",
+      "property": "interesse",
+      "value": "ha messo gli occhi su Laura e cerca una sposa",
+      "when": "scena",
+      "account": "narrator concludes"
+    },
+    {
+      "para": "c51p045",
+      "entity": "Quel signore (poi Libero de' Liberi)",
+      "property": "salute",
+      "value": "forse asmatico",
+      "when": "scena",
+      "account": "narrator guesses"
+    },
+    {
+      "para": "c51p047",
+      "entity": "Quel signore (poi Libero de' Liberi)",
+      "property": "stato mentale",
+      "value": "detto pazzo",
+      "when": "scena",
+      "account": "narrator tells Laura, to spare her fear"
+    },
+    {
+      "para": "c52p001",
+      "entity": "Libero de' Liberi",
+      "property": "stato mentale",
+      "value": "non è matto",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c52p002",
+      "entity": "Libero de' Liberi",
+      "property": "scopo della visita",
+      "value": "chiedere la mano di Laurina",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c52p005",
+      "entity": "Libero de' Liberi",
+      "property": "biglietto da visita",
+      "value": "nome sotto uno stemma coronato",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c52p026",
+      "entity": "Libero de' Liberi",
+      "property": "età",
+      "value": "dice cinquantacinque anni, ma non li ha ancora compiuti: li compie fra un mese e sette giorni",
+      "when": "scena",
+      "account": "Libero de' Liberi tells narrator"
+    },
+    {
+      "para": "c52p038",
+      "entity": "Libero de' Liberi",
+      "property": "differenza d'età con Laura",
+      "value": "«qualche anno più di lei»; il narratore risponde «quindici» (cifra incoerente con i 39 anni di differenza)",
+      "when": "scena",
+      "account": "Libero de' Liberi tells narrator; narrator answers"
+    },
+    {
+      "para": "c52p050",
+      "entity": "Libero de' Liberi",
+      "property": "patrimonio",
+      "value": "ottocentomila franchi, quasi tutti in cedole del debito pubblico e in risaie",
+      "when": "scena",
+      "account": "Libero de' Liberi tells narrator"
+    },
+    {
+      "para": "c52p050",
+      "entity": "Libero de' Liberi",
+      "property": "case",
+      "value": "una casa di città e una di campagna, munite di parafulmini",
+      "when": "scena",
+      "account": "Libero de' Liberi tells narrator"
+    },
+    {
+      "para": "c52p050",
+      "entity": "Libero de' Liberi",
+      "property": "origine della ricchezza",
+      "value": "ricchezze che gli vengono dal padre defunto",
+      "when": "scena",
+      "account": "Libero de' Liberi tells narrator"
+    },
+    {
+      "para": "c52p061",
+      "entity": "Laura Antonietta Maria Eugenia (Laurina), figlia del narratore",
+      "property": "età",
+      "value": "sedici anni",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c52p063",
+      "entity": "Laura (Laurina), figlia del narratore",
+      "property": "gioco",
+      "value": "veste ancora la bambola di nascosto",
+      "when": "scena",
+      "account": "narrator tells Libero de' Liberi"
+    },
+    {
+      "para": "c52p078",
+      "entity": "Libero de' Liberi",
+      "property": "potenza sessuale",
+      "value": "nega di essere impotente",
+      "when": "scena",
+      "account": "Libero de' Liberi tells narrator"
+    },
+    {
+      "para": "c52p086",
+      "entity": "Laura (Laurina), figlia del narratore",
+      "property": "proposta di matrimonio",
+      "value": "non sa nulla della proposta; il padre non la consulta",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c52p091",
+      "entity": "Laura (Laurina), figlia del narratore",
+      "property": "desiderio passato",
+      "value": "due anni fa voleva sposare il babbo",
+      "when": "due anni fa",
+      "account": "narrator tells Libero de' Liberi"
+    },
+    {
+      "para": "c53p007",
+      "entity": "Libero de' Liberi",
+      "property": "convinzione",
+      "value": "crede di farsi amare da Laura; si dice ricco, ben conservato, esperto d'amore",
+      "when": "scena",
+      "account": "narrator says Libero believes it"
+    },
+    {
+      "para": "c54p004",
+      "entity": "Laura (Laurina), figlia del narratore",
+      "property": "proposta di matrimonio",
+      "value": "ha ricevuto una proposta di matrimonio",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c54p004",
+      "entity": "Laura (Laurina), figlia del narratore",
+      "property": "versione della proposta",
+      "value": "le è stata raccontata una storiella inventata dai genitori",
+      "when": "scena",
+      "account": "narrator and Evangelina tell Laura a made-up story"
+    },
+    {
+      "para": "c54p008",
+      "entity": "Suocero del narratore (padre di Evangelina, nonno di Laura e Augusto)",
+      "property": "età",
+      "value": "passato la sessantina",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c54p008",
+      "entity": "Suocero del narratore (padre di Evangelina, nonno di Laura e Augusto)",
+      "property": "attività",
+      "value": "proprietario della filanda di Monza",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c54p009",
+      "entity": "Suocero del narratore (padre di Evangelina, nonno di Laura e Augusto)",
+      "property": "corrispondenza",
+      "value": "scrive lettere frequenti a figlia, genero e nipote Augusto",
+      "when": "periodo",
+      "account": "story"
+    },
+    {
+      "para": "c54p010",
+      "entity": "Augusto, figlio del narratore",
+      "property": "studi",
+      "value": "studente di leggi all'Università di Pavia",
+      "when": "periodo",
+      "account": "story"
+    },
+    {
+      "para": "c54p012",
+      "entity": "Il narratore",
+      "property": "lettera",
+      "value": "ha scritto al suocero della proposta di matrimonio di De' Liberi",
+      "when": "dopo la proposta",
+      "account": "story"
+    },
+    {
+      "para": "c54p017",
+      "entity": "Laura (Laurina), figlia del narratore",
+      "property": "scuola",
+      "value": "fino alle due è sempre a scuola",
+      "when": "quel giorno",
+      "account": "story"
+    },
+    {
+      "para": "c54p031",
+      "entity": "Laura (Laurina), figlia del narratore",
+      "property": "studi",
+      "value": "sa la storia, sa suonare il pianoforte, sa fare di conto",
+      "when": "scena",
+      "account": "suocero says, in a rhetorical question"
+    },
+    {
+      "para": "c54p041",
+      "entity": "Libero de' Liberi",
+      "property": "età",
+      "value": "cinquantacinque anni sonati",
+      "when": "scena",
+      "account": "narrator tells suocero (in ch52 Libero says he has not yet turned 55)"
+    },
+    {
+      "para": "c54p056",
+      "entity": "Libero de' Liberi",
+      "property": "comportamento",
+      "value": "cammina accanto a Laura nel cortile",
+      "when": "scena",
+      "account": "story"
+    },
+    {
+      "para": "c54p060",
+      "entity": "Libero de' Liberi",
+      "property": "incontro con Laura",
+      "value": "il giorno prima l'ha incontrata uscendo da scuola e l'ha salutata",
+      "when": "il giorno prima",
+      "account": "Laura tells suocero"
+    },
+    {
+      "para": "c54p060",
+      "entity": "Libero de' Liberi",
+      "property": "viaggio",
+      "value": "oggi è salito sull'omnibus con Laura e si è seduto di fronte a lei",
+      "when": "oggi",
+      "account": "Laura tells suocero"
+    },
+    {
+      "para": "c54p060",
+      "entity": "Libero de' Liberi",
+      "property": "rapporto con la famiglia",
+      "value": "conosce il padre di Laura, va a trovarlo, chiede se sarà in casa",
+      "when": "oggi",
+      "account": "Laura tells suocero"
+    },
+    {
+      "para": "c54p062",
+      "entity": "Libero de' Liberi",
+      "property": "affare",
+      "value": "ha un «negozio importante» con il padre di Laura",
+      "when": "oggi",
+      "account": "Libero de' Liberi tells Laura"
+    },
+    {
+      "para": "c54p064",
+      "entity": "Libero de' Liberi",
+      "property": "domanda",
+      "value": "chiede a Laura se va volentieri a scuola e le dice di conservarsi «sempre così»",
+      "when": "oggi",
+      "account": "Libero de' Liberi tells Laura"
+    }
+  ]
+}
