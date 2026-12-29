@@ -1268,8 +1268,8 @@ clashes with.
 
 **One row per detail** (`run22/things-trial/fact-step-things.md`: fact-step plus "write a
 separate row for a detail about another thing"), replacing one of the two fact passes:
-6/15 after the verifier, the same as before (gains the date S14, loses the knowledge seed
-S02). The rows were not the problem: for the missed place, relative-name and kinship seeds,
+7/15 after the verifier: the six seeds kept before plus the date S14 (first counted 6/15;
+CodeRabbit showed that E05 is the same pair as S02's C09). The rows were not the problem: for the missed place, relative-name and kinship seeds,
 both sides were already in the rows of both the old and the new pass. The judge passed
 over them inside large groups.
 
@@ -1280,13 +1280,14 @@ pass; only names whose rows span 2+ chapters or are 5+ paragraphs apart. Same ju
 
 | Run | Extra text | Calls | Found by the judge | Kept by the verifier | New seeds kept |
 |-|-:|-:|-|-|-|
-| 22 (Catalan) | 74k | 7 + 1 | 6 | 4 (S07, S11, S12, S13) | +3: a place, two relatives' names |
+| 22 (Catalan) | 74k | 7 + 1 | 6 | 5 (S02, S07, S11, S12, S13) | +3: a place, two relatives' names |
 | 20 (Spanish) | 341k | 27 + 1 | 7 | 6 | +1 (S13) |
 | 21 (same-chapter seeds) | same calls | | 6 + 1 trap | 5, trap dropped | 0 |
 | 18 (Italian, generic facts) | 123k | 9 | 6, all already found by the generic passes | not run | 0 |
 
-- Run 22 with the existing pipeline plus the name pass: **9/15** kept (S01, S05, S06,
-  S07, S09, S11, S12, S13, S14), 0 traps, 0 unplanted issues.
+- Run 22, existing pipeline plus the name pass: **9/15** kept (S01, S02, S05, S06, S07,
+  S09, S11, S12, S13), 0 traps, 0 unplanted issues; with the one-row-per-detail trial as
+  well, 10/15 (adds S14).
 - Run 20: 10/20 → 11/20 kept, against the run-21 candidates of the same work folder.
   Seven other kept flags are other sides of planted seeds (the same fact stated elsewhere)
   or one doubtful pair (a child's name); none is a trap.

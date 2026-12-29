@@ -33,8 +33,8 @@ def far_apart(rows):
 def main(work):
     work = Path(work)
     rows = []
-    for f in sorted(work.glob("facts*/all.json")):
-        for r in json.loads(f.read_text())["facts"]:
+    for f in sorted(work.glob("facts*/*.json")):  # same inputs as details.py: one file per pass or per batch
+        for r in json.loads(f.read_text(encoding="utf-8")).get("facts", []):
             rows.append({
                 "para": r["para"],
                 "subject": r.get("entity", r.get("subject", "")),
@@ -61,8 +61,10 @@ def main(work):
         cur += s + "\n\n"
     if cur:
         files.append(cur)
+    for old in work.glob("names-*.md"):
+        old.unlink()
     for i, c in enumerate(files, 1):
-        (work / f"names-{i}.md").write_text(c)
+        (work / f"names-{i}.md").write_text(c, encoding="utf-8")
     big = sum(len(rs) > MAX_ROWS for rs in by.values())
     print(f"{len(secs)} sections, {len(files)} files, {sum(map(len, files))} chars; {big} names left to details.py")
 
