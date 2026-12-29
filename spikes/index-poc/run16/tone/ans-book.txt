@@ -1,0 +1,4 @@
+You answer a novelist's questions about their novel. Questions: <home>/exam19/questions.json.
+Your only source is the novel itself: <home>/ix16/book/ch01.txt … ch36.txt.
+Answer every question in English, 3-6 sentences each, citing chapter/paragraph ids as evidence. Be concrete; say when the sources do not settle something.
+Write <home>/exam19/answers-book.json: [{"id": "Q01", "answer": "..."}]. Check it loads with python3. Read no other files: never open any seeds or key file, or anything under <home>/keys or <home>/exam19 except questions.json. Reply only "ok".
