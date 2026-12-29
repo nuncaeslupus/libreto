@@ -1,0 +1,860 @@
+{
+ "facts": [
+  {
+   "para": "c01p002",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "obrí un magatzém de grans al carrer de la Roca, prop del portal Nou",
+   "when": "abans de la història",
+   "account": "story"
+  },
+  {
+   "para": "c01p003",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "segons el rumor, havia acompanyat un senyor al Remey, que va morir despenyat, mentre el mul no es va fer res",
+   "when": "passat",
+   "account": "rumor dels vehins"
+  },
+  {
+   "para": "c01p004",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "a la porta del magatzem, recolzat en les sacas de mostra, esperant compradors",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c01p004",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "vigila des de les fosques del magatzem, sense ser vist, les sacas de blat",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c01p004",
+   "entity": "els pagesos",
+   "property": "does",
+   "value": "s'aturen, prenen una mostra de blat, la pesen i la miren; alguns entren al magatzem",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "el veïnat",
+   "property": "does",
+   "value": "l'espia dia i nit i l'odia",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c01p007",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "carrega i descarrega els sacs, escombra el terra, omple i buida els cassals i la sitja",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c01p008",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "a la rebotiga fosca del fons del magatzem, on viu",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c01p008",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "cada dissabte prepara una calderada de farinetes que menja fredes durant la setmana",
+   "when": "habitual",
+   "account": "el que diuen els vehins"
+  },
+  {
+   "para": "c01p009",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "dina a l'hostal de Sant Roch i hi va a treure'ls diners a ral per duro",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c01p010",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "només visita la casa del notari Xirinach",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c01p010",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "estén als deutors els documents de crèdit i enreda els endeutats i els jugadors a la taula del despatx",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c01p011",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "presta a interès alt perquè la seva muller ho vol",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c01p011",
+   "entity": "Da. Tuyas",
+   "property": "does",
+   "value": "domina el marit i imposa els seus criteris d'estalvi i de préstecs",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c01p014",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "pregunta al notari quina quantitat de moneda deu representar tot allò",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c01p016",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "diu que, si tinguessin tots els diners de què es parla, seria amo de mig Catalunya",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c01p017",
+   "entity": "Da. Tuyas",
+   "property": "does",
+   "value": "sacseja el cap amb menyspreu i desembarassa la tauleta de l'escrivà",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c01p018",
+   "entity": "Da. Tuyas",
+   "property": "does",
+   "value": "neteja la taula amb un mocador, treu un joc de cartes ronyoses i comença la disputa amb el notari",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c01p018",
+   "entity": "D. Magí Xirinach",
+   "property": "is at",
+   "value": "s'asseu davant de la seva muller, amb el casquet i les ulleres blaves",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c01p019",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "s'acomiada perquè vol arribar a casa abans que es faci fosc",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c01p019",
+   "entity": "els vehins",
+   "property": "does",
+   "value": "el veuen entrar i exclamen entre dents amb ironia",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c01p020",
+   "entity": "els vehins",
+   "property": "does",
+   "value": "diuen, irònics, que anirà a menjar-se les sopes fredes",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p004",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "parla amb l'Olaguer pel camí de l'estació i comenta la marxa del tren de càrrega",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p004",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "al camí de l'estació, amb el notari",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "respon que sempre se n'ha rigut",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p007",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "s'atura, apunta amb la mangala cap a la via i sentencia que el peix gros es menja el petit",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p008",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "diu al notari que, si arriba el tren, el blat se li farà malbé",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p009",
+   "entity": "D. Magí Xirinach",
+   "property": "is at",
+   "value": "camina llepant el capsó de plata de la mangala",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p009",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "camina amb les mans encreuades a l'esquena, estrenyent un grapat de restolls",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "entra a la vinya del costat i en surt amb un altre grapat de restolls",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "s'aixeca el coll de la levita, s'assegura les ulleres i es calça el barret",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p011",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "esclama, somrient, que és una afició a la rapinya",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p012",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "replica que és temps d'espigar i que no se sap d'on vénen",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p013",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "diu que la formiga ho ensenya i proposa seure una estona",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p014",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "arriba primer a un pedrís a prop del poble i lliga en garbó els restolls",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p015",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "pregunta a l'Olaguer per què no es casa",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p016",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "respon que mai no hi ha pensat",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p017",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "diu que, amb La Coma, l'Hort dels Mínims i les paradas de Dalt, ha de pensar-hi",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p018",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "pregunta si només cal casar-se i diu que les bones firas el volen",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p019",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "li proposa un casament i diu que una dona estalviadora és un bon puntal",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p020",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "diu que, qui es casa, veu la bossa buidar-se",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p021",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "li diu que triï bé la dona i parla de la seva",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p022",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "fa l'elogi de les virtuts domèstiques de la seva muller i explica com cuida la roba i compra els ous",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p022",
+   "entity": "Da. Tuyas",
+   "property": "does",
+   "value": "segons el notari, en vint anys no ha espatllat una dotzena de camises ni comprat un llençol",
+   "when": "passat",
+   "account": "paraules del notari"
+  },
+  {
+   "para": "c02p023",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "s'aixeca i fa un copet amistós a l'espatlla del notari",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "diu que de tot el que li ha explicat se n'està",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p025",
+   "entity": "D. Magí Xirinach",
+   "property": "does",
+   "value": "replica, amoïnat, que l'Olaguer és un miserable que no viu com un senyor",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p026",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "camina cap a la vila en silenci, amb la mangala i els ulls a les ulleres",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p026",
+   "entity": "D. Magí Xirinach",
+   "property": "is at",
+   "value": "camina cap a la vila en silenci i se separa de l'Olaguer a mitja vila",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p027",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "dins el magatzem, amb una candela entre dos dits",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p027",
+   "entity": "un xicot del carrer",
+   "property": "does",
+   "value": "crida pel forat del pany: Escanya-pobres!",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p030",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "es queda immòbil i després repassa les baldes, la barra, el pany i tapa el forat",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p032",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "no pot dormir en tota la nit i decideix anar-se'n a viure a La Coma",
+   "when": "nit",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "arriba a La Coma, disposat a viure-hi",
+   "when": "tres dies després",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "a la masia de La Coma, a la fondalada",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p002",
+   "entity": "en Pere de las Borjas",
+   "property": "does",
+   "value": "ha viscut deu anys a la masia; ha plorat la mort de l'amo i l'adjudicació de La Coma a l'Escanya-pobres",
+   "when": "passat",
+   "account": "story"
+  },
+  {
+   "para": "c03p003",
+   "entity": "La Pona",
+   "property": "does",
+   "value": "al mercat, va veure de cua d'ull l'Olaguer dins la fosca del magatzem",
+   "when": "passat",
+   "account": "story"
+  },
+  {
+   "para": "c03p003",
+   "entity": "La Sileta",
+   "property": "does",
+   "value": "al mercat, va veure de cua d'ull l'Olaguer dins la fosca del magatzem",
+   "when": "passat",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "en Pere de las Borjas",
+   "property": "does",
+   "value": "convoca tothom a capítol i demana calma, bon seny i prudència",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "La Pona",
+   "property": "does",
+   "value": "promet ajudar el seu home a afrontar el nou amo",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "La Sileta",
+   "property": "does",
+   "value": "promet ajudar el seu cunyat a afrontar el nou amo",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "l'Aloy",
+   "property": "is at",
+   "value": "a la masia, geperut, temorós de la força del seu amo",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p005",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "recorre la hisenda amb amabilitat i es guanya els cors; després anuncia que s'hi vol mudar",
+   "when": "dies abans de la mudança",
+   "account": "story"
+  },
+  {
+   "para": "c03p006",
+   "entity": "en Pere de las Borjas",
+   "property": "does",
+   "value": "de bon matí, a la vila, carrega en els cors de la sàrria les taleges de diners",
+   "when": "el dia de la mudança",
+   "account": "story"
+  },
+  {
+   "para": "c03p007",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "a la cambra bona del primer pis de La Coma",
+   "when": "el dia de la mudança",
+   "account": "story"
+  },
+  {
+   "para": "c03p007",
+   "entity": "La Sileta",
+   "property": "does",
+   "value": "va parar el llit amb llençols de bugada",
+   "when": "el dia de la mudança",
+   "account": "story"
+  },
+  {
+   "para": "c03p008",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "a La Coma, lluny de Pratbell segons ell mateix es creu",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p009",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "es lleva de bon matí, conrea les terres amb els masovers i dina amb ells",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "els nens d'en Pere",
+   "property": "does",
+   "value": "es pengen de la falda de l'Olaguer, plens de manyagueria",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "La Sileta",
+   "property": "does",
+   "value": "treballa per casa i sembra pels camps, neta i alegre",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "la mira amb desig i pensa a casar-s'hi, però se'n desdiu",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c03p011",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "es queda a la cambra i contempla el seu tresor",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p012",
+   "entity": "en Pere de las Borjas",
+   "property": "does",
+   "value": "creu que ha canviat un amo per un soci i arronsa les espatlles",
+   "when": "els primers dies",
+   "account": "story"
+  },
+  {
+   "para": "c03p012",
+   "entity": "La Pona",
+   "property": "does",
+   "value": "li fa notar que els mantenen i que li deixen la roba del llit",
+   "when": "els primers dies",
+   "account": "story"
+  },
+  {
+   "para": "c03p012",
+   "entity": "els masovers i mossos",
+   "property": "does",
+   "value": "tracten l'Olaguer d'igual a igual",
+   "when": "els primers dies",
+   "account": "story"
+  },
+  {
+   "para": "c03p012",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "després del canvi es mostra un amo dur i sense entranyes",
+   "when": "després dels primers dies",
+   "account": "story"
+  },
+  {
+   "para": "c03p013",
+   "entity": "La Sileta",
+   "property": "does",
+   "value": "puja a fer el llit i troba la porta de la cambra tancada amb clau",
+   "when": "un matí",
+   "account": "story"
+  },
+  {
+   "para": "c03p013",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "li entrega la clau amb un somriure i una mirada escorcolladora",
+   "when": "el mateix dia",
+   "account": "story"
+  },
+  {
+   "para": "c03p014",
+   "entity": "La Sileta",
+   "property": "does",
+   "value": "el planta cara i li pregunta si li ha faltat alguna cosa",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p015",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "respon que no",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p018",
+   "entity": "La Sileta",
+   "property": "does",
+   "value": "diu que no necessiten centinelles i que d'ara endavant ell s'ha de fer el seu llit",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p019",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "intenta agafar la Sileta per un braç perquè l'escolti",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p020",
+   "entity": "La Sileta",
+   "property": "does",
+   "value": "l'amenaça amb una bufetada i abandona el primer pis",
+   "when": "escena",
+   "account": "story"
+  },
+  {
+   "para": "c03p021",
+   "entity": "la família",
+   "property": "does",
+   "value": "es fa solidària de l'ofensa de la Sileta",
+   "when": "després de l'ofensa",
+   "account": "story"
+  },
+  {
+   "para": "c03p021",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "es mostra dur amb tothom: crida els mossos, maltracta les bèsties, pega el baylet i el gos",
+   "when": "els dies següents",
+   "account": "story"
+  },
+  {
+   "para": "c03p022",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "amaga les taleges dins la màrfega per guardar-les durant la nit",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c03p023",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "puja a la muntanya a arreplegar llenya i després s'asseu més d'una hora en un claper",
+   "when": "un dia de vent",
+   "account": "story"
+  },
+  {
+   "para": "c03p023",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "a la garriga, dalt de la muntanya, mirant la vila",
+   "when": "un dia de vent",
+   "account": "story"
+  },
+  {
+   "para": "c03p024",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "posa el bast al Moreno, munta i surt cap a la vila sense parar",
+   "when": "l'endemà",
+   "account": "story"
+  },
+  {
+   "para": "c03p024",
+   "entity": "els amos i mossos",
+   "property": "does",
+   "value": "discuteixen més de deu minuts si és o no el cavaller que s'acosta",
+   "when": "la tarda",
+   "account": "story"
+  },
+  {
+   "para": "c03p026",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "arriba a la tarda dalt d'un matxo blanc-bragat, que fa molt de renou",
+   "when": "la tarda",
+   "account": "story"
+  },
+  {
+   "para": "c03p027",
+   "entity": "en Pere de las Borjas",
+   "property": "does",
+   "value": "pregunta alarmat si el Moreno s'ha fet mal",
+   "when": "la tarda",
+   "account": "story"
+  },
+  {
+   "para": "c03p028",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "respon que no i domina el matxo a garrotades al mig del cap",
+   "when": "la tarda",
+   "account": "story"
+  },
+  {
+   "para": "c03p030",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "es tanca a la seva habitació a repassar les quatre unces guanyades i no baixa a sopar",
+   "when": "aquell vespre",
+   "account": "story"
+  },
+  {
+   "para": "c03p031",
+   "entity": "en Lloréns",
+   "property": "does",
+   "value": "entra a donar pinso al matxo i el matxo el llença a terra, amb una costella enfonsada",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c03p031",
+   "entity": "l'Olaguer",
+   "property": "is at",
+   "value": "a la casa, observa tot moix, i després acompanya el ferit a la cuina",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c03p031",
+   "entity": "els de la casa",
+   "property": "does",
+   "value": "acudeixen als crits i se l'emporten a la cuina a curar el ferit",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c03p031",
+   "entity": "l'Aloy",
+   "property": "does",
+   "value": "entra a l'estable amb un samaler per matar el matxo; el matxo li mossega el gep i fuig",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c03p032",
+   "entity": "en Pere",
+   "property": "does",
+   "value": "arrenca a l'Olaguer la confessió de la història del Moreno i l'embat a cops de puny",
+   "when": "després de l'accident",
+   "account": "story"
+  },
+  {
+   "para": "c03p032",
+   "entity": "les dones de la casa",
+   "property": "does",
+   "value": "li tiren en cara les mesquineses i els deutes pendents",
+   "when": "després de l'accident",
+   "account": "story"
+  },
+  {
+   "para": "c03p032",
+   "entity": "els mossos",
+   "property": "does",
+   "value": "juren entre gemecs venjar-se d'ell",
+   "when": "després de l'accident",
+   "account": "story"
+  },
+  {
+   "para": "c03p032",
+   "entity": "tota la casa",
+   "property": "does",
+   "value": "li anuncien que se n'ha d'anar",
+   "when": "després de l'accident",
+   "account": "story"
+  },
+  {
+   "para": "c03p033",
+   "entity": "en Pere",
+   "property": "does",
+   "value": "diu que no té res i que l'Olaguer encara li deu la despesa de dos mesos",
+   "when": "després de l'accident",
+   "account": "story"
+  },
+  {
+   "para": "c03p034",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "puja a dalt, s'omple les butxaques d'or i surt de La Coma coixejant, furiós",
+   "when": "després de l'accident",
+   "account": "story"
+  },
+  {
+   "para": "c03p035",
+   "entity": "l'Aloy",
+   "property": "is at",
+   "value": "a l'horta, plantat al mig de l'espai, amb el coll tort, espiant l'Olaguer",
+   "when": "després de la sortida",
+   "account": "story"
+  },
+  {
+   "para": "c03p035",
+   "entity": "els del mas",
+   "property": "does",
+   "value": "celebren la sortida de l'Olaguer amb un \"Bon vent\"",
+   "when": "després de la sortida",
+   "account": "story"
+  },
+  {
+   "para": "c03p036",
+   "entity": "l'Aloy",
+   "property": "does",
+   "value": "l'amenaça amb el puny clos i crida: Me la pagaràs, juheu!",
+   "when": "després de la sortida",
+   "account": "story"
+  }
+ ]
+}

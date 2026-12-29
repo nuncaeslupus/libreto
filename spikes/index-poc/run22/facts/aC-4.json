@@ -1,0 +1,484 @@
+{
+ "facts": [
+  {
+   "para": "c10p001",
+   "entity": "la Tuyas",
+   "property": "is at",
+   "value": "al castell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p001",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "es manté lluny del nou marit, sense perdonar-li l'intent d'escanyar-la",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p001",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "administra els dos patrimonis, busca en va qui li llogui La Coma i es lamenta de la pèrdua de l'any",
+   "when": "aquell any",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "no pot pagar les tres-centes lliures que deu a l'oncle del marit",
+   "when": "aquell any",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "l'escanya-pobres",
+   "property": "does",
+   "value": "no sap com aturar les pèrdues del segon any",
+   "when": "el segon any",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "surt de ca'l Notari després d'arribar a un acord amb l'altre i es guarda un paper de plata",
+   "when": "aquell any",
+   "account": "story"
+  },
+  {
+   "para": "c10p003",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "estalvia més i més i fa mitja per a altri en totes les estones lliures",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c10p003",
+   "entity": "aquella noya",
+   "property": "does",
+   "value": "ha fet quasi tota la feina i rep dos dels ralets",
+   "when": "setmanal",
+   "account": "story"
+  },
+  {
+   "para": "c10p003",
+   "entity": "la coixeta",
+   "property": "does",
+   "value": "agafa la mitja quan la Tuyas la deixa",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "l'escanya-pobres",
+   "property": "does",
+   "value": "decideix conrear per compte propi part de La Coma amb el seu matxo",
+   "when": "aquell temps",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "un qu'altre jornaler",
+   "property": "does",
+   "value": "treballa amb ell a La Coma alguns dies a mig preu",
+   "when": "aquell temps",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "l'escanya-pobres",
+   "property": "is at",
+   "value": "a La Coma, quasi cada dia",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "l'escanya-pobres",
+   "property": "does",
+   "value": "procura arribar al castell amb claror de sol, amb una pistola a la faixa",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "l'escanya-pobres",
+   "property": "does",
+   "value": "ha venut la carrabina per quatre pessetes",
+   "when": "abans",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "un passa-volant",
+   "property": "does",
+   "value": "compra la carrabina per quatre pessetes",
+   "when": "abans",
+   "account": "story"
+  },
+  {
+   "para": "c10p005",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "espera el marit fins tard, s'estira al llit sense visitar el seu tresor i es desperta a mitjanit",
+   "when": "la nit",
+   "account": "story"
+  },
+  {
+   "para": "c10p005",
+   "entity": "la coixeta",
+   "property": "does",
+   "value": "espera amb la Tuyas i després se'n va al llit",
+   "when": "la nit",
+   "account": "story"
+  },
+  {
+   "para": "c10p006",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "es pregunta si el marit ha fugit robant-la",
+   "when": "a mitjanit",
+   "account": "els seus propis pensaments"
+  },
+  {
+   "para": "c10p007",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "encén el llum i força la pesada capçalera per arribar al seu amagatall, imaginant-se les monedes",
+   "when": "a mitjanit",
+   "account": "story"
+  },
+  {
+   "para": "c10p008",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "escriu un paper que demana mil duros al peu del reixat, sota amenaça de mort",
+   "when": "la nit anterior",
+   "account": "en la nota mateixa, signada per l'Olaguer"
+  },
+  {
+   "para": "c10p008",
+   "entity": "la coixeta",
+   "property": "does",
+   "value": "troba el paper al peu del portal l'endemà al matí",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c10p009",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "signa la nota",
+   "when": "la nit anterior",
+   "account": "en la nota mateixa"
+  },
+  {
+   "para": "c10p010",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "llegeix la nota amb dificultat, amb els ulls enfonsats per la febre",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c10p010",
+   "entity": "la coixeta",
+   "property": "does",
+   "value": "veu que la Tuyas canvia de color i endevina què passa",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c10p011",
+   "entity": "la coixeta",
+   "property": "does",
+   "value": "pregunta què li ha passat a l'amo i si està pres",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c10p012",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "mana a la coixeta que calli, indignada",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c10p013",
+   "entity": "la coixeta",
+   "property": "does",
+   "value": "suggereix que potser són lladres",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c10p014",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "li diu que calli i la deixi estar",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c10p015",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "estripa el paper en mil bocins i els crema al foc",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c10p015",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "passa el dia tancada al dormitori i fa la ronda pel primer pis i pels racons més foscos del castell",
+   "when": "el dia",
+   "account": "story"
+  },
+  {
+   "para": "c10p015",
+   "entity": "la coixeta",
+   "property": "is at",
+   "value": "tancada dins el castell, sense poder sortir ni tan sols fins a la porta",
+   "when": "el dia",
+   "account": "story"
+  },
+  {
+   "para": "c10p015",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "tanca el castell al tard, s'emporta les claus i no dorm en tota la nit",
+   "when": "el tard i la nit",
+   "account": "story"
+  },
+  {
+   "para": "c10p016",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "surt al pati, obre a mitges la porta gran i troba un segon paper sota una pedra",
+   "when": "l'endemà",
+   "account": "story"
+  },
+  {
+   "para": "c10p016",
+   "entity": "la coixeta",
+   "property": "is at",
+   "value": "espera fora, a la porta del castell, abans que la Tuyas li obri",
+   "when": "l'endemà",
+   "account": "story"
+  },
+  {
+   "para": "c10p017",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "escriu un segon paper: demana que hi posin altres mil duros i promet que no el reclamarà",
+   "when": "l'endemà",
+   "account": "en la nota mateixa, trobada sota la pedra"
+  },
+  {
+   "para": "c10p018",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "signa el segon paper",
+   "when": "l'endemà",
+   "account": "en la nota mateixa"
+  },
+  {
+   "para": "c10p019",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "llegeix el segon paper tres vegades, es fixa en les frases clau i el crema",
+   "when": "l'endemà",
+   "account": "story"
+  },
+  {
+   "para": "c10p019",
+   "entity": "la coixeta",
+   "property": "does",
+   "value": "es passeja pel castell fins al migdia, entra a la seva cambra i compta tres talegues de monedes que havia trobat sota una rajola",
+   "when": "fins al migdia",
+   "account": "story"
+  },
+  {
+   "para": "c10p020",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "tanca i barra el castell quan es pon el sol, obre l'amagatall i la calaixera i apila mil duros sobre la taula",
+   "when": "al vespre",
+   "account": "story"
+  },
+  {
+   "para": "c10p021",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "parla a les monedes i diu que no les hi trauran",
+   "when": "al vespre",
+   "account": "els seus propis pensaments"
+  },
+  {
+   "para": "c10p022",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "omple un cabàs amb les monedes i passa la nit en una cadira, a prop d'una finestra, escoltant",
+   "when": "la nit",
+   "account": "story"
+  },
+  {
+   "para": "c10p023",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "es queixa contra l'Olaguer, el culpa i diu que anirà al jutge i demanarà civils per al castell",
+   "when": "la nit",
+   "account": "els seus propis pensaments"
+  },
+  {
+   "para": "c10p024",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "estreny el cabàs contra el cor, boja i fora de si",
+   "when": "la nit",
+   "account": "story"
+  },
+  {
+   "para": "c10p025",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "és espantada per la seva consciència acusadora",
+   "when": "la nit",
+   "account": "els seus propis pensaments"
+  },
+  {
+   "para": "c10p026",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "es justifica a si mateixa: només compleix les ordres d'ell",
+   "when": "la nit",
+   "account": "els seus propis pensaments"
+  },
+  {
+   "para": "c10p026",
+   "entity": "l'Olaguer",
+   "property": "does",
+   "value": "li va donar ordres mentre cavava a l'hort, al bell sol del migdia",
+   "when": "fa temps",
+   "account": "record de la Tuyas"
+  },
+  {
+   "para": "c10p027",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "es contradiu i divaga, banyant-se en aigua de roses i amb els ulls perduts a la foscor",
+   "when": "la nit",
+   "account": "story"
+  },
+  {
+   "para": "c10p028",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "torna a obrir el portal de bon matí i no hi troba cap paper al recó habitual",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c10p029",
+   "entity": "la Tuyas",
+   "property": "does",
+   "value": "exclama que ja respira, que tot és seu i que és feliç",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "la viuda",
+   "property": "does",
+   "value": "va vendre el castell per tres mil duros",
+   "when": "abans",
+   "account": "story"
+  },
+  {
+   "para": "c11p002",
+   "entity": "la comissió d'enginyers",
+   "property": "does",
+   "value": "arriba a Pratbell per estudiar les exploracions fetes i l'estat de les obres",
+   "when": "un dia",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "els enginyers",
+   "property": "does",
+   "value": "fan destapar el pou i recorren la mina amb fanals",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "un dels enginyers",
+   "property": "does",
+   "value": "torna enrere un moment, després avança ajupit fins al mig del pou i nota un objecte que li rasca el front",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "els enginyers",
+   "property": "does",
+   "value": "hi acosten els fanals i recul·len espantats",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "esquelet humà",
+   "property": "is at",
+   "value": "penja del travesser del pou, lligat per sota les aixelles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p005",
+   "entity": "un dels guias, vehí de Pratbell",
+   "property": "does",
+   "value": "remena la roba de terra i exclama de sobte qui és",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p005",
+   "entity": "tots els presents",
+   "property": "is at",
+   "value": "dins el pou, espantats",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p006",
+   "entity": "un dels guias, vehí de Pratbell",
+   "property": "does",
+   "value": "diu que és l'Escanya Pobres, pel tros d'armilla del Notari",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p007",
+   "entity": "un dels guias, vehí de Pratbell",
+   "property": "does",
+   "value": "veu que la seva expressió xoca i hi afegeix una frase",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p008",
+   "entity": "un dels guias, vehí de Pratbell",
+   "property": "does",
+   "value": "diu que era una bona peça i que no es perd pas tan galant cosa",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

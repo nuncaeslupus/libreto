@@ -1,0 +1,128 @@
+[
+ {
+  "id": "S01",
+  "anchor": "Si aixampo alescanya-pobres, me la paga ell",
+  "add": "---Y may no li donarán un quarto per son rescat, que ja sé jo que á la seva dona li té manat que no pagui ni que li arribin cent cartas.",
+  "conflicts_with": "c07p041: the order not to pay ransom was given in bed, in private, to Tuyas; Aloy neither heard it nor was told (c09p036)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S02",
+  "anchor": "---Pere... descantalleu massa.",
+  "add": "---¿Y quí es aquest geperut de que'm parléu, que may l'he sentit anomenar?",
+  "conflicts_with": "c03p004, c03p031, c03p035: Aloy the hunchback served under Olaguer at La Coma and threatened him",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S03",
+  "anchor": "lo menos corsech d'aquell terceto",
+  "add": "En acabat, se tragué las ulleras verdas y las netejá ab lo mocador.",
+  "conflicts_with": "c01p015, c01p018, c02p010: the notary's glasses are blue",
+  "kind": "object"
+ },
+ {
+  "id": "S04",
+  "anchor": "Veus, quan jo dormía á l'estable",
+  "add": "---Es que aquest matxo, negre com un carbó, té'l diable al cos.",
+  "conflicts_with": "c03p026: the mule is blanch-bragat",
+  "kind": "object"
+ },
+ {
+  "id": "S05",
+  "anchor": "Fora d'aquestos atreviments, l'Olaguer no podía",
+  "add": "Cartas, no n'havía tocat may cap la Tuyas, que per res del mon hauría volgut jugar á la bescambrilla.",
+  "conflicts_with": "c01p018, c01p017: every Sunday she played cards with the notary and Olaguer, imposing bescambrilla",
+  "kind": "habit"
+ },
+ {
+  "id": "S06",
+  "anchor": "prompte tingueren verdura pera'l consúm",
+  "add": "Farinetas, no'n volía l'Olaguer, que no las havía pogut tragar en tota sa vida.",
+  "conflicts_with": "c01p008, c06p007: farinetas are his habitual supper",
+  "kind": "habit"
+ },
+ {
+  "id": "S07",
+  "anchor": "com qu'aquell dormitori dels porters",
+  "add": "Lo mateix D. Guillém, ans d'anar á morir al hospital de Tarragona, may s'havía dignat posarhi'ls peus.",
+  "conflicts_with": "c04p014: the baron D. Guillem died in the Hospital of Barcelona",
+  "kind": "place"
+ },
+ {
+  "id": "S08",
+  "anchor": "L'Olaguer estava groch d'ira; peró com sabía",
+  "add": "Desde'l portal mateix de La Coma s'ovirava tot Pratbell, ab son castell y campanar.",
+  "conflicts_with": "c03p008: from La Coma, sunk in its hollow, Pratbell cannot be seen",
+  "kind": "place"
+ },
+ {
+  "id": "S09",
+  "anchor": "s'arreplegaren uns deu mil duros",
+  "add": "Lo notari Xirinach, ab las ulleras al nas, fou dels primers que firmaren á la llista.",
+  "conflicts_with": "c05p009: D. Magí Xirinach died of a stroke",
+  "kind": "event"
+ },
+ {
+  "id": "S10",
+  "anchor": "perque ell s'escapará, s'escapará.",
+  "add": "---Encare'm sembla véurel: me ho va manar al hort, tot cavant, al bell sol del mitjdia.",
+  "conflicts_with": "c07p041: the order was given at night, in bed",
+  "kind": "event"
+ },
+ {
+  "id": "S11",
+  "anchor": "Llavors semblava un jardí.",
+  "add": "---Preguntéuho, sinó, á la Marcela, la germana de la meva dona, que bé prou que vos feya'l llit.",
+  "conflicts_with": "c03p003, c03p013: Pona's sister is Sileta",
+  "kind": "minor-relative name"
+ },
+ {
+  "id": "S12",
+  "anchor": "Lo masover obtingué un nou cavall",
+  "add": "Fins la Tecla, la muller d'en Pere, li parlava ab lo tó de qui mana.",
+  "conflicts_with": "c03p003, c03p004: Pere's wife is la Pona",
+  "kind": "minor-relative name"
+ },
+ {
+  "id": "S13",
+  "anchor": "Tentu ab lo parlar, sinó hi tornarém",
+  "add": "---Vinticinch anys fa que'm trenco l'esquena en aquest más!",
+  "conflicts_with": "c03p002: Pere had been ten years at the mas when Olaguer took it",
+  "kind": "number"
+ },
+ {
+  "id": "S14",
+  "anchor": "sinó com trompeta de resurrecció.",
+  "add": "Lo carril, estrenat lo 3 de Maig del 59, tenía per fi qui se l'estimés.",
+  "conflicts_with": "c02p001: the railway opened at Pratbell on 15 June 1865",
+  "kind": "date"
+ },
+ {
+  "id": "S15",
+  "anchor": "De segur que seria malgastadora",
+  "add": "Y encare hi havía aquell germá de la vella, l'adroguer, que caldría tenir ben lluny de l'heretat.",
+  "conflicts_with": "c02p022: the adroguer is Da. Tuyas's nephew",
+  "kind": "kinship"
+ },
+ {
+  "id": "T01",
+  "anchor": "era la d'arribar al castell ab claror de sol",
+  "add": "La carrabina se l'havía venuda per quatre pessetas á un passa-volant, y d'aquí li vingué'l dur are la pistola.",
+  "conflicts_with": "trap: c07p012 carbine hung in the saleta; its sale is explained here",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "garlar mitj hora més sobre las probabilitats",
+  "add": "Lo guarda agullas, que també's deya Pere com lo masover de La Coma, torná després á sa feyna.",
+  "conflicts_with": "trap: two people named Pere",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "y la nubia's condormí, mormolant",
+  "add": "Y tot seguit somniá que D. Magí, viu y ab las ulleras al front, li demanava comptes de sas camisas.",
+  "conflicts_with": "trap: a marked dream of the dead notary",
+  "kind": "trap"
+ }
+]

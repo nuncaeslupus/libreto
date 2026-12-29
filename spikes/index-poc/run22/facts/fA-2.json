@@ -1,0 +1,764 @@
+{
+ "facts": [
+  {
+   "para": "c04p001",
+   "entity": "el matxo d'en Olaguer",
+   "property": "temperament",
+   "value": "enfellonida",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p001",
+   "entity": "Olaguer",
+   "property": "nickname",
+   "value": "escanya-pobres",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p002",
+   "entity": "en Pere (masover de La Coma)",
+   "property": "wants to leave La Coma",
+   "value": "se'n vaji",
+   "when": "scene",
+   "account": "Olaguer tells Don Magí"
+  },
+  {
+   "para": "c04p008",
+   "entity": "treballador de La Coma sense nom ('aquell dimoni de jeperut')",
+   "property": "described as",
+   "value": "jeperut; capaç de ferho tot sol",
+   "when": "scene",
+   "account": "Olaguer tells Don Magí"
+  },
+  {
+   "para": "c04p008",
+   "entity": "La Coma",
+   "property": "workers",
+   "value": "tres homens i un pagés cremat",
+   "when": "scene",
+   "account": "Olaguer tells Don Magí"
+  },
+  {
+   "para": "c04p009",
+   "entity": "La Coma",
+   "property": "distance from Pratbell",
+   "value": "dos ó tres días",
+   "when": "scene",
+   "account": "Don Magí tells Olaguer"
+  },
+  {
+   "para": "c04p009",
+   "entity": "Don Magí",
+   "property": "promise",
+   "value": "escriure aquella meteixa tarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p014",
+   "entity": "el castell",
+   "property": "owner",
+   "value": "Don Magí (el Notari)",
+   "when": "yesterday",
+   "account": "story"
+  },
+  {
+   "para": "c04p014",
+   "entity": "el castell",
+   "property": "possession taken",
+   "value": "ahir vaig pendre possessió",
+   "when": "yesterday",
+   "account": "story"
+  },
+  {
+   "para": "c04p014",
+   "entity": "el castell",
+   "property": "acquisition",
+   "value": "primera adquisició de Don Magí, arrancada de las mans de D. Guillem",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p014",
+   "entity": "D. Guillem",
+   "property": "last of a family line",
+   "value": "darrer brotim d'una baronía de cinch centurias",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p014",
+   "entity": "D. Guillem",
+   "property": "death",
+   "value": "morí en una sala del Hospital de Barcelona, sol y vern, vell y fadrí",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p014",
+   "entity": "D. Guillem",
+   "property": "spending",
+   "value": "rosegat per cafés, bordells y casas de joch",
+   "when": "for many years",
+   "account": "story"
+  },
+  {
+   "para": "c04p022",
+   "entity": "Da. Tuyas",
+   "property": "rent and move",
+   "value": "no vol pagar més lloguer; s'hi mudarán aviat",
+   "when": "future",
+   "account": "Olaguer tells Don Magí"
+  },
+  {
+   "para": "c04p029",
+   "entity": "el castell",
+   "property": "rent agreed",
+   "value": "tres pessetas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p029",
+   "entity": "Da. Tuyas",
+   "property": "has seen inside the castle",
+   "value": "no coneixía encara de dintre",
+   "when": "before that day",
+   "account": "story"
+  },
+  {
+   "para": "c04p032",
+   "entity": "carreró d'accés al castell",
+   "property": "surface",
+   "value": "dreta grahonada, empedrada de palets y faixas de marbre esmolat",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p033",
+   "entity": "reixat del clos del castell",
+   "property": "condition",
+   "value": "barrots de ferro menjats de rovell; obert per sempre més",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p034",
+   "entity": "plassa del castell",
+   "property": "paving",
+   "value": "grans carreus desnivellats",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p035",
+   "entity": "el castell",
+   "property": "built",
+   "value": "segle XIV",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p035",
+   "entity": "el castell",
+   "property": "windows",
+   "value": "finestrals trilobats",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p035",
+   "entity": "el castell",
+   "property": "entrance",
+   "value": "vestíbul ojival, pati negrench, escala a cel obert",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p036",
+   "entity": "mobles i armadures del castell",
+   "property": "condition",
+   "value": "menjats pel corch i el rovell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p036",
+   "entity": "celler, masmorres, subterranis i mina imaginats",
+   "property": "existence",
+   "value": "no n'hi havia res",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p037",
+   "entity": "llibres i mobles de D. Guillem",
+   "property": "status",
+   "value": "tot venut temps ha, fora d'un centenar de llibres i unes quantes cadiras coixas",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p037",
+   "entity": "el castell",
+   "property": "purchase price",
+   "value": "no més enllá de vuyt-cents duros",
+   "when": "at purchase",
+   "account": "story"
+  },
+  {
+   "para": "c04p037",
+   "entity": "Don Magí",
+   "property": "wears",
+   "value": "ulleras verdas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p037",
+   "entity": "Da. Tuyas",
+   "property": "regret",
+   "value": "penedida d'haver ajudat a adquirir el casalot",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p044",
+   "entity": "cuina del castell",
+   "property": "condition",
+   "value": "gran, ben acondicionada i un xich provehida",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p044",
+   "entity": "paller",
+   "property": "location",
+   "value": "a dues passas, per demunt de la tanca del hort",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p052",
+   "entity": "el castell",
+   "property": "beds",
+   "value": "no hi ha un mal llit",
+   "when": "scene",
+   "account": "Don Magí says"
+  },
+  {
+   "para": "c04p056",
+   "entity": "el castell",
+   "property": "size and cost",
+   "value": "massa gran, car de foch y d'escombras",
+   "when": "scene",
+   "account": "Da. Tuyas says"
+  },
+  {
+   "para": "c04p056",
+   "entity": "Olaguer i Don Magí",
+   "property": "purchase",
+   "value": "un mal negoci",
+   "when": "scene",
+   "account": "Da. Tuyas thinks"
+  },
+  {
+   "para": "c04p056",
+   "entity": "Vives",
+   "property": "origin",
+   "value": "aquell vanitós de la Granja",
+   "when": "after returning to town",
+   "account": "Don Magí thinks"
+  },
+  {
+   "para": "c04p055",
+   "entity": "carta a en Pere",
+   "property": "status",
+   "value": "ja camina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p017",
+   "entity": "fàbrica projectada a Pratbell",
+   "property": "looms",
+   "value": "trescents telers",
+   "when": "future",
+   "account": "Olaguer predicts"
+  },
+  {
+   "para": "c05p001",
+   "entity": "Don Magí",
+   "property": "ruin",
+   "value": "la perdició del notari fou el castell",
+   "when": "after the purchase",
+   "account": "story"
+  },
+  {
+   "para": "c05p001",
+   "entity": "Da. Tuyas",
+   "property": "role in purchase",
+   "value": "primer pas de l'adquisició",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p002",
+   "entity": "el castell",
+   "property": "Tuyas's knowledge",
+   "value": "només per de fora",
+   "when": "scene",
+   "account": "Da. Tuyas says"
+  },
+  {
+   "para": "c05p003",
+   "entity": "el castell",
+   "property": "Don Magí's knowledge",
+   "value": "gens més",
+   "when": "scene",
+   "account": "Don Magí says"
+  },
+  {
+   "para": "c05p004",
+   "entity": "préstec d'Olaguer",
+   "property": "terms",
+   "value": "primers trescents duros al vint per cent, després al dotze",
+   "when": "before the scene",
+   "account": "Da. Tuyas tells Don Magí"
+  },
+  {
+   "para": "c05p006",
+   "entity": "Don Magí",
+   "property": "trusted with",
+   "value": "escriptures i testaments",
+   "when": "always",
+   "account": "Da. Tuyas says"
+  },
+  {
+   "para": "c05p008",
+   "entity": "Da. Tuyas",
+   "property": "before marriage",
+   "value": "criada de Don Magí",
+   "when": "before the marriage",
+   "account": "Don Magí tells Da. Tuyas"
+  },
+  {
+   "para": "c05p008",
+   "entity": "Da. Tuyas",
+   "property": "dowry",
+   "value": "la roba que Don Magí li havia regalat",
+   "when": "before the marriage",
+   "account": "Don Magí tells Da. Tuyas"
+  },
+  {
+   "para": "c05p008",
+   "entity": "diners de Da. Tuyas",
+   "property": "source",
+   "value": "del travall de Don Magí",
+   "when": "always",
+   "account": "Don Magí tells Da. Tuyas"
+  },
+  {
+   "para": "c05p008",
+   "entity": "Da. Tuyas",
+   "property": "hides money",
+   "value": "amaga els diners fins pera menjar",
+   "when": "scene",
+   "account": "Don Magí tells Da. Tuyas"
+  },
+  {
+   "para": "c05p009",
+   "entity": "Don Magí",
+   "property": "death",
+   "value": "cop de sangs; morí en dos días, en brassos de son escribent i d'un vehí",
+   "when": "after the quarrel",
+   "account": "story"
+  },
+  {
+   "para": "c05p011",
+   "entity": "Da. Tuyas",
+   "property": "when told of the death",
+   "value": "dinant tranquilament",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p019",
+   "entity": "codicil de Don Magí",
+   "property": "content",
+   "value": "enterro de pobre; amortallar-lo ab lo llensol",
+   "when": "scene",
+   "account": "Da. Tuyas says it is Don Magí's codicil"
+  },
+  {
+   "para": "c05p021",
+   "entity": "cos de Don Magí",
+   "property": "dress",
+   "value": "vestit de negre",
+   "when": "that evening",
+   "account": "story"
+  },
+  {
+   "para": "c05p021",
+   "entity": "vestit negre",
+   "property": "owner",
+   "value": "el vestit bo del escribent",
+   "when": "that evening",
+   "account": "Da. Tuyas suspects"
+  },
+  {
+   "para": "c06p001",
+   "entity": "Pere de las Borjas",
+   "property": "struck Olaguer",
+   "value": "bofetejat",
+   "when": "before the settlement",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "Pere de las Borjas",
+   "property": "farming",
+   "value": "conreava la terra de La Coma durant molts anys",
+   "when": "many years",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "Tecla",
+   "property": "relation",
+   "value": "muller d'en Pere",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p002",
+   "entity": "Aloy",
+   "property": "build",
+   "value": "geperut de cos y ánima",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p002",
+   "entity": "Aloy",
+   "property": "whereabouts",
+   "value": "abandonà La Coma",
+   "when": "after the settlement",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "Pere de las Borjas",
+   "property": "standing at La Coma",
+   "value": "l'amo; obtingué un nou cavall i cobrà las despesas",
+   "when": "since the settlement",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "Olaguer",
+   "property": "standing at La Coma",
+   "value": "no més que un súbdit",
+   "when": "since the settlement",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "Olaguer",
+   "property": "visits to La Coma",
+   "value": "estalviá tot lo possible las anadas",
+   "when": "since the settlement",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "la mesada de La Coma",
+   "property": "for sale",
+   "value": "Olaguer la volia vendre i no trobava comprador",
+   "when": "since the settlement",
+   "account": "story"
+  },
+  {
+   "para": "c06p005",
+   "entity": "el carril",
+   "property": "effect on Pratbell",
+   "value": "convoys de riquesa que passen sense aturar-se",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p005",
+   "entity": "Pratbell",
+   "property": "economy",
+   "value": "fábricas, minas i font miraculosa només existeixen en l'imaginari",
+   "when": "ongoing",
+   "account": "story"
+  },
+  {
+   "para": "c06p006",
+   "entity": "antic magatzém d'Olaguer (carrer de La Roca)",
+   "property": "status",
+   "value": "porta tancada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p006",
+   "entity": "Las Paradas i l'hort dels Mínims",
+   "property": "status",
+   "value": "arrendats",
+   "when": "ongoing",
+   "account": "story"
+  },
+  {
+   "para": "c06p006",
+   "entity": "Da. Tuyas",
+   "property": "power over Olaguer",
+   "value": "podria plantar-lo fora del castell",
+   "when": "future",
+   "account": "Olaguer fears it"
+  },
+  {
+   "para": "c06p007",
+   "entity": "pany de la porta forana del castell",
+   "property": "change",
+   "value": "mudat per Olaguer",
+   "when": "since Olaguer lived there",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "porta del castell",
+   "property": "bar",
+   "value": "barrot de soca de cirerers",
+   "when": "since Olaguer lived there",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "finestres més sotmogudas del castell",
+   "property": "support",
+   "value": "apuntalades",
+   "when": "since Olaguer lived there",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "el castell",
+   "property": "company",
+   "value": "només el matxo mossegós",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "talegas d'Olaguer",
+   "property": "location",
+   "value": "escampades per diversos amagatalls, mudades cada dia",
+   "when": "since Olaguer lived there",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "llibres de D. Guillem",
+   "property": "use",
+   "value": "per encendre el fòch",
+   "when": "since Olaguer lived there",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "tresors del castell",
+   "property": "belief",
+   "value": "per forsa hi havía d'haver soterrats",
+   "when": "ongoing",
+   "account": "Olaguer believes"
+  },
+  {
+   "para": "c06p008",
+   "entity": "el castell",
+   "property": "noises",
+   "value": "ramors, fantasmes i esgarrifosas historias, segons els vehins",
+   "when": "ongoing",
+   "account": "neighbours say"
+  },
+  {
+   "para": "c06p008",
+   "entity": "ramors del castell",
+   "property": "source",
+   "value": "viatges llum á la má i sorrolls sotmorts d'Olaguer",
+   "when": "ongoing",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Don Magí",
+   "property": "death",
+   "value": "difunt fa tres mesos",
+   "when": "three months before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "oncle de Don Magí",
+   "property": "threat",
+   "value": "amenassa Da. Tuyas ab plets",
+   "when": "after the death",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "escribent",
+   "property": "status",
+   "value": "no volgué trepitjar més l'escriptori",
+   "when": "since the death",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Da. Tuyas",
+   "property": "income from office",
+   "value": "honoraris que s'estroncaran quan el notari nou s'emporti els manuals",
+   "when": "future",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Da. Tuyas",
+   "property": "capital",
+   "value": "diner bestret, a rédits",
+   "when": "ongoing",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Da. Tuyas",
+   "property": "plan",
+   "value": "trasladarse al castell si no trova arrendatari ó comprador",
+   "when": "future",
+   "account": "Da. Tuyas plans"
+  },
+  {
+   "para": "c06p011",
+   "entity": "el temps",
+   "property": "month",
+   "value": "mitj juny",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p011",
+   "entity": "Olaguer",
+   "property": "trip to La Coma",
+   "value": "tornava fa tres dies",
+   "when": "three days before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p011",
+   "entity": "cirerers i pereras de Sant Joán",
+   "property": "state",
+   "value": "carregats de fruyt",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p011",
+   "entity": "Olaguer",
+   "property": "diet at La Coma",
+   "value": "només verduras, cireras y peras",
+   "when": "since returning to La Coma",
+   "account": "story"
+  },
+  {
+   "para": "c06p011",
+   "entity": "Sileta",
+   "property": "Olaguer's view",
+   "value": "bella; somnia ab lo matrimoni",
+   "when": "ongoing",
+   "account": "Olaguer imagines"
+  },
+  {
+   "para": "c06p012",
+   "entity": "portal del castell",
+   "property": "state",
+   "value": "barrada",
+   "when": "mid June",
+   "account": "story"
+  },
+  {
+   "para": "c06p014",
+   "entity": "Da. Tuyas",
+   "property": "attention to Olaguer",
+   "value": "ja's tornan a fixar en mí",
+   "when": "scene",
+   "account": "Olaguer thinks"
+  },
+  {
+   "para": "c06p019",
+   "entity": "Olaguer",
+   "property": "intent",
+   "value": "vol eternisarse al castell",
+   "when": "ongoing",
+   "account": "Da. Tuyas accuses him"
+  },
+  {
+   "para": "c06p019",
+   "entity": "Olaguer",
+   "property": "behaviour",
+   "value": "fa por a la gent",
+   "when": "ongoing",
+   "account": "Da. Tuyas accuses him"
+  },
+  {
+   "para": "c06p025",
+   "entity": "el castell",
+   "property": "threat",
+   "value": "si la gent té por, hi calarán foch",
+   "when": "future",
+   "account": "Olaguer warns Da. Tuyas"
+  },
+  {
+   "para": "c06p026",
+   "entity": "Olaguer",
+   "property": "meaning of his words",
+   "value": "hi calaré (foc)",
+   "when": "scene",
+   "account": "Da. Tuyas understands it so"
+  },
+  {
+   "para": "c06p029",
+   "entity": "Da. Tuyas",
+   "property": "marital status",
+   "value": "era casada",
+   "when": "past",
+   "account": "Olaguer recalls Don Magí's words"
+  },
+  {
+   "para": "c06p029",
+   "entity": "Da. Tuyas",
+   "property": "virtues",
+   "value": "estalviadora i dona de sa casa",
+   "when": "past",
+   "account": "Olaguer recalls Don Magí's words"
+  },
+  {
+   "para": "c06p034",
+   "entity": "ramors del castell",
+   "property": "existence",
+   "value": "may n'hi ha haguda",
+   "when": "scene",
+   "account": "Olaguer tells Da. Tuyas"
+  },
+  {
+   "para": "c06p037",
+   "entity": "Da. Tuyas",
+   "property": "time to decide",
+   "value": "set mesos",
+   "when": "scene",
+   "account": "Da. Tuyas tells Olaguer"
+  }
+ ]
+}

@@ -1209,3 +1209,52 @@ per call, then the verifier (`run21/acts/`):
 - Net 16/28 vs 17/28: within the ±2 a single call varies. As a second pass (union) it adds
   3 seeds for 7 Haiku and 12 Sonnet calls. Not adopted alone; worth it only if the giant
   group can be judged in parts without losing seeds (topic split above kept 22/25).
+
+## Run 22: Catalan, held out (L'escanya-pobres)
+
+Narcís Oller, *L'escanya-pobres* (1884, Project Gutenberg, 22k words, 11 chapters, 375
+paragraphs), a language not used before. An independent examiner (`run22/examiner-call.txt`)
+planted 15 errors and 3 traps; keys stayed outside the work folders until scoring.
+
+Pipeline as it stands after runs 20–21: two fact passes and one acts pass (Haiku, 12 calls),
+`details.py`, one judge file per call (Sonnet, 4 calls), verifier (1 call).
+
+| | Result |
+|-|-------:|
+| Both sides of a seed in one judged group | 15/15 |
+| Found by the judge (other side within 3 paragraphs of the key's) | 8/15 + 1 trap |
+| Kept by the verifier | **6/15**, 0 traps (6/14 without S04, see below) |
+| Second judge pass | a subset of the first |
+| Real issues not planted | 0 |
+
+Scoring note (after CodeRabbit's review): an exact-paragraph match undercounted. A flag
+whose other side is a neighbouring paragraph, or another place that states the same fact,
+is the same clash: S02 (kept as C09) and S04 (flagged as C10 and C16). First count was 5/15
+with one "unplanted" issue, which was S02.
+
+- S04 is not a valid seed: "blanch-bragat" means white-bellied, and a black mule can be
+  white-bellied. The verifier rejected it for that reason; the key is kept as written.
+- Kept: 2 knowledge, 2 habits, 1 event (a dead man signing), 1 number. Missed: 2 places,
+  2 minor-relative names, 1 event retold, 1 date, 1 kinship, and 1 object (S03) that the
+  judge found but the verifier dropped.
+- Grouping is no longer the problem: all 15 seeds are in a judged group. Of the misses I
+  looked at, one has the clash in the rows and the judge passes over it, inside one
+  89k-character group (an order given at midday in the orchard vs at midnight in bed). In
+  another, the clash detail was never extracted ("La Coma cannot see the town" became "far
+  from the town").
+- Trials since (`run22/judge-trials/`; all wording written after seeing these misses:
+  disclosed), scored the same way, each on the same tables:
+
+| Trial | Seeds flagged before verify |
+|-|-:|
+| Judge as is (two passes) | 7, then 5 |
+| Opus instead of Sonnet, big group only | same as Sonnet on that file (6) |
+| A character's statement counts as reliable unless marked | 6 |
+| "Same thing or event, in any field", not same entity and property | 7 |
+| Big group sorted by a Haiku label per row ("the thing it is about") | 4 of that file's 6 (worse) |
+| Big group split by those labels | both sides together for 4/14 only: not judged |
+| Big group split by shared words (code) | 8/14 at best: not judged |
+
+  No change in wording or model reaches the remaining misses, and every split loses pairs.
+  The misses are mostly places, minor names and dates: details that sit in rows about other
+  things. The next lever is probably in how rows are written, not in the judge.

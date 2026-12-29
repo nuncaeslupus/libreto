@@ -1,0 +1,32 @@
+{
+ "flags": [
+  {
+   "a": "c04p009",
+   "b": "c08p040",
+   "what": "La Coma's distance from Pratbell: two or three days away (Don Magí) vs Pratbell's castle and bell tower visible from the portal of La Coma",
+   "sure": true,
+   "group": "pratbell"
+  },
+  {
+   "a": "c06p009",
+   "b": "c07p001",
+   "what": "The castle's ownership: Da. Tuyas says she can neither rent nor sell it vs it remains in the escanya-pobres's hands, unrented and unsold",
+   "sure": false,
+   "group": "~castell"
+  },
+  {
+   "a": "c08p026",
+   "b": "c10p003",
+   "what": "The coixeta's cost: she only costs bread vs Tuyas pays her two ralets every week",
+   "sure": false,
+   "group": "~coixeta"
+  },
+  {
+   "a": "c10p015",
+   "b": "c10p016",
+   "what": "The coixeta: not let out, not even to the door vs waiting outside at the castle door until Tuyas opens",
+   "sure": false,
+   "group": "~coixeta"
+  }
+ ]
+}

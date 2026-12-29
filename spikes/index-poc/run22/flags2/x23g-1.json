@@ -1,0 +1,39 @@
+{
+ "flags": [
+  {
+   "a": "c03p002",
+   "b": "c08p031",
+   "what": "Pere's time at La Coma: ten years at Olaguer's arrival (story) vs twenty-five years working this farm (Pere, to Olaguer)",
+   "sure": true,
+   "group": "castell"
+  },
+  {
+   "a": "c06p001",
+   "b": "c06p001",
+   "what": "Pere and the notary's settlement: accepted it vs does not accept it, both story",
+   "sure": true,
+   "group": "castell"
+  },
+  {
+   "a": "c06p003",
+   "b": "c06p003",
+   "what": "Who is master at La Coma since the settlement: Pere master and Olaguer a mere subject vs Olaguer now master and Pere subordinate, both story",
+   "sure": true,
+   "group": "castell"
+  },
+  {
+   "a": "c04p009",
+   "b": "c08p040",
+   "what": "La Coma to Pratbell: two or three days' distance (Don Magí) vs Pratbell with castle and belltower visible from La Coma's doorway",
+   "sure": false,
+   "group": "castell"
+  },
+  {
+   "a": "c03p002",
+   "b": "c03p010",
+   "what": "Pere's children: one small daughter vs 'els nens d'en Pere', both story",
+   "sure": false,
+   "group": "castell"
+  }
+ ]
+}

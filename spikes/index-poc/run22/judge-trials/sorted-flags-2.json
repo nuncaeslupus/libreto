@@ -1,0 +1,46 @@
+{
+ "flags": [
+  {
+   "a": "c01p008",
+   "b": "c08p025",
+   "what": "Olaguer's food: cooks farinetes every Saturday and eats a plate each evening vs has never in all his life been able to swallow farinetes",
+   "sure": true,
+   "group": "notari"
+  },
+  {
+   "a": "c01p018",
+   "b": "c08p007",
+   "what": "Da. Tuyas and cards: plays and argues at cards with the notary every Sunday vs has never touched a card and would not play bescambrilla",
+   "sure": true,
+   "group": "notari"
+  },
+  {
+   "a": "c01p018",
+   "b": "c04p037",
+   "what": "D. Magí's spectacles: blue (ulleres blaves) vs green (ulleras verdas)",
+   "sure": true,
+   "group": "notari"
+  },
+  {
+   "a": "c04p009",
+   "b": "c03p024",
+   "what": "Distance La Coma to Pratbell: two or three days vs Olaguer rides to town and is back by the next afternoon or same day",
+   "sure": false,
+   "group": "notari"
+  },
+  {
+   "a": "c03p024",
+   "b": "c07p034",
+   "what": "Olaguer's mule: blanc-bragat vs black as coal (possibly the same animal)",
+   "sure": false,
+   "group": "notari"
+  },
+  {
+   "a": "c04p008",
+   "b": "c08p034",
+   "what": "The hunchback: Olaguer himself mentions 'aquell dimoni de jeperut' at La Coma vs has never heard of him",
+   "sure": false,
+   "group": "notari"
+  }
+ ]
+}

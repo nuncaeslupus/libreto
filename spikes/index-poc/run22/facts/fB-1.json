@@ -1,0 +1,916 @@
+{
+ "facts": [
+  {
+   "para": "c01p001",
+   "entity": "mercats de Pratbell",
+   "property": "moment de màxim esplendor",
+   "value": "pels encontorns del any 50 de la present centuria",
+   "when": "around 1850",
+   "account": "story"
+  },
+  {
+   "para": "c01p001",
+   "entity": "Pratbell",
+   "property": "posició",
+   "value": "cap de jornada ó de rellevo a la carretera de Madrid a la Granada",
+   "when": "just after the road opened",
+   "account": "story"
+  },
+  {
+   "para": "c01p001",
+   "entity": "tros de carretera de Madrid a la Granada",
+   "property": "estat",
+   "value": "acabava d'estrenar-se",
+   "when": "around 1850",
+   "account": "story"
+  },
+  {
+   "para": "c01p001",
+   "entity": "blat d'Urgell i d'Aragó",
+   "property": "destí",
+   "value": "carros que hi abocaven a torrentades, no passats endavant",
+   "when": "around 1850",
+   "account": "story"
+  },
+  {
+   "para": "c01p002",
+   "entity": "Olaguer",
+   "property": "magatzem",
+   "value": "obrí un magatzem de grans al carrer de la Roca, vora el portal Nou i a vint passes del Pallol",
+   "when": "al començament de l'esplendor dels mercats",
+   "account": "story"
+  },
+  {
+   "para": "c01p002",
+   "entity": "Olaguer",
+   "property": "origen",
+   "value": "traginer, fill de qui sap hont, foraster sense nomenada",
+   "when": "before the store",
+   "account": "vehins (preguntes de la gent)"
+  },
+  {
+   "para": "c01p002",
+   "entity": "Olaguer",
+   "property": "fortuna",
+   "value": "pelat, amb rastre de les pallisses on dormia",
+   "when": "before the store",
+   "account": "vehins (preguntes de la gent)"
+  },
+  {
+   "para": "c01p003",
+   "entity": "Olaguer",
+   "property": "títol entre els traginers",
+   "value": "coquí",
+   "when": "before the store",
+   "account": "alguns del ofici, recorden"
+  },
+  {
+   "para": "c01p003",
+   "entity": "senyor que l'Olaguer acompanyava al Remey",
+   "property": "mort",
+   "value": "estimbat, i el matxo no es va fer ni una rascada",
+   "when": "temps enrera",
+   "account": "alguns vehins, a cau d'orella (rumor)"
+  },
+  {
+   "para": "c01p003",
+   "entity": "Olaguer",
+   "property": "riquesa",
+   "value": "atribuïda a una malifeta, segons el rumor",
+   "when": "present",
+   "account": "alguns vehins, a cau d'orella (rumor)"
+  },
+  {
+   "para": "c01p003",
+   "entity": "Olaguer",
+   "property": "magatzem",
+   "value": "possible testaferro d'un gat vell",
+   "when": "present",
+   "account": "alguns vehins (suposició)"
+  },
+  {
+   "para": "c01p004",
+   "entity": "Olaguer",
+   "property": "roba",
+   "value": "blauhet a l'estiu, de pana a l'hivern, sempre la mateixa roba de quan era traginer",
+   "when": "anys després d'obrir el magatzem",
+   "account": "story"
+  },
+  {
+   "para": "c01p004",
+   "entity": "Olaguer",
+   "property": "mocador",
+   "value": "de seda virolat, entortolligat al front",
+   "when": "anys després d'obrir el magatzem",
+   "account": "story"
+  },
+  {
+   "para": "c01p004",
+   "entity": "Olaguer",
+   "property": "barretina",
+   "value": "musca, ja més descolorida",
+   "when": "anys després d'obrir el magatzem",
+   "account": "story"
+  },
+  {
+   "para": "c01p004",
+   "entity": "Olaguer",
+   "property": "costum",
+   "value": "saluda els vehins amb \"bon día\" o \"Deu vos guard\"",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c01p004",
+   "entity": "Olaguer",
+   "property": "costum",
+   "value": "vigila des de la fosquedat del magatzem sense ser vist",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c01p004",
+   "entity": "Olaguer",
+   "property": "costum",
+   "value": "es recolza en les sacs de mostra i espera compradors al brancal de la porta",
+   "when": "de bon matí",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "Olaguer",
+   "property": "aparença",
+   "value": "altot i ossut però magre i cap-petit; cabell negre sempre arranat; ulls negres",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "Olaguer",
+   "property": "aparença",
+   "value": "quasi barbamec, amb cellas groixudes, nas llarguet i cantellut",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "Olaguer",
+   "property": "aparença",
+   "value": "boca tirada endavant com la del furó, llabis prims i cenyits",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "Olaguer",
+   "property": "caràcter",
+   "value": "no es barallava ni s'enardia; mai treia les unglas",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "Olaguer",
+   "property": "vigilància",
+   "value": "el veïnat l'espia dia i nit",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "Olaguer",
+   "property": "responsabilitat",
+   "value": "del estimbament del senyor del Remey només és problemàticament responsable",
+   "when": "temps enrera",
+   "account": "narrador (atenuat)"
+  },
+  {
+   "para": "c01p007",
+   "entity": "Olaguer",
+   "property": "servei",
+   "value": "no té ni criada ni mosso; ell mateix carrega i descarrega les sacs i neteja el magatzem",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p007",
+   "entity": "Olaguer",
+   "property": "clau",
+   "value": "tanca la porta i s'emporta la clau a la butxaca quan surt",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p008",
+   "entity": "rebotiga de l'Olaguer",
+   "property": "situació i llum",
+   "value": "estreta i fosca, al fons del magatzem, il·luminada només per un cel obert esquifit",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p008",
+   "entity": "Olaguer",
+   "property": "sopar",
+   "value": "farinetes cada dissabte; escudella set plats de terrissa, en menja un cada vespre",
+   "when": "present",
+   "account": "vehins (observen el fum i els plats)"
+  },
+  {
+   "para": "c01p008",
+   "entity": "ratera de l'Olaguer",
+   "property": "ús",
+   "value": "hi moren cada dia un parell de rates",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p009",
+   "entity": "Olaguer",
+   "property": "dinar",
+   "value": "es dina a l'hostal de Sant Roch",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p009",
+   "entity": "Olaguer",
+   "property": "joc",
+   "value": "va a guanyar diners a ral per duro a l'hostal de Sant Roch",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p009",
+   "entity": "Olaguer",
+   "property": "lloc on dorm",
+   "value": "no se sap; suposicions: en una márfega, un catre, sacs vells o un jaç de palla",
+   "when": "present",
+   "account": "vehins (suposicions)"
+  },
+  {
+   "para": "c01p010",
+   "entity": "Olaguer",
+   "property": "única casa que freqüenta",
+   "value": "la del notari Xirinach",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p010",
+   "entity": "notari Xirinach",
+   "property": "ofici",
+   "value": "li estén els deutors per on endolla als enderrerits i als jugadors",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p010",
+   "entity": "notari Xirinach",
+   "property": "despatx",
+   "value": "taula de bayeta despintada, plena de papers polsosos, serradures i plomes d'oca",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p011",
+   "entity": "Da. Tuyas (muller del notari Xirinach)",
+   "property": "caràcter",
+   "value": "de gènit dominant i porfidiós; avaricia crua i refinada",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p011",
+   "entity": "notari Xirinach",
+   "property": "avaricia",
+   "value": "no és avar per si mateix, només per reflex de la seva muller",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p011",
+   "entity": "notari Xirinach",
+   "property": "desig",
+   "value": "li agradaria més la possessió de la hipoteca que el diner",
+   "when": "present",
+   "account": "narrador, segons el desig de Xirinach"
+  },
+  {
+   "para": "c01p011",
+   "entity": "notari Xirinach",
+   "property": "edat",
+   "value": "pròxim a la vellesa",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p011",
+   "entity": "Da. Tuyas",
+   "property": "usura",
+   "value": "fa deixar el diner a interès pujat",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c01p012",
+   "entity": "magatzem de l'Olaguer",
+   "property": "Xirinach's view",
+   "value": "Xirinach l'estima com el pagès estima l'arbre que creix amb les seves regades; li havia donat la mà",
+   "when": "present",
+   "account": "narrador, segons Xirinach"
+  },
+  {
+   "para": "c01p013",
+   "entity": "Olaguer",
+   "property": "visites al despatx del notari",
+   "value": "les tardes dels diumenges durant molts anys",
+   "when": "durant molts anys",
+   "account": "story"
+  },
+  {
+   "para": "c01p016",
+   "entity": "Xirinach",
+   "property": "opinió sobre el diner dels papers",
+   "value": "si tingués tot el diner dels papers, seria amo de mig Catalunya",
+   "when": "present",
+   "account": "notari Xirinach (diàleg)"
+  },
+  {
+   "para": "c01p018",
+   "entity": "Da. Tuyas",
+   "property": "caràcter",
+   "value": "repatània (paraules del notari)",
+   "when": "present",
+   "account": "notari Xirinach (diàleg)"
+  },
+  {
+   "para": "c01p018",
+   "entity": "joc de cartes del diumenge",
+   "property": "jugadors",
+   "value": "Xirinach, Da. Tuyas i l'Olaguer",
+   "when": "diumenges",
+   "account": "story"
+  },
+  {
+   "para": "c01p019",
+   "entity": "Olaguer",
+   "property": "hora de marxar",
+   "value": "a casa seva abans d'entre dos llustros",
+   "when": "al vespre",
+   "account": "story"
+  },
+  {
+   "para": "c01p020",
+   "entity": "Olaguer",
+   "property": "fama",
+   "value": "\"Ja va a menjarse las sopas fredas\" (els vehins)",
+   "when": "present",
+   "account": "vehins (ironia)"
+  },
+  {
+   "para": "c02p001",
+   "entity": "carril (ferrocarril) de Pratbell",
+   "property": "inauguració",
+   "value": "es va estrenar el 15 de Juny del 65",
+   "when": "15 de juny de 1865",
+   "account": "story"
+  },
+  {
+   "para": "c02p001",
+   "entity": "mercats de Pratbell",
+   "property": "final",
+   "value": "acabats arreu amb el carril; les galeres d'Urgell i d'Aragó no hi tornen",
+   "when": "després del 1865",
+   "account": "story"
+  },
+  {
+   "para": "c02p002",
+   "entity": "túnel de Malgual",
+   "property": "lloc",
+   "value": "per on apareix el tren",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c02p002",
+   "entity": "tren",
+   "property": "transport",
+   "value": "cada viatge porta més riquesa que la vila en deu mercats",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c02p004",
+   "entity": "Pratbell",
+   "property": "festes del carril",
+   "value": "Pratbell va ser criticat per no contribuir a les festes",
+   "when": "temps del carril",
+   "account": "notari Xirinach (diàleg)"
+  },
+  {
+   "para": "c02p007",
+   "entity": "notari Xirinach",
+   "property": "màxima",
+   "value": "sempre el peix gros es menja el xic",
+   "when": "present",
+   "account": "notari Xirinach (diàleg)"
+  },
+  {
+   "para": "c02p008",
+   "entity": "blat",
+   "property": "efecte del carril",
+   "value": "es tornarà órb si fa venir el carril",
+   "when": "futur, segons l'Olaguer",
+   "account": "Olaguer (diàleg)"
+  },
+  {
+   "para": "c02p010",
+   "entity": "Pratbell",
+   "property": "edificis",
+   "value": "castell enmarletat i campanar romànic",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "vinya del costat",
+   "property": "robatori",
+   "value": "l'Olaguer hi entra per tercera vegada i en surt amb un grapat de redoltes",
+   "when": "tarda de tardor",
+   "account": "story"
+  },
+  {
+   "para": "c02p015",
+   "entity": "Olaguer",
+   "property": "matrimoni",
+   "value": "mai no hi ha pensat",
+   "when": "present",
+   "account": "Olaguer (diàleg)"
+  },
+  {
+   "para": "c02p017",
+   "entity": "Olaguer",
+   "property": "propietats",
+   "value": "té La Coma, l'Hort dels Mínims, les paradas de Dalt",
+   "when": "present",
+   "account": "notari Xirinach (diàleg)"
+  },
+  {
+   "para": "c02p017",
+   "entity": "Olaguer",
+   "property": "edat",
+   "value": "prop dels quaranta (la quarentena)",
+   "when": "present",
+   "account": "notari Xirinach (diàleg)"
+  },
+  {
+   "para": "c02p017",
+   "entity": "Olaguer",
+   "property": "ofici",
+   "value": "ha de plegar la botiga i voler ser pagès",
+   "when": "present",
+   "account": "notari Xirinach (diàleg)"
+  },
+  {
+   "para": "c02p022",
+   "entity": "Da. Tuyas",
+   "property": "roba",
+   "value": "en vint anys no havia espatllat una dotzena de camises, ni comprat un llençol",
+   "when": "vint anys",
+   "account": "notari Xirinach (diàleg, elogi)"
+  },
+  {
+   "para": "c02p022",
+   "entity": "Da. Tuyas",
+   "property": "compra d'ous",
+   "value": "demana ous al seu nebot l'adroguer i els hi torna quan baixen de preu",
+   "when": "present",
+   "account": "notari Xirinach (diàleg, elogi)"
+  },
+  {
+   "para": "c02p022",
+   "entity": "nebot de Da. Tuyas",
+   "property": "ofici",
+   "value": "adroguer",
+   "when": "present",
+   "account": "notari Xirinach (diàleg)"
+  },
+  {
+   "para": "c02p022",
+   "entity": "D. Guillem, lo Baró",
+   "property": "demanda",
+   "value": "va demanar a Xirinach que li prestés trescents duros",
+   "when": "abans de la subscripció de les festes del carril",
+   "account": "notari Xirinach (diàleg)"
+  },
+  {
+   "para": "c02p022",
+   "entity": "D. Guillem, lo Baró",
+   "property": "motiu",
+   "value": "volia fer el fatxenda en la subscripció de les festes del carril",
+   "when": "abans de la subscripció de les festes del carril",
+   "account": "notari Xirinach (diàleg, suposició pròpia)"
+  },
+  {
+   "para": "c02p022",
+   "entity": "Castell",
+   "property": "previsió",
+   "value": "Da. Tuyas va preveure que el Castell seria de Xirinach",
+   "when": "futur",
+   "account": "notari Xirinach (diàleg, pròpia versió)"
+  },
+  {
+   "para": "c02p027",
+   "entity": "Olaguer",
+   "property": "malnom",
+   "value": "Escanya-pobres",
+   "when": "fa un quant de temps",
+   "account": "story"
+  },
+  {
+   "para": "c02p027",
+   "entity": "Olaguer",
+   "property": "malnom",
+   "value": "un xicot del carrer el crida pel forat del pany",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c02p028",
+   "entity": "Olaguer",
+   "property": "creença",
+   "value": "tots els homes són lladres; la usura és caritat",
+   "when": "tota la vida",
+   "account": "Olaguer (el seu propi pensament)"
+  },
+  {
+   "para": "c02p028",
+   "entity": "Olaguer",
+   "property": "naturalesa",
+   "value": "viu en l'obscuritat, com el talp o l'aranya",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c02p029",
+   "entity": "Olaguer",
+   "property": "passió pel diner",
+   "value": "li agradaria més el diner que res; té tendresa pel diner",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c02p029",
+   "entity": "La Coma i paradas de Dalt",
+   "property": "adjudicació",
+   "value": "el tribunal les hi entrega per sentència executiva",
+   "when": "abans de la compra",
+   "account": "story"
+  },
+  {
+   "para": "c02p031",
+   "entity": "Olaguer",
+   "property": "relació amb les dones",
+   "value": "s'ha apartat de tothom passats els vint anys",
+   "when": "des dels vint anys",
+   "account": "story"
+  },
+  {
+   "para": "c02p032",
+   "entity": "Olaguer",
+   "property": "pla",
+   "value": "buidar el magatzem i anar-se'n a La Coma com a pagès",
+   "when": "després de la nit de l'insult",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "Olaguer",
+   "property": "arribada a La Coma",
+   "value": "tres dies després del crit",
+   "when": "tres dies després",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "La Coma",
+   "property": "situació",
+   "value": "a sol ponent, dins d'una fondalada tranquil·la; vessants coronades per alzinar",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "riera de La Coma",
+   "property": "característica",
+   "value": "sense nom, rega l'horta de l'hisenda",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "La Coma (grahó plà)",
+   "property": "mida",
+   "value": "tindria ben bé una trentena de jornals",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "masia de La Coma",
+   "property": "descripció",
+   "value": "teulada a dues vessants; balcó tan llarg com el devanter del primer pis",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "primer pis de la masia",
+   "property": "vista",
+   "value": "domina l'horta pel davant i la vinya pel darrere",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p002",
+   "entity": "Pere de las Borjas",
+   "property": "estada",
+   "value": "fa deu anys que habita la masia amb la dona, la filla petita, una cunyada, dos mossos i un baylet",
+   "when": "fa deu anys",
+   "account": "story"
+  },
+  {
+   "para": "c03p002",
+   "entity": "Pere de las Borjas",
+   "property": "contracte",
+   "value": "el té a mitges; una clàusula el lliga a La Coma per dos anys més",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p002",
+   "entity": "D. Joseph",
+   "property": "mort",
+   "value": "va morir després de llarga malaltia; el tribunal va adjudicar La Coma a l'Escanya-pobres",
+   "when": "abans de l'arribada de l'Olaguer",
+   "account": "story"
+  },
+  {
+   "para": "c03p003",
+   "entity": "Pona",
+   "property": "relació",
+   "value": "la masovera; germana de la Sileta",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p003",
+   "entity": "Sileta",
+   "property": "relació",
+   "value": "germana de la Pona",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "Pona",
+   "property": "descripció",
+   "value": "engroixida pels anys i de bona pasta",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "Sileta",
+   "property": "descripció",
+   "value": "alegre, escarràs de la masia",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "Aloy",
+   "property": "descripció",
+   "value": "geperut; segons la gent té mal sang",
+   "when": "present",
+   "account": "la gent (rumor)"
+  },
+  {
+   "para": "c03p004",
+   "entity": "Llorens",
+   "property": "descripció",
+   "value": "pacífic",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p005",
+   "entity": "Olaguer",
+   "property": "visita prèvia",
+   "value": "va visitar la masia diverses vegades abans de mudar-s'hi",
+   "when": "poc temps abans",
+   "account": "story"
+  },
+  {
+   "para": "c03p006",
+   "entity": "talegues de diner de l'Olaguer",
+   "property": "pes",
+   "value": "pesaven com d'or que eren",
+   "when": "durant el trasllat",
+   "account": "story"
+  },
+  {
+   "para": "c03p007",
+   "entity": "cambra bona del primer pis",
+   "property": "mobiliari",
+   "value": "llit de pots i bancs, un canterano i mitja dotzena de cadires, deixats per la viuda de D. Joseph",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p007",
+   "entity": "Olaguer",
+   "property": "equipatge",
+   "value": "un farsell fet amb un mocador de cotó",
+   "when": "arribada",
+   "account": "story"
+  },
+  {
+   "para": "c03p007",
+   "entity": "llençols del llit",
+   "property": "origen",
+   "value": "de bugada, parats per la Sileta",
+   "when": "arribada",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Sileta",
+   "property": "aparença",
+   "value": "cabellera daurada al foc, cara rosada, boca de magrana, coll blanc i rodó",
+   "when": "present",
+   "account": "narrador, segons la mirada de l'Olaguer"
+  },
+  {
+   "para": "c03p012",
+   "entity": "Olaguer",
+   "property": "relació amb el treball",
+   "value": "els masovers el veuen com un soci; la Pona diu que li paguen menjar i roba",
+   "when": "present",
+   "account": "Pere (segons el seu propi pensament)"
+  },
+  {
+   "para": "c03p012",
+   "entity": "Pere de las Borjas",
+   "property": "creença",
+   "value": "creu haver baratat l'amo per un soci",
+   "when": "present",
+   "account": "Pere (pensament propi)"
+  },
+  {
+   "para": "c03p013",
+   "entity": "cambra de l'Olaguer",
+   "property": "estat",
+   "value": "trobada tancada a pany i clau pel matí",
+   "when": "un matí",
+   "account": "story"
+  },
+  {
+   "para": "c03p013",
+   "entity": "Olaguer",
+   "property": "clau",
+   "value": "la clau de la cambra la té ell i la lliura a la Sileta",
+   "when": "un matí",
+   "account": "story"
+  },
+  {
+   "para": "c03p018",
+   "entity": "Sileta",
+   "property": "opinió",
+   "value": "ella i tots els de la casa són incapaços de tocar una agulla de ningú",
+   "when": "present",
+   "account": "Sileta (diàleg)"
+  },
+  {
+   "para": "c03p020",
+   "entity": "Sileta",
+   "property": "amenaça",
+   "value": "li adverteix que si la toca li donarà una bufetada",
+   "when": "present",
+   "account": "Sileta (diàleg)"
+  },
+  {
+   "para": "c03p021",
+   "entity": "Olaguer",
+   "property": "conducta després de l'ofensa",
+   "value": "es mostra fariny i dur amb tothom, maltracta bèsties i el baylet",
+   "when": "després de l'ofensa",
+   "account": "story"
+  },
+  {
+   "para": "c03p022",
+   "entity": "Olaguer",
+   "property": "diners",
+   "value": "guarda les talegues dins la márfega durant la nit",
+   "when": "des de la negativa de la Sileta",
+   "account": "story"
+  },
+  {
+   "para": "c03p023",
+   "entity": "Olaguer",
+   "property": "record",
+   "value": "recorda el magatzem, la casa payral de la seva fortuna, l'hostal i el despatx del notari",
+   "when": "un jorn de vent",
+   "account": "narrador, segons Olaguer"
+  },
+  {
+   "para": "c03p024",
+   "entity": "Moreno",
+   "property": "identitat",
+   "value": "cavall estimat de l'hisenda",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p024",
+   "entity": "Olaguer",
+   "property": "acció",
+   "value": "agafa el Moreno i va a la vila, sense parar",
+   "when": "l'endemà de la primera arribada",
+   "account": "story"
+  },
+  {
+   "para": "c03p025",
+   "entity": "Olaguer",
+   "property": "monta",
+   "value": "va dalt d'un matxo blanc-bragat",
+   "when": "a la tarda del dia en què torna",
+   "account": "story"
+  },
+  {
+   "para": "c03p028",
+   "entity": "matxo blanc-bragat",
+   "property": "comportament",
+   "value": "no vol entrar a l'estable; ensenya l'enorme dentat",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p030",
+   "entity": "Olaguer",
+   "property": "guany",
+   "value": "va guanyar quatre unsas en la barata del Moreno",
+   "when": "present",
+   "account": "story"
+  },
+  {
+   "para": "c03p031",
+   "entity": "Llorens",
+   "property": "lesió",
+   "value": "una costella enfonsada per una coç del matxo",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c03p031",
+   "entity": "Aloy",
+   "property": "lesió",
+   "value": "la bèstia li clava dentellada al gep",
+   "when": "l'endemà al matí",
+   "account": "story"
+  },
+  {
+   "para": "c03p033",
+   "entity": "Pere de las Borjas",
+   "property": "deute",
+   "value": "diu que l'Olaguer li deu la despesa de dos mesos",
+   "when": "present",
+   "account": "Pere (diàleg)"
+  },
+  {
+   "para": "c03p034",
+   "entity": "Olaguer",
+   "property": "estat",
+   "value": "va coixejant de pes després de la pallissa",
+   "when": "en marxar de La Coma",
+   "account": "story"
+  },
+  {
+   "para": "c03p034",
+   "entity": "Olaguer",
+   "property": "diners",
+   "value": "es folrà d'or i marxa de La Coma",
+   "when": "en marxar de La Coma",
+   "account": "story"
+  },
+  {
+   "para": "c03p035",
+   "entity": "Aloy",
+   "property": "insult",
+   "value": "\"Me la pagarás, juheu!\"",
+   "when": "en marxar l'Olaguer",
+   "account": "Aloy (diàleg)"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "flags": [
+  {
+   "a": "c04p009",
+   "b": "c08p040",
+   "what": "La Coma is two or three days from Pratbell (Don Magí) vs Pratbell's castle and bell tower are visible from La Coma's doorway",
+   "sure": false,
+   "group": "pratbell"
+  },
+  {
+   "a": "c04p052",
+   "b": "c05p003",
+   "what": "Don Magí's knowledge of the castle: says it has not one decent bed (knows the inside) vs he knows it no better than from outside ('gens més')",
+   "sure": false,
+   "group": "~castell"
+  },
+  {
+   "a": "c08p026",
+   "b": "c10p003",
+   "what": "La coixeta costs her masters only bread vs Tuyas pays her two ralets every week",
+   "sure": false,
+   "group": "~coixeta"
+  },
+  {
+   "a": "c10p015",
+   "b": "c10p016",
+   "what": "La coixeta is not let out even to the door vs she waits outside at the castle door until Tuyas opens",
+   "sure": false,
+   "group": "~coixeta"
+  }
+ ]
+}
