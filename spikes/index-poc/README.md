@@ -738,5 +738,7 @@ final check (reads only the stored index).
   white lies the key did not list (a daughter shielding her forgetful father), which the text
   supports, and the old man's slips as false beliefs. No wrong lie.
 - Dream: the small discourse pass stored it as a "belief"; the large-model check found it
-  (a dead woman cannot talk). Dreams without a hint need the large model or a rule in the
-  discourse step: an event that contradicts a stored death or destruction is not plain fact.
+  (a dead woman cannot talk). The lie step now also enters narrated events that stored facts
+  make impossible (a dead person acting, a destroyed thing used) as `unreal`; with that line
+  the small model found the dream too (`lies-unreal.json`), and kept "a thousand times" as
+  unclear rather than a lie.
