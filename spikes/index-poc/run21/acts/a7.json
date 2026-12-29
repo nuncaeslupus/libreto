@@ -1,0 +1,1892 @@
+{
+ "facts": [
+  {
+   "para": "c18p002",
+   "entity": "La emperatriz Eugenia",
+   "property": "does",
+   "value": "levantó en Biarritz la ville Eugénie",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c18p002",
+   "entity": "Los españoles",
+   "property": "does",
+   "value": "acuden a Biarritz en verano",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c18p002",
+   "entity": "Los ingleses",
+   "property": "does",
+   "value": "acuden a Biarritz en invierno",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c18p002",
+   "entity": "Los rusos",
+   "property": "does",
+   "value": "acuden a Biarritz en otoño",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c18p006",
+   "entity": "Una de las dos señoras (la que llora)",
+   "property": "does",
+   "value": "llora en silencio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p006",
+   "entity": "Una de las dos señoras (la que llora)",
+   "property": "is at",
+   "value": "en el gabinete, junto a la chimenea",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p006",
+   "entity": "La otra señora (la que consuela)",
+   "property": "does",
+   "value": "consuela a la que llora",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p006",
+   "entity": "La otra señora (la que consuela)",
+   "property": "is at",
+   "value": "en el gabinete, junto a la chimenea",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p010",
+   "entity": "La marquesa de Sabadell",
+   "property": "is at",
+   "value": "en casa de la marquesa de Villasis, en el gabinete",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p010",
+   "entity": "La marquesa de Villasis",
+   "property": "is at",
+   "value": "en su casa, con la marquesa de Sabadell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p011",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "recibió la carta de Diógenes y otra larga del padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p011",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "escribió a la marquesa de Villasis",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c18p011",
+   "entity": "El padre Cifuentes",
+   "property": "does",
+   "value": "escribió a la marquesa de Villasis una carta detallada de su entrevista con Jacobo",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c18p011",
+   "entity": "La marquesa de Sabadell",
+   "property": "does",
+   "value": "recibió una carta al volver de misa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p012",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "escribió a su mujer tras diez años de silencio",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c18p013",
+   "entity": "La marquesa de Sabadell",
+   "property": "does",
+   "value": "entra tambaleándose en su alcoba, bebe agua y se deja caer en una butaca sin abrir la carta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p014",
+   "entity": "La marquesa de Sabadell",
+   "property": "does",
+   "value": "recuerda de golpe su pasado con su esposo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p016",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "cometió infidelidades, vicios y grandes ofensas contra su mujer",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c18p018",
+   "entity": "La marquesa de Sabadell",
+   "property": "does",
+   "value": "se pregunta a sí misma si hoy es todavía ayer",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c18p019",
+   "entity": "La marquesa de Sabadell",
+   "property": "does",
+   "value": "al revolver la carta siente levantarse su amor por el marido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p020",
+   "entity": "La marquesa de Sabadell",
+   "property": "does",
+   "value": "llora amargamente y teme por sí misma y por su hijo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p021",
+   "entity": "La marquesa de Sabadell",
+   "property": "does",
+   "value": "se arroja llorando en el reclinatorio, ante el tríptico, para leer la carta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p022",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "anuncia por carta su próxima llegada para tratar asuntos importantes",
+   "when": "pasado",
+   "account": "carta de Jacobo, leída por la marquesa de Sabadell"
+  },
+  {
+   "para": "c18p022",
+   "entity": "El padre Cifuentes",
+   "property": "does",
+   "value": "aconsejó a Jacobo tratar con su mujer esos asuntos",
+   "when": "pasado",
+   "account": "carta de Jacobo, leída por la marquesa de Sabadell"
+  },
+  {
+   "para": "c18p023",
+   "entity": "La marquesa de Sabadell",
+   "property": "does",
+   "value": "relee el último párrafo y duda de haberlo leído bien",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p024",
+   "entity": "La marquesa de Sabadell",
+   "property": "does",
+   "value": "reza cada día pidiendo esta reconciliación",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c18p026",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "corre a casa de la marquesa de Villasis en busca de consejo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p027",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "sabe por la carta del padre Cifuentes cómo fue su entrevista con Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p027",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se presenta al padre Cifuentes fingiendo petulancia y temor",
+   "when": "pasado",
+   "account": "carta del padre Cifuentes"
+  },
+  {
+   "para": "c18p028",
+   "entity": "El padre Cifuentes",
+   "property": "does",
+   "value": "manifiesta a Jacobo su deseo de reconciliación y su voluntad de que aconseje a la esposa",
+   "when": "pasado",
+   "account": "carta del padre Cifuentes"
+  },
+  {
+   "para": "c18p029",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se convence de que el padre Cifuentes es un infeliz",
+   "when": "pasado",
+   "account": "carta del padre Cifuentes"
+  },
+  {
+   "para": "c18p030",
+   "entity": "El padre Cifuentes",
+   "property": "does",
+   "value": "opina que la paz familiar es lo más cristiano, pero dice que la esposa no le consultó",
+   "when": "pasado",
+   "account": "carta del padre Cifuentes"
+  },
+  {
+   "para": "c18p031",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "abre la boca para replicar y es interrumpido",
+   "when": "pasado",
+   "account": "carta del padre Cifuentes"
+  },
+  {
+   "para": "c18p031",
+   "entity": "El padre Cifuentes",
+   "property": "does",
+   "value": "dice que la marquesa de Sabadell está a punto de salir de Biarritz y ofrece una carta para Villasis",
+   "when": "pasado",
+   "account": "carta del padre Cifuentes"
+  },
+  {
+   "para": "c18p032",
+   "entity": "Tío Frasquito",
+   "property": "does",
+   "value": "se hace testigo de la conferencia y aconseja que Jacobo acuda a la marquesa de Villasis",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c18p033",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "acepta la carta para Villasis y se despide del padre Cifuentes llamándole don Gregorio",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c18p034",
+   "entity": "El padre Cifuentes",
+   "property": "does",
+   "value": "acompaña a la pareja hasta la puerta y la ve irse en coche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p035",
+   "entity": "El padre Cifuentes",
+   "property": "does",
+   "value": "murmura que la necedad ampara al vicio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p036",
+   "entity": "El padre Cifuentes",
+   "property": "does",
+   "value": "escribe a la marquesa de Villasis su juicio sobre los planes de Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p037",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "le presenta a Villasis la carta de Jacobo, temblorosa, y la interroga con los ojos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p037",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "lee la carta, se la devuelve sin decir palabra y mueve la cabeza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p038",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice a Elvira que es turco y que no le cree",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p039",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "baja anonadada la cabeza y deja caer dos lágrimas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p040",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "dice que ha rezado y llorado tanto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p041",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "responde que es verdad, pero que Jacobo ha mentido y rodado mucho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p042",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "dice que Dios puede hacer un milagro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p043",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "replica que el hombre puede hacerlo inútil",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p044",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "dice que espera que no",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p045",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que teme que sí",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p046",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "pregunta quién se lo dice",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p047",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "pregunta quién se lo asegura",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p048",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "rompe en sollozos y busca unos brazos amigos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p049",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "la recibe en sus brazos, la besa en la frente y le habla como a un niño enfermo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p049",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "sollozando, repite su pregunta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p050",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "pregunta qué debe hacer",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p051",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le dice que se vaya",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p052",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "pregunta adónde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p053",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le dice que vaya a Lourdes a esperar junto a la Virgen",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p054",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "teme que Jacobo vaya a buscarla allí",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p055",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "asegura que no irá y que ella se encargará de detenerlo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p056",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "teme cerrar la puerta a un arrepentimiento verdadero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p057",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que, si es sincero, lo llevará ella misma a Lourdes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p058",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "pregunta qué hará con su hijo y si debe llevárselo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p059",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le dice que lo deje en el colegio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p060",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "se niega a dejar al hijo en el colegio, por miedo a que Jacobo se lo lleve",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p061",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le hace tomar caldo y una copa de vino y logra tranquilizarla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p061",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "sufre un ligero desvanecimiento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p062",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "partirá aquella noche a Lourdes, acompañada de mademoiselle Carmagnac",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p062",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dicta a Elvira una carta para Jacobo en que le dice que la esperará en vano en Biarritz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p062",
+   "entity": "Mademoiselle Carmagnac",
+   "property": "does",
+   "value": "acompañará a Elvira a Lourdes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p063",
+   "entity": "La marquesa de Sabadell",
+   "property": "does",
+   "value": "asiente a todo con inercia moral y se ocupa de sus preparativos de marcha",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p064",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "almuerza con la marquesa de Villasis y le entrega papeles importantes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p064",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "marcha con la marquesa de Villasis a Guichon",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p064",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "marcha con Elvira a Guichon",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p064",
+   "entity": "Alfonsito Téllez",
+   "property": "is at",
+   "value": "en el colegio de Guichon, donde se educa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p065",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "se despide de su hijo sin decir cuándo ni adónde va",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p065",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "se despide de Elvira en la estación de la Negresse y vuelve a la Villa María con orden de no recibir a nadie",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p065",
+   "entity": "El rector del colegio",
+   "property": "does",
+   "value": "queda encargado de no permitir al niño más visita que la de la marquesa de Villasis",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p066",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "pasa gran parte de la noche estudiando los papeles de Elvira y escribiendo documentos numerados",
+   "when": "noche anterior",
+   "account": "story"
+  },
+  {
+   "para": "c18p066",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "oye dos misas en la capilla de Santa Eugenia y comulga",
+   "when": "día siguiente",
+   "account": "story"
+  },
+  {
+   "para": "c18p067",
+   "entity": "La marquesa de Villasis",
+   "property": "is at",
+   "value": "en el gabinete, con el mirador abierto al sol de la tarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p067",
+   "entity": "Monina",
+   "property": "does",
+   "value": "salta a la cuerda y ríe en el jardín",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p068",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "sigue con la vista los juegos de su nieta, cierra la ventana y se sienta junto al secrétaire",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p068",
+   "entity": "Un criado",
+   "property": "does",
+   "value": "anuncia en el gabinete al marqués de Sabadell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p068",
+   "entity": "El marqués de Sabadell",
+   "property": "is at",
+   "value": "llega en coche a la villa y espera ser recibido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p069",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "se santigua, mira la Virgen y se vuelve hacia la puerta, serena y risueña",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p002",
+   "entity": "El general Prim",
+   "property": "does",
+   "value": "se encargó, junto con Ruiz Zorrilla, de ofrecer la corona al duque de Aosta",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p002",
+   "entity": "Manuel Ruiz Zorrilla",
+   "property": "does",
+   "value": "se encargó, junto con el general Prim, de ofrecer la corona al duque de Aosta",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p004",
+   "entity": "Cierto personaje (miembro de la comisión)",
+   "property": "does",
+   "value": "lleva consigo en el viaje papeles que comprometen a los secuaces de la política contraria",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p005",
+   "entity": "Cierto personaje (miembro de la comisión)",
+   "property": "is at",
+   "value": "muere en Génova el 11 de diciembre",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p006",
+   "entity": "El marqués de Sabadell",
+   "property": "is at",
+   "value": "llega a Milán, fugitivo de Constantinopla",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p006",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "se presenta en la logia de Milán como enviado del Gran Arquitecto",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p006",
+   "entity": "Garibaldi",
+   "property": "does",
+   "value": "había iniciado en la logia de Milán al marqués de Sabadell",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p007",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "concibe usar en provecho propio el depósito de papeles",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p008",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "piensa poner sus armas al servicio de alfonsinos o carlistas",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p008",
+   "entity": "Tío Frasquito",
+   "property": "does",
+   "value": "propala la historia de la cadina que justifica la fuga de Constantinopla",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p009",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "ideó reconciliarse con su mujer para vivir un año de sus rentas",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p010",
+   "entity": "El marqués de Sabadell",
+   "property": "is at",
+   "value": "en el gabinete, sereno y risueño, con aire de amigo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p010",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le tiende la mano con gran afecto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p011",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le saluda y recuerda su encuentro de Bruselas hace cinco años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p012",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "le estrecha la mano con cariño",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p013",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "le dice que los encuentros con ella no se olvidan",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p014",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le reprocha la galantería y dice que tiene la cabeza blanca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p015",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que ella se empolva el pelo como las marquesas de Luis XV",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p016",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "ríe y dice que tiene algún punto de contacto con ellas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p017",
+   "entity": "El marqués de Sabadell",
+   "property": "is at",
+   "value": "sentado al otro lado del secrétaire",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p017",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "habla de los políticos que llegan a Biarritz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p018",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "da el primer paso con intención marcada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p019",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que Biarritz es el teatro de las negociaciones diplomáticas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p020",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "responde con tono doctoral, haciéndose el sueco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p021",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que las negociaciones son dudosas y que no cuajará ninguna",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p022",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "pregunta si tampoco cuajarán las suyas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p023",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que a la diplomacia de las faldas no hay quien resista",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p024",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que está nombrada plenipotenciaria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p025",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que ya le han entregado las credenciales",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p026",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "pone sobre la mesita la carta que Elvira le escribió la víspera",
+   "when": "scene",
+   "account": "carta de Elvira, dictada por la marquesa de Villasis"
+  },
+  {
+   "para": "c19p026",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "lee la carta como si le fuera desconocida y se la devuelve",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p027",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que la carta está en regla y que él exponga su política",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p028",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que es más correcto que hable primero el señor Antonelli",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p029",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "se detiene sonriendo, como si ignorase el nombre de su antagonista",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p030",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le apunta el nombre de Antonelli y dice que así no saldrán de faldas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p031",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que Antonelli expondrá antes su política, porque el mundo es el decano del cuerpo diplomático",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p032",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que él debe hablar el último y expone su política con el Padrenuestro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p033",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "entiende la política de ella, y le alegra la idea del perdón de deudas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p034",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que es política italiana y la más hábil",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p035",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "corrige: romana, y la más santa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p036",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "apoya los codos en la mesa y da vueltas al brillante de su meñique para entrar en materia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p037",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "le dice que Elvira es un ángel con alas de cisne y ella uno con alas de águila",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p038",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "agradece el cumplido con una ligera sonrisa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p039",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "cita a Confucio: he corrido mucho y me he cansado pronto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p040",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "no puede contener la risa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p041",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "pregunta, contrariado, si ella se ríe",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p042",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que se ríe del autor, no de la cita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p043",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "recita la sentencia de la montaña de Tam-Sam y el monte de Tai-Sam",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p044",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le corrige la parábola: no subió sino bajó, al charco y a la cisterna",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p045",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "queda desconcertado y se muerde los labios",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p046",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice con amargura que es política romana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p047",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le responde que es política bismarckiana, con criminales condescendencias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p048",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "baja la cabeza en silencio, pálido de ira, y estira sus guantes sobre la mesa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p049",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "lo acomete bruscamente para ensanchar el campo y examinarle",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p050",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "reconoce su error y dice que el padre Cifuentes le ha concedido ambas cosas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p051",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "pregunta qué le ha dicho el padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p052",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "entrega a la marquesa una carta del padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p053",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "lee la carta del padre Cifuentes como si le fuera desconocida",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p054",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que el voto del padre Cifuentes es decisivo y pide que exponga sus deseos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p055",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "piensa que Castelar tenía razón y traza un plan de vida aristocrático",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p056",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "se muestra conmovido y dice que no tiene más deseos que los de Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p057",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "cita a Dante: no hay mayor dolor que recordar el tiempo feliz en la miseria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p058",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "parafrasea el verso de Dante con otro del marqués de Santillana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p059",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "recita los versos de Santillana sobre la cuita del amador",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p060",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "se muestra encantada y conmovida y le insta a exponer su plan de vida",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p061",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "se cree dueño del campo y suelta frases bonitas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p062",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "propone a Elvira retirarse con él a la torre de Téllez-Ponce, en Granada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p063",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "exalta el ideal de una Grandeza caritativa en los campos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p064",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "lo escucha con entusiasmo y admiración fingidos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p064",
+   "entity": "Elvira",
+   "property": "does",
+   "value": "compró bajo cuerda la torre de Téllez-Ponce, sacada a subasta por los acreedores de Jacobo",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p065",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "asegura a Jacobo que Elvira acepta el plan y lo refrenda en su nombre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p066",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "pregunta, cegado por su vanidad de orador, si su idea no es profunda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p067",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "ve en el plan la forma de acallar las hablillas del vulgo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p068",
+   "entity": "Tío Frasquito",
+   "property": "does",
+   "value": "informó en París de que Elvira había ganado un pleito y era muy rica",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c19p068",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "calcula que la retirada a Téllez-Ponce le permitiría conservar intacto el caudal de Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p069",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "nombra por primera vez al niño, para una impostura",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p069",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "siente oprimido el corazón, sonríe y mueve la cabeza con desdén",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p070",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le dice: ¡Bah!, no pienses en eso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p071",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que hay que pensar en ello, porque lo que se cuenta de los hombres pesa tanto como lo que hacen",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p072",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "declara su lema: obrar bien, que Dios es Dios",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p073",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que la honra depende de la opinión ajena",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p074",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le dice que ya tiene la estima de las gentes honradas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p075",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que no quiere más y que el padre Cifuentes se lo aconsejó",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p076",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que su pensamiento coincide con el de él y que tiene un remedio fácil",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p077",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "pregunta, algo suspenso, cuál es el remedio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p078",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "levanta la tapa del secrétaire, saca el documento escrito la noche antes y se lo pone ante los ojos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p079",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que con firmar ese papel estarán del otro lado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p080",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "lee el documento con sobresalto, y arroja el papel sobre la mesa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p080",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "lo mira con compasión profunda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p081",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que es imposible y que no firma eso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p084",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "se revuelve furioso al verse cogido en sus propias redes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p085",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "pregunta, con aparente ingenuidad, por qué no quiere firmar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p086",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que firmar es renunciar a su dignidad de marido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p087",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le recuerda que dijo que el papel allanaba su reparo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p088",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que ese papel rebaja su dignidad",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p089",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que el papel realza su dignidad ante la opinión pública",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p090",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que, cuando se trata del honor, hay que prescindir de la opinión",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p091",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le recuerda que él mismo dijo que lo que se cuenta pesa tanto como lo hecho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p092",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que el testimonio de la propia conciencia basta al hombre de honor",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p093",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le recuerda que la honra depende de la opinión ajena",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p094",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "forcejea como un lobo en la trampa y estalla rompiendo las formas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p095",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "grita: ¡Política romana con sus hipócritas bajezas e intrigas de sacristía!",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p096",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le advierte que su política bismarckiana podría ocultar alguna vileza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p097",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "acusa a la marquesa de una intriga con la mano del padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p098",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "se burla del padre Cifuentes y de la montaña de Tai-Sam de él",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p099",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "golpea la mesa con ambos guantes y guarda silencio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p100",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "pregunta si decididamente no firma",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p101",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "responde con ira que no firma",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p102",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que, si no hay reconciliación, la culpa es de él, que destruye lo hecho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p103",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que destruye lo que ella y Cifuentes urdieron y que se entenderá con Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p103",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que sabe que Diógenes le escribió desde París",
+   "when": "scene",
+   "account": "lo que él dice que le escribió Diógenes"
+  },
+  {
+   "para": "c19p104",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que Elvira no vendrá a Biarritz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p105",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que irá él a buscarla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p106",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le desafía: ¿a que no vas?",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p107",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice exasperado que la ley le autoriza a reclamar a su mujer y a su hijo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p108",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "se yergue arrogante y golpea la mesa con el puño",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p109",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le reta: inténtalo, y Elvira presentará demanda de divorcio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p110",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "queda sobrecogido un momento y recobra la audacia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p111",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice que la presente si quiere y pregunta dónde tiene las pruebas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p112",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que las pruebas están en poder de Elvira y bastan para un divorcio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p113",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "la llama: ¡María!",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p114",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le reprocha que crea que su mujer será siempre mártir, y le dice que ellas se cansan de ser gallinas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p115",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "quiere sondear si las pruebas existen de verdad",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p116",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "dice irónicamente que no se asusta con leones de paja",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p117",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "le dice que vea si sus ojos convencen a su conciencia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p118",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "abre de un tirón el cajoncillo y muestra a lo lejos un paquete de cartas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p119",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que la letra de Rosa Peñarrón y la de Jacobo son claras para cualquier tribunal",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p119",
+   "entity": "Rosa Peñarrón",
+   "property": "does",
+   "value": "escribió las cartas de la correspondencia comprometedora",
+   "when": "pasado",
+   "account": "dicho por la marquesa de Villasis"
+  },
+  {
+   "para": "c19p120",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "hace ademán de arrancarle las cartas a la dama",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p120",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "abre de un golpe la ventana y echa fuera el busto con las cartas en la mano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p121",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "grita a Monina que va a caerse y pide que le quiten la cuerda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p121",
+   "entity": "Monina",
+   "property": "does",
+   "value": "salta a la cuerda en el jardín",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p121",
+   "entity": "Mademoiselle (el aya)",
+   "property": "does",
+   "value": "quita la cuerda a la niña",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p122",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "vuelve a Jacobo, un poco pálida pero serena, sin abandonar la ventana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p123",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "dice que creyó que la niña se mataba y que con esos diablos no se gana para sustos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p124",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "se queda aplanado en su asiento y tartamudea",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p125",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "pregunta si tiene allí a Monina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p126",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "responde que claro que la tiene, y le ofrece verla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p127",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "vuelve a gritar desde la ventana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p128",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "pide a Mademoiselle que traiga a la niña",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p129",
+   "entity": "Monina",
+   "property": "does",
+   "value": "entra seguida del aya y se echa en el regazo de su abuela, mirando a Jacobo con media sonrisa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p129",
+   "entity": "Mademoiselle (el aya)",
+   "property": "does",
+   "value": "entra con Monina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p130",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "se queda aturdido y trata en vano de adivinar cómo llegaron las cartas a manos de Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p131",
+   "entity": "La marquesa de Villasis",
+   "property": "does",
+   "value": "abraza a su nieta y da gracias a Dios por el golpe dado a Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p133",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "se despide fríamente sin una caricia a la niña",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p133",
+   "entity": "Monina",
+   "property": "does",
+   "value": "lo mira marchar, chupándose tres dedos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p134",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "se mete en el carruaje y ordena volver a Bayona, al Hotel de Saint Etienne",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p134",
+   "entity": "El cochero",
+   "property": "does",
+   "value": "lleva a Jacobo de vuelta a Bayona",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p135",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "siente rencor contra la marquesa de Villasis y el padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p137",
+   "entity": "El marqués de Sabadell",
+   "property": "does",
+   "value": "imagina estrangular a la marquesa de Villasis con el pañuelo de Cifuentes",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

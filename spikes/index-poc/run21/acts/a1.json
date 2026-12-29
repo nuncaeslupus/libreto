@@ -1,0 +1,2532 @@
+{
+ "facts": [
+  {
+   "para": "c01p005",
+   "entity": "El cardenal arzobispo de Toledo",
+   "property": "does",
+   "value": "preside el acto desde su dosel a la derecha del estrado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "El rector",
+   "property": "is at",
+   "value": "sentado en el estrado con los profesores",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "El rector",
+   "property": "does",
+   "value": "pronuncia un breve discurso que no logra terminar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p007",
+   "entity": "El rector",
+   "property": "does",
+   "value": "dice entre lágrimas que llora porque muchos no volverán",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p008",
+   "entity": "El rector",
+   "property": "does",
+   "value": "sonríe entre lágrimas ante el aplauso de los niños",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p009",
+   "entity": "El secretario del colegio",
+   "property": "does",
+   "value": "lee los nombres de los alumnos premiados",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p009",
+   "entity": "Un niño pequeñito de ocho años",
+   "property": "does",
+   "value": "sube gateando al estrado y envía un beso con el diploma a su madre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p010",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "se adelanta a la mitad del estrado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p011",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "mira el cuadro de la Virgen y empieza a recitar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p012",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "recita a la Virgen los primeros versos de despedida",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p013",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "recita que sus compañeros se acordarán de la Virgen",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p015",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "da dos pasos al frente, con las manos en el pecho, y sigue recitando",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p016",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "recita su temor a la separación",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p017",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "mira al público y sigue recitando con tristeza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p018",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "recita que el mundo es un jardín con áspides",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p019",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "recita contra los hombres sin fe que traicionan a Dios y a la patria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p020",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "recita que otros causan el llanto de la Virgen",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p021",
+   "entity": "Un anciano general, abuelo de un alumno",
+   "property": "does",
+   "value": "grita con voz enérgica y alterada '¡Sí! ¡Sí!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p021",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "mueve la cabecita con tristeza, cruza las manos y sigue recitando",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p022",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "recita que no quiere ser como ellos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p023",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "recita que no quiere sucumbir ni que lloren por él",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p024",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "pregunta a la Madre si se olvidará de él",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p025",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "responde que la Madre siempre se acordará de él",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p026",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "promete recordar a la Madre hasta la muerte",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p027",
+   "entity": "Un niño blanco y rubio",
+   "property": "does",
+   "value": "pide a la Madre que no lo aparte de su regazo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p028",
+   "entity": "El rector",
+   "property": "does",
+   "value": "da la señal para que los niños corran a los brazos de sus padres",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p028",
+   "entity": "El niño que declamó los versos",
+   "property": "does",
+   "value": "sale solo por la galería, se sienta sobre un baúl con las iniciales F. L. y llora en silencio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p029",
+   "entity": "La señora gorda",
+   "property": "is at",
+   "value": "junto al niño solitario, de la mano de su chiquillo gordinflón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p029",
+   "entity": "Un chiquillo gordinflón",
+   "property": "does",
+   "value": "tira de las faldas de su madre y le habla al oído",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p030",
+   "entity": "Un chiquillo gordinflón",
+   "property": "does",
+   "value": "avisa a su madre de que Luján está llorando",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p031",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "pregunta al niño por qué llora y si no ha sacado premio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p032",
+   "entity": "El niño que declamó los versos",
+   "property": "does",
+   "value": "contesta mostrando sus premios con orgullo infantil",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p033",
+   "entity": "El niño que declamó los versos",
+   "property": "does",
+   "value": "cuenta sus premios: cinco y dos excelencias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p034",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "se extraña de que llore teniendo cinco premios",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p035",
+   "entity": "El niño que declamó los versos",
+   "property": "does",
+   "value": "baja la cabeza avergonzado y vuelve a llorar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p036",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "insiste en saber qué le pasa y si está malo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p037",
+   "entity": "El niño que declamó los versos",
+   "property": "does",
+   "value": "llora con los dientes apretados y el desconsuelo en la cara",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p038",
+   "entity": "El niño que declamó los versos",
+   "property": "does",
+   "value": "dice que está solo porque su mamá no ha venido y nadie ha visto sus premios",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p039",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "le acaricia la cabeza y lo aprieta contra su pecho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p040",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "lo consuela y pregunta cómo se llama su madre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p041",
+   "entity": "El niño que declamó los versos",
+   "property": "does",
+   "value": "responde que su madre es la condesa de Albornoz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p042",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "se vuelve bruscamente hacia una joven con ira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p042",
+   "entity": "Una joven que acompaña a la señora gorda",
+   "property": "is at",
+   "value": "junto a la señora gorda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p043",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "acusa a la madre del niño de escándalo: '¡Pícara madre!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p044",
+   "entity": "Una joven que acompaña a la señora gorda",
+   "property": "does",
+   "value": "la reprende mirando con inquietud al niño",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p045",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "lamenta la madre del niño y pide a Calixto que le dé el abrazo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p045",
+   "entity": "Calixto",
+   "property": "is at",
+   "value": "junto a su madre, que le habla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p046",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "estampa besos estrepitosos en las mejillas de su hijo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p047",
+   "entity": "El niño que declamó los versos",
+   "property": "does",
+   "value": "se enjuga los ojos y no se entera de nada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p047",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "vuelve a hablarle al niño",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p048",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "pide a su hijo que hable con el niño y le pregunta su nombre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p049",
+   "entity": "Paquito Luján",
+   "property": "does",
+   "value": "dice que se llama Paquito Luján",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p050",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "le dice que su madre le esperará y pide a Calixto que le dé una caja de dulces",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p051",
+   "entity": "Paquito Luján",
+   "property": "does",
+   "value": "rechaza la cajita de dulces que le alarga Calixto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p051",
+   "entity": "Calixto",
+   "property": "does",
+   "value": "le alarga la caja de dulces, no del todo contento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p052",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "le ofrece dos cajas, una para él y otra para sus hermanos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p053",
+   "entity": "Paquito Luján",
+   "property": "does",
+   "value": "dice que tiene una hermanita, Lilí",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p054",
+   "entity": "La señora gorda",
+   "property": "does",
+   "value": "le estampa dos besos en las mejillas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p054",
+   "entity": "Un lacayo de larga librea verde",
+   "property": "is at",
+   "value": "se acerca al grupo con el sombrero de copa en la mano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p055",
+   "entity": "Un lacayo de larga librea verde",
+   "property": "does",
+   "value": "avisa respetuosamente al señorito de que el coche espera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p056",
+   "entity": "Paquito Luján",
+   "property": "does",
+   "value": "se levanta de un salto, abraza a Calixto y va hacia la puerta sin entregar su envoltorio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p056",
+   "entity": "El rector",
+   "property": "does",
+   "value": "lo detiene en la verja y le habla al oído",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p056",
+   "entity": "Paquito Luján",
+   "property": "does",
+   "value": "besa la mano del rector",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p057",
+   "entity": "Paquito Luján",
+   "property": "does",
+   "value": "se pone colorado, llora y vuelve a besar la mano del rector",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p059",
+   "entity": "El rector",
+   "property": "does",
+   "value": "se despide repitiendo '¡Adiós!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p063",
+   "entity": "El rector",
+   "property": "does",
+   "value": "deja caer los brazos abatidos y entra en la capilla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p064",
+   "entity": "El rector",
+   "property": "does",
+   "value": "pregunta a la Virgen si se acordarán de ella",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p001",
+   "entity": "La duquesa de Bara",
+   "property": "is at",
+   "value": "tendida en una chaise-longue en el fumoir, con jaqueca y fumando un puro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p002",
+   "entity": "Pilar Balsano",
+   "property": "does",
+   "value": "fuma haciendo figuras con su cigarro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p002",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "chupa un entreacto que se resiste a tirar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p003",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "dice que el cigarro no tira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p004",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "bebe una tercera copita de whisky",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "La señora de López Moreno",
+   "property": "does",
+   "value": "chupa un cigarrito de papel y se ríe maternalmente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "Lucy",
+   "property": "does",
+   "value": "da chupadas al cigarro de Angelito Castropardo y tose",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "Angelito Castropardo",
+   "property": "does",
+   "value": "chupa su cigarro para dar ejemplo a Lucy",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p007",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "despacha una ración de brioche y disputa con don Casimiro Pantojas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p007",
+   "entity": "Don Casimiro Pantojas",
+   "property": "does",
+   "value": "discute con Leopoldina sobre el género del tranvía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p008",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "promete propagar 'la tranvía' y, enfadada, cambia de dictamen",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p008",
+   "entity": "Don Casimiro Pantojas",
+   "property": "does",
+   "value": "deja escapar el nombre de don Salustiano Olózaga",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p009",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "protesta: el tranvía es masculino y así se dirá",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "Fernando Gallarta",
+   "property": "does",
+   "value": "convienen en poner pantalones al tranvía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "Gorito Sardona",
+   "property": "does",
+   "value": "convienen en poner pantalones al tranvía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "convienen en poner pantalones al tranvía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p011",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "frunce el pliegue de la frente y mira la ceniza de su cigarro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p012",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "dice que Olózaga sostiene la situación y sin él la Restauración ya estaría planteada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p013",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "exclama lastimeramente, indignada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p014",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "lamenta la apoplejía y la pulmonía desperdiciadas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p015",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "sigue perorando sobre la política reaccionaria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p015",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "deja de atender al marqués para oír lo que pasa a sus espaldas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p015",
+   "entity": "María Valdivieso",
+   "property": "is at",
+   "value": "tras un caballete de terciopelo rojo, discutiendo con Paco Vélez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p015",
+   "entity": "Paco Vélez",
+   "property": "is at",
+   "value": "tras el caballete, discutiendo con María Valdivieso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p015",
+   "entity": "Lucy",
+   "property": "does",
+   "value": "escucha tras el caballete y pesca nombres de políticos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p016",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "exclama en francés que es una palabrota gorda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p017",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "levanta la voz y vuelve el rostro hacia el caballete",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p018",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "llama a María: el té se está enfriando",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p019",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "aparece y se sienta junto a Carmen Tagle, sofocada y airada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p019",
+   "entity": "Paco Vélez",
+   "property": "does",
+   "value": "sale por el otro lado del caballete y examina una lámpara de cobre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p019",
+   "entity": "Lucy",
+   "property": "does",
+   "value": "pregunta bajito a Angelito Castropardo si aquel señor es el marido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p020",
+   "entity": "Angelito Castropardo",
+   "property": "does",
+   "value": "se ríe a carcajadas de la pregunta de Lucy",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p021",
+   "entity": "Lucy",
+   "property": "does",
+   "value": "comenta que reñían de ese modo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p022",
+   "entity": "Angelito Castropardo",
+   "property": "does",
+   "value": "cuenta al oído de la duquesa la ocurrencia de Lucy",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p023",
+   "entity": "La señora de López Moreno",
+   "property": "is at",
+   "value": "lleva una colosal joya empedrada de brillantes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p023",
+   "entity": "Leopoldina Pastor",
+   "property": "is at",
+   "value": "lleva una joya de trapo en lo alto del sombrero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "dibuja un cuadro pavoroso de la situación política",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "Paco Vélez",
+   "property": "does",
+   "value": "con otros gomosos del Veloz pagó a tres saboyanitos para interrumpir la función",
+   "when": "antes del 18 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c02p026",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "acentúa los tintes pavorosos de su rostro y habla de carlistas y republicanos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p027",
+   "entity": "Robinsón (el marqués de Butrón)",
+   "property": "does",
+   "value": "predice a las damas un noventa y tres con horrores",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p029",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "cuenta que vio la guillotina de Luis XVI en Londres",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p029",
+   "entity": "La señora de López Moreno",
+   "property": "does",
+   "value": "se lleva la mano al gordo pescuezo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p029",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "suspira, saca un poco la lengua y pregunta si dolerá",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p032",
+   "entity": "Don Casimiro Panojas",
+   "property": "does",
+   "value": "sonríe, se aprieta el gaznate y rompe el rabo de un conejito de porcelana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p033",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "entra con paso de Diana cazadora, alta la cabeza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p034",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "besa a la duquesa, se quita un guante y bebe dos sorbos de té",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p035",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "pide un cigarro a Butrón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p036",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "anuncia que Currita ha sido nombrada camarera mayor de Palacio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p037",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "se sobresalta y se le quita la jaqueca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p041",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "supone que será alguna coronela de Alcolea",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p042",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "sugiere que será alguna burguesa distinguida",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p043",
+   "entity": "Gorito Sardona",
+   "property": "does",
+   "value": "sugiere a Miss Zaeo, artista ecuestre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p044",
+   "entity": "Paco Vélez",
+   "property": "does",
+   "value": "dice sin repulgos lo que piensa de la nueva camarera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p045",
+   "entity": "Paco Vélez",
+   "property": "does",
+   "value": "dice: 'Paca la alta... artiste anonyme'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p046",
+   "entity": "Angelito Castropardo",
+   "property": "does",
+   "value": "señala con gesto picaresco a la banquera y guiña un ojo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p046",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "responde subrayando las palabras, sin que la banquera entienda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p047",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "afirma que no es gorda de España, sino grande de España",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p048",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "se encoge de hombros y se muestra indignado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p049",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "exclama '¡Imposible!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p050",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "supone que será alguna grande de provincia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p051",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "dice que es grande de la corte y de la cepa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p052",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "se irgue amenazadora y grita '¿Aquí?'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p053",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "revuelve los ojos buscando a la nueva camarera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p055",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "pide a Paco Vélez que le llene la copa y se la vacía de un trago",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p055",
+   "entity": "Paco Vélez",
+   "property": "does",
+   "value": "llena de whisky la copa de Isabel Mazacán",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p056",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "suelta la noticia: Curra Albornoz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p057",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "se hunde de nuevo en su chaise-longue",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p058",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "dice que eso es un canard",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p059",
+   "entity": "Gorito Sardona",
+   "property": "does",
+   "value": "dice muy indignado que es un camelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p060",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "se enfurece y habla contrariada por el fiasco de su noticia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p060",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "disimula un repentino sobresalto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p061",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "dice que se pasma del pasmo de ellos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p062",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "replica que la camarera de la Cisterna sería una pifia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p063",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "dice que lo sabe de buena tinta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p064",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "la anima a decirlo sin miedo y pregunta si lo dijo García Gómez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p065",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "titubea y, sin ruborizarse, admite que lo dijo García Gómez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p066",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "repite que García Gómez se lo dijo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p067",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "replica impertérrita que no lo cree",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p068",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "interrumpe con sorna y cuenta que Currita solicitó el cargo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p069",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "sigue hablando y horroriza a todos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p070",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "dice que Currita se hace pagar caro: seis mil duros de sueldo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p072",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "dice que Currita también se ha sacado la Secretaría particular de don Amadeo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p073",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "ríe con sorna",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p074",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "dice que la Secretaría es para Juanito Velarde, consejero íntimo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p075",
+   "entity": "Pilar Balsano",
+   "property": "does",
+   "value": "se muestra muy sorprendida: no sabía nada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p076",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "reprocha a Pilar que siempre está en Belén con los pastores",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p077",
+   "entity": "Pilar Balsano",
+   "property": "does",
+   "value": "dice que veía mucho a Currita con Villamelón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p078",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "dice que el amigo de Villamelón es el consejero íntimo de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p079",
+   "entity": "La señora de López Moreno",
+   "property": "does",
+   "value": "dice muy satisfecha que Isabel crucifica a todo el mundo con gracia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p080",
+   "entity": "La señora de López Moreno",
+   "property": "does",
+   "value": "celebra la gracia con que Isabel crucifica a todos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p081",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "se molesta por el 'Isabel' familiar y responde recalcando el nombre de pila de la banquera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p082",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "asegura a doña Ramona que a nadie calumnia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p083",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "quiere replicar algo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p083",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "impone silencio extendiendo una mano enguantada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p084",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "dice que están jugando con fuego",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p085",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "lanza una mirada escrutadora a todos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p086",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "dice que todos tienen los mismos intereses y que escribió a la reina para desagraviar a Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p087",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "dice con un mohín que fue tiempo perdido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p088",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "dice que un partido en desgracia debe barrer para adentro; la reina le contestó que invitaría a Currita a Roma",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p089",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "replica que le gusta la salida y pregunta si quiere guardarlo tapadito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p090",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "dice que todo debe quedar entre ellos y que hablará con Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p094",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "dice en tono muy devoto que Currita quiere tiernamente a los niños de la Inclusa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p095",
+   "entity": "Gorito Sardona",
+   "property": "does",
+   "value": "dice en el mismo tono: 'Maternal'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p096",
+   "entity": "Lucy",
+   "property": "does",
+   "value": "ríe con sencillez candorosa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p096",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "repite con ademán de Neptuno pacificando los mares",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p097",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "pide juicio y que nadie se dé por entendido hasta que él hable",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p098",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "se desola: no renuncia al gustito de hacer rabiar a Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p101",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "intenta invocar su autoridad, pero ya es tarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p101",
+   "entity": "Una dama muy pequeñita, flaca",
+   "property": "does",
+   "value": "avanza por el salón vecino con menudos pasos y golpea el suelo con la sombrilla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p102",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "corre al piano, quita la colcha y toca el himno de doña María Victoria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p102",
+   "entity": "Gorito Sardona",
+   "property": "does",
+   "value": "se descubre ante la dama con una bandeja de té a modo de sombrero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p103",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se detiene en el dintel y responde al saludo con una reverencia de corte exagerada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "Fernando VII",
+   "property": "does",
+   "value": "saca de pila al niño en la colegiata de San Ildefonso",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "María Cristina",
+   "property": "does",
+   "value": "saca de pila al niño en la colegiata de San Ildefonso",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "Un niño que se llamó Fernando",
+   "property": "is at",
+   "value": "bautizado en la colegiata de San Ildefonso",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p003",
+   "entity": "Fernando VII",
+   "property": "does",
+   "value": "pone al recién nacido sobre sus rodillas, le abre la boca y le mete la nariz; se asusta y la retira",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p003",
+   "entity": "El tierno Villamelón",
+   "property": "is at",
+   "value": "sobre las rodillas de Fernando VII",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "Villamelón padre",
+   "property": "does",
+   "value": "llora de gozo",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "El conde de Alcudia",
+   "property": "does",
+   "value": "aconseja alimentar al niño con las vacas y cabras del hipopótamo de París",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "Fernando VII",
+   "property": "does",
+   "value": "opina que le den chuletas y lo destetén con aguardiente; envía un trinchante de oro",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p005",
+   "entity": "La reina",
+   "property": "does",
+   "value": "mete la punta de su dedo en la boca del niño",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p005",
+   "entity": "Don Tadeo Calomarde",
+   "property": "does",
+   "value": "mete su dedo manchado de tinta en la boca del niño",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p005",
+   "entity": "El niño Villamelón",
+   "property": "does",
+   "value": "aprieta con fuerza y hace chillar a Calomarde",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p006",
+   "entity": "Fernando VII",
+   "property": "does",
+   "value": "dice: 'Se conoce que no es tonto'",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p007",
+   "entity": "El niño Villamelón",
+   "property": "does",
+   "value": "habría recitado el Padrenuestro y una fabulita a los tres días de nacer",
+   "when": "a los tres días de nacer",
+   "account": "rumor de la corte, según se comenta en las escaleras"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "entra en la Academia de Artillería",
+   "when": "a los veinte años",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "marcha a la guerra de África a bordo de la escuadra del general Herrera",
+   "when": "1859",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "salta a tierra en Cabo Negro",
+   "when": "1859",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "huye a la chalupa y se refugia en el camarote de la Blanca",
+   "when": "1859",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Varios rifeños dispersos",
+   "property": "does",
+   "value": "disparan sus espingardas contra los exploradores",
+   "when": "1859",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "El general don Segundo Herrera",
+   "property": "does",
+   "value": "manda la escuadra",
+   "when": "1859",
+   "account": "story"
+  },
+  {
+   "para": "c03p011",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "pide su retiro y entra en Madrid triunfante",
+   "when": "después de 1859",
+   "account": "story"
+  },
+  {
+   "para": "c03p011",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "menciona por centésima vez el combate terro-naval durante la comida en Palacio",
+   "when": "un día de guardia",
+   "account": "story"
+  },
+  {
+   "para": "c03p011",
+   "entity": "La reina",
+   "property": "does",
+   "value": "le pide que varíe y diga navo-terrestre",
+   "when": "un día de guardia",
+   "account": "story"
+  },
+  {
+   "para": "c03p012",
+   "entity": "La reina",
+   "property": "does",
+   "value": "le dice: 'Mira, Villamelón; varía alguna vez'",
+   "when": "un día de guardia",
+   "account": "story"
+  },
+  {
+   "para": "c03p014",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "resuelve casarse a los treinta años",
+   "when": "a los treinta años",
+   "account": "story"
+  },
+  {
+   "para": "c03p015",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "elige esposa sin dificultad",
+   "when": "a los treinta años",
+   "account": "story"
+  },
+  {
+   "para": "c03p016",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "pide sin repugnancia la mano de una ilustre salvaje",
+   "when": "a los treinta años",
+   "account": "story"
+  },
+  {
+   "para": "c03p018",
+   "entity": "La condesa de Albornoz",
+   "property": "does",
+   "value": "acompaña a su marido en todas partes con monadas de niña tímida",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c03p018",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "abruma a su mujer con cariñosas atenciones",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c03p019",
+   "entity": "La condesa de Albornoz",
+   "property": "does",
+   "value": "tiene una niña y un niño",
+   "when": "después del matrimonio",
+   "account": "story"
+  },
+  {
+   "para": "c03p019",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "come y bebe con gran apetito, glotón y gastrónomo",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c03p020",
+   "entity": "La condesa de Albornoz",
+   "property": "does",
+   "value": "busca sobreponerse a todo el mundo y ser siempre la primera",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c03p022",
+   "entity": "Currita",
+   "property": "does",
+   "value": "va a casa de la duquesa de Bara",
+   "when": "aquella tarde",
+   "account": "story"
+  },
+  {
+   "para": "c03p023",
+   "entity": "La duquesa de Bara",
+   "property": "is at",
+   "value": "incorporada en su asiento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p023",
+   "entity": "Currita",
+   "property": "does",
+   "value": "llega hasta la duquesa saludando a derecha e izquierda al son del himno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p024",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice: '¡Gracias! ¡Gracias, amado pueblo!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p025",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "le devuelve los besos y dice: 'À tout seigneur, tout honneur!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p026",
+   "entity": "Currita",
+   "property": "does",
+   "value": "rechaza el té y pide una copita de whisky",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p026",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "le ofrece un cigarro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p027",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que el cigarro es paja y pide a Gorito uno más fuerte",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p028",
+   "entity": "Gorito Sardona",
+   "property": "does",
+   "value": "le da un veguero capaz de tumbar a un sargento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p028",
+   "entity": "Currita",
+   "property": "does",
+   "value": "lo enciende con una prosaica cerilla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p029",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "le pide que cuente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p030",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice entre dos chupadas que ya lo saben todo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p031",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "pregunta azorado si es cierto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p032",
+   "entity": "Currita",
+   "property": "does",
+   "value": "replica con énfasis: '¡Ciertísimo!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p033",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "levanta ambas manos al cielo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p033",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "pasea por la concurrencia una mirada de triunfo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p033",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "se irgue iracunda y exclama",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p034",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "le reprocha la frescura y pregunta si tiene valor de decirlo en su casa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p035",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se queda sorprendida y, con tonillo lastimero, pasea la mirada por el auditorio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p036",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta qué es lo que ellos saben",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p037",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "dice que Currita está nombrada camarera mayor de la Cisterna",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p038",
+   "entity": "Currita",
+   "property": "does",
+   "value": "casi se desmaya",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p039",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta, indignada, si lo han creído",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p040",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "suelta un resoplido y asegura que nadie ha dudado de su lealtad",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p041",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se queja con voz debilitada de las lenguas que tergiversan",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p042",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se enjuga una lágrima y deja ver la flor de lis y la pulsera de Isabel II",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p043",
+   "entity": "Currita",
+   "property": "does",
+   "value": "explica que el ministro de Ultramar propuso hacerle la oferta",
+   "when": "ayer en el consejillo",
+   "account": "story"
+  },
+  {
+   "para": "c03p043",
+   "entity": "El ministro de Ultramar",
+   "property": "does",
+   "value": "propone en el consejillo que le hagan la oferta a Currita",
+   "when": "ayer en el consejillo",
+   "account": "según Currita, en sus palabras"
+  },
+  {
+   "para": "c03p045",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "grita '¡Indecente!' y pregunta si el marido no le ha dado una estocada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p046",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que el pobre Fernandito tiene la culpa, con aire de esposa paciente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p046",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "se entendió con el presidente del Consejo y tuvieron una escena",
+   "when": "ayer",
+   "account": "según Currita, en sus palabras"
+  },
+  {
+   "para": "c03p046",
+   "entity": "El presidente del Consejo",
+   "property": "does",
+   "value": "fue en persona a hacerle la propuesta",
+   "when": "ayer",
+   "account": "según Currita, en sus palabras"
+  },
+  {
+   "para": "c03p047",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "hace una profunda señal de asentimiento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p047",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "se amansa del todo y quiere remediar su arranque",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p048",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "pregunta si podía creer otra cosa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p049",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "le besa la mano con gran cariño",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p050",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "dice que si fuera camarera merecería un grillete por la pulsera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p051",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice con naturalidad que la reina le regaló la pulsera el último día de su santo",
+   "when": "último día de su santo",
+   "account": "story"
+  },
+  {
+   "para": "c03p052",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "cuchichea muy impaciente al oído de Butrón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p053",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "llama embustera a Currita y dice que García Gómez le contó otra cosa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p053",
+   "entity": "García Gómez",
+   "property": "does",
+   "value": "dio cuenta en el consejillo del deseo de Currita, y se acordó el nombramiento",
+   "when": "ayer en el consejillo",
+   "account": "según Isabel Mazacán, lo que le contó ella"
+  },
+  {
+   "para": "c03p054",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "se apresura a proclamar su triunfo en voz alta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p055",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "dice que lo mismo le contó García Gómez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p056",
+   "entity": "Currita",
+   "property": "does",
+   "value": "da un par de chupadas a su cigarro y habla muy despacito a Isabel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p057",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que tiene su quejilla contra García Gómez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p057",
+   "entity": "García Gómez",
+   "property": "does",
+   "value": "registra toda la correspondencia que viene de París en el gabinete negro",
+   "when": "habitual",
+   "account": "según Currita, en sus palabras"
+  },
+  {
+   "para": "c03p060",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que la reina la invita a la primera comunión del príncipe Alfonso en Roma",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p061",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se queda mirando de hito en hito a Isabel Mazacán",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p061",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "se apresta a soltar una de sus crudezas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p061",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "se apresura a detenerla y la lleva al hueco de una ventana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p062",
+   "entity": "Currita",
+   "property": "does",
+   "value": "traza su itinerario: Bélgica con Fernandito a principios de julio y Marsella el 15 de octubre rumbo a Roma",
+   "when": "de julio a octubre",
+   "account": "story"
+  },
+  {
+   "para": "c03p064",
+   "entity": "Currita",
+   "property": "does",
+   "value": "describe con ingenuidad de colegiala una caricatura de los esposos Thiers",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p065",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que envió la caricatura por correo a mademoiselle Dosne",
+   "when": "antes",
+   "account": "story"
+  },
+  {
+   "para": "c03p065",
+   "entity": "El duque Decazes",
+   "property": "does",
+   "value": "le proporcionó un ejemplar de la caricatura",
+   "when": "antes",
+   "account": "según Currita, en sus palabras"
+  },
+  {
+   "para": "c03p066",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se enternece pensando en besar la sandalia del Santísimo Padre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p066",
+   "entity": "Carmen Tagle",
+   "property": "does",
+   "value": "dice que siempre ha mirado al Papa como a su abuelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p066",
+   "entity": "La señora de López Moreno",
+   "property": "does",
+   "value": "añade muy conmovida que le envía cada año una pipa de moscatel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p066",
+   "entity": "La duquesa de Bara",
+   "property": "does",
+   "value": "recuerda los atropellos de cinco días antes y se indigna",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p067",
+   "entity": "Don Casimiro Pantojas",
+   "property": "does",
+   "value": "escucha atentamente y destroza un conejito de porcelana y unos bulldogs de Bristol",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p068",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "concluye su aparte con Butrón, se disculpa de no acompañar a Currita y se marcha algo disgustada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p068",
+   "entity": "Currita",
+   "property": "does",
+   "value": "decide volverse a su casa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p068",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "se despide en el acto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p069",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta a Butrón si tiene coche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p070",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "responde que no tiene coche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p071",
+   "entity": "Currita",
+   "property": "does",
+   "value": "le ofrece llevarle en su berlina adonde quiera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p072",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "le pide que lo deje en la calle de Isabel la Católica, en la embajada alemana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p073",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que le coge de paso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p074",
+   "entity": "Currita",
+   "property": "does",
+   "value": "baja las escaleras apoyada en el brazo de Butrón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p075",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "no tiene todas consigo y duda de la versión de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p076",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "le pide categóricas explicaciones del hecho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p076",
+   "entity": "Currita",
+   "property": "does",
+   "value": "vuelve a abrir los ojos, espantada y ofendida, y repite la historia con protestas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p077",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice tales cosas y con tal acento que convence",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p077",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "se queda perplejo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p078",
+   "entity": "Currita",
+   "property": "does",
+   "value": "mira sorprendida a Butrón mientras la berlina avanza por la calle del Turco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p078",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "mira sorprendido a Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p078",
+   "entity": "El conserje de la Escuela de Ingenieros",
+   "property": "does",
+   "value": "cierra apresuradamente la puerta del edificio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p081",
+   "entity": "Tom Sickles",
+   "property": "does",
+   "value": "dirige los caballos a lo largo de la manifestación y se detiene frente al Veloz-Club",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p081",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "quiere volver atrás y salir por una bocacalle",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p082",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice con infantil alborozo que es muy divertido y ríe del jorobadito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p083",
+   "entity": "El gobernador civil de Madrid",
+   "property": "is at",
+   "value": "en su coche, detenido en la manifestación, camino de Palacio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p084",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "dice al oído de Currita que el gobernador los verá juntos y creerá que conspiran",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p085",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se asoma a la portezuela sin contestar al saludo del gobernador y se cubre el rostro con el pañuelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p086",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que la democracia huele mal",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p087",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se impacienta y, tirando del cordoncillo, saca la cabeza por la ventanilla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p088",
+   "entity": "Currita",
+   "property": "does",
+   "value": "grita a Tom: '¡Go on, Tom! ¡Run Through! ¡Carry them off!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p090",
+   "entity": "Tom Sickles",
+   "property": "does",
+   "value": "tira de las riendas y lanza los caballos a través de la turba hacia la calle de Peligros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p091",
+   "entity": "El jorobado que pedía reforma",
+   "property": "is at",
+   "value": "a punto de quedar entre los pies de los caballos y las ruedas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p092",
+   "entity": "El marqués de Butrón",
+   "property": "does",
+   "value": "echa a toda prisa las cortinillas para que no le vean",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p092",
+   "entity": "Currita",
+   "property": "does",
+   "value": "ríe como una loca y se asoma por el vidrio de la trasera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p092",
+   "entity": "Tom Sickles",
+   "property": "does",
+   "value": "hace terribles visajes, azuza los caballos y los para ante la embajada alemana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p093",
+   "entity": "Currita",
+   "property": "does",
+   "value": "sube a sus habitaciones por la escalera de servicio sin ser vista",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p093",
+   "entity": "Kate",
+   "property": "does",
+   "value": "acude al ruido de la campanilla; es la doncella inglesa de la señora",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p094",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta a Kate quién está con el señor",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p095",
+   "entity": "Kate",
+   "property": "does",
+   "value": "dice que el ministro de la Gobernación está con el señor",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p095",
+   "entity": "El ministro de la Gobernación",
+   "property": "is at",
+   "value": "con el señor, en la casa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p095",
+   "entity": "El duque de Bringas",
+   "property": "does",
+   "value": "juega al billar con don Juan Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p095",
+   "entity": "Don Juan Velarde",
+   "property": "does",
+   "value": "juega al billar con el duque de Bringas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p096",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pide a Kate que diga que no recibe a nadie: tiene jaqueca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p097",
+   "entity": "Kate",
+   "property": "does",
+   "value": "titubea y decide preguntar con timidez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p098",
+   "entity": "Kate",
+   "property": "does",
+   "value": "pregunta si tampoco recibe a don Juan Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p099",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que a nadie",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p100",
+   "entity": "Kate",
+   "property": "does",
+   "value": "insinúa con mucha delicadeza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p101",
+   "entity": "Kate",
+   "property": "does",
+   "value": "avisa de que el señorito vuelve hoy del colegio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p102",
+   "entity": "Currita",
+   "property": "does",
+   "value": "lamenta: '¡Pobre Paquito!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p103",
+   "entity": "Kate",
+   "property": "does",
+   "value": "dice que el señorito querrá ver a la señora",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p104",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que no, que se entretenga con Lilí, y que lo verá mañana",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

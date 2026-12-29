@@ -1,0 +1,46 @@
+{
+ "flags": [
+  {
+   "a": "c05p016",
+   "b": "c09p020",
+   "what": "Tock / perro de Kamschatka coat: blanco amarillento vs negro, both story",
+   "group": "kamschatka",
+   "sure": true
+  },
+  {
+   "a": "c09p020",
+   "b": "c09p045",
+   "what": "Perro de Kamschatka coat: negro vs amarillento, both story",
+   "group": "kamschatka",
+   "sure": true
+  },
+  {
+   "a": "c08p008",
+   "b": "c08p025",
+   "what": "Gobernador de Madrid's hands: long, dry and bony vs small and chubby, both story",
+   "group": "madrid",
+   "sure": true
+  },
+  {
+   "a": "c03p084",
+   "b": "c08p008",
+   "what": "Gobernador de Madrid: muy rollizo vs long, dry, bony hands (may be a different moment or holder)",
+   "group": "madrid",
+   "sure": false
+  },
+  {
+   "a": "c08p005",
+   "b": "c09p037",
+   "what": "Governor of Madrid named Martínez, but Martínez is a separate person the governor talks to",
+   "group": "madrid",
+   "sure": false
+  },
+  {
+   "a": "c13p066",
+   "b": "c17p069",
+   "what": "Matapuerca location: dehesa in Extremadura vs encinares in the province of Toledo",
+   "group": "matapuerca",
+   "sure": true
+  }
+ ]
+}

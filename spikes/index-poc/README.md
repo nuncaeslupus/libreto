@@ -1189,3 +1189,23 @@ the run-20 book (`run21/examiner-call.txt`). One judge file per call, then verif
 - Looking closer, most of those misses lack the clashing detail in the rows: the dead man's
   later scene was stored as "is a dandy", not as an act; the second row gives "her daughter"
   but no name. The next lever is extraction (what a row keeps), not the judge.
+
+### Acts layer (run 21, continued)
+
+`act-step.md` (Haiku, 7 calls of 2–3 chapters) adds one row per person shown present,
+acting or somewhere in each paragraph (`does` / `is at`): 1,845 rows on top of the two
+fact passes. Wording written after seeing the misses above: disclosed. Same judge, one file
+per call, then the verifier (`run21/acts/`):
+
+| | Run-20 seeds | Same-chapter seeds (run 21) | Traps |
+|-|-------------:|----------------------------:|------:|
+| Facts only (above) | 12/20 | 5/8 | 1 |
+| Facts + acts | 13/20 | 3/8 | 1 (same marked lie) |
+| Union of both | 15/20 | 5/8 | 1 |
+
+- Gains are the cases the layer was made for: a man dead and later seen acting, a retold
+  scene, a habit, a relative. Losses: the main character's group grows from 193 k to 367 k
+  characters in one judge file, and two same-chapter seeds drop out.
+- Net 16/28 vs 17/28: within the ±2 a single call varies. As a second pass (union) it adds
+  3 seeds for 7 Haiku and 12 Sonnet calls. Not adopted alone; worth it only if the giant
+  group can be judged in parts without losing seeds (topic split above kept 22/25).
