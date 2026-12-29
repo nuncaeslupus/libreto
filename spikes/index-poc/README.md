@@ -585,4 +585,5 @@ lists every stated and implied fact in 40 random passages (951 facts), each with
 label; a blind grader checks each against the stored index. The sparse layer missed 59 %
 (implicit 67 %). The dense prompt with an implicit section (`claims-step-implicit.md`,
 inferred facts marked) cuts that to 23 % (implicit 38 %). Causes, ellipsis and
-rhetorical questions stay the hardest.
+rhetorical questions stay the hardest for the small model; the large model on 4 chapters
+misses 7 % (implicit 15 %).

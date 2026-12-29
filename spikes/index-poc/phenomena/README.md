@@ -64,7 +64,19 @@ Reading:
   a small model reading one chapter.
 - Cost: like the dense layer of round 7, several times the claims of the sparse layer.
 
+**Small or large model?** The same prompt with the larger model on the 4 chapters with
+the most implicit misses (411 facts, `implicit/sonnet/`):
+
+| Claims by | Missing, all | Missing, implicit 158 | Missing, hard devices 84 |
+|-----------|--------------|-----------------------|--------------------------|
+| sparse layer | 53 % | 63 % | 69 % |
+| small model, implicit prompt | 21 % | 41 % | 46 % |
+| large model, implicit prompt | 7 % | 15 % | 18 % |
+
+Hard devices: causes, ellipsis, rhetorical questions, inference from context, implicature,
+implication, irony. The rest is mostly a model limit, not a prompt limit. The large model
+costs more per chapter, so a mix is worth testing: the small model for the dense layer, the
+large one for an implicit pass only.
+
 Next:
-- Try the implicit section with the larger model on a few chapters, to see whether the
-  rest is a model limit or a prompt limit.
 - Give the hard devices trap passages, then run the contradiction tests with these claims.
