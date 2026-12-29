@@ -1,0 +1,708 @@
+{
+ "facts": [
+  {
+   "para": "c04p001",
+   "entity": "estatuas de la escalera y el vestíbulo",
+   "property": "material y función",
+   "value": "cuatro grandes estatuas desnudas de mármol blanco que sostienen candelabros de bronce con seis mecheros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p001",
+   "entity": "oso de Noruega al pie de la escalera",
+   "property": "qué es y qué hace",
+   "value": "oso sentado sobre sus patas traseras que presenta una bandeja de plata para las tarjetas de visita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p001",
+   "entity": "oso de Noruega al pie de la escalera",
+   "property": "origen",
+   "value": "capricho del príncipe de Gales que Currita vio en Sandringham y copió a costa de dinero",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p002",
+   "entity": "Lilí",
+   "property": "parentesco con Paquito",
+   "value": "hermanita de Paquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p002",
+   "entity": "premios de Paquito",
+   "property": "estado",
+   "value": "los lleva muy agarrados en el carruaje",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "empleados del resguardo",
+   "property": "acción",
+   "value": "detienen el coche al entrar en Madrid y lo registran de arriba abajo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "balcones de la casa",
+   "property": "estado",
+   "value": "todos cerrados, sin nadie asomado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "padre, madre y Lilí de Paquito",
+   "property": "dónde estarían",
+   "value": "esperando en algún balcón",
+   "when": "scene",
+   "account": "Paquito imagina"
+  },
+  {
+   "para": "c04p003",
+   "entity": "escalera de la casa",
+   "property": "descripción",
+   "value": "ancha y alfombrada, vacía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "don Joselito",
+   "property": "qué es",
+   "value": "enano de poco más de un metro, muy feo y bien proporcionado, vestido de etiqueta con corbata blanca y zapato con hebilla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "don Joselito",
+   "property": "sueldo",
+   "value": "siete mil reales de sueldo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "don Joselito",
+   "property": "función en la casa",
+   "value": "anunciar las visitas (única obligación)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "Roby",
+   "property": "qué fue",
+   "value": "enano famoso presentado en la mesa del rey de Sajonia dentro de un pastel de venado",
+   "when": "historical",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "oso de Noruega",
+   "property": "nombre en casa",
+   "value": "Bruin",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p004",
+   "entity": "condesa (Currita)",
+   "property": "estado esa noche",
+   "value": "se ha acostado media hora antes con una espantosa jaqueca",
+   "when": "that evening",
+   "account": "Don Joselito dice a Paquito"
+  },
+  {
+   "para": "c04p004",
+   "entity": "Paquito",
+   "property": "color de ojos",
+   "value": "azules",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p005",
+   "entity": "Villamelón",
+   "property": "relación con Paquito",
+   "value": "padre de Paquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p005",
+   "entity": "Villamelón",
+   "property": "dónde y qué hace",
+   "value": "repantigado en una butaca, hablando en secreto con el ministro de la Gobernación",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p008",
+   "entity": "Germán",
+   "property": "encargo",
+   "value": "llevar a Paquito al circo esa noche",
+   "when": "that evening",
+   "account": "Villamelón dice a Paquito"
+  },
+  {
+   "para": "c04p009",
+   "entity": "dos pesetas",
+   "property": "origen",
+   "value": "sacadas del bolsillo del chaleco de Villamelón y dadas a Paquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p010",
+   "entity": "dos pesetas",
+   "property": "paradero",
+   "value": "arrojadas por Paquito dentro de la boca de una figura japonesa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p010",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "título",
+   "value": "condesa de Albornoz",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p010",
+   "entity": "la Nursery",
+   "property": "origen",
+   "value": "importada de Inglaterra por la condesa de Albornoz para sus hijos",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p011",
+   "entity": "Nursery",
+   "property": "definición",
+   "value": "departamento especial de Inglaterra donde viven los niños con sus criados, completamente aislados del resto de la familia",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p012",
+   "entity": "piano del fondo de la galería",
+   "property": "estado y uso",
+   "value": "destemplado, toca ejercicios de Hanon",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p015",
+   "entity": "Lilí",
+   "property": "edad",
+   "value": "nueve años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p015",
+   "entity": "Lilí",
+   "property": "pelo",
+   "value": "bucles de oro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p015",
+   "entity": "Paquito",
+   "property": "pelo",
+   "value": "bucles de oro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p015",
+   "entity": "Lilí",
+   "property": "dónde estaba",
+   "value": "sentada al piano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p020",
+   "entity": "premios de Paquito",
+   "property": "cuántos",
+   "value": "cinco premios y dos excelencias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p022",
+   "entity": "Pepito Vargas",
+   "property": "su mamá",
+   "value": "pone los premios de Pepito en un marco",
+   "when": "scene",
+   "account": "Paquito repite a Lilí lo que dice Pepito Vargas"
+  },
+  {
+   "para": "c04p022",
+   "entity": "Currita",
+   "property": "relación con Paquito",
+   "value": "madre de Paquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p022",
+   "entity": "Currita",
+   "property": "reacción ante los versos",
+   "value": "le dio un beso delante de todos tras oírle recitar versos a la Virgen",
+   "when": "earlier that day",
+   "account": "Paquito cuenta a Lilí"
+  },
+  {
+   "para": "c04p024",
+   "entity": "uno de los premios de Paquito",
+   "property": "materia",
+   "value": "Aritmética",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p025",
+   "entity": "Miss (institutriz inglesa)",
+   "property": "rasgos",
+   "value": "rostro encarnado, característico, británico; brazo largo y hombro puntiagudo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p025",
+   "entity": "Miss (institutriz inglesa)",
+   "property": "función",
+   "value": "vigila la lección de piano de Lilí",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p028",
+   "entity": "Lilí",
+   "property": "obligación",
+   "value": "estudiar la lección de piano hasta las ocho",
+   "when": "scene",
+   "account": "Miss dice a Lilí"
+  },
+  {
+   "para": "c04p030",
+   "entity": "cama de Paquito en la Nursery",
+   "property": "color",
+   "value": "blanca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p030",
+   "entity": "Paquito",
+   "property": "estado al dormirse",
+   "value": "vestido, con sus premios en la mano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p031",
+   "entity": "Villamelón",
+   "property": "edad",
+   "value": "más de cuarenta años",
+   "when": "at that time",
+   "account": "story"
+  },
+  {
+   "para": "c04p031",
+   "entity": "Villamelón",
+   "property": "nariz",
+   "value": "encarnada y algo granujienta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p031",
+   "entity": "Villamelón",
+   "property": "pelo",
+   "value": "escasa cabellera partida por una raya hasta el cogote, que forma dos cuernecitos sobre las orejas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p031",
+   "entity": "Villamelón",
+   "property": "parecido",
+   "value": "con el enano 'El Primo' de Felipe IV, retratado por Velázquez y grabado por Goya",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p032",
+   "entity": "Juan Antonio Martínez",
+   "property": "cargo",
+   "value": "ministro de la Gobernación",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p034",
+   "entity": "Martínez",
+   "property": "estómago",
+   "value": "indigestión tras indigestión; creyó por un momento estar envenenado por el pâté foie-gras de Palacio",
+   "when": "recent",
+   "account": "Martínez cree por un momento"
+  },
+  {
+   "para": "c04p034",
+   "entity": "Martínez",
+   "property": "infancia",
+   "value": "rompía sus primeros calzones entre los pilletes de una playa de la costa asturiana",
+   "when": "as a child",
+   "account": "story"
+  },
+  {
+   "para": "c04p035",
+   "entity": "Martínez",
+   "property": "creencia",
+   "value": "principio de Addison: las mesas a la moda esconden enfermedades bajo cada servilleta",
+   "when": "since then",
+   "account": "Martínez lo toma por artículo de fe"
+  },
+  {
+   "para": "c04p036",
+   "entity": "dos pasteles de Villamelón",
+   "property": "contenido",
+   "value": "uno de ratas y otro de erizos y ardillas, servidos sin decir qué contienen",
+   "when": "el jueves próximo",
+   "account": "Villamelón planea"
+  },
+  {
+   "para": "c04p038",
+   "entity": "cocina de Villamelón",
+   "property": "tipo",
+   "value": "'cocina eléctrica', lo mejor de lo mejor",
+   "when": "scene",
+   "account": "Villamelón dice"
+  },
+  {
+   "para": "c04p041",
+   "entity": "príncipe Orloff",
+   "property": "rasgos",
+   "value": "ojo tuerto y brazo manco",
+   "when": "scene",
+   "account": "Villamelón cuenta"
+  },
+  {
+   "para": "c04p041",
+   "entity": "Villamelón",
+   "property": "jurado",
+   "value": "fue del jurado de un concurso público de cocineros en la embajada rusa de París, donde probaron 140 platos",
+   "when": "in the past",
+   "account": "Villamelón cuenta"
+  },
+  {
+   "para": "c04p041",
+   "entity": "madre de Villamelón",
+   "property": "dicho",
+   "value": "'Tripa llena, alaba a Dios'",
+   "when": "always",
+   "account": "Villamelón cita a su madre"
+  },
+  {
+   "para": "c04p043",
+   "entity": "Villamelón",
+   "property": "costumbre",
+   "value": "nombra de continuo a su madre, siempre como 'santa madre'",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p044",
+   "entity": "duque de Bringas y Juanito Velarde",
+   "property": "situación",
+   "value": "acaban de terminar su partida de billar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p044",
+   "entity": "condesa (Currita)",
+   "property": "asistencia a la comida",
+   "value": "no asistirá: ha tomado un consommé en sus habitaciones y se ha acostado con fuerte jaqueca",
+   "when": "scene",
+   "account": "un criado anuncia a los invitados"
+  },
+  {
+   "para": "c04p045",
+   "entity": "Villamelón",
+   "property": "relación con la condesa",
+   "value": "caro esposo de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p045",
+   "entity": "Villamelón",
+   "property": "hazaña",
+   "value": "héroe del combate navo-terrestre de Cabo Negro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p045",
+   "entity": "trinchante de Villamelón",
+   "property": "material y origen",
+   "value": "de oro macizo, regalo de Fernando VII, que usó toda su vida",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p045",
+   "entity": "ministro de la Gobernación",
+   "property": "motivo de su presencia",
+   "value": "vino por algo que la ausencia de Currita le frustró",
+   "when": "scene",
+   "account": "narrador sugiere"
+  },
+  {
+   "para": "c04p045",
+   "entity": "nombramiento de camarera mayor",
+   "property": "estado",
+   "value": "empieza a mover la cola",
+   "when": "scene",
+   "account": "narrador; Butrón lo teme"
+  },
+  {
+   "para": "c04p046",
+   "entity": "figura del boudoir",
+   "property": "material y función",
+   "value": "hombre desnudo de tamaño natural tallado en ébano que sostiene una lámpara",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p046",
+   "entity": "Currita",
+   "property": "lugar",
+   "value": "sentada ante un pequeño secrétaire muy bajo en el boudoir",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p047",
+   "entity": "frase escrita por Currita",
+   "property": "texto",
+   "value": "¡Qué animal más hermoso es el hombre!",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p047",
+   "entity": "letra habitual de Currita",
+   "property": "estilo",
+   "value": "inglesa elegante, fina y corrida",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p047",
+   "entity": "Currita",
+   "property": "copia en otras letras",
+   "value": "letras rechonchas y apretadas, perfiles largos y finos, y 'patitas de mosca' enlazadas en cadeneta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p048",
+   "entity": "letra de 'patitas de mosca'",
+   "property": "relación con su letra habitual",
+   "value": "sin el más remoto parecido con su letra ordinaria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p048",
+   "entity": "carta de Currita",
+   "property": "papel y sobre",
+   "value": "papel sencillo, sin timbre ni inicial; sobre dirigido 'Excmo. Sr. Gobernador civil de Madrid'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p050",
+   "entity": "sello de la carta",
+   "property": "imagen",
+   "value": "busto del rey don Amadeo, colocado con la cabeza hacia abajo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p051",
+   "entity": "Currita",
+   "property": "ropa para salir",
+   "value": "falda de lana negra modesta y mantilla muy usada; el velo le oculta parte del rostro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p051",
+   "entity": "Currita",
+   "property": "lo que lleva",
+   "value": "bujía encendida en palmatoria de plata y una llave de gran tamaño",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p051",
+   "entity": "hora de la salida",
+   "property": "hora",
+   "value": "las once y media",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p052",
+   "entity": "Kate",
+   "property": "función",
+   "value": "doncella inglesa; su cuarto está al fin del pasadizo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p052",
+   "entity": "pasadizo de las habitaciones de Currita",
+   "property": "extremos",
+   "value": "un extremo da al cuarto de Kate; el otro, a una estrecha escalerilla que baja a un jardín reducido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p052",
+   "entity": "puertecita del jardín",
+   "property": "situación",
+   "value": "abierta en la tapia a espaldas del palacio, detrás de un pequeño invernadero, con salida a la calle",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p052",
+   "entity": "escapatorias nocturnas de Currita",
+   "property": "frecuencia",
+   "value": "no es la primera",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c04p052",
+   "entity": "habitaciones de Currita",
+   "property": "aislamiento",
+   "value": "cerradas las puertas, quedan aisladas y en comunicación directa con la calle",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p053",
+   "entity": "plaza junto al jardín",
+   "property": "estado",
+   "value": "solitaria, entre solares en construcción, con algunos faroles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p053",
+   "entity": "tienda de ultramarinos",
+   "property": "situación",
+   "value": "en la esquina próxima",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p054",
+   "entity": "Currita",
+   "property": "costumbre",
+   "value": "tan raras veces baja de su carruaje",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p054",
+   "entity": "carta de Currita",
+   "property": "destino",
+   "value": "depositada en el buzón de la Casa de Correos, calle de Carretas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p054",
+   "entity": "sobre de la carta",
+   "property": "sello",
+   "value": "lleva estampada la corona condal",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p055",
+   "entity": "viejo de aspecto decente",
+   "property": "lo que cree de Currita",
+   "value": "la toma por una pobre vergonzante",
+   "when": "scene",
+   "account": "el viejo lo cree"
+  },
+  {
+   "para": "c04p055",
+   "entity": "moneda del viejo",
+   "property": "valor",
+   "value": "cinco céntimos, una 'perra chica'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p057",
+   "entity": "Currita",
+   "property": "respuesta",
+   "value": "'¡Dios se lo pague!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p059",
+   "entity": "Paquito",
+   "property": "dónde despierta",
+   "value": "en la Nursery, entumecido por el fresco de la madrugada y aterrado por la oscuridad",
+   "when": "three hours later",
+   "account": "story"
+  },
+  {
+   "para": "c04p059",
+   "entity": "criados de Paquito",
+   "property": "número",
+   "value": "diecisiete criados dedicados a su servicio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p059",
+   "entity": "Lilí",
+   "property": "edad",
+   "value": "doce años cumplidos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p059",
+   "entity": "Lilí",
+   "property": "dónde duerme",
+   "value": "a pocos pasos de la Nursery",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

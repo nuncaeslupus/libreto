@@ -1,0 +1,46 @@
+{
+ "flags": [
+  {
+   "a": "c09p023",
+   "b": "c16p051",
+   "what": "Diógenes drinks gin (scene) vs has not tasted a drop of liquor in all his life, both story",
+   "sure": true,
+   "group": "main character · Vicios y aficiones"
+  },
+  {
+   "a": "c17p112",
+   "b": "c16p051",
+   "what": "Diógenes stopped drinking for three days and relapsed vs never tasted liquor in his life, both story",
+   "sure": true,
+   "group": "main character · Vicios y aficiones"
+  },
+  {
+   "a": "c05p074",
+   "b": "c08p007",
+   "what": "Currita's requested salary: six thousand duros (Martínez citing the minister) vs ten thousand duros (story)",
+   "sure": false,
+   "group": "main character · Dinero, deudas y propiedad"
+  },
+  {
+   "a": "c12p013",
+   "b": "c19p009",
+   "what": "Jacobo's debt: 150,000 duros at 15% vs 300,000 duros at 15%; only elapsed time could explain the doubling",
+   "sure": false,
+   "group": "main character · Dinero, deudas y propiedad"
+  },
+  {
+   "a": "c14p018",
+   "b": "c19p009",
+   "what": "Jacobo's debt: three million (reales, = 150,000 duros) at 15% vs 300,000 duros at 15%",
+   "sure": false,
+   "group": "main character · Dinero, deudas y propiedad"
+  },
+  {
+   "a": "c17p069",
+   "b": "c17p069",
+   "what": "Direction of the piquillos debt: the duquesa de Bara owes López Moreno vs López Moreno owes the duquesa de Bara (the two rows of this paragraph)",
+   "sure": false,
+   "group": "main character · Dinero, deudas y propiedad"
+  }
+ ]
+}

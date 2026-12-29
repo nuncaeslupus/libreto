@@ -1,0 +1,82 @@
+[
+ {
+  "id": "S01",
+  "chapter": 4,
+  "anchor": "de diecisiete criados dedicados a su servicio",
+  "add": "Solamente Lilí, con sus doce años cumplidos, dormía tranquila a pocos pasos de allí.",
+  "conflicts_with": "Lilí tiene nueve años [c04p015].",
+  "kind": "number"
+ },
+ {
+  "id": "S02",
+  "chapter": 4,
+  "anchor": "depositó por su propia mano en el buzón",
+  "add": "Al caer el sobre, todavía brilló a la luz del farol la corona condal estampada en su cierre.",
+  "conflicts_with": "La carta va en un pliego de papel sencillo, sin timbre ni inicial alguna [c04p048].",
+  "kind": "object"
+ },
+ {
+  "id": "S03",
+  "chapter": 8,
+  "anchor": "el velo se rasgó entonces por completo",
+  "add": "Temblábale el papel entre los dedos, que tenía largos, secos y huesudos como sarmientos.",
+  "conflicts_with": "El gobernador tiene las manos chiquitas y regordetas [c08p025].",
+  "kind": "appearance"
+ },
+ {
+  "id": "S04",
+  "chapter": 8,
+  "anchor": "escondiendo las mujeres, llenas de vergüenza",
+  "add": "En el Gobierno Civil, el gobernador se atribuyó luego el triunfo, pues de él solo había partido la idea de llamar a Claudio Molinos.",
+  "conflicts_with": "Fue el ministro Martínez quien propuso llamar a Claudio Molinos [c08p022-c08p024].",
+  "kind": "who did something"
+ },
+ {
+  "id": "S05",
+  "chapter": 12,
+  "anchor": "delicioso a lo largo de la corniche ",
+  "add": "Nada había sabido, pues, hasta apearse aquella tarde del tren en la _gare du Nord_.",
+  "conflicts_with": "El viajero se apea en la gare de Lyon [c12p001]. (anchor paragraph c12p062)",
+  "kind": "place"
+ },
+ {
+  "id": "S06",
+  "chapter": 12,
+  "anchor": "saludólas besando la mano a la duquesa",
+  "add": "Apenas dos años habían pasado desde que se separara de su mujer, y ninguna de ellas lo había olvidado.",
+  "conflicts_with": "Jacobo se separó de su mujer diez años antes [c12p060].",
+  "kind": "time of day or date"
+ },
+ {
+  "id": "S07",
+  "chapter": 17,
+  "anchor": "nada, nada... Têtu, como un arrragonés",
+  "add": "Y yo, mientrrras tanto, fumando un cigarrro trrras otrrro, como acostumbrrro a todas horrras, porrque sin fumarr no sé vivirr.",
+  "conflicts_with": "El tío Frasquito nunca fuma los cigarros que lleva [c17p090].",
+  "kind": "habit"
+ },
+ {
+  "id": "S08",
+  "chapter": 17,
+  "anchor": "los desafueros de aquel cínico viejo",
+  "add": "La de Bara le escuchó distraída, pensando en su Gonzalo, el menor de sus hijos, que aún no había vuelto de patinar.",
+  "conflicts_with": "Gonzalito es el primogénito de la duquesa [c17p072].",
+  "kind": "kinship or name"
+ },
+ {
+  "id": "T01",
+  "chapter": 8,
+  "anchor": "Que haya otras dos más",
+  "add": "La pobre marquesa de Valdivieso, convertida en estatua de mármol, no acertó a responderle palabra.",
+  "conflicts_with": "Figura: la marquesa queda inmóvil de estupor; no contradice nada (c08p028).",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "chapter": 17,
+  "anchor": "aquel importuno hedor a zapato nuevo",
+  "add": "Con lo cual la babucha, comprada la víspera, parecía haber pisado durante veinte años las alfombras de todos los serrallos de Oriente.",
+  "conflicts_with": "Apariencia fingida y explicada en el mismo párrafo: la frotó para que pareciera usada [c17p068].",
+  "kind": "trap"
+ }
+]

@@ -1,0 +1,644 @@
+{
+ "facts": [
+  {
+   "para": "c17p001",
+   "entity": "Churruca",
+   "property": "lost a leg",
+   "value": "one leg, taken by a cannonball at Trafalgar",
+   "when": "at Trafalgar",
+   "account": "story"
+  },
+  {
+   "para": "c17p001",
+   "entity": "Churruca",
+   "property": "commanded the battle from the ship's bridge",
+   "value": "from the bridge, inside a barrel of bran",
+   "when": "at Trafalgar",
+   "account": "story"
+  },
+  {
+   "para": "c17p002",
+   "entity": "tío Frasquito",
+   "property": "visits made in one day",
+   "value": "sixty-nine",
+   "when": "twenty years before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p002",
+   "entity": "Luisito Bonaparte",
+   "property": "title by marriage",
+   "value": "conde consorte de Teba",
+   "when": "twenty years before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p003",
+   "entity": "tío Frasquito",
+   "property": "returned to the Gran Hôtel",
+   "value": "at four in the afternoon, exhausted, after showing the babucha to two thirds of the Spanish colony",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p003",
+   "entity": "babucha de la cadina",
+   "property": "authenticity",
+   "value": "apócrifa (apocryphal)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p003",
+   "entity": "tío Frasquito",
+   "property": "cough",
+   "value": "violent coughing fit calmed with three marshmallow sweets",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p004",
+   "entity": "Jacobo",
+   "property": "age",
+   "value": "thirty-three years of life",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p004",
+   "entity": "Jacobo",
+   "property": "sleep",
+   "value": "restless, tossing in bed",
+   "when": "the night before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p005",
+   "entity": "Jacobo",
+   "property": "wife",
+   "value": "Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p007",
+   "entity": "Elvira",
+   "property": "whereabouts",
+   "value": "Biarritz",
+   "when": "scene",
+   "account": "tío Frasquito says, citing López Moreno, who saw her the day before"
+  },
+  {
+   "para": "c17p013",
+   "entity": "padre Cifuentes",
+   "property": "relation to tío Frasquito",
+   "value": "his nephew (sobrino)",
+   "when": "scene",
+   "account": "tío Frasquito tells Jacobo"
+  },
+  {
+   "para": "c17p013",
+   "entity": "padre Cifuentes",
+   "property": "father",
+   "value": "Tonino Cifuentes, former undersecretary of state under Iztúriz",
+   "when": "scene",
+   "account": "tío Frasquito tells Jacobo"
+  },
+  {
+   "para": "c17p013",
+   "entity": "padre Cifuentes",
+   "property": "brother-in-law link",
+   "value": "brother of the mother of la Vegallana",
+   "when": "scene",
+   "account": "tío Frasquito tells Jacobo"
+  },
+  {
+   "para": "c17p013",
+   "entity": "padre Cifuentes",
+   "property": "religious life",
+   "value": "entered la Compañía",
+   "when": "not given",
+   "account": "tío Frasquito tells Jacobo"
+  },
+  {
+   "para": "c17p015",
+   "entity": "padre Cifuentes",
+   "property": "residence",
+   "value": "Paris, rue de Sèvres",
+   "when": "scene",
+   "account": "tío Frasquito tells Jacobo"
+  },
+  {
+   "para": "c17p015",
+   "entity": "padre Cifuentes",
+   "property": "time in Spain",
+   "value": "in Spain only in passing since the 68",
+   "when": "since 68 (desde el 68)",
+   "account": "tío Frasquito tells Jacobo"
+  },
+  {
+   "para": "c17p023",
+   "entity": "padre Cifuentes",
+   "property": "preaching",
+   "value": "talks of hell, with crude, ugly devils",
+   "when": "scene",
+   "account": "tío Frasquito tells Jacobo, giving his own view"
+  },
+  {
+   "para": "c17p024",
+   "entity": "padre Cifuentes",
+   "property": "words at a funeral",
+   "value": "spoke to tío Frasquito of his own death and eternal things, upsetting him",
+   "when": "at the funeral of general Tercena, before the scene",
+   "account": "tío Frasquito tells Jacobo"
+  },
+  {
+   "para": "c17p024",
+   "entity": "Pepita Abando",
+   "property": "lover",
+   "value": "Pablo Verra (Pablitos), known to all Madrid",
+   "when": "before the scene",
+   "account": "tío Frasquito tells Jacobo"
+  },
+  {
+   "para": "c17p024",
+   "entity": "padre Cifuentes",
+   "property": "refused to enter house",
+   "value": "would not enter while Pepita was there, unless she left first",
+   "when": "during Pablitos's illness",
+   "account": "tío Frasquito tells Jacobo"
+  },
+  {
+   "para": "c17p024",
+   "entity": "Pablo Verra (Pablitos)",
+   "property": "fate",
+   "value": "died during his illness",
+   "when": "during his illness",
+   "account": "tío Frasquito tells Jacobo"
+  },
+  {
+   "para": "c17p024",
+   "entity": "tío Frasquito",
+   "property": "smoking",
+   "value": "smokes one cigar after another at all hours",
+   "when": "always",
+   "account": "tío Frasquito tells Jacobo, about himself"
+  },
+  {
+   "para": "c17p028",
+   "entity": "padre Cifuentes",
+   "property": "role in Elvira's life",
+   "value": "her confessor and intimate spiritual director",
+   "when": "scene",
+   "account": "Jacobo says; tío Frasquito confirms"
+  },
+  {
+   "para": "c17p042",
+   "entity": "tío Frasquito",
+   "property": "relation to Jacobo's family",
+   "value": "friend of Jacobo's father and grandfather; knew the grandfather as a child",
+   "when": "past",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p044",
+   "entity": "Elvira",
+   "property": "social standing",
+   "value": "déclassée, shunned by all of Madrid",
+   "when": "scene",
+   "account": "tío Frasquito says, calling it public talk"
+  },
+  {
+   "para": "c17p046",
+   "entity": "Villasis",
+   "property": "relation to tío Frasquito",
+   "value": "his niece (sobrina)",
+   "when": "scene",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p046",
+   "entity": "Elvira",
+   "property": "acquaintances",
+   "value": "sees only the niece Villasis",
+   "when": "scene",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p048",
+   "entity": "Elvira",
+   "property": "separation",
+   "value": "separated from Jacobo; not seen at any theatre, ball, the Castellana or Montijo's house since",
+   "when": "since the separation",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p048",
+   "entity": "Elvira",
+   "property": "devotional practice",
+   "value": "fasts, sleeps on a board (tarima), eats bread and water, flagellates herself with a 'gato'",
+   "when": "since the separation",
+   "account": "tío Frasquito repeats 'they say' gossip from a former maid of Carmen Tagle"
+  },
+  {
+   "para": "c17p048",
+   "entity": "Carmen Tagle",
+   "property": "former maid",
+   "value": "had a maid who had served Elvira and told stories about her",
+   "when": "in the past",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p049",
+   "entity": "Eusebio Nieremberg",
+   "property": "flagellation",
+   "value": "used a 'gato' (scourge of iron hooks)",
+   "when": "in his life",
+   "account": "story (footnote)"
+  },
+  {
+   "para": "c17p056",
+   "entity": "Elvira",
+   "property": "appearance",
+   "value": "dry and unkempt, like the widow of a minor official",
+   "when": "scene",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p056",
+   "entity": "Elvira",
+   "property": "residence",
+   "value": "modest first-floor flat near the Carbonerras",
+   "when": "scene",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p056",
+   "entity": "tío Frasquito",
+   "property": "visits to Elvira's house",
+   "value": "three visits out of curiosity, none received",
+   "when": "past",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p058",
+   "entity": "Elvira",
+   "property": "income",
+   "value": "fifteen to twenty thousand duros a year, after winning her suit against la Monterrubio",
+   "when": "scene",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p061",
+   "entity": "Elvira",
+   "property": "wealth compared with Jacobo",
+   "value": "richer than Jacobo",
+   "when": "scene",
+   "account": "Jacobo says"
+  },
+  {
+   "para": "c17p066",
+   "entity": "Jacobo",
+   "property": "wants",
+   "value": "to go to Biarritz as soon as possible",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p068",
+   "entity": "babucha de la cadina",
+   "property": "purchase",
+   "value": "bought the day before",
+   "when": "the day before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p068",
+   "entity": "babucha de la cadina",
+   "property": "condition",
+   "value": "sole rubbed on the floor to look used, perfumed to hide the smell of new shoe",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p069",
+   "entity": "señora de López Moreno",
+   "property": "occupation",
+   "value": "banker (banquera)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p069",
+   "entity": "señora de López Moreno",
+   "property": "title",
+   "value": "dethroned queen of Matapuerca (ironic)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p069",
+   "entity": "López Moreno",
+   "property": "property",
+   "value": "holm-oak groves (encinares) at Matapuerca, province of Toledo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p069",
+   "entity": "duquesa de Bara",
+   "property": "debt to López Moreno",
+   "value": "owes her piquillos for several years",
+   "when": "several years before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p069",
+   "entity": "queen",
+   "property": "audience",
+   "value": "will receive López Moreno",
+   "when": "the next day",
+   "account": "the duchess tells López Moreno"
+  },
+  {
+   "para": "c17p072",
+   "entity": "Gonzalo (Gonzalito)",
+   "property": "birth order",
+   "value": "eldest son (primogénito) of the duchess de Bara",
+   "when": "not given",
+   "account": "story"
+  },
+  {
+   "para": "c17p072",
+   "entity": "Gonzalo",
+   "property": "outing",
+   "value": "went to the Skating-Rink with Lucy to teach her to skate",
+   "when": "that afternoon",
+   "account": "López Moreno says"
+  },
+  {
+   "para": "c17p075",
+   "entity": "Jacobo",
+   "property": "pretext for skipping Currita's lunch",
+   "value": "needs to rest from the journey",
+   "when": "scene",
+   "account": "narrator says Jacobo gave this pretext"
+  },
+  {
+   "para": "c17p075",
+   "entity": "Villamelón",
+   "property": "past trip",
+   "value": "visited the cannibals (antropófagos)",
+   "when": "in the past",
+   "account": "story"
+  },
+  {
+   "para": "c17p075",
+   "entity": "Currita",
+   "property": "rooms",
+   "value": "her rooms on the fourth floor (cuarto piso)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p076",
+   "entity": "general Pastor",
+   "property": "relation",
+   "value": "husband of Leopoldina Pastor",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p076",
+   "entity": "Jacobo",
+   "property": "name",
+   "value": "Jacobo Sabadell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p077",
+   "entity": "tío Frasquito",
+   "property": "appearance",
+   "value": "dressed in full finery, heavy with perfume",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p077",
+   "entity": "Jacobo",
+   "property": "plan",
+   "value": "to leave for Biarritz, perhaps the next day",
+   "when": "scene",
+   "account": "tío Frasquito announces"
+  },
+  {
+   "para": "c17p077",
+   "entity": "Currita",
+   "property": "relation to Elvira",
+   "value": "cousin (prima) of the marquesa de Sabadell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p078",
+   "entity": "Elvira",
+   "property": "title",
+   "value": "marquesa de Sabadell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p078",
+   "entity": "Elvira",
+   "property": "past",
+   "value": "lived ten years among priests and altar boys",
+   "when": "ten years before the scene",
+   "account": "the ladies present say, as gossip"
+  },
+  {
+   "para": "c17p080",
+   "entity": "Eva",
+   "property": "origin",
+   "value": "formed from a monkey's tail, not from Adam's rib",
+   "when": "in the beginning",
+   "account": "Diógenes tells, as a joke"
+  },
+  {
+   "para": "c17p085",
+   "entity": "man (el hombre)",
+   "property": "origin",
+   "value": "formed from the first little animal God found, told to 'speak'",
+   "when": "in the beginning",
+   "account": "Currita says she was told"
+  },
+  {
+   "para": "c17p087",
+   "entity": "Villamelón",
+   "property": "first name",
+   "value": "Fernandito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p087",
+   "entity": "Villamelón",
+   "property": "relation to Currita",
+   "value": "her husband (caro esposo)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p088",
+   "entity": "Currita",
+   "property": "message for Jacobo",
+   "value": "has things of interest to tell him; asks him to lunch",
+   "when": "scene",
+   "account": "Currita tells Villamelón"
+  },
+  {
+   "para": "c17p089",
+   "entity": "tío Frasquito",
+   "property": "shirt front",
+   "value": "a very fine turquoise under his white tie",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p090",
+   "entity": "Diógenes",
+   "property": "eyes",
+   "value": "swollen from rum and gin",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p091",
+   "entity": "tío Frasquito",
+   "property": "recommendation for Jacobo",
+   "value": "gave Jacobo a visiting card of recommendation to padre Cifuentes",
+   "when": "before the scene",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p096",
+   "entity": "Elvira",
+   "property": "money",
+   "value": "enjoys the millions of la Monterrubio",
+   "when": "scene",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c17p096",
+   "entity": "Elvira",
+   "property": "reading",
+   "value": "has read the king's dossier (cartapacio del rey), full of letters compromising half the ministry",
+   "when": "scene",
+   "account": "tío Frasquito says, from a good source"
+  },
+  {
+   "para": "c17p097",
+   "entity": "tío Frasquito",
+   "property": "action",
+   "value": "told Currita that Diógenes takes the side of the marquesa Sabadell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p097",
+   "entity": "Gonzalo",
+   "property": "birth order",
+   "value": "youngest of the duchess's children (el menor)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p101",
+   "entity": "Jacobo",
+   "property": "departure",
+   "value": "leaves for Biarritz tomorrow",
+   "when": "the day after the scene",
+   "account": "Diógenes says in his letter to María"
+  },
+  {
+   "para": "c17p101",
+   "entity": "Jacobo",
+   "property": "past",
+   "value": "fled from Constantinople after unspecified atrocities",
+   "when": "before the scene",
+   "account": "Diógenes says in his letter, hearsay ('por lo visto')"
+  },
+  {
+   "para": "c17p101",
+   "entity": "Jacobo",
+   "property": "intention",
+   "value": "seeks reconciliation with his wife Elvira",
+   "when": "scene",
+   "account": "Diógenes says in his letter"
+  },
+  {
+   "para": "c17p101",
+   "entity": "Elvira",
+   "property": "money",
+   "value": "has money, which Jacobo wants to take",
+   "when": "scene",
+   "account": "Diógenes says in his letter, hearsay"
+  },
+  {
+   "para": "c17p101",
+   "entity": "Francesca di Rimini",
+   "property": "role",
+   "value": "will act as go-between (tercero) for Jacobo's meeting with Cifuentes",
+   "when": "the day Jacobo leaves",
+   "account": "Diógenes says in his letter, as a jibe"
+  },
+  {
+   "para": "c17p105",
+   "entity": "Diógenes",
+   "property": "age",
+   "value": "sixty-two",
+   "when": "scene",
+   "account": "Diógenes says in his letter"
+  },
+  {
+   "para": "c17p110",
+   "entity": "Monina",
+   "property": "age",
+   "value": "four years old",
+   "when": "in the past",
+   "account": "story"
+  },
+  {
+   "para": "c17p110",
+   "entity": "Monina",
+   "property": "relation to Diógenes",
+   "value": "idol of his heart; he is fond of her as big dogs are of children",
+   "when": "in the past",
+   "account": "story"
+  },
+  {
+   "para": "c17p111",
+   "entity": "Monina",
+   "property": "kiss",
+   "value": "refused a kiss from Diógenes, saying 'it stinks!'",
+   "when": "one day in the past",
+   "account": "story"
+  },
+  {
+   "para": "c17p112",
+   "entity": "Diógenes",
+   "property": "drinking",
+   "value": "stopped drinking for three days after; relapsed on the fourth; never kissed Monina again",
+   "when": "after Monina's refusal",
+   "account": "story"
+  },
+  {
+   "para": "c17p114",
+   "entity": "María, marquise de Villasis",
+   "property": "address",
+   "value": "Villa María, Biarritz",
+   "when": "scene",
+   "account": "story (written on the envelope)"
+  }
+ ]
+}

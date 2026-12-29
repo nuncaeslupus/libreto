@@ -1150,3 +1150,42 @@ Where the remaining misses sit (code check, no model):
   real manuscripts will need, but the tests cannot measure it yet;
 - so the judge is still the main loss; a second independent pass and the verifier remain the
   cheapest fix.
+
+### Clashes inside one chapter (run 21)
+
+`details.py` sent to the judge only groups with rows from two or more chapters. A group that
+lives in one chapter now goes too when its rows are at least 5 paragraphs apart (a writer
+can forget a page back). Cost: 86 → 100 groups, same number of judge files.
+
+Test: an independent examiner planted 8 same-chapter errors and 2 traps in four chapters of
+the run-20 book (`run21/examiner-call.txt`). One judge file per call, then verify:
+
+| | Same-chapter seeds (run 21) | Run-20 seeds, same files | Traps |
+|-|---------------------------:|-------------------------:|------:|
+| Judge as before | 5/8 | 12/20 | 1 (a marked lie read as story) |
+| Judge told to flag every doubtful pair | 5/8 | 13/20 | 1 |
+
+- 7 of the 8 seeds already had both sides in one group; most single-chapter facts belong to
+  people who appear in other chapters too, so their groups were judged before. The new rule
+  adds the rest at almost no cost.
+- Lowering the judge's bar (`run21/fact-judge-low.md`, wording written after seeing earlier
+  misses: disclosed) doubled the candidates (26 → 59) for +1 seed after the verifier (gains
+  two, loses one: within the ±2 a single call varies). One delegation doubt in
+  `flags-low/x21l-8.json` was merged into candidate C03 and never verified on its own.
+  A lower bar surfaced almost nothing new; the trials below point to missing details in the
+  rows as the main cause. Dropped.
+- Splitting the giant main-character group (1,551 rows) by meaning: one Haiku call put its
+  1,012 distinct properties into 30 topics, each row went to its topic's chunk (13 judge
+  files instead of 9). Both sides of 22 of the 25 seeds in that group still share a chunk,
+  but the judge found no seed the whole group had not given. Not adopted.
+- Why: the seeds missed with both sides grouped need a step of reasoning the rows do not
+  state: a man shown dead later seen smoking, a relative named differently in two places
+  where one row gives only "her daughter", a knowledge clash, an event retold, a habit
+  denied in other words; two had the clashing detail missing from the rows (extraction).
+  Smaller chunks do not help that.
+- Telling the judge to compare consequences too (`run21/consequences/fact-judge-cons.md`,
+  one paragraph added; wording written after seeing these misses: disclosed): 31 flags vs
+  28, the same seeds before verify on both books. No gain.
+- Looking closer, most of those misses lack the clashing detail in the rows: the dead man's
+  later scene was stored as "is a dandy", not as an act; the second row gives "her daughter"
+  but no name. The next lever is extraction (what a row keeps), not the judge.
