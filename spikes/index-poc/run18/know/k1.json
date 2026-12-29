@@ -1,0 +1,340 @@
+{
+ "rows": [
+  {
+   "para": "c01p014",
+   "kind": "private",
+   "event": "Evangelina confida a Epaminonda la paura di non dargli un figlio",
+   "knowers": [
+    "Evangelina",
+    "Epaminonda"
+   ],
+   "not": []
+  },
+  {
+   "para": "c01p026",
+   "kind": "private",
+   "event": "Evangelina confessa a Epaminonda di essere stata gelosa del figlio",
+   "knowers": [
+    "Evangelina",
+    "Epaminonda"
+   ],
+   "not": []
+  },
+  {
+   "para": "c01p028",
+   "kind": "private",
+   "event": "Evangelina dice di averlo guardato di nascosto, pensoso, e di credere che adori il figlio",
+   "knowers": [
+    "Evangelina"
+   ],
+   "not": [
+    "Epaminonda"
+   ]
+  },
+  {
+   "para": "c03p002",
+   "kind": "private",
+   "event": "Il portinaio e Epaminonda decidono di non svelare a Evangelina che il merlo si è ucciso con un ago",
+   "knowers": [
+    "Epaminonda",
+    "portinaio"
+   ],
+   "not": [
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c03p021",
+   "kind": "private",
+   "event": "Il medico dice in disparte a Epaminonda di dare lui la notizia alla moglie",
+   "knowers": [
+    "medico",
+    "Epaminonda"
+   ],
+   "not": [
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c03p025",
+   "kind": "private",
+   "event": "Epaminonda dice a Evangelina, scherzando, che la sua malattia si chiama Augusto",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": []
+  },
+  {
+   "para": "c04p010",
+   "kind": "shows",
+   "who": "Evangelina",
+   "event": "ricorda che il marito le ha detto in faccia che non la guarderà più quando avrà il figlio"
+  },
+  {
+   "para": "c04p012",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "riprende le parole di Evangelina: che le pareva di amarlo di più, ora che sono in due a volergli bene"
+  },
+  {
+   "para": "c04p016",
+   "kind": "private",
+   "event": "Epaminonda ed Evangelina si scambiano sguardi e tacciono davanti alla fantesca che porta il caffè",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": [
+    "fantesca"
+   ]
+  },
+  {
+   "para": "c04p019",
+   "kind": "private",
+   "event": "Evangelina dice alla fantesca di essere costipata, bugia che nasconde la gravidanza",
+   "knowers": [
+    "Evangelina",
+    "fantesca"
+   ],
+   "not": []
+  },
+  {
+   "para": "c04p020",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "riconosce che la storia della costipazione detta alla fantesca è una bugia"
+  },
+  {
+   "para": "c04p022",
+   "kind": "private",
+   "event": "Epaminonda ordina di tenere segreta la gravidanza, nemmeno il suocero deve saperla",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": [
+    "suocero"
+   ]
+  },
+  {
+   "para": "c04p024",
+   "kind": "private",
+   "event": "Epaminonda concede che il suocero sappia, ma lui solo",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina",
+    "suocero"
+   ],
+   "not": []
+  },
+  {
+   "para": "c06p007",
+   "kind": "private",
+   "event": "Evangelina, rimasta sola, si alza dal letto, riordina le stanze e vorrebbe una limonata",
+   "knowers": [
+    "Evangelina"
+   ],
+   "not": [
+    "Epaminonda"
+   ]
+  },
+  {
+   "para": "c06p022",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "chiede quali medici, sospettando che Evangelina abbia letto un libro di ostetricia"
+  },
+  {
+   "para": "c06p023",
+   "kind": "private",
+   "event": "Evangelina ha letto di nascosto il grosso libro di ostetricia salendo sullo scaleo",
+   "knowers": [
+    "Evangelina"
+   ],
+   "not": [
+    "Epaminonda"
+   ]
+  },
+  {
+   "para": "c06p024",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "ricorda il capitolo sui ferri ostetrici che gli aveva messo i brividi"
+  },
+  {
+   "para": "c06p025",
+   "kind": "private",
+   "event": "Evangelina cede il libro a Epaminonda, che lo chiude a chiave nella scrivania",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": []
+  },
+  {
+   "para": "c06p026",
+   "kind": "private",
+   "event": "Epaminonda ed Evangelina danno la notizia della gravidanza al suocero",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina",
+    "suocero"
+   ],
+   "not": []
+  },
+  {
+   "para": "c06p042",
+   "kind": "private",
+   "event": "Epaminonda tiene per sé il sospetto che i camicini siano troppo piccoli, senza dirlo a Evangelina",
+   "knowers": [
+    "Epaminonda"
+   ],
+   "not": [
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c06p043",
+   "kind": "private",
+   "event": "Epaminonda prova di nascosto un camicino sul puttino di gesso",
+   "knowers": [
+    "Epaminonda"
+   ],
+   "not": [
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c07p011",
+   "kind": "private",
+   "event": "Il medico fa uscire Epaminonda e il suocero dalla stanza del parto",
+   "knowers": [
+    "medico",
+    "levatrice",
+    "Evangelina"
+   ],
+   "not": [
+    "Epaminonda",
+    "suocero"
+   ]
+  },
+  {
+   "para": "c07p022",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "cerca il nido del fringuello visto sull'acacia e nota che è scomparso"
+  },
+  {
+   "para": "c07p023",
+   "kind": "private",
+   "event": "Il suocero, in strada, dice a Epaminonda: «Se non fosse un maschio!»",
+   "knowers": [
+    "suocero",
+    "Epaminonda"
+   ],
+   "not": []
+  },
+  {
+   "para": "c07p029",
+   "kind": "private",
+   "event": "Epaminonda e il suocero entrano senza che la portinaia sappia del parto",
+   "knowers": [
+    "Epaminonda",
+    "suocero"
+   ],
+   "not": [
+    "portinaia"
+   ]
+  },
+  {
+   "para": "c08p002",
+   "kind": "private",
+   "event": "Il suocero vuole andare da solo ad accertare il sesso, Epaminonda resta sull'uscio",
+   "knowers": [
+    "suocero",
+    "Epaminonda"
+   ],
+   "not": []
+  },
+  {
+   "para": "c08p003",
+   "kind": "private",
+   "event": "Il medico, dalla soglia, dice sottovoce a Epaminonda e al suocero che è un maschio",
+   "knowers": [
+    "medico",
+    "Epaminonda",
+    "suocero"
+   ],
+   "not": []
+  },
+  {
+   "para": "c08p009",
+   "kind": "private",
+   "event": "Evangelina, il medico e la signora Geltrude condividono un sorriso di complicità sul neonato",
+   "knowers": [
+    "Evangelina",
+    "medico",
+    "Geltrude"
+   ],
+   "not": [
+    "Epaminonda"
+   ]
+  },
+  {
+   "para": "c08p013",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "chiama il neonato «Augusto», il nome che aveva scherzato in camera della malata"
+  },
+  {
+   "para": "c08p036",
+   "kind": "private",
+   "event": "La signora Geltrude mostra a Epaminonda come dare da succhiare il poppatoio al neonato",
+   "knowers": [
+    "Geltrude",
+    "Epaminonda"
+   ],
+   "not": []
+  },
+  {
+   "para": "c08p041",
+   "kind": "shows",
+   "who": "suocero",
+   "event": "allude a chi abbia insegnato al nipote a succhiare così, cioè al genero che lo nutre"
+  },
+  {
+   "para": "c09p001",
+   "kind": "private",
+   "event": "Epaminonda tiene per sé l'ufficio di prima balia, contrastandolo al suocero",
+   "knowers": [
+    "Epaminonda"
+   ],
+   "not": [
+    "suocero"
+   ]
+  },
+  {
+   "para": "c09p049",
+   "kind": "shows",
+   "who": "Evangelina",
+   "event": "cita la lettera di Simplicia: è guarita ed è disposta a venire da Pavia a fare la madrina"
+  },
+  {
+   "para": "c10p013",
+   "kind": "private",
+   "event": "Il suocero, alla stazione, raccomanda a Epaminonda il nipote",
+   "knowers": [
+    "suocero",
+    "Epaminonda"
+   ],
+   "not": []
+  },
+  {
+   "para": "c10p021",
+   "kind": "shows",
+   "who": "suocero",
+   "event": "ripete di non dimenticare lo sciroppo di cicoria"
+  }
+ ]
+}

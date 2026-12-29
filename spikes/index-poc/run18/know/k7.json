@@ -1,0 +1,475 @@
+{
+ "rows": [
+  {
+   "para": "c61p010",
+   "kind": "private",
+   "event": "Epaminonda dice a Laurina che il dottor Lelli la vuol sposare",
+   "knowers": [
+    "Epaminonda",
+    "Laurina"
+   ],
+   "not": []
+  },
+  {
+   "para": "c61p009",
+   "kind": "shows",
+   "who": "Laurina",
+   "event": "arrossisce e protesta di non sapere nulla di Lelli"
+  },
+  {
+   "para": "c61p007",
+   "kind": "shows",
+   "who": "Laurina",
+   "event": "sa già di Lelli: al primo sguardo il padre capisce che non c'è nulla di nuovo da dirle"
+  },
+  {
+   "para": "c61p017",
+   "kind": "private",
+   "event": "Laurina e Lelli si scambiano uno sguardo: «per tutta la vita!»",
+   "knowers": [
+    "Laurina",
+    "Lelli"
+   ],
+   "not": []
+  },
+  {
+   "para": "c61p021",
+   "kind": "private",
+   "event": "Amalia dichiara di non aspettarsi la visita: scenetta combinata col marito",
+   "knowers": [
+    "Amalia",
+    "Cavaliere"
+   ],
+   "not": []
+  },
+  {
+   "para": "c61p027",
+   "kind": "private",
+   "event": "il Cavaliere ordina a Laurina di non andare a scuola e di tacere con tutti fino a primavera",
+   "knowers": [
+    "Cavaliere",
+    "Laurina"
+   ],
+   "not": []
+  },
+  {
+   "para": "c61p030",
+   "kind": "private",
+   "event": "gli amici sono informati di ogni cosa; chi ha parlato resta ignoto",
+   "knowers": [
+    "amici"
+   ],
+   "not": []
+  },
+  {
+   "para": "c61p031",
+   "kind": "shows",
+   "who": "De' Liberi",
+   "event": "si rallegra con Laurina e annuncia le sue nozze: mostra di sapere del fidanzamento"
+  },
+  {
+   "para": "c62p011",
+   "kind": "shows",
+   "who": "Cavaliere",
+   "event": "dice che è stato un buon pensiero avvertire gli amici di non venire alla stazione"
+  },
+  {
+   "para": "c62p012",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "conferma che avvertire gli amici è stato un buon pensiero"
+  },
+  {
+   "para": "c62p014",
+   "kind": "shows",
+   "who": "Evangelina",
+   "event": "conferma che avvertire gli amici è stato un buon pensiero"
+  },
+  {
+   "para": "c63p004",
+   "kind": "private",
+   "event": "la lettera di Laurina «Alla mia cara mamma» è sul suo scrittoio; la leggono Evangelina ed Epaminonda",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": []
+  },
+  {
+   "para": "c63p010",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "dice che l'ultimo pensiero della figlia era per la madre e il penultimo per il babbo, pur non essendo scritto"
+  },
+  {
+   "para": "c63p027",
+   "kind": "private",
+   "event": "Lelli racconta a Epaminonda le sue curiosità passate",
+   "knowers": [
+    "Lelli",
+    "Epaminonda"
+   ],
+   "not": [
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c63p027",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "ricorda la frase di De' Liberi sulle «curiosità contente dell'uomo maturo pel matrimonio»"
+  },
+  {
+   "para": "c63p033",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "lascia intendere che Lelli ha già bevuto la feccia della vita"
+  },
+  {
+   "para": "c63p052",
+   "kind": "private",
+   "event": "Epaminonda prende di nascosto il nastrino azzurro che Laurina portava al collo",
+   "knowers": [
+    "Epaminonda"
+   ],
+   "not": [
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c63p055",
+   "kind": "shows",
+   "who": "Cavaliere",
+   "event": "chiede se i due sospiravano in camera di Laurina, mostrando di sapere che c'erano stati"
+  },
+  {
+   "para": "c64p005",
+   "kind": "shows",
+   "who": "Cavaliere",
+   "event": "ricorda di aver fatto arrossire Evangelina alla stazione venticinque anni prima"
+  },
+  {
+   "para": "c64p005",
+   "kind": "shows",
+   "who": "Laurina",
+   "event": "dice di salutare il signor Paolo e che può tenersi la pezzuola di seta e il guanto che le ha rubati"
+  },
+  {
+   "para": "c64p008",
+   "kind": "shows",
+   "who": "Cavaliere",
+   "event": "ricorda che lo piantarono a Monza per venire a Milano"
+  },
+  {
+   "para": "c64p014",
+   "kind": "shows",
+   "who": "Cavaliere",
+   "event": "è scontento di notizie contraddittorie che arrivano da Pavia sui nipoti"
+  },
+  {
+   "para": "c65p009",
+   "kind": "private",
+   "event": "il professore di diritto canonico dice una parolina all'orecchio del professore di medicina legale",
+   "knowers": [
+    "professore di diritto canonico",
+    "professore di medicina legale"
+   ],
+   "not": []
+  },
+  {
+   "para": "c65p031",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "lascia intendere che Laurina aspetta un figlio: «quattro mesi e mezzo possono bastare»"
+  },
+  {
+   "para": "c66p018",
+   "kind": "private",
+   "event": "il Cavaliere chiede al medico di non dire ai ragazzi che è in fil di vita",
+   "knowers": [
+    "Cavaliere",
+    "medico",
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": [
+    "Augusto",
+    "Laurina"
+   ]
+  },
+  {
+   "para": "c66p021",
+   "kind": "private",
+   "event": "il medico dice a Epaminonda, sulla porta, che la cosa può diventare grave per l'età",
+   "knowers": [
+    "medico",
+    "Epaminonda"
+   ],
+   "not": [
+    "Evangelina",
+    "Cavaliere"
+   ]
+  },
+  {
+   "para": "c66p027",
+   "kind": "shows",
+   "who": "Cavaliere",
+   "event": "indovina che il medico ha detto che è spacciato"
+  },
+  {
+   "para": "c66p040",
+   "kind": "shows",
+   "who": "Cavaliere",
+   "event": "chiede a Laurina se è venuta a portargli la buona notizia"
+  },
+  {
+   "para": "c66p041",
+   "kind": "private",
+   "event": "Laurina sussurra all'orecchio del nonno la notizia, con il consenso del marito",
+   "knowers": [
+    "Laurina",
+    "Lelli",
+    "Cavaliere"
+   ],
+   "not": [
+    "Epaminonda",
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c66p047",
+   "kind": "private",
+   "event": "Laurina ammette ai genitori di aver ingannato il nonno",
+   "knowers": [
+    "Laurina",
+    "Epaminonda",
+    "Evangelina",
+    "Lelli"
+   ],
+   "not": [
+    "Cavaliere"
+   ]
+  },
+  {
+   "para": "c66p087",
+   "kind": "shows",
+   "who": "Cavaliere",
+   "event": "dice «Poveretta!» a Laurina, mostrando di sapere la sua situazione"
+  },
+  {
+   "para": "c66p088",
+   "kind": "shows",
+   "who": "Laurina",
+   "event": "dice che il nonno sa tutto"
+  },
+  {
+   "para": "c67p001",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "ricorda l'immagine del salvadanaio con cui il nonno nascondeva l'età"
+  },
+  {
+   "para": "c67p007",
+   "kind": "private",
+   "event": "i genitori non scrivono ad Augusto della malattia del nonno",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": [
+    "Augusto"
+   ]
+  },
+  {
+   "para": "c67p014",
+   "kind": "private",
+   "event": "Epaminonda scrive ad Augusto che il nonno è un po' ammalato",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": [
+    "Augusto"
+   ]
+  },
+  {
+   "para": "c67p020",
+   "kind": "shows",
+   "who": "Lelli",
+   "event": "dice che Augusto arriverà domani, prima dei giorni annunciati nella lettera"
+  },
+  {
+   "para": "c67p021",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "ricorda che Augusto aveva scritto che sarebbe arrivato fra otto giorni"
+  },
+  {
+   "para": "c67p025",
+   "kind": "private",
+   "event": "Augusto è tornato di nascosto e aspetta dietro l'uscio",
+   "knowers": [
+    "Augusto",
+    "Lelli"
+   ],
+   "not": [
+    "Epaminonda",
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c67p028",
+   "kind": "private",
+   "event": "la lettera di Laurina informa Augusto della malattia del nonno",
+   "knowers": [
+    "Laurina",
+    "Augusto"
+   ],
+   "not": [
+    "Epaminonda",
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c67p028",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "dice di aver indovinato tutto dalla lettera della sorella"
+  },
+  {
+   "para": "c68p008",
+   "kind": "private",
+   "event": "Epaminonda assiste al processo del figlio dal fondo della sala, senza farsi vedere da Augusto",
+   "knowers": [
+    "Epaminonda",
+    "usciere"
+   ],
+   "not": [
+    "Augusto"
+   ]
+  },
+  {
+   "para": "c69p005",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "ricorda parola per parola il discorso con cui Augusto lasciò libera Angela nel vano della finestra"
+  },
+  {
+   "para": "c69p012",
+   "kind": "private",
+   "event": "l'usciere dice a un caporale che Augusto vale più del padre, e Epaminonda lo sente dietro l'uscio",
+   "knowers": [
+    "usciere",
+    "caporale",
+    "Epaminonda"
+   ],
+   "not": []
+  },
+  {
+   "para": "c70p003",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "ricorda la prima idea di Evangelina su Augusto, quando lei compì vent'anni"
+  },
+  {
+   "para": "c70p004",
+   "kind": "shows",
+   "who": "Evangelina",
+   "event": "teme che il marito voglia battezzare il bambino Epaminonda"
+  },
+  {
+   "para": "c70p014",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "ricorda di aver trovato il dottor Lelli «troppo lungo»"
+  },
+  {
+   "para": "c70p017",
+   "kind": "private",
+   "event": "Lelli scrive ai suoceri una lettera piena di dubbi",
+   "knowers": [
+    "Lelli",
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": []
+  },
+  {
+   "para": "c70p019",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "cita la lettera di Lelli: «se... ma... però... potrebbe essere»"
+  },
+  {
+   "para": "c70p023",
+   "kind": "private",
+   "event": "Evangelina si asciuga di nascosto una lacrima",
+   "knowers": [
+    "Evangelina"
+   ],
+   "not": [
+    "Epaminonda"
+   ]
+  },
+  {
+   "para": "c70p025",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "indovina perché Evangelina piangeva, anche se lei non lo dice"
+  },
+  {
+   "para": "c70p033",
+   "kind": "private",
+   "event": "Epaminonda dice alla moglie che va in tribunale, ma tiene segreta la sua meta",
+   "knowers": [
+    "Epaminonda"
+   ],
+   "not": [
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c70p036",
+   "kind": "private",
+   "event": "Evangelina tiene segreta la sua meta",
+   "knowers": [
+    "Evangelina"
+   ],
+   "not": [
+    "Epaminonda"
+   ]
+  },
+  {
+   "para": "c70p045",
+   "kind": "private",
+   "event": "Epaminonda va al cimitero dopo aver detto alla moglie che andava in tribunale",
+   "knowers": [
+    "Epaminonda"
+   ],
+   "not": [
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c70p060",
+   "kind": "private",
+   "event": "Evangelina tiene segreto di essere arrivata in carrozza",
+   "knowers": [
+    "Evangelina"
+   ],
+   "not": [
+    "Epaminonda"
+   ]
+  },
+  {
+   "para": "c70p089",
+   "kind": "private",
+   "event": "Epaminonda scrive di nascosto a Laurina raccomandazioni per la gravidanza",
+   "knowers": [
+    "Epaminonda",
+    "Laurina"
+   ],
+   "not": []
+  }
+ ]
+}

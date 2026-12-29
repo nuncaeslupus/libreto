@@ -10,5 +10,9 @@ decide for each candidate:
   dream, a guess, a different person or thing with the same name);
 - `wrong`: the description misreads the text.
 
+For knowledge (someone knows what they did not see), "they may have heard it off-page"
+or "time has passed" is not an explanation: only a line or scene that shows them being told
+or seeing it is.
+
 Output one JSON object, nothing else:
 {"verdicts": [{"id": "F01", "verdict": "real", "why": "one line"}]}

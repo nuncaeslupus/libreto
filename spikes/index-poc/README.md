@@ -998,3 +998,21 @@ The verifier dropped both traps (a hair dye the text explains, a dream) and 6 mi
 (`run18/flags/candidates.json`, `verdicts.json`). Cost: 5 strong calls in all, the last one
 reading ~2 paragraphs per candidate.
 
+**Who knew what.** The detail rows say who saw something but rarely who did not, so a
+separate small pass, `know-step.md` (Haiku, 10 chapters per call, 271 rows for run 18),
+lists `private` events (who was there or told, who was not) and `shows` rows (someone
+mentions, asks or remembers an event). One strong call over all rows in book order
+(`know-judge-step.md`, 31k chars) flags anyone showing knowledge they cannot have: 4 flags,
+the 2 knowledge seeds the detail layer had missed among them, 0 traps
+(`run18/know/`). The verifier first explained one seed away ("she may have learned it
+since", `verdicts-1.json`); with the rule already used in the story step since round 5,
+written into `detail-verify-step.md` ("may have heard it off-page" is not an explanation,
+only a shown telling is), it kept both seeds and dropped the other 2 flags
+(`verdicts-2.json`). That rule was added after seeing this miss, so the second verdict is
+not held out.
+
+Run 18 (held out) with details + who-knew: **14 of 20 seeds, 0 of 3 traps, 0 false
+alarms** (13 with the first verdict). By kind: knowledge 3/3, place 2/3, object 2/3, habit
+2/3, kinship 1/1, event 1/2, minor names 1/2, numbers 1/3. The full path (claims, sweep,
+story) was not run on this book, so how much the two layers add to it there is not measured.
+
