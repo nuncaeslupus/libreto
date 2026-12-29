@@ -1238,4 +1238,20 @@ Pipeline as it stands after runs 20–21: two fact passes and one acts pass (Hai
 - A second judge pass found nothing new, so this is not chance: the judge misses the same
   rows each time. Next lever: a judge step that compares pairs by entity and time inside a
   big group (code builds the pairs, the model only answers yes or no), instead of one call
-  that reads the whole group.
+  that reads the whole group. Trials since (`run22/judge-trials/`; all wording written after
+  seeing these misses: disclosed), each on the same tables:
+
+| Trial | Seeds flagged before verify |
+|-|-:|
+| Judge as is (two passes) | 6, then the same 5 |
+| Opus instead of Sonnet on the big group | same as Sonnet |
+| A character's statement counts as reliable unless marked | same 6 |
+| "Same thing or event, in any field", not same entity and property | same 6 |
+| Big group sorted by a Haiku label per row ("the thing it is about") | 3 (worse) |
+| Big group split by those labels | both sides together for 4/14 only: not judged |
+| Big group split by shared words (code) | 8/14 at best: not judged |
+
+  No change in wording or model reaches the 9 misses, and every split loses pairs. What stays
+  open: the clashing rows sit far apart in one large table and differ in wording; the fix is
+  probably in how rows are written (one row per detail, with the thing it is about as the
+  entity) rather than in the judge.
