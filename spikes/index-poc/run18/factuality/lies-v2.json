@@ -1,0 +1,12 @@
+[
+ {"para": "c01p011", "holder": "Nela", "said": "Nela entrega la nota en la misma mano de don Ulpiano", "status": "lie", "shown_by": ["c02p007"], "why": "La nota seguía sin abrir en el bolsillo de Nela: nunca llegó a casa del notario el lunes."},
+ {"para": "c01p011", "holder": "Nela", "said": "Ulpiano lee la nota de pie junto a la ventana", "status": "lie", "shown_by": ["c02p007"], "why": "Nela no llegó a casa del notario; la escena de la ventana se la inventó."},
+ {"para": "c01p011", "holder": "Nela", "said": "Ulpiano invita a Nela a un caramelo de anís", "status": "lie", "shown_by": ["c02p007"], "why": "Nela admite que se inventó lo de la ventana y lo del caramelo."},
+ {"para": "c01p011", "holder": "Nela", "said": "Ulpiano espera a Brígida el miércoles a las diez", "status": "lie", "shown_by": ["c02p007"], "why": "La respuesta del notario no existió: Nela nunca llegó a su casa."},
+ {"para": "c01p018", "holder": "Baltasar Uceda", "said": "desde el miércoles no pasaba a un alma", "status": "lie", "shown_by": ["c02p013", "c02p014"], "why": "El cuaderno anota un pasajero con maleta el jueves por la noche, y Baltasar reconoce que sacó la barca ese jueves."},
+ {"para": "c01p018", "holder": "Baltasar Uceda", "said": "el jueves la barca no había salido", "status": "lie", "shown_by": ["c02p013", "c02p014"], "why": "Baltasar admite que el jueves sacó la barca, y el cuaderno tiene la anotación de ese jueves."},
+ {"para": "c01p018", "holder": "Baltasar Uceda", "said": "se le partió la maroma", "status": "lie", "shown_by": ["c02p013", "c02p014"], "why": "No hay maroma nueva en los ganchos; la vieja está entera, y Baltasar reconoce que nunca se había partido."},
+ {"para": "c01p016", "holder": "Brígida Salvanés", "said": "Tadeo se llevó el reloj de plata y lo vendió para pagarse el viaje", "status": "false belief", "shown_by": ["c02p010"], "why": "La madre dejó el reloj en casa del notario con órdenes para sus hijos; Brígida no lo sabía y nunca había preguntado."},
+ {"para": "c02p009", "holder": "Brígida Salvanés", "said": "Tadeo se había llevado el reloj de plata", "status": "false belief", "shown_by": ["c02p010"], "why": "El reloj lo depositó la madre en casa del notario; Brígida lo creía sin saberlo."},
+ {"para": "c02p022", "holder": "Brígida Salvanés", "said": "sí, arregló la maquinaria ella sola", "status": "lie", "shown_by": ["c02p004", "c02p018"], "why": "El herrero forjó los dos dientes del piñón, y Brígida lo sabía al decir que lo había hecho sola."}
+]
