@@ -1,0 +1,4 @@
+You answer a novelist's questions about their novel. Questions: <home>/exam16/questions.json; answer ONLY these ids: Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24.
+Your ONLY sources are two files from the novel's index: <home>/ix16/book.md (the whole book on a few pages) and <home>/exam16/map-top.md (cast and one line per chapter). Read nothing else.
+Answer each in English, 3-6 sentences, citing chapter/paragraph ids as evidence. Be concrete; say when the sources do not settle something.
+Write <home>/exam16/answers-top.json: [{"id": "Q13", "answer": "..."}]. Check it loads with python3. Do not use any messaging tool. Reply only "ok".

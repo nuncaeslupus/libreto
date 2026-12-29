@@ -767,3 +767,23 @@ into its parts and makes one more call for each part not yet backed by a paragra
 blind side by side with the first loop: 45/48 vs 43/48 (L4 8 vs 6, L5 8 vs 7, L1 6 vs 7),
 reading ~14k chars per question instead of ~11k. A small gain, inside the ±4 grader variance
 seen before, so keep it as cheap and likely useful, not proven.
+
+### Top layer: the whole book on one page (`book-step.md`)
+
+First "fractal" upper layer: one small-model call reads only the layers below (profile,
+scenes, story, issues; never the book) and writes `book.md`, about 12k characters: premise,
+themes, character arcs, subplots with gaps, structure and time, pace and tension, tone,
+motifs, craft notes. Test: the 12 arc, book and craft questions (L4–L6) of both exams,
+answered from `book.md` plus the chapter map only (~18k chars for all twelve), graded blind
+with the loop and the whole-book answers (`run18/top/`, `run19/top/`).
+
+| Book | Top page only | Loop | Whole book |
+|--|--|--|--|
+| German (run 18) | 18/24 | 21/24 | 24/24 |
+| French (run 19) | 14/24 | 23/24 | 23/24 |
+
+The page alone gives partial answers, never empty ones: it names the right arcs and
+stretches but loses the specific turns and images (and once confused two characters), and
+its craft advice rests on index scores rather than evidence. So the top layer is a cheap
+first answer and the starting point for the loop, not a replacement for it. Better pages
+need the large model or more room per arc; worth testing as "start the loop from book.md".

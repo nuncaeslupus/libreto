@@ -1,0 +1,30 @@
+# Book map
+
+Cast: Guy de Vieuvicq; Jeanne de Cormeuilles (madame Guillaume de Rambure); lord Mawbray; madame Hémery; madame de Rambure; Louise, comtesse de Vieuvicq; Louise Desjars de Champberteux; marquis de Rochetorte; comte de Javerlhac; le comte de Vieuvicq (père de Guy); M. du Falgouët; baron Desjars de Champberteux; Jean-Pierre Morel; marquis de Cormeuilles; le directeur de la Compagnie; M. de la Hunaudaye; Madame du Falgouët; Françoise; marquis de Monguilhem; marquise de Monguilhem; madame de Bélorgelle; vicomte de la Tourtelière; marquise de Cormeuilles; Juliette; Tom; Madame Raymond (concierge de la rue Delambre); monsieur Perraudin; miss Cecil; la gouvernante (non nommée); Térence; Claude; la Simonne; le vieux Simon; Antoine; saint Louis; Guillaume de Rambure; le colonel; le mécanicien; baron Z...; Manet
+
+c01: Le précepteur Perraudin s'indigne de la traduction de Guy, « une perruque » pour membrana capillis, puis, après un échange sur le mot à mot, condamne l'élève à copier six fois « J'ai trop d'esprit pou
+c02: Les Cormeuilles, amis de longue date des Vieuvicq, sont reçus chaque année à Vieuvicq. Leurs enfants, sans frère ni sœur, s'aiment tendrement et sont gâtés par les parents de l'autre. Les deux pères s
+c03: L'hiver suivant, la comtesse de Vieuvicq meurt jeune et belle. Guy, qui adorait sa mère, en gardera toute sa vie une trace de gravité et de tristesse. Au retour du cimetière, Vieuvicq s'effondre dans 
+c04: La France est en désastre. Guy, devenu officier d'artillerie comme beaucoup de ses camarades, est envoyé sur la Loire puis participe à la retraite vers la Suisse à travers la neige. La colonne, guidée
+c05: Deux ans après, Guy, devenu mécanicien, quitte sa petite chambre de la rue de Jussieu et décrit son apparence : grand, maigre, bruni, barbe noire, mains brunies, ruban rouge sur la poitrine. Dans le j
+c06: Au terme de sa journée, Guy arrive en gare des Aubrays, épuisé, couvert de suie, les mains brûlées par les leviers. Pendant la courte halte, il se rafraîchit au robinet tandis que son second vérifie l
+c07: Le projet d'un embranchement ferroviaire vers un petit port breton divise la population : les ingénieurs proposent un tablier au-dessus de la rivière, les marins et commerçants veulent un tunnel. La q
+c08: Guy observe la nièce des du Falgouët, élégante dans sa toilette de soie bleue, jurant avec la maison austère. Il prend place près d'elle, sans oser lui parler. Au dîner, Jeanne et Guy échangent des mo
+c09: Guy de Vieuvicq, incapable de dormir dans le lit moelleux du Gleisker, revit son ancienne vie de pauvreté. Il se persuade que ses tristesses sont la réalité et que le bonheur passé n'était qu'un rêve.
+c10: Guy présente au ministre son mémoire et ses plans sur le pont de Plounévez. Le ministre le félicite et lui demande s'il a été décoré ; Guy répond qu'il a reçu la croix pour avoir démoli un pont tenu p
+c11: Le narrateur présente la belle-mère de Jeanne, Madame de Rambure, veuve depuis trente ans, puis seule à sa manière après la mort de son fils. Elle a pris Jeanne en affection et vit avec elle, tenant l
+c12: Guy rentre chez lui troublé et déçu. Il revoit les impressions de la journée, lord Mawbray et les crins de Nice-Girl, et juge que Paris a changé Jeanne. Son imagination se figure Jeanne entourée d'hom
+c13: Guy s'apprête à aller rue de Varenne avec la nervosité d'un soldat avant la bataille. Il se sait différent du monde où il entre, plus savant que les gens qu'il va rencontrer mais sans leurs usages. Gu
+c14: Le narrateur présente Louise de Champberteux, élevée par son grand-père après la perte de ses parents : sérieuse, logique, mais au cœur romanesque. Peu jolie, elle désespère d'être aimée pour elle-mêm
+c15: Huit jours après la soirée, Guy travaille et réfléchit sans sortir. Sa ride de front se creuse, et il prend sa décision : quitter la compagnie pour partir. Guy annonce à son directeur qu'il veut parti
+c16: Guy entre au petit salon où Jeanne prend son thé. Elle porte une tenue de chasseresse : veste à poches, cartouchière, bottes, chapeau de feutre. Il relit son billet, incrédule. Jeanne, pressée, annonc
+c17: Le narrateur revient sur l'émotion que Jeanne a ressentie pendant la scène précédente, puis sur ce qui l'a dissipée. Seule le soir, Jeanne se trouve heureuse sans croire aimer personne. L'agitation de
+c18: Jeanne a dû faire comprendre à Louise de Champberteux qu'il ne fallait pas espérer Vieuvicq. Elle aime Louise et adoucit de son mieux ce refus à peine vraisemblable. Louise se dit laide et croit que V
+c19: Le narrateur annonce qu'un incident va bouleverser l'existence du jeune ingénieur Vieuvicq. Guy revient d'inspecter un chantier à travers le réseau de voies. Dans l'obscurité, il s'embarrasse dans une
+c20: Guy ne ressent pas la fièvre de l'or mais la crainte d'être arrivé trop tard pour Jeanne ; il rêve de son père qui lui reproche sa lenteur. Il compare les chances de Mawbray et les siennes, sait que J
+c21: Le narrateur décrit le restaurant de la Tour d'Argent, fréquenté par des négociants, des étudiants et des couples qui viennent y célébrer, loin des regards, « le champagne et l'amour ». Un couple élég
+c22: Guy répugne à devenir délateur et veut devoir Jeanne au seul choix de son cœur. Il se tait donc encore, gêné par l'intimité de Jeanne avec madame de Monguilhem, qui la retient dans « le clan des essou
+c23: Jeanne se lève tard, sans goût pour rien : ni cheval, ni robes, ni visites. Elle se dit qu'elle ne veut pas être jalouse, puis reconnaît sa colère contre Guy, et se demande si elle sera plus heureuse 
+c24: Quand on annonce Guy, Jeanne est saisie d'émotion, car elle s'était juré de ne plus le revoir. Elle comprend qu'elle l'aime déjà puisqu'elle tarde tant à le haïr, et ne sait comment le recevoir. Guy a
+c25: Jeanne, agitée par le pressentiment d'un mystère heureux, brûle d'écrire à Guy pour qu'il revienne. Elle se cloître en se disant malade et ne tient que grâce au café noir. Mawbray se heurte plusieurs 
+c26: Mawbray interroge 
