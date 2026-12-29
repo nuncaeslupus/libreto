@@ -13,8 +13,9 @@ world of the book. Decide that from the `account` field, in general terms:
   contradict `story` only if the text treats that account as reliable; when the text marks
   it as unreliable (a mistake, a lie, a fantasy, a fiction inside the fiction), the gap
   between account and story is intended: do not flag it;
-- a change over time is not a contradiction when the `when` fields differ or the text
-  shows the change.
+- a change over time is not a contradiction when the two times do not overlap or the text
+  shows the change (`always` overlaps every scene: a habit stated as `always` and broken in
+  one scene with no explanation is a contradiction).
 
 Also flag a row whose account could not exist: someone knows, remembers or tells something
 that no earlier row lets them have seen or been told. When unsure, include the flag with

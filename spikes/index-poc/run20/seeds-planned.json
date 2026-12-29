@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "Jacobo sólo va allí al olorrcillo",
+  "add": "--Y sé de buena tinta que ha leído enterrro el carrrtapacio del rrrey, y que está lleno de carrrtas que comprrrometen a medio ministerrrio.",
+  "conflicts_with": "conocimiento: el tío Frasquito solo vio los sellos; los papeles quedaron bajo llave y nadie le habló de su contenido (c14p023-c14p033, c15p035-c15p036)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S02",
+  "anchor": "Pues nada, hija, se me olvidó",
+  "add": "--Y a propósito, ¿qué has hecho de los quince mil duros que le tocaron en la lotería al pobre Velarde y que cobraste a la chita callando?",
+  "conflicts_with": "conocimiento: Currita cobró el billete en secreto y dijo que el dinero era un sacrificio suyo; Fernandito no lo sabe (c11p015, c11p018-c11p019)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S03",
+  "anchor": "Destruyo lo que tú o ese bendito Cifuentes",
+  "add": "--Ya sé que el borracho de Diógenes te ha escrito desde París que yo andaba huido y venía al olor del dinero de Elvira.",
+  "conflicts_with": "conocimiento: Jacobo no vio la carta de Diógenes a la Villasis ni nadie le habló de ella (c17p098-c17p107, c18p011)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S04",
+  "anchor": "descargó en la cabeza del perro el trancazo",
+  "add": "El pobre animal quedó tendido sobre la alfombra, sin comprender nada, con su negro pelaje erizado de espanto.",
+  "conflicts_with": "objeto/estado: Tock es de un blanco amarillento (c05p016, c05p048)",
+  "kind": "object"
+ },
+ {
+  "id": "S05",
+  "anchor": "Firmáronse, pues, estas sin grandes repugnancias",
+  "add": "En la mesa, Villamelón trinchó el asado con el gran trinchante de plata que le había regalado su augusto padrino.",
+  "conflicts_with": "objeto/material: el trinchante es de oro macizo (c03p004, c04p045)",
+  "kind": "object"
+ },
+ {
+  "id": "S06",
+  "anchor": "llegaban en aquellos días a Biarritz",
+  "add": "En el ojal de Jacobo campeaba, como siempre, su cintita encarnada.",
+  "conflicts_with": "objeto/color: la cintita del ojal es amarilla y blanca (c12p003, c12p026)",
+  "kind": "object"
+ },
+ {
+  "id": "S07",
+  "anchor": "con gran prudencia encubría sobre su frente",
+  "add": "Después rechazó con asco el cigarrillo que le ofrecía Kate, porque jamás en su vida había podido soportar el humo del tabaco.",
+  "conflicts_with": "hábito: Currita fuma cigarros fuertes (c03p027-c03p028, c03p056)",
+  "kind": "habit"
+ },
+ {
+  "id": "S08",
+  "anchor": "vivía en una modesta _maison meublée_",
+  "add": "En una sola cosa era intachable: en toda su vida no había probado una gota de licor.",
+  "conflicts_with": "hábito: Diógenes es un borracho, bebe ginebra (c09p023, c09p026)",
+  "kind": "habit"
+ },
+ {
+  "id": "S09",
+  "anchor": "el imperioso deber que tiene todo ciudadano",
+  "add": "Fernandito, que aborrecía los retratos y jamás en su vida había tocado una máquina fotográfica, la escuchó bostezando.",
+  "conflicts_with": "hábito: Villamelón es aficionadísimo a la fotografía (c05p015-c05p017, c11p089)",
+  "kind": "habit"
+ },
+ {
+  "id": "S10",
+  "anchor": "De seguro que este invierno tendrá recepciones",
+  "add": "--Me recuerda al vejete de Thiers, que fue vecino mío el verano que pasé en San Sebastián.",
+  "conflicts_with": "lugar: el verano junto a Thiers lo pasó en Trouville (c03p062)",
+  "kind": "place"
+ },
+ {
+  "id": "S11",
+  "anchor": "guardaba aquella tarde un solemne silencio",
+  "add": "Ella pensaba retirarse temprano a sus habitaciones del cuarto piso.",
+  "conflicts_with": "lugar: Currita se aloja en el segundo piso, número 120 (c12p071)",
+  "kind": "place"
+ },
+ {
+  "id": "S12",
+  "anchor": "habíale pedido prórroga para el pago",
+  "add": "La banquera, con todo, seguía suspirando por sus encinares de Matapuerca, allá en la provincia de Toledo.",
+  "conflicts_with": "lugar: Matapuerca está en Extremadura (c13p066)",
+  "kind": "place"
+ },
+ {
+  "id": "S13",
+  "anchor": "algunos de esos personajes innominados",
+  "add": "Entre los gomosos fumaba muy tranquilo Juanito Velarde, saludando a las damas a derecha e izquierda.",
+  "conflicts_with": "suceso: Velarde murió en duelo (c10p039, c11p001)",
+  "kind": "event"
+ },
+ {
+  "id": "S14",
+  "anchor": "Pepito Vargas dice que su mamá",
+  "add": "--Y mamá me oyó decir los versos a la Virgen, y me dio un beso delante de todos.",
+  "conflicts_with": "suceso recontado: su madre no fue al colegio y nadie le recibió tras recitar (c01p028, c01p038)",
+  "kind": "event"
+ },
+ {
+  "id": "S15",
+  "anchor": "haber tenido en catorce años de matrimonio",
+  "add": "--Y luego mis dos hijos, Lilí y Alfredito, que son dos ángeles.",
+  "conflicts_with": "nombre de pariente menor: el hijo se llama Paquito (c01p049, c04p001, c05p001)",
+  "kind": "minor-relative"
+ },
+ {
+  "id": "S16",
+  "anchor": "No, señor--replicó la víctima algún tanto",
+  "add": "--¡Y mi pobre hija Paulina todavía tiembla al acordarse!",
+  "conflicts_with": "nombre de pariente menor: la hija de la López Moreno es Lucy (c02p005, c13p037, c17p072)",
+  "kind": "minor-relative"
+ },
+ {
+  "id": "S17",
+  "anchor": "Pues dispensa, Jacobo; pero tengo una memoria",
+  "add": "--Como que ya tengo cincuenta y ocho años cumplidos, ¿me entiendes?",
+  "conflicts_with": "edad: Villamelón nació en 1832, tiene unos 41 (c03p001, c04p031)",
+  "kind": "age"
+ },
+ {
+  "id": "S18",
+  "anchor": "garantizaría con ellas, en lo posible, el pago",
+  "add": "Porque no en vano debía ya trescientos mil duros al 15 por 100.",
+  "conflicts_with": "cifra: la deuda es de 150.000 duros, tres millones de reales (c12p014, c14p018)",
+  "kind": "number"
+ },
+ {
+  "id": "S19",
+  "anchor": "Y contó al gobernador, con todos sus pormenores",
+  "add": "No omitió, por supuesto, los diez mil duros de sueldo que la dama había pedido para sí.",
+  "conflicts_with": "cifra: el sueldo pedido eran seis mil duros (c02p070, c05p074, c05p079)",
+  "kind": "number"
+ },
+ {
+  "id": "S20",
+  "anchor": "lamentándose de que Jacobo Sabadell no apareciese",
+  "add": "Ni siquiera su marido, el general Pastor, había logrado dar con él.",
+  "conflicts_with": "parentesco: el general Pastor es hermano de Leopoldina, que es solterona (c13p025, c02p007)",
+  "kind": "kinship"
+ },
+ {
+  "id": "T01",
+  "anchor": "echóle de menos Currita en la terraza",
+  "add": "Subió entonces a tomarse el vaso de leche que un médico de París le había mandado aquella semana en lugar del whisky.",
+  "conflicts_with": "trampa: cambio de costumbre explicado",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "volvía del palacio Basilewsky de conferenciar",
+  "add": "Le abrió paso el portero del hotel, un suizo que, por casualidad, se llamaba Baltasar, como el portero que Currita tenía en Madrid.",
+  "conflicts_with": "trampa: dos personas con el mismo nombre (c06p001)",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "Carillo era, sin duda",
+  "add": "Verdad era que la noche anterior había soñado que Juanito Velarde, vivo y sonriente, le traía el retrato al hotel, y que despertó sobresaltada.",
+  "conflicts_with": "trampa: un sueño (Velarde muerto, c10p039)",
+  "kind": "trap"
+ }
+]

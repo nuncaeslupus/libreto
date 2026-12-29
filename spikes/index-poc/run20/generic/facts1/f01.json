@@ -1,0 +1,1204 @@
+{
+ "facts": [
+  {
+   "para": "c01p003",
+   "entity": "Las dos torrecillas del colegio",
+   "property": "forma",
+   "value": "agudas y airosas, como flechas disparadas contra el cielo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p003",
+   "entity": "Jardín del colegio",
+   "property": "estado de las flores",
+   "value": "lilas ya marchitas y azucenas que empiezan a abrirse",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p003",
+   "entity": "Colegio",
+   "property": "situación",
+   "value": "en llanuras áridas que rodean la corte de España, con un pueblo de barracas al otro lado de la verja",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p003",
+   "entity": "Madrid",
+   "property": "situación respecto al colegio",
+   "value": "lejos, en el horizonte, tras una neblina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p004",
+   "entity": "Curso escolar",
+   "property": "fin",
+   "value": "termina ese día; ya ha tenido lugar la distribución de premios",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "Colegio",
+   "property": "número de alumnos",
+   "value": "cien alumnos con uniforme azul y plata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "Cuadro de la Dolorosa en el colegio",
+   "property": "título",
+   "value": "Nuestra Señora del Recuerdo, titular del colegio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "Cardenal arzobispo de Toledo",
+   "property": "papel en el acto",
+   "value": "preside el acto bajo un dosel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "Rector del colegio",
+   "property": "condición",
+   "value": "anciano religioso, honra y gloria de su Orden",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "Rector del colegio",
+   "property": "discurso",
+   "value": "no pudo terminarlo; las lágrimas le cortaron la palabra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p009",
+   "entity": "Niño pequeño de ocho años que besa a su madre con el diploma",
+   "property": "edad",
+   "value": "ocho años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p010",
+   "entity": "Niño que declama el poema (luego Paquito Luján)",
+   "property": "aspecto",
+   "value": "blanco y rubio, bello y cándido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p010",
+   "entity": "Niño que declama el poema (luego Paquito Luján)",
+   "property": "cabello",
+   "value": "larga cabellera rubia, cortada por delante",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p011",
+   "entity": "Niño que declama el poema (luego Paquito Luján)",
+   "property": "ojos",
+   "value": "grandes ojos azules",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p014",
+   "entity": "Poesía de despedida («Dulcísimo recuerdo de mi vida»)",
+   "property": "autor",
+   "value": "padre Alarcón",
+   "when": "siempre",
+   "account": "narrador (nota al pie)"
+  },
+  {
+   "para": "c01p028",
+   "entity": "Paquito Luján",
+   "property": "situación al recibir premios",
+   "value": "solo en su asiento, sin padre ni madre que le reciban en sus brazos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p028",
+   "entity": "Baúl de Paquito Luján",
+   "property": "marca",
+   "value": "iniciales F. L. en la tapa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p029",
+   "entity": "Señora gorda de aspecto bondadoso",
+   "property": "acompaña a",
+   "value": "un chiquillo gordinflón que sólo obtuvo un premio de gimnasia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p033",
+   "entity": "Paquito Luján",
+   "property": "premios que tiene",
+   "value": "cinco premios y dos excelencias",
+   "when": "scene",
+   "account": "Paquito Luján responde a la señora"
+  },
+  {
+   "para": "c01p038",
+   "entity": "Madre de Paquito Luján",
+   "property": "presencia en la entrega de premios",
+   "value": "no ha venido",
+   "when": "scene",
+   "account": "Paquito Luján dice"
+  },
+  {
+   "para": "c01p041",
+   "entity": "Madre de Paquito Luján",
+   "property": "nombre",
+   "value": "la condesa de Albornoz",
+   "when": "scene",
+   "account": "Paquito Luján dice"
+  },
+  {
+   "para": "c01p043",
+   "entity": "Condesa de Albornoz (madre de Paquito)",
+   "property": "fama",
+   "value": "«pícara madre», escandaliza a Madrid como acostumbra",
+   "when": "scene",
+   "account": "la señora gorda lo dice con ira"
+  },
+  {
+   "para": "c01p045",
+   "entity": "Calixto (chiquillo gordinflón)",
+   "property": "parentesco",
+   "value": "hijo de la señora gorda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p049",
+   "entity": "Niño que declama el poema",
+   "property": "nombre",
+   "value": "Paquito Luján",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p053",
+   "entity": "Hermanita de Paquito Luján",
+   "property": "nombre",
+   "value": "Lilí",
+   "when": "scene",
+   "account": "Paquito Luján dice"
+  },
+  {
+   "para": "c01p055",
+   "entity": "Lacayo de Paquito",
+   "property": "librea",
+   "value": "larga, verde aceituna, con coronas condales en los botones y sombrero de copa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p055",
+   "entity": "Coche de Paquito",
+   "property": "situación",
+   "value": "espera en la puerta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p056",
+   "entity": "Padre rector",
+   "property": "lugar de despedida",
+   "value": "en la verja del jardín, despidiendo a los niños",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p062",
+   "entity": "Colegio",
+   "property": "estado tras la partida",
+   "value": "solitario y silencioso como una jaula de jilgueros vacía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p001",
+   "entity": "Duquesa de Bara",
+   "property": "estado",
+   "value": "tendida en una chaise-longue, con jaqueca, fumando un puro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p002",
+   "entity": "Pilar Balsano",
+   "property": "fuma",
+   "value": "un cigarro no tan fuerte, pero tan largo como el de la duquesa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p002",
+   "entity": "Carmen Tagle",
+   "property": "fuma",
+   "value": "chupa un entreacto que se resiste a encenderse",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p004",
+   "entity": "Whisky, té, brioches y sandwiches",
+   "property": "servidos en",
+   "value": "rico frasco de cristal de Bohemia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "Señora de López Moreno",
+   "property": "aspecto",
+   "value": "gorda y majestuosa, como las talegas de su marido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "Lucy, hija de López Moreno",
+   "property": "condición",
+   "value": "recién salida del colegio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "Angelito Castropardo",
+   "property": "condición que le atribuye Lucy",
+   "value": "un grande de España",
+   "when": "scene",
+   "account": "impresión de Lucy"
+  },
+  {
+   "para": "c02p006",
+   "entity": "Marido de la señora de López Moreno (banquero)",
+   "property": "hipotecas sobre bienes de la duquesa de Bara",
+   "value": "más de dos millones",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p007",
+   "entity": "Leopoldina Pastor",
+   "property": "condición",
+   "value": "solterona de más de cuarenta años, varonil, guapa y muy erudita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p007",
+   "entity": "Casimiro Pantojas",
+   "property": "cargos y fama",
+   "value": "antiguo director de Instrucción Pública, académico de la Lengua, celebérrimo literato",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p007",
+   "entity": "Tranvía del barrio de Salamanca",
+   "property": "inauguración",
+   "value": "inaugurado esa semana",
+   "when": "la semana de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p008",
+   "entity": "Salustiano Olózaga",
+   "property": "condición",
+   "value": "académico de la Lengua",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "Gorito Sardona y Fernando Gallarta",
+   "property": "pertenencia",
+   "value": "gomosos del Veloz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "Marqués de Butrón",
+   "property": "cargo y oficio",
+   "value": "ministro plenipotenciario antes de la gloriosa; gastrónomo distinguido sólo después",
+   "when": "antes de la revolución",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "Marqués de Butrón",
+   "property": "pelo y apodo",
+   "value": "en extremo peludo; la reina Isabel lo llamaba Robinsón Crusoe",
+   "when": "antes de la revolución",
+   "account": "según lo que alguien aseguraba (sin nombre)"
+  },
+  {
+   "para": "c02p015",
+   "entity": "García Gómez",
+   "property": "condición",
+   "value": "actual ministro, muy joven y muy guapo",
+   "when": "scene",
+   "account": "lo que Lucy pesca al oír a escondidas"
+  },
+  {
+   "para": "c02p015",
+   "entity": "María Valdivieso y Paco Vélez",
+   "property": "situación",
+   "value": "tras un caballete discuten desde hace media hora",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p019",
+   "entity": "Paco Vélez",
+   "property": "estado",
+   "value": "orejas coloradas, mordiéndose los labios",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p023",
+   "entity": "Corte de don Amadeo de Saboya",
+   "property": "descripción",
+   "value": "cabos furrieles y tenderos acomodados",
+   "when": "scene",
+   "account": "opinión de la duquesa de Bara"
+  },
+  {
+   "para": "c02p023",
+   "entity": "Corte de don Amadeo de Saboya",
+   "property": "descripción",
+   "value": "indecentillos, que no llegan a indecentes",
+   "when": "scene",
+   "account": "Leopoldina Pastor dice"
+  },
+  {
+   "para": "c02p023",
+   "entity": "Señora de López Moreno",
+   "property": "joya",
+   "value": "colosal, empedrada de brillantes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p023",
+   "entity": "Leopoldina Pastor",
+   "property": "adorno del sombrero",
+   "value": "una flor de trapo del tamaño de una zanahoria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "Amadeo de Saboya",
+   "property": "espera",
+   "value": "sin respuesta a su discurso del 3 de abril, aún el 21 de junio",
+   "when": "entre abril y junio",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "Ministerio de Santa Rita",
+   "property": "origen del nombre",
+   "value": "Santa Rita es abogada de imposibles",
+   "when": "antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "Populacho en Madrid",
+   "property": "hechos del 18 de junio",
+   "value": "apedrea cristales y rompe faroles de la iluminación por el aniversario de Pío IX",
+   "when": "18 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "El Príncipe Lila",
+   "property": "sátira",
+   "value": "llama al rey Macarroni I; la aplaude un gentío en el Retiro",
+   "when": "18 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "Paco Vélez y otros gomosos del Veloz-Club",
+   "property": "acción",
+   "value": "pagaron a tres saboyanitos para interrumpir la función del rey cantando",
+   "when": "antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c02p027",
+   "entity": "Marqués de Butrón",
+   "property": "pronóstico",
+   "value": "un noventa y tres con todos sus horrores, tras atravesar un charco de sangre",
+   "when": "futuro",
+   "account": "Butrón predice"
+  },
+  {
+   "para": "c02p029",
+   "entity": "Duquesa de Bara",
+   "property": "experiencia",
+   "value": "vio en Londres, en la galería de madame Toussaud, la guillotina en que murió Luis XVI",
+   "when": "antes de la escena",
+   "account": "la duquesa dice"
+  },
+  {
+   "para": "c02p032",
+   "entity": "Casimiro Pantojas",
+   "property": "apodo",
+   "value": "el Ciclón Literario, por destrozar bibelots mientras habla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p033",
+   "entity": "Isabel Mazacán",
+   "property": "aspecto y porte",
+   "value": "paso de Diana cazadora, alta la cabeza, altiva la mirada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p036",
+   "entity": "Curra Albornoz",
+   "property": "nombramiento",
+   "value": "camarera mayor de Palacio",
+   "when": "scene",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p040",
+   "entity": "Cargo de camarera mayor de Palacio",
+   "property": "requisito y estado",
+   "value": "exige la grandeza de España; estaba vacante porque las alfonsinas desairaron a la reina María Victoria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p047",
+   "entity": "Curra Albornoz",
+   "property": "condición",
+   "value": "grande de España, no gorda",
+   "when": "scene",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p051",
+   "entity": "Curra Albornoz",
+   "property": "condición",
+   "value": "grande de la corte y de la cepa",
+   "when": "scene",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p068",
+   "entity": "Curra Albornoz",
+   "property": "ausencia en la abdicación de la reina",
+   "value": "estaba en París y nadie la invitó a la ceremonia",
+   "when": "en el pasado (abdicación)",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p068",
+   "entity": "Villamelón (marido de Curra)",
+   "property": "indiscreción",
+   "value": "dejó escapar en casa de Camponegro que Curra no había sido invitada",
+   "when": "una noche, antes de la escena",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p068",
+   "entity": "Curra Albornoz",
+   "property": "cargo",
+   "value": "ella misma lo solicitó",
+   "when": "scene",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p070",
+   "entity": "Sueldo de la camarera mayor",
+   "property": "cantidad",
+   "value": "seis mil duros",
+   "when": "scene",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p071",
+   "entity": "Sueldos de Palacio",
+   "property": "máximo",
+   "value": "ninguno pasó nunca de tres mil duros",
+   "when": "siempre",
+   "account": "un interlocutor sin nombre dice"
+  },
+  {
+   "para": "c02p072",
+   "entity": "Curra Albornoz",
+   "property": "obtuvo además",
+   "value": "la Secretaría particular de don Amadeo, para Juanito Velarde",
+   "when": "scene",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p074",
+   "entity": "Juanito Velarde",
+   "property": "cargo",
+   "value": "consejero íntimo de don Amadeo",
+   "when": "scene",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p078",
+   "entity": "Juanito Velarde",
+   "property": "relación con Curra",
+   "value": "el consejero más íntimo de Currita, el amigo que Villamelón pasea",
+   "when": "scene",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p086",
+   "entity": "Marqués de Butrón",
+   "property": "acción previa",
+   "value": "escribió a la reina aconsejándole desagraviar a Curra",
+   "when": "antes de la escena",
+   "account": "Butrón afirma"
+  },
+  {
+   "para": "c02p086",
+   "entity": "Olvido de la invitación a Curra en la abdicación",
+   "property": "origen de la noticia",
+   "value": "lo supo por Pepe Cerneta y por la propia Curra, que se lamentaba",
+   "when": "en el pasado (abdicación)",
+   "account": "Butrón afirma"
+  },
+  {
+   "para": "c02p088",
+   "entity": "Reina Isabel",
+   "property": "respuesta a Butrón",
+   "value": "invitará a Curra a la primera comunión del príncipe en Roma",
+   "when": "antes de la escena",
+   "account": "Butrón afirma"
+  },
+  {
+   "para": "c02p093",
+   "entity": "Curra Albornoz",
+   "property": "pertenencia",
+   "value": "es de la Junta de Damas (visita de los niños de la Inclusa)",
+   "when": "scene",
+   "account": "Isabel Mazacán afirma"
+  },
+  {
+   "para": "c02p101",
+   "entity": "Curra Albornoz",
+   "property": "aspecto",
+   "value": "muy pequeña y flaca, pelo rojo, rostro lleno de pecas, pupilas grises muy claras",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p102",
+   "entity": "Leopoldina Pastor",
+   "property": "acción",
+   "value": "toca el himno de doña María Victoria en el piano Erard",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p102",
+   "entity": "Gorito Sardona",
+   "property": "acción",
+   "value": "saluda a la dama con una bandeja de plata de té, a la manera del rey Amadeo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "Villamelón (niño bautizado)",
+   "property": "bautizo",
+   "value": "el 21 de junio de 1832, en la colegiata de San Ildefonso",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "Villamelón (niño bautizado)",
+   "property": "nombres de pila",
+   "value": "Fernando, Cristián, Robustiano, Carlos, Luis Gonzaga, Alfonso de la Santísima Trinidad, Anacleto, Vicente",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "Fernando VII y María Cristina",
+   "property": "papel",
+   "value": "sacan de pila al niño (padrinos)",
+   "when": "21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p002",
+   "entity": "Padre de Villamelón (marqués de Villamelón)",
+   "property": "cargo",
+   "value": "grande de España, gentilhombre del rey",
+   "when": "al nacer el niño",
+   "account": "story"
+  },
+  {
+   "para": "c03p002",
+   "entity": "Madre de Villamelón (marquesa de Villamelón)",
+   "property": "cargo",
+   "value": "dama de honor de la reina",
+   "when": "al nacer el niño",
+   "account": "story"
+  },
+  {
+   "para": "c03p002",
+   "entity": "Fernando VII",
+   "property": "muerte",
+   "value": "baja al sepulcro en el Real Palacio de Madrid quince meses después del bautizo",
+   "when": "unos quince meses después de 21 de junio de 1832",
+   "account": "story"
+  },
+  {
+   "para": "c03p003",
+   "entity": "Villamelón (niño)",
+   "property": "dentadura",
+   "value": "vino al mundo con toda la dentadura completa",
+   "when": "al nacer",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "Fernando VII (regalo a su ahijado)",
+   "property": "regalo",
+   "value": "trinchante de oro macizo con las armas de España en el cabo",
+   "when": "la tarde del bautizo",
+   "account": "story"
+  },
+  {
+   "para": "c03p004",
+   "entity": "Conde de Alcudia",
+   "property": "consejo sobre la lactancia",
+   "value": "usar las 27 vacas y 40 cabras de amas del hipopótamo de Abbás-Pachá",
+   "when": "al nacer",
+   "account": "el conde de Alcudia aconseja"
+  },
+  {
+   "para": "c03p004",
+   "entity": "Fernando VII",
+   "property": "consejo sobre la lactancia",
+   "value": "darle de mamar chuletas y destetarlo con aguardiente",
+   "when": "al nacer",
+   "account": "Fernando VII opina"
+  },
+  {
+   "para": "c03p005",
+   "entity": "Calomarde",
+   "property": "experiencia con el niño",
+   "value": "el niño le aprieta el dedo manchado de tinta y le arranca un chillido",
+   "when": "al nacer",
+   "account": "story"
+  },
+  {
+   "para": "c03p006",
+   "entity": "Villamelón (niño)",
+   "property": "inteligencia",
+   "value": "«no es tonto»",
+   "when": "al nacer",
+   "account": "Fernando VII dice"
+  },
+  {
+   "para": "c03p007",
+   "entity": "Villamelón (niño)",
+   "property": "primeras hazañas verbales",
+   "value": "a los tres días recitó el Padrenuestro, el Avemaría, parte de la letanía lauretana y una fábula de Iriarte",
+   "when": "a los tres días de nacer",
+   "account": "los cortesanos lo cuentan (rumor)"
+  },
+  {
+   "para": "c03p009",
+   "entity": "Villamelón (futuro marqués)",
+   "property": "fama de talento",
+   "value": "se dató desde entonces, hasta que sus majaderías la desmintieron",
+   "when": "después de la infancia",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Villamelón",
+   "property": "título y estudios",
+   "value": "entra en la Academia de Artillería y se hace con el título a los veinte años, por muerte de su padre",
+   "when": "a los veinte años",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Villamelón",
+   "property": "guerra de África",
+   "value": "marcha en 1859 a bordo de la escuadra del general Segundo Herrera",
+   "when": "1859",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Villamelón",
+   "property": "conducta en Cabo Negro",
+   "value": "se refugia en el camarote de la Blanca y no vuelve a cubierta",
+   "when": "1859, en Cabo Negro",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Villamelón",
+   "property": "regreso a la Península",
+   "value": "con patente de enfermo",
+   "when": "después de Cabo Negro",
+   "account": "story"
+  },
+  {
+   "para": "c03p010",
+   "entity": "Abuelo de Villamelón",
+   "property": "hazaña",
+   "value": "ganó la Grandeza entrando en la Alcazaba de Túnez con don Juan de Austria",
+   "when": "en el pasado",
+   "account": "story"
+  },
+  {
+   "para": "c03p011",
+   "entity": "Villamelón",
+   "property": "versión de Cabo Negro",
+   "value": "el combate «terro-naval» que él mismo pondera",
+   "when": "al volver a Madrid",
+   "account": "Villamelón cuenta"
+  },
+  {
+   "para": "c03p012",
+   "entity": "Villamelón",
+   "property": "apodo",
+   "value": "«navo-terrestre», puesto por la reina",
+   "when": "durante una comida en Palacio",
+   "account": "story"
+  },
+  {
+   "para": "c03p014",
+   "entity": "Villamelón",
+   "property": "vida anterior al matrimonio",
+   "value": "bastante libertino, de tipo híbrido entre manolo y sportsman",
+   "when": "antes de casarse",
+   "account": "story"
+  },
+  {
+   "para": "c03p014",
+   "entity": "Villamelón",
+   "property": "decisión de casarse",
+   "value": "resuelve casarse a los treinta años",
+   "when": "a los treinta años",
+   "account": "story"
+  },
+  {
+   "para": "c03p015",
+   "entity": "Villamelón",
+   "property": "creencia sobre Dios y la vida",
+   "value": "Dios como persona excelente con quien se cumple de sobra; la vida, una peregrinación",
+   "when": "siempre",
+   "account": "creencia de Villamelón"
+  },
+  {
+   "para": "c03p016",
+   "entity": "Villamelón",
+   "property": "boda",
+   "value": "pide y obtiene la mano de una «ilustre salvaje»",
+   "when": "al casarse",
+   "account": "story"
+  },
+  {
+   "para": "c03p017",
+   "entity": "Francisca de Borja Solís y Gorbea (condesa de Albornoz)",
+   "property": "títulos",
+   "value": "condesa de Albornoz, marquesa de Catañalzor, dos veces grande de España por derecho propio, marquesa de Villamelón y de Paracuéllar",
+   "when": "siempre",
+   "account": "story"
+  },
+  {
+   "para": "c03p017",
+   "entity": "Currita (Curra Albornoz)",
+   "property": "identidad",
+   "value": "es la condesa de Albornoz, Francisca de Borja Solís y Gorbea, esposa de Villamelón",
+   "when": "siempre",
+   "account": "story"
+  },
+  {
+   "para": "c03p018",
+   "entity": "Villamelón y la condesa",
+   "property": "trato en público",
+   "value": "siempre juntos; él la colma de atenciones; ella, de monerías de niña tímida",
+   "when": "siempre",
+   "account": "story"
+  },
+  {
+   "para": "c03p019",
+   "entity": "Hijos de Villamelón y la condesa",
+   "property": "número",
+   "value": "una niña y un niño",
+   "when": "después del matrimonio",
+   "account": "story"
+  },
+  {
+   "para": "c03p019",
+   "entity": "Villamelón",
+   "property": "apetito",
+   "value": "glotón y gastrónomo, un tonel sin fondo",
+   "when": "siempre",
+   "account": "story"
+  },
+  {
+   "para": "c03p020",
+   "entity": "Condesa de Albornoz",
+   "property": "vanidad",
+   "value": "quiere sobreponerse a todo el mundo y ser siempre la primera",
+   "when": "siempre",
+   "account": "story"
+  },
+  {
+   "para": "c03p043",
+   "entity": "Ministro de Ultramar",
+   "property": "propuesta",
+   "value": "propuso ofrecerle a Currita el cargo de camarera, en el consejillo",
+   "when": "el día anterior",
+   "account": "Currita dice"
+  },
+  {
+   "para": "c03p042",
+   "entity": "Currita",
+   "property": "joyas",
+   "value": "pulsera de oro con gruesos brillantes con la cifra de Isabel II; flor de lis en el pecho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p046",
+   "entity": "Presidente del Consejo",
+   "property": "acción",
+   "value": "fue en persona a proponerle el cargo; hubo escena con Fernandito",
+   "when": "el día anterior",
+   "account": "Currita dice"
+  },
+  {
+   "para": "c03p046",
+   "entity": "Fernandito (Villamelón)",
+   "property": "acción previa",
+   "value": "se empeñó en que Juanito Velarde fuera secretario particular de don Amadeo",
+   "when": "antes de la escena",
+   "account": "Currita dice"
+  },
+  {
+   "para": "c03p051",
+   "entity": "Pulsera con la cifra de Isabel II",
+   "property": "origen",
+   "value": "regalo de la reina el último día de su santo",
+   "when": "el último día de su santo",
+   "account": "Currita dice"
+  },
+  {
+   "para": "c03p053",
+   "entity": "García Gómez",
+   "property": "lo que dijo a Isabel Mazacán",
+   "value": "el ministro de Ultramar comunicó el deseo de Curra en el consejillo y quedó acordado el nombramiento",
+   "when": "el día anterior",
+   "account": "Isabel Mazacán dice que se lo contó García Gómez"
+  },
+  {
+   "para": "c03p053",
+   "entity": "Presidente del Consejo",
+   "property": "notificación",
+   "value": "debió ir esa mañana a notificarle el nombramiento a Curra",
+   "when": "esa mañana",
+   "account": "Isabel Mazacán supone"
+  },
+  {
+   "para": "c03p057",
+   "entity": "Gabinete negro",
+   "property": "función",
+   "value": "abre toda la correspondencia que viene de París antes de que llegue a su destino",
+   "when": "siempre",
+   "account": "Currita afirma"
+  },
+  {
+   "para": "c03p057",
+   "entity": "García Gómez",
+   "property": "actividad",
+   "value": "registra la correspondencia que viene de París",
+   "when": "siempre",
+   "account": "Currita afirma"
+  },
+  {
+   "para": "c03p057",
+   "entity": "Carta de la reina",
+   "property": "llegada",
+   "value": "una carta de la reina llegó para Currita",
+   "when": "el día anterior",
+   "account": "Currita afirma"
+  },
+  {
+   "para": "c03p060",
+   "entity": "Currita",
+   "property": "invitación",
+   "value": "la reina la invita a la primera comunión del príncipe Alfonso en Roma",
+   "when": "reciente",
+   "account": "Currita dice"
+  },
+  {
+   "para": "c03p062",
+   "entity": "Currita",
+   "property": "planes de viaje",
+   "value": "a principios de julio a Bélgica con Fernandito, un mes en el castillo de Mariano Osuna en Beauraing; el 15 de octubre en Marsella con la reina",
+   "when": "julio y octubre",
+   "account": "story"
+  },
+  {
+   "para": "c03p062",
+   "entity": "Currita",
+   "property": "veraneo anterior",
+   "value": "en Trouville, en una villa frente al Chalet Cordier",
+   "when": "el verano anterior",
+   "account": "Currita recuerda"
+  },
+  {
+   "para": "c03p062",
+   "entity": "Chalet Cordier",
+   "property": "propietario",
+   "value": "M. Thiers",
+   "when": "el verano anterior",
+   "account": "Currita recuerda"
+  },
+  {
+   "para": "c03p062",
+   "entity": "Mademoiselle Dosne",
+   "property": "relación",
+   "value": "cuñada de Thiers, que cose los botones de la bata de su cuñado Adolphe",
+   "when": "el verano anterior",
+   "account": "Currita recuerda"
+  },
+  {
+   "para": "c03p064",
+   "entity": "Caricatura de los esposos Thiers",
+   "property": "publicación",
+   "value": "publicada en Burdeos y recogida por la policía",
+   "when": "antes de la escena",
+   "account": "Currita cuenta"
+  },
+  {
+   "para": "c03p065",
+   "entity": "Currita",
+   "property": "envío",
+   "value": "recibió la caricatura del duque Decazes y la envió a mademoiselle Dosne por correo con una faja",
+   "when": "antes de la escena",
+   "account": "Currita cuenta"
+  },
+  {
+   "para": "c03p066",
+   "entity": "Señora de López Moreno",
+   "property": "regalo al Papa",
+   "value": "envía cada año una pipa de doce arrobas de moscatel de sus soleras jerezanas",
+   "when": "cada año",
+   "account": "la señora de López Moreno afirma"
+  },
+  {
+   "para": "c03p066",
+   "entity": "Palacio de Medinaceli",
+   "property": "daños del 18 de junio",
+   "value": "rompieron veintidós faroles y treinta y siete cristales",
+   "when": "18 de junio",
+   "account": "la duquesa recuerda"
+  },
+  {
+   "para": "c03p067",
+   "entity": "Casimiro Pantojas",
+   "property": "acción",
+   "value": "desorejó una familia de conejitos de porcelana y arrancó los rabos de una pareja de bulldogs de Bristol",
+   "when": "durante la conversación",
+   "account": "story"
+  },
+  {
+   "para": "c03p068",
+   "entity": "Isabel Mazacán",
+   "property": "salida",
+   "value": "se marcha algo disgustada y se excusa de la visita a la Inclusa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p074",
+   "entity": "Berlina de Currita",
+   "property": "forro",
+   "value": "raso azul con botones de terciopelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p072",
+   "entity": "Marqués de Butrón",
+   "property": "destino",
+   "value": "tiene que hacer una visita en la embajada alemana",
+   "when": "scene",
+   "account": "Butrón dice"
+  },
+  {
+   "para": "c03p076",
+   "entity": "Isabel Mazacán",
+   "property": "motivo del viaje a Roma",
+   "value": "tapar a García Gómez ciertos líos antiguos que debe arreglar con un príncipe italiano",
+   "when": "en el viaje a Roma",
+   "account": "Currita afirma"
+  },
+  {
+   "para": "c03p076",
+   "entity": "Fernandito (Villamelón)",
+   "property": "sangre derramada",
+   "value": "corrió en el combate navo-terrestre de Cabo Negro al grito de Isabel II",
+   "when": "en Cabo Negro",
+   "account": "Currita afirma"
+  },
+  {
+   "para": "c03p076",
+   "entity": "Fernandito (Villamelón)",
+   "property": "sellado de cartas",
+   "value": "jamás pone el sello sin colocar a don Amadeo con la cabeza para abajo",
+   "when": "siempre",
+   "account": "Currita afirma"
+  },
+  {
+   "para": "c03p080",
+   "entity": "Manifestación en la calle de Alcalá",
+   "property": "objetivo",
+   "value": "pide la entrada en el ministerio de don Manuel Ruiz Zorrilla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p081",
+   "entity": "Tom Sickles",
+   "property": "condición",
+   "value": "cochero de Currita, enorme tipo del automedonte británico",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p081",
+   "entity": "Tom Sickles",
+   "property": "experiencia anterior",
+   "value": "fue cochero del duque de Edimburgo en Londres y de la princesa Matilde en París",
+   "when": "en el pasado",
+   "account": "story"
+  },
+  {
+   "para": "c03p083",
+   "entity": "Gobernador civil de Madrid",
+   "property": "situación",
+   "value": "va a Palacio en otro carruaje y también queda detenido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p087",
+   "entity": "Currita",
+   "property": "orden al cochero",
+   "value": "«Go on, Tom, go on! Run Through! Carry them off!»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p091",
+   "entity": "Jorobado que pedía reforma",
+   "property": "peligro",
+   "value": "estuvo a punto de ser aplastado por caballos y ruedas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p092",
+   "entity": "Tom Sickles",
+   "property": "parada",
+   "value": "detuvo coche y caballos ante la embajada alemana, en la calle de Isabel la Católica",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p093",
+   "entity": "Casa de Currita",
+   "property": "visitas",
+   "value": "tres coches a la puerta, uno con la escarapela encarnada de los ministros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p093",
+   "entity": "Kate",
+   "property": "condición",
+   "value": "doncella inglesa de la señora",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p095",
+   "entity": "Visitas de la casa",
+   "property": "ocupación",
+   "value": "el ministro de la Gobernación; el duque de Bringas y don Juan Velarde juegan al billar",
+   "when": "scene",
+   "account": "Kate dice"
+  },
+  {
+   "para": "c03p096",
+   "entity": "Currita",
+   "property": "decisión",
+   "value": "no recibe a nadie; tiene mucha jaqueca",
+   "when": "scene",
+   "account": "Currita dice a Kate"
+  },
+  {
+   "para": "c03p102",
+   "entity": "Paquito Luján",
+   "property": "vuelta",
+   "value": "vuelve hoy del colegio",
+   "when": "scene",
+   "account": "Kate dice"
+  },
+  {
+   "para": "c03p102",
+   "entity": "Paquito Luján",
+   "property": "parentesco",
+   "value": "es hijo de la señora de la casa (Currita)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c03p104",
+   "entity": "Currita",
+   "property": "intención",
+   "value": "ver a Paquito mañana, no hoy",
+   "when": "scene",
+   "account": "Currita dice"
+  }
+ ]
+}

@@ -1,0 +1,1187 @@
+{
+ "details": [
+  {
+   "para": "c13p001",
+   "kind": "thing",
+   "subject": "calzado del tío Frasquito",
+   "attribute": "fit",
+   "value": "estrechísimo"
+  },
+  {
+   "para": "c13p001",
+   "kind": "place",
+   "subject": "tío Frasquito",
+   "attribute": "scene",
+   "value": "la terraza del Grand Hôtel"
+  },
+  {
+   "para": "c13p001",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "engomado, teñido y peinado a fuerza de cosméticos"
+  },
+  {
+   "para": "c13p002",
+   "kind": "relation",
+   "subject": "tío Frasquito",
+   "attribute": "relation",
+   "value": "tío universal de toda la Grandeza; llama sobrinos espurios a los parientes apócrifos"
+  },
+  {
+   "para": "c13p003",
+   "kind": "relation",
+   "subject": "Eugenia de Guzmán",
+   "attribute": "relation",
+   "value": "sobrina del tío Frasquito; se casa con Napoleón III"
+  },
+  {
+   "para": "c13p003",
+   "kind": "relation",
+   "subject": "Napoleón III",
+   "attribute": "relation",
+   "value": "mi sobrino el conde consorte de Teba (según el tío Frasquito)"
+  },
+  {
+   "para": "c13p003",
+   "kind": "thing",
+   "subject": "corsé del tío Frasquito",
+   "attribute": "state",
+   "value": "apretadísimo"
+  },
+  {
+   "para": "c13p005",
+   "kind": "thing",
+   "subject": "cuerpo del tío Frasquito",
+   "attribute": "attribute",
+   "value": "treinta y dos cosas postizas, entre ellas una nalga de corcho (leyenda)"
+  },
+  {
+   "para": "c13p005",
+   "kind": "place",
+   "subject": "tío Frasquito",
+   "attribute": "comes from",
+   "value": "pasaje Jouffroy"
+  },
+  {
+   "para": "c13p006",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "vivía ordenadamente; no tenía vicios conocidos ni deudas"
+  },
+  {
+   "para": "c13p006",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "colecciona sellos diplomáticos"
+  },
+  {
+   "para": "c13p006",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "borda en tapicería"
+  },
+  {
+   "para": "c13p006",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "toca desastrosamente la flauta"
+  },
+  {
+   "para": "c13p007",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "habit",
+   "value": "acosa al tío Frasquito con abrazos, besos y pisotones"
+  },
+  {
+   "para": "c13p007",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "se lava y se frota con cold cream tras los besos"
+  },
+  {
+   "para": "c13p007",
+   "kind": "thing",
+   "subject": "pechera del tío Frasquito",
+   "attribute": "state",
+   "value": "inmaculada, arrugada y tiznada"
+  },
+  {
+   "para": "c13p007",
+   "kind": "thing",
+   "subject": "calzado del tío Frasquito",
+   "attribute": "state",
+   "value": "deslustrado por los pisotones"
+  },
+  {
+   "para": "c13p012",
+   "kind": "thing",
+   "subject": "carterita del tío Frasquito",
+   "attribute": "kind",
+   "value": "elegante carterita con los nombres de los nuevos ministros"
+  },
+  {
+   "para": "c13p012",
+   "kind": "holder",
+   "subject": "tío Frasquito",
+   "attribute": "holds",
+   "value": "elegante carterita con apuntes de los ministros"
+  },
+  {
+   "para": "c13p025",
+   "kind": "relation",
+   "subject": "general Pastor",
+   "attribute": "brother of",
+   "value": "Leopoldina"
+  },
+  {
+   "para": "c13p025",
+   "kind": "place",
+   "subject": "general Pastor",
+   "attribute": "comes from",
+   "value": "palacio Basilewsky, de conferenciar con la reina"
+  },
+  {
+   "para": "c13p026",
+   "kind": "place",
+   "subject": "capilla expiatoria",
+   "attribute": "location",
+   "value": "bulevar Haussman"
+  },
+  {
+   "para": "c13p028",
+   "kind": "relation",
+   "subject": "míster Harrilin",
+   "attribute": "relation",
+   "value": "embajador de los Estados Unidos en España"
+  },
+  {
+   "para": "c13p028",
+   "kind": "place",
+   "subject": "míster Harrilin",
+   "attribute": "scene",
+   "value": "palacio de la Presidencia"
+  },
+  {
+   "para": "c13p031",
+   "kind": "thing",
+   "subject": "medias de míster Harrilin",
+   "attribute": "colour",
+   "value": "azules de algodón"
+  },
+  {
+   "para": "c13p032",
+   "kind": "relation",
+   "subject": "suegro de míster Harrilin",
+   "attribute": "father-in-law of",
+   "value": "míster Harrilin"
+  },
+  {
+   "para": "c13p032",
+   "kind": "holder",
+   "subject": "suegro de míster Harrilin",
+   "attribute": "holds",
+   "value": "fábrica en Boston"
+  },
+  {
+   "para": "c13p034",
+   "kind": "place",
+   "subject": "Míster Francis Morton",
+   "attribute": "location",
+   "value": "sombrerería, 24, Catherine Street"
+  },
+  {
+   "para": "c13p035",
+   "kind": "thing",
+   "subject": "timbre eléctrico del hotel",
+   "attribute": "kind",
+   "value": "eléctrico; avisa la llegada de viajeros"
+  },
+  {
+   "para": "c13p035",
+   "kind": "place",
+   "subject": "señora de López Moreno",
+   "attribute": "comes from",
+   "value": "Madrid"
+  },
+  {
+   "para": "c13p035",
+   "kind": "place",
+   "subject": "señora de López Moreno",
+   "attribute": "stays",
+   "value": "Grand Hôtel"
+  },
+  {
+   "para": "c13p036",
+   "kind": "thing",
+   "subject": "oreja izquierda de la señora de López Moreno",
+   "attribute": "state",
+   "value": "colgando, ensangrentada"
+  },
+  {
+   "para": "c13p037",
+   "kind": "holder",
+   "subject": "señora de López Moreno",
+   "attribute": "holds",
+   "value": "diecisiete baúles y número ilimitado de cajas y sombrereras"
+  },
+  {
+   "para": "c13p037",
+   "kind": "relation",
+   "subject": "Lucy",
+   "attribute": "daughter of",
+   "value": "señora de López Moreno"
+  },
+  {
+   "para": "c13p037",
+   "kind": "relation",
+   "subject": "dos doncellas y un criado",
+   "attribute": "travel with",
+   "value": "señora de López Moreno"
+  },
+  {
+   "para": "c13p037",
+   "kind": "holder",
+   "subject": "duquesa",
+   "attribute": "holds",
+   "value": "tierras con hipotecas"
+  },
+  {
+   "para": "c13p037",
+   "kind": "place",
+   "subject": "duquesa",
+   "attribute": "scene",
+   "value": "sala de lectura, luego el patio del hotel"
+  },
+  {
+   "para": "c13p043",
+   "kind": "relation",
+   "subject": "señor López Moreno",
+   "attribute": "husband of",
+   "value": "señora de López Moreno"
+  },
+  {
+   "para": "c13p045",
+   "kind": "place",
+   "subject": "señor López Moreno",
+   "attribute": "stays",
+   "value": "Matapuerca"
+  },
+  {
+   "para": "c13p050",
+   "kind": "thing",
+   "subject": "tren",
+   "attribute": "cars",
+   "value": "cuarenta y dos coches atestados de gente"
+  },
+  {
+   "para": "c13p050",
+   "kind": "place",
+   "subject": "señora de López Moreno",
+   "attribute": "travels through",
+   "value": "Vitoria y Alsasua"
+  },
+  {
+   "para": "c13p054",
+   "kind": "thing",
+   "subject": "brillante de quinientos duros",
+   "attribute": "holder",
+   "value": "señora de López Moreno; llevaba en la oreja, se lo llevaron"
+  },
+  {
+   "para": "c13p054",
+   "kind": "relation",
+   "subject": "Paulina",
+   "attribute": "daughter of",
+   "value": "señora de López Moreno"
+  },
+  {
+   "para": "c13p057",
+   "kind": "saw",
+   "subject": "Lucy",
+   "attribute": "saw",
+   "value": "dice que no vio a don Carlos en el altito"
+  },
+  {
+   "para": "c13p059",
+   "kind": "saw",
+   "subject": "don Carlos",
+   "attribute": "seen by",
+   "value": "señora de López Moreno, en Vevey"
+  },
+  {
+   "para": "c13p063",
+   "kind": "saw",
+   "subject": "general Pastor",
+   "attribute": "heard",
+   "value": "todo lo dicho por la señora de López Moreno"
+  },
+  {
+   "para": "c13p066",
+   "kind": "place",
+   "subject": "Matapuerca",
+   "attribute": "kind",
+   "value": "dehesa de más de tres mil aranzadas, con veintisiete caseríos, en Extremadura"
+  },
+  {
+   "para": "c13p066",
+   "kind": "holder",
+   "subject": "Matapuerca",
+   "attribute": "holder",
+   "value": "marido de la señora de López Moreno; compra a los frailes Agustinos"
+  },
+  {
+   "para": "c13p069",
+   "kind": "place",
+   "subject": "López Moreno",
+   "attribute": "travels to",
+   "value": "Matapuerca"
+  },
+  {
+   "para": "c13p069",
+   "kind": "place",
+   "subject": "Matapuerca",
+   "attribute": "state",
+   "value": "invadida; aperador y tres guardas asesinados; tierras repartidas"
+  },
+  {
+   "para": "c13p074",
+   "kind": "place",
+   "subject": "señora de López Moreno",
+   "attribute": "will go to",
+   "value": "Palacio (audiencia con la reina)"
+  },
+  {
+   "para": "c13p080",
+   "kind": "saw",
+   "subject": "Jacobo",
+   "attribute": "absent",
+   "value": "no está en la terraza; Currita no le encuentra"
+  },
+  {
+   "para": "c13p080",
+   "kind": "habit",
+   "subject": "Jacobo",
+   "attribute": "habit",
+   "value": "toma un vaso de leche en lugar del whisky, por indicación de un médico de París"
+  },
+  {
+   "para": "c13p080",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "stays",
+   "value": "su cuarto"
+  },
+  {
+   "para": "c13p081",
+   "kind": "relation",
+   "subject": "señora de López Moreno",
+   "attribute": "relation",
+   "value": "sobrina espuria del tío Frasquito"
+  },
+  {
+   "para": "c14p006",
+   "kind": "habit",
+   "subject": "Jacobo",
+   "attribute": "habit",
+   "value": "dirige cotillones; a los veinte hace gala en el Veloz Club de sus aventuras escandalosas"
+  },
+  {
+   "para": "c14p006",
+   "kind": "relation",
+   "subject": "mujer de Jacobo",
+   "attribute": "relation",
+   "value": "sus millones los derrocha Jacobo"
+  },
+  {
+   "para": "c14p006",
+   "kind": "habit",
+   "subject": "Jacobo",
+   "attribute": "habit",
+   "value": "se arriesga en steeplechase y en un copo de veinte mil duros"
+  },
+  {
+   "para": "c14p007",
+   "kind": "habit",
+   "subject": "Jacobo",
+   "attribute": "habit",
+   "value": "arruina su casa por locas prodigalidades"
+  },
+  {
+   "para": "c14p008",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "travels to",
+   "value": "logias de Milán"
+  },
+  {
+   "para": "c14p008",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "travels to",
+   "value": "Inglaterra"
+  },
+  {
+   "para": "c14p008",
+   "kind": "relation",
+   "subject": "Prim",
+   "attribute": "relation",
+   "value": "introdujo a Jacobo en el complot de Inglaterra"
+  },
+  {
+   "para": "c14p008",
+   "kind": "relation",
+   "subject": "Garibaldi",
+   "attribute": "relation",
+   "value": "inició a Jacobo en las logias de Milán"
+  },
+  {
+   "para": "c14p009",
+   "kind": "habit",
+   "subject": "Jacobo",
+   "attribute": "habit",
+   "value": "se lava, se enjabona y se perfuma tras estrechar manos"
+  },
+  {
+   "para": "c14p011",
+   "kind": "relation",
+   "subject": "marqués de Sabadell",
+   "attribute": "friend of",
+   "value": "general Prim, amigo íntimo y portaestandarte"
+  },
+  {
+   "para": "c14p011",
+   "kind": "place",
+   "subject": "general Prim",
+   "attribute": "scene",
+   "value": "calle del Turco"
+  },
+  {
+   "para": "c14p011",
+   "kind": "saw",
+   "subject": "marqués de Sabadell",
+   "attribute": "absent",
+   "value": "desaparece súbitamente de la corte"
+  },
+  {
+   "para": "c14p012",
+   "kind": "place",
+   "subject": "marqués de Sabadell",
+   "attribute": "stays",
+   "value": "Constantinopla, ministro plenipotenciario"
+  },
+  {
+   "para": "c14p014",
+   "kind": "thing",
+   "subject": "quiosco de Sarahí",
+   "attribute": "state",
+   "value": "puerta cerrada"
+  },
+  {
+   "para": "c14p014",
+   "kind": "place",
+   "subject": "cadina Sarahí",
+   "attribute": "lives in",
+   "value": "palacio; su quiosco y su celosía que mira las montañas del Asia"
+  },
+  {
+   "para": "c14p015",
+   "kind": "place",
+   "subject": "torre del mar de Mármara",
+   "attribute": "scene",
+   "value": "un golpe siniestro sobre el agua"
+  },
+  {
+   "para": "c14p016",
+   "kind": "thing",
+   "subject": "levitó del eunuco",
+   "attribute": "colour",
+   "value": "oscuro"
+  },
+  {
+   "para": "c14p016",
+   "kind": "thing",
+   "subject": "zurriago del eunuco",
+   "attribute": "material",
+   "value": "cuero de hipopótamo; sirvió de dogal"
+  },
+  {
+   "para": "c14p016",
+   "kind": "place",
+   "subject": "embajada española",
+   "attribute": "location",
+   "value": "lo alto de Pera"
+  },
+  {
+   "para": "c14p017",
+   "kind": "thing",
+   "subject": "pequeña maleta de mano",
+   "attribute": "holder",
+   "value": "Jacobo (su único equipaje al salir de Constantinopla)"
+  },
+  {
+   "para": "c14p017",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "comes from",
+   "value": "Constantinopla"
+  },
+  {
+   "para": "c14p017",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "travels to",
+   "value": "Grand Hôtel, París, tras dos meses en Italia"
+  },
+  {
+   "para": "c14p018",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "stays",
+   "value": "cuarto piso del Grand Hôtel, habitación de doce francos diarios"
+  },
+  {
+   "para": "c14p018",
+   "kind": "holder",
+   "subject": "Jacobo",
+   "attribute": "holds",
+   "value": "tres millones de deuda al 15 por 100"
+  },
+  {
+   "para": "c14p018",
+   "kind": "relation",
+   "subject": "Jacobo",
+   "attribute": "title",
+   "value": "marqués consorte de Sabadell"
+  },
+  {
+   "para": "c14p019",
+   "kind": "thing",
+   "subject": "periódicos españoles",
+   "attribute": "holder",
+   "value": "Jacobo"
+  },
+  {
+   "para": "c14p019",
+   "kind": "thing",
+   "subject": "candelabro de color",
+   "attribute": "location",
+   "value": "en un extremo de la chimenea, ardiendo"
+  },
+  {
+   "para": "c14p020",
+   "kind": "thing",
+   "subject": "poltrona de Jacobo",
+   "attribute": "location",
+   "value": "junto a la chimenea; Jacobo sentado"
+  },
+  {
+   "para": "c14p021",
+   "kind": "thing",
+   "subject": "espejo",
+   "attribute": "location",
+   "value": "corona la chimenea"
+  },
+  {
+   "para": "c14p022",
+   "kind": "thing",
+   "subject": "alcoba de Jacobo",
+   "attribute": "state",
+   "value": "forrada de papel oscuro"
+  },
+  {
+   "para": "c14p022",
+   "kind": "thing",
+   "subject": "cortina de la alcoba",
+   "attribute": "state",
+   "value": "se mueve con el aire"
+  },
+  {
+   "para": "c14p022",
+   "kind": "thing",
+   "subject": "cómoda de la alcoba",
+   "attribute": "material",
+   "value": "nogal; gran cómoda al fondo"
+  },
+  {
+   "para": "c14p023",
+   "kind": "thing",
+   "subject": "pequeña maleta",
+   "attribute": "state",
+   "value": "abierta y extendida sobre la cómoda"
+  },
+  {
+   "para": "c14p023",
+   "kind": "thing",
+   "subject": "cajón superior de la cómoda",
+   "attribute": "state",
+   "value": "cerrado con llave, que Jacobo tiene en el bolsillo"
+  },
+  {
+   "para": "c14p023",
+   "kind": "thing",
+   "subject": "cartera de viaje",
+   "attribute": "location",
+   "value": "en el cajón superior de la cómoda"
+  },
+  {
+   "para": "c14p023",
+   "kind": "thing",
+   "subject": "cartapacio",
+   "attribute": "location",
+   "value": "sobre el velador, en el centro"
+  },
+  {
+   "para": "c14p024",
+   "kind": "thing",
+   "subject": "nécessaire de viaje",
+   "attribute": "holder",
+   "value": "Jacobo"
+  },
+  {
+   "para": "c14p024",
+   "kind": "thing",
+   "subject": "instrumentito de uñas (limita)",
+   "attribute": "material",
+   "value": "mango de carey; hoja delgadísima"
+  },
+  {
+   "para": "c14p026",
+   "kind": "thing",
+   "subject": "sello del cartapacio",
+   "attribute": "material",
+   "value": "lacre; se desprende entero y sin rastro"
+  },
+  {
+   "para": "c14p027",
+   "kind": "thing",
+   "subject": "carta del cartapacio",
+   "attribute": "language",
+   "value": "italiano, firmada por Vittorio Emmanuele"
+  },
+  {
+   "para": "c14p027",
+   "kind": "thing",
+   "subject": "dos sobres en blanco",
+   "attribute": "seal",
+   "value": "lacre verde con compás y escuadra de la francmasonería"
+  },
+  {
+   "para": "c14p028",
+   "kind": "thing",
+   "subject": "pliego del primer sobre",
+   "attribute": "description",
+   "value": "letra menuda; artículos con números romanos"
+  },
+  {
+   "para": "c14p033",
+   "kind": "thing",
+   "subject": "cartas y papeles comprometedores",
+   "attribute": "holder",
+   "value": "Jacobo"
+  },
+  {
+   "para": "c14p036",
+   "kind": "thing",
+   "subject": "bujías del velador",
+   "attribute": "colour",
+   "value": "color de rosa"
+  },
+  {
+   "para": "c14p037",
+   "kind": "thing",
+   "subject": "ventana de la alcoba",
+   "attribute": "state",
+   "value": "abierta de par en par"
+  },
+  {
+   "para": "c14p042",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "travels to",
+   "value": "bulevar des Capucins, la Magdalena, calle Real y calles desconocidas"
+  },
+  {
+   "para": "c14p042",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "returns to",
+   "value": "hotel, a las dos horas"
+  },
+  {
+   "para": "c14p044",
+   "kind": "thing",
+   "subject": "gabán de mackintosh",
+   "attribute": "holder",
+   "value": "tío Frasquito"
+  },
+  {
+   "para": "c14p045",
+   "kind": "thing",
+   "subject": "cuello de pieles del gabán",
+   "attribute": "holder",
+   "value": "tío Frasquito"
+  },
+  {
+   "para": "c14p045",
+   "kind": "place",
+   "subject": "tío Frasquito",
+   "attribute": "stays",
+   "value": "cuarto contiguo al de Jacobo"
+  },
+  {
+   "para": "c14p045",
+   "kind": "saw",
+   "subject": "marqués de Sabadell",
+   "attribute": "saw",
+   "value": "tío Frasquito, subiendo la escalera"
+  },
+  {
+   "para": "c14p046",
+   "kind": "thing",
+   "subject": "puertecita de comunicación",
+   "attribute": "state",
+   "value": "cerrada con doble pasador por ambos lados"
+  },
+  {
+   "para": "c14p046",
+   "kind": "thing",
+   "subject": "puerta del corredor",
+   "attribute": "state",
+   "value": "cerrada con llave por dentro"
+  },
+  {
+   "para": "c14p047",
+   "kind": "thing",
+   "subject": "revólver",
+   "attribute": "holder",
+   "value": "Jacobo"
+  },
+  {
+   "para": "c14p047",
+   "kind": "thing",
+   "subject": "revólver",
+   "attribute": "capacity",
+   "value": "seis tiros"
+  },
+  {
+   "para": "c14p048",
+   "kind": "thing",
+   "subject": "puerta charolada",
+   "attribute": "material",
+   "value": "charolada con gran primor; sin agujero ni resquicio"
+  },
+  {
+   "para": "c14p052",
+   "kind": "thing",
+   "subject": "reloj del hotel",
+   "attribute": "location",
+   "value": "da la una"
+  },
+  {
+   "para": "c14p055",
+   "kind": "saw",
+   "subject": "tío Frasquito",
+   "attribute": "heard by",
+   "value": "Jacobo; grito de Socorro en castellano y en francés"
+  },
+  {
+   "para": "c15p001",
+   "kind": "place",
+   "subject": "tío Frasquito",
+   "attribute": "comes from",
+   "value": "Círculo de la Unión"
+  },
+  {
+   "para": "c15p001",
+   "kind": "place",
+   "subject": "tío Frasquito",
+   "attribute": "travels to",
+   "value": "Grand Hôtel"
+  },
+  {
+   "para": "c15p002",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "se queja con frecuencia de dolor de muelas, con gesto doloroso"
+  },
+  {
+   "para": "c15p002",
+   "kind": "thing",
+   "subject": "dentadura del tío Frasquito",
+   "attribute": "cost",
+   "value": "diez mil francos, en casa de Ernest, dentista de Napoleón III"
+  },
+  {
+   "para": "c15p002",
+   "kind": "thing",
+   "subject": "dentadura del tío Frasquito",
+   "attribute": "state",
+   "value": "limpia, igual y blanca"
+  },
+  {
+   "para": "c15p003",
+   "kind": "thing",
+   "subject": "muela rezagada del tío Frasquito",
+   "attribute": "kind",
+   "value": "única propia, fósil, en los confines de sus encías"
+  },
+  {
+   "para": "c15p004",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "se saca la dentadura y la envuelve en el pañuelo cuando no le ve nadie"
+  },
+  {
+   "para": "c15p004",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "toma buchadas de elixir"
+  },
+  {
+   "para": "c15p005",
+   "kind": "place",
+   "subject": "tío Frasquito",
+   "attribute": "lives in",
+   "value": "piso cuarto"
+  },
+  {
+   "para": "c15p005",
+   "kind": "saw",
+   "subject": "tío Frasquito",
+   "attribute": "seen by",
+   "value": "marqués de Sabadell, subiendo de dos en dos los escalones"
+  },
+  {
+   "para": "c15p006",
+   "kind": "thing",
+   "subject": "dentadura del tío Frasquito",
+   "attribute": "holder",
+   "value": "tío Frasquito; se la guarda en el bolsillo"
+  },
+  {
+   "para": "c15p010",
+   "kind": "thing",
+   "subject": "puertecilla de comunicación",
+   "attribute": "state",
+   "value": "asegurada por dentro, sin rendija"
+  },
+  {
+   "para": "c15p012",
+   "kind": "thing",
+   "subject": "cepillo de dientes del tío Frasquito",
+   "attribute": "material",
+   "value": "mango atornillado de plata"
+  },
+  {
+   "para": "c15p012",
+   "kind": "thing",
+   "subject": "lavabo del cuarto",
+   "attribute": "material",
+   "value": "mármol o cristal"
+  },
+  {
+   "para": "c15p015",
+   "kind": "thing",
+   "subject": "peluca del tío Frasquito",
+   "attribute": "state",
+   "value": "perfumada"
+  },
+  {
+   "para": "c15p015",
+   "kind": "thing",
+   "subject": "gorro de dormir del tío Frasquito",
+   "attribute": "shape",
+   "value": "piramidal, terminado en una borlita"
+  },
+  {
+   "para": "c15p017",
+   "kind": "thing",
+   "subject": "novela de d'Arlincourt",
+   "attribute": "holder",
+   "value": "tío Frasquito"
+  },
+  {
+   "para": "c15p017",
+   "kind": "thing",
+   "subject": "palmatoria",
+   "attribute": "location",
+   "value": "sobre la mesilla de noche, encendida"
+  },
+  {
+   "para": "c15p017",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "lee novelas románticas para conciliar el sueño; a veces pasa la noche en claro"
+  },
+  {
+   "para": "c15p019",
+   "kind": "thing",
+   "subject": "fosforera de porcelana",
+   "attribute": "material",
+   "value": "porcelana; sobre la mesilla"
+  },
+  {
+   "para": "c15p020",
+   "kind": "thing",
+   "subject": "chimenea de la alcoba",
+   "attribute": "state",
+   "value": "fuego moderado; espesa grille metálica"
+  },
+  {
+   "para": "c15p025",
+   "kind": "thing",
+   "subject": "borlita del gorro",
+   "attribute": "state",
+   "value": "inflamada en la palmatoria"
+  },
+  {
+   "para": "c15p025",
+   "kind": "thing",
+   "subject": "timbre eléctrico",
+   "attribute": "use",
+   "value": "tío Frasquito lo toca pidiendo socorro"
+  },
+  {
+   "para": "c15p027",
+   "kind": "saw",
+   "subject": "tío Frasquito",
+   "attribute": "seen by",
+   "value": "Jacobo, con revólver en mano"
+  },
+  {
+   "para": "c15p029",
+   "kind": "thing",
+   "subject": "cabeza del tío Frasquito",
+   "attribute": "state",
+   "value": "calva; calavera monda y lironda, sin peluca"
+  },
+  {
+   "para": "c15p031",
+   "kind": "thing",
+   "subject": "gorra de pelo del tío Frasquito",
+   "attribute": "holder",
+   "value": "tío Frasquito"
+  },
+  {
+   "para": "c15p031",
+   "kind": "thing",
+   "subject": "abrigo de pieles del tío Frasquito",
+   "attribute": "holder",
+   "value": "tío Frasquito"
+  },
+  {
+   "para": "c15p031",
+   "kind": "thing",
+   "subject": "dentadura del tío Frasquito",
+   "attribute": "state",
+   "value": "se la vuelve a poner"
+  },
+  {
+   "para": "c15p031",
+   "kind": "saw",
+   "subject": "criado de servicio",
+   "attribute": "heard",
+   "value": "timbre, llama a la puerta del cuarto"
+  },
+  {
+   "para": "c15p034",
+   "kind": "saw",
+   "subject": "criado de servicio",
+   "attribute": "told",
+   "value": "que fue una alarma infundada"
+  },
+  {
+   "para": "c15p034",
+   "kind": "thing",
+   "subject": "gorro de dormir",
+   "attribute": "state",
+   "value": "apagado en la jofaina de agua"
+  },
+  {
+   "para": "c15p035",
+   "kind": "thing",
+   "subject": "tres sellos de lacre",
+   "attribute": "count",
+   "value": "tres"
+  },
+  {
+   "para": "c15p035",
+   "kind": "thing",
+   "subject": "tres sellos de lacre",
+   "attribute": "location",
+   "value": "olvidados encima de la mesa de Jacobo"
+  },
+  {
+   "para": "c15p036",
+   "kind": "thing",
+   "subject": "papeles del cartapacio",
+   "attribute": "location",
+   "value": "bajo llave en la cómoda del fondo"
+  },
+  {
+   "para": "c15p036",
+   "kind": "thing",
+   "subject": "papeles del cartapacio",
+   "attribute": "holder",
+   "value": "Jacobo"
+  },
+  {
+   "para": "c15p040",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "coleciona sellos diplomáticos y paga precios muy subidos"
+  },
+  {
+   "para": "c15p040",
+   "kind": "thing",
+   "subject": "sello de cera de Yacoub Almanzor",
+   "attribute": "holder",
+   "value": "tío Frasquito; pagó doscientos francos"
+  },
+  {
+   "para": "c15p041",
+   "kind": "thing",
+   "subject": "sello de Víctor Manuel",
+   "attribute": "holder",
+   "value": "tío Frasquito; tiene uno idéntico"
+  },
+  {
+   "para": "c15p041",
+   "kind": "thing",
+   "subject": "sello con corona real sobre la cruz de Saboya",
+   "attribute": "origin",
+   "value": "Italia"
+  },
+  {
+   "para": "c15p042",
+   "kind": "thing",
+   "subject": "dos sellos verdes",
+   "attribute": "colour",
+   "value": "verde"
+  },
+  {
+   "para": "c15p046",
+   "kind": "thing",
+   "subject": "sellos",
+   "attribute": "design",
+   "value": "compás y escuadra, con una ramita de acacia en medio"
+  },
+  {
+   "para": "c15p050",
+   "kind": "thing",
+   "subject": "tres sellos de lacre",
+   "attribute": "holder",
+   "value": "tío Frasquito; Jacobo se los da"
+  },
+  {
+   "para": "c15p052",
+   "kind": "thing",
+   "subject": "papel de los sellos",
+   "attribute": "holder",
+   "value": "tío Frasquito, en el bolsillo"
+  },
+  {
+   "para": "c15p055",
+   "kind": "thing",
+   "subject": "bowl de punch",
+   "attribute": "state",
+   "value": "bien caliente"
+  },
+  {
+   "para": "c15p062",
+   "kind": "saw",
+   "subject": "tío Frasquito",
+   "attribute": "told",
+   "value": "historia de la cadina Sarahí, por Jacobo"
+  },
+  {
+   "para": "c15p064",
+   "kind": "thing",
+   "subject": "babucha",
+   "attribute": "holder",
+   "value": "Jacobo, sobre el velador; luego tío Frasquito"
+  },
+  {
+   "para": "c15p066",
+   "kind": "thing",
+   "subject": "babucha",
+   "attribute": "material",
+   "value": "raso blanco; puntera de filigrana de oro; lazos de pluma de cisne con esmeraldas"
+  },
+  {
+   "para": "c15p066",
+   "kind": "thing",
+   "subject": "babucha",
+   "attribute": "size",
+   "value": "tamaño de hada"
+  },
+  {
+   "para": "c15p076",
+   "kind": "thing",
+   "subject": "babucha",
+   "attribute": "holder",
+   "value": "tío Frasquito; se la devolverá si encuentra una mujer que se la calce"
+  },
+  {
+   "para": "c15p078",
+   "kind": "thing",
+   "subject": "babucha",
+   "attribute": "smell",
+   "value": "olor a cuero sin adobar y engrudo medio podrido"
+  },
+  {
+   "para": "c15p078",
+   "kind": "thing",
+   "subject": "suela de la babucha",
+   "attribute": "state",
+   "value": "limpia, flamante, sin uso"
+  },
+  {
+   "para": "c15p081",
+   "kind": "thing",
+   "subject": "babucha compañera",
+   "attribute": "holder",
+   "value": "Jacobo; la esconde en el último rincón de la maleta"
+  },
+  {
+   "para": "c15p081",
+   "kind": "thing",
+   "subject": "babucha compañera",
+   "attribute": "bought at",
+   "value": "Gran Bazar"
+  },
+  {
+   "para": "c15p081",
+   "kind": "thing",
+   "subject": "maleta de Jacobo",
+   "attribute": "location",
+   "value": "último rincón"
+  },
+  {
+   "para": "c15p056",
+   "kind": "place",
+   "subject": "tío Frasquito",
+   "attribute": "studied at",
+   "value": "Colegio Imperial"
+  },
+  {
+   "para": "c15p088",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "habit",
+   "value": "sueño ligero, de pájaro"
+  }
+ ]
+}

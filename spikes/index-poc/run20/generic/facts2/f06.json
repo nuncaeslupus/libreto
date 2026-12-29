@@ -1,0 +1,1084 @@
+{
+ "facts": [
+  {
+   "para": "c15p001",
+   "entity": "tío Frasquito",
+   "property": "time spent at Círculo de la Unión before returning",
+   "value": "dos horas",
+   "when": "that evening",
+   "account": "story"
+  },
+  {
+   "para": "c15p001",
+   "entity": "Círculo de la Unión",
+   "property": "described as",
+   "value": "sancta sanctorum del Faubourg Saint-Germain masculino, con pocos profanos admitidos",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c15p001",
+   "entity": "tío Frasquito",
+   "property": "lodging",
+   "value": "Grand Hôtel",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c15p002",
+   "entity": "tío Frasquito",
+   "property": "complains of",
+   "value": "dolor de muelas, con frecuencia",
+   "when": "habitually",
+   "account": "story"
+  },
+  {
+   "para": "c15p002",
+   "entity": "tío Frasquito's dentadura",
+   "property": "described as",
+   "value": "limpia, igual y blanca, como las teclas de un piano",
+   "when": "habitually",
+   "account": "story"
+  },
+  {
+   "para": "c15p002",
+   "entity": "tío Frasquito's dentadura",
+   "property": "price and maker",
+   "value": "diez mil francos, en casa de Ernest",
+   "when": "past",
+   "account": "story"
+  },
+  {
+   "para": "c15p002",
+   "entity": "Ernest",
+   "property": "profession",
+   "value": "famoso dentista de Napoleón III",
+   "when": "past",
+   "account": "story"
+  },
+  {
+   "para": "c15p003",
+   "entity": "tío Frasquito's toothache",
+   "property": "source",
+   "value": "muela rezagada, única propia, en los confines de sus encías",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p003",
+   "entity": "tío Frasquito",
+   "property": "hides from others",
+   "value": "que el dolor viene de una muela rezagada",
+   "when": "habitually",
+   "account": "narrator says he keeps it quiet"
+  },
+  {
+   "para": "c15p004",
+   "entity": "tío Frasquito",
+   "property": "takes out dentures on the stairs",
+   "value": "dentadura envuelta en el pañuelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p005",
+   "entity": "tío Frasquito's room",
+   "property": "location",
+   "value": "piso cuarto",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c15p005",
+   "entity": "marqués de Sabadell",
+   "property": "action on the stairs",
+   "value": "sube de dos en dos tras tío Frasquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p006",
+   "entity": "tío Frasquito",
+   "property": "keeps dentures in",
+   "value": "bolsillo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p009",
+   "entity": "tío Frasquito",
+   "property": "fears gossip about his teeth",
+   "value": "que mañana sabe todo París que no tiene dientes",
+   "when": "scene",
+   "account": "tío Frasquito fears"
+  },
+  {
+   "para": "c15p010",
+   "entity": "tío Frasquito's room",
+   "property": "connecting door",
+   "value": "puertecilla de comunicación, asegurada por dentro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p011",
+   "entity": "neighbouring room (Jacobo's)",
+   "property": "noises heard through partition",
+   "value": "ruidos extraños al otro lado del tabique",
+   "when": "scene",
+   "account": "tío Frasquito perceives"
+  },
+  {
+   "para": "c15p012",
+   "entity": "tío Frasquito's cepillo de dientes",
+   "property": "handle",
+   "value": "mango atornillado de plata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p013",
+   "entity": "tío Frasquito",
+   "property": "hums",
+   "value": "Las Hijas de Eva",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p015",
+   "entity": "tío Frasquito's peluca",
+   "property": "description",
+   "value": "perfumada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p015",
+   "entity": "tío Frasquito's gorro de dormir",
+   "property": "shape",
+   "value": "piramidal, terminado en una borlita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p017",
+   "entity": "tío Frasquito",
+   "property": "night reading",
+   "value": "novela del vizconde d'Arlincourt, para conciliar el sueño",
+   "when": "habitually",
+   "account": "story"
+  },
+  {
+   "para": "c15p017",
+   "entity": "tío Frasquito",
+   "property": "taste in fiction",
+   "value": "gusta del género romántico",
+   "when": "habitually",
+   "account": "story"
+  },
+  {
+   "para": "c15p019",
+   "entity": "fosforera de porcelana",
+   "property": "location",
+   "value": "sobre la mesilla de noche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p020",
+   "entity": "chimenea (tío Frasquito's room)",
+   "property": "state",
+   "value": "fuego moderado, cerrada por espesa grille metálica",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p025",
+   "entity": "borlita del gorro",
+   "property": "how it caught fire",
+   "value": "se inflamó en la palmatoria al inclinarse a recoger el libro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p025",
+   "entity": "timbre",
+   "property": "type",
+   "value": "eléctrico",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p027",
+   "entity": "Jacobo",
+   "property": "carries",
+   "value": "revólver en mano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p029",
+   "entity": "tío Frasquito",
+   "property": "head",
+   "value": "calavera monda y lironda, calva",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p031",
+   "entity": "tío Frasquito",
+   "property": "dresses to leave, wears",
+   "value": "gorra de pelo, abrigo de pieles, dentadura",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p033",
+   "entity": "tío Frasquito",
+   "property": "wealth and influence",
+   "value": "rico, influyente, con entrada en todas partes",
+   "when": "always",
+   "account": "Jacobo's reasoning"
+  },
+  {
+   "para": "c15p034",
+   "entity": "gorro de dormir",
+   "property": "fate",
+   "value": "apagado en la jofaina de agua",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p035",
+   "entity": "tres sellos de lacre",
+   "property": "origin",
+   "value": "arrancados a los cartapacios por el masón traidor",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p036",
+   "entity": "papeles (cartapacios)",
+   "property": "storage",
+   "value": "bajo llave en la cómoda del fondo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p040",
+   "entity": "tío Frasquito",
+   "property": "collects",
+   "value": "sellos diplomáticos, en álbum",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c15p040",
+   "entity": "tío Frasquito",
+   "property": "paid for a seal of Yacoub Almanzor",
+   "value": "doscientos francos",
+   "when": "days before",
+   "account": "story"
+  },
+  {
+   "para": "c15p040",
+   "entity": "sello de Yacoub Almanzor",
+   "property": "legend",
+   "value": "«Que Dios juzgue a Yacoub, como Yacoub haya juzgado»",
+   "when": "days before",
+   "account": "story"
+  },
+  {
+   "para": "c15p041",
+   "entity": "corona de los sellos verdes",
+   "property": "identity",
+   "value": "corona real sobre la cruz de Saboya, de Italia",
+   "when": "scene",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c15p041",
+   "entity": "tío Frasquito's album",
+   "property": "contains",
+   "value": "sello idéntico de Víctor Manuel",
+   "when": "always",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c15p042",
+   "entity": "los sellos",
+   "property": "colour",
+   "value": "dos sellos verdes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p046",
+   "entity": "los sellos",
+   "property": "emblem",
+   "value": "compás y escuadra y ramita de acacia en medio",
+   "when": "scene",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c15p048",
+   "entity": "tío Frasquito's album",
+   "property": "contains",
+   "value": "ninguno de estos sellos",
+   "when": "always",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c15p050",
+   "entity": "Jacobo",
+   "property": "gives",
+   "value": "tres sellos a tío Frasquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p051",
+   "entity": "Jacobo",
+   "property": "earlier plan for the papers",
+   "value": "conservar copia de los papeles",
+   "when": "before scene",
+   "account": "narrator says it was Jacobo's first idea"
+  },
+  {
+   "para": "c15p053",
+   "entity": "Jacobo",
+   "property": "speaks",
+   "value": "turco (¡Olsum!)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p056",
+   "entity": "tío Frasquito",
+   "property": "schooling",
+   "value": "Colegio Imperial",
+   "when": "fifty years before",
+   "account": "story"
+  },
+  {
+   "para": "c15p056",
+   "entity": "Jacobo",
+   "property": "post",
+   "value": "Embajada de Constantinopla, abandonada",
+   "when": "before scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p057",
+   "entity": "Jacobo",
+   "property": "flight",
+   "value": "huyó de Constantinopla tras una catástrofe de la que fue causa involuntaria",
+   "when": "before scene",
+   "account": "Jacobo tells tío Frasquito"
+  },
+  {
+   "para": "c15p062",
+   "entity": "cadina Sarahí",
+   "property": "tale",
+   "value": "historia terrible de la cadina Sarahí",
+   "when": "before scene",
+   "account": "Jacobo tells tío Frasquito"
+  },
+  {
+   "para": "c15p065",
+   "entity": "babucha",
+   "property": "called by Jacobo",
+   "value": "único recuerdo de su idilio de Oriente",
+   "when": "scene",
+   "account": "Jacobo says"
+  },
+  {
+   "para": "c15p066",
+   "entity": "babucha",
+   "property": "description",
+   "value": "raso blanco, puntera de filigrana de oro, lazos de pluma de cisne con esmeraldas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p067",
+   "entity": "Jacobo",
+   "property": "height",
+   "value": "alto",
+   "when": "scene",
+   "account": "tío Frasquito imagines"
+  },
+  {
+   "para": "c15p069",
+   "entity": "babucha",
+   "property": "owner after scene",
+   "value": "tío Frasquito, que Jacobo le da",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p076",
+   "entity": "babucha",
+   "property": "return condition",
+   "value": "devolverla el día que encuentre mujer que la calce",
+   "when": "scene",
+   "account": "Jacobo says"
+  },
+  {
+   "para": "c15p077",
+   "entity": "babucha",
+   "property": "owner",
+   "value": "mía para siempre",
+   "when": "scene",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c15p078",
+   "entity": "babucha",
+   "property": "smell",
+   "value": "cuero sin adobar y engrudo medio podrido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p079",
+   "entity": "suela de la babucha",
+   "property": "state",
+   "value": "limpia y flamante, como si nunca tocara el suelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p080",
+   "entity": "babucha",
+   "property": "authenticity",
+   "value": "quizá apócrifa",
+   "when": "scene",
+   "account": "tío Frasquito suspects"
+  },
+  {
+   "para": "c15p080",
+   "entity": "Jacobo",
+   "property": "trustworthiness",
+   "value": "quizá un grandísimo embustero",
+   "when": "scene",
+   "account": "tío Frasquito suspects"
+  },
+  {
+   "para": "c15p081",
+   "entity": "babucha",
+   "property": "origin",
+   "value": "comprada por Jacobo en el Gran Bazar, a un viejo turco",
+   "when": "before scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p081",
+   "entity": "historia de la cadina",
+   "property": "truth",
+   "value": "cierta",
+   "when": "before scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p081",
+   "entity": "babucha compañera",
+   "property": "location",
+   "value": "escondida en el último rincón de la maleta de Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p081",
+   "entity": "babucha",
+   "property": "pair",
+   "value": "tiene compañera (la otra babucha)",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c15p088",
+   "entity": "tío Frasquito",
+   "property": "sleep",
+   "value": "el sueño de un pájaro",
+   "when": "always",
+   "account": "tío Frasquito says"
+  },
+  {
+   "para": "c15p089",
+   "entity": "eunuco estrangulado",
+   "property": "appearance",
+   "value": "dogal al cuello, ojos fuera de las órbitas",
+   "when": "that night",
+   "account": "tío Frasquito imagines"
+  },
+  {
+   "para": "c16p001",
+   "entity": "condesa de Albornoz",
+   "property": "name",
+   "value": "Albornoz, tan ilustre que le impide competir en persona",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p001",
+   "entity": "Cornelia Szekely",
+   "property": "beauty contest",
+   "value": "húngara laureada en Budapest",
+   "when": "before scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p002",
+   "entity": "portrait of the condesa de Albornoz",
+   "property": "painter",
+   "value": "Bonnat",
+   "when": "since November",
+   "account": "story"
+  },
+  {
+   "para": "c16p002",
+   "entity": "condesa de Albornoz",
+   "property": "plan for the portrait",
+   "value": "enviarlo de exposición en exposición",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "portrait of the condesa de Albornoz",
+   "property": "price",
+   "value": "cuarenta mil francos",
+   "when": "since November",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "condesa de Albornoz",
+   "property": "sittings",
+   "value": "tres veces por semana, desde noviembre",
+   "when": "since November",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "portrait of the condesa de Albornoz",
+   "property": "destination",
+   "value": "exposición de Viena",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "Juanito Velarde",
+   "property": "status",
+   "value": "muerto (en el sueño de la condesa lo ve vivo)",
+   "when": "before scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p004",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "duty that morning",
+   "value": "acompañar a la reina a la capilla expiatoria del bulevar Haussman",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p004",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "dress",
+   "value": "riquísima mantilla española de encajes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p004",
+   "entity": "Kate",
+   "property": "role",
+   "value": "doncella inglesa",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p004",
+   "entity": "honras fúnebres",
+   "property": "honour",
+   "value": "Luis XVI",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p005",
+   "entity": "duquesa de Bara",
+   "property": "destination with Currita",
+   "value": "palacio Basilewsky",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p007",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "absence",
+   "value": "no ha vuelto desde la noche anterior",
+   "when": "since last night",
+   "account": "Kate says"
+  },
+  {
+   "para": "c16p012",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "mark on forehead",
+   "value": "manchita de pecas oculta por un rojo ricito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p012",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "tobacco",
+   "value": "jamás ha soportado el humo del tabaco",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p016",
+   "entity": "duquesa de Bara",
+   "property": "mourning dress",
+   "value": "mantilla española de luto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p019",
+   "entity": "Currita's fan",
+   "property": "bought at",
+   "value": "Compagnie Lyormaise, a la vuelta de la esquina",
+   "when": "yesterday",
+   "account": "Currita says"
+  },
+  {
+   "para": "c16p020",
+   "entity": "fan",
+   "property": "description",
+   "value": "nácar quemado, muy oscuro, con país de seda negra",
+   "when": "yesterday",
+   "account": "story"
+  },
+  {
+   "para": "c16p020",
+   "entity": "duquesa de Bara",
+   "property": "pays debts",
+   "value": "muy distraída en pagar",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p020",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "returns",
+   "value": "ha vuelto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p025",
+   "entity": "Currita's marriage",
+   "property": "duration",
+   "value": "catorce años sin un disgusto",
+   "when": "always",
+   "account": "Currita says"
+  },
+  {
+   "para": "c16p025",
+   "entity": "Lilí",
+   "property": "relation",
+   "value": "hija de Currita",
+   "when": "always",
+   "account": "Currita says"
+  },
+  {
+   "para": "c16p025",
+   "entity": "Alfredito",
+   "property": "relation",
+   "value": "hijo de Currita",
+   "when": "always",
+   "account": "Currita says"
+  },
+  {
+   "para": "c16p026",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "state on return",
+   "value": "cuello del gabán en pie, camisa ajada, sombrero aplastado, ojos rojos e hinchados",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p026",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "breath",
+   "value": "aliento a vino trasnochado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p027",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "claims he visited",
+   "value": "los antropófagos del Jardín de las Plantas",
+   "when": "scene",
+   "account": "Fernandito tells Currita (a lie)"
+  },
+  {
+   "para": "c16p031",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "dress at that visit",
+   "value": "frac y corbata blanca, a las diez de la mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p034",
+   "entity": "Jacobo",
+   "property": "surname",
+   "value": "Téllez",
+   "when": "scene",
+   "account": "Currita says"
+  },
+  {
+   "para": "c16p036",
+   "entity": "Jacobo",
+   "property": "surname",
+   "value": "Sabadell, marido de su prima Elvira",
+   "when": "scene",
+   "account": "Currita says"
+  },
+  {
+   "para": "c16p036",
+   "entity": "Elvira",
+   "property": "relation to Currita",
+   "value": "prima de Currita",
+   "when": "always",
+   "account": "Currita says"
+  },
+  {
+   "para": "c16p036",
+   "entity": "Elvira",
+   "property": "husband",
+   "value": "Jacobo",
+   "when": "always",
+   "account": "Currita says"
+  },
+  {
+   "para": "c16p037",
+   "entity": "Jacobo",
+   "property": "name",
+   "value": "Benito",
+   "when": "before scene",
+   "account": "Fernandito thought so"
+  },
+  {
+   "para": "c16p040",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "collected lottery prize",
+   "value": "15.000 duros de Velarde, a la chita callando",
+   "when": "before scene",
+   "account": "Fernandito says to Currita"
+  },
+  {
+   "para": "c16p040",
+   "entity": "Velarde",
+   "property": "lottery prize",
+   "value": "15.000 duros",
+   "when": "before scene",
+   "account": "Fernandito says"
+  },
+  {
+   "para": "c16p043",
+   "entity": "Jacobo",
+   "property": "character",
+   "value": "distinguidísimo, a quien considerar primo",
+   "when": "always",
+   "account": "Currita says"
+  },
+  {
+   "para": "c16p044",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "dislikes",
+   "value": "retratos",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p044",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "never used",
+   "value": "máquina fotográfica",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p045",
+   "entity": "babucha",
+   "property": "location",
+   "value": "cajita de cartón entre papeles de seda, en el coche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p045",
+   "entity": "tío Frasquito",
+   "property": "rides with",
+   "value": "condesa de Albornoz y duquesa de Bara",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p048",
+   "entity": "eunuco",
+   "property": "fate",
+   "value": "muerto con un dogal",
+   "when": "before scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p048",
+   "entity": "cadina Sarahí",
+   "property": "fate",
+   "value": "cosida a puñaladas, arrojada en su saco de cuero al mar de Mármara, viva",
+   "when": "before scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p049",
+   "entity": "tío Frasquito",
+   "property": "action",
+   "value": "recorre las calles de París con la babucha en busca de celebridad",
+   "when": "scene",
+   "account": "narrator says"
+  },
+  {
+   "para": "c16p050",
+   "entity": "Jacobo",
+   "property": "role",
+   "value": "plenipotenciario",
+   "when": "scene",
+   "account": "Diógenes thinks"
+  },
+  {
+   "para": "c16p050",
+   "entity": "Diógenes",
+   "property": "visits",
+   "value": "acude muy de mañana, atraído por el dinero",
+   "when": "scene",
+   "account": "narrator says"
+  },
+  {
+   "para": "c16p051",
+   "entity": "Diógenes",
+   "property": "lodging",
+   "value": "modesta maison meublée",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p051",
+   "entity": "Diógenes",
+   "property": "drink",
+   "value": "no ha probado una gota de licor en toda su vida",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p051",
+   "entity": "Diógenes",
+   "property": "debts",
+   "value": "pide prestado y nunca paga",
+   "when": "habitually",
+   "account": "story"
+  },
+  {
+   "para": "c16p051",
+   "entity": "Diógenes",
+   "property": "eating",
+   "value": "se sienta a la primera mesa puesta, sin esperar invitación",
+   "when": "habitually",
+   "account": "story"
+  },
+  {
+   "para": "c16p053",
+   "entity": "Jacobo",
+   "property": "vow",
+   "value": "no pisar París ni tomar una carta",
+   "when": "scene",
+   "account": "Jacobo says"
+  },
+  {
+   "para": "c16p053",
+   "entity": "Jacobo",
+   "property": "travel plan",
+   "value": "salir a la mañana siguiente para Biarritz",
+   "when": "scene",
+   "account": "Jacobo says"
+  },
+  {
+   "para": "c16p053",
+   "entity": "Jacobo",
+   "property": "aim in Biarritz",
+   "value": "reconciliarse con su mujer",
+   "when": "scene",
+   "account": "Jacobo says"
+  },
+  {
+   "para": "c16p053",
+   "entity": "trip to Madrid",
+   "property": "status",
+   "value": "no conveniente por el cambio político",
+   "when": "before scene",
+   "account": "Jacobo says"
+  },
+  {
+   "para": "c16p057",
+   "entity": "Elvira",
+   "property": "lawsuit",
+   "value": "ganó su pleito con la Monterrubio",
+   "when": "before scene",
+   "account": "Diógenes says"
+  },
+  {
+   "para": "c16p057",
+   "entity": "Elvira",
+   "property": "income",
+   "value": "una porción de miles de renta",
+   "when": "always",
+   "account": "Diógenes says"
+  },
+  {
+   "para": "c16p057",
+   "entity": "la Monterrubio",
+   "property": "lawsuit",
+   "value": "perdió el pleito con Elvira",
+   "when": "before scene",
+   "account": "Diógenes says"
+  },
+  {
+   "para": "c16p069",
+   "entity": "Elvira",
+   "property": "feeling for Jacobo",
+   "value": "lo quiere como el primer día",
+   "when": "always",
+   "account": "Diógenes says"
+  },
+  {
+   "para": "c16p069",
+   "entity": "Jacobo",
+   "property": "relation to Elvira",
+   "value": "la engañó",
+   "when": "before scene",
+   "account": "Diógenes says"
+  },
+  {
+   "para": "c16p073",
+   "entity": "padre Cifuentes",
+   "property": "involvement",
+   "value": "tiene el «rabo» por desollar",
+   "when": "before scene",
+   "account": "Diógenes says"
+  },
+  {
+   "para": "c16p084",
+   "entity": "María Villasis",
+   "property": "relation to Elvira",
+   "value": "amiga íntima de Elvira",
+   "when": "always",
+   "account": "Diógenes says"
+  },
+  {
+   "para": "c16p085",
+   "entity": "María Villasis",
+   "property": "marital status",
+   "value": "viuda",
+   "when": "always",
+   "account": "Jacobo says sarcastically; the duquesa de Bara once called her so"
+  },
+  {
+   "para": "c16p086",
+   "entity": "condesa de Albornoz",
+   "property": "money",
+   "value": "puede dar lo que quieras",
+   "when": "always",
+   "account": "Diógenes says"
+  },
+  {
+   "para": "c16p090",
+   "entity": "Fernandito",
+   "property": "identity",
+   "value": "marqués de Villamelón",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p090",
+   "entity": "marqués de Villamelón",
+   "property": "state",
+   "value": "restaurado de sus desperfectos de la mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p092",
+   "entity": "Jacobo",
+   "property": "name",
+   "value": "Benito",
+   "when": "scene",
+   "account": "Villamelón says (wrongly)"
+  },
+  {
+   "para": "c16p094",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "lunch",
+   "value": "almuerzo a las dos, con Jacobo",
+   "when": "scene",
+   "account": "Villamelón says"
+  },
+  {
+   "para": "c16p094",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "duty",
+   "value": "hoy de servicio con la reina",
+   "when": "scene",
+   "account": "Villamelón says"
+  },
+  {
+   "para": "c16p096",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "feeling for Jacobo",
+   "value": "delira por Jacobo",
+   "when": "always",
+   "account": "Villamelón says"
+  },
+  {
+   "para": "c16p096",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "family",
+   "value": "tiene debilidad por la familia",
+   "when": "always",
+   "account": "Villamelón says"
+  },
+  {
+   "para": "c16p101",
+   "entity": "marqués de Villamelón",
+   "property": "age",
+   "value": "cincuenta y ocho años",
+   "when": "scene",
+   "account": "Villamelón says"
+  },
+  {
+   "para": "c16p101",
+   "entity": "marqués de Villamelón",
+   "property": "memory",
+   "value": "infelicísima, cada día más débil",
+   "when": "always",
+   "account": "Villamelón says"
+  }
+ ]
+}

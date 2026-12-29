@@ -1,0 +1,1044 @@
+{
+ "facts": [
+  {
+   "para": "c12p001",
+   "entity": "tren expreso de Marsella a París",
+   "property": "retraso",
+   "value": "cuatro horas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "tren expreso de Marsella a París",
+   "property": "causa del retraso",
+   "value": "rotura de un puente entre Gallician y Saint-Gilles",
+   "when": "the night before",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "Jacobo",
+   "property": "edad aparente",
+   "value": "unos treinta años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "Jacobo",
+   "property": "llegada",
+   "value": "gare de Lyon, París, a las cuatro y media",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p002",
+   "entity": "equipaje de Jacobo",
+   "property": "tipo",
+   "value": "una funda inglesa arrollada en correas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p003",
+   "entity": "Jacobo",
+   "property": "condecoración",
+   "value": "cintita amarilla y blanca en el ojal de su americana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p003",
+   "entity": "cochero",
+   "property": "supone",
+   "value": "que Jacobo es un gran personaje por la cinta",
+   "when": "scene",
+   "account": "cochero's impression"
+  },
+  {
+   "para": "c12p005",
+   "entity": "Jacobo",
+   "property": "destino",
+   "value": "Grand Hôtel, Boulevard des Capucines",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p008",
+   "entity": "bolsa de viaje de Jacobo, lado derecho",
+   "property": "contenido",
+   "value": "cartas abiertas, papeles sueltos y un atado de billetes de Banco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p008",
+   "entity": "bolsa de viaje de Jacobo, lado izquierdo",
+   "property": "contenido",
+   "value": "un gran cartapacio sellado con corona real sobre lacre rojo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p009",
+   "entity": "cartapacio",
+   "property": "dirigido a",
+   "value": "A SU ALTEZA REAL, EL DUQUE DE AOSTA, REY DE ESPAÑA",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p010",
+   "entity": "cartapacio",
+   "property": "letra del sobre",
+   "value": "letras gordas y corridas de mano italiana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p012",
+   "entity": "Jacobo",
+   "property": "esperanzas (su cuenta)",
+   "value": "doscientos mil duros y una cartera",
+   "when": "scene",
+   "account": "Jacobo's own sums in his notebook"
+  },
+  {
+   "para": "c12p012",
+   "entity": "Jacobo",
+   "property": "realidades (su cuenta)",
+   "value": "cero",
+   "when": "scene",
+   "account": "Jacobo's own sums in his notebook"
+  },
+  {
+   "para": "c12p014",
+   "entity": "Jacobo",
+   "property": "deuda",
+   "value": "150.000 duros al 15 por 100",
+   "when": "scene",
+   "account": "Jacobo's own sums in his notebook"
+  },
+  {
+   "para": "c12p016",
+   "entity": "plaza de la Concordia",
+   "property": "historia",
+   "value": "regada con la sangre de María Antonieta y Luis XVI",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "Magdalena",
+   "property": "columnas",
+   "value": "cincuenta y dos columnas corintias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p018",
+   "entity": "Petit-Club (Baby)",
+   "property": "situación",
+   "value": "terraza que domina la plaza de la Concordia, club de la haute gomme",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p019",
+   "entity": "Petit-Club (Baby)",
+   "property": "bandera",
+   "value": "pabellón de dril listado de blanco y rojo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p020",
+   "entity": "Petit-Club (Baby)",
+   "property": "juego",
+   "value": "se juega gordo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p021",
+   "entity": "Jacobo",
+   "property": "parecido",
+   "value": "el de lord Byron, en su retrato",
+   "when": "scene",
+   "account": "narrator's comparison"
+  },
+  {
+   "para": "c12p022",
+   "entity": "Jacobo",
+   "property": "rasgos",
+   "value": "cabello castaño, ojos pardos, barba un poco saliente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p024",
+   "entity": "Jacobo",
+   "property": "cojera",
+   "value": "su pie izquierdo no cojea (a diferencia de Byron)",
+   "when": "scene",
+   "account": "narrator's comparison with Byron"
+  },
+  {
+   "para": "c12p024",
+   "entity": "Jacobo",
+   "property": "edad",
+   "value": "la hermosura de sus veinticinco años",
+   "when": "scene",
+   "account": "narrator's ironic comparison with Byron"
+  },
+  {
+   "para": "c12p025",
+   "entity": "correas de Jacobo",
+   "property": "hebillas",
+   "value": "con hebillas y asa de plata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p025",
+   "entity": "cartera de Jacobo",
+   "property": "material",
+   "value": "piel de Rusia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p034",
+   "entity": "Diógenes",
+   "property": "pobreza",
+   "value": "pobre por enfermedad, no de nacimiento",
+   "when": "scene",
+   "account": "Diógenes says of himself"
+  },
+  {
+   "para": "c12p036",
+   "entity": "Jacobo",
+   "property": "cargo anterior",
+   "value": "embajador (embajadorcillo) en Constantinopla",
+   "when": "before the scene",
+   "account": "Diógenes asks him"
+  },
+  {
+   "para": "c12p040",
+   "entity": "Jacobo",
+   "property": "procedencia",
+   "value": "viene de Génova",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p041",
+   "entity": "Diógenes",
+   "property": "pérdida de juego",
+   "value": "cinco mil francos en una noche a manos de una sota",
+   "when": "last night",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p043",
+   "entity": "Ponoski",
+   "property": "juego",
+   "value": "hizo un copo de dos mil luises",
+   "when": "last night",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p046",
+   "entity": "Jacobo",
+   "property": "destino",
+   "value": "Madrid, a partir de mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p049",
+   "entity": "Amadeo",
+   "property": "situación",
+   "value": "se ha marchado a Lisboa esa mañana",
+   "when": "scene",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p049",
+   "entity": "República española",
+   "property": "situación",
+   "value": "proclamada en Madrid",
+   "when": "scene",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Amadeo",
+   "property": "renuncia",
+   "value": "presentó su renuncia a las Cortes el día anterior; aceptada una hora después",
+   "when": "the day before",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Amadeo",
+   "property": "salida",
+   "value": "salió hacia Lisboa a las seis",
+   "when": "that morning",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p056",
+   "entity": "Currita Albornoz",
+   "property": "lugar",
+   "value": "sentada con la duquesa de Bara en bancos de hierro de la terraza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p056",
+   "entity": "general Pastor y Cánovas del Castillo",
+   "property": "convocados",
+   "value": "llamados con urgencia al palacio Basilewsky por la reina destronada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "matrimonio",
+   "value": "separado de su mujer diez años antes",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "vida",
+   "value": "lujosa vida de soltero en París e Italia; perseguido por acreedores, volvió a España en 1868",
+   "when": "1860s",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "carrera política",
+   "value": "con Prim en Andalucía en 1868; Constituyente del 69; luego ministro plenipotenciario en Constantinopla",
+   "when": "1868-1870",
+   "account": "story"
+  },
+  {
+   "para": "c12p062",
+   "entity": "Jacobo",
+   "property": "itinerario",
+   "value": "salió de Constantinopla hacia Turín, luego Florencia y Génova; después la corniche italiana: Bordighera, Niza y Mónaco",
+   "when": "two months before the scene",
+   "account": "Jacobo tells the company"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Currita",
+   "property": "decoración",
+   "value": "busto desnudo de Byron en mármol blanco en su boudoir",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Jacobo",
+   "property": "matrimonio",
+   "value": "casado doce años antes con la marquesa de Sabadell, prima lejana de Currita",
+   "when": "twelve years before",
+   "account": "story"
+  },
+  {
+   "para": "c12p064",
+   "entity": "Jacobo",
+   "property": "matrimonio (rumor)",
+   "value": "se había casado en Constantinopla con una turca",
+   "when": "recent",
+   "account": "Leopoldina repeats a rumour"
+  },
+  {
+   "para": "c12p068",
+   "entity": "Jacobo y Currita",
+   "property": "parentesco",
+   "value": "primos segundos: la abuela de la mujer de él y la de ella",
+   "when": "always",
+   "account": "Currita tells the duquesa"
+  },
+  {
+   "para": "c12p071",
+   "entity": "Currita",
+   "property": "domicilio",
+   "value": "segundo piso, número 120",
+   "when": "scene",
+   "account": "Currita tells Jacobo"
+  },
+  {
+   "para": "c13p001",
+   "entity": "tío Frasquito",
+   "property": "edad",
+   "value": "treinta y tres años",
+   "when": "always",
+   "account": "narrator's irony"
+  },
+  {
+   "para": "c13p002",
+   "entity": "tío Frasquito",
+   "property": "apodo",
+   "value": "llamado tío Frasquito por todo el mundo",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p003",
+   "entity": "tío Frasquito",
+   "property": "asistencia",
+   "value": "acompañó al enviado de España a la boda de la reina de Inglaterra",
+   "when": "1840",
+   "account": "story"
+  },
+  {
+   "para": "c13p003",
+   "entity": "Eugenia de Guzmán",
+   "property": "parentesco",
+   "value": "sobrina del tío Frasquito",
+   "when": "1853",
+   "account": "Frasquito's own claim"
+  },
+  {
+   "para": "c13p003",
+   "entity": "Napoleón III",
+   "property": "parentesco",
+   "value": "mi sobrino el conde consorte de Teba",
+   "when": "1853 onward",
+   "account": "Frasquito's own claim"
+  },
+  {
+   "para": "c13p005",
+   "entity": "tío Frasquito",
+   "property": "cuerpo",
+   "value": "treinta y dos cosas postizas, entre ellas una nalga de corcho",
+   "when": "scene",
+   "account": "legend (rumour)"
+  },
+  {
+   "para": "c13p005",
+   "entity": "tío Frasquito",
+   "property": "peso",
+   "value": "obesidad; talle convertido en puchero de Alcorcón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p006",
+   "entity": "tío Frasquito",
+   "property": "estado",
+   "value": "soltero, rico, sin vicios conocidos ni deudas",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p006",
+   "entity": "tío Frasquito",
+   "property": "aficiones",
+   "value": "colecciona sellos diplomáticos, borda tapicería y toca la flauta",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p007",
+   "entity": "tío Frasquito",
+   "property": "apodo de Diógenes",
+   "value": "Francesca di Rimini; señá Frasquita",
+   "when": "always",
+   "account": "Diógenes calls him"
+  },
+  {
+   "para": "c13p012",
+   "entity": "nuevos ministros republicanos",
+   "property": "lista",
+   "value": "Figueras, Castelar, Pi y Margall, los dos Salmerones, Nicolás y Paquito, Córdoba...",
+   "when": "scene",
+   "account": "Frasquito reads from his notebook"
+  },
+  {
+   "para": "c13p014",
+   "entity": "Fernando Córdoba",
+   "property": "historia",
+   "value": "fue enviado a Portugal por Fernando VII con su hermano Luis, detrás del infante don Carlos",
+   "when": "years before",
+   "account": "Frasquito's claim"
+  },
+  {
+   "para": "c13p014",
+   "entity": "tío Frasquito",
+   "property": "edad en aquel tiempo",
+   "value": "era entonces un niño",
+   "when": "years before",
+   "account": "Frasquito's claim"
+  },
+  {
+   "para": "c13p015",
+   "entity": "tío Frasquito",
+   "property": "asistencia a saraos",
+   "value": "asistió a los saraos de la duquesa de Benavente",
+   "when": "years before",
+   "account": "narrator notes the dates do not fit his claim"
+  },
+  {
+   "para": "c13p017",
+   "entity": "republicanos",
+   "property": "serenata",
+   "value": "a don Emilio, tocando la Marsellesa",
+   "when": "after the proclamation",
+   "account": "narrator's irony"
+  },
+  {
+   "para": "c13p024",
+   "entity": "don Carlos",
+   "property": "entrada",
+   "value": "entró en España por Zugarramurdi",
+   "when": "scene",
+   "account": "telegraph reports"
+  },
+  {
+   "para": "c13p025",
+   "entity": "general Pastor",
+   "property": "parentesco",
+   "value": "hermano de Leopoldina Pastor",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p025",
+   "entity": "portero del hotel",
+   "property": "nombre",
+   "value": "un suizo llamado Baltasar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p025",
+   "entity": "portero de Currita",
+   "property": "lugar",
+   "value": "Baltasar, portero que Currita tenía en Madrid",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p026",
+   "entity": "general Pastor",
+   "property": "encargo de la reina",
+   "value": "acompañar a Currita y a la duquesa a la misa en la capilla expiatoria del bulevar Haussmann",
+   "when": "the next day",
+   "account": "General Pastor reports the queen's wish"
+  },
+  {
+   "para": "c13p026",
+   "entity": "príncipes de Orleans",
+   "property": "asistencia",
+   "value": "asistirían a la misa, reconciliados con el conde de Chambord",
+   "when": "the next day",
+   "account": "General Pastor reports"
+  },
+  {
+   "para": "c13p027",
+   "entity": "Thiers",
+   "property": "postura",
+   "value": "se niega a reconocer la nueva República",
+   "when": "scene",
+   "account": "General Pastor says"
+  },
+  {
+   "para": "c13p028",
+   "entity": "míster Harrilin",
+   "property": "cargo",
+   "value": "embajador de los Estados Unidos en España",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p028",
+   "entity": "míster Harrilin",
+   "property": "acto",
+   "value": "reconoció la República en nombre de su Gobierno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p029",
+   "entity": "Leopoldina",
+   "property": "baile",
+   "value": "hace tres semanas bailaron en casa de Harrilin",
+   "when": "three weeks before",
+   "account": "Leopoldina says"
+  },
+  {
+   "para": "c13p032",
+   "entity": "suegro de Harrilin",
+   "property": "negocio",
+   "value": "tiene una fábrica en Boston",
+   "when": "always",
+   "account": "one of the group says"
+  },
+  {
+   "para": "c13p035",
+   "entity": "señora de López Moreno",
+   "property": "llegada",
+   "value": "se apea en el Grand Hôtel, procedente de Madrid",
+   "when": "scene",
+   "account": "Gorito Sardona reports"
+  },
+  {
+   "para": "c13p036",
+   "entity": "señora de López Moreno",
+   "property": "oreja",
+   "value": "trae una oreja colgando",
+   "when": "scene",
+   "account": "Gorito Sardona reports"
+  },
+  {
+   "para": "c13p037",
+   "entity": "señora de López Moreno",
+   "property": "oreja",
+   "value": "lóbulo de la oreja izquierda ensangrentado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p037",
+   "entity": "señora de López Moreno",
+   "property": "séquito",
+   "value": "su hija Lucy, dos doncellas, un criado, diecisiete baúles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p037",
+   "entity": "duquesa de Bara",
+   "property": "hipotecas",
+   "value": "tiene hipotecas sobre sus tierras",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p043",
+   "entity": "señor López Moreno",
+   "property": "paradero",
+   "value": "en Matapuerca, si es que vive",
+   "when": "scene",
+   "account": "Ramona says"
+  },
+  {
+   "para": "c13p050",
+   "entity": "tren de Ramona",
+   "property": "composición",
+   "value": "cuarenta y dos coches atestados de gente hacia la frontera",
+   "when": "scene",
+   "account": "Ramona tells the company"
+  },
+  {
+   "para": "c13p050",
+   "entity": "Alsasua",
+   "property": "suceso",
+   "value": "descarga de los carlistas contra el tren",
+   "when": "scene",
+   "account": "Ramona tells the company"
+  },
+  {
+   "para": "c13p050",
+   "entity": "Vitoria",
+   "property": "tren",
+   "value": "se añadió otra máquina y cuatro compañías del Regimiento de Luchana",
+   "when": "scene",
+   "account": "Ramona tells the company"
+  },
+  {
+   "para": "c13p051",
+   "entity": "señora de López Moreno",
+   "property": "oreja",
+   "value": "le arrancaron una oreja por la ventanilla",
+   "when": "scene",
+   "account": "Ramona tells the company"
+  },
+  {
+   "para": "c13p054",
+   "entity": "brillante",
+   "property": "valor",
+   "value": "quinientos duros",
+   "when": "scene",
+   "account": "Ramona tells the company"
+  },
+  {
+   "para": "c13p054",
+   "entity": "autor del robo",
+   "property": "identidad",
+   "value": "el cura Santa Cruz",
+   "when": "scene",
+   "account": "Ramona believes; others say a station thief"
+  },
+  {
+   "para": "c13p057",
+   "entity": "don Carlos",
+   "property": "aspecto",
+   "value": "un chiquitillo, bizco, con barba rubia, picado de viruelas",
+   "when": "scene",
+   "account": "Ramona says she saw him"
+  },
+  {
+   "para": "c13p057",
+   "entity": "don Carlos",
+   "property": "presencia",
+   "value": "en un altito, en medio de un montón de carlistas, con entorchados",
+   "when": "scene",
+   "account": "Ramona says"
+  },
+  {
+   "para": "c13p059",
+   "entity": "don Carlos",
+   "property": "aspecto",
+   "value": "muy alto, moreno, con barba negra",
+   "when": "scene",
+   "account": "one of the group says he knew him at Vevey"
+  },
+  {
+   "para": "c13p066",
+   "entity": "Matapuerca",
+   "property": "dehesa",
+   "value": "provincia de Extremadura; más de tres mil aranzadas y veintisiete caseríos",
+   "when": "scene",
+   "account": "Ramona says"
+  },
+  {
+   "para": "c13p066",
+   "entity": "Matapuerca",
+   "property": "propiedad",
+   "value": "de los frailes Agustinos; la compró el marido de Ramona en la desamortización de Mendizábal",
+   "when": "scene",
+   "account": "Ramona says"
+  },
+  {
+   "para": "c13p069",
+   "entity": "Matapuerca",
+   "property": "sucesos",
+   "value": "invadida por una horda que asesinó al aperador y a tres guardas y se repartió las tierras",
+   "when": "after the proclamation",
+   "account": "Ramona reports"
+  },
+  {
+   "para": "c13p076",
+   "entity": "señora de López Moreno",
+   "property": "audiencia",
+   "value": "pedirá audiencia a la reina",
+   "when": "tomorrow",
+   "account": "story"
+  },
+  {
+   "para": "c13p080",
+   "entity": "Jacobo",
+   "property": "dieta",
+   "value": "vaso de leche que un médico de París le recetó esa semana en lugar del whisky",
+   "when": "that week",
+   "account": "story"
+  },
+  {
+   "para": "c13p081",
+   "entity": "señora de López Moreno",
+   "property": "parentesco",
+   "value": "sobrina espuria del tío Frasquito",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c14p004",
+   "entity": "Jacobo",
+   "property": "origen",
+   "value": "nació en la aristocrática piña",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c14p006",
+   "entity": "Jacobo",
+   "property": "vida a los quince",
+   "value": "dirigía cotillones en grandes salones de la corte",
+   "when": "at fifteen",
+   "account": "story"
+  },
+  {
+   "para": "c14p006",
+   "entity": "Jacobo",
+   "property": "vida a los veinte",
+   "value": "tenorio que hacía gala de aventuras en el Veloz Club",
+   "when": "at twenty",
+   "account": "story"
+  },
+  {
+   "para": "c14p006",
+   "entity": "Jacobo",
+   "property": "vida a los veinticinco",
+   "value": "derrochaba los millones de su mujer",
+   "when": "at twenty-five",
+   "account": "story"
+  },
+  {
+   "para": "c14p007",
+   "entity": "Jacobo",
+   "property": "casa",
+   "value": "arruinada por locas prodigalidades",
+   "when": "at thirty",
+   "account": "story"
+  },
+  {
+   "para": "c14p008",
+   "entity": "Jacobo",
+   "property": "iniciación política",
+   "value": "Garibaldi le inició en las logias de Milán; Prim le introdujo en Inglaterra",
+   "when": "before 1868",
+   "account": "story"
+  },
+  {
+   "para": "c14p011",
+   "entity": "Prim",
+   "property": "muerte",
+   "value": "asesinado en la calle del Turco el 27 de diciembre; murió el día 30",
+   "when": "the scene's past",
+   "account": "story"
+  },
+  {
+   "para": "c14p011",
+   "entity": "marqués de Sabadell (Jacobo)",
+   "property": "desaparición",
+   "value": "desapareció de la corte a la misma hora en que corría la falsa nueva",
+   "when": "27 de diciembre",
+   "account": "story"
+  },
+  {
+   "para": "c14p012",
+   "entity": "marqués de Sabadell (Jacobo)",
+   "property": "nombramiento",
+   "value": "ministro plenipotenciario en Constantinopla, tres meses después",
+   "when": "three months after Prim's death",
+   "account": "story"
+  },
+  {
+   "para": "c14p012",
+   "entity": "marqués de Sabadell (Jacobo)",
+   "property": "carta al presidente",
+   "value": "mis disposiciones naturales son para la vida de Oriente",
+   "when": "three months after Prim's death",
+   "account": "letter by Sabadell"
+  },
+  {
+   "para": "c14p014",
+   "entity": "cadina Sarahí",
+   "property": "suceso",
+   "value": "su quiosco permaneció cerrado; se dice que hubo un lamento y una cosa negra",
+   "when": "the morning of the scene's past",
+   "account": "palace rumour"
+  },
+  {
+   "para": "c14p015",
+   "entity": "centinela de la torre del mar de Mármara",
+   "property": "oído",
+   "value": "un golpe siniestro sobre el agua",
+   "when": "the night before",
+   "account": "story"
+  },
+  {
+   "para": "c14p016",
+   "entity": "cadáver",
+   "property": "identidad",
+   "value": "un eunuco estrangulado, con su zurriago de piel de hipopótamo",
+   "when": "the morning after",
+   "account": "story"
+  },
+  {
+   "para": "c14p016",
+   "entity": "embajada española",
+   "property": "ubicación",
+   "value": "en lo alto de Pera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p017",
+   "entity": "Jacobo",
+   "property": "salida",
+   "value": "salió de Constantinopla de noche, con una pequeña maleta de mano",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c14p017",
+   "entity": "Jacobo",
+   "property": "estancia en Italia",
+   "value": "dos meses por las logias y los garitos de Italia",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p018",
+   "entity": "Jacobo",
+   "property": "alojamiento",
+   "value": "cuarto piso del hotel, habitación de doce francos diarios",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p018",
+   "entity": "Jacobo",
+   "property": "deuda",
+   "value": "tres millones de deuda al 15 por 100",
+   "when": "scene",
+   "account": "narrator; conflicts with 150.000 duros in c12p014"
+  },
+  {
+   "para": "c14p018",
+   "entity": "Jacobo",
+   "property": "título",
+   "value": "excelentísimo señor don Jacobo Téllez-Ponce Melgarejo, marqués consorte de Sabadell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p022",
+   "entity": "cómoda de nogal",
+   "property": "contenido",
+   "value": "guarda los papeles de la cartera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p023",
+   "entity": "cartera de viaje",
+   "property": "cierre",
+   "value": "cajón superior cerrado con llave, que Jacobo tiene en el bolsillo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p026",
+   "entity": "cartapacio",
+   "property": "sello",
+   "value": "lacre desprendido sin rastro de fractura, reversible",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p027",
+   "entity": "cartapacio",
+   "property": "contenido",
+   "value": "carta en italiano firmada por Vittorio Emmanuele; dos sobres en blanco con sello de francmasonería (compás y escuadra) en lacre verde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p028",
+   "entity": "pliego",
+   "property": "contenido",
+   "value": "documento en artículos con números romanos, anotado al margen con la letra de la carta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p029",
+   "entity": "documento",
+   "property": "menciona",
+   "value": "sus últimos artículos citan al marqués de Sabadell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p033",
+   "entity": "papeles",
+   "property": "contenido",
+   "value": "cartas comprometedoras firmadas por personas importantes, con una memoria adjunta de datos sobre ellas; letras de cambio pagaderas a la vista",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p040",
+   "entity": "¡Neckan!",
+   "property": "significado",
+   "value": "palabra de las logias asociada a la venganza",
+   "when": "past",
+   "account": "Jacobo remembers"
+  },
+  {
+   "para": "c14p044",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "identidad",
+   "value": "el tío Frasquito",
+   "when": "scene",
+   "account": "Jacobo supposes"
+  },
+  {
+   "para": "c14p045",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "acción",
+   "value": "oculta algo en el bolsillo y entra en el cuarto contiguo al de Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p046",
+   "entity": "puertecita de escape",
+   "property": "estructura",
+   "value": "divide en dos un solo departamento; cerrada con doble pasador por ambos lados",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p047",
+   "entity": "Jacobo",
+   "property": "arma",
+   "value": "revólver de seis tiros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p049",
+   "entity": "vecino",
+   "property": "tos",
+   "value": "tos asmática de viejo",
+   "when": "scene",
+   "account": "Jacobo hears"
+  },
+  {
+   "para": "c14p050",
+   "entity": "vecino",
+   "property": "actividad",
+   "value": "ruido metálico de hoja afilándose",
+   "when": "scene",
+   "account": "Jacobo imagines"
+  },
+  {
+   "para": "c14p052",
+   "entity": "vecino",
+   "property": "suceso",
+   "value": "golpe de cuerpo pesado cayendo sobre un colchón de muelles, a la una",
+   "when": "one o'clock",
+   "account": "Jacobo hears"
+  },
+  {
+   "para": "c14p055",
+   "entity": "voz del cuarto vecino",
+   "property": "grito",
+   "value": "¡Socorro!, en castellano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p057",
+   "entity": "voz del cuarto vecino",
+   "property": "grito",
+   "value": "Au secours!, en francés",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

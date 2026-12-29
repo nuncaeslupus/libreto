@@ -1,0 +1,492 @@
+{
+ "rows": [
+  {
+   "para": "c11p004",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "dice que nunca le pidió a Velarde que se batiera"
+  },
+  {
+   "para": "c11p015",
+   "kind": "shows",
+   "who": "Isabel Mazacán",
+   "event": "alude a las cartas del artillero, y Currita se alarma"
+  },
+  {
+   "para": "c11p015",
+   "kind": "private",
+   "event": "Currita manda a Kate a recoger las cartas de Velarde",
+   "knowers": [
+    "Currita",
+    "Kate"
+   ],
+   "not": []
+  },
+  {
+   "para": "c11p015",
+   "kind": "private",
+   "event": "Currita cobra en secreto el billete de lotería premiado de Velarde",
+   "knowers": [
+    "Currita"
+   ],
+   "not": []
+  },
+  {
+   "para": "c11p016",
+   "kind": "private",
+   "event": "Velarde guarda en secreto su duelo ante Currita y Fernandito",
+   "knowers": [
+    "Velarde"
+   ],
+   "not": [
+    "Currita",
+    "Fernandito"
+   ]
+  },
+  {
+   "para": "c11p018",
+   "kind": "private",
+   "event": "Currita cuenta en voz baja a los charlatanes el depósito de 15.000 duros",
+   "knowers": [
+    "Currita",
+    "charlatanes de la corte"
+   ],
+   "not": []
+  },
+  {
+   "para": "c11p019",
+   "kind": "private",
+   "event": "Currita escribe a la madre de Velarde ofreciéndole una renta y un capital",
+   "knowers": [
+    "Currita",
+    "madre de Velarde"
+   ],
+   "not": []
+  },
+  {
+   "para": "c11p023",
+   "kind": "private",
+   "event": "el cura dice a la madre que su hijo está enfermo, sin decirle que ha muerto",
+   "knowers": [
+    "cura"
+   ],
+   "not": [
+    "madre de Velarde"
+   ]
+  },
+  {
+   "para": "c11p043",
+   "kind": "private",
+   "event": "Martín Romero dice a Perico que Juanito está mejor",
+   "knowers": [
+    "Martín Romero",
+    "Perico"
+   ],
+   "not": [
+    "madre de Velarde"
+   ]
+  },
+  {
+   "para": "c11p046",
+   "kind": "private",
+   "event": "el cura no dice a la madre cómo ni cuándo murió su hijo",
+   "knowers": [
+    "cura"
+   ],
+   "not": [
+    "madre de Velarde"
+   ]
+  },
+  {
+   "para": "c11p049",
+   "kind": "private",
+   "event": "nadie en el pueblo se atreve a contarle a la madre los detalles de la muerte",
+   "knowers": [
+    "vecinos del pueblo"
+   ],
+   "not": [
+    "madre de Velarde"
+   ]
+  },
+  {
+   "para": "c11p050",
+   "kind": "shows",
+   "who": "madre de Velarde",
+   "event": "adivina lo que contenían los resguardos y los devuelve a Currita sin palabras"
+  },
+  {
+   "para": "c11p067",
+   "kind": "shows",
+   "who": "María Valdivieso",
+   "event": "pregunta a Currita si la madre de Velarde le ha contestado"
+  },
+  {
+   "para": "c11p076",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "cuenta que la madre se niega a recibir la pensión"
+  },
+  {
+   "para": "c12p008",
+   "kind": "private",
+   "event": "Jacobo lleva el cartapacio sellado dirigido al duque de Aosta",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c12p013",
+   "kind": "private",
+   "event": "Jacobo anota en secreto sus deudas: 150.000 duros al 15 por 100",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c12p029",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "dice a Jacobo que le huye porque trae dinero"
+  },
+  {
+   "para": "c12p056",
+   "kind": "private",
+   "event": "el general Pastor y Cánovas son llamados con urgencia por la reina destronada",
+   "knowers": [
+    "general Pastor",
+    "Cánovas del Castillo",
+    "reina destronada"
+   ],
+   "not": []
+  },
+  {
+   "para": "c12p062",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "aparenta ignorar las noticias de Madrid, aunque las conocía"
+  },
+  {
+   "para": "c12p064",
+   "kind": "shows",
+   "who": "Leopoldina Pastor",
+   "event": "cuenta que Jacobo se casó en Constantinopla con una turca"
+  },
+  {
+   "para": "c12p068",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "afirma que Jacobo es su pariente, por la abuela de su mujer y la suya"
+  },
+  {
+   "para": "c13p014",
+   "kind": "shows",
+   "who": "tío Frasquito",
+   "event": "recuerda que Córdoba iba con él a casa de la Benavente y que Fernando VII lo mandó a Portugal"
+  },
+  {
+   "para": "c13p027",
+   "kind": "shows",
+   "who": "general Pastor",
+   "event": "habla de notas secretas de embajadores y dice que calla más de lo que dice"
+  },
+  {
+   "para": "c13p031",
+   "kind": "shows",
+   "who": "Leopoldina Pastor",
+   "event": "recuerda las medias azules de algodón que llevaba el embajador en su último baile"
+  },
+  {
+   "para": "c13p037",
+   "kind": "shows",
+   "who": "duquesa de Bara",
+   "event": "teme que la banquera sepa de las hipotecas sobre sus tierras"
+  },
+  {
+   "para": "c13p044",
+   "kind": "shows",
+   "who": "López Moreno",
+   "event": "dice que su marido está en Matapuerca, si es que vive"
+  },
+  {
+   "para": "c13p054",
+   "kind": "shows",
+   "who": "López Moreno",
+   "event": "sospecha que el cura Santa Cruz le robó el brillante en el túnel"
+  },
+  {
+   "para": "c13p057",
+   "kind": "shows",
+   "who": "López Moreno",
+   "event": "dice que vio a don Carlos en un altito al salir del túnel"
+  },
+  {
+   "para": "c13p063",
+   "kind": "shows",
+   "who": "general Pastor",
+   "event": "pregunta a la banquera por los levantamientos socialistas en Andalucía"
+  },
+  {
+   "para": "c13p069",
+   "kind": "shows",
+   "who": "López Moreno",
+   "event": "cuenta que una horda invadió Matapuerca, mató al aperador y a tres guardas"
+  },
+  {
+   "para": "c13p070",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "recuerda que los agustinos perdieron la dehesa con la desamortización de Mendizábal"
+  },
+  {
+   "para": "c13p079",
+   "kind": "private",
+   "event": "el general Pastor calcula las sangrías que podrá hacer a los López Moreno",
+   "knowers": [
+    "general Pastor"
+   ],
+   "not": [
+    "López Moreno"
+   ]
+  },
+  {
+   "para": "c14p011",
+   "kind": "private",
+   "event": "Jacobo desaparece de la corte a la misma hora en que corre la falsa nueva sobre Prim",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c14p016",
+   "kind": "private",
+   "event": "Jacobo sale de Constantinopla de noche con una sola maleta",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": [
+    "embajada española"
+   ]
+  },
+  {
+   "para": "c14p024",
+   "kind": "private",
+   "event": "Jacobo cierra la puerta por dentro y se dispone a abrir el cartapacio",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c14p026",
+   "kind": "private",
+   "event": "Jacobo despega el sello de lacre del cartapacio con una hojilla caldeada",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c14p028",
+   "kind": "private",
+   "event": "Jacobo abre los dos sobres sellados con la insignia masónica",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c14p029",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "dice '¡Ah, pillo!' al leer los artículos que nombran al marqués de Sabadell, como si ya los conociera"
+  },
+  {
+   "para": "c14p031",
+   "kind": "private",
+   "event": "Jacobo abre el último paquete y encuentra un nombre que lo sobresalta",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c14p040",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "recuerda la palabra 'Neckan' de las logias y la asocia con la venganza"
+  },
+  {
+   "para": "c14p045",
+   "kind": "private",
+   "event": "el tío Frasquito oculta en el bolsillo algo que llevaba en la mano",
+   "knowers": [
+    "tío Frasquito"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c14p046",
+   "kind": "private",
+   "event": "Jacobo escucha junto a la puertecilla que comunica los cuartos",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c15p004",
+   "kind": "private",
+   "event": "el tío Frasquito se saca la dentadura en la escalera, sin que nadie lo vea",
+   "knowers": [
+    "tío Frasquito"
+   ],
+   "not": []
+  },
+  {
+   "para": "c15p009",
+   "kind": "shows",
+   "who": "tío Frasquito",
+   "event": "teme que Jacobo haya visto que no tiene dientes"
+  },
+  {
+   "para": "c15p031",
+   "kind": "private",
+   "event": "el tío Frasquito se esconde del criado y pide a Jacobo que conteste",
+   "knowers": [
+    "tío Frasquito",
+    "Jacobo"
+   ],
+   "not": [
+    "criado de servicio"
+   ]
+  },
+  {
+   "para": "c15p033",
+   "kind": "private",
+   "event": "Jacobo ve que el tío Frasquito está en su poder y empieza a trazar su plan",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": [
+    "tío Frasquito"
+   ]
+  },
+  {
+   "para": "c15p034",
+   "kind": "private",
+   "event": "Jacobo dice al criado que fue una alarma infundada",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": [
+    "criado de servicio"
+   ]
+  },
+  {
+   "para": "c15p035",
+   "kind": "private",
+   "event": "los tres sellos quedan sobre la mesa, olvidados por Jacobo",
+   "knowers": [
+    "Jacobo",
+    "tío Frasquito"
+   ],
+   "not": []
+  },
+  {
+   "para": "c15p041",
+   "kind": "shows",
+   "who": "tío Frasquito",
+   "event": "identifica la corona como italiana, sobre la cruz de Saboya, y dice que tiene uno igual de Víctor Manuel"
+  },
+  {
+   "para": "c15p046",
+   "kind": "shows",
+   "who": "tío Frasquito",
+   "event": "reconoce el compás, la escuadra y la rama de acacia como símbolos de logia"
+  },
+  {
+   "para": "c15p050",
+   "kind": "private",
+   "event": "Jacobo entrega los tres sellos al tío Frasquito",
+   "knowers": [
+    "Jacobo",
+    "tío Frasquito"
+   ],
+   "not": []
+  },
+  {
+   "para": "c15p056",
+   "kind": "shows",
+   "who": "tío Frasquito",
+   "event": "sabe que Jacobo abandonó la embajada de Constantinopla"
+  },
+  {
+   "para": "c15p062",
+   "kind": "private",
+   "event": "Jacobo cuenta al tío Frasquito la historia de la cadina Sarahí",
+   "knowers": [
+    "Jacobo",
+    "tío Frasquito"
+   ],
+   "not": [
+    "público de París"
+   ]
+  },
+  {
+   "para": "c15p063",
+   "kind": "shows",
+   "who": "tío Frasquito",
+   "event": "quiere difundir al día siguiente la historia de la cadina Sarahí"
+  },
+  {
+   "para": "c15p072",
+   "kind": "private",
+   "event": "Jacobo da al tío Frasquito la babucha de raso blanco",
+   "knowers": [
+    "Jacobo",
+    "tío Frasquito"
+   ],
+   "not": []
+  },
+  {
+   "para": "c15p079",
+   "kind": "shows",
+   "who": "tío Frasquito",
+   "event": "sospecha que Jacobo le ha contado una sarta de mentiras, porque la suela está limpia"
+  },
+  {
+   "para": "c15p081",
+   "kind": "private",
+   "event": "Jacobo esconde la babucha compañera, comprada en el Gran Bazar",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": [
+    "tío Frasquito"
+   ]
+  },
+  {
+   "para": "c15p082",
+   "kind": "shows",
+   "who": "tío Frasquito",
+   "event": "pide a Jacobo que no cuente lo del gorro y el incendio"
+  },
+  {
+   "para": "c15p084",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "dice que ni siquiera se acordaba del gorro incendiado"
+  },
+  {
+   "para": "c15p089",
+   "kind": "shows",
+   "who": "tío Frasquito",
+   "event": "imagina al eunuco estrangulado que Jacobo le había contado"
+  }
+ ]
+}

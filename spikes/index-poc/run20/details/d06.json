@@ -1,0 +1,900 @@
+{
+ "details": [
+  {
+   "para": "c16p001",
+   "kind": "place",
+   "subject": "certamen de belleza femenina",
+   "attribute": "celebrado en",
+   "value": "Spa, luego Budapest"
+  },
+  {
+   "para": "c16p002",
+   "kind": "thing",
+   "subject": "retrato de la condesa de Albornoz",
+   "attribute": "kind",
+   "value": "retrato pintado por Bonnat, obra maestra de exposición"
+  },
+  {
+   "para": "c16p002",
+   "kind": "holder",
+   "subject": "condesa de Albornoz",
+   "attribute": "holds",
+   "value": "retrato de Bonnat, enviado de exposición en exposición"
+  },
+  {
+   "para": "c16p003",
+   "kind": "place",
+   "subject": "condesa de Albornoz",
+   "attribute": "posa en",
+   "value": "estudio del gran artista (Bonnat), París"
+  },
+  {
+   "para": "c16p003",
+   "kind": "habit",
+   "subject": "condesa de Albornoz",
+   "attribute": "posa",
+   "value": "tres veces por semana"
+  },
+  {
+   "para": "c16p003",
+   "kind": "thing",
+   "subject": "retrato",
+   "attribute": "price",
+   "value": "cuarenta mil francos"
+  },
+  {
+   "para": "c16p003",
+   "kind": "saw",
+   "subject": "Juanito Velarde",
+   "attribute": "absent",
+   "value": "aparece vivo y sonriente sólo en un sueño de la condesa"
+  },
+  {
+   "para": "c16p004",
+   "kind": "place",
+   "subject": "Currita",
+   "attribute": "stays in",
+   "value": "Grand Hôtel"
+  },
+  {
+   "para": "c16p004",
+   "kind": "relation",
+   "subject": "Kate",
+   "attribute": "relation",
+   "value": "doncella inglesa de Currita"
+  },
+  {
+   "para": "c16p004",
+   "kind": "thing",
+   "subject": "mantilla española de encajes",
+   "attribute": "material",
+   "value": "encajes"
+  },
+  {
+   "para": "c16p004",
+   "kind": "holder",
+   "subject": "Currita",
+   "attribute": "holds",
+   "value": "mantilla española de encajes, prendida por Kate"
+  },
+  {
+   "para": "c16p004",
+   "kind": "thing",
+   "subject": "agujas de oro",
+   "attribute": "material",
+   "value": "oro"
+  },
+  {
+   "para": "c16p004",
+   "kind": "holder",
+   "subject": "Kate",
+   "attribute": "holds",
+   "value": "dos largas agujas de oro (con las que prende la mantilla)"
+  },
+  {
+   "para": "c16p005",
+   "kind": "place",
+   "subject": "duquesa de Bara",
+   "attribute": "waits for Currita, to go to",
+   "value": "palacio Basilewsky"
+  },
+  {
+   "para": "c16p010",
+   "kind": "saw",
+   "subject": "Fernandito",
+   "attribute": "absent",
+   "value": "desde anoche no ha vuelto"
+  },
+  {
+   "para": "c16p012",
+   "kind": "habit",
+   "subject": "Currita",
+   "attribute": "never",
+   "value": "jamás pudo soportar el humo del tabaco; rechaza el cigarrillo de Kate"
+  },
+  {
+   "para": "c16p016",
+   "kind": "thing",
+   "subject": "toilette de luto de la duquesa de Bara",
+   "attribute": "colour",
+   "value": "luto"
+  },
+  {
+   "para": "c16p016",
+   "kind": "thing",
+   "subject": "mantilla de la duquesa de Bara",
+   "attribute": "kind",
+   "value": "mantilla española"
+  },
+  {
+   "para": "c16p019",
+   "kind": "thing",
+   "subject": "abanico de la duquesa de Bara",
+   "attribute": "holder",
+   "value": "duquesa de Bara (lo compró ayer)"
+  },
+  {
+   "para": "c16p019",
+   "kind": "place",
+   "subject": "Compagnie Lyormaise",
+   "attribute": "sells",
+   "value": "abanicos; a la vuelta de la esquina"
+  },
+  {
+   "para": "c16p019",
+   "kind": "holder",
+   "subject": "Kate",
+   "attribute": "holds",
+   "value": "traerá un abanico igual comprado en la Compagnie Lyormaise"
+  },
+  {
+   "para": "c16p020",
+   "kind": "thing",
+   "subject": "abanico de la duquesa de Bara",
+   "attribute": "material",
+   "value": "nácar quemado, muy oscuro"
+  },
+  {
+   "para": "c16p020",
+   "kind": "thing",
+   "subject": "abanico de la duquesa de Bara",
+   "attribute": "material",
+   "value": "país de seda negra"
+  },
+  {
+   "para": "c16p020",
+   "kind": "holder",
+   "subject": "Kate",
+   "attribute": "holds",
+   "value": "pagará el abanico en la tienda"
+  },
+  {
+   "para": "c16p025",
+   "kind": "relation",
+   "subject": "Currita",
+   "attribute": "married to",
+   "value": "Fernandito, catorce años de matrimonio"
+  },
+  {
+   "para": "c16p025",
+   "kind": "relation",
+   "subject": "Currita",
+   "attribute": "children",
+   "value": "Lilí y Alfredito, sus dos hijos"
+  },
+  {
+   "para": "c16p026",
+   "kind": "thing",
+   "subject": "gabán de Fernandito",
+   "attribute": "state",
+   "value": "cuello en pie"
+  },
+  {
+   "para": "c16p026",
+   "kind": "thing",
+   "subject": "camisa de Fernandito",
+   "attribute": "state",
+   "value": "ajada"
+  },
+  {
+   "para": "c16p026",
+   "kind": "thing",
+   "subject": "sombrero de Fernandito",
+   "attribute": "state",
+   "value": "apabullado"
+  },
+  {
+   "para": "c16p026",
+   "kind": "thing",
+   "subject": "ojos de Fernandito",
+   "attribute": "state",
+   "value": "rojos e hinchados"
+  },
+  {
+   "para": "c16p026",
+   "kind": "saw",
+   "subject": "Currita",
+   "attribute": "saw",
+   "value": "Fernandito llega con cuello del gabán en pie, camisa ajada, sombrero apabullado, ojos rojos y aliento a vino trasnochado"
+  },
+  {
+   "para": "c16p027",
+   "kind": "place",
+   "subject": "Fernandito",
+   "attribute": "visited",
+   "value": "Jardín de las Plantas (los antropófagos)"
+  },
+  {
+   "para": "c16p031",
+   "kind": "thing",
+   "subject": "frac de Fernandito",
+   "attribute": "holder",
+   "value": "Fernandito (visita a los antropófagos a las diez de la mañana)"
+  },
+  {
+   "para": "c16p031",
+   "kind": "thing",
+   "subject": "corbata blanca de Fernandito",
+   "attribute": "holder",
+   "value": "Fernandito"
+  },
+  {
+   "para": "c16p034",
+   "kind": "relation",
+   "subject": "Jacobo Sabadell",
+   "attribute": "relation",
+   "value": "marido de la prima Elvira; Currita lo llama también Jacobo Téllez"
+  },
+  {
+   "para": "c16p037",
+   "kind": "relation",
+   "subject": "Jacobo",
+   "attribute": "name",
+   "value": "Fernandito creía que se llamaba Benito"
+  },
+  {
+   "para": "c16p040",
+   "kind": "thing",
+   "subject": "quince mil duros",
+   "attribute": "origin",
+   "value": "premio de lotería de Velarde, cobrado por Fernandito a la chita callando"
+  },
+  {
+   "para": "c16p044",
+   "kind": "habit",
+   "subject": "Fernandito",
+   "attribute": "dislikes",
+   "value": "aborrece los retratos; jamás ha tocado una máquina fotográfica"
+  },
+  {
+   "para": "c16p045",
+   "kind": "thing",
+   "subject": "cajita de cartón",
+   "attribute": "material",
+   "value": "cartón"
+  },
+  {
+   "para": "c16p045",
+   "kind": "holder",
+   "subject": "tío Frasquito",
+   "attribute": "holds",
+   "value": "cajita de cartón con la babucha entre papeles de seda"
+  },
+  {
+   "para": "c16p046",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "stays in",
+   "value": "su aposento del Gran Hôtel"
+  },
+  {
+   "para": "c16p048",
+   "kind": "thing",
+   "subject": "babucha",
+   "attribute": "origin",
+   "value": "comprada en el Gran Bazar"
+  },
+  {
+   "para": "c16p048",
+   "kind": "thing",
+   "subject": "saco de cuero",
+   "attribute": "material",
+   "value": "cuero"
+  },
+  {
+   "para": "c16p048",
+   "kind": "place",
+   "subject": "saco de cuero",
+   "attribute": "location",
+   "value": "en lo profundo del mar de Mármara"
+  },
+  {
+   "para": "c16p050",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "visits",
+   "value": "acude muy de mañana, atraído por el dinero"
+  },
+  {
+   "para": "c16p051",
+   "kind": "place",
+   "subject": "Diógenes",
+   "attribute": "lives in",
+   "value": "modesta maison meublée"
+  },
+  {
+   "para": "c16p051",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "eats",
+   "value": "se sienta de diario a la primera mesa puesta, sin esperar invitación"
+  },
+  {
+   "para": "c16p051",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "borrows",
+   "value": "cuando no tiene dinero lo pide prestado y no paga"
+  },
+  {
+   "para": "c16p051",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "drinks",
+   "value": "en toda su vida no ha probado una gota de licor"
+  },
+  {
+   "para": "c16p053",
+   "kind": "habit",
+   "subject": "Jacobo",
+   "attribute": "never",
+   "value": "jamás tomaría en la mano una carta"
+  },
+  {
+   "para": "c16p053",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "refuses to tread",
+   "value": "París; no saldrá del hotel"
+  },
+  {
+   "para": "c16p053",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "travels to",
+   "value": "Biarritz, a la mañana siguiente; no irá a Madrid"
+  },
+  {
+   "para": "c16p054",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "drinks",
+   "value": "borrachera continua, ojos abotagados"
+  },
+  {
+   "para": "c16p057",
+   "kind": "holder",
+   "subject": "Elvira",
+   "attribute": "holds",
+   "value": "renta de miles, por el pleito ganado con la Monterrubio"
+  },
+  {
+   "para": "c16p073",
+   "kind": "relation",
+   "subject": "Elvira",
+   "attribute": "confessor",
+   "value": "padre Cifuentes"
+  },
+  {
+   "para": "c16p079",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "self-description",
+   "value": "truhán, borracho, perdis"
+  },
+  {
+   "para": "c16p083",
+   "kind": "saw",
+   "subject": "Diógenes",
+   "attribute": "saw",
+   "value": "Elvira en casa de María Villasis"
+  },
+  {
+   "para": "c16p084",
+   "kind": "relation",
+   "subject": "María Villasis",
+   "attribute": "friend of",
+   "value": "Elvira, amiga íntima"
+  },
+  {
+   "para": "c16p085",
+   "kind": "relation",
+   "subject": "María Villasis",
+   "attribute": "marital status",
+   "value": "viuda"
+  },
+  {
+   "para": "c16p092",
+   "kind": "relation",
+   "subject": "Jacobo",
+   "attribute": "name",
+   "value": "Villamelón le llama Benito"
+  },
+  {
+   "para": "c16p094",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "lunch appointment",
+   "value": "con Currita, a las dos"
+  },
+  {
+   "para": "c16p096",
+   "kind": "habit",
+   "subject": "Currita",
+   "attribute": "feeling",
+   "value": "tiene debilidad por la familia; siempre con Benito"
+  },
+  {
+   "para": "c17p002",
+   "kind": "relation",
+   "subject": "Luisito Bonaparte",
+   "attribute": "relation",
+   "value": "conde consorte de Teba; tío Frasquito lo cuenta entre sus sobrinos"
+  },
+  {
+   "para": "c17p003",
+   "kind": "thing",
+   "subject": "tres caramelos de malvavisco",
+   "attribute": "holder",
+   "value": "tío Frasquito"
+  },
+  {
+   "para": "c17p003",
+   "kind": "place",
+   "subject": "tío Frasquito",
+   "attribute": "returns to",
+   "value": "Gran Hôtel, a las cuatro de la tarde"
+  },
+  {
+   "para": "c17p003",
+   "kind": "thing",
+   "subject": "babucha",
+   "attribute": "state",
+   "value": "apócrifa de la cadina"
+  },
+  {
+   "para": "c17p007",
+   "kind": "saw",
+   "subject": "Elvira",
+   "attribute": "saw",
+   "value": "López Moreno dijo ayer que la había visto"
+  },
+  {
+   "para": "c17p007",
+   "kind": "place",
+   "subject": "Elvira",
+   "attribute": "is in",
+   "value": "Biarritz (probablemente)"
+  },
+  {
+   "para": "c17p013",
+   "kind": "relation",
+   "subject": "padre Cifuentes",
+   "attribute": "relation",
+   "value": "sobrino de tío Frasquito"
+  },
+  {
+   "para": "c17p013",
+   "kind": "relation",
+   "subject": "padre Cifuentes",
+   "attribute": "relation",
+   "value": "hijo de Tonino Cifuentes, subsecretario de Estado en tiempo de Iztúriz"
+  },
+  {
+   "para": "c17p013",
+   "kind": "relation",
+   "subject": "padre Cifuentes",
+   "attribute": "relation",
+   "value": "hermano de madre de la Vegallana"
+  },
+  {
+   "para": "c17p015",
+   "kind": "place",
+   "subject": "padre Cifuentes",
+   "attribute": "lives in",
+   "value": "rue de Sévres, París"
+  },
+  {
+   "para": "c17p015",
+   "kind": "habit",
+   "subject": "padre Cifuentes",
+   "attribute": "travel",
+   "value": "desde el 68 no ha estado en España sino de paso"
+  },
+  {
+   "para": "c17p024",
+   "kind": "habit",
+   "subject": "padre Cifuentes",
+   "attribute": "never",
+   "value": "no puede entrar en casa donde esté Pepita sin que ella salga primero"
+  },
+  {
+   "para": "c17p024",
+   "kind": "relation",
+   "subject": "Pepita Abando",
+   "attribute": "relation",
+   "value": "amante de Pablo Verra, sabido por su marido"
+  },
+  {
+   "para": "c17p024",
+   "kind": "relation",
+   "subject": "Pablo Verra",
+   "attribute": "relation",
+   "value": "amante de Pepita Abando"
+  },
+  {
+   "para": "c17p024",
+   "kind": "place",
+   "subject": "Pablo Verra",
+   "attribute": "is ill in",
+   "value": "su casa, con Pepita a su cabecera"
+  },
+  {
+   "para": "c17p028",
+   "kind": "relation",
+   "subject": "padre Cifuentes",
+   "attribute": "relation",
+   "value": "confesor y director íntimo de Elvira"
+  },
+  {
+   "para": "c17p042",
+   "kind": "relation",
+   "subject": "tío Frasquito",
+   "attribute": "relation",
+   "value": "amigo del padre y del abuelo de Jacobo"
+  },
+  {
+   "para": "c17p044",
+   "kind": "relation",
+   "subject": "Elvira",
+   "attribute": "relation",
+   "value": "marquesa de Sabadell, mujer de Jacobo"
+  },
+  {
+   "para": "c17p046",
+   "kind": "relation",
+   "subject": "Elvira",
+   "attribute": "social tie",
+   "value": "sólo se trata con la sobrina Villasis"
+  },
+  {
+   "para": "c17p046",
+   "kind": "relation",
+   "subject": "María Villasis",
+   "attribute": "relation",
+   "value": "sobrina de tío Frasquito"
+  },
+  {
+   "para": "c17p048",
+   "kind": "saw",
+   "subject": "Elvira",
+   "attribute": "absent from",
+   "value": "teatro, baile, la Castellana, casa de Montijo"
+  },
+  {
+   "para": "c17p048",
+   "kind": "habit",
+   "subject": "Elvira",
+   "attribute": "sleeps",
+   "value": "sobre una tarima"
+  },
+  {
+   "para": "c17p048",
+   "kind": "habit",
+   "subject": "Elvira",
+   "attribute": "fasts",
+   "value": "a pan y agua"
+  },
+  {
+   "para": "c17p048",
+   "kind": "habit",
+   "subject": "Elvira",
+   "attribute": "disciplines",
+   "value": "con un gato"
+  },
+  {
+   "para": "c17p048",
+   "kind": "saw",
+   "subject": "doncella de Carmen Tagle",
+   "attribute": "saw",
+   "value": "había estado en casa de Elvira"
+  },
+  {
+   "para": "c17p056",
+   "kind": "place",
+   "subject": "Elvira",
+   "attribute": "lives in",
+   "value": "principal muy modestito, junto a las Carboneras"
+  },
+  {
+   "para": "c17p056",
+   "kind": "saw",
+   "subject": "tío Frasquito",
+   "attribute": "saw",
+   "value": "Elvira en casa de su sobrina Villasis; tres visitas sin recibir"
+  },
+  {
+   "para": "c17p058",
+   "kind": "holder",
+   "subject": "Elvira",
+   "attribute": "holds",
+   "value": "renta de quince a veinte mil duros, por el pleito ganado con la Monterrubio"
+  },
+  {
+   "para": "c17p067",
+   "kind": "place",
+   "subject": "colonia española",
+   "attribute": "waits for the mail in",
+   "value": "terraza del hotel"
+  },
+  {
+   "para": "c17p068",
+   "kind": "thing",
+   "subject": "babucha",
+   "attribute": "state",
+   "value": "suela frotada para que aparezca usada; perfumada"
+  },
+  {
+   "para": "c17p069",
+   "kind": "place",
+   "subject": "López Moreno",
+   "attribute": "longs for",
+   "value": "encinares de Matapuerca, provincia de Toledo"
+  },
+  {
+   "para": "c17p069",
+   "kind": "holder",
+   "subject": "López Moreno",
+   "attribute": "holds",
+   "value": "piquillos adeudados por la duquesa de Bara"
+  },
+  {
+   "para": "c17p072",
+   "kind": "relation",
+   "subject": "Gonzalito",
+   "attribute": "relation",
+   "value": "primogénito de la duquesa de Bara"
+  },
+  {
+   "para": "c17p072",
+   "kind": "relation",
+   "subject": "Lucy",
+   "attribute": "relation",
+   "value": "née López Moreno"
+  },
+  {
+   "para": "c17p072",
+   "kind": "place",
+   "subject": "Lucy y Gonzalito",
+   "attribute": "go to",
+   "value": "Skating-Rink, hoy"
+  },
+  {
+   "para": "c17p075",
+   "kind": "saw",
+   "subject": "Jacobo",
+   "attribute": "absent from",
+   "value": "almuerzo de Currita, por descansar del viaje"
+  },
+  {
+   "para": "c17p075",
+   "kind": "place",
+   "subject": "Currita",
+   "attribute": "sleeps in",
+   "value": "sus habitaciones del cuarto piso"
+  },
+  {
+   "para": "c17p076",
+   "kind": "relation",
+   "subject": "Leopoldina Pastor",
+   "attribute": "relation",
+   "value": "esposa del general Pastor"
+  },
+  {
+   "para": "c17p076",
+   "kind": "saw",
+   "subject": "Jacobo",
+   "attribute": "absent",
+   "value": "no aparece por ninguna parte; el general Pastor no logró dar con él"
+  },
+  {
+   "para": "c17p077",
+   "kind": "thing",
+   "subject": "traje de gran gala de tío Frasquito",
+   "attribute": "state",
+   "value": "vestido de gala, cargado de perfumes"
+  },
+  {
+   "para": "c17p077",
+   "kind": "relation",
+   "subject": "marquesa de Sabadell",
+   "attribute": "relation",
+   "value": "muy amada prima de Currita"
+  },
+  {
+   "para": "c17p087",
+   "kind": "thing",
+   "subject": "abanico de Currita",
+   "attribute": "holder",
+   "value": "Currita"
+  },
+  {
+   "para": "c17p088",
+   "kind": "place",
+   "subject": "Fernandito",
+   "attribute": "goes to see",
+   "value": "Jacobo, para invitarlo a comer"
+  },
+  {
+   "para": "c17p089",
+   "kind": "thing",
+   "subject": "gabán de tío Frasquito",
+   "attribute": "material",
+   "value": "pieles"
+  },
+  {
+   "para": "c17p089",
+   "kind": "thing",
+   "subject": "pechera de tío Frasquito",
+   "attribute": "colour",
+   "value": "inmaculada"
+  },
+  {
+   "para": "c17p089",
+   "kind": "thing",
+   "subject": "turquesa de tío Frasquito",
+   "attribute": "colour",
+   "value": "celeste, bajo la corbata blanca"
+  },
+  {
+   "para": "c17p089",
+   "kind": "thing",
+   "subject": "corbata blanca de tío Frasquito",
+   "attribute": "holder",
+   "value": "tío Frasquito"
+  },
+  {
+   "para": "c17p090",
+   "kind": "habit",
+   "subject": "tío Frasquito",
+   "attribute": "smokes",
+   "value": "nunca fuma; lleva cigarros a prevención"
+  },
+  {
+   "para": "c17p090",
+   "kind": "thing",
+   "subject": "cigarros",
+   "attribute": "holder",
+   "value": "tío Frasquito"
+  },
+  {
+   "para": "c17p090",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "drinks",
+   "value": "ron y ginebra"
+  },
+  {
+   "para": "c17p091",
+   "kind": "thing",
+   "subject": "tarjeta",
+   "attribute": "holder",
+   "value": "tío Frasquito, para el padre Cifuentes"
+  },
+  {
+   "para": "c17p094",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "travels to",
+   "value": "Biarritz, mañana por la noche"
+  },
+  {
+   "para": "c17p096",
+   "kind": "thing",
+   "subject": "cartapacio del rey",
+   "attribute": "holder",
+   "value": "Elvira, según tío Frasquito; lo ha leído entero"
+  },
+  {
+   "para": "c17p096",
+   "kind": "thing",
+   "subject": "cartapacio del rey",
+   "attribute": "state",
+   "value": "lleno de cartas que comprometen a medio ministerio"
+  },
+  {
+   "para": "c17p097",
+   "kind": "saw",
+   "subject": "Currita",
+   "attribute": "told",
+   "value": "Diógenes toma partido por la Sabadell"
+  },
+  {
+   "para": "c17p098",
+   "kind": "place",
+   "subject": "Diógenes",
+   "attribute": "writes in",
+   "value": "gabinete del salón de lectura"
+  },
+  {
+   "para": "c17p101",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "fled from",
+   "value": "Constantinopla"
+  },
+  {
+   "para": "c17p101",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "travels to",
+   "value": "Biarritz, al día siguiente"
+  },
+  {
+   "para": "c17p110",
+   "kind": "relation",
+   "subject": "Monina",
+   "attribute": "relation",
+   "value": "niña de cuatro años, ídolo del corazón de Diógenes"
+  },
+  {
+   "para": "c17p110",
+   "kind": "habit",
+   "subject": "Monina",
+   "attribute": "habit",
+   "value": "le tira de las patillas y le hace andar a cuatro pies, guiándole por una oreja"
+  },
+  {
+   "para": "c17p112",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "drinks",
+   "value": "por tres días no bebe; al cuarto vuelve el vicio"
+  },
+  {
+   "para": "c17p112",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "never",
+   "value": "jamás volvió a besar a la niña"
+  },
+  {
+   "para": "c17p113",
+   "kind": "thing",
+   "subject": "muñeco que dice papá y mamá",
+   "attribute": "holder",
+   "value": "Diógenes, que lo llevará a Monina"
+  },
+  {
+   "para": "c17p114",
+   "kind": "relation",
+   "subject": "María Villasis",
+   "attribute": "relation",
+   "value": "marquesa de Villasis"
+  },
+  {
+   "para": "c17p114",
+   "kind": "place",
+   "subject": "María Villasis",
+   "attribute": "lives in",
+   "value": "Villa María, Biarritz"
+  },
+  {
+   "para": "c17p115",
+   "kind": "place",
+   "subject": "Villa María",
+   "attribute": "location",
+   "value": "Biarritz"
+  }
+ ]
+}

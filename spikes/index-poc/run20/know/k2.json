@@ -1,0 +1,475 @@
+{
+ "rows": [
+  {
+   "para": "c06p003",
+   "kind": "private",
+   "event": "Kate avisa a Currita del registro de la policía",
+   "knowers": [
+    "Currita",
+    "Kate"
+   ],
+   "not": [
+    "Villamelón"
+   ]
+  },
+  {
+   "para": "c06p003",
+   "kind": "private",
+   "event": "Currita manda a un pinche por la tapia del jardín a avisar a Butrón",
+   "knowers": [
+    "Currita",
+    "pinche de cocina"
+   ],
+   "not": [
+    "Villamelón"
+   ]
+  },
+  {
+   "para": "c06p004",
+   "kind": "private",
+   "event": "Currita pide a Villamelón que se levante a recibir a la policía; él se queda en la cama",
+   "knowers": [
+    "Currita",
+    "Villamelón"
+   ],
+   "not": []
+  },
+  {
+   "para": "c06p004",
+   "kind": "shows",
+   "who": "Villamelón",
+   "event": "atribuye la llegada de la policía a su carta, y recuerda que Currita se lo había profetizado"
+  },
+  {
+   "para": "c06p005",
+   "kind": "private",
+   "event": "Currita manda a don Pablo Solera guiar el registro mientras ella se retira a la sala de billar",
+   "knowers": [
+    "Pablo Solera"
+   ],
+   "not": [
+    "Currita"
+   ]
+  },
+  {
+   "para": "c06p010",
+   "kind": "private",
+   "event": "Villamelón come chocolate y picatostes a escondidas en el comedor, y los invitados lo sorprenden",
+   "knowers": [
+    "Leopoldina Pastor",
+    "Villamelón"
+   ],
+   "not": []
+  },
+  {
+   "para": "c07p005",
+   "kind": "private",
+   "event": "Butrón se lleva a Currita a un gabinete aparte para hablar a solas",
+   "knowers": [
+    "Butrón",
+    "Currita"
+   ],
+   "not": []
+  },
+  {
+   "para": "c07p017",
+   "kind": "private",
+   "event": "Martínez amenaza a Currita con publicar una carta de Fernandito, y ella paga por ella",
+   "knowers": [
+    "Currita",
+    "Martínez"
+   ],
+   "not": [
+    "Villamelón"
+   ]
+  },
+  {
+   "para": "c07p019",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "recuerda lo que contó en casa de Beatriz sobre el ofrecimiento del cargo"
+  },
+  {
+   "para": "c07p023",
+   "kind": "private",
+   "event": "Currita paga 3.000 duros a Martínez para recuperar la carta",
+   "knowers": [
+    "Currita",
+    "Martínez"
+   ],
+   "not": [
+    "Villamelón"
+   ]
+  },
+  {
+   "para": "c07p028",
+   "kind": "private",
+   "event": "Currita dice a Butrón que rompió la carta y tiró los pedazos por el desagüe del baño",
+   "knowers": [
+    "Currita",
+    "Butrón"
+   ],
+   "not": []
+  },
+  {
+   "para": "c07p036",
+   "kind": "private",
+   "event": "Butrón promete a Currita guardar el secreto del asunto",
+   "knowers": [
+    "Butrón",
+    "Currita"
+   ],
+   "not": []
+  },
+  {
+   "para": "c07p051",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "al leer en la lista 'un paquete de veinticinco cartas, atado con una cinta de color de rosa' se queda extrañada, como quien sabe de ellas"
+  },
+  {
+   "para": "c07p064",
+   "kind": "private",
+   "event": "Don Pablo Solera dice a Currita y Butrón dónde estaban las cartas: en la arquita del gabinete",
+   "knowers": [
+    "Currita",
+    "Pablo Solera",
+    "Butrón"
+   ],
+   "not": []
+  },
+  {
+   "para": "c07p064",
+   "kind": "shows",
+   "who": "Pablo Solera",
+   "event": "sabe que la arquita tiene un cajoncito con secreto"
+  },
+  {
+   "para": "c07p069",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "al tocar el ramo de violetas secas en el cajoncito oculto dice '¡Ya!', recordando las cartas"
+  },
+  {
+   "para": "c08p003",
+   "kind": "private",
+   "event": "Currita encarga a Villamelón negociar con Martínez y el ministro de Ultramar, sin dar ella la cara",
+   "knowers": [
+    "Currita",
+    "Villamelón"
+   ],
+   "not": []
+  },
+  {
+   "para": "c08p004",
+   "kind": "private",
+   "event": "Villamelón escribe al ministro una carta comprometedora, contra lo que Currita le había ordenado",
+   "knowers": [
+    "Villamelón",
+    "ministro"
+   ],
+   "not": [
+    "Currita"
+   ]
+  },
+  {
+   "para": "c08p005",
+   "kind": "private",
+   "event": "Currita escribe al gobernador un anónimo que acusa a ella misma y a Butrón de un complot",
+   "knowers": [
+    "Currita",
+    "gobernador"
+   ],
+   "not": []
+  },
+  {
+   "para": "c08p007",
+   "kind": "private",
+   "event": "Martínez cuenta al gobernador la escena de la carta quemada ante el gabinete",
+   "knowers": [
+    "Martínez",
+    "gobernador"
+   ],
+   "not": []
+  },
+  {
+   "para": "c08p008",
+   "kind": "shows",
+   "who": "gobernador",
+   "event": "reconoce la letra del anónimo en el papelillo con el timbre de la condesa"
+  },
+  {
+   "para": "c08p010",
+   "kind": "shows",
+   "who": "Martínez",
+   "event": "se burla de la conspiración, que sabe falsa: '¡Abortó la conspiración!'"
+  },
+  {
+   "para": "c08p012",
+   "kind": "private",
+   "event": "Currita olvida que en un cajoncito oculto hay un paquete de cartas de un capitán de artillería",
+   "knowers": [
+    "Currita",
+    "capitán de artillería"
+   ],
+   "not": []
+  },
+  {
+   "para": "c08p014",
+   "kind": "shows",
+   "who": "Martínez",
+   "event": "dice que en Madrid todos saben o suponen que esas cartas existen"
+  },
+  {
+   "para": "c08p018",
+   "kind": "private",
+   "event": "Martínez propone al gobernador devolver las cartas al marido y no a la condesa",
+   "knowers": [
+    "Martínez",
+    "gobernador"
+   ],
+   "not": [
+    "Currita"
+   ]
+  },
+  {
+   "para": "c08p020",
+   "kind": "private",
+   "event": "El gobernador escribe a Villamelón devolviéndole las veinticinco cartas",
+   "knowers": [
+    "gobernador",
+    "Villamelón"
+   ],
+   "not": [
+    "Currita"
+   ]
+  },
+  {
+   "para": "c08p021",
+   "kind": "private",
+   "event": "García Gómez, avisado por Isabel Mazacán, informa al gobernador del plan de mantillas y peinetas",
+   "knowers": [
+    "García Gómez",
+    "gobernador"
+   ],
+   "not": []
+  },
+  {
+   "para": "c08p021",
+   "kind": "shows",
+   "who": "García Gómez",
+   "event": "conoce la orden del marqués de Butrón de llevar mantillas y peinetas esa tarde"
+  },
+  {
+   "para": "c08p025",
+   "kind": "private",
+   "event": "Martínez y el gobernador llaman a Claudio Molinos y le encargan la partida de la porra",
+   "knowers": [
+    "gobernador",
+    "Martínez",
+    "Claudio Molinos"
+   ],
+   "not": []
+  },
+  {
+   "para": "c08p032",
+   "kind": "private",
+   "event": "Martínez presencia desde una ventana del hotelito escondido la escena del landó",
+   "knowers": [
+    "Martínez"
+   ],
+   "not": []
+  },
+  {
+   "para": "c09p004",
+   "kind": "private",
+   "event": "Pedro López visita el palacio y ve a Currita en salón de noche y a Villamelón en la cama",
+   "knowers": [
+    "Pedro López",
+    "Currita",
+    "Villamelón"
+   ],
+   "not": []
+  },
+  {
+   "para": "c09p016",
+   "kind": "private",
+   "event": "Villamelón lee el B. L. M. del gobernador y repasa a solas las veinticinco cartas",
+   "knowers": [
+    "Villamelón"
+   ],
+   "not": [
+    "Currita"
+   ]
+  },
+  {
+   "para": "c09p017",
+   "kind": "shows",
+   "who": "Villamelón",
+   "event": "entiende en la carta del artillero el juego con su nombre, 'villa' y 'melón', y va a castigar a Currita"
+  },
+  {
+   "para": "c09p020",
+   "kind": "private",
+   "event": "Villamelón golpea en la galería al perro de Kamschatka",
+   "knowers": [
+    "Villamelón"
+   ],
+   "not": []
+  },
+  {
+   "para": "c09p026",
+   "kind": "private",
+   "event": "Villamelón pregunta en secreto a Diógenes por la familia de las cucurbitáceas",
+   "knowers": [
+    "Villamelón",
+    "Diógenes"
+   ],
+   "not": []
+  },
+  {
+   "para": "c09p027",
+   "kind": "shows",
+   "who": "Villamelón",
+   "event": "pregunta por las cucurbitáceas, el término del juego de la carta del artillero"
+  },
+  {
+   "para": "c09p033",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "explica el juego de melón y calabaza que contenía la carta del artillero"
+  },
+  {
+   "para": "c09p034",
+   "kind": "shows",
+   "who": "La España con Honra",
+   "event": "menciona la visita de la policía y las cartas incautadas"
+  },
+  {
+   "para": "c09p036",
+   "kind": "shows",
+   "who": "El Puente de Alcolea",
+   "event": "sabe que el registro sí dio resultado y que la pieza fue otra"
+  },
+  {
+   "para": "c09p039",
+   "kind": "shows",
+   "who": "El Puente de Alcolea",
+   "event": "sabe que la barba del marqués de Butrón se blanqueó por el susto y que estuvo en el palacio"
+  },
+  {
+   "para": "c09p045",
+   "kind": "private",
+   "event": "Currita desahoga con Juanito Velarde su versión de la carta, y él acude a pedir explicaciones",
+   "knowers": [
+    "Currita",
+    "Velarde"
+   ],
+   "not": []
+  },
+  {
+   "para": "c09p045",
+   "kind": "shows",
+   "who": "Velarde",
+   "event": "dice que la fecha de las cartas bastó para tranquilizarle, porque son anteriores a él"
+  },
+  {
+   "para": "c09p051",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "llama a Velarde catecúmeno de la causa borbónica y señala su lacito azul y blanco"
+  },
+  {
+   "para": "c09p064",
+   "kind": "shows",
+   "who": "Carmen Tagle",
+   "event": "menciona el suelto de El Puente de Alcolea sobre Currita"
+  },
+  {
+   "para": "c10p003",
+   "kind": "shows",
+   "who": "Villamelón",
+   "event": "recuerda que le rompieron dos cristales de la mampara en el registro, y ordena no reponerlos"
+  },
+  {
+   "para": "c10p004",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "cita la línea de La España con Honra sobre la prudencia de las personas interesadas"
+  },
+  {
+   "para": "c10p006",
+   "kind": "private",
+   "event": "Currita nombra a Velarde paladín de su causa para el lance",
+   "knowers": [
+    "Currita",
+    "Velarde"
+   ],
+   "not": []
+  },
+  {
+   "para": "c10p007",
+   "kind": "private",
+   "event": "Currita y Velarde hablan a solas hasta bien entrada la noche",
+   "knowers": [
+    "Currita",
+    "Velarde"
+   ],
+   "not": []
+  },
+  {
+   "para": "c10p013",
+   "kind": "private",
+   "event": "Currita exige a Velarde un duelo con el director de La España con Honra al amanecer",
+   "knowers": [
+    "Currita",
+    "Velarde"
+   ],
+   "not": []
+  },
+  {
+   "para": "c10p018",
+   "kind": "shows",
+   "who": "Velarde",
+   "event": "recuerda que estuvo a punto de ser secretario particular del rey"
+  },
+  {
+   "para": "c10p018",
+   "kind": "shows",
+   "who": "Velarde",
+   "event": "sabe que Currita y Butrón le ayudan a levantar su porvenir"
+  },
+  {
+   "para": "c10p026",
+   "kind": "shows",
+   "who": "madre de Velarde",
+   "event": "sabe que se va al día siguiente"
+  },
+  {
+   "para": "c10p036",
+   "kind": "private",
+   "event": "Velarde escribe a su madre una carta en que cambia el nombre de Albornoz por el de Butrón",
+   "knowers": [
+    "Velarde"
+   ],
+   "not": []
+  },
+  {
+   "para": "c10p036",
+   "kind": "shows",
+   "who": "Velarde",
+   "event": "repite la promesa de Butrón de un porvenir brillantísimo en un año"
+  },
+  {
+   "para": "c10p039",
+   "kind": "private",
+   "event": "Dos señores llevan a Velarde en coche al lugar del duelo, con el director y dos pistolas",
+   "knowers": [
+    "Velarde",
+    "director de La España con Honra",
+    "dos señores"
+   ],
+   "not": []
+  }
+ ]
+}

@@ -1054,3 +1054,24 @@ and 8 + 5 strong calls on ~190k chars of multi-chapter groups, then one verify c
 `details.py` now also reads `WORK/facts*/` (one folder per pass). Evidence:
 `run18/generic/`. Next: the same on a book none of these prompts has seen.
 
+
+### Held-out check on a Spanish book (run 20)
+
+Coloma, *Pequeñeces*, books I–II (66k words, 19 chapters). An independent examiner planted
+20 seeds and 3 traps; no prompt changed after the book was picked.
+
+| Path | Seeds after verify | Traps kept | Rows hold both sides |
+|------|-------------------:|-----------:|---------------------:|
+| General fact shape (2 passes, group judge) | 8/20 | 1 | 18 |
+| Lists of kinds (whole table + groups) | 11/20 | 0 | 17 |
+| Who knew what (know step + judge) | 2/3 knowledge | 0 | – |
+| Union | 15/20 | 1 | – |
+
+- On this book the lists did better than the general shape; on the Italian book it was the
+  other way round (13 vs 12). Neither alone is enough, and the union gains on both.
+- The rows hold both sides of 17–18 seeds: the judge is still the bottleneck, not extraction.
+- Kept trap: a dream paragraph paired with a planted "alive again" seed; the verifier read the
+  dream as story.
+- After this run the fact judge's time rule changed (review finding): differing `when` values
+  only excuse a change when the times do not overlap (`always` overlaps every scene). Runs 18
+  and 20 used the older wording.

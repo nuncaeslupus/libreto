@@ -1,0 +1,46 @@
+{
+ "flags": [
+  {
+   "a": "c10p039",
+   "b": "c12p054",
+   "what": "Juanito Velarde: shot and killed in the duel vs later smoking calmly on the Grand Hôtel terrace, both story",
+   "sure": true,
+   "group": "juanito"
+  },
+  {
+   "a": "c11p001",
+   "b": "c12p054",
+   "what": "Juanito Velarde: death reported in Madrid vs later alive on the Grand Hôtel terrace, both story",
+   "sure": true,
+   "group": "juanito"
+  },
+  {
+   "a": "c11p055",
+   "b": "c12p054",
+   "what": "Juanito Velarde: died on Monday (María Valdivieso) vs later seen alive on the terrace",
+   "sure": true,
+   "group": "juanito"
+  },
+  {
+   "a": "c12p054",
+   "b": "c16p003",
+   "what": "Juanito Velarde: alive on the Grand Hôtel terrace vs later dead (seen alive only in Currita's dream)",
+   "sure": true,
+   "group": "juanito"
+  },
+  {
+   "a": "c02p007",
+   "b": "c17p076",
+   "what": "Leopoldina Pastor: spinster over forty vs has a husband, general Pastor",
+   "sure": true,
+   "group": "leopoldina"
+  },
+  {
+   "a": "c02p006",
+   "b": "c17p069",
+   "what": "López Moreno and the duquesa de Bara: holds mortgages of over two million on her estates vs has owed the duchess small sums for years",
+   "sure": false,
+   "group": "lópez"
+  }
+ ]
+}

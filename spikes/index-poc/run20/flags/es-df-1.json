@@ -1,0 +1,67 @@
+{
+ "flags": [
+  {
+   "a": "c16p051",
+   "b": "c16p054",
+   "what": "Diógenes: never tasted a drop of liquor vs continuous drunkenness",
+   "sure": true,
+   "group": "diógene"
+  },
+  {
+   "a": "c16p051",
+   "b": "c16p079",
+   "what": "Diógenes: never tasted a drop of liquor vs calls himself a drunk",
+   "sure": true,
+   "group": "diógene"
+  },
+  {
+   "a": "c16p051",
+   "b": "c17p090",
+   "what": "Diógenes: never tasted a drop of liquor vs drinks rum and gin",
+   "sure": true,
+   "group": "diógene"
+  },
+  {
+   "a": "c16p051",
+   "b": "c17p112",
+   "what": "Diógenes: never tasted a drop of liquor vs returns to the vice of drinking on the fourth day",
+   "sure": true,
+   "group": "diógene"
+  },
+  {
+   "a": "c03p027",
+   "b": "c16p012",
+   "what": "Currita: smokes veguero cigars vs never could bear tobacco smoke",
+   "sure": true,
+   "group": "currita"
+  },
+  {
+   "a": "c04p010",
+   "b": "c16p025",
+   "what": "Currita's son: Paquito vs Alfredito (daughter Lilí)",
+   "sure": true,
+   "group": "currita"
+  },
+  {
+   "a": "c12p071",
+   "b": "c17p075",
+   "what": "Currita's rooms at the hotel: second floor vs fourth floor",
+   "sure": false,
+   "group": "currita"
+  },
+  {
+   "a": "c12p060",
+   "b": "c12p063",
+   "what": "Jacobo: single ten years before vs married twelve years ago",
+   "sure": false,
+   "group": "jacobo"
+  },
+  {
+   "a": "c12p060",
+   "b": "c12p062",
+   "what": "Jacobo in Constantinople until Prim's assassination vs left it only two months before",
+   "sure": false,
+   "group": "jacobo"
+  }
+ ]
+}
