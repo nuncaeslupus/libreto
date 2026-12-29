@@ -893,3 +893,27 @@ Per kind: tone 6/6 for both; pace, tension and voice 5/6 for the loop. The three
 
 Upper layers answer tone and most rhythm questions at ~5 % of the reading; style questions
 need quoted samples stored below them.
+
+### Typography per language (`typo.py`)
+
+The dialogue bug above was one case of a general problem: each language and each edition
+marks speech and sentences its own way (dash lines in Spanish, Portuguese, Italian and French
+editions, written `--` in plain-text ones; « » for speech in French and Italian but for
+quotes inside narration in Spanish; » « and „ “ in German and Dutch; ’ as an apostrophe in
+l’, dell’, ’t; ¿ ¡ never ending a sentence; abbreviations such as Sr., Mme., z.B.). `typo.py`
+holds these rules per language, guesses the language from common words, and gives
+`is_dialogue` and `sentences`; `layers.py` now uses it. Code only, no model.
+
+Test: paragraphs from seven books in seven languages, labelled "holds direct speech or not"
+by a small model that saw only the text.
+
+| Sample | Old check right | `typo.py` right |
+|--|--|--|
+| Tuning sample, random paragraphs (175) | 128 (73 %) | 170 (97 %) |
+| Held-out sample, 30 random per book (210) | 157 (75 %) | 206 (98 %) |
+
+The rules were adjusted once on the tuning sample (short cries like «Peccato!», a speech
+that ends a paragraph after starting in an earlier one), then frozen before the held-out
+sample was drawn. Largest gains: Spanish 8 → 30 of 30, French 12 → 30, Portuguese 22 → 30.
+Language guessed right on all ten books tried. Files: `typo-test/`. `run18/profile.md` and
+`run19/profile.md` regenerated with it.

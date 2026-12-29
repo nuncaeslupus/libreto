@@ -1,6 +1,6 @@
 # Book profile (code, from scenes)
 
-44757 words, 31 chapters, 226 scenes; dialogue 53%; mean tension 2.3
+44757 words, 31 chapters, 226 scenes; dialogue 52%; mean tension 2.3
 modes [('scene', 140), ('sequel', 36), ('summary', 27), ('description', 14), ('letter', 6), ('flashback', 3)]
 pov [('Guy', 62), ('narrator', 47), ('Guy de Vieuvicq', 40), ('Jeanne', 37), ('Mawbray', 16), ('external', 15)]
 tone [('ironique', 57), ('tendu', 48), ('tendre', 47), ('grave', 18), ('nostalgique', 17), ('mélancolique', 17), ('léger', 16), ('vif', 14)]
@@ -10,35 +10,35 @@ outcomes [('yes', 53), ('no', 35), ('yes, but', 30), ('no, and', 12), ('non rés
 
 | ch | words | scenes | tension mean/max | turns | dialogue | sent mean | pov | tone |
 |----|-------|--------|------------------|-------|----------|-----------|-----|------|
-| c01 | 923 | 4 | 1.8/2 | 0 | 51% | 12.1 | Guy, narrator | ironique, espiègle, tendre |
+| c01 | 923 | 4 | 1.8/2 | 0 | 51% | 12.3 | Guy, narrator | ironique, espiègle, tendre |
 | c02 | 813 | 6 | 1.8/3 | 1 | 42% | 13.3 | Guy, external | tendre, nostalgique, comique |
 | c03 | 1914 | 10 | 2.7/4 | 2 | 40% | 13.3 | Guy, narrator | grave, nostalgique, tendre |
-| c04 | 1929 | 9 | 2.3/5 | 3 | 66% | 11.2 | Guy, narrator | grave, ironique, tendu |
-| c05 | 1290 | 3 | 1.3/2 | 0 | 77% | 12.3 | Guy, narrator | espiègle, calme, nostalgique |
+| c04 | 1929 | 9 | 2.3/5 | 3 | 66% | 11.3 | Guy, narrator | grave, ironique, tendu |
+| c05 | 1290 | 3 | 1.3/2 | 0 | 72% | 12.3 | Guy, narrator | espiègle, calme, nostalgique |
 | c06 | 638 | 4 | 2.2/3 | 1 | 17% | 11.8 | Guy, Jeanne | tendu, épuisé, grave |
-| c07 | 1635 | 5 | 2/3 | 1 | 28% | 15.9 | narrator, external | ironique, politique, mélancolique |
-| c08 | 1811 | 9 | 2.8/4 | 1 | 70% | 11.8 | Guy, Jeanne | tendre, ému, léger |
-| c09 | 2285 | 10 | 2.1/3 | 2 | 43% | 13.4 | Guy de Vieuvicq, narrator | tendre, léger, mélancolique |
+| c07 | 1635 | 5 | 2/3 | 1 | 26% | 16.2 | narrator, external | ironique, politique, mélancolique |
+| c08 | 1811 | 9 | 2.8/4 | 1 | 65% | 12.2 | Guy, Jeanne | tendre, ému, léger |
+| c09 | 2285 | 10 | 2.1/3 | 2 | 43% | 13.8 | Guy de Vieuvicq, narrator | tendre, léger, mélancolique |
 | c10 | 1118 | 4 | 1.8/2 | 0 | 22% | 14.2 | Guy de Vieuvicq | formel, ironique, mélancolique |
 | c11 | 1680 | 8 | 1.8/2 | 0 | 21% | 14.4 | Guy de Vieuvicq, Madame de Rambure | léger, tendre, sobre |
-| c12 | 1153 | 6 | 2/3 | 1 | 38% | 12.1 | Guy de Vieuvicq | tendre, amer, mélancolique |
-| c13 | 3288 | 12 | 1.8/3 | 2 | 52% | 14.7 | Guy de Vieuvicq, narrator | ironique, satirique, tendu |
-| c14 | 1241 | 7 | 2.3/4 | 1 | 48% | 13.6 | narrator, Louise de Champberteux | mordant, sobre, mélancolique |
-| c15 | 1841 | 9 | 2.8/4 | 3 | 79% | 8.9 | narrator, Guy de Vieuvicq | vif, résolu, tendu |
+| c12 | 1153 | 6 | 2/3 | 1 | 38% | 12.2 | Guy de Vieuvicq | tendre, amer, mélancolique |
+| c13 | 3288 | 12 | 1.8/3 | 2 | 52% | 15.0 | Guy de Vieuvicq, narrator | ironique, satirique, tendu |
+| c14 | 1241 | 7 | 2.3/4 | 1 | 48% | 13.8 | narrator, Louise de Champberteux | mordant, sobre, mélancolique |
+| c15 | 1841 | 9 | 2.8/4 | 3 | 79% | 9.1 | narrator, Guy de Vieuvicq | vif, résolu, tendu |
 | c16 | 1312 | 9 | 2.8/5 | 2 | 79% | 9.7 | Guy de Vieuvicq, narrator | vif, tendu, tendre |
 | c17 | 1755 | 12 | 2/3 | 1 | 44% | 10.4 | Guy, narrator | tendre, ironique, mélancolique |
-| c18 | 1060 | 13 | 2/3 | 1 | 32% | 13.4 | narrator, Jeanne | ironique, tendre, sombre |
+| c18 | 1060 | 13 | 2/3 | 1 | 32% | 13.8 | narrator, Jeanne | ironique, tendre, sombre |
 | c19 | 1679 | 9 | 2.3/3 | 2 | 80% | 11.1 | Guy, narrator | tendu, solennel, vif |
 | c20 | 1199 | 4 | 2.8/3 | 1 | 24% | 16.0 | Guy, Jeanne | anxieux, grave, actif |
-| c21 | 1672 | 9 | 3/5 | 2 | 71% | 12.2 | external, Guy | tendu, ironique, amer |
-| c22 | 2313 | 13 | 2.8/4 | 2 | 50% | 12.2 | Guy, Jeanne | tendu, ironique, tendre |
-| c23 | 1137 | 4 | 3/4 | 1 | 50% | 8.7 | Jeanne, madame Hémery | morose, agité, tendu |
+| c21 | 1672 | 9 | 3/5 | 2 | 68% | 12.3 | external, Guy | tendu, ironique, amer |
+| c22 | 2313 | 13 | 2.8/4 | 2 | 50% | 12.3 | Guy, Jeanne | tendu, ironique, tendre |
+| c23 | 1137 | 4 | 3/4 | 1 | 50% | 8.8 | Jeanne, madame Hémery | morose, agité, tendu |
 | c24 | 1065 | 6 | 4.2/5 | 3 | 72% | 11.1 | Jeanne, Guy | tendu, tremblant, troublé |
 | c25 | 1345 | 6 | 2.3/3 | 2 | 58% | 12.1 | Mawbray, Jeanne | tendu, mordant, mélancolique |
-| c26 | 1355 | 8 | 2.1/3 | 1 | 64% | 9.8 | Mawbray | sec, ironique, soupçonneux |
-| c27 | 738 | 1 | 4/4 | 1 | 91% | 7.9 | Mawbray | tendu, ironique, menaçant |
-| c28 | 1016 | 7 | 2.6/4 | 2 | 75% | 11.4 | Jeanne, Mawbray | tendu, ironique, amer |
-| c29 | 2004 | 7 | 2.6/4 | 3 | 46% | 10.7 | Jeanne | tendu, ironique, ému |
+| c26 | 1355 | 8 | 2.1/3 | 1 | 64% | 10.0 | Mawbray | sec, ironique, soupçonneux |
+| c27 | 738 | 1 | 4/4 | 1 | 91% | 8.0 | Mawbray | tendu, ironique, menaçant |
+| c28 | 1016 | 7 | 2.6/4 | 2 | 72% | 11.7 | Jeanne, Mawbray | tendu, ironique, amer |
+| c29 | 2004 | 7 | 2.6/4 | 3 | 46% | 10.9 | Jeanne | tendu, ironique, ému |
 | c30 | 1143 | 8 | 2.1/3 | 1 | 61% | 10.7 | Jeanne, external | ironique, tendre, léger |
 | c31 | 405 | 4 | 1/1 | 0 | 20% | 17.6 | narrator | ironique, nostalgique, chaleureux |
 
