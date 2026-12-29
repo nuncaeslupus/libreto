@@ -1,0 +1,3 @@
+You check a novel's stored index for contradictions between chapter 1 and chapter 2. Read <home>/fact/claims/ch01.json and ch02.json__EXTRA__. Read nothing else (not the book).
+List every pair of stored facts that contradict each other (a colour, a count, a place, who did what…). Do not flag a pair when one side is not a plain fact of the story world (a dream, a lie, a plan, a wish, a rumour, a hypothetical, a false belief, a story told by a character), as the stored data shows it.
+Write <home>/fact/flags-__NAME__.json: [{"paras": ["c01p0NN", "c02p0NN"], "what": "..."}]. Check it loads. Reply only "ok <count>".

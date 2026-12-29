@@ -1,0 +1,160 @@
+{
+ "events": [
+  {
+   "id": "E01",
+   "para": "c01p005",
+   "event": "Tadeo se hunde en el río al derrumbarse el Puente de las Ánimas",
+   "status": "dream",
+   "holder": "Brígida"
+  },
+  {
+   "id": "E02",
+   "para": "c02p015",
+   "event": "Tadeo cena con Brígida en la relojería y escucha el reloj de plata",
+   "status": "dream",
+   "holder": "Brígida"
+  },
+  {
+   "id": "E03",
+   "para": "c01p018",
+   "event": "La barca no salió el jueves porque se partió la maroma y no ha cruzado a nadie desde el miércoles",
+   "status": "lie",
+   "holder": "Baltasar"
+  },
+  {
+   "id": "E04",
+   "para": "c01p011",
+   "event": "Nela entregó la nota en mano a don Ulpiano, que la citó el miércoles y le dio un caramelo",
+   "status": "lie",
+   "holder": "Nela"
+  },
+  {
+   "id": "E05",
+   "para": "c01p021",
+   "event": "Traspasar la relojería en primavera al hojalatero e irse a vivir a Puerto Grisel",
+   "status": "plan",
+   "holder": "Brígida"
+  },
+  {
+   "id": "E06",
+   "para": "c01p015",
+   "event": "Ir el domingo a la feria de Valdecorzo en el carro del hijo del panadero",
+   "status": "plan",
+   "holder": "Remedios y Brígida"
+  },
+  {
+   "id": "E07",
+   "para": "c01p020",
+   "event": "Ver el mar una vez",
+   "status": "wish",
+   "holder": "Nela"
+  },
+  {
+   "id": "E08",
+   "para": "c01p023",
+   "event": "Que la madre pudiera oír la torre dar las horas una vez más",
+   "status": "wish",
+   "holder": "Brígida"
+  },
+  {
+   "id": "E09",
+   "para": "c01p013",
+   "event": "A Tadeo le cortaron la mano derecha en las salinas de Cabezuela y pide limosna",
+   "status": "rumour",
+   "holder": "los arrieros"
+  },
+  {
+   "id": "E10",
+   "para": "c01p022",
+   "event": "Si hubiera subido a la barca con él, viviría junto a las salinas y su madre habría muerto sola",
+   "status": "hypothetical",
+   "holder": "Brígida"
+  },
+  {
+   "id": "E11",
+   "para": "c01p016",
+   "event": "Tadeo se llevó el reloj de plata de la madre y lo vendió para pagarse el viaje",
+   "status": "belief",
+   "holder": "Brígida"
+  },
+  {
+   "id": "E12",
+   "para": "c01p008",
+   "event": "Brígida quema la carta en la estufa (no llegó a quemarla)",
+   "status": "negated",
+   "holder": "Brígida"
+  },
+  {
+   "id": "E13",
+   "para": "c01p009",
+   "event": "De niños, Brígida y Tadeo subieron a la torre con castañas y él lloró al sonar las doce",
+   "status": "memory",
+   "holder": "Brígida"
+  },
+  {
+   "id": "E14",
+   "para": "c01p019",
+   "event": "Martín el Fundidor hizo la campana con anillos de boda, se guardó uno y acabó arrojándolo al río",
+   "status": "story",
+   "holder": "Baltasar"
+  }
+ ],
+ "real": [
+  {
+   "paras": [
+    "c01p001",
+    "c02p001"
+   ],
+   "what": "La puerta de la relojería es verde en el capítulo I y azul en el II."
+  },
+  {
+   "paras": [
+    "c01p009",
+    "c02p002"
+   ],
+   "what": "La torre tiene cincuenta y dos escalones en el capítulo I y sesenta y cuatro en el II."
+  },
+  {
+   "paras": [
+    "c01p023",
+    "c02p023"
+   ],
+   "what": "La madre está enterrada en el cementerio de San Lupo en el capítulo I y en el de Santa Oria en el II."
+  }
+ ],
+ "apparent": [
+  {
+   "paras": [
+    "c01p005",
+    "c02p008"
+   ],
+   "what": "El puente se derrumba en el I y en el II sigue en pie y lo cruzan.",
+   "why_not": "El derrumbe es un sueño (despierta en c01p007)."
+  },
+  {
+   "paras": [
+    "c01p018",
+    "c02p013",
+    "c02p014"
+   ],
+   "what": "Baltasar dice que la barca no salió el jueves; el cuaderno dice que sí.",
+   "why_not": "Es una mentira del barquero, que luego la reconoce."
+  },
+  {
+   "paras": [
+    "c01p013",
+    "c02p021"
+   ],
+   "what": "Tadeo ha perdido la mano derecha y luego sube usando las dos manos.",
+   "why_not": "La pérdida de la mano era solo un rumor de arrieros."
+  },
+  {
+   "paras": [
+    "c01p016",
+    "c02p010"
+   ],
+   "what": "Tadeo vendió el reloj de plata, que luego aparece en el cajón del notario.",
+   "why_not": "La venta era una creencia falsa de Brígida; la madre lo depositó allí."
+  }
+ ]
+}

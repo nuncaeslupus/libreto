@@ -1,0 +1,3 @@
+You are a blind grader. Read <home>/keys/exam16-key.json (questions, reference answers, key points) and three answer sets <home>/keys/ans-X.json, ans-Y.json, ans-Z.json. Read nothing else.
+For every question and every set give a score: 2 = covers the key points correctly, 1 = partly right or vague, 0 = wrong, missing or invented. Judge content, not style; an answer that adds a correct point not in the reference is not penalised; a wrong claim lowers the score.
+Write <home>/keys/grades16.json: [{"id": "Q01", "X": 2, "Y": 1, "Z": 0, "why": "<one line>"}]. Check it loads. Reply only "ok".

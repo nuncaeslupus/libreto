@@ -1,0 +1,36 @@
+{"scene": "c14",
+ "relations": [
+  {"paras": ["c14p001"], "type": "cause", "a": "Der Tag erschreckt die Seele des Kindes", "b": "Der Tag, der die Kinderzeit abschließt, wird oft verhängnisvoll", "signal": "weil"},
+  {"paras": ["c14p002"], "type": "cause", "a": "Man redet dem Kind ein, seine Sündenschuld sei unermeßlich", "b": "Die Begriffe des Kindes werden verwirrt", "signal": "hierdurch"},
+  {"paras": ["c14p002"], "type": "cause", "a": "Die Begriffe des Kindes sind verwirrt", "b": "Das Kind wird ängstlich und quält sich, seine Sünden zu erkennen", "signal": "implicit"},
+  {"paras": ["c14p002"], "type": "contrast", "a": "Das Kind weiß, daß es sich bisher gut mit seinem lieben Gott verträgt", "b": "Man redet dem Kind ein, es sei unermeßlich schuldig", "signal": "während"},
+  {"paras": ["c14p002", "c14p004"], "type": "contrast", "a": "Die Verwirrung der Begriffe des Kindes ist nicht die eigentliche Gefahr", "b": "Die Zerstörung der Kinderphantasie ist die eigentliche Gefahr", "signal": "implicit"},
+  {"paras": ["c14p004", "c14p005"], "type": "cause", "a": "Die Fäden der Kinderspiele und Kinderträume werden zerrissen", "b": "Fast alle müssen mit irrenden Mühen erst wieder bauen, was zerstört wurde", "signal": "implicit"},
+  {"paras": ["c14p005"], "type": "contrast", "a": "Die meisten vergaßen es und wohnten in Ruinen", "b": "Wenige haben ihre Kinderseele wiedergefunden", "signal": "und wenige nur"},
+  {"paras": ["c14p006"], "type": "cause", "a": "Evelyn hegt einen ehrlichen Verdacht gegen alles, was ihrem Schönheitsgefühl zuwider geht", "b": "Evelyn dreht jedes Ding erst herum, ehe sie es nimmt", "signal": "Darum"},
+  {"paras": ["c14p006"], "type": "cause", "a": "Evelyn legt jedes Ding beiseite, dessen Schönheit sie nicht findet", "b": "Nicht viele Samenkörner bleiben in Evelyns Seele liegen", "signal": "auf diese Weise"},
+  {"paras": ["c14p006", "c14p007"], "type": "contrast", "a": "Evelyn ist mit vielen Vorurteilen an diese Zeit herangegangen", "b": "Evelyn ließ sich durch nichts beeinflussen", "signal": "implicit"},
+  {"paras": ["c14p007"], "type": "contrast", "a": "Julies Unabhängigkeit ist durch die Bücher bedingt, die sie liest", "b": "Evelyn geht mit traumhafter Sicherheit ihren eigenen Weg", "signal": "aber"},
+  {"paras": ["c14p007"], "type": "concession", "a": "Evelyn sucht nicht", "b": "Evelyn findet, was sie sucht", "signal": "aber"},
+  {"paras": ["c14p007"], "type": "concession", "a": "Evelyn sehnt sich", "b": "Evelyn ist immer zu Hause", "signal": "doch"},
+  {"paras": ["c14p007"], "type": "condition", "a": "Evelyn lehnt mit weichem Lächeln ihren Kopf zurück", "b": "Die Fragen, die sich vor ihr aufstellen, lösen sich von selbst", "signal": "wenn"},
+  {"paras": ["c14p007"], "type": "contrast", "a": "Fragen lösen sich, wenn Evelyn ihren Kopf zurücklehnt", "b": "Evelyn schlägt lieber das rote Buch von Marie Grubbe auf", "signal": "Lieber"},
+  {"paras": ["c14p008", "c14p009"], "type": "before", "a": "Evelyn und Agnes Elisabeth verlassen die Kirche und betreten den Weg über den Kirchhof", "b": "Evelyn und Agnes Elisabeth bleiben am Hügel stehen", "signal": "implicit"},
+  {"paras": ["c14p008"], "type": "contrast", "a": "Tante Sophie und Marianne gehen gleich nach Hause", "b": "Evelyn und Agnes Elisabeth gehen den Weg über den Kirchhof", "signal": "während"},
+  {"paras": ["c14p009", "c14p010"], "type": "reaction", "a": "Der Stein liegt schon viele Monate zwischen dem Efeugeranke am Hügel", "b": "Evelyn denkt an die Veilchen, die sie der Mutter in den Schoß legen möchte", "signal": "implicit"},
+  {"paras": ["c14p010"], "type": "evidence", "a": "Agnes Elisabeth steht stumm", "b": "Agnes Elisabeth empfindet Groll und sogar Haß", "signal": "implicit"},
+  {"paras": ["c14p010", "c14p011"], "type": "contrast", "a": "Agnes Elisabeth ist voll Groll und Haß", "b": "Evelyn lächelt", "signal": "aber"},
+  {"paras": ["c14p011", "c14p012"], "type": "cause", "a": "Evelyn lächelt", "b": "Für Agnes Elisabeth wird aus diesem Lächeln ein Sonnenblick", "signal": "Und aus diesem Lächeln"},
+  {"paras": ["c14p012"], "type": "concession", "a": "Der Sonnenblick gleitet nur kurz über Agnes Elisabeth und verblasst schnell", "b": "Für Agnes Elisabeth wird das Lächeln doch noch ein Sonnenblick", "signal": "wenn auch"}
+ ],
+ "status": [
+  {"para": "c14p001", "event": "Der Tag schließt die Kinderzeit ab und öffnet die Tore des Lebens und der Welt", "status": "story told by a character", "holder": "Predigt", "quote": "daß er die Kinderzeit abschließe und die Tore des Lebens"},
+  {"para": "c14p002", "event": "Dem Kind wird eingeredet, seine Sündenschuld sei unermeßlich", "status": "story told by a character", "holder": "Predigt", "quote": "dem Kinde in dieser Zeit einredet, seine Sündenschuld sei unermeßlich"},
+  {"para": "c14p002", "event": "Nur der Glaube könne das Kind wieder mit Gott versöhnen", "status": "story told by a character", "holder": "Predigt", "quote": "nur der Glaube könne es wieder mit Gott versöhnen"},
+  {"para": "c14p002", "event": "Das Kind hat sich bisher gut mit seinem lieben Gott vertragen", "status": "belief", "holder": "das Kind", "quote": "das Kind doch genau weiß, daß es sich bisher"},
+  {"para": "c14p006", "event": "Evelyn ist mit einem ehrlichen Verdacht an die Zeit herangegangen", "status": "belief", "holder": "Evelyn", "quote": "mit einem ehrlichen Verdacht an diese Zeit herangegangen"},
+  {"para": "c14p007", "event": "Die Fragen lösen sich von selbst, wenn Evelyn den Kopf zurücklehnt", "status": "hypothetical", "holder": "narrator", "quote": "wenn sie mit weichem Lächeln ihren Kopf zurücklehnte"},
+  {"para": "c14p010", "event": "Evelyn möchte der Mutter Veilchen in den Schoß legen", "status": "wish", "holder": "Evelyn", "quote": "daß sie der Mutter gern welche in den Schoß gelegt hätte"},
+  {"para": "c14p010", "event": "Die Lichter der Zukunft flimmern", "status": "future", "holder": "narrator", "quote": "Da flimmerten die Lichter der Zukunft"}
+ ]
+}

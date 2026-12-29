@@ -577,3 +577,128 @@ So the bottleneck is now the judgment, not storage or grouping. The sweep, which
 full dossiers with quotes, finds 13. Slots stay a cheap, precise extra pass; they do not
 replace the sweep. Next: smaller judge batches, and have code order the lines of each group
 by attribute so that likely clashes sit side by side.
+
+## Round 9: a phenomena catalogue and implicit facts
+
+How to find every device a book uses to state a fact: `phenomena/README.md`. A strong model
+lists every stated and implied fact in 40 random passages (951 facts), each with a device
+label; a blind grader checks each against the stored index. The sparse layer missed 59 %
+(implicit 67 %). The dense prompt with an implicit section (`claims-step-implicit.md`,
+inferred facts marked) cuts that to 23 % (implicit 38 %). Causes, ellipsis and
+rhetorical questions stay the hardest for the small model; the large model on 4 chapters
+misses 7 % (implicit 15 %).
+
+## Round 10: linguistics for the gaps, and upper layers
+
+The writer asked to apply known linguistic techniques and to think of the Index as layers:
+direct facts at the bottom; scenes, arcs, rhythm and tone above, computed ahead so that
+advice is cheap.
+
+**Discourse relations and event status** (`discourse-step.md`, after the Penn Discourse
+Treebank and FactBank). One small-model call per chapter lists the links between facts
+(cause, purpose, condition, contrast, concession, time order, reaction, evidence, motive),
+stated or implicit. It also gives each event whose reality is not plain a status (dream,
+plan, wish, lie, belief, rumour, memory, hypothetical, negated…) and a holder. On the 4
+hardest chapters of the phenomena audit (411 facts, `run18/discourse/`, same blind grader):
+
+| Stored | Missing, all | Missing, implicit | Missing, implication devices |
+|--------|--------------|-------------------|------------------------------|
+| small model, implicit claims | 21 % | 41 % | 46 % |
+| + discourse pass (small model) | 12 % | 25 % | 21 % |
+| large model, implicit claims | 7 % | 15 % | 15 % |
+
+Two small-model passes get most of the way to one large-model pass. Event status is
+stored but not yet measured: it needs trap passages (a dream or a lie later contradicted).
+
+**Scene layer** (`scene-step.md`, after Swain, McKee and Genette). One small-model call per
+chapter splits it into scenes and records mode (scene, summary, sequel, description,
+letter, dream, flashback), point of view, time, place, people present, summary, goal,
+conflict, outcome ("yes", "no", "yes, but", "no, and"), value shift, tension 1–5, pace,
+tone, emotions, turning point, and questions opened and closed. German book: 36 calls,
+271 scenes (`run18/scenes/`).
+
+**Code over scenes** (`layers.py` → `layers.json`, `profile.md`, no model call). Per scene,
+chapter and book: words, sentence length and spread, words per paragraph, share of
+dialogue, questions and exclamations, tension curve, point-of-view and tone counts. Craft
+signals with their scenes: flat scenes (no outcome, no value shift), monotony (4+ scenes at
+the same tension and pace), long calm (6+ calm scenes without a turning point), characters
+absent for 8+ chapters. The signals are for judgment: in a quiet novel, long calm can be
+the intent.
+
+**Hard questions by layer** (`run18/exam/`). An examiner with the whole book wrote 24
+questions, 4 per level: L1 fact, L2 link (cause, motive, who knew), L3 scene (goal,
+conflict, change, pace, tone), L4 arc, L5 book (theme, structure, rhythm, tension peaks),
+L6 craft advice. Three answerers, one blind grader (0–2 each, max 8 per level):
+
+| Sources | L1 | L2 | L3 | L4 | L5 | L6 | Total /48 |
+|---------|----|----|----|----|----|----|-----------|
+| Index, lower layers (claims, structure, story) | 8 | 6 | 6 | 7 | 7 | 7 | 41 |
+| Index + scene layer + profile | 8 | 7 | 8 | 8 | 7 | 8 | **46** |
+| Whole book | 8 | 8 | 8 | 8 | 8 | 7 | 47 |
+
+The scene layer closes the scene and arc questions (L3 6 → 8, L4 7 → 8) and the craft
+advice (L6). The remaining gap is one cause (L2) and one theme (L5). This book is short
+(51k words), so the whole book fits a model's context; the Index's advantage grows with
+length and with each question asked. Here the answerers browsed the stored files freely;
+a fixed small package per question is the next measurement.
+
+**Answers from a small package** (`ask.py`, `plan-step.md`). The answerers above browsed
+the stored files freely. A question should instead get a small package. Two ways were
+tried, with all four answer sets graded together, blind (`grades16c.json`):
+
+| Sources | L1 | L2 | L3 | L4 | L5 | L6 | Total /48 |
+|---------|----|----|----|----|----|----|-----------|
+| Index + scene layer, free browsing | 8 | 8 | 8 | 8 | 7 | 8 | 47 |
+| Package by code only (names, chapters, cue words; ≤ 16k chars) | 5 | 4 | 8 | 4 | 3 | 5 | 29 |
+| Package from a small-model plan (map → chapters, people, keywords in the book's language; ≤ 22k chars) | 6 | 3 | 5 | 4 | 5 | 6 | 29 |
+| Whole book | 8 | 8 | 8 | 8 | 8 | 8 | 48 |
+
+A one-shot package loses a third of the points. The free-browsing answerer looked things
+up in several steps: it read the profile, then the scenes of a chapter, then grepped the
+claims for a detail it had just learned the name of. That loop is what the question needs.
+So question time should be a short loop over the Index (map → fetch → read → fetch again),
+with a cap on steps, rather than one package. A second grader moved one set by 4 points,
+so differences under ~4 are noise.
+
+**A short loop over the Index** (`look.py`). Question time as tools a model calls: `map`,
+`chapter cNN`, `person NAME`, `knowledge NAME`, `grep WORD…`, `why WORD…` (discourse
+relations), `status WORD…` (event status), `profile`, `issues`; at most 8 calls per
+question, each output ≤ 6,000 chars and logged (`run18/exam/look*-log.jsonl`). Graded
+blind with the whole-book answers (`grades16e.json`):
+
+| Sources | L1 | L2 | L3 | L4 | L5 | L6 | Total /48 | Read per question |
+|---------|----|----|----|----|----|----|-----------|-------------------|
+| Loop, no `why` | 8 | 5 | 7 | 7 | 7 | 8 | 42 | ~19k chars |
+| Loop + `why`/`status` (discourse on all 36 chapters) | 8 | 7 | 7 | 6 | 7 | 8 | 43 | ~10k chars |
+| Whole book | 8 | 8 | 8 | 8 | 8 | 8 | 48 | ~330k chars |
+
+The loop reads 3–6 % of the book per question and keeps ~90 % of the score. `why` lifts
+the cause questions (L2 5 → 7) and halves what is read. Misses left: a trigger told in
+one line of dialogue, a pace judged from the prose itself, and one character's final view
+of the book's theme. Some discourse relations came out in English for a German book;
+`why` searches then miss them (the prompt says "language of the book"; enforce it in code).
+
+**Event status on a trap text** (`run18/factuality/`). Another model wrote two original
+chapters (Spanish, 3.9k words) hiding 14 events whose reality is not plain (2 dreams, 2
+lies, 2 plans, 2 wishes, a rumour, a hypothetical, a false belief, a negated event, a
+memory, a story told by a character), 3 real contradictions and 4 apparent ones (one side a
+dream, a lie, a rumour or a false belief). Small model for claims and discourse; large
+model for the contradiction check.
+- Status: 12 of 14 events got the right status. Both lies were missed (stored as a
+  question and as a future event): a lie is only visible when a later passage exposes it,
+  which a one-chapter pass cannot see. That needs a cross-chapter step: when a later fact
+  contradicts what a character said, mark the earlier line as a lie.
+- Contradictions: 3/3 real found and 0/4 apparent flagged, both with claims only and with
+  claims + status. The implicit claims prompt already records who says or believes what,
+  which is enough here. The test is too easy to show a difference; harder traps next
+  (a dream told without any hint until much later, a lie never exposed in words).
+- Again, part of the discourse output came out in English for a non-English book.
+
+**Motifs by code** (`motifs.py`, no model). Chapter keywords by TF-IDF, recurring images by
+residual IDF (Church & Gale: words in fewer chapters than their count predicts), and echoes
+(words in the first and last tenth of the book, rare in between). Stopwords are the book's
+own 150 most frequent words, so it works in any language. On the German book the echoes
+list finds the caterpillar episode recalled at the end and "Schönheit" framing the book,
+both in the exam's reference answer for the opening/ending question; the motif list is
+noisier (verbs of motion, pronoun forms) and needs lemmas or a small-model filter to be
+useful as a layer. Output: `run18/motifs.md`.

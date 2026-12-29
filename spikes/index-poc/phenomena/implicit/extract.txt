@@ -1,0 +1,1 @@
+Read __W__/book/chNN.txt (whole), with NN=__N__. Then read <home>/libreto/spikes/index-poc/claims-step-implicit.md and follow it exactly for this chapter; write the JSON object to <home>/phen/imp/__B__/claims/chNN.json. Check it loads with python3 json. Read no other files. Return only "ok <number of claims>".

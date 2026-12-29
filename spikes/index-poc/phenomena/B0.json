@@ -1,0 +1,582 @@
+{
+ "Ge00": [
+  {
+   "para": "c36p056",
+   "fact": "Julie is speaking.",
+   "device": "elided speaker",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c36p056",
+   "fact": "Julie is speaking to Niels.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c36p056",
+   "fact": "Niels is present with Julie.",
+   "device": "implied presence",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c36p056",
+   "fact": "Julie asks Niels to see or understand what she is telling him ('Siehst du').",
+   "device": "direct address",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c36p056",
+   "fact": "Niels is too young to really understand what Julie says to him.",
+   "device": "implied attitude",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c36p056",
+   "fact": "The 'sie' Julie speaks of is the dead Agnes Elisabeth.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c36p056",
+   "fact": "Agnes Elisabeth is referred to in the past: she can no longer have children, being dead.",
+   "device": "conditional",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c36p056",
+   "fact": "Agnes Elisabeth had no little boy of her own.",
+   "device": "conditional",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c36p056",
+   "fact": "Julie believes Agnes Elisabeth ought to have had a little boy.",
+   "device": "conditional",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c36p056",
+   "fact": "Niels is a little boy.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c36p056",
+   "fact": "Julie regrets that Agnes Elisabeth's life was unfulfilled.",
+   "device": "implied attitude",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c36p056",
+   "fact": "Julie suggests that a child like Niels would have made Agnes Elisabeth's life fuller or happier.",
+   "device": "subtext",
+   "explicit": false,
+   "verdict": "missing"
+  }
+ ],
+ "Ge01": [
+  {
+   "para": "c20p058",
+   "fact": "Julie suddenly wonders at herself.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p058",
+   "fact": "Julie had spoken insistently to Doktor Johannes.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p058",
+   "fact": "Julie's urgent speaking happened before her moment of surprise.",
+   "device": "time order",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p058",
+   "fact": "Julie had not noticed until this moment how insistently she was speaking.",
+   "device": "time jump",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p058",
+   "fact": "Speaking so insistently to him is unusual for Julie.",
+   "device": "implied trait",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p058",
+   "fact": "Julie cares, more than she had realised, about the matter or about Doktor Johannes.",
+   "device": "subtext",
+   "explicit": false,
+   "verdict": "missing"
+  }
+ ],
+ "Ge02": [
+  {
+   "para": "c03p057",
+   "fact": "The water around Marianne is lukewarm.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c03p057",
+   "fact": "Marianne is in the water.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c03p057",
+   "fact": "The water has waves that touch Marianne.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c03p057",
+   "fact": "The waves feel to Marianne like hands reaching for her.",
+   "device": "simile",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c03p057",
+   "fact": "The waves brush over Marianne's skin like longing lips.",
+   "device": "simile",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c03p057",
+   "fact": "The moment is sensual, with the water seeming to desire Marianne's body.",
+   "device": "personification",
+   "explicit": false,
+   "verdict": "missing"
+  }
+ ],
+ "Ge03": [
+  {
+   "para": "c25p019",
+   "fact": "Peter Owen loves it when Julie's hands grope about on the table.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c25p019",
+   "fact": "Julie's hands search the table for an object.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c25p019",
+   "fact": "Julie has trouble seeing objects, being short-sighted.",
+   "device": "implied trait",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c25p019",
+   "fact": "Julie's groping for things happens repeatedly.",
+   "device": "habitual tense",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c25p019",
+   "fact": "Peter and Julie spend time together at a table where he watches her.",
+   "device": "implied presence",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c25p019",
+   "fact": "Peter likes to see Julie in a helpless or searching moment.",
+   "device": "subtext",
+   "explicit": false,
+   "verdict": "missing"
+  }
+ ],
+ "Ge04": [
+  {
+   "para": "c01p068",
+   "fact": "Marianne takes a piece of ham for herself.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c01p068",
+   "fact": "Marianne looks across the table.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c01p068",
+   "fact": "Marianne is sitting at a table where food, including ham, is served.",
+   "device": "implied presence",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c01p068",
+   "fact": "A meal is in progress.",
+   "device": "implied setting",
+   "explicit": false,
+   "verdict": "missing"
+  }
+ ],
+ "Ge05": [
+  {
+   "para": "c04p008",
+   "fact": "Evelyn had only a superior smile for the topic of the guilt of the Maid of Orleans.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p008",
+   "fact": "The guilt of the Maid of Orleans had been put forward as a possible essay topic.",
+   "device": "ellipsis",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p008",
+   "fact": "Evelyn rejected the topic of the Maid of Orleans' guilt.",
+   "device": "subtext",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c04p008",
+   "fact": "Evelyn felt above that topic or found it not worth her while.",
+   "device": "implied attitude",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c04p008",
+   "fact": "Evelyn then declared that she wanted to write her work on 'Seriousness and Laughter'.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p008",
+   "fact": "Evelyn chose her own essay topic.",
+   "device": "subtext",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p008",
+   "fact": "Evelyn is self-willed and independent-minded.",
+   "device": "implied trait",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c04p008",
+   "fact": "Evelyn is a pupil who writes essays for a teacher.",
+   "device": "implied setting",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c04p008",
+   "fact": "The smile came before the declaration of her own topic.",
+   "device": "time order",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p008",
+   "fact": "This exchange happened earlier, before the essay was written.",
+   "device": "time jump",
+   "explicit": false,
+   "verdict": "missing"
+  }
+ ],
+ "Ge06": [
+  {
+   "para": "c10p022",
+   "fact": "Craner is speaking.",
+   "device": "elided speaker",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c10p022",
+   "fact": "Craner is speaking to Agnes Elisabeth.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c10p022",
+   "fact": "Craner says that Agnes Elisabeth does not know what it is like to live as he does down there.",
+   "device": "direct address",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c10p022",
+   "fact": "Craner lives or works in a place he calls 'down there'.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c10p022",
+   "fact": "Craner is cut off from all culture where he lives.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c10p022",
+   "fact": "Craner has to rely entirely on himself there.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c10p022",
+   "fact": "Craner has no possibility of developing intellectually there.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c10p022",
+   "fact": "Craner is unhappy and lonely in his situation.",
+   "device": "subtext",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c10p022",
+   "fact": "Craner longs for culture and intellectual growth.",
+   "device": "implied attitude",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c10p022",
+   "fact": "Craner is asking for Agnes Elisabeth's understanding and sympathy.",
+   "device": "speech act",
+   "explicit": false,
+   "verdict": "partial"
+  }
+ ],
+ "Ge07": [
+  {
+   "para": "c03p054",
+   "fact": "Agnes Elisabeth says something.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c03p054",
+   "fact": "Agnes Elisabeth then goes into the water.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c03p054",
+   "fact": "Agnes Elisabeth had already been in the water before this.",
+   "device": "presupposition",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c03p054",
+   "fact": "Agnes Elisabeth had been out of the water while she spoke.",
+   "device": "presupposition",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c03p054",
+   "fact": "Agnes Elisabeth speaks before going back into the water.",
+   "device": "time order",
+   "explicit": true,
+   "verdict": "missing"
+  }
+ ],
+ "Ge08": [
+  {
+   "para": "c20p004",
+   "fact": "Professor Stockmann asks the question.",
+   "device": "elided speaker",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p004",
+   "fact": "The question is addressed to Julie.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p004",
+   "fact": "Julie is asked whether she is sure that none of them loses out in this relationship.",
+   "device": "question",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p004",
+   "fact": "'Niemand von Ihnen' means Julie and her sisters.",
+   "device": "group membership",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p004",
+   "fact": "The relationship in question is the sisters' way of each keeping to herself while belonging together.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p004",
+   "fact": "The speaker doubts that this arrangement is good for all of the sisters.",
+   "device": "rhetorical question",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p004",
+   "fact": "The speaker implies that at least one of the sisters may be neglected.",
+   "device": "subtext",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c20p004",
+   "fact": "The speaker addresses Julie formally with 'Sie'.",
+   "device": "formal address",
+   "explicit": true,
+   "verdict": "missing"
+  }
+ ],
+ "Ge09": [
+  {
+   "para": "c36p036",
+   "fact": "The pastor is speaking these words in a prayer.",
+   "device": "elided speaker",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c36p036",
+   "fact": "The words are addressed to God.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c36p036",
+   "fact": "The woman being prayed for ('sie') is the dead Agnes Elisabeth.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c36p036",
+   "fact": "The pastor says God richly blessed Agnes Elisabeth's life.",
+   "device": "direct address",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c36p036",
+   "fact": "The pastor says God was gracious to Agnes Elisabeth's work.",
+   "device": "direct address",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c36p036",
+   "fact": "Agnes Elisabeth's sisters were orphaned.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c36p036",
+   "fact": "Agnes Elisabeth was like a mother to her orphaned sisters.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c36p036",
+   "fact": "Agnes Elisabeth took care of her sisters.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c36p036",
+   "fact": "Agnes Elisabeth's work was successful.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c36p036",
+   "fact": "Agnes Elisabeth was able to enjoy the fruits of her work.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c36p036",
+   "fact": "Agnes Elisabeth's life and work are over.",
+   "device": "past tense",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c36p036",
+   "fact": "The sisters' parents are dead.",
+   "device": "presupposition",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c36p036",
+   "fact": "The pastor praises the dead woman, presenting her life as fulfilled.",
+   "device": "speech act",
+   "explicit": false,
+   "verdict": "partial"
+  }
+ ]
+}

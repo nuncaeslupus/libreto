@@ -1,0 +1,2864 @@
+{
+ "Du30": [
+  {
+   "para": "c24p025",
+   "fact": "There is a pause before the governor-general speaks.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c24p025",
+   "fact": "Governor-general Baron Van Waliënhove asks a question after the pause.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c24p025",
+   "fact": "The governor-general waits to see whether the other side will begin the conversation.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c24p025",
+   "fact": "Van Beevelant is the person on the other side from whom the governor expects an opening.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c24p025",
+   "fact": "Van Beevelant is present with the governor-general.",
+   "device": "implied presence",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c24p025",
+   "fact": "Van Beevelant stays silent during the pause.",
+   "device": "negation",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c24p025",
+   "fact": "The governor waits in vain: no opening comes from the other side.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c24p025",
+   "fact": "Because Van Beevelant does not begin, the governor speaks first.",
+   "device": "causal link",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c24p025",
+   "fact": "The governor expects that the person who requested the talk should open it.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  }
+ ],
+ "Du31": [
+  {
+   "para": "c19p021",
+   "fact": "James, mevrouw Verschuere's nephew, asks mevrouw De Bruining whether she is here.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c19p021",
+   "fact": "Mevrouw De Bruining is present in the room with James.",
+   "device": "implied presence",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c19p021",
+   "fact": "James is surprised to find mevrouw De Bruining still here.",
+   "device": "rhetorical question",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c19p021",
+   "fact": "James implies mevrouw De Bruining ought to be elsewhere, with her baby.",
+   "device": "speech act",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c19p021",
+   "fact": "Mevrouw De Bruining has a baby.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c19p021",
+   "fact": "James heard mevrouw De Bruining's baby crying loudly.",
+   "device": "perception",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c19p021",
+   "fact": "The baby was crying before James came in here.",
+   "device": "time jump",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c19p021",
+   "fact": "It seemed to James that nobody was with the baby.",
+   "device": "perception",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c19p021",
+   "fact": "James concludes the baby was crying because its mother was here and not with it.",
+   "device": "causal link",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c19p021",
+   "fact": "James's remark about the crying baby is meant to make mevrouw De Bruining leave.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c19p021",
+   "fact": "James was about to say more but has no need to, because the remark already worked.",
+   "device": "ellipsis",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c19p021",
+   "fact": "Mevrouw De Bruining has already abandoned the teapot.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c19p021",
+   "fact": "Mevrouw De Bruining hurries off to her baby.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c19p021",
+   "fact": "Mevrouw De Bruining had been occupied with the teapot (drinking tea).",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c19p021",
+   "fact": "Mevrouw De Bruining cares enough about her child to drop her tea at once.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c19p021",
+   "fact": "Mevrouw De Bruining now believes her baby is crying unattended.",
+   "device": "reported speech",
+   "explicit": false,
+   "verdict": "partial"
+  }
+ ],
+ "Du32": [
+  {
+   "para": "c17p017",
+   "fact": "James declines something he has been offered.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c17p017",
+   "fact": "James declines Agnita's (Nita's) invitation to stay for the rijsttafel lunch.",
+   "device": "ellipsis",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c17p017",
+   "fact": "James thanks Nita.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c17p017",
+   "fact": "James is leaving rather than staying for lunch.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c17p017",
+   "fact": "James reminds Nita to pay attention to the third page.",
+   "device": "speech act",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c17p017",
+   "fact": "The third page is a page of the music piece James and Nita are rehearsing.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c17p017",
+   "fact": "Nita has trouble with the passage on the third page.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c17p017",
+   "fact": "James asks Nita to practise well again today.",
+   "device": "speech act",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c17p017",
+   "fact": "Nita has practised before and should practise once more.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c17p017",
+   "fact": "James takes their music-making seriously and supervises Nita's practice.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c17p017",
+   "fact": "James addresses Nita informally with 'je', showing they are close.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "missing"
+  }
+ ],
+ "Du33": [
+  {
+   "para": "c32p037",
+   "fact": "Nita has come closer to Gustaaf.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf looks at Nita's sweet face.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Nita's face has a fresh colour from the mountain air.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Nita has recently been in the mountains.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf takes a silky lock of Nita's hair between his fingers.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf answers Nita absent-mindedly.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf says 'excellent, excellent' in reply to Nita.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf affirms that Nita did her earlier work well.",
+   "device": "ellipsis",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf is not really attending to what Nita asked.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf kisses the lock of Nita's hair.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf passes his hand over his eyes.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf is struggling against being distracted by Nita.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf turns away from Nita hastily.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf takes up his pen again.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf had been writing before Nita approached.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf is choosing his work over Nita.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c32p037",
+   "fact": "Gustaaf is strongly attracted to Nita.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  }
+ ],
+ "Du34": [
+  {
+   "para": "c23p075",
+   "fact": "Mevrouw Van Waliënhove answers Verschuere.",
+   "device": "ellipsis",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c23p075",
+   "fact": "Mevrouw Van Waliënhove asks Verschuere why he calls the informer a spy.",
+   "device": "speech act",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c23p075",
+   "fact": "Verschuere has called the writer of the note a spy.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c23p075",
+   "fact": "Mevrouw Van Waliënhove objects to the word 'spy'.",
+   "device": "rhetorical question",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c23p075",
+   "fact": "Mevrouw Van Waliënhove suggests the informer may be someone who cares about the honour of the family.",
+   "device": "rhetorical question",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c23p075",
+   "fact": "The family whose honour is at stake is the Van Waliënhove family.",
+   "device": "group membership",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c23p075",
+   "fact": "Mevrouw Van Waliënhove presents herself as concerned for the family's honour.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c23p075",
+   "fact": "Mevrouw Van Waliënhove avoids saying whether the informer is reliable.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c23p075",
+   "fact": "Mevrouw Van Waliënhove does not reveal the informer's identity.",
+   "device": "negation",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c23p075",
+   "fact": "The informer's report concerns a matter that touches the family's honour.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  }
+ ],
+ "Du35": [
+  {
+   "para": "c34p011",
+   "fact": "Van Waliënhove replies to Hagen.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c34p011",
+   "fact": "Van Waliënhove says Hagen's last statement is a sufficient answer to his question.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c34p011",
+   "fact": "Hagen had said the ministry might fall.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c34p011",
+   "fact": "Hagen has little confidence that the governor's staying on would do good under the present ministry.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c34p011",
+   "fact": "Hagen's hope for the governor depends on the ministry falling.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c34p011",
+   "fact": "Van Waliënhove states that they know this ministry will not fall any time soon.",
+   "device": "speech act",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c34p011",
+   "fact": "Hagen knows too that the ministry will not fall soon.",
+   "device": "group membership",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c34p011",
+   "fact": "Van Waliënhove therefore rejects Hagen's plea to stay.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c34p011",
+   "fact": "Van Waliënhove is the one whose remaining in office is under discussion.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c34p011",
+   "fact": "Van Waliënhove turns Hagen's own words against his argument.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  }
+ ],
+ "Du36": [
+  {
+   "para": "c31p002",
+   "fact": "Juffrouw Kwake wears a cap with ribbons tied modestly round her chin.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Juffrouw Kwake has a triple chin, so she is very fat.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Juffrouw Kwake has fat white hands, folded in her huge lap.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Juffrouw Kwake declares she fears much trouble with the young people.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Mijnheer Verschuere has left.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "James has come in Verschuere's place.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Juffrouw Kwake regards James as a noisy troublemaker.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Juffrouw Kwake feels responsible for supervising the young people.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Marie is a pretty lady's maid.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Jansen is a nice-looking overseer.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Marie and Jansen have special reasons to want juffrouw Kwake not to be too watchful.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Marie and Jansen are having a flirtation or romance.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Marie and Jansen invite juffrouw Kwake to drink a glass of sherry.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Marie and Jansen know juffrouw Kwake only takes worldly matters seriously before she has had a drink.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Juffrouw Kwake 'encourages herself' (drinks) four or five times a day.",
+   "device": "euphemism",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Juffrouw Kwake is a habitual drinker.",
+   "device": "irony",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Nobody had reason to see juffrouw Kwake as a strict duenna.",
+   "device": "irony",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "The company plays croquet and billiards.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "The company sometimes plays blind man's buff on the lawn with mevrouw Huntvelt's children.",
+   "device": "habitual tense",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Mevrouw Huntvelt's children have fully recovered.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p002",
+   "fact": "Mevrouw Huntvelt's children had been ill.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p003",
+   "fact": "Clotilde is still somewhat in a Heine-like sentimental mood.",
+   "device": "literary allusion",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p003",
+   "fact": "Clotilde sometimes wonders whether she ought to suffer fits of melancholy.",
+   "device": "irony",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p003",
+   "fact": "Clotilde is in fact not very melancholy.",
+   "device": "irony",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p003",
+   "fact": "Clotilde is troubled by the thought that Van Beevelant is now exposed to her stepmother's attacks.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p003",
+   "fact": "Clotilde and Van Beevelant are separated.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p003",
+   "fact": "Clotilde's stepmother is hostile towards Van Beevelant.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p003",
+   "fact": "The newspaper reports that the governor-general has decided to send his sons on a journey across Java under their tutor.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p003",
+   "fact": "The stated purpose of the journey is to improve the sons' knowledge of land and peoples.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p003",
+   "fact": "Van Beevelant is the tutor of the governor-general's sons.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p003",
+   "fact": "Van Beevelant will travel away with the boys and so escape the stepmother's attacks.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p004",
+   "fact": "The news is confirmed by a long letter addressed to mevrouw Verschuere.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p004",
+   "fact": "Clotilde immediately sets about writing to thank her father.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p004",
+   "fact": "Clotilde's father is the governor-general Van Waliënhove.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p004",
+   "fact": "Clotilde calls her father's idea 'sublime'.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p004",
+   "fact": "Clotilde's gratitude is heartfelt.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p004",
+   "fact": "Clotilde understands that her father arranged the journey to protect her and Van Beevelant.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Clotilde writes that it is not really proper for an engaged couple to adjust so well to separation.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Clotilde and Van Beevelant are engaged.",
+   "device": "group membership",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Van Beevelant's first name is Frans.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Frans writes letters to Agnita.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Frans's letters to Agnita are lively, even cheerful.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Clotilde has learned the tone of Frans's letters to Agnita.",
+   "device": "perception",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Clotilde says she is content, not to say happy.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Clotilde finds her own contentment strange.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Clotilde suggests she and Frans ask less of the present because the future promises them the highest and best.",
+   "device": "rhetorical question",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Clotilde is confident of a happy future with Frans.",
+   "device": "rhetorical question",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p005",
+   "fact": "Clotilde addresses her father affectionately as 'vadertje'.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p006",
+   "fact": "Mevrouw Verschuere also has little left to wish for after the last evening.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p006",
+   "fact": "On the last evening her husband made her beautiful promises.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p006",
+   "fact": "Mevrouw Verschuere writes letters to her husband.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p006",
+   "fact": "Her husband answers only with short, telegram-style notes.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p006",
+   "fact": "Mevrouw Verschuere would like fuller replies.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p006",
+   "fact": "Mevrouw Verschuere and her husband are apart.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p006",
+   "fact": "Important interests and difficult questions are being handled in the governor-general's study these days.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p006",
+   "fact": "Mevrouw Verschuere knows about the political business occupying the governor's office.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p006",
+   "fact": "Verschuere is kept busy by the political crisis.",
+   "device": "causal link",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p006",
+   "fact": "Mevrouw Verschuere consoles herself that a crisis cannot last long and all will change afterwards.",
+   "device": "free indirect thought",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p007",
+   "fact": "Outings are made almost daily.",
+   "device": "habitual tense",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p007",
+   "fact": "The outings grow longer as the nearby places have been visited.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p007",
+   "fact": "Rain showers are expected at this time of year but remain unpleasant surprises.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p007",
+   "fact": "The roads begin to show the effect of the west monsoon.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p007",
+   "fact": "Some time passes during the stay, with many outings.",
+   "device": "time jump",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p008",
+   "fact": "A trip to the Tji Burm waterfalls had long been talked of.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p008",
+   "fact": "Something had repeatedly come in the way of the trip.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p008",
+   "fact": "A day for the trip is finally fixed and arrives.",
+   "device": "time jump",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p008",
+   "fact": "The sky is overcast on the day of the trip.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p008",
+   "fact": "The party congratulates each other on having postponed so long.",
+   "device": "irony",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p008",
+   "fact": "An overcast sky is the only condition under which an outing is a pleasure in that climate.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p008",
+   "fact": "The narrator likens overcast tropical nature to a witty woman in a gentle mood.",
+   "device": "simile",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p009",
+   "fact": "The party had agreed to leave at seven sharp.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p009",
+   "fact": "It is after half past seven before they set off.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p009",
+   "fact": "Three ladies go on the outing.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p009",
+   "fact": "One of the three ladies leaves small children behind.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p009",
+   "fact": "Mevrouw Huntvelt is the lady who leaves children behind.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p009",
+   "fact": "The presence of ladies, one a mother, causes the delay.",
+   "device": "irony",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p010",
+   "fact": "Mevrouw Huntvelt is in the party.",
+   "device": "group membership",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p010",
+   "fact": "Mevrouw Huntvelt's children have recovered thanks to the climate.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p010",
+   "fact": "Mevrouw Huntvelt, freed from worry, recovers her youthful heart and face.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p010",
+   "fact": "The ladies of Tjipanas give mevrouw Huntvelt many pleasures.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p010",
+   "fact": "The party is based at Tjipanas.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p010",
+   "fact": "Mijnheer Paerel is in the party.",
+   "device": "group membership",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p010",
+   "fact": "Paerel is on his way to his experimental garden.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p010",
+   "fact": "A navy commander (overste) is in the party.",
+   "device": "group membership",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p010",
+   "fact": "The overste is an old friend of the Van Waliënhoves.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p010",
+   "fact": "The overste is staying at Sindanglaya to recover his health.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p010",
+   "fact": "The overste's health was damaged in merry Batavia.",
+   "device": "irony",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p010",
+   "fact": "Van Suylichem (James) is in the party with his two ladies.",
+   "device": "group membership",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p010",
+   "fact": "Van Suylichem's two ladies are mevrouw Verschuere and Clotilde.",
+   "device": "group membership",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p011",
+   "fact": "It is still fairly cold.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p011",
+   "fact": "The party decides to begin on foot to enjoy the panorama twice over.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p011",
+   "fact": "Mevrouw Huntvelt is from Amsterdam.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p011",
+   "fact": "Mevrouw Huntvelt finds a mountain path tiring.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p011",
+   "fact": "The overste does not like to admit he is over forty.",
+   "device": "negation",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p011",
+   "fact": "The overste pretends to have hurt his foot.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p011",
+   "fact": "The overste fakes the injury to hide that he is tired because of his age.",
+   "device": "causal link",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p011",
+   "fact": "Mevrouw Huntvelt and the overste mount the ponies.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p011",
+   "fact": "Clotilde and her cavalier soon mount horses too.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p011",
+   "fact": "Clotilde's cavalier is Van Suylichem (James).",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p011",
+   "fact": "Clotilde and her cavalier want to reach the top quickly to enjoy the view before the sun spoils it.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p012",
+   "fact": "Mevrouw Verschuere is the last on such an occasion.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p012",
+   "fact": "Mevrouw Verschuere has been forbidden to ride.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p012",
+   "fact": "Mevrouw Verschuere's health is delicate (possibly she is unwell or pregnant).",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p012",
+   "fact": "A carriage is impossible on the narrow mountain paths.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p012",
+   "fact": "Mevrouw Verschuere must go partly on foot and partly by sedan chair.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p012",
+   "fact": "Mevrouw Verschuere often proposes to stay home for fear of being a burden.",
+   "device": "habitual tense",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p012",
+   "fact": "She always gives in to the general urging and goes along.",
+   "device": "habitual tense",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p012",
+   "fact": "The others want mevrouw Verschuere to come.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p012",
+   "fact": "Mevrouw Verschuere is glad that everyone is willing to sacrifice something to please her.",
+   "device": "free indirect thought",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p013",
+   "fact": "James rides at walking pace beside mevrouw Verschuere's sedan chair.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p013",
+   "fact": "James never leaves her side for a moment.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p013",
+   "fact": "The company finds James's attention to her natural out of habit.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c31p013",
+   "fact": "The overste is a stranger to Buitenzorg society.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p013",
+   "fact": "The overste has for several days been wondering about the relationship between James and mevrouw Verschuere.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p013",
+   "fact": "The overste suspects a romantic attachment between James and mevrouw Verschuere.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c31p013",
+   "fact": "The overste spurs his horse to catch up with Paerel in order to find out more.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c31p013",
+   "fact": "The overste expects Paerel to know about James and Nita.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  }
+ ],
+ "Du37": [
+  {
+   "para": "c37p002",
+   "fact": "A new vice-president has been installed.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p002",
+   "fact": "The former vice-president has left for Soekaboemi.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p002",
+   "fact": "Hagen is the former vice-president.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c37p002",
+   "fact": "Hagen waits at Soekaboemi until winter is over in Holland and the season suits people going on leave.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c37p002",
+   "fact": "The Hagens are going to leave the Indies, around May.",
+   "device": "group membership",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p002",
+   "fact": "Lieutenant Van den Bosch has been transferred to Atjeh.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p002",
+   "fact": "Gertrude insisted on following him.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p002",
+   "fact": "Gertrude is married to Lieutenant Frederik van den Bosch.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p002",
+   "fact": "Gertrude is the Hagens' daughter.",
+   "device": "group membership",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p002",
+   "fact": "Gertrude's departure makes it less hard for the Hagens to leave the Indies.",
+   "device": "causal link",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p002",
+   "fact": "Gertrude cannot be without her Frederik for even a week.",
+   "device": "irony",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p003",
+   "fact": "The Hagens own or occupy a fine house on the Koningsplein.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p003",
+   "fact": "The Hagens no longer have a daughter at home to make the house cosy.",
+   "device": "rhetorical question",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p003",
+   "fact": "Their son-in-law will be moved from one garrison town to another.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p003",
+   "fact": "Another first lieutenant with a young wife now occupies the pleasant camp house.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p003",
+   "fact": "Gertrude and Frederik used to live in that camp house.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p003",
+   "fact": "Batavia no longer holds any attraction for the Hagens.",
+   "device": "rhetorical question",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p004",
+   "fact": "First government secretary Verdijk is appointed director of education, worship and industry.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p004",
+   "fact": "Verdijk replaces the 'poor knight' in that post.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p004",
+   "fact": "The previous director, Heylerts, had been made a knight and is the 'poor knight'.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p004",
+   "fact": "The former director left quietly with his wife and his little lion.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p004",
+   "fact": "The former director's 'little lion' is his knighthood of the Netherlands Lion.",
+   "device": "irony",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p004",
+   "fact": "Mevrouw Verdijk drove out in a terrible thunderstorm to thank the governor-general.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p004",
+   "fact": "Mevrouw Verdijk going out in a storm was considered astonishing at Buitenzorg.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p004",
+   "fact": "Mevrouw Verdijk helped obtain her husband's appointment.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p004",
+   "fact": "The appointment caused considerable discontent.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p004",
+   "fact": "Officials see it as proof that wife and influence now count more than merit and right.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c37p004",
+   "fact": "The Indies official world is unwilling to get used to this new state of affairs.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p004",
+   "fact": "A new governor-general has replaced Van Waliënhove.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p004",
+   "fact": "Van Waliënhove held the throne of Buitenzorg for six full years.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p004",
+   "fact": "People say such a thing would never have happened under Van Waliënhove.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p005",
+   "fact": "The new member of the Council of the Indies has returned from the fatherland and been sworn in.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p005",
+   "fact": "De Bruining is the new member of the Council of the Indies.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p006",
+   "fact": "The Verschueres invited their old friends the De Bruinings to stay some time at Buitenzorg.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p006",
+   "fact": "The invitation was very welcome to the De Bruinings.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p006",
+   "fact": "The Verschueres now live at Buitenzorg.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c37p006",
+   "fact": "The De Bruinings long to see Buitenzorg again.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p006",
+   "fact": "The De Bruinings were once happy at Buitenzorg.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p006",
+   "fact": "The De Bruinings did not realise then, but know now, that being all together is happiness.",
+   "device": "free indirect thought",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p007",
+   "fact": "The De Bruinings had to leave their five boys behind.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p007",
+   "fact": "The boys are at excellent schools with kind relatives, for their own good.",
+   "device": "free indirect thought",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p007",
+   "fact": "The parents' consolations do not lessen the pain of leaving the boys.",
+   "device": "irony",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p007",
+   "fact": "Daan (De Bruining) is as grey as an old man.",
+   "device": "simile",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p007",
+   "fact": "Grief over the absent boys has aged Daan.",
+   "device": "causal link",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p007",
+   "fact": "Louise (mevrouw De Bruining) turns away at the sight of a boy in blue smock and trousers so as not to burst into tears.",
+   "device": "habitual tense",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p007",
+   "fact": "This Louise is mevrouw De Bruining.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p007",
+   "fact": "The other Louise was Van Beevelant's sister.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p007",
+   "fact": "Van Beevelant's sister Louise has long been dead.",
+   "device": "euphemism",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p008",
+   "fact": "The De Bruinings want to be at Buitenzorg to visit the places where their boys played.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p008",
+   "fact": "The boys were wild, got into mischief and fought dangerously.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p008",
+   "fact": "The mother whispers that the boys were nevertheless sweet.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p008",
+   "fact": "Willem often sat over there holding his fighting cock in his arms.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p008",
+   "fact": "Willem is one of the absent De Bruining boys.",
+   "device": "group membership",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p009",
+   "fact": "Agnita is childless.",
+   "device": "conditional",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p009",
+   "fact": "Agnita grieves over having no children.",
+   "device": "conditional",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c37p009",
+   "fact": "If anything could console a childless woman, seeing her friend's anguish would have consoled Agnita.",
+   "device": "conditional",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p009",
+   "fact": "Agnita is not truly consoled for being childless.",
+   "device": "conditional",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p009",
+   "fact": "Agnita has been watching mevrouw De Bruining these days.",
+   "device": "perception",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p009",
+   "fact": "Mevrouw De Bruining is almost mad with anxiety when the mail is due.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p009",
+   "fact": "Mevrouw De Bruining's eyes long to see into the Dutch house where her children are.",
+   "device": "metaphor",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p009",
+   "fact": "Louise (the daughter) and her much younger sister came along to Buitenzorg.",
+   "device": "group membership",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p009",
+   "fact": "Louise and her little sister are the De Bruinings' daughters.",
+   "device": "group membership",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p009",
+   "fact": "The two girls changed much for the better, inwardly and outwardly, through schooling, cold winters and well-made dresses.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p009",
+   "fact": "Some people asked why the parents did not leave the girls behind too.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p009",
+   "fact": "The De Bruinings have engaged a governess for the girls.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p010",
+   "fact": "Nita exclaims in surprise at the news of a governess.",
+   "device": "speech act",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p010",
+   "fact": "Mevrouw De Bruining has just told Nita about the governess.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p010",
+   "fact": "Mevrouw De Bruining is Nita's friend.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p010",
+   "fact": "Nita thought mevrouw De Bruining had sworn a solemn oath never again to have a governess.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p010",
+   "fact": "Mevrouw De Bruining has had bad experiences with governesses.",
+   "device": "ellipsis",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p011",
+   "fact": "Mevrouw De Bruining admits she had sworn that oath.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p011",
+   "fact": "Mevrouw De Bruining says this governess is a gem, quite unlike earlier nannies.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p011",
+   "fact": "Mevrouw De Bruining says there were also some good ones among the earlier nannies.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p011",
+   "fact": "Earlier nannies kept falling for trumpeters.",
+   "device": "irony",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p011",
+   "fact": "Louise sighs.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p012",
+   "fact": "The new governess is a lieutenant-colonel's daughter.",
+   "device": "ellipsis",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p012",
+   "fact": "The governess has passed examinations in three languages.",
+   "device": "ellipsis",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p012",
+   "fact": "The governess is a head teacher (has a head-teacher's certificate).",
+   "device": "ellipsis",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p012",
+   "fact": "The governess is not very young.",
+   "device": "understatement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p012",
+   "fact": "The governess is very capable.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p012",
+   "fact": "The governess was somewhat excited (flirtatious) on board ship.",
+   "device": "euphemism",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p012",
+   "fact": "Mevrouw De Bruining considers the governess otherwise very respectable.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p012",
+   "fact": "The De Bruinings travelled back to the Indies by ship with the governess.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p013",
+   "fact": "The narrator pities Louise for having illusions about the governess.",
+   "device": "narrator comment",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p013",
+   "fact": "The narrator implies the governess will use the De Bruinings to get to the Indies and find a husband.",
+   "device": "irony",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p013",
+   "fact": "Certificated governesses know how to get gullible Indies parents to pay their passage.",
+   "device": "irony",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p013",
+   "fact": "Such governesses hope the voyage ends in marriage.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p013",
+   "fact": "If marriage does not come quickly, they provoke a break with the help of a complicit family.",
+   "device": "conditional",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c37p013",
+   "fact": "After the break such a governess can go into government education service.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p013",
+   "fact": "Young women choose government service not for pension, leave pay or love of teaching.",
+   "device": "irony",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c37p013",
+   "fact": "They choose it because living as a boarder gives more chance for husband-hunting.",
+   "device": "euphemism",
+   "explicit": true,
+   "verdict": "covered"
+  }
+ ],
+ "Du38": [
+  {
+   "para": "c04p041",
+   "fact": "Mevrouw De Bruining has learnt from experience to expect bad news when she wakes in the morning.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p041",
+   "fact": "Even she is not prepared for how everything seems to conspire against her today.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p042",
+   "fact": "The cook reports that a mysterious animal took four chickens last night.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p042",
+   "fact": "The gardener reports that a large flowerpot with the blooming lilac has collapsed.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p042",
+   "fact": "The houseboy asks for a forty-guilder advance and two days' leave to get married.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p042",
+   "fact": "This is the houseboy's third marriage this year.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p042",
+   "fact": "The houseboy is her support and help.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p042",
+   "fact": "The coachman reports that one of the two Sydney horses is ill.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p042",
+   "fact": "The coachman is the bearer of the worst news so far.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p043",
+   "fact": "Mevrouw De Bruining sinks despondently onto her chair in front of the storeroom.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p043",
+   "fact": "She lets the vendors cheat her without acting.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p043",
+   "fact": "She sees the cook stealing more butter than usual and does not object.",
+   "device": "perception",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p043",
+   "fact": "The cook habitually steals some butter.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c04p043",
+   "fact": "She notices the lamp boy wasting petroleum like water and says nothing.",
+   "device": "perception",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p043",
+   "fact": "She is roused by what sounds like a scream of mortal fear.",
+   "device": "perception",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p043",
+   "fact": "The scream reaches her as a mother, so it comes from her children.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p044",
+   "fact": "She has already rushed to meet the children.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p044",
+   "fact": "The children come running from the garden howling.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p044",
+   "fact": "The baboes judge it a trifle, to judge by their calm.",
+   "device": "irony",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p044",
+   "fact": "The children have stuffed small stones into their ears.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p044",
+   "fact": "The baboes were not preventing the children from doing this.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p045",
+   "fact": "Wies (mevrouw De Bruining) faintly remembers stones being dug out with a hairpin.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p045",
+   "fact": "Something similar has happened before or she has heard of it.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p045",
+   "fact": "She decides it is better to act at once and fetch the doctor.",
+   "device": "free indirect thought",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p046",
+   "fact": "Fetching the doctor seems impossible.",
+   "device": "free indirect thought",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p046",
+   "fact": "The bay horses have gone to the palace with the coupé.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p046",
+   "fact": "De Bruining is at the palace with the coupé.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p046",
+   "fact": "One of the Sydney horses is ill, so no other carriage is available.",
+   "device": "causal link",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p048",
+   "fact": "A small stone is got out, then another.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p048",
+   "fact": "Mevrouw De Bruining is removing the stones with a hairpin.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p048",
+   "fact": "It turns out some stones are also in the children's noses.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p051",
+   "fact": "De Bruining, the obedient husband, passes her order to the coachman.",
+   "device": "title or role for a name",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p051",
+   "fact": "De Bruining has arrived home.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c04p051",
+   "fact": "The order is for the coachman not to unharness and to go at once for the doctor.",
+   "device": "ellipsis",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p051",
+   "fact": "De Bruining does not even ask what has happened.",
+   "device": "negation",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p051",
+   "fact": "He is used to finding a broken arm, sprained leg or sudden fever when he gets home.",
+   "device": "habitual tense",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p051",
+   "fact": "The De Bruining children often have accidents or illnesses.",
+   "device": "habitual tense",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c04p052",
+   "fact": "Wies calls to Daan when he returns to the back veranda.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p052",
+   "fact": "The back veranda is usually the scene of their domestic disasters.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p052",
+   "fact": "Wies tells Daan the children have stuffed themselves with stones.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p052",
+   "fact": "Daan is De Bruining's first name (nickname) and Wies his wife's.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c04p053",
+   "fact": "De Bruining is alarmed but not surprised.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p053",
+   "fact": "Nothing about those children can surprise him any more.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p053",
+   "fact": "De Bruining misunderstands and thinks the children swallowed the stones.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p053",
+   "fact": "He compares the children to cassowaries (birds that swallow stones).",
+   "device": "simile",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p053",
+   "fact": "De Bruining advises giving the children castor oil.",
+   "device": "speech act",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p057",
+   "fact": "De Bruining is the general secretary.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p057",
+   "fact": "De Bruining grips the back of his head with both hands and sighs like a groan.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p057",
+   "fact": "De Bruining suffers from head pain.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p057",
+   "fact": "His wife sees the gesture with concern.",
+   "device": "perception",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c04p057",
+   "fact": "She says she has already sent for ice for his head.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p057",
+   "fact": "De Bruining has used ice on his head before.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p058",
+   "fact": "De Bruining says he would like the ice later.",
+   "device": "ellipsis",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p058",
+   "fact": "De Bruining says this was all he needed, on top of other trouble.",
+   "device": "irony",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c04p058",
+   "fact": "Something else troublesome has already happened to De Bruining.",
+   "device": "ellipsis",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c04p058",
+   "fact": "De Bruining fears the children may be harmed for life.",
+   "device": "ellipsis",
+   "explicit": true,
+   "verdict": "covered"
+  }
+ ],
+ "Du39": [
+  {
+   "para": "c28p022",
+   "fact": "Agnita asks whether he wanted to stay a few hours at Soekaboemi.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c28p022",
+   "fact": "Gustaaf Verschuere is the man Agnita addresses.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p022",
+   "fact": "Gustaaf had earlier said he wanted to stop at Soekaboemi.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p022",
+   "fact": "Agnita is putting on her hat.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p022",
+   "fact": "Gustaaf helps her fasten the veil.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p022",
+   "fact": "Gustaaf plays with the little curls on her neck.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p022",
+   "fact": "This is an old habit of his that she thought he had given up.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p022",
+   "fact": "Gustaaf had not shown this affection for some time.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p022",
+   "fact": "Gustaaf says, half to her and half to himself, that it is foolish but since yesterday urgent business seems less urgent.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p022",
+   "fact": "Gustaaf had intended to stop at Soekaboemi for urgent business.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  },
+  {
+   "para": "c28p022",
+   "fact": "Since yesterday Gustaaf's priorities have shifted towards his wife.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p023",
+   "fact": "They travel by train past Soekaboemi without stopping.",
+   "device": "causal link",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p023",
+   "fact": "Soekaboemi is a health resort with Batavians gasping for air and tired officials.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p023",
+   "fact": "Officials there wait for a doctor's certificate allowing them leave or pension.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p023",
+   "fact": "Soekaboemi's hotel and boarding houses seem out of place in the interior, where one usually enjoys friends' hospitality.",
+   "device": "narrator comment",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p024",
+   "fact": "As they approach Tjiandjoer they feel hungry because it is time for the rijsttafel.",
+   "device": "personification",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p024",
+   "fact": "The regent of Tjiandjoer appears.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p024",
+   "fact": "The regent brings an invitation from the Raden-Aijoe to have lunch with them.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p024",
+   "fact": "The travellers accept and have lunch there.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p024",
+   "fact": "The reception is courteous and warm and the meal excellent.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p024",
+   "fact": "The travellers get into their carriage refreshed and even more cheerful.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p024",
+   "fact": "From Tjiandjoer they continue by carriage.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p025",
+   "fact": "The carriage is a light covered wagon with four swift ponies.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p025",
+   "fact": "The roads in the Preanger are well maintained.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p025",
+   "fact": "In the outer possessions travellers' lives hang on rattan harness, unlike here.",
+   "device": "negation",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c28p025",
+   "fact": "The cracking of whips and runners' shouts stop.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p025",
+   "fact": "It becomes cooler, more beautiful and quieter.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p025",
+   "fact": "The carriage is climbing into the mountains.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p026",
+   "fact": "Rice terraces form golden steps at the foot of the mountains.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p026",
+   "fact": "The hills have hollowed ridges and bare tops.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p026",
+   "fact": "A great age-old silence hangs over the heights and descends into restless human hearts.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p027",
+   "fact": "Anyone who has climbed these mountains on a golden morning remembers rising in a double sense.",
+   "device": "rhetorical question",
+   "explicit": true,
+   "verdict": "partial"
+  },
+  {
+   "para": "c28p027",
+   "fact": "The mountain ascent uplifts the spirit as well as the body.",
+   "device": "metaphor",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p028",
+   "fact": "The fragrant coolness touches the climber's burning forehead and smooths dust and wrinkles away.",
+   "device": "personification",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p028",
+   "fact": "The 'he' is a generic traveller who climbs these mountains.",
+   "device": "pronoun",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p028",
+   "fact": "The traveller feels youth, strength and zest for life fill his chest with the pure air.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p029",
+   "fact": "The town lies far below in the valley.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p029",
+   "fact": "The traveller sighs with relief that its bustle cannot reach him.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p029",
+   "fact": "He drinks in the beauty of the view.",
+   "device": "metaphor",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p029",
+   "fact": "He gazes at craters, ravines, slopes and rocks threatening to fall on villages.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p029",
+   "fact": "He ponders the mysteries of natural forces.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p029",
+   "fact": "He dreams of the infinite.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p029",
+   "fact": "He remembers scenes from childhood.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p029",
+   "fact": "It seems to him that he hears his mother's voice.",
+   "device": "perception",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "The two women friends, Agnita and Clotilde, meet again.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "Agnita and Verschuere have arrived where Clotilde is staying.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "The friends fall into each other's arms as if separated for years.",
+   "device": "simile",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "Nita passes on the greeting of the absent man.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "The absent man is Van Beevelant.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "Nita had seen or heard from Van Beevelant and Clotilde had not.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p030",
+   "fact": "Both women burst into tears.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "Verschuere keeps a respectful distance.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "Verschuere, like men generally, fears emotional scenes.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "Verschuere also has reason to dread meeting the fiancée of his offended friend.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "Clotilde is engaged to Van Beevelant.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p030",
+   "fact": "Verschuere has insulted or wronged his friend Van Beevelant.",
+   "device": "title or role for a name",
+   "explicit": false,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p031",
+   "fact": "Verschuere is much struck by the change in Clotilde's appearance.",
+   "device": "pronoun",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p031",
+   "fact": "Clotilde now resembles the crayon drawing.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p031",
+   "fact": "Mevrouw Van Waliënhove had scornfully called the drawing a little madonna head.",
+   "device": "reported speech",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p031",
+   "fact": "Verschuere thinks his friend, seeing her thus, had foreseen the struggle awaiting her.",
+   "device": "free indirect thought",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p031",
+   "fact": "Van Beevelant made the crayon portrait of Clotilde.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "missing"
+  },
+  {
+   "para": "c28p032",
+   "fact": "The struggle was heavy for the young heart.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p032",
+   "fact": "For Clotilde, unlike happier girls, love brought the seriousness of life.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p032",
+   "fact": "Clotilde is not a woman who loses her reason through sudden passion.",
+   "device": "negation",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p032",
+   "fact": "Clotilde chose with open eyes to all the consequences.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p033",
+   "fact": "Clotilde was brought up for high society, where a brilliant marriage is considered the crown of a girl's life.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p033",
+   "fact": "Clotilde is used to distinction and is a child of luxury.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p033",
+   "fact": "Clotilde fully understood what she sacrificed by becoming simply mevrouw Van Beevelant.",
+   "device": "plain statement",
+   "explicit": true,
+   "verdict": "covered"
+  },
+  {
+   "para": "c28p033",
+   "fact": "Marrying Van Beevelant is a step down socially for Clotilde.",
+   "device": "inference from context",
+   "explicit": false,
+   "verdict": "partial"
+  }
+ ]
+}

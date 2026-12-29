@@ -1,0 +1,125 @@
+# Index package
+Question: The climax depends on Hinrich Teetje. Is he sufficiently prepared, and where would you strengthen or clarify him? chapter 21 chapter 31 chapter 35 chapter 36 Hinrich Teetje Agnes Elisabeth Hellwege Gesche Margret structure contradiction
+
+## Scenes of c21
+{"paras": ["c21p001", "c21p007"], "mode": "summary", "pov": "narrator", "time": "September, um diese Zeit, nach den ersten Reifmorgen", "place": "Dorf", "present": [], "summary": "Im Dorf beginnt ein besonderes Gerede über Agnes Elisabeth: Sie sei wunderlich, gehe nachts im weißen Kleid umher, besuche den Kirchhof und sei einmal tagelang in Heide und Moor verschwunden.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "fast", "tone": ["raunend", "distanziert"], "turning_point": false, "open": ["Was ist mit Agnes Elisabeth los?"], "closed": []}
+{"paras": ["c21p008", "c21p012"], "mode": "summary", "pov": "narrator", "time": "kurz nach dem Dorfgerede, Anfang September", "place": "Lehrerhaus", "present": ["Lukas Allm", "Marianne"], "summary": "Im Lehrerhaus reagieren Lukas und Marianne verschieden: Lukas will Agnes Elisabeth helfen, Marianne fühlt sich bloßgestellt und will kein Gerede. Bald verdrängen Gedanken an Weihnachten und das gemeinsame Kind die Sorge.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "fast", "tone": ["sachlich", "ironisch"], "turning_point": false, "open": ["Wird Lukas doch handeln?"], "closed": []}
+{"paras": ["c21p014", "c21p020"], "mode": "scene", "pov": "Hinrich Teetje", "time": "später Sommerabend, bei Sonnenuntergang", "place": "Gaststube", "present": ["Hinrich Teetje", "der Wirt"], "summary": "In der Gaststube erzählt der Wirt Teetje das Gerücht, Agnes Elisabeth sei wieder zwei Stunden auf dem Kirchhof gewesen. Teetje nennt es Unsinn, lacht laut, zahlt und geht.", "goal": "in Ruhe sein Braunbier trinken", "conflict": "der Wirt drängt ihm das Gerede mit allen Deutungen auf", "outcome": "no, and: Teetje geht, ohne sich zu beruhigen", "value_shift": "Gleichgültigkeit → Verbitterung", "tension": 3, "pace": "even", "tone": ["gespannt", "hämisch"], "turning_point": false, "open": ["Hat der Wirt recht?"], "closed": []}
+{"paras": ["c21p021", "c21p022"], "mode": "scene", "pov": "Hinrich Teetje", "time": "wenig später, in der Dämmerung", "place": "Straße vor Hellweges Haus", "present": ["Hinrich Teetje"], "summary": "Teetje geht an Hellweges Haus vorbei und bleibt mitten auf der Straße stehen, bis die Nacht um ihn steht. Dann lächelt er grausam und geht nach Hause.", "goal": "unklar, wohl die Wut zu ordnen, nahe am Haus", "conflict": "", "outcome": "yes, but: er geht nach Hause, mit einem unheilvollen Lächeln", "value_shift": "Zorn → kalte Entschlossenheit", "tension": 3, "pace": "slow", "tone": ["bedrohlich", "kalt"], "turning_point": true, "open": ["Was wird Teetje tun?"], "closed": []}
+{"paras": ["c21p023", "c21p024"], "mode": "sequel", "pov": "Agnes Elisabeth", "time": "zu derselben Stunde", "place": "nicht genannt", "present": ["Agnes Elisabeth"], "summary": "Agnes Elisabeth erhält die Anzeige von Heinrich Craners Verlobung mit Ellinor Grünhagen und einen Brief, der ihr das Ende erklärt. Sie liest beides mit vollkommener Ruhe, weil der Mann nicht mehr der ist, der ihre Gedanken beherrschte.", "goal": "", "conflict": "", "outcome": "", "value_shift": "Liebe und Hoffnung → Gleichgültigkeit", "tension": 2, "pace": "even", "tone": ["kühl", "nüchtern"], "turning_point": false, "open": ["Was bedeutet diese Ruhe für sie?"], "closed": ["Was bleibt von Craner?"]}
+{"paras": ["c21p025", "c21p029"], "mode": "scene", "pov": "Marianne", "time": "am selben Abend, nach Einbruch der Dunkelheit", "place": "Wohnzimmer im Lehrerhaus", "present": ["Marianne", "Agnes Elisabeth"], "summary": "Agnes Elisabeth bringt Marianne ein Rezept. Marianne gesteht unter Flüstern, dass sie um Weihnachten ein Kind erwartet. Sie ist stolz auf die Wichtigkeit der Nachricht und bezieht Agnes' Tränen auf sich.", "goal": "die Neuigkeit verkünden und Aufmerksamkeit bekommen", "conflict": "Agnes' eigener Schmerz, den Marianne nicht sieht", "outcome": "yes, but: Marianne erhält Tränen, aber aus dem falschen Grund", "value_shift": "Vertrauen → Missverständnis", "tension": 3, "pace": "even", "tone": ["feierlich", "ironisch"], "turning_point": false, "open": ["Wie reagiert Agnes wirklich?"], "closed": ["Warum ist Marianne so feierlich?"]}
+{"paras": ["c21p030", "c21p031"], "mode": "sequel", "pov": "Agnes Elisabeth", "time": "am selben Abend, unmittelbar danach", "place": "Wohnzimmer im Lehrerhaus", "present": ["Agnes Elisabeth"], "summary": "Agnes Elisabeth weint um etwas anderes: Sie erkennt, dass sie sich verlaufen hat und nie mehr nach Hause finden wird.", "goal": "", "conflict": "", "outcome": "", "value_shift": "Hoffnung auf Rückkehr → Gewissheit des Verlorenseins", "tension": 3, "pace": "slow", "tone": ["schmerzlich", "melancholisch"], "turning_point": true, "open": ["Was wird aus Agnes Elisabeth?"], "closed": ["Warum weint Agnes Elisabeth?"]}
+
+## Structure of c21
+{"when": {"anchor": "'Um diese Zeit'; 'im September' (c21p012); 'Weihnachten' (Marianne's due time); 'an einem jener späten Sommertage ... als die Sonne unterging' (c21p014); 'als es dunkel geworden war' (c21p025)", "relative": ["Before Christmas, in early autumn (September); the village gossip about Agnes Elisabeth began before the Teetje scene and before Craner's engagement notice (c21p023)"]}, "knowledge": [{"para": "c21p014", "who": "Hinrich Teetje", "act": "learns", "what": "the gossip about Agnes Elisabeth"}, {"para": "c21p023", "who": "Agnes Elisabeth", "act": "learns", "what": "that Heinrich Craner is engaged to Ellinor Grünhagen"}, {"para": "c21p023", "who": "Agnes Elisabeth", "act": "learns", "what": "that Craner could never have given her what she needed"}, {"para": "c21p028", "who": "Agnes Elisabeth", "act": "learns", "what": "that Marianne expects a child at Christmas"}, {"para": "c21p022", "who": "Hinrich Teetje", "act": "acts on", "what": "stands in the street until night, then goes home, smiling cruelly; the chapter does not say what he does next"}], "states": [{"para": "c21p006", "who": "die Mutter der Hellwege-Schwestern", "change": "dies"}], "threads": [{"para": "c21p008", "act": "opens", "what": "Lukas's plans: Agnes to move in with them or travel, a letter to the guardian, a talk with her"}, {"para": "c21p012", "act": "opens", "what": "Christmas, when Marianne and Lukas will no longer be alone"}, {"para": "c21p028", "act": "opens", "what": "Marianne's doctor visit next week, and the child due at Christmas"}, {"para": "c21p022", "act": "opens", "what": "Teetje's cruel smile and the rumour he now carries"}, {"para": "c21p031", "act": "opens", "what": "Agnes Elisabeth has lost her way and will not find home again"}, {"para": "c21p011", "act": "closes", "what": "Lukas's plan to help Agnes Elisabeth move in or travel, dropped because Marianne decides"}], "secrets": [{"para": "c21p027", "what": "Marianne's pregnancy, told to Agnes Elisabeth in a whisper", "seen_by": []}, {"para": "c21p023", "what": "Craner's letter to Agnes Elisabeth, written apart from the engagement notice", "seen_by": []}]}
+
+## Scenes of c31
+{"paras": ["c31p001", "c31p002"], "mode": "summary", "pov": "Julie", "time": "Sommertag, Rückkehr am Nachmittag", "place": "Weg zum Elternhaus", "present": ["Julie", "Teetje"], "summary": "Julie kehrt an einem Sommertag nach Hause zurück. Teetje hat sie vom Bahnhof abgeholt; Agnes Elisabeth, die mitfahren wollte, war nirgends zu finden.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "fast", "tone": ["ruhig", "nostalgisch"], "turning_point": false, "open": ["Wo ist Agnes Elisabeth?"], "closed": []}
+{"paras": ["c31p003", "c31p008"], "mode": "scene", "pov": "Julie", "time": "gleich nach der Ankunft", "place": "vor der weißen Gartenpforte, dann am Haus", "present": ["Julie", "Gesche", "Teetje"], "summary": "Gesche begrüßt Julie überschwänglich. Teetje trägt die Koffer und spricht mit Gesche auf Plattdeutsch über Anweisungen des Fräuleins; beide verschwinden im Haus, und Julie bleibt zurück.", "goal": "Julie will von Gesche empfangen werden und mit ihr sprechen", "conflict": "Gesche und Teetje wenden sich ihrer Arbeit zu, Julie wird nebenbei behandelt", "outcome": "no", "value_shift": "Heimkehr: vertraut → fremd", "tension": 2, "pace": "even", "tone": ["verlegen", "leicht"], "turning_point": false, "open": ["Was hat das Fräulein angeordnet?"], "closed": []}
+{"paras": ["c31p009", "c31p011"], "mode": "description", "pov": "Julie", "time": "gleich danach, kurz vor halb fünf", "place": "Garten und Diele", "present": ["Julie", "Hektor"], "summary": "Julie geht durch den Garten, sieht die gewachsenen Malven und die duftenden Linden und findet auf der Diele Hühner, die schlafende Katze und den alten Hund, der an ihr hochspringt.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "slow", "tone": ["nostalgisch", "still"], "turning_point": false, "open": ["Warum ist Agnes Elisabeth nirgends zu sehen?"], "closed": []}
+{"paras": ["c31p012", "c31p015"], "mode": "scene", "pov": "Julie", "time": "gleich danach", "place": "Julies Zimmer", "present": ["Julie", "Hinrich Teetje"], "summary": "In Julies Zimmer steht Hinrich Teetje. Julie fragt nach ihrer Schwester; er vermutet sie auf dem Kirchhof und verabschiedet sich.", "goal": "Julie will wissen, wo Agnes Elisabeth ist", "conflict": "Teetje gibt nur einen vagen Hinweis und geht", "outcome": "yes, but", "value_shift": "Ungewissheit: keine Auskunft → Vermutung Kirchhof", "tension": 2, "pace": "even", "tone": ["knapp", "rätselhaft"], "turning_point": false, "open": ["Ist Agnes Elisabeth wirklich auf dem Kirchhof?"], "closed": ["Wo ist Agnes Elisabeth? (Vermutung: Kirchhof)"]}
+{"paras": ["c31p016", "c31p018"], "mode": "description", "pov": "Julie", "time": "gleich danach", "place": "Julies Zimmer, dann das Fenster", "present": ["Julie", "eine unbekannte Stimme am Fenster"], "summary": "Julie betrachtet ihr altes Zimmer, das ihr fremd geworden ist. Von draußen ruft eine Stimme, Agnes Elisabeth sitze unter der großen Esche im Garten; Julie fragt sich, wer da herumläuft.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 2, "pace": "slow", "tone": ["melancholisch", "unheimlich"], "turning_point": false, "open": ["Wer ist der Mann am Fenster?"], "closed": ["Wo ist Agnes Elisabeth? (im Garten)"]}
+{"paras": ["c31p019", "c31p033"], "mode": "scene", "pov": "Julie", "time": "später Nachmittag", "place": "Garten, Tannenallee, vor dem Haus", "present": ["Julie", "Agnes Elisabeth"], "summary": "Julie geht Agnes Elisabeth entgegen. Die Schwestern begrüßen sich ohne Innigkeit; Agnes Elisabeth jätet Unkraut und weicht Fragen aus. Auf dem Weg zum Haus fällt Julie die trockene Haut der Schwester auf, und Agnes Elisabeth zieht die Hand sofort zurück.", "goal": "Julie will der S
+
+## Claims matching teetje, knecht, gerede, fräulein, bahnhof, plattdeutsch, schlittschuh, leiche
+  c31p002: Teetje hat Julie am Bahnhof abgeholt
+  c31p004: Teetje spricht Plattdeutsch
+  c01p083: Gesche Margret spricht Plattdeutsch
+  c03p081: Der Pastor hat einen Zettel mit Sprüchen für Frau Hellweges Leichenstein
+  c04p023: Fräulein Julie schreibt Aufsätze
+  c04p025: Fräulein Julie hat keinen Vater und keine Mutter mehr
+  c04p028: Fräulein Julie ist freundlich, nett und wirtschaftlich
+  c04p032: Der Fremde sucht Fräulein Hellwege
+  c04p034: Die Fräuleins wohnen ein paar Häuser weiter
+  c04p039: Die Fräuleins machen Ausflüge nur bei Regen und Sturm
+  c05p002: Heinrich Craner fragt nach den Fräulein Hellweges
+  c05p023: Fräulein Julie kommt mit einem Buch in den Händen
+  c05p030: Fräulein Julie meint es mit ihren Studien sehr ernst
+  c05p033: Fräulein Julie will nicht für andere Menschen arbeiten
+  c05p033: Fräulein Julie arbeitet nur für sich selbst
+  c05p037: Fräulein Julie lebt nach ihrem Geschmack
+  c05p037: Fräulein Julie bricht eine weiße Rose ab
+  c05p092: Fräulein Julie steht vor dem Körper der Schwester
+  c05p097: Fräulein Julie kann wegen des Glucksens in der Regentonne nicht einschlafen
+  c05p103: Fräulein Julie will nun doch nach Berlin gehen
+  c05p106: Fräulein Julie will alles nehmen, was sie haben kann
+  c05p108: Fräulein Julie bleibt ein, zwei oder drei Jahre in Berlin
+  c05p113: Fräulein Julie hält Genießen für die vornehmste Kunst des Lebens
+  c09p017: Hinrich Teetje ist zum Abendbrot geladen
+  c09p022: Das älteste Fräulein Hellwege trägt ein Kleid aus schwarzer Seide
+  c09p031: Hinrich Teetje hat graue Augen
+  c09p033: Agnes Elisabeth denkt an Heinrich Craner und gibt Hinrich Teetje einen freundlichen Blick
+  c09p046: Hinrich Teetje betreibt landwirtschaftliche Studien
+  c09p046: Hinrich Teetje ist schon einmal nach Berlin gegangen
+  c09p048: Der Vater von Hinrich Teetje wird gesundheitlich immer schwächer
+  c09p048: Hinrich Teetje muss möglicherweise das Lernen aufgeben
+  c09p051: Agnes Elisabeth schlägt vor, Teetje könne seine Arbeit hier draußen weitermachen
+  c09p053: Hinrich Teetje muss sich entscheiden: lernen oder wirtschaften
+  c09p055: Hinrich Teetje mag Bücher lieber, als er zugibt
+  c09p059: Julie interessiert sich für Hinrich Teetje
+  c09p060: Hinrich Teetje hat seinem Vater versprochen, zu kommen, wenn er ihn ruft
+  c09p060: Hinrich Teetje durfte in die Stadt gehen, weil sein Vater es erlaubte
+  c09p062: Hinrich Teetje bestreitet, dass es Kindesliebe ist
+  c10p010: Agnes Elisabeth hat das Haus verlassen und ist zum Bahnhof gegangen
+  c10p068: Der erste Bauernhof an der Straße gehört Hinrich Teetje
+  c11p016: Lukas Allm trifft sich heimlich mit Marianne und bringt sie ins Gerede
+  c13p026: Im Winter laufen die vier bei Frost Schlittschuh
+  c15p025: Sophie Craner hat eine kleine Tochter, für die ein Fräulein sorgt
+  c15p036: Die alte Kalesche des Bauern Teetje hält vor dem Garten
+  c15p039: Fräulein Thekla Bassemann ist die Tante der Schwestern
+  c17p012: Fräulein Meusel trägt ein blaues Schneiderkleid mit Litzenbesatz
+  c17p013: Fräulein Meusel heißt Julie als Gast willkommen
+  c17p014: Fräulein Meusel führt eine Pension und schreibt die Rechnungen
+  c21p003: Man spricht über Fräulein Hellwege auf andere Art als üblicher Klatsch
+  c21p014: Hinrich Teetje trinkt Braunbier in der Gaststube am Fenster
+  c21p014: Hinrich Teetje erfährt von den Gerüchten über Agnes Elisabeth
+  c21p019: Hinrich Teetje hält das Gerücht für Unsinn
+  c21p020: Hinrich Teetje lacht laut, zahlt und geht
+  c21p021: Hinrich Teetje geht an Hellweges Haus vorbei
+  c21p022: Hinrich Teetje bleibt mitten auf der Straße stehen, bis die Nacht kommt
+  c21p022: Hinrich Teetje lächelt grausam und geht dann nach Hause
+  c23p009: Teetje hat Agnes Elisabeth am Fenster erschreckt
+  c26p005: Heinrich Craner ist verlobt mit Fräulein Grünhagen
+  c26p009: Heinrich Craner und Fräulein Grünhagen heiraten im Mai
+  c26p009: Heinrich Craner und Fräu
+
+# Book map
+
+Cast: Julie Hellwege; Agnes Elisabeth Hellwege; Marianne; Evelyn Hellwege; Lukas Allm; Wilhelm Craner; Frau Hellwege; Heinrich Craner; Peter Owen; Gesche Margret; Sophie Craner; Hinrich Teetje; Pastor Gottfried Gerlach; Professor Stockmann; Doktor Johannes Stockmann; Frau Allm; Rechtsanwalt Hellwege; Martha Stockmann; Ellinor Grünhagen; Niels; Laura Bassemann; Die alte Nortorf; Rena; Thea Allenbach; Fräulein Meusel; Fräulein Liecke; der alte Gertelmann; Ernst; Frau Klattenberg; Der junge Klattenberg; Lukas' Schwester; der Fremde; Betty; Hermann; Mine; die Gouvernante; die hübsche Französin; der Bahnassistent; Frau Hempel; Lenchen
+
+c01: Der Sarg steht aufgebahrt auf der Diele, umgeben von Kränzen, Licht und Stille. Frau Hellwege ist am Dienstag gestorben, und die vier Töchter sollen das Haus ve
+c02: Das abgedunkelte Zimmer mit Blick auf Kiesweg und Hecke; vom Dorf her klingt die Glocke des Begräbnisses nach, und auf der Diele erwacht das Stimmengewirr. Mari
+c03: Evelyn lernt verstimmt ein Gesangbuchlied, während Julie in Brownings Gedichten liest. Im Gespräch über die Konfirmation erklärt Julie, sie würde ihre Kinder ni
+c04: Das Schulhaus, der Garten und die blaue Veranda des Lehrers Lukas Allm werden beschrieben. Dazu kommt seine Vorgeschichte: Er ist aus der Stadt aufs Land gezoge
+c05: Craner kommt mit dem Rad zum Hellwege-Haus und wird von Margret eingelassen. Er wird durch die dämmerige Diele in die Wohnstube geführt. In der kühlen Wohnstube
+c06: Ein Früh-August-Mittag im Garten: rosa Kleid, Himbeeren, Blütenduft und Bienensummen. Marianne spricht von der Röte ihres Blutes, geht ins Haus und kündigt Gesc
+c07: Der Erzähler beschreibt den siebenten Ast der breiten Kastanie, einen grünen Laubsaal mit Dämmerlicht und einem bequemen Platz am Stamm. Der Ast ist für eine dü
+c08: Im herbstlichen Garten näht Agnes Elisabeth an einem Kleid für Evelyn und denkt, dass Marianne so angegriffen aussieht. Ein Brief von Heinrich Craner wird ihr g
+c09: Gottfried Gerlach beschließt im Bett, sich um die verwaisten Hellwege-Schwestern zu kümmern. Beim Waschen bringt er seine Frau Betty dazu, die Schwestern und di
+c10: Der Wind fegt über das Torfmoor, dessen Haufen wie verlassene Städte stehen. Agnes Elisabeth geht allein die Dorfstraße entlang, und der Sturm drängt sich an si
+c11: Nach einer frostigen Nacht ist die Schule aus, und die Kinder lärmen vor dem Schulhaus, bevor sie in Gruppen nach Hause ziehen. Das helle Wintertreiben wird aus
+c12: Der Erzähler stellt die Regel auf, dass die Einrichtung der Räume mehr über einen Menschen verrät als seine Worte, und führt zum Eßzimmer der Craners über. Das 
+c13: Die Heide schläft unter Nebeln, und die Tage gleichen einander wie die Wolken. Im Dezember fällt der erste Schnee, und man weiß, dass Weihnachten bald ist. Bei 
+c14: Der Erzähler reflektiert über den Konfirmationstag als Schwelle vom Kind zum Erwachsenen und über die Gefahr, die Kinderseele zu zerbrechen. Evelyn geht mit Vor
+c15: Tante Sophie Craner plaudert auf dem Rasen mit dem Schwager des Bräutigams, einem kleinen Bahnassistenten, der sich um weltmännische Haltung bemüht. Er setzt si
+c16: Heinrich Craner erhält von seinem Bruder die Nachricht, dass Julie Hellwege am 17. Mai mittags in Berlin eintrifft. Er soll sie abholen und zu ihrer Pension am 
+c17: Julie findet Berlin zunächst enttäuschend, weil ihr das Gedränge fehlt. Im Wagen spricht sie mit Craner über Evelyn und das junge Paar; als sie Agnes Elisabeth 
+c18: Julie hat ihr Pensionszimmer mit Goldlack, Blumen und Büchern zu ihrem eigenen gemacht. Sie sitzt am geschlossenen Fenster und hält ihr Buch neben die Blumen. J
+c19: Der Erzähler beschreibt die Vorfahren der Stockmanns, Geistliche, deren Glaubenstreue im Pietismus zur leeren Tradition wurde. Die heutige Erziehung hat daraus 
+c20: Beim Abendessen prallen Julie und Johannes mit dem Professor und dem Pastor über Familie, Entsagung und Selbstbehauptung aneinander. Julie besteht darauf, nur a
+c21: Im Dorf beginnt ein besonderes Gerede über Agnes Elisabeth: Sie sei wunderlich, gehe nachts im weißen Kleid umher, besuche den Kirchhof und sei einmal tagelang 
+c22: Evelyn steht mitten in der großen Welt und sehnt sich nicht zurück nach ihren Träumen, Pfauen und ihrer Verachtung. Sie lebt im Heute und sammelt Schönheiten, w
+c23: Agnes Elisabeth beginnt ihren Brief an ihre Schwester Julie. Die Anrede steht allein am Anfang. Agnes entschuldigt ihr langes Schweigen und beschreibt den Garte
+c24: Der Erzähler entwirft eine neue Sittlichkeit der Ehe, die auf gegenseitiger Ehrfurcht und dem Suchen nach der eigenen Seele gründet. Die Ehe darf nicht bloß der
+c25: Peter und Julie sind täglich zusammen und geben einander, was sie können. Seine Malerei wird durch Julie farbiger, und sie gehen gemeinsam durch neues Land. Der
+c26: Professor Stockmann schreibt Julie, er wolle sie vor dem Fest in einer wichtigen Angelegenheit sprechen, und deutet dabei geheimnisvoll auf Weihnachtsfreude und
+c27: Julie hat die ganze Nacht nach Peter verlangt und begreift am Morgen, dass sie zu ihm gehen muss. Der Gedanke verändert alles, und sie erlebt den Tag, als wäre 
+c28: Der Regen peitscht gegen die Scheiben, Böen fegen durch die Straßen. Das Wetter bildet die Stimmung vor dem Gespräch. Julie spricht aus, was sie seit Weihnachte
+c29: Der Erzähler vergleicht das Leben mit einem Konzert, in dem die meisten eine ungewollte Musik hören. Nur wenige, darunter Julie und Peter, wählen ihre Stücke se
+c30: Peter hat gehofft, in der Zeit des Wartens bei Julie zu sein, gemeinsam zu lauschen und mit dem Kind zu spielen. Nichts davon tritt ein, weil Julie es anders wi
+c31: Julie kehrt an einem Sommertag nach Hause zurück. Teetje hat sie vom Bahnhof abgeholt; Agnes Elisabeth, die mitfahren wollte, war nirgends zu finden. Gesche beg
+c32: Auf dem Gartenweg erfährt Agnes Elisabeth, dass Julie ein Kind bekommt. Statt der erwarteten Worte streichelt sie Julies Haar, und Julie beginnt zu weinen, weil
+c33: Der überwucherte, glühende Garten wird in dichten Bildern beschrieben: Blumen, Hecken, Ranken, Licht und Düfte. Die Natur wirkt erstickend, undurchdringlich und
+c34: Julie bringt im Oktober ihren Sohn zur Welt und nennt ihn Niels. Nach den stillen Krankentagen wird sie im weichen Herbst in die Laube getragen, wo sie mit dem 
+c35: Die Schwestern laufen einige Tage über die vereisten Wiesen. Evelyn und Marianne geben das Laufen auf, Julie bleibt beim Kind, und Agnes Elisabeth bleibt allein
+c36: Am Morgen wird die Tote, die Lehrersfrau, unweit von Hellweges Haus gefunden. Der Knecht ruft über den Hof den Namen der Magd, und niemand denkt an die Lehrersf

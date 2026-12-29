@@ -1,0 +1,31 @@
+{"scene": "c29",
+ "relations": [
+  {"paras": ["c29p005", "c29p006"], "type": "motive", "a": "Julie und Peter wollen nur Musik hören, die ihnen gefällt", "b": "Julie und Peter mögen Brautgesang und Hochzeitsmärsche aus dem Programm der Familie nicht hören", "signal": "implicit"},
+  {"paras": ["c29p006"], "type": "contrast", "a": "Das Programm der Familie bietet Brautgesang und Hochzeitsmärsche", "b": "Julie und Peter mögen dergleichen nicht hören", "signal": "Zwar ... Aber"},
+  {"paras": ["c29p005"], "type": "condition", "a": "Die Wenigen finden im Programm nicht, was sie brauchen", "b": "Die Wenigen bleiben zu Hause und machen sich ihre Musik selbst", "signal": "wenn"},
+  {"paras": ["c29p007"], "type": "reaction", "a": "Julie und Peter stellen an jenem Weihnachtsabend eine stille Frage", "b": "Eine Antwort kommt, brausend wie ein großes Orchester", "signal": "implicit"},
+  {"paras": ["c29p008"], "type": "concession", "a": "Es ist dasselbe Thema, das er bringt", "b": "Es ist doch ein anderes Thema", "signal": "und doch"},
+  {"paras": ["c29p009", "c29p010"], "type": "cause", "a": "Eine neue Melodie kommt zur alten hinzu", "b": "Alles klammert sich an diese Melodie, und aus der alten wird die Melodie der Mütterlichkeit", "signal": "implicit"},
+  {"paras": ["c29p010", "c29p012"], "type": "contrast", "a": "Julie und Peter haben ihre eigene Musik gefunden", "b": "Die Schwestern bekommen eine ganz andere Musik zu hören", "signal": "Wie verschieden davon"},
+  {"paras": ["c29p013", "c29p014"], "type": "contrast", "a": "Agnes Elisabeths Leben klingt nur nach dem dumpfen Plappern der Nonnen", "b": "Im Lehrerhaus gibt es Wiegenlieder und Lieder vom Glück der warmen Stube", "signal": "implicit"},
+  {"paras": ["c29p014", "c29p015"], "type": "contrast", "a": "Im Lehrerhaus singt die Musik vom Glück der Heimat und von Mütterlichkeit", "b": "Für Evelyn ist das Leben eine Ballmusik, ein Walzer voll Sehnsucht nach Lebensfreude", "signal": "implicit"},
+  {"paras": ["c29p016"], "type": "cause", "a": "Tante Sophie denkt daran, dass der Tanz bald zu Ende ist", "b": "Tante Sophie wird wehmütig", "signal": "wenn"},
+  {"paras": ["c29p016"], "type": "contrast", "a": "Tante Sophie kehrt im April nach Hause zurück und müsste auf ihr Abonnement verzichten", "b": "Sie hat nicht den Mut dazu", "signal": "aber"},
+  {"paras": ["c29p016"], "type": "cause", "a": "Das Abonnement ist auf Lebenszeit genommen", "b": "Tante Sophie muss sich damit abfinden", "signal": "und"},
+  {"paras": ["c29p017"], "type": "contrast", "a": "Bei Johannes gibt es mehr Empfindung", "b": "Die Musik bleibt doch nur einem geistlichen Lied vergleichbar", "signal": "aber doch"},
+  {"paras": ["c29p017", "c29p019"], "type": "contrast", "a": "Die einen bestimmen sich die Musik ihres Lebens selbst", "b": "Die anderen hören, was eben da, wo sie im Leben stehen, gespielt wird", "signal": "die einen ... die anderen"},
+  {"paras": ["c29p019", "c29p020"], "type": "contrast", "a": "Die Zeit schlägt dem einen einen eintönigen Rhythmus", "b": "Dem andern schlägt sie einen frischen Puls bewussten Lebens", "signal": "eintönig ... frischer Puls"},
+  {"paras": ["c29p021"], "type": "before", "a": "Der Winter schleppt sich hin", "b": "Die Stürme des Frühlings zerhämmern das Eis", "signal": "bis"},
+  {"paras": ["c29p021"], "type": "purpose", "a": "Alle diese Blumen werden verstreut", "b": "Der Frühling eilt leichtbewegt über die Wiesen", "signal": "um ... zu"},
+  {"paras": ["c29p021"], "type": "after", "a": "Der Frühling ist da", "b": "Der langsame, schweigende und klingende Rhythmus des Sommers beginnt", "signal": "Nun"}
+ ],
+ "status": [
+  {"para": "c29p003", "event": "Das Publikum weiß nicht, was gespielt werden wird", "status": "future", "holder": "narrator", "quote": "nicht weiß, was gespielt werden wird"},
+  {"para": "c29p005", "event": "Die Wenigen bleiben zu Hause, wenn sie im Programm nicht finden, was sie brauchen", "status": "hypothetical", "holder": "narrator", "quote": "wenn sie nicht finden, was sie brauchen"},
+  {"para": "c29p007", "event": "Julie und Peter haben an jenem Weihnachtsabend ihre eigene Musik gefunden", "status": "memory", "holder": "narrator", "quote": "An jenem Weihnachtsabend hatten sie ihre eigene Musik gefunden."},
+  {"para": "c29p008", "event": "Ist das Thema etwas Neues und Großes oder doch das alte?", "status": "question", "holder": "Julie und Peter", "quote": "War es nicht etwas Neues und Großes?"},
+  {"para": "c29p016", "event": "Der Tanz wird bald zu Ende sein", "status": "belief", "holder": "Tante Sophie", "quote": "daß dieser Tanz bald zu Ende wäre"},
+  {"para": "c29p016", "event": "Die Abonnementskonzerte treten wieder an die Stelle des Tanzes", "status": "future", "holder": "Tante Sophie", "quote": "an seine Stelle wieder die Würde der Abonnementskonzerte träte"},
+  {"para": "c29p016", "event": "Tante Sophie verzichtet nicht auf ihr Abonnement", "status": "actual-negated", "holder": "narrator", "quote": "nicht den Mut, auf ihr Abonnement zu verzichten"}
+ ]
+}

@@ -1,0 +1,1006 @@
+{
+ "scene": "c27",
+ "relations": [
+  {
+   "paras": [
+    "c27p001",
+    "c27p002"
+   ],
+   "type": "cause",
+   "a": "Julie sehnt sich die ganze Nacht nach Peter",
+   "b": "Julie beschließt, zu Peter zu gehen",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p002"
+   ],
+   "type": "contrast",
+   "a": "Julie war schon oft bei Peter gewesen",
+   "b": "Dieser Besuch erscheint Julie heute ganz anders",
+   "signal": "jetzt aber"
+  },
+  {
+   "paras": [
+    "c27p002",
+    "c27p003"
+   ],
+   "type": "cause",
+   "a": "Julie wartet voller Vorfreude auf den Abend",
+   "b": "Es ist noch Vormittag, Stunden vergehen bis zur Dunkelheit",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p003"
+   ],
+   "type": "cause",
+   "a": "Es ist noch Vormittag",
+   "b": "Stunden müssen vergehen, bis es dunkel wird",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p005",
+    "c27p006"
+   ],
+   "type": "before",
+   "a": "Zwei Weihnachtspakete kommen für Julie",
+   "b": "Julie öffnet die Pakete",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p006"
+   ],
+   "type": "concession",
+   "a": "Julie erhält Geschenke von Evelyn, Marianne und Agnes Elisabeth",
+   "b": "Julie freut sich kaum über diese Geschenke",
+   "signal": "eigentlich"
+  },
+  {
+   "paras": [
+    "c27p006"
+   ],
+   "type": "concession",
+   "a": "Julie hatte sich den Bernstein früher einmal sehr gewünscht",
+   "b": "Julie freut sich kaum über die Bernsteinkette",
+   "signal": "Kaum, daß"
+  },
+  {
+   "paras": [
+    "c27p006"
+   ],
+   "type": "cause",
+   "a": "Julie fühlt sich innerlich weit von den Schwestern entfernt",
+   "b": "Julie macht sich nicht die Mühe, sich vorzustellen, wo die Schwestern heute abend sind",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p004",
+    "c27p007"
+   ],
+   "type": "before",
+   "a": "Julie sitzt am Fenster und wartet",
+   "b": "Es wird Nachmittag",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p007"
+   ],
+   "type": "cause",
+   "a": "Die Zeit zieht sich langsam hin",
+   "b": "Julie wartet ungeduldig auf den Abend",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p008"
+   ],
+   "type": "cause",
+   "a": "Die Schatten in den Ecken beginnen zu flüstern",
+   "b": "Die Freude der Julie wird zu Bangen",
+   "signal": "als"
+  },
+  {
+   "paras": [
+    "c27p008"
+   ],
+   "type": "concession",
+   "a": "Julie kennt dieses Flimmern nicht und wäre zu anderen Zeiten erschrocken",
+   "b": "Julie bleibt still, mit halbgeschlossenen Augen, und rührt sich nicht",
+   "signal": "aber auch"
+  },
+  {
+   "paras": [
+    "c27p008",
+    "c27p009"
+   ],
+   "type": "cause",
+   "a": "Julie liegt lange in dem Schleier verhängten Lichts",
+   "b": "Eine lange Zeit vergeht",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p009"
+   ],
+   "type": "cause",
+   "a": "Es ist dunkel geworden",
+   "b": "Julie schreckt auf",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p009"
+   ],
+   "type": "evidence",
+   "a": "Julie sieht auf die Uhr: es ist zwanzig vor sechs",
+   "b": "Julie weiß, dass sie zu spät zu Peter kommt",
+   "signal": "Da sprang sie auf."
+  },
+  {
+   "paras": [
+    "c27p009"
+   ],
+   "type": "cause",
+   "a": "Julie wollte um fünf Uhr bei Peter sein",
+   "b": "Julie eilt fort",
+   "signal": "Sie mußte eilen."
+  },
+  {
+   "paras": [
+    "c27p009",
+    "c27p010"
+   ],
+   "type": "before",
+   "a": "Julie eilt aus dem Haus",
+   "b": "Draußen beginnt es weihnachtsstill zu werden",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p010",
+    "c27p011"
+   ],
+   "type": "cause",
+   "a": "Große Flocken fallen und die Luft ist milde",
+   "b": "Julie geht schnell zu Peters Haus",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p011"
+   ],
+   "type": "contrast",
+   "a": "Julie will vor Peters Haus eintreten",
+   "b": "Julie kehrt plötzlich um und geht weiter",
+   "signal": "aber"
+  },
+  {
+   "paras": [
+    "c27p011"
+   ],
+   "type": "cause",
+   "a": "Julie hat Angst",
+   "b": "Julie kehrt um, ohne einzutreten",
+   "signal": "Als ob sie Angst hätte!"
+  },
+  {
+   "paras": [
+    "c27p012"
+   ],
+   "type": "cause",
+   "a": "Julie kann ihr banges Gefühl nicht loswerden",
+   "b": "Julie irrt fast eine Stunde umher",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p013"
+   ],
+   "type": "reaction",
+   "a": "Überall sieht Julie Christbäume glänzen und hört Weihnachtslieder",
+   "b": "Julie fühlt die Sehnsucht nach Lichtern und Weihnachtsduft wie das arme Kind aus dem Traktätchen",
+   "signal": "Und plötzlich"
+  },
+  {
+   "paras": [
+    "c27p013"
+   ],
+   "type": "contrast",
+   "a": "Julie will umkehren",
+   "b": "Die Straße erscheint Julie bekannt, und sie steht wieder vor Peters Haus",
+   "signal": "Aber"
+  },
+  {
+   "paras": [
+    "c27p013"
+   ],
+   "type": "cause",
+   "a": "Die Straße erscheint Julie plötzlich bekannt",
+   "b": "Julie steht wieder vor Peters Haus",
+   "signal": "plötzlich"
+  },
+  {
+   "paras": [
+    "c27p013",
+    "c27p014"
+   ],
+   "type": "before",
+   "a": "Julie steht vor Peters Haus",
+   "b": "Julie geht hinein",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p015"
+   ],
+   "type": "evidence",
+   "a": "Der Tee auf dem Tisch ist kalt",
+   "b": "Peter hat lange gewartet",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p015"
+   ],
+   "type": "contrast",
+   "a": "Peter hat den Tee vor zwei Stunden bereitet",
+   "b": "Peter hat nichts davon getrunken",
+   "signal": "sondern"
+  },
+  {
+   "paras": [
+    "c27p015"
+   ],
+   "type": "cause",
+   "a": "Peter wartet bis halb sechs, bis sechs und noch länger",
+   "b": "Der Tee wird kalt",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p016",
+    "c27p017"
+   ],
+   "type": "reaction",
+   "a": "Julie stellt fest, der Tee sei kalt geworden",
+   "b": "Peter fragt, ob Julie böse ist",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p017",
+    "c27p018",
+    "c27p019"
+   ],
+   "type": "reaction",
+   "a": "Peter antwortet nur mit einem knappen Hm",
+   "b": "Julie erinnert daran, dass es Weihnachten ist",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p019",
+    "c27p020"
+   ],
+   "type": "evidence",
+   "a": "Julie kommt verspätet und wirkt verstört",
+   "b": "Peter fragt, ob Julie bei Stockmanns gewesen ist",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p020",
+    "c27p021"
+   ],
+   "type": "purpose",
+   "a": "Julie küsst Peter auf die Stirn und setzt sich ihm gegenüber",
+   "b": "Julie will das Thema beenden",
+   "signal": "Komm, das wollen wir lassen!"
+  },
+  {
+   "paras": [
+    "c27p022",
+    "c27p023"
+   ],
+   "type": "before",
+   "a": "Peter nimmt seine Pfeife heraus",
+   "b": "Peter fragt Julie, ob er rauchen darf",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p023",
+    "c27p024"
+   ],
+   "type": "reaction",
+   "a": "Peter fragt Julie, ob er rauchen darf",
+   "b": "Julie nickt",
+   "signal": "Du erlaubst?"
+  },
+  {
+   "paras": [
+    "c27p025",
+    "c27p026"
+   ],
+   "type": "cause",
+   "a": "Peter hat die Pfeife im Mund",
+   "b": "Peter spricht nur in halben Sätzen",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p027",
+    "c27p028"
+   ],
+   "type": "purpose",
+   "a": "Peter schreibt an Julies Vormund",
+   "b": "Peter bittet den Vormund in aller Form um Julies Hand",
+   "signal": "es ist wohl besser"
+  },
+  {
+   "paras": [
+    "c27p028",
+    "c27p029"
+   ],
+   "type": "reaction",
+   "a": "Peter bittet in aller Form um Julies Hand",
+   "b": "Julie sitzt still und betrachtet die schief brennende Kerze",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p030"
+   ],
+   "type": "cause",
+   "a": "Julie und Peter verloben sich öffentlich vor aller Welt",
+   "b": "Den Ansprüchen der Gesellschaft ist Genüge getan",
+   "signal": "dann"
+  },
+  {
+   "paras": [
+    "c27p030"
+   ],
+   "type": "concession",
+   "a": "Die Verlobungsform ist eine törichte Äußerlichkeit",
+   "b": "Man muss sie trotzdem mitmachen",
+   "signal": "aber man muß sie eben mitmachen"
+  },
+  {
+   "paras": [
+    "c27p030",
+    "c27p031"
+   ],
+   "type": "reaction",
+   "a": "Peter spricht von der öffentlichen Verlobung",
+   "b": "Julie schweigt weiter",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p030",
+    "c27p032"
+   ],
+   "type": "before",
+   "a": "Die öffentliche Verlobung ist beschlossen",
+   "b": "Peter und Julie wollen bald heiraten und die Welt sehen",
+   "signal": "dann"
+  },
+  {
+   "paras": [
+    "c27p033"
+   ],
+   "type": "evidence",
+   "a": "Julie hält die Hände vor dem Gesicht",
+   "b": "Peter merkt, dass Julie weint",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p033"
+   ],
+   "type": "reaction",
+   "a": "Julie weint still, ohne Schluchzen",
+   "b": "Peters Lächeln sonnt sich in diesem Duft",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p034"
+   ],
+   "type": "contrast",
+   "a": "Peter hatte Julie vor acht Tagen gesagt, er habe nur einen alten Schulfreund in Holstein",
+   "b": "Peter sagt jetzt, Julie kenne seine Freunde noch gar nicht",
+   "signal": "dabei"
+  },
+  {
+   "paras": [
+    "c27p034"
+   ],
+   "type": "cause",
+   "a": "Peter und Julie wollen alles miteinander teilen",
+   "b": "Jeder kann seine eigenen Wege gehen",
+   "signal": "Natürlich ohne übertriebene Rücksichten"
+  },
+  {
+   "paras": [
+    "c27p034"
+   ],
+   "type": "cause",
+   "a": "Peter will ein Haus mit vielen Menschen führen",
+   "b": "Julie soll viele Anregungen von Peters Freunden bekommen",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p035",
+    "c27p036"
+   ],
+   "type": "reaction",
+   "a": "Julie lässt die Hände sinken und blickt unbewegt ins Kerzenlicht",
+   "b": "Peter erklärt, das seien katholische Kirchenkerzen",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p036"
+   ],
+   "type": "before",
+   "a": "Peter sagt, das seien katholische Kirchenkerzen",
+   "b": "Peter lacht",
+   "signal": "Dann"
+  },
+  {
+   "paras": [
+    "c27p036",
+    "c27p037"
+   ],
+   "type": "reaction",
+   "a": "Peter lacht",
+   "b": "Julie steht auf und geht zu den Lichtern",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p038",
+    "c27p039"
+   ],
+   "type": "cause",
+   "a": "Peter ruft Julie beim Namen",
+   "b": "Ein Zittern geht durch Julies Haar",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p040",
+    "c27p041"
+   ],
+   "type": "reaction",
+   "a": "Peter ruft Julie ein zweites Mal",
+   "b": "Julie antwortet mit Ja",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p042",
+    "c27p043"
+   ],
+   "type": "reaction",
+   "a": "Peter sagt Komm!",
+   "b": "Julie widerspricht und droht, nicht mehr zu kommen",
+   "signal": "Nein, wenn du das willst"
+  },
+  {
+   "paras": [
+    "c27p043"
+   ],
+   "type": "cause",
+   "a": "Julie fürchtet, Peter halte ihre Liebe für eine Allerweltsliebe",
+   "b": "Julie droht, nicht mehr zu Peter zu kommen",
+   "signal": "Wenn du glaubst"
+  },
+  {
+   "paras": [
+    "c27p044",
+    "c27p045"
+   ],
+   "type": "reaction",
+   "a": "Julie spricht bestimmt weiter",
+   "b": "Peter schweigt",
+   "signal": "Nun war es an ihm, still zu sein."
+  },
+  {
+   "paras": [
+    "c27p045"
+   ],
+   "type": "contrast",
+   "a": "Peter will Julie nicht nach Gelübden heiraten, die später ein Verbrechen sein könnten",
+   "b": "Peter sagt, er habe Julie anders lieb",
+   "signal": "aber"
+  },
+  {
+   "paras": [
+    "c27p045"
+   ],
+   "type": "cause",
+   "a": "Peter will seine Liebe nicht in Formen zwängen, die man immer nur zugestehen muss",
+   "b": "Peter will Julie nicht nach Gelübden heiraten",
+   "signal": "daß"
+  },
+  {
+   "paras": [
+    "c27p045"
+   ],
+   "type": "cause",
+   "a": "Peter dürfte für Julie nicht mehr sein als ihr Kamerad",
+   "b": "Die Verbindung würde nicht lange dauern",
+   "signal": "Das würde nicht lange dauern."
+  },
+  {
+   "paras": [
+    "c27p045"
+   ],
+   "type": "condition",
+   "a": "Julie will Peter nicht so haben, wie er ist",
+   "b": "Peter lässt die Verbindung offen",
+   "signal": "und wenn du mich so nicht haben willst"
+  },
+  {
+   "paras": [
+    "c27p045",
+    "c27p046"
+   ],
+   "type": "reaction",
+   "a": "Julie hört Peters Worte",
+   "b": "Peters Lächeln wird zum Strahlen",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p047",
+    "c27p048"
+   ],
+   "type": "reaction",
+   "a": "Peter ruft Julie beim Namen",
+   "b": "Julie blickt sich um und läuft auf ihn zu",
+   "signal": "Als sie sein Gesicht sah"
+  },
+  {
+   "paras": [
+    "c27p048",
+    "c27p049"
+   ],
+   "type": "reaction",
+   "a": "Julie läuft auf Peter zu",
+   "b": "Peter sagt, er habe es so gern einmal von ihr gehört",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p049",
+    "c27p050"
+   ],
+   "type": "reaction",
+   "a": "Peter sagt, er habe es so gern einmal gehört",
+   "b": "Julie küsst ihn",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p050",
+    "c27p051"
+   ],
+   "type": "before",
+   "a": "Julie küsst Peter",
+   "b": "Sie wollen Weihnachten feiern",
+   "signal": "Und nun"
+  },
+  {
+   "paras": [
+    "c27p052"
+   ],
+   "type": "cause",
+   "a": "Sie erinnern sich an ihre Kindheit und ihre Kinderträume",
+   "b": "Ihr Glück können sie nur mit ihrem alten Kinderlachen sagen",
+   "signal": "konnten ihr Glück nicht anders sagen"
+  },
+  {
+   "paras": [
+    "c27p052"
+   ],
+   "type": "purpose",
+   "a": "Sie erzählen die Geschichten aus ihrer Kindheit neu",
+   "b": "Sie wollen das Heute an ihren Kinderträumen messen",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p053"
+   ],
+   "type": "purpose",
+   "a": "Julie schließt die Augen und zählt bis hundert",
+   "b": "Peter kann die Leuchter hinaustragen und den Baum hereinbringen",
+   "signal": "Damit"
+  },
+  {
+   "paras": [
+    "c27p053"
+   ],
+   "type": "before",
+   "a": "Julie zählt bis fünfzig",
+   "b": "Der kleine Baum mit allen seinen Lichtern steht vor ihr",
+   "signal": "aber schon"
+  },
+  {
+   "paras": [
+    "c27p054"
+   ],
+   "type": "cause",
+   "a": "Julie will die Lichter genau betrachten und kommt zu nahe",
+   "b": "Ihr Haar beginnt zu knistern, und Peter zieht sie weg",
+   "signal": "daß"
+  },
+  {
+   "paras": [
+    "c27p054"
+   ],
+   "type": "cause",
+   "a": "Julie ist in Peters Armen",
+   "b": "Peter muss sie küssen",
+   "signal": "da sie nun einmal in seinen Armen war"
+  },
+  {
+   "paras": [
+    "c27p054"
+   ],
+   "type": "before",
+   "a": "Julie malt ihre Verlobungsanzeige auf ein großes Stück Papier",
+   "b": "Julie legt die Anzeige unter den Baum",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p054"
+   ],
+   "type": "cause",
+   "a": "Julie malt die Verlobungsanzeige feierlich",
+   "b": "Peter denkt, es sei etwas Liebes",
+   "signal": "daß er dachte"
+  },
+  {
+   "paras": [
+    "c27p054"
+   ],
+   "type": "contrast",
+   "a": "Peter hält die Anzeige für etwas Liebes",
+   "b": "Die Anzeige ist nur die Verlobungsanzeige, über die Julie ihn auslacht",
+   "signal": "Und sie lachte ihn aus!"
+  },
+  {
+   "paras": [
+    "c27p055"
+   ],
+   "type": "cause",
+   "a": "Julie und Peter sind schon einander versprochen",
+   "b": "Sie haben keine Geschenke und wollen sich nichts schenken",
+   "signal": "was hätten sie sich auch noch schenken sollen?"
+  },
+  {
+   "paras": [
+    "c27p056"
+   ],
+   "type": "contrast",
+   "a": "Peter hatte eine gehäkelte Börse oder eine gestickte Brieftasche erwartet",
+   "b": "Julie hat ein ganz anderes Geschenk",
+   "signal": "Ich dachte, du würdest mir eine Börse gehäkelt haben"
+  },
+  {
+   "paras": [
+    "c27p056",
+    "c27p057"
+   ],
+   "type": "reaction",
+   "a": "Peter erwähnt die Börse und die Brieftasche",
+   "b": "Julie sagt, sie habe ein Geschenk, und wendet sich ein wenig ab",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p057",
+    "c27p058",
+    "c27p059",
+    "c27p060"
+   ],
+   "type": "reaction",
+   "a": "Julie fragt, ob Peter wisse, was ihr Geschenk sein könnte",
+   "b": "Peter verneint lächelnd, zweimal",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p061"
+   ],
+   "type": "before",
+   "a": "Peter verneint, er wisse nicht, was das Geschenk sein könnte",
+   "b": "Julie dreht sich langsam um",
+   "signal": "Da"
+  },
+  {
+   "paras": [
+    "c27p061",
+    "c27p062"
+   ],
+   "type": "reaction",
+   "a": "Peter verneint, er wisse nicht, was das Geschenk ist",
+   "b": "Julie nennt sich selbst als Geschenk",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p062",
+    "c27p063"
+   ],
+   "type": "before",
+   "a": "Julie sagt still: Mich!",
+   "b": "Die Lichter brennen ruhig und erlöschen eins nach dem anderen",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p063"
+   ],
+   "type": "contrast",
+   "a": "Die Lichter flackerten und schaukelten bis jetzt",
+   "b": "Die Lichter brennen nun ganz ruhig",
+   "signal": "bis jetzt ... nun"
+  },
+  {
+   "paras": [
+    "c27p063"
+   ],
+   "type": "cause",
+   "a": "Die Kerzen brennen ganz sachte herunter",
+   "b": "Die Lichter erlöschen eins nach dem anderen",
+   "signal": "Dann"
+  },
+  {
+   "paras": [
+    "c27p015",
+    "c27p016"
+   ],
+   "type": "cause",
+   "a": "Peter hat lange gewartet und ist verstimmt",
+   "b": "Julie spricht den kalten Tee an",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p034",
+    "c27p035"
+   ],
+   "type": "reaction",
+   "a": "Peter spricht von Freunden und vom gemeinsamen Haus",
+   "b": "Julie sieht unbewegt ins Kerzenlicht",
+   "signal": "implicit"
+  },
+  {
+   "paras": [
+    "c27p053",
+    "c27p054"
+   ],
+   "type": "cause",
+   "a": "Julie hat die Augen geschlossen",
+   "b": "Julie sieht den Baum und will die Lichter betrachten",
+   "signal": "implicit"
+  }
+ ],
+ "status": [
+  {
+   "para": "c27p001",
+   "event": "Julie sehnt sich nach Peter",
+   "status": "wish",
+   "holder": "Julie",
+   "quote": "Sie sehnte sich nach Peter, die ganze Nacht hindurch"
+  },
+  {
+   "para": "c27p008",
+   "event": "Julie hätte nicht geruht, bis sie den Grund des Gefühls gefunden hätte",
+   "status": "hypothetical",
+   "holder": "narrator",
+   "quote": "hätte nicht eher geruht, als bis sie gefunden hätte"
+  },
+  {
+   "para": "c27p009",
+   "event": "Julie hat den Tag nur geträumt",
+   "status": "hypothetical",
+   "holder": "Julie",
+   "quote": "als sei es noch gestern und sie habe diesen Tag nur geträumt"
+  },
+  {
+   "para": "c27p009",
+   "event": "Julie wollte um fünf Uhr bei Peter sein",
+   "status": "plan or intention",
+   "holder": "Julie",
+   "quote": "Um fünf Uhr hatte sie bei ihm sein wollen."
+  },
+  {
+   "para": "c27p010",
+   "event": "Die Luft will tauen",
+   "status": "hypothetical",
+   "holder": "narrator",
+   "quote": "Die Luft war, als ob es tauen wollte."
+  },
+  {
+   "para": "c27p011",
+   "event": "Julie hat Angst",
+   "status": "hypothetical",
+   "holder": "narrator",
+   "quote": "Als ob sie Angst hätte!"
+  },
+  {
+   "para": "c27p013",
+   "event": "Julie will umkehren",
+   "status": "plan or intention",
+   "holder": "Julie",
+   "quote": "Da wollte sie umkehren."
+  },
+  {
+   "para": "c27p015",
+   "event": "Peter hat den Tee vor zwei Stunden bereitet",
+   "status": "memory or flashback",
+   "holder": "narrator",
+   "quote": "vor zwei Stunden hatte Peter ihn bereitet"
+  },
+  {
+   "para": "c27p017",
+   "event": "Julie ist böse auf Peter",
+   "status": "question",
+   "holder": "Julie",
+   "quote": "Du bist böse?"
+  },
+  {
+   "para": "c27p020",
+   "event": "Julie war bei Stockmanns",
+   "status": "question",
+   "holder": "Peter",
+   "quote": "Du bist wohl bei Stockmanns gewesen?"
+  },
+  {
+   "para": "c27p028",
+   "event": "Peter schreibt an Julies Vormund",
+   "status": "plan or intention",
+   "holder": "Peter",
+   "quote": "ich schreibe an deinen Vormund"
+  },
+  {
+   "para": "c27p030",
+   "event": "Peter und Julie sind richtig verlobt",
+   "status": "plan or intention",
+   "holder": "Peter",
+   "quote": "Wir sind dann richtig verlobt, vor aller Welt verlobt"
+  },
+  {
+   "para": "c27p032",
+   "event": "Peter und Julie heiraten bald",
+   "status": "plan or intention",
+   "holder": "Peter",
+   "quote": "Wir können dann bald heiraten"
+  },
+  {
+   "para": "c27p034",
+   "event": "Peter und Julie werden alles miteinander teilen",
+   "status": "plan or intention",
+   "holder": "Peter",
+   "quote": "Wir werden dann alles miteinander teilen."
+  },
+  {
+   "para": "c27p034",
+   "event": "Julie kennt Peters Freunde noch gar nicht",
+   "status": "lie",
+   "holder": "Peter",
+   "quote": "Du kennst auch meine Freunde noch gar nicht,"
+  },
+  {
+   "para": "c27p034",
+   "event": "Peter und Julie werden ein Haus führen",
+   "status": "plan or intention",
+   "holder": "Peter",
+   "quote": "Wir werden ein Haus machen"
+  },
+  {
+   "para": "c27p043",
+   "event": "Julies Liebe ist eine Allerweltsliebe",
+   "status": "belief",
+   "holder": "Peter",
+   "quote": "Wenn du glaubst, meine Liebe sei eine Allerweltsliebe"
+  },
+  {
+   "para": "c27p043",
+   "event": "Julie kommt nicht mehr zu Peter",
+   "status": "hypothetical",
+   "holder": "Julie",
+   "quote": "dann komme ich überhaupt nicht mehr zu dir"
+  },
+  {
+   "para": "c27p045",
+   "event": "Gelübde könnten später ein Verbrechen sein",
+   "status": "possible",
+   "holder": "Peter",
+   "quote": "ob es nicht später ein Verbrechen ist"
+  },
+  {
+   "para": "c27p045",
+   "event": "Peter heiratet Julie nicht nach Gelübden",
+   "status": "actual-negated",
+   "holder": "Peter",
+   "quote": "ich habe dich anders lieb, als daß ich dich danach heiraten werde"
+  },
+  {
+   "para": "c27p045",
+   "event": "Peter wäre für Julie nur Kamerad",
+   "status": "hypothetical",
+   "holder": "Peter",
+   "quote": "wenn ich für dich nicht mehr sein darf als dein Kamerad"
+  },
+  {
+   "para": "c27p049",
+   "event": "Peter wollte Julies Liebesbekenntnis hören",
+   "status": "wish",
+   "holder": "Peter",
+   "quote": "Ich wollte es so gern einmal von dir hören!"
+  },
+  {
+   "para": "c27p051",
+   "event": "Julie und Peter feiern Weihnachten",
+   "status": "plan or intention",
+   "holder": "Julie und Peter",
+   "quote": "Und nun wollten sie Weihnachten feiern."
+  },
+  {
+   "para": "c27p052",
+   "event": "Die Geschichten der Kindheit sollen sich von neuem begeben",
+   "status": "plan or intention",
+   "holder": "Julie und Peter",
+   "quote": "sollten sich von neuem begeben"
+  },
+  {
+   "para": "c27p052",
+   "event": "Das Heute an den Kinderträumen messen",
+   "status": "plan or intention",
+   "holder": "Julie und Peter",
+   "quote": "An ihren Kinderträumen wollten sie das Heute messen"
+  },
+  {
+   "para": "c27p053",
+   "event": "Julie muss die Augen schließen",
+   "status": "order or request",
+   "holder": "narrator",
+   "quote": "Sie mußte die Augen zumachen"
+  },
+  {
+   "para": "c27p054",
+   "event": "Julie will die Lichter genau betrachten",
+   "status": "plan or intention",
+   "holder": "Julie",
+   "quote": "Julie wollte die Lichter recht genau betrachten"
+  },
+  {
+   "para": "c27p055",
+   "event": "Julie und Peter schenken sich Geschenke",
+   "status": "actual-negated",
+   "holder": "narrator",
+   "quote": "Geschenke hatten sie keine"
+  },
+  {
+   "para": "c27p056",
+   "event": "Julie hat Peter eine Börse gehäkelt",
+   "status": "hypothetical",
+   "holder": "Peter",
+   "quote": "Ich dachte, du würdest mir eine Börse gehäkelt haben, Julie!"
+  }
+ ]
+}

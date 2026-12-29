@@ -1,0 +1,29 @@
+{"scene": "c07",
+ "relations": [
+  {"paras": ["c07p001", "c07p002"], "type": "purpose", "a": "Evelyn tut Heimliches unbemerkt", "b": "Evelyn sitzt jeden Tag im siebenten Ast der Kastanie", "signal": "implicit"},
+  {"paras": ["c07p002"], "type": "during", "a": "Agnes Elisabeth hat noch im Haushalt zu tun", "b": "Evelyn sitzt nach Tisch im Ast", "signal": "wenn"},
+  {"paras": ["c07p002", "c07p010"], "type": "contrast", "a": "Marianne schreibt Gefühle in ihr Tagebuch", "b": "Evelyn liest von den seltsamen Dingen der Welt", "signal": "nämlich"},
+  {"paras": ["c07p003"], "type": "cause", "a": "Der Ast liegt hoch über der Erde", "b": "Evelyns Träume gehen in weite Möglichkeiten", "signal": "implicit"},
+  {"paras": ["c07p004"], "type": "during", "a": "Evelyns Kleid gleitet von ihren angehockten Knien herab", "b": "Das Kleid wirkt wie ein Feenschleier oder eine Schleppe", "signal": "wenn"},
+  {"paras": ["c07p005"], "type": "contrast", "a": "Der grüne Saal ist heute eine Halle mit Bogenfenstern", "b": "Der grüne Saal ist morgen ein Garten mit fremden Bäumen", "signal": "heute ... morgen"},
+  {"paras": ["c07p005", "c07p007"], "type": "cause", "a": "Evelyn richtet den Saal ganz nach ihrem Belieben ein", "b": "Der Saal verwandelt sich immer wieder und Schmetterlinge kommen", "signal": "implicit"},
+  {"paras": ["c07p007", "c07p008"], "type": "contrast", "a": "Evelyn bestimmt ihren Saal ganz nach Belieben", "b": "Seit acht Tagen liegt ein Buch zwischen den Ästen", "signal": "doch"},
+  {"paras": ["c07p008"], "type": "during", "a": "Evelyn sitzt im Ast mit dem Buch", "b": "Man sieht nur etwas Weißes und das grüne Buch", "signal": "wenn ... dann"},
+  {"paras": ["c07p009", "c07p010"], "type": "evidence", "a": "Evelyn liest in Frau Marie Grubbe", "b": "Evelyn weiß von den seltsamen Dingen der Welt", "signal": "Da"},
+  {"paras": ["c07p010"], "type": "reaction", "a": "Evelyn liest von den seltsamen Dingen der Welt", "b": "Evelyn liest mit kühlem Grausen davon", "signal": "Mit"},
+  {"paras": ["c07p010", "c07p011"], "type": "cause", "a": "Evelyn liest von den seltsamen Dingen der Welt", "b": "Evelyn streckt zum ersten Mal die Hände nach dem Leben aus", "signal": "Und zum ersten Male"},
+  {"paras": ["c07p011", "c07p012"], "type": "motive", "a": "Evelyn will die Wirklichkeiten des Lebens kennenlernen", "b": "Evelyn nimmt sich Julies Buch heimlich", "signal": "implicit"},
+  {"paras": ["c07p012"], "type": "concession", "a": "Julie will Evelyn das Buch nicht geben", "b": "Evelyn nimmt sich das Buch trotzdem", "signal": "aber"}
+ ],
+ "status": [
+  {"para": "c07p003", "event": "Evelyns Träume gehen in weite Möglichkeiten", "status": "dream", "holder": "Evelyn", "quote": "in die ihre Träume ahnungsvoll hineingingen"},
+  {"para": "c07p004", "event": "Das Kleid ist wie ein Feenschleier oder eine Prinzessinnenschleppe", "status": "dream", "holder": "Evelyn", "quote": "wie der Spitzenschleier einer Fee oder die seidene Schleppe einer Prinzessin"},
+  {"para": "c07p004", "event": "Das Kleid ist vielleicht nur eine schöne Linie", "status": "possible", "holder": "narrator", "quote": "Vielleicht auch nichts davon, nur eine schöne Linie"},
+  {"para": "c07p005", "event": "Der grüne Saal ist eine Halle mit Bogenfenstern und Säulen", "status": "dream", "holder": "Evelyn", "quote": "Der grüne Saal war heute eine Halle mit Bogenfenstern und Säulen"},
+  {"para": "c07p005", "event": "Der grüne Saal ist ein Garten mit fremden Bäumen", "status": "dream", "holder": "Evelyn", "quote": "morgen ein Garten mit fremden Bäumen, die es nirgends gab"},
+  {"para": "c07p006", "event": "Schmetterlinge kommen als Kavaliere und Boten von Märchenufern", "status": "dream", "holder": "Evelyn", "quote": "Kavaliere in Seide oder träumende Boten von Märchenufern"},
+  {"para": "c07p007", "event": "Der Saal entsteht ganz so, wie es Evelyn beliebt", "status": "wish", "holder": "Evelyn", "quote": "Ganz, wie es ihr beliebte."},
+  {"para": "c07p011", "event": "Evelyn streckt die Hände nach des Lebens Wirklichkeiten aus", "status": "wish", "holder": "Evelyn", "quote": "streckte sie ihre Hände nach des Lebens Wirklichkeiten aus"},
+  {"para": "c07p012", "event": "Julie will Evelyn das Buch nicht geben", "status": "wish", "holder": "Julie", "quote": "hatte Julie ihr das Buch nicht geben wollen"}
+ ]
+}

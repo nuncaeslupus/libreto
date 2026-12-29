@@ -1,0 +1,32 @@
+{"scene": "c16",
+ "relations": [
+  {"paras": ["c16p001", "c16p002"], "type": "reaction", "a": "Der Bruder bittet Heinrich, Julie abzuholen", "b": "Heinrich ist es etwas peinlich, mit Julie zusammenzutreffen", "signal": "implicit"},
+  {"paras": ["c16p002"], "type": "cause", "a": "Heinrich zweifelt nicht, dass Julie von seiner Werbung um Agnes Elisabeth weiß", "b": "Heinrich ist es peinlich, mit Julie zusammenzutreffen", "signal": "denn"},
+  {"paras": ["c16p002"], "type": "cause", "a": "Agnes Elisabeth beschäftigt Heinrich nicht mehr so ausschließlich wie im Winter", "b": "Heinrich hat nicht den Wunsch, über die Werbung zu sprechen", "signal": "Denn"},
+  {"paras": ["c16p003"], "type": "cause", "a": "Heinrich versucht, sich Agnes Elisabeths Bild in Erinnerung zu bringen", "b": "Heinrich findet immer neue Züge an Agnes Elisabeth, die ihm nicht gefallen", "signal": "implicit"},
+  {"paras": ["c16p003"], "type": "cause", "a": "Agnes Elisabeth hat Heinrich um der Geschwister willen auf später vertröstet", "b": "Heinrich ärgert sich, dass Agnes Elisabeth den Schwestern mehr Liebe zu geben scheint als ihm", "signal": "implicit"},
+  {"paras": ["c16p003"], "type": "cause", "a": "Agnes Elisabeth hat Heinrichs männliche Eitelkeit verletzt", "b": "Heinrich zweifelt, ob Agnes Elisabeth ein tieferes Gefühl für ihn hat", "signal": "Die Folge"},
+  {"paras": ["c16p003"], "type": "cause", "a": "Heinrich zweifelt, ob Agnes Elisabeth ein tieferes Gefühl für ihn hat", "b": "Heinrichs Liebe muss sich bald in eine Ecke flüchten", "signal": "als"},
+  {"paras": ["c16p003"], "type": "contrast", "a": "Heinrich hat den Schritt vom Groll zur Gleichgültigkeit noch nicht getan", "b": "Die Angelegenheit mit Agnes Elisabeth ist für Heinrich eine abgeschlossene Episode", "signal": "aber"},
+  {"paras": ["c16p003"], "type": "cause", "a": "Die Jahre in China haben Heinrich gelehrt, solche Dinge nüchtern anzusehen", "b": "Heinrich sieht die Angelegenheit mit Agnes Elisabeth nüchtern an", "signal": "implicit"},
+  {"paras": ["c16p004", "c16p005"], "type": "cause", "a": "Heinrich verkehrt wieder in großer Gesellschaft", "b": "Heinrichs Überlegungen über Agnes Elisabeths Eigenschaften entstehen", "signal": "sondern"},
+  {"paras": ["c16p005"], "type": "cause", "a": "Heinrich ist vermögend, selbstbewusst und hat ungewöhnliche Erlebnisse", "b": "Heinrich wird in manchen Kreisen als interessanter Mann umworben", "signal": "implicit"},
+  {"paras": ["c16p005"], "type": "after", "a": "Heinrich spielt die Rolle anfangs mit Belustigung", "b": "Heinrich spielt die Rolle mit wachsendem Behagen", "signal": "je länger es dauerte"},
+  {"paras": ["c16p005"], "type": "cause", "a": "Heinrich hat jahrelang auf Anregung und Damenverkehr verzichtet", "b": "Man kann Heinrich seine Verwöhnung nicht übelnehmen", "signal": "implicit"},
+  {"paras": ["c16p005"], "type": "contrast", "a": "Man kann Heinrich seine Verwöhnung nicht übelnehmen", "b": "Heinrich nimmt die Verwöhnung ganz ernst und vergleicht die Frauen mit Agnes Elisabeth", "signal": "Es war nur zu bedauern, dass"},
+  {"paras": ["c16p005"], "type": "cause", "a": "Heinrich vergleicht die jungen Frauen mit Agnes Elisabeth", "b": "Heinrichs langatmige Überlegungen bekommen einen Stich ins Kleinbürgerliche", "signal": "Auf diese Weise"},
+  {"paras": ["c16p005"], "type": "cause", "a": "Heinrich interessiert sich seit einigen Wochen für die Tochter eines Bankiers", "b": "Heinrichs Überlegungen bekommen einen Stich ins Kleinbürgerliche", "signal": "Um so mehr, als"},
+  {"paras": ["c16p005"], "type": "purpose", "a": "Heinrich rechtfertigt sein Interesse an der Bankierstochter vor sich", "b": "Heinrich hält sich täglich die biedersten Beweisgründe vor", "signal": "um ... zu"}
+ ],
+ "status": [
+  {"para": "c16p001", "event": "Julie Hellwege trifft am 17. Mai mittags in Berlin ein", "status": "future", "holder": "Heinrichs Bruder", "quote": "daß Julie Hellwege am siebzehnten Mai mittags in Berlin eintreffen werde"},
+  {"para": "c16p001", "event": "Heinrich soll Julie abholen und zu ihrer Pension am Nollendorfplatz bringen", "status": "order or request", "holder": "Heinrichs Bruder", "quote": "daß er ihn bitte, sie abzuholen"},
+  {"para": "c16p002", "event": "Julie weiß von Heinrichs Werbung um Agnes Elisabeth", "status": "belief", "holder": "Heinrich", "quote": "er zweifelte nicht, daß sie von seiner Werbung um Agnes Elisabeth wüßte"},
+  {"para": "c16p002", "event": "Heinrich will nicht über die Werbung um Agnes Elisabeth sprechen", "status": "actual-negated", "holder": "Heinrich", "quote": "hatte nicht gerade den Wunsch, über diese Angelegenheit zu sprechen"},
+  {"para": "c16p003", "event": "Agnes Elisabeth hat Heinrich um der Geschwister willen auf eine spätere Zeit vertröstet", "status": "memory", "holder": "Heinrich", "quote": "sie ihn um der Geschwister willen auf eine spätere Zeit vertröstet hatte"},
+  {"para": "c16p003", "event": "Agnes Elisabeth besitzt ein tieferes Gefühl für Heinrich", "status": "question", "holder": "Heinrich", "quote": "ob sie überhaupt ein tieferes Gefühl für ihn besäße"},
+  {"para": "c16p003", "event": "Agnes Elisabeth hat Heinrichs Opfer nicht gewürdigt", "status": "belief", "holder": "Heinrich", "quote": "die Opfer, die er ihr gebracht, nicht zu würdigen verstanden"},
+  {"para": "c16p003", "event": "Heinrich betrachtet die innere Verbindung mit Agnes Elisabeth noch nicht als gelöst", "status": "actual-negated", "holder": "Heinrich", "quote": "er war noch nicht so weit, die innere Verbindung"},
+  {"para": "c16p005", "event": "Heinrich will sein Interesse an der Bankierstochter vor sich rechtfertigen", "status": "plan or intention", "holder": "Heinrich", "quote": "um dieses Interesse vor sich zu rechtfertigen"}
+ ]
+}
