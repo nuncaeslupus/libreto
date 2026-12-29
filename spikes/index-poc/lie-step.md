@@ -15,6 +15,12 @@ When you find one, decide:
 
 Write `lies.json`: a list of
 `{"para": "cNNpNNN", "holder": "<speaker>", "said": "<what they said>", "status": "lie|false belief|unclear", "shown_by": ["cNNpNNN"], "why": "<one line>"}`.
+Also look for narrated events that cannot be real given the stored facts: a person stored as
+dead who acts or speaks, a thing stored as destroyed that is used again, someone in two places
+at once. When the text gives no other explanation, enter them with `"status": "unreal"`
+(`holder`: whose dream, vision or imagining it seems to be, or empty), `said`: the event,
+`shown_by`: the stored fact that makes it impossible.
+
 Narration is never a lie: two narrated facts that disagree are an error for the sweep,
 not an entry here. Only a character's words, letters or beliefs can be entered.
 Use the book's language for `said` and `why`. Only entries with a stored fact that shows the
