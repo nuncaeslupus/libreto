@@ -1,0 +1,188 @@
+{
+ "scene": "c12",
+ "relations": [],
+ "status": [
+  {
+   "para": "c12p002",
+   "event": "Guy de Vieuvicq revoit le visage de lord Mawbray",
+   "status": "memory",
+   "holder": "Guy de Vieuvicq",
+   "quote": "il revoyait le visage régulier, froidement correct de lord Mawbray"
+  },
+  {
+   "para": "c12p002",
+   "event": "Guy de Vieuvicq ignorait qu’il existât une pouliche nommée Nice-Girl",
+   "status": "actual-negated",
+   "holder": "Guy de Vieuvicq",
+   "quote": "ignorait qu’il y eût au monde une pouliche"
+  },
+  {
+   "para": "c12p003",
+   "event": "Guy de Vieuvicq croit qu’il n’y a rien de commun entre lui et Jeanne de Cormeuilles",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "il n’y avait rien de commun entre lui et Jeanne"
+  },
+  {
+   "para": "c12p004",
+   "event": "Guy de Vieuvicq avait cru retrouver une amie d’enfance en Jeanne de Cormeuilles",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "il avait cru retrouver une amie"
+  },
+  {
+   "para": "c12p004",
+   "event": "Guy de Vieuvicq voudrait arracher le médaillon de Jeanne de Cormeuilles et le jeter loin d’elle",
+   "status": "wish",
+   "holder": "Guy de Vieuvicq",
+   "quote": "comme il aurait voulu arracher et jeter loin d’elle ce médaillon"
+  },
+  {
+   "para": "c12p005",
+   "event": "Guy de Vieuvicq imagine Jeanne de Cormeuilles assise à une table, entourée d’hommages",
+   "status": "vision",
+   "holder": "Guy de Vieuvicq",
+   "quote": "son imagination cherchait la table où Jeanne, maintenant, était assise"
+  },
+  {
+   "para": "c12p006",
+   "event": "Lord Mawbray est peut-être près de Jeanne de Cormeuilles",
+   "status": "possible",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Qui sait si lord Mawbray n’était pas près d’elle!"
+  },
+  {
+   "para": "c12p009",
+   "event": "Françoise pense que la comtesse ne reconnaîtrait plus son garçon",
+   "status": "hypothetical",
+   "holder": "Françoise",
+   "quote": "ne reconnaîtrait plus son garçon"
+  },
+  {
+   "para": "c12p009",
+   "event": "Françoise pense qu’à Vieuvicq elle ferait mieux vivre Guy de Vieuvicq avec peu d’argent",
+   "status": "hypothetical",
+   "holder": "Françoise",
+   "quote": "je vous ferais mieux vivre avec vingt-cinq sous par jour"
+  },
+  {
+   "para": "c12p009",
+   "event": "Françoise se demande pourquoi Guy de Vieuvicq se donne tant de mal pour être riche",
+   "status": "question",
+   "holder": "Françoise",
+   "quote": "pourquoi se donner tant de mal pour être riche"
+  },
+  {
+   "para": "c12p010",
+   "event": "Guy de Vieuvicq retournera à Vieuvicq avec Françoise",
+   "status": "future",
+   "holder": "Guy de Vieuvicq",
+   "quote": "nous y retournerons"
+  },
+  {
+   "para": "c12p010",
+   "event": "Guy de Vieuvicq voudrait déjà être à Vieuvicq",
+   "status": "wish",
+   "holder": "Guy de Vieuvicq",
+   "quote": "je voudrais déjà y être"
+  },
+  {
+   "para": "c12p011",
+   "event": "Le retour de Guy de Vieuvicq à Vieuvicq sera un beau jour pour le village",
+   "status": "future",
+   "holder": "Françoise",
+   "quote": "Ce sera un beau jour pour le village et la contrée."
+  },
+  {
+   "para": "c12p012",
+   "event": "Si Guy de Vieuvicq retournait à Vieuvicq maintenant, ce ne serait plus comme autrefois",
+   "status": "hypothetical",
+   "holder": "Guy de Vieuvicq",
+   "quote": "si nous retournions maintenant à Vieuvicq"
+  },
+  {
+   "para": "c12p013",
+   "event": "À Vieuvicq, Guy de Vieuvicq serait toujours monsieur le comte, même en veste usée",
+   "status": "hypothetical",
+   "holder": "Françoise",
+   "quote": "vous seriez toujours monsieur le comte"
+  },
+  {
+   "para": "c12p015",
+   "event": "Guy de Vieuvicq a promis à son père d’être fidèle et d’être fort",
+   "status": "memory",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Je vous ai promis d’être fidèle et d’être fort."
+  },
+  {
+   "para": "c12p017",
+   "event": "Guy de Vieuvicq a fait le rêve d’appeler Jeanne de Cormeuilles son amie, tout bas, d’un autre nom",
+   "status": "dream",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Il avait fait un rêve, celui d’appeler Jeanne son amie"
+  },
+  {
+   "para": "c12p017",
+   "event": "Guy de Vieuvicq juge que cette amitié menteuse avec Jeanne est impossible",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "cette amitié menteuse, était impossible"
+  },
+  {
+   "para": "c12p018",
+   "event": "Guy de Vieuvicq ne retournera pas rue de Varenne",
+   "status": "plan",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Il ne retournerait pas rue de Varenne."
+  },
+  {
+   "para": "c12p018",
+   "event": "Guy de Vieuvicq se demande s’il oubliera Jeanne de Cormeuilles",
+   "status": "question",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Oublierait-il, lui?"
+  },
+  {
+   "para": "c12p018",
+   "event": "Guy de Vieuvicq va essayer d’oublier Jeanne de Cormeuilles",
+   "status": "plan",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Du moins, il allait essayer."
+  },
+  {
+   "para": "c12p019",
+   "event": "Guy de Vieuvicq se croit sauvé",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Il se crut sauvé."
+  },
+  {
+   "para": "c12p021",
+   "event": "Jeanne de Cormeuilles demande à Guy de Vieuvicq de ne pas être triste et de tenir sa promesse pour jeudi soir",
+   "status": "order",
+   "holder": "Jeanne de Cormeuilles",
+   "quote": "n’oubliez pas votre promesse pour jeudi soir"
+  },
+  {
+   "para": "c12p022",
+   "event": "Guy de Vieuvicq se demande laquelle des deux femmes est la vraie",
+   "status": "question",
+   "holder": "Guy de Vieuvicq",
+   "quote": "Mais laquelle était la vraie?"
+  },
+  {
+   "para": "c12p025",
+   "event": "Guy de Vieuvicq ira retrouver Jeanne de Cormeuilles",
+   "status": "plan",
+   "holder": "Guy de Vieuvicq",
+   "quote": "et que j’irai"
+  },
+  {
+   "para": "c12p025",
+   "event": "Guy de Vieuvicq croit que Jeanne de Cormeuilles l’attend",
+   "status": "belief",
+   "holder": "Guy de Vieuvicq",
+   "quote": "c’est qu’elle m’attend"
+  }
+ ]
+}

@@ -10,16 +10,18 @@ How two pieces of the text are linked. Take every link the text states with a wo
 ("because", "so", "but", "although", "if", "in order to", "after", "until") AND every link
 a careful reader makes without a word: one event plainly leading to another, a reaction to
 what was just said, a reason shown by the scene, a contrast the narrator sets up.
-Types:
-- cause: A makes B happen, or is the reason for B ("<Name> fled because <Name> was afraid");
-- purpose: B is done so that A happens;
-- condition: B holds only if A (also threats and promises: "if you tell, I will …");
-- contrast: A and B are set against each other;
-- concession: B holds although A would make one expect the opposite;
-- before / after / during: time order between two events when it matters;
-- reaction: B is a response to A (a line answering a look, a silence after a remark);
-- evidence: A is how a character or the reader knows B;
-- motive: a character's lasting want or fear behind an act.
+Types. Each has a reading: "a" and "b" go in the order of the reading, and the relation must
+read true when you say it that way:
+- cause: "a, so b" (a is the reason, b the result: a = "<Name> was afraid", b = "<Name> fled");
+- purpose: "a, in order that b" (a = the act, b = the goal);
+- condition: "if a, then b" (also threats and promises: a = "you tell", b = "I will …");
+- contrast: "a, but b";
+- concession: "although a, b";
+- before / after / during: "a before b", "a after b", "a while b", when the order matters;
+- reaction: "a, and in response b" (a line answering a look, a silence after a remark);
+- evidence: "a shows b" (how a character or the reader knows b);
+- motive: "a drives b" (a = a lasting want or fear, b = the act).
+Before writing each relation, say its reading to yourself; if it reads false, swap a and b.
 Each side is a short self-contained statement with names, not pronouns. Cross paragraphs
 when the link does.
 
@@ -32,6 +34,10 @@ intention, order or request, question, dream, vision or hallucination, memory or
 (happened, but earlier), lie (the text shows it is false), belief (true only for the holder),
 rumour, story told by a character, future (will happen).
 Give the holder: who wishes, plans, dreams, believes, lies or tells it ("narrator" if none).
+Write the event as a sentence that stays true when read alone, without its label: put the
+holder and the verb of wishing, planning, fearing, doubting or saying inside it ("<Name> wants
+to leave", "<Name> plans to sell the house", "<Name> doubts that <Name> came", "<Name> could
+have called <Name>"), never the bare event ("<Name> leaves").
 
 Output one JSON object, nothing else:
 

@@ -1,0 +1,719 @@
+[
+{
+"id": "i000",
+"kind": "status",
+"para": "c09p026",
+"status": "future",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq et Jeanne rentrent à Vieuvicq"
+},
+{
+"id": "i004",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p028",
+"c09p028"
+],
+"a": "La fièvre de Rome dévore en quelques semaines la jeune existence du mari",
+"b": "Jeanne revient en France avec un homme mourant"
+},
+{
+"id": "i005",
+"kind": "status",
+"para": "c09p006",
+"status": "order",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq va planter ses piquets"
+},
+{
+"id": "i011",
+"kind": "status",
+"para": "c09p024",
+"status": "possible",
+"holder": "Guy de Vieuvicq",
+"event": "L'hiver a peut-être glacé pour jamais la sève de la vie de Guy"
+},
+{
+"id": "i012",
+"kind": "status",
+"para": "c09p050",
+"status": "hypothetical",
+"holder": "Jeanne de Cormeuilles",
+"event": "Si Guy était venu aux Aubrays, Jeanne lui aurait serré la main"
+},
+{
+"id": "i016",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p022",
+"c09p022"
+],
+"a": "Guy travaille durement et n'a que des camarades",
+"b": "Guy ne peut avoir d'autre chose que des camarades"
+},
+{
+"id": "i020",
+"kind": "status",
+"para": "c09p052",
+"status": "order or request",
+"holder": "Jeanne de Cormeuilles",
+"event": "Guy promet d'être toujours le meilleur ami de Jeanne"
+},
+{
+"id": "i033",
+"kind": "status",
+"para": "c09p043",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Jeanne trouve longues ses quatre semaines de Bretagne"
+},
+{
+"id": "i034",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p027",
+"c09p027"
+],
+"a": "Jeanne n'a pas de fils et est veuve depuis six mois après son mariage",
+"b": "Les projets de Guy pèchent par la base"
+},
+{
+"id": "i037",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p004"
+],
+"a": "Jeanne a beaucoup changé depuis son enfance",
+"b": "Guy de Vieuvicq a peine à reconnaître Jeanne"
+},
+{
+"id": "i040",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c09p059",
+"c09p060"
+],
+"a": "Jeanne présente la tartine à Guy de Vieuvicq",
+"b": "Guy de Vieuvicq mord dans la tartine"
+},
+{
+"id": "i043",
+"kind": "status",
+"para": "c09p003",
+"status": "possible",
+"holder": "narrator",
+"event": "Guy de Vieuvicq rentre à Vieuvicq"
+},
+{
+"id": "i045",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p032"
+],
+"a": "Jeanne est mêlée un instant à la vie de Guy de Vieuvicq",
+"b": "Guy de Vieuvicq s’arrête dans un calcul, tout heureux"
+},
+{
+"id": "i046",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c09p024",
+"c09p024"
+],
+"a": "Guy peut rouvrir les portes de Vieuvicq à force de travail",
+"b": "Guy songera à faire pousser de jeunes branches au vieux tronc"
+},
+{
+"id": "i050",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p055",
+"c09p056"
+],
+"a": "Guy de Vieuvicq est ému par tant d’émotions diverses",
+"b": "Guy de Vieuvicq est incapable d’avaler une gorgée de thé"
+},
+{
+"id": "i052",
+"kind": "status",
+"para": "c09p053",
+"status": "plan",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq promet d’être le meilleur ami de Jeanne"
+},
+{
+"id": "i054",
+"kind": "status",
+"para": "c09p005",
+"status": "question",
+"holder": "Guy de Vieuvicq",
+"event": "Guy doit-il se réjouir d'avoir trouvé la clef à la porte du château"
+},
+{
+"id": "i057",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p039",
+"c09p039"
+],
+"a": "L'utilité stratégique de la ligne est évidente",
+"b": "L'État prendrait sa part de la dépense du pont"
+},
+{
+"id": "i059",
+"kind": "status",
+"para": "c09p052",
+"status": "order",
+"holder": "Jeanne",
+"event": "Guy de Vieuvicq ne dit plus qu’il est seul au monde"
+},
+{
+"id": "i061",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p039",
+"c09p040"
+],
+"a": "Guy de Vieuvicq prononce un discours convaincant",
+"b": "L’assistance applaudit le jeune orateur avec enthousiasme"
+},
+{
+"id": "i068",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p050"
+],
+"a": "Guy de Vieuvicq a de la valeur et du courage",
+"b": "Jeanne est fière de lui"
+},
+{
+"id": "i071",
+"kind": "status",
+"para": "c09p059",
+"status": "wish",
+"holder": "Jeanne",
+"event": "Guy de Vieuvicq mange"
+},
+{
+"id": "i073",
+"kind": "status",
+"para": "c09p024",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq laisse après lui un fils de Jeanne dans la maison"
+},
+{
+"id": "i082",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p036",
+"c09p037"
+],
+"a": "Les paroles de Jeanne du matin restent dans l'esprit de Guy",
+"b": "Guy est poursuivi par ces paroles au milieu de ses calculs et de ses entretiens"
+},
+{
+"id": "i093",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p004",
+"c09p004"
+],
+"a": "Jeanne a changé depuis l'enfance",
+"b": "Guy est inquiet de ce sentiment indéchiffrable"
+},
+{
+"id": "i094",
+"kind": "status",
+"para": "c09p028",
+"status": "memory",
+"holder": "narrator",
+"event": "Jeanne épouse un homme qui l’avait adorée"
+},
+{
+"id": "i105",
+"kind": "status",
+"para": "c09p059",
+"status": "order or request",
+"holder": "Jeanne de Cormeuilles",
+"event": "Guy doit manger"
+},
+{
+"id": "i107",
+"kind": "status",
+"para": "c09p013",
+"status": "memory",
+"holder": "Jeanne",
+"event": "Jeanne a promis une surprise à Guy de Vieuvicq la veille au soir"
+},
+{
+"id": "i109",
+"kind": "status",
+"para": "c09p021",
+"status": "memory",
+"holder": "Jeanne",
+"event": "Jeanne a accusé Guy de Vieuvicq d’être ivre"
+},
+{
+"id": "i111",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c09p052",
+"c09p052"
+],
+"a": "Jeanne demande à Guy de venir la voir souvent à Paris",
+"b": "Guy ne dira plus qu'il est tout seul au monde"
+},
+{
+"id": "i124",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p029",
+"c09p029"
+],
+"a": "Jeanne et sa belle-mère sont isolées l'une et l'autre",
+"b": "Elles ont réuni leurs solitudes et leur existence est heureuse"
+},
+{
+"id": "i130",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p001",
+"c09p001"
+],
+"a": "Guy de Vieuvicq revit son existence passée de pauvreté et de travail",
+"b": "Guy de Vieuvicq ne peut fermer l'œil jusqu'au matin"
+},
+{
+"id": "i134",
+"kind": "status",
+"para": "c09p026",
+"status": "future",
+"holder": "Guy de Vieuvicq",
+"event": "Guy et Jeanne rentreront à Vieuvicq après un long temps, peut-être les cheveux blancs"
+},
+{
+"id": "i137",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c09p054"
+],
+"a": "Jeanne pose son petit doigt sur les lèvres de Guy de Vieuvicq",
+"b": "La promesse est scellée"
+},
+{
+"id": "i143",
+"kind": "status",
+"para": "c09p024",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy voudrait laisser après lui un fils de Jeanne dans la maison"
+},
+{
+"id": "i150",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c09p050",
+"c09p050"
+],
+"a": "Jeanne l'avait appelé aux Aubrays il y a cinq ans",
+"b": "Sa main aurait serré les pattes noires de Guy"
+},
+{
+"id": "i159",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c09p003",
+"c09p003"
+],
+"a": "Guy rentre à Vieuvicq",
+"b": "Guy s'y trouvera seul"
+},
+{
+"id": "i161",
+"kind": "status",
+"para": "c09p030",
+"status": "possible",
+"holder": "narrator",
+"event": "Guy de Vieuvicq n’écoute pas la seconde partie du récit"
+},
+{
+"id": "i165",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c09p006",
+"c09p006"
+],
+"a": "Guy se rappelle son métier d'ingénieur et son algèbre",
+"b": "Guy se met au travail en sautant de son tapis et en plantant ses piquets"
+},
+{
+"id": "i169",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p029"
+],
+"a": "Jeanne et sa belle-mère sont chacune isolées",
+"b": "Elles réunissent leurs solitudes"
+},
+{
+"id": "i170",
+"kind": "status",
+"para": "c09p003",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Si Guy rentre à Vieuvicq, il s'y trouvera seul"
+},
+{
+"id": "i172",
+"kind": "status",
+"para": "c09p009",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Jeanne dort dans la chambre aux volets fermés"
+},
+{
+"id": "i180",
+"kind": "status",
+"para": "c09p043",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Jeanne est devenue une Parisienne renforcée"
+},
+{
+"id": "i185",
+"kind": "status",
+"para": "c09p003",
+"status": "possible",
+"holder": "Guy de Vieuvicq",
+"event": "Guy ne rentrera peut-être jamais à Vieuvicq"
+},
+{
+"id": "i191",
+"kind": "status",
+"para": "c09p039",
+"status": "plan or intention",
+"holder": "Guy de Vieuvicq",
+"event": "Une solution mettra tous les intérêts d'accord"
+},
+{
+"id": "i193",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p056"
+],
+"a": "L’agitation de Guy de Vieuvicq frappe Jeanne",
+"b": "Jeanne devine que Guy de Vieuvicq va l’aimer de toute son âme"
+},
+{
+"id": "i198",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p027",
+"c09p028"
+],
+"a": "Jeanne a été veuve six mois après son mariage",
+"b": "Jeanne n’a pas de fils"
+},
+{
+"id": "i201",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c09p022",
+"c09p022"
+],
+"a": "Guy meurt demain",
+"b": "Françoise s'occupe de son rapatriement à Vieuvicq"
+},
+{
+"id": "i206",
+"kind": "status",
+"para": "c09p050",
+"status": "hypothetical",
+"holder": "Jeanne",
+"event": "Guy de Vieuvicq appelle Jeanne aux Aubrays"
+},
+{
+"id": "i214",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p053",
+"c09p054"
+],
+"a": "Guy est ému par la parole sincère de Jeanne",
+"b": "Guy promet d'être son meilleur ami"
+},
+{
+"id": "i215",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c09p054",
+"c09p054"
+],
+"a": "Jeanne pose son petit doigt sur les lèvres de Guy",
+"b": "La promesse est scellée"
+},
+{
+"id": "i219",
+"kind": "status",
+"para": "c09p039",
+"status": "probable",
+"holder": "narrator",
+"event": "L’État prendra sa part de la dépense du pont"
+},
+{
+"id": "i222",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c09p060",
+"c09p060"
+],
+"a": "Jeanne étend du beurre sur un toast et le présente à Guy",
+"b": "Guy est obligé de mordre dans la tartine"
+},
+{
+"id": "i240",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p030",
+"c09p030"
+],
+"a": "Le récit de Jeanne arrive à son terme au bord du fleuve",
+"b": "Guy est dispensé de répondre et n'écoute pas la seconde partie"
+},
+{
+"id": "i244",
+"kind": "status",
+"para": "c09p056",
+"status": "belief",
+"holder": "Jeanne de Cormeuilles",
+"event": "Guy va aimer Jeanne de toute son âme"
+},
+{
+"id": "i247",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p022"
+],
+"a": "Guy de Vieuvicq est absolument seul au monde",
+"b": "Guy de Vieuvicq n’a guère que des camarades"
+},
+{
+"id": "i251",
+"kind": "status",
+"para": "c09p002",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy retrouvera le toit paternel comme à l'époque heureuse de son enfance"
+},
+{
+"id": "i259",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p004"
+],
+"a": "Guy de Vieuvicq se trouve face à quelque chose de compliqué et de fiévreux",
+"b": "Guy de Vieuvicq est inquiet de ce sentiment indéchiffrable"
+},
+{
+"id": "i272",
+"kind": "status",
+"para": "c09p039",
+"status": "probable",
+"holder": "Guy de Vieuvicq",
+"event": "L'État prendra sa part de la dépense du pont"
+},
+{
+"id": "i273",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c09p039"
+],
+"a": "Guy de Vieuvicq propose un pont d’une seule volée",
+"b": "Tous les intérêts sont mis d’accord"
+},
+{
+"id": "i276",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c09p050",
+"c09p051"
+],
+"a": "Guy de Vieuvicq l’aurait appelée aux Aubrays",
+"b": "La main de Jeanne aurait serré la main de Guy de Vieuvicq"
+},
+{
+"id": "i279",
+"kind": "status",
+"para": "c09p013",
+"status": "hypothetical",
+"holder": "Jeanne",
+"event": "Jeanne renonce à ses intentions envers Guy de Vieuvicq"
+},
+{
+"id": "i281",
+"kind": "status",
+"para": "c09p052",
+"status": "order",
+"holder": "Jeanne",
+"event": "Guy de Vieuvicq vient voir Jeanne à Paris dans trois semaines"
+},
+{
+"id": "i284",
+"kind": "status",
+"para": "c09p035",
+"status": "future",
+"holder": "Jeanne",
+"event": "Guy de Vieuvicq fait un pont à Cormeuilles l’année prochaine"
+},
+{
+"id": "i286",
+"kind": "status",
+"para": "c09p006",
+"status": "order or request",
+"holder": "Guy de Vieuvicq",
+"event": "Guy doit aller planter ses piquets"
+},
+{
+"id": "i288",
+"kind": "status",
+"para": "c09p024",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Si Guy peut rouvrir les portes de Vieuvicq par le travail, il songera à un héritier"
+},
+{
+"id": "i290",
+"kind": "status",
+"para": "c09p037",
+"status": "memory or flashback",
+"holder": "Guy de Vieuvicq",
+"event": "La phrase de Jeanne sur son veuvage poursuit Guy"
+},
+{
+"id": "i292",
+"kind": "status",
+"para": "c09p022",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq meurt demain"
+},
+{
+"id": "i294",
+"kind": "status",
+"para": "c09p027",
+"status": "memory or flashback",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne a été veuve six mois après son mariage"
+},
+{
+"id": "i297",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p030"
+],
+"a": "Les promeneurs atteignent le bord du fleuve à la fin du récit",
+"b": "Guy de Vieuvicq est dispensé de répondre"
+},
+{
+"id": "i299",
+"kind": "status",
+"para": "c09p052",
+"status": "order or request",
+"holder": "Jeanne de Cormeuilles",
+"event": "Guy doit venir voir Jeanne à Paris, souvent"
+},
+{
+"id": "i302",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p028"
+],
+"a": "Le mari de Jeanne attrape la fièvre de Rome",
+"b": "Le mari de Jeanne meurt en quelques semaines"
+},
+{
+"id": "i303",
+"kind": "status",
+"para": "c09p002",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Toutes les épreuves passées ne sont qu'un songe"
+},
+{
+"id": "i306",
+"kind": "status",
+"para": "c09p028",
+"status": "story told by a character",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne raconte son mariage avec un homme qui l'avait adorée"
+},
+{
+"id": "i309",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c09p039"
+],
+"a": "Guy de Vieuvicq écoute attentivement les dires de chacun",
+"b": "M. de la Hunaudaye hoche la tête avec approbation"
+},
+{
+"id": "i311",
+"kind": "status",
+"para": "c09p053",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "La parole de Jeanne est sincère"
+},
+{
+"id": "i312",
+"kind": "status",
+"para": "c09p009",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Jeanne dort dans la chambre aux volets fermés"
+},
+{
+"id": "i314",
+"kind": "status",
+"para": "c09p060",
+"status": "belief",
+"holder": "Jeanne",
+"event": "Guy de Vieuvicq va aimer Jeanne de toute son âme"
+}
+]

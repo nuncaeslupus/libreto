@@ -1,0 +1,366 @@
+[
+{
+"id": "s002",
+"para": "c09p044",
+"status": "order",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles demande à Guy de Vieuvicq de ne pas la croire seulement une poupée parisienne"
+},
+{
+"id": "s003",
+"para": "c09p039",
+"status": "possible",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq affirme que l’État prendrait sa part de la dépense"
+},
+{
+"id": "s007",
+"para": "c09p056",
+"status": "belief",
+"holder": "Jeanne de Cormeuilles",
+"event": "Guy va aimer Jeanne de toute son âme"
+},
+{
+"id": "s016",
+"para": "c09p024",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy voudrait laisser après lui un fils de Jeanne dans la maison"
+},
+{
+"id": "s019",
+"para": "c09p013",
+"status": "memory",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles a promis une surprise à Guy de Vieuvicq la veille au soir"
+},
+{
+"id": "s023",
+"para": "c09p034",
+"status": "wish",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles veut que Guy de Vieuvicq fasse un pont à Cormeuilles l’année prochaine"
+},
+{
+"id": "s028",
+"para": "c09p009",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq suppose que Jeanne de Cormeuilles dort dans la chambre aux volets fermés"
+},
+{
+"id": "s032",
+"para": "c09p003",
+"status": "possible",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq ne rentrera peut-être jamais à Vieuvicq"
+},
+{
+"id": "s035",
+"para": "c09p022",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Si Guy de Vieuvicq mourait demain, sa vieille Françoise s’occuperait de son rapatriement"
+},
+{
+"id": "s038",
+"para": "c09p009",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Jeanne dort dans la chambre aux volets fermés"
+},
+{
+"id": "s043",
+"para": "c09p016",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq croit qu’on le mènera dans le break avec M. de la Hunaudaye"
+},
+{
+"id": "s045",
+"para": "c09p037",
+"status": "memory",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq se souvient des paroles de Jeanne de Cormeuilles du matin"
+},
+{
+"id": "s046",
+"para": "c09p059",
+"status": "order",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles veut que Guy de Vieuvicq mange"
+},
+{
+"id": "s047",
+"para": "c09p024",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq souhaite laisser après lui un fils de Jeanne de Cormeuilles à Vieuvicq"
+},
+{
+"id": "s052",
+"para": "c09p045",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq croit que Jeanne de Cormeuilles n’a pas de devoirs dans la vie"
+},
+{
+"id": "s054",
+"para": "c09p028",
+"status": "memory",
+"holder": "Jeanne de Cormeuilles",
+"event": "Le mari de Jeanne de Cormeuilles est mort de la fièvre de Rome"
+},
+{
+"id": "s057",
+"para": "c09p053",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "La parole de Jeanne est sincère"
+},
+{
+"id": "s072",
+"para": "c09p028",
+"status": "story told by a character",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne raconte son mariage avec un homme qui l'avait adorée"
+},
+{
+"id": "s076",
+"para": "c09p027",
+"status": "actual-negated",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles n’a pas d’enfant"
+},
+{
+"id": "s077",
+"para": "c09p036",
+"status": "future",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles pense qu’ils trouveront autre chose à faire ensemble"
+},
+{
+"id": "s079",
+"para": "c09p024",
+"status": "possible",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq craint que sa solitude ne dure encore longtemps"
+},
+{
+"id": "s083",
+"para": "c09p006",
+"status": "order or request",
+"holder": "Guy de Vieuvicq",
+"event": "Guy doit aller planter ses piquets"
+},
+{
+"id": "s090",
+"para": "c09p003",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq rentrerait à Vieuvicq pour s’y trouver seul, s’il y rentrait"
+},
+{
+"id": "s091",
+"para": "c09p003",
+"status": "possible",
+"holder": "Guy de Vieuvicq",
+"event": "Guy ne rentrera peut-être jamais à Vieuvicq"
+},
+{
+"id": "s092",
+"para": "c09p027",
+"status": "memory",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles est devenue veuve six mois après son mariage"
+},
+{
+"id": "s094",
+"para": "c09p024",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Si Vieuvicq rouvre ses portes, Guy de Vieuvicq songera peut-être à se marier"
+},
+{
+"id": "s099",
+"para": "c09p039",
+"status": "probable",
+"holder": "Guy de Vieuvicq",
+"event": "L'État prendra sa part de la dépense du pont"
+},
+{
+"id": "s100",
+"para": "c09p052",
+"status": "order",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles demande à Guy de Vieuvicq de venir la voir à Paris dans trois semaines"
+},
+{
+"id": "s118",
+"para": "c09p027",
+"status": "memory or flashback",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne a été veuve six mois après son mariage"
+},
+{
+"id": "s120",
+"para": "c09p021",
+"status": "memory",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles se rappelle avoir accusé Guy de Vieuvicq d’être ivre"
+},
+{
+"id": "s130",
+"para": "c09p001",
+"status": "actual-negated",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq ne parvient pas à fermer l’œil de la nuit"
+},
+{
+"id": "s134",
+"para": "c09p052",
+"status": "order or request",
+"holder": "Jeanne de Cormeuilles",
+"event": "Guy promet d'être toujours le meilleur ami de Jeanne"
+},
+{
+"id": "s139",
+"para": "c09p037",
+"status": "memory or flashback",
+"holder": "Guy de Vieuvicq",
+"event": "La phrase de Jeanne sur son veuvage poursuit Guy"
+},
+{
+"id": "s142",
+"para": "c09p002",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy retrouvera le toit paternel comme à l'époque heureuse de son enfance"
+},
+{
+"id": "s143",
+"para": "c09p005",
+"status": "question",
+"holder": "Guy de Vieuvicq",
+"event": "Guy doit-il se réjouir d'avoir trouvé la clef à la porte du château"
+},
+{
+"id": "s149",
+"para": "c09p005",
+"status": "question",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq se demande s’il doit se réjouir d’avoir trouvé la clef"
+},
+{
+"id": "s151",
+"para": "c09p052",
+"status": "order or request",
+"holder": "Jeanne de Cormeuilles",
+"event": "Guy doit venir voir Jeanne à Paris, souvent"
+},
+{
+"id": "s163",
+"para": "c09p059",
+"status": "order or request",
+"holder": "Jeanne de Cormeuilles",
+"event": "Guy doit manger"
+},
+{
+"id": "s164",
+"para": "c09p002",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Toutes les épreuves passées ne sont qu'un songe"
+},
+{
+"id": "s170",
+"para": "c09p056",
+"status": "future",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles devine que Guy de Vieuvicq va l’aimer de toute son âme"
+},
+{
+"id": "s175",
+"para": "c09p024",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Si Guy peut rouvrir les portes de Vieuvicq par le travail, il songera à un héritier"
+},
+{
+"id": "s179",
+"para": "c09p024",
+"status": "possible",
+"holder": "Guy de Vieuvicq",
+"event": "L'hiver a peut-être glacé pour jamais la sève de la vie de Guy"
+},
+{
+"id": "s180",
+"para": "c09p039",
+"status": "plan or intention",
+"holder": "Guy de Vieuvicq",
+"event": "Une solution mettra tous les intérêts d'accord"
+},
+{
+"id": "s181",
+"para": "c09p050",
+"status": "hypothetical",
+"holder": "Jeanne de Cormeuilles",
+"event": "Si Guy était venu aux Aubrays, Jeanne lui aurait serré la main"
+},
+{
+"id": "s183",
+"para": "c09p003",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Si Guy rentre à Vieuvicq, il s'y trouvera seul"
+},
+{
+"id": "s185",
+"para": "c09p030",
+"status": "possible",
+"holder": "narrator",
+"event": "Guy de Vieuvicq n’a peut-être pas beaucoup écouté la seconde partie du récit"
+},
+{
+"id": "s192",
+"para": "c09p026",
+"status": "future",
+"holder": "Guy de Vieuvicq",
+"event": "Guy et Jeanne rentreront à Vieuvicq après un long temps, peut-être les cheveux blancs"
+},
+{
+"id": "s196",
+"para": "c09p002",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq croit que toutes les épreuves passées n’étaient qu’un songe"
+},
+{
+"id": "s197",
+"para": "c09p026",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq espère que Jeanne de Cormeuilles rentrera un jour à Vieuvicq"
+},
+{
+"id": "s200",
+"para": "c09p002",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq espère retrouver le toit paternel avec son amie d’enfance"
+},
+{
+"id": "s207",
+"para": "c09p046",
+"status": "question",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles se demande si l’indulgence de Guy de Vieuvicq l’oblige à être ce qu’il croit"
+},
+{
+"id": "s208",
+"para": "c09p050",
+"status": "hypothetical",
+"holder": "Jeanne de Cormeuilles",
+"event": "Jeanne de Cormeuilles aurait serré la main de Guy de Vieuvicq aux Aubrays, s’il l’avait appelée"
+}
+]

@@ -784,6 +784,37 @@ the outcome list in `profile.md` counts only the outcome kind, so the chapter ta
 signals fit in what `look.py profile` returns (6k chars). `run19/profile.md` is regenerated;
 `run18/profile.md` was made before these fixes.
 
+**Fix for swapped relations: a reading per type** (`run19/direction/`). `discourse-step.md` now
+gives each relation type a reading ("a, so b"; "a, in order that b"; "if a, then b") and asks
+the model to say it before writing and swap a and b if it reads false. Tested on the five
+French chapters with the most review findings: small model, new prompt vs the run 19 output,
+one blind judge (larger model, chapter text) on every cause, purpose and condition relation
+and every status entry, ids shuffled across both versions.
+
+| Records | Old prompt ok | New prompt ok |
+|--|--|--|
+| Relations (cause, purpose, condition) | 54/72 (75 %) | 78/83 (94 %) |
+| Status entries | 61/84 (73 %) | 25/77 (32 %) |
+
+The tested prompt also had a status rule (keep the holder's subject and the "could", "if",
+"no" inside the event). It backfired: the model wrote bare statements ("X goes home") and
+left the modality to the label, which the judge marked as stated as done (49 of 77). The
+status rule was replaced; the relation reading is kept. One seed, one judge: a direction
+signal, not a precise rate.
+
+Second status rule (`run19/direction/status/`): "write the event as a sentence that stays true
+read alone, with the holder and the verb of wishing, planning, fearing, doubting inside it,
+never the bare event". Same five chapters, status only, judged blind mixed with the old output:
+
+| Status entries | Old prompt | New prompt |
+|--|--|--|
+| Right | 54/84 (64 %) | 125/132 (95 %) |
+| Stated as done | 22 | 2 |
+| Wrong person | 3 | 2 |
+
+More entries too (132 vs 84). Kept in `discourse-step.md`. The old prompt scores 73 % and
+64 % under two judges: the ±9 points are judge variance, the gap is far larger.
+
 **Self-check before answering** (`run19/exam/ans-look3.txt`). The answerer splits the question
 into its parts and makes one more call for each part not yet backed by a paragraph id. Graded
 blind side by side with the first loop: 45/48 vs 43/48 (L4 8 vs 6, L5 8 vs 7, L1 6 vs 7),

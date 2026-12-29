@@ -1,0 +1,687 @@
+[
+{
+"id": "i002",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p048",
+"c19p048"
+],
+"a": "Un autre surprend l'idée de Guy et est plus expéditif que lui",
+"b": "Les millions de Guy s'envolent"
+},
+{
+"id": "i015",
+"kind": "status",
+"para": "c19p042",
+"status": "future",
+"holder": "le directeur de la Compagnie",
+"event": "Le Gouvernement imposera l’appareil à toutes les lignes françaises"
+},
+{
+"id": "i017",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c19p030",
+"c19p033"
+],
+"a": "Guy de Vieuvicq apporte au directeur un rouleau de papier",
+"b": "Le directeur examine le dessin et la notice"
+},
+{
+"id": "i019",
+"kind": "status",
+"para": "c19p010",
+"status": "hypothetical",
+"holder": "Morel",
+"event": "Si l'aiguilleur avait su, il n'aurait pas tendu la corde"
+},
+{
+"id": "i021",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p039",
+"c19p038"
+],
+"a": "Personne n'a vu le bout de corde avant Guy",
+"b": "Guy ne l'a vu que parce que l'aiguilleur a failli le faire tomber"
+},
+{
+"id": "i024",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p016",
+"c19p016"
+],
+"a": "À la fin du quart, les yeux de l'aiguilleur sont lourds",
+"b": "L'aiguilleur risque d'oublier de fermer le signal"
+},
+{
+"id": "i026",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p048"
+],
+"a": "Un autre surprend l’idée de Guy de Vieuvicq et l’exploite plus vite",
+"b": "Les millions de Guy de Vieuvicq s’envolent"
+},
+{
+"id": "i027",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p041"
+],
+"a": "On se fait toujours illusion en pareil cas",
+"b": "Guy de Vieuvicq consulte d’abord le directeur"
+},
+{
+"id": "i029",
+"kind": "status",
+"para": "c19p050",
+"status": "hypothetical",
+"holder": "le directeur",
+"event": "Le père de Guy aurait été fier de lui s'il vivait encore"
+},
+{
+"id": "i047",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c19p050"
+],
+"a": "Guy de Vieuvicq dépose son modèle au bureau des brevets sans délai",
+"b": "L’idée est protégée avant qu’un autre ne la prenne"
+},
+{
+"id": "i048",
+"kind": "status",
+"para": "c19p011",
+"status": "question",
+"holder": "Guy",
+"event": "Guy emploiera d'autres moyens pour obtenir la réponse"
+},
+{
+"id": "i049",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p016"
+],
+"a": "On oublie de fermer le signal après avoir ouvert la voie",
+"b": "Il y a des morts, du matériel démoli et la circulation interrompue"
+},
+{
+"id": "i051",
+"kind": "status",
+"para": "c19p048",
+"status": "hypothetical",
+"holder": "le directeur",
+"event": "Un autre surprendra l'idée de Guy et volera son brevet"
+},
+{
+"id": "i058",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p018"
+],
+"a": "Morel amarre le levier de la voie au bras du signal",
+"b": "Il n’y aura plus de danger qu’un train arrive"
+},
+{
+"id": "i067",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p047",
+"c19p046"
+],
+"a": "L'aiguilleur a bien trop peur d'être révoqué ou puni",
+"b": "L'aiguilleur ne parlera pas de la corde"
+},
+{
+"id": "i069",
+"kind": "status",
+"para": "c19p053",
+"status": "plan",
+"holder": "le directeur de la Compagnie",
+"event": "Le directeur cherche un successeur à Guy de Vieuvicq"
+},
+{
+"id": "i072",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p014",
+"c19p014"
+],
+"a": "Le disque tourné au feu rouge indique qu'un train ne doit pas venir",
+"b": "Un train n'arrive pas sur l'aiguilleur au moment où il en envoie un autre en sens inverse"
+},
+{
+"id": "i078",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p003"
+],
+"a": "Guy de Vieuvicq ne voit pas la corde tendue à six pouces du sol",
+"b": "Guy de Vieuvicq tombe sur les genoux et sur les mains"
+},
+{
+"id": "i079",
+"kind": "status",
+"para": "c19p008",
+"status": "future",
+"holder": "Morel",
+"event": "Si l'aiguilleur est blâmé, il recevra une peine injuste"
+},
+{
+"id": "i081",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p043"
+],
+"a": "Guy de Vieuvicq apprend que ses millions arrivent à temps",
+"b": "Guy de Vieuvicq sera ému"
+},
+{
+"id": "i085",
+"kind": "status",
+"para": "c19p042",
+"status": "future",
+"holder": "le directeur",
+"event": "Le gouvernement imposera l'appareil à toutes les lignes françaises"
+},
+{
+"id": "i086",
+"kind": "status",
+"para": "c19p026",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Morel est révoqué dans les vingt-quatre heures"
+},
+{
+"id": "i087",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p016"
+],
+"a": "Les aiguilleurs sont de service douze heures d’affilée",
+"b": "Leurs yeux deviennent lourds en fin de quart"
+},
+{
+"id": "i090",
+"kind": "status",
+"para": "c19p029",
+"status": "hypothetical",
+"holder": "Morel",
+"event": "L'aiguilleur serait pendu si la corde reparaissait"
+},
+{
+"id": "i096",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p046",
+"c19p047"
+],
+"a": "L’aiguilleur n’a aucune raison de parler",
+"b": "L’aiguilleur a bien trop peur d’être révoqué ou puni"
+},
+{
+"id": "i098",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p028",
+"c19p029"
+],
+"a": "L'aiguilleur ne mettait la corde que le soir",
+"b": "Guy est le premier à avoir aperçu la corde"
+},
+{
+"id": "i100",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c19p050",
+"c19p050"
+],
+"a": "Le directeur accorde à Guy un congé en règle pour cause de maladie",
+"b": "Guy peut monter l'appareil seul dans un coin d'atelier, sans être dérangé"
+},
+{
+"id": "i103",
+"kind": "status",
+"para": "c19p050",
+"status": "order",
+"holder": "le directeur de la Compagnie",
+"event": "Guy de Vieuvicq ne remet plus les pieds à la Compagnie"
+},
+{
+"id": "i104",
+"kind": "status",
+"para": "c19p018",
+"status": "hypothetical",
+"holder": "Jean-Pierre Morel",
+"event": "Morel oublie de tourner le signal"
+},
+{
+"id": "i117",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p030"
+],
+"a": "Guy de Vieuvicq est préoccupé par ce que le hasard lui a découvert",
+"b": "Guy de Vieuvicq passe une partie de la nuit à faire des croquis et des calculs"
+},
+{
+"id": "i119",
+"kind": "status",
+"para": "c19p029",
+"status": "hypothetical",
+"holder": "Jean-Pierre Morel",
+"event": "La corde réapparaît"
+},
+{
+"id": "i121",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c19p050"
+],
+"a": "Le directeur donne à Guy de Vieuvicq un congé pour cause de maladie",
+"b": "Guy de Vieuvicq peut monter l’appareil en secret"
+},
+{
+"id": "i125",
+"kind": "status",
+"para": "c19p047",
+"status": "future",
+"holder": "Guy",
+"event": "L'aiguilleur mourra propriétaire grâce à la part que Guy lui fera"
+},
+{
+"id": "i131",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p026"
+],
+"a": "L’aiguilleur parle de l’incident à quelqu’un",
+"b": "L’aiguilleur est révoqué dans les vingt-quatre heures"
+},
+{
+"id": "i133",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p040"
+],
+"a": "Guy de Vieuvicq ne regrettera pas sa chute",
+"b": "Le directeur croit que Guy de Vieuvicq tient une grande fortune"
+},
+{
+"id": "i140",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p042",
+"c19p042"
+],
+"a": "Une compagnie paiera cinq cent mille francs la licence d'exploitation du brevet",
+"b": "Guy est plusieurs fois millionnaire"
+},
+{
+"id": "i145",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p002",
+"c19p003"
+],
+"a": "La corde tendue à six pouces du sol est invisible dans l'obscurité",
+"b": "Guy s'embarrasse les pieds dans la corde et tombe"
+},
+{
+"id": "i146",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p018",
+"c19p018"
+],
+"a": "L'aiguilleur oublie de tourner le signal",
+"b": "Il est impossible de changer la voie"
+},
+{
+"id": "i147",
+"kind": "status",
+"para": "c19p054",
+"status": "possible",
+"holder": "Guy",
+"event": "Guy travaillera encore longtemps"
+},
+{
+"id": "i149",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p021"
+],
+"a": "Morel abaisse d’abord son signal",
+"b": "Sa voie peut s’ouvrir à volonté"
+},
+{
+"id": "i151",
+"kind": "status",
+"para": "c19p047",
+"status": "future",
+"holder": "Guy de Vieuvicq",
+"event": "Morel mourra dans la peau d’un propriétaire"
+},
+{
+"id": "i157",
+"kind": "status",
+"para": "c19p021",
+"status": "hypothetical",
+"holder": "Jean-Pierre Morel",
+"event": "Morel abaisse son signal"
+},
+{
+"id": "i160",
+"kind": "status",
+"para": "c19p036",
+"status": "question",
+"holder": "le directeur",
+"event": "Le directeur se demande pourquoi personne n'a pensé à cela plus tôt"
+},
+{
+"id": "i171",
+"kind": "status",
+"para": "c19p036",
+"status": "question",
+"holder": "le directeur de la Compagnie",
+"event": "On n’a pas songé à cette invention plus tôt"
+},
+{
+"id": "i183",
+"kind": "status",
+"para": "c19p040",
+"status": "belief",
+"holder": "le directeur",
+"event": "Guy tient une grande fortune dans son invention"
+},
+{
+"id": "i184",
+"kind": "status",
+"para": "c19p043",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq apprend que ses millions arrivent à temps"
+},
+{
+"id": "i186",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p029"
+],
+"a": "Morel ne mettait la corde que le soir",
+"b": "Guy de Vieuvicq est le premier à l’avoir aperçue"
+},
+{
+"id": "i190",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p021",
+"c19p021"
+],
+"a": "L'aiguilleur abaisse d'abord son signal",
+"b": "L'amarre devient lâche et la voie peut s'ouvrir à volonté"
+},
+{
+"id": "i203",
+"kind": "status",
+"para": "c19p018",
+"status": "hypothetical",
+"holder": "Jean-Pierre Morel",
+"event": "Morel prend un bout de corde et amarre le levier au signal"
+},
+{
+"id": "i205",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p011",
+"c19p011"
+],
+"a": "L'aiguilleur ne répond pas clairement à la question de Guy",
+"b": "Guy emploiera d'autres moyens pour le faire parler"
+},
+{
+"id": "i221",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p002",
+"c19p003"
+],
+"a": "La nuit est presque tombée et l’obscurité cache la corde",
+"b": "Guy de Vieuvicq ne voit pas la corde et ses pieds s’y embarrassent"
+},
+{
+"id": "i224",
+"kind": "status",
+"para": "c19p026",
+"status": "future",
+"holder": "Guy",
+"event": "L'aiguilleur sera révoqué s'il parle de ce qui s'est passé"
+},
+{
+"id": "i230",
+"kind": "status",
+"para": "c19p040",
+"status": "belief",
+"holder": "le directeur de la Compagnie",
+"event": "Guy de Vieuvicq tient une grande fortune"
+},
+{
+"id": "i232",
+"kind": "status",
+"para": "c19p043",
+"status": "possible",
+"holder": "Guy",
+"event": "Guy pourra être ému quand ses millions arriveront à temps"
+},
+{
+"id": "i233",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p021",
+"c19p022"
+],
+"a": "Guy de Vieuvicq éprouve lui-même le système",
+"b": "Guy de Vieuvicq demande le nom de l’aiguilleur"
+},
+{
+"id": "i237",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p043",
+"c19p043"
+],
+"a": "Les millions de Guy arrivent à temps",
+"b": "Guy pourra être ému de sa fortune"
+},
+{
+"id": "i241",
+"kind": "status",
+"para": "c19p044",
+"status": "hypothetical",
+"holder": "le directeur de la Compagnie",
+"event": "Guy de Vieuvicq serait allé au Sénégal"
+},
+{
+"id": "i246",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p040",
+"c19p040"
+],
+"a": "Guy ne se trompe pas dans son jugement sur la valeur de l'invention",
+"b": "Guy ne regrettera pas sa chute"
+},
+{
+"id": "i252",
+"kind": "status",
+"para": "c19p048",
+"status": "hypothetical",
+"holder": "le directeur de la Compagnie",
+"event": "Un autre surprend l’idée de Guy de Vieuvicq"
+},
+{
+"id": "i255",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p035"
+],
+"a": "Le directeur découvre un dessin qui n’est pas une étude ordinaire",
+"b": "Le directeur s’émeut et ses yeux s’agrandissent"
+},
+{
+"id": "i257",
+"kind": "status",
+"para": "c19p054",
+"status": "possible",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq travaille encore longtemps"
+},
+{
+"id": "i264",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p016",
+"c19p016"
+],
+"a": "Un train siffle à l'aiguille, la voie est ouverte et le signal n'est pas refermé",
+"b": "Des gens sont tués, le matériel démoli et la circulation interrompue"
+},
+{
+"id": "i265",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p042"
+],
+"a": "Le Gouvernement imposera l’appareil à toutes les lignes françaises",
+"b": "Guy de Vieuvicq est plusieurs fois millionnaire"
+},
+{
+"id": "i266",
+"kind": "status",
+"para": "c19p003",
+"status": "future",
+"holder": "narrator",
+"event": "L’incident change l’existence de Guy de Vieuvicq tout entière"
+},
+{
+"id": "i268",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p014"
+],
+"a": "L’aiguilleur doit abaisser d’abord le levier du disque avant d’ouvrir la voie",
+"b": "Le disque empêche un train d’arriver sur lui"
+},
+{
+"id": "i269",
+"kind": "status",
+"para": "c19p056",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq gagne l’oubli"
+},
+{
+"id": "i274",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p026",
+"c19p026"
+],
+"a": "L'aiguilleur parle à quelqu'un de ce qui vient de se passer",
+"b": "Il sera révoqué dans les vingt-quatre heures"
+},
+{
+"id": "i289",
+"kind": "status",
+"para": "c19p018",
+"status": "hypothetical",
+"holder": "Morel",
+"event": "Si l'aiguilleur amarre le levier au signal, il n'y aura plus de danger"
+},
+{
+"id": "i295",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c19p007"
+],
+"a": "Guy de Vieuvicq est habitué à se rendre compte des moindres détails",
+"b": "Guy de Vieuvicq veut éclaircir ce mystère"
+},
+{
+"id": "i300",
+"kind": "status",
+"para": "c19p056",
+"status": "plan or intention",
+"holder": "Guy",
+"event": "Guy cherche à gagner l'oubli par le travail"
+},
+{
+"id": "i301",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c19p018"
+],
+"a": "Morel oublie de tourner le signal",
+"b": "Il est impossible de changer la voie"
+},
+{
+"id": "i308",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c19p018",
+"c19p018"
+],
+"a": "L'aiguilleur amarre le levier de la voie au bras du signal avec une corde",
+"b": "Il n'y aura plus de danger qu'un train arrive sans que le signal soit mis"
+},
+{
+"id": "i313",
+"kind": "status",
+"para": "c19p016",
+"status": "hypothetical",
+"holder": "Morel",
+"event": "Un train siffle à l'aiguille et la voie s'ouvre sans signal"
+}
+]
