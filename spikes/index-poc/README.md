@@ -988,3 +988,13 @@ inconsistencies already in the original (`run18/examiner-notes.md`: smoking, roo
 ages). Knowledge ("who saw what") stays the weakest kind: a row says who saw something,
 but not who was absent, so the judge cannot tell.
 
+**Stable comparison: union, then verify.** The judge passes miss different seeds, so run 18
+took the union of three clean passes (whole table, the table cut in 4 chunks, the group
+pass: 28 distinct candidate pairs, 12 seeds and 2 traps among them) and gave it to one more
+strong call that reads both paragraphs of each candidate in the book
+(`detail-verify-step.md`: real / explained / wrong). Kept as real: **12 of 20 seeds, 0 of 3
+traps, 0 false alarms**, plus 1 inconsistency already in the original (four rooms vs five).
+The verifier dropped both traps (a hair dye the text explains, a dream) and 6 misreadings
+(`run18/flags/candidates.json`, `verdicts.json`). Cost: 5 strong calls in all, the last one
+reading ~2 paragraphs per candidate.
+
