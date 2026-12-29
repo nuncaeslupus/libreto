@@ -1,0 +1,30 @@
+# Book map
+
+Cast: Julie Hellwege; Agnes Elisabeth Hellwege; Marianne; Evelyn Hellwege; Lukas Allm; Wilhelm Craner; Frau Hellwege; Heinrich Craner; Peter Owen; Gesche Margret; Sophie Craner; Hinrich Teetje; Pastor Gottfried Gerlach; Professor Stockmann; Doktor Johannes Stockmann; Frau Allm; Rechtsanwalt Hellwege; Martha Stockmann; Ellinor Grünhagen; Niels; Laura Bassemann; Die alte Nortorf; Rena; Thea Allenbach; Fräulein Meusel; Fräulein Liecke; der alte Gertelmann; Ernst; Frau Klattenberg; Der junge Klattenberg; Lukas' Schwester; der Fremde; Betty; Hermann; Mine; die Gouvernante; die hübsche Französin; der Bahnassistent; Frau Hempel; Lenchen
+
+c01: Der Sarg steht aufgebahrt auf der Diele, umgeben von Kränzen, Licht und Stille. Frau Hellwege ist am Dienstag gestorben, und die vier Töchter sollen das Haus verlassen. Evelyn legt Vergissmeinnicht au
+c02: Das abgedunkelte Zimmer mit Blick auf Kiesweg und Hecke; vom Dorf her klingt die Glocke des Begräbnisses nach, und auf der Diele erwacht das Stimmengewirr. Marianne empört sich über Tante Laura, die b
+c03: Evelyn lernt verstimmt ein Gesangbuchlied, während Julie in Brownings Gedichten liest. Im Gespräch über die Konfirmation erklärt Julie, sie würde ihre Kinder nicht drängen und richte ihr Leben nur nac
+c04: Das Schulhaus, der Garten und die blaue Veranda des Lehrers Lukas Allm werden beschrieben. Dazu kommt seine Vorgeschichte: Er ist aus der Stadt aufs Land gezogen und hat seine Studien aufgegeben, um d
+c05: Craner kommt mit dem Rad zum Hellwege-Haus und wird von Margret eingelassen. Er wird durch die dämmerige Diele in die Wohnstube geführt. In der kühlen Wohnstube betrachtet Craner den Raum, dann tritt 
+c06: Ein Früh-August-Mittag im Garten: rosa Kleid, Himbeeren, Blütenduft und Bienensummen. Marianne spricht von der Röte ihres Blutes, geht ins Haus und kündigt Gesche, die aus der Diele antwortet, ihren A
+c07: Der Erzähler beschreibt den siebenten Ast der breiten Kastanie, einen grünen Laubsaal mit Dämmerlicht und einem bequemen Platz am Stamm. Der Ast ist für eine dünne, nicht allzu große Person gemacht, a
+c08: Im herbstlichen Garten näht Agnes Elisabeth an einem Kleid für Evelyn und denkt, dass Marianne so angegriffen aussieht. Ein Brief von Heinrich Craner wird ihr gebracht, und sie öffnet ihn, nachdem die
+c09: Gottfried Gerlach beschließt im Bett, sich um die verwaisten Hellwege-Schwestern zu kümmern. Beim Waschen bringt er seine Frau Betty dazu, die Schwestern und die Allms zum Abendbrot einzuladen. Bei de
+c10: Der Wind fegt über das Torfmoor, dessen Haufen wie verlassene Städte stehen. Agnes Elisabeth geht allein die Dorfstraße entlang, und der Sturm drängt sich an sie. Agnes Elisabeth läuft Heinrich Craner
+c11: Nach einer frostigen Nacht ist die Schule aus, und die Kinder lärmen vor dem Schulhaus, bevor sie in Gruppen nach Hause ziehen. Das helle Wintertreiben wird aus der Distanz beschrieben. Lukas Allm sit
+c12: Der Erzähler stellt die Regel auf, dass die Einrichtung der Räume mehr über einen Menschen verrät als seine Worte, und führt zum Eßzimmer der Craners über. Das schwer eingerichtete Eßzimmer wirkt feie
+c13: Die Heide schläft unter Nebeln, und die Tage gleichen einander wie die Wolken. Im Dezember fällt der erste Schnee, und man weiß, dass Weihnachten bald ist. Bei Hellweges nähen die Schwestern an Marian
+c14: Der Erzähler reflektiert über den Konfirmationstag als Schwelle vom Kind zum Erwachsenen und über die Gefahr, die Kinderseele zu zerbrechen. Evelyn geht mit Vorurteilen und Misstrauen an diese Zeit he
+c15: Tante Sophie Craner plaudert auf dem Rasen mit dem Schwager des Bräutigams, einem kleinen Bahnassistenten, der sich um weltmännische Haltung bemüht. Er setzt sich auf den Stuhl, den sie ihm mit dem Sc
+c16: Heinrich Craner erhält von seinem Bruder die Nachricht, dass Julie Hellwege am 17. Mai mittags in Berlin eintrifft. Er soll sie abholen und zu ihrer Pension am Nollendorfplatz bringen. Heinrich ist ve
+c17: Julie findet Berlin zunächst enttäuschend, weil ihr das Gedränge fehlt. Im Wagen spricht sie mit Craner über Evelyn und das junge Paar; als sie Agnes Elisabeth allein nennt, verstimmt sich Craner. Jul
+c18: Julie hat ihr Pensionszimmer mit Goldlack, Blumen und Büchern zu ihrem eigenen gemacht. Sie sitzt am geschlossenen Fenster und hält ihr Buch neben die Blumen. Julie merkt, dass ihr Leben in Berlin dem
+c19: Der Erzähler beschreibt die Vorfahren der Stockmanns, Geistliche, deren Glaubenstreue im Pietismus zur leeren Tradition wurde. Die heutige Erziehung hat daraus ein System gemacht, das persönliches Leb
+c20: Beim Abendessen prallen Julie und Johannes mit dem Professor und dem Pastor über Familie, Entsagung und Selbstbehauptung aneinander. Julie besteht darauf, nur aus eigener Erkenntnis entsagen zu dürfen
+c21: Im Dorf beginnt ein besonderes Gerede über Agnes Elisabeth: Sie sei wunderlich, gehe nachts im weißen Kleid umher, besuche den Kirchhof und sei einmal tagelang in Heide und Moor verschwunden. Im Lehre
+c22: Evelyn steht mitten in der großen Welt und sehnt sich nicht zurück nach ihren Träumen, Pfauen und ihrer Verachtung. Sie lebt im Heute und sammelt Schönheiten, wie sie früher Blumen sammelte. Nach dem 
+c23: Agnes Elisabeth beginnt ihren Brief an ihre Schwester Julie. Die Anrede steht allein am Anfang. Agnes entschuldigt ihr langes Schweigen und beschreibt den Garten, die Begonien und den alten Birnbaum, 
+c24: Der Erzähler entwirft eine neue Sittlichkeit der Ehe, die auf gegenseitiger Ehrfurcht und dem Suchen nach der eigenen Seele gründet. Die Ehe darf nicht bloß der Abschluss jugendlicher Streiche sein, u
+c25: Peter und Julie sind täglich zusammen und geben einander, was sie können. Seine Malerei wird durch Julie farbiger, und sie gehen gemeinsam durch neues Land. Der Erzähler stellt fest, dass ihre Liebe s
+c26: Professor Stockmann schreibt Julie, er wolle sie vor dem Fest in einer wichtigen Angelegenheit sprechen, und deutet dabei geheimnisvoll auf Weihnachtsfreude und Demut hin. Julie geht kalt und kl

@@ -1,0 +1,10 @@
+You are an expert editor and literature professor. Read the whole novel in <home>/ix15/book/ (ch01.txt … ch31.txt, paragraphs tagged [cNNpNNN]). Read nothing else.
+Write 24 hard questions a novelist could ask about this book, 4 per level, each answerable from the text:
+- L1 fact: a precise detail (who, what, where, when, how many).
+- L2 link: a cause, a motive, who knew what when, a connection between events in different chapters.
+- L3 scene: about one named chapter or scene: what the POV character wants, what opposes it, what changes, how fast it moves, its tone.
+- L4 arc: how a character, relation or subplot develops across the book.
+- L5 book: theme, structure, tone across the book, where the rhythm slows or speeds, where tension peaks.
+- L6 advice: a craft question ("which chapter most needs a change of pace, and why?", "where does a character drop out too long?"); the reference gives the best answer with evidence.
+Write questions without giving away the answer. For each, a reference answer (3-6 sentences, with chapter/paragraph ids) and 3-5 key points a good answer must contain.
+Write <home>/exam15/questions.json: [{"id": "Q01", "level": "L1", "question": "..."}] and <home>/keys/exam15-key.json: [{"id", "level", "question", "reference", "points": []}]. Questions in English. Check both load with python3. Reply only "ok".

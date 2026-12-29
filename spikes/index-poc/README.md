@@ -742,3 +742,84 @@ final check (reads only the stored index).
   make impossible (a dead person acting, a destroyed thing used) as `unreal`; with that line
   the small model found the dream too (`lies-unreal.json`), and kept "a thousand times" as
   unclear rather than a lie.
+
+### Run 19: the question loop on a second book (French, held out)
+
+Same method as run 18 on *La meilleure part* (31 chapters, 45k words): scene and discourse
+layers by the small model, now four calls of eight chapters each with the book's language
+named (0 % of 3,600 text fields in another language); a new exam of 24 hard questions (L1–L6)
+written by another model that read the book; two answer sets, graded blind against the key.
+
+| Sources | Score /48 | Read per question |
+|--|--|--|
+| Whole book | 48 | ~283k chars |
+| `look.py` loop over the index | 43 | ~11k chars (~4 %) |
+
+Per level the loop lost points only on fine details and secondary points (L1 6/8, L4 6/8,
+L5 7/8); links, scenes and craft advice were 8/8. Same gap as the German book (43 vs 47–48),
+so the result holds on a second book and language. The lost points are omissions, not
+errors: the loop stopped before reaching a detail the index has. Next: a "check the
+reference list" step (each answer lists what it did not look up), or a larger call budget
+for L1/L4. Files: `run19/` (exam key next to the results, never in a work folder during the run).
+
+One overrun: Q11 used 9 calls, one over the budget of 8 (`run19/look-log.jsonl`); it scored
+2/2. Scored as 1/2 the loop would be 42/48; the conclusion does not change.
+
+**Errors in the small model's layers (found by review).** An outside review of `run19/discourse`
+and `run19/scenes` found about 40 wrong records out of ~3,600 fields (~1 %). The files are kept
+exactly as produced, because the scores above were measured on them. The errors share a few
+patterns, worth a fix in the step prompts or a code check:
+
+| Pattern | Example (placeholders) | Count |
+|--|--|--|
+| `a`/`b` swapped in cause, purpose, condition | "A so that B" stored as "B so that A" | ~20 |
+| Wrong subject in a status event | holder X says "I will…", event names Y | ~7 |
+| Hypothetical, plan or wish stored as done | "X could have called" → "X called" | ~6 |
+| Scene question left open after the scene answers it | `open` instead of `closed` | 2 |
+| Paragraph outside every scene span | gap between two scenes | 1 |
+
+Code fixes made here: `layers.py` now counts a short name as the one longer name that starts
+with it (and drops notes in brackets), so main characters are no longer reported "absent";
+the outcome list in `profile.md` counts only the outcome kind, so the chapter table and the
+signals fit in what `look.py profile` returns (6k chars). `run19/profile.md` is regenerated;
+`run18/profile.md` was made before these fixes.
+
+**Self-check before answering** (`run19/exam/ans-look3.txt`). The answerer splits the question
+into its parts and makes one more call for each part not yet backed by a paragraph id. Graded
+blind side by side with the first loop: 45/48 vs 43/48 (L4 8 vs 6, L5 8 vs 7, L1 6 vs 7),
+reading ~14k chars per question instead of ~11k. A small gain, inside the ±4 grader variance
+seen before, so keep it as cheap and likely useful, not proven.
+
+### Top layer: the whole book on one page (`book-step.md`)
+
+First "fractal" upper layer: one small-model call reads only the layers below (profile,
+scenes, story, issues; never the book) and writes `book.md`, about 12k characters: premise,
+themes, character arcs, subplots with gaps, structure and time, pace and tension, tone,
+motifs, craft notes. Test: the 12 arc, book and craft questions (L4–L6) of both exams,
+answered from `book.md` plus the chapter map only (~18k chars for all twelve), graded blind
+with the loop and the whole-book answers (`run18/top/`, `run19/top/`).
+
+| Book | Top page only | Loop | Whole book |
+|--|--|--|--|
+| German (run 18) | 18/24 | 21/24 | 24/24 |
+| French (run 19) | 14/24 | 23/24 | 23/24 |
+
+The page alone gives partial answers, never empty ones: it names the right arcs and
+stretches but loses the specific turns and images (and once confused two characters), and
+its craft advice rests on index scores rather than evidence. So the top layer is a cheap
+first answer and the starting point for the loop, not a replacement for it. Better pages
+need the large model or more room per arc; worth testing as "start the loop from book.md".
+
+**Loop that starts from the top page.** `look.py` got a `book [SECTION]` call, and the
+answerer is told to start arc, book and craft questions there, then check the turns it names
+with the other calls. German book, same 12 questions, graded blind against the earlier loop
+and the whole book (`run18/top/grades16k.json`): loop + page 23/24, loop alone 21/24, whole
+book 24/24, reading ~19k chars per question (the whole book is ~330k). The top page is worth
+keeping: on its own it gives the outline, and as the first step of the loop it closes most of
+the remaining gap on the hardest questions.
+
+**Large model for the top page?** The French page rewritten by the large model
+(`run19/top/book-sonnet.md`), same 12 questions from the page alone, graded blind with the
+small-model page and the whole book: 17/24 vs 16/24 (whole book 24/24). No real gain: the
+limit is how much a 12k-character page can hold about each arc, not who writes it. Keep the
+small model for this layer and let the loop fetch the detail.

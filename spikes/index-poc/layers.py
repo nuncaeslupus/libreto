@@ -101,10 +101,18 @@ def main(work):
             signals.append({"kind": "long calm", "scenes": [ref(x) for x in calm],
                             "what": f"{len(calm)} calm scenes without a turning point"})
         calm = []
+    def bare(n):  # drop notes like "(far off)"
+        return re.sub(r"\s*\(.*?\)", "", n).strip()
+    names = {bare(p) for s in scenes for p in s.get("present", [])}
+    # a short name ("Ann") counts as the one longer name that starts with it ("Ann Lee")
+    full = {}
+    for n in names:
+        longer = [m for m in names if m.startswith(n + " ")]
+        full[n] = longer[0] if len(longer) == 1 else n
     seen = defaultdict(set)
     for s in scenes:
         for p in s.get("present", []):
-            seen[p].add(int(s["chapter"][1:]))
+            seen[full[bare(p)]].add(int(s["chapter"][1:]))
     for who, chs in seen.items():
         chs = sorted(chs)
         gaps = [(a, b) for a, b in zip(chs, chs[1:]) if b - a > 8]
@@ -116,7 +124,7 @@ def main(work):
             "modes": Counter(s.get("mode") for s in scenes).most_common(),
             "pov": Counter(s.get("pov") for s in scenes).most_common(6),
             "tone": Counter(x for s in scenes for x in s.get("tone", [])).most_common(8),
-            "outcomes": Counter(s.get("outcome") for s in scenes if s.get("outcome")).most_common(),
+            "outcomes": Counter(str(s.get("outcome")).split(":")[0].strip() for s in scenes if s.get("outcome")).most_common(),
             "tension_mean": round(st.mean(book_t), 1) if book_t else None,
             "turning_points": [ref(s) for s in scenes if s.get("turning_point")]}
     (w / "layers.json").write_text(json.dumps({"book": book, "chapters": chapters, "scenes": scenes,

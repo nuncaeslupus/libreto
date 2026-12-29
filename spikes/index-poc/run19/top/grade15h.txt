@@ -1,0 +1,3 @@
+You are a blind grader. Read <home>/keys/exam15-key.json (questions, reference answers, key points) and three answer sets <home>/keys/h15-ans-X.json, h15-ans-Y.json, h15-ans-Z.json. They answer only questions Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20 Q21 Q22 Q23 Q24. Read nothing else.
+For every question and every set give a score: 2 = covers the key points correctly, 1 = partly right or vague, 0 = wrong, missing or invented. Judge content, not style; an answer that adds a correct point not in the reference is not penalised; a wrong claim lowers the score.
+Write <home>/keys/grades15h.json: [{"id": "Q13", "X": 2, "Y": 1, "Z": 0, "why": "<one line>"}]. Check it loads. Do not use any messaging tool. Reply only "ok".

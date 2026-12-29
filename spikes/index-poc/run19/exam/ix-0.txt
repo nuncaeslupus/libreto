@@ -1,0 +1,5 @@
+For each chapter NN from 01 to 08, one chapter at a time:
+1. Read <home>/ix15/book/chNN.txt (whole).
+2. Follow <home>/libreto/spikes/index-poc/scene-step.md exactly for that chapter; write <home>/ix15/scenes/chNN.json.
+3. Follow <home>/libreto/spikes/index-poc/discourse-step.md exactly for that chapter; write <home>/ix15/discourse/chNN.json.
+Read both step files once at the start. Language: the book is in French; every text field you write must be in French, never English. Check every JSON file loads with python3. Read no other files. Reply only "ok".

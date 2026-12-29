@@ -1,0 +1,15 @@
+{"chapter": "c27",
+ "scenes": [
+  {"paras": ["c27p001", "c27p038"], "mode": "scene", "pov": "Mawbray",
+   "time": "peu après la visite de Mawbray, après quinze jours de bouderie", "place": "lieu de rendez-vous hors du domicile de madame Hémery (non précisé)", "present": ["Mawbray", "madame Hémery"],
+   "summary": "Mawbray rencontre madame Hémery pour savoir s'ils sont brouillés et où en est leur affaire. Elle affirme toujours avoir ses lettres et lui apprend que Vieuvicq est en disgrâce, mais qu'il les a vus sortir ensemble de la Tour d'Argent. Mawbray décide de se débarrasser de Vieuvicq avant de conclure, et l'alliance reste en suspens.",
+   "goal": "savoir si Hémery garde les lettres et obtenir son silence sans payer d'avance",
+   "conflict": "Hémery réclame des engagements et le menace de la rupture ; Vieuvicq risque de parler",
+   "outcome": "no, and : Mawbray ne récupère pas les lettres, s'engage à peine, et Hémery le met en garde",
+   "value_shift": "alliance entre Mawbray et Hémery : presque conclue → suspendue, menacée",
+   "tension": 4, "pace": "even", "tone": ["tendu", "ironique", "menaçant"],
+   "emotions": [{"who": "Mawbray", "feeling": "méfiance"}, {"who": "Hémery", "feeling": "dépit contenu"}, {"who": "Mawbray", "feeling": "détermination froide"}],
+   "turning_point": true,
+   "open": ["Vieuvicq parlera-t-il de la Tour d'Argent ?", "Hémery a-t-elle livré les lettres à Jeanne ?"],
+   "closed": ["Madame Hémery a-t-elle toujours les lettres ? Oui, elle affirme les avoir."]}
+ ]}
