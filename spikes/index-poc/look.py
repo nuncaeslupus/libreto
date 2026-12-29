@@ -2,6 +2,7 @@
 
 usage: python3 look.py WORK QID map | chapter cNN | person NAME | grep WORD [WORD…] | why WORD… | status WORD… |
                        profile | issues | knowledge NAME |
+                       voice [DEVICE|NAME]  (quoted style samples)
                        book [SECTION]  (top layer: premise, themes, arcs, subplots, structure, pace, tone, motifs, craft notes)
 Each call prints at most 6000 chars and logs (QID, call, chars) to WORK/look-log.jsonl,
 so the cost of a question is the sum of what it read.
@@ -56,6 +57,16 @@ def main(argv):
             out = "\n## ".join(p for p in parts if want in p.split("\n", 1)[0].lower()) or "sections: " + ", ".join(p.split("\n", 1)[0] for p in parts)
         else:
             out = "sections: " + ", ".join(p.split("\n", 1)[0] for p in parts)
+    elif cmd == "voice":  # quoted style samples (voice-step); args filter by device or voice
+        want = " ".join(args).lower()
+        out = []
+        for f in sorted((w / "voice").glob("*.json")):
+            for ch in json.loads(f.read_text(encoding="utf-8")).get("chapters", []):
+                for x in ch.get("samples", []):
+                    line = f"{x.get('para')} {x.get('device')} ({x.get('voice')}): «{x.get('quote')}»"
+                    if want in line.lower():
+                        out.append(line)
+        out = "\n".join(out) or "no voice samples match; devices: free indirect, interior monologue, narrator comment, irony, register shift, idiom, summary jump, image"
     elif cmd == "profile":
         out = (w / "profile.md").read_text(encoding="utf-8")
     elif cmd == "issues":

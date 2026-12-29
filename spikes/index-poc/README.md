@@ -917,3 +917,23 @@ that ends a paragraph after starting in an earlier one), then frozen before the 
 sample was drawn. Largest gains: Spanish 8 → 30 of 30, French 12 → 30, Portuguese 22 → 30.
 Language guessed right on all ten books tried. Files: `typo-test/`. `run18/profile.md` and
 `run19/profile.md` regenerated with it.
+
+### Voice samples layer (`voice-step.md`, `look.py voice`)
+
+The style gap above, closed with a small layer: one small-model call per 8 chapters keeps
+short exact quotes of how the book is told (free indirect, interior monologue, narrator
+comment, irony, register shift, idiom, summary jump, image), each with paragraph id and
+whose voice it is. On the French book: 183 samples in 4 calls, 182 quotes found verbatim in
+the cited paragraph (code check). `look.py voice [DEVICE|NAME]` returns them.
+
+The three voice questions of the craft exam, answered again with the new call and graded
+blind next to the two earlier answer sets (`run19/tone/voice-rerun/`):
+
+| Sources | Voice questions /6 | Read per question |
+|--|--|--|
+| Loop without voice samples | 4 | ~13k chars |
+| Loop with voice samples | 6 | ~18k chars |
+| Whole book | 6 | ~283k chars |
+
+With it the craft exam would be 23/24 for the loop vs 24/24 for the whole book. The
+answer prompt also now starts from `book SECTION` (a bare `book` only lists sections).
