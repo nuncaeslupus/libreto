@@ -1,0 +1,25 @@
+{
+ "flags": [
+  {
+   "a": "c15p081",
+   "b": "c17p068",
+   "what": "La babucha: comprada por Jacobo en el Gran Bazar a un viejo turco vs comprada la víspera de la escena, both story",
+   "sure": false,
+   "group": "~babucha"
+  },
+  {
+   "a": "c15p079",
+   "b": "c17p068",
+   "what": "La babucha: suela limpia y flamante, como si nunca hubiera tocado el suelo, vs suela frotada en el suelo para parecer usada",
+   "sure": true,
+   "group": "~babucha"
+  },
+  {
+   "a": "c15p078",
+   "b": "c17p068",
+   "what": "La babucha: sin perfume, huele a cuero sin adobar y engrudo, vs perfumada para ocultar el olor a zapato nuevo",
+   "sure": false,
+   "group": "~babucha"
+  }
+ ]
+}

@@ -1,0 +1,2196 @@
+{
+ "facts": [
+  {
+   "para": "c10p003",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "da orden de que jamás se compongan los cristales rotos de la mampara del registro",
+   "when": "tras el registro policial",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "Currita",
+   "property": "does",
+   "value": "lee en los periódicos la nota de La España con Honra sobre ella",
+   "when": "antes del lance",
+   "account": "story"
+  },
+  {
+   "para": "c10p006",
+   "entity": "la fiera Albornoz",
+   "property": "does",
+   "value": "dice «¡Lo veremos!» y nombra a Velarde su paladín",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p007",
+   "entity": "Currita",
+   "property": "does",
+   "value": "celebra larga entrevista a solas con Velarde hasta bien entrada la noche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p007",
+   "entity": "Currita",
+   "property": "is at",
+   "value": "en la puerta del boudoir, al despedir a Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p007",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "celebra larga entrevista a solas con Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p008",
+   "entity": "Currita",
+   "property": "does",
+   "value": "propone encargar el almuerzo en Fornos, con écrevisses à la Bordelaise",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p009",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "se detiene en la puerta del salón, vuelve la cabeza y sale lentamente, preocupado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p009",
+   "entity": "Currita",
+   "property": "does",
+   "value": "le hace una cariñosa señal de despedida",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p010",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "camina a pie hacia el palacio de Villamelón y da dos vueltas al jardín circular",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p010",
+   "entity": "Velarde",
+   "property": "is at",
+   "value": "en un banco de la Plaza de Oriente, frente al palacio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p011",
+   "entity": "una rueda de niñas",
+   "property": "does",
+   "value": "canta al lado de Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p011",
+   "entity": "centinelas",
+   "property": "is at",
+   "value": "en sus garitas, a la puerta del palacio, con las armas al brazo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p011",
+   "entity": "grupos de chiquillos",
+   "property": "does",
+   "value": "corren y ríen por los jardines",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p012",
+   "entity": "una rueda de niñas",
+   "property": "does",
+   "value": "canta «Luna, lunera…»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p013",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "dibuja figuras en la arena con su roten",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p013",
+   "entity": "Currita",
+   "property": "does",
+   "value": "exigió a Velarde batirse con el director de La España con Honra",
+   "when": "antes",
+   "account": "story"
+  },
+  {
+   "para": "c10p013",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "advirtió a Currita del ridículo que atraería el duelo",
+   "when": "antes",
+   "account": "story"
+  },
+  {
+   "para": "c10p013",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "debe batirse al amanecer del día siguiente con el director de La España con Honra",
+   "when": "día siguiente",
+   "account": "story"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "traza monigotes en la arena, pensando en el duelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "llegó de su provincia a la corte con un árbol, una teja y una armadura",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "se introduce en los salones de la corte agarrado a las faldas de Currita y a los faldones de Villamelón",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c10p017",
+   "entity": "el marqués de Butrón",
+   "property": "does",
+   "value": "prometió a Velarde un porvenir brillantísimo",
+   "when": "la noche anterior",
+   "account": "story"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Currita",
+   "property": "does",
+   "value": "le promete a Velarde a todas horas su ayuda para entrar en la corte",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c10p018",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "mira el palacio que tiene delante, sentado en el banco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p020",
+   "entity": "muchachote, hijo de la vieja",
+   "property": "does",
+   "value": "insiste a su madre en que coma",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p021",
+   "entity": "muchachote, hijo de la vieja",
+   "property": "does",
+   "value": "toma horchata de chufas con la cuchara en el aguaducho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p021",
+   "entity": "vieja, madre del muchachote",
+   "property": "is at",
+   "value": "sentada a la mesilla de hierro del aguaducho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p021",
+   "entity": "vieja, madre del muchachote",
+   "property": "does",
+   "value": "moja apenas su cuchara y mira a su hijo con plácida sonrisa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p021",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "vuelve la cabeza y ve el aguaducho a su espalda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p022",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "lo estrechó al despedirse, con delirio, como queriendo incrustarlo en su pecho",
+   "when": "hace tres años",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p022",
+   "entity": "hermanitos de Velarde",
+   "property": "does",
+   "value": "lloran en la despedida",
+   "when": "hace tres años",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p023",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "le pide al oído que sea buen cristiano, que rece a la Virgen de Regla y se acuerde de su padre",
+   "when": "hace tres años",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p024",
+   "entity": "madre de Velarde",
+   "property": "is at",
+   "value": "descalza y a medio vestir, de puntillas ante la puerta del cuarto de Velarde, mirando por el ojo de la llave",
+   "when": "madrugada antes de su viaje",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p024",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "cierra las maletas en su cuarto",
+   "when": "madrugada antes de su viaje",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p025",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "pregunta a su madre si tiene algo",
+   "when": "madrugada antes de su viaje",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p026",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "dice que quería verlo otra vez, porque se va mañana",
+   "when": "madrugada antes de su viaje",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p027",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "le vuelve a decir al oído, llorando, que rece a la Virgen de Regla",
+   "when": "madrugada antes de su viaje",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p028",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "repite el ruego de que rece a la Virgen de Regla y sea buen cristiano",
+   "when": "madrugada antes de su viaje",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p029",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "llora con la cabeza entre las manos, con vergüenza de sí mismo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p030",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "siente la necesidad de escribir a su madre y camina a grandes pasos hacia su casa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p030",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "le explicaba el catecismo y se reía de su asombro",
+   "when": "hace veinte años",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p030",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "se asombra de que sólo sean tres los enemigos del alma",
+   "when": "hace veinte años",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p031",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "pregunta asombrado «¿Náa más?», con seis años",
+   "when": "hace veinte años",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p031",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "se ríe de la pregunta de su hijo",
+   "when": "hace veinte años",
+   "account": "recuerdo de Velarde"
+  },
+  {
+   "para": "c10p032",
+   "entity": "Velarde",
+   "property": "is at",
+   "value": "a la mitad de la calle del Arenal, seguido por un muchacho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p032",
+   "entity": "muchacho vendedor de lotería",
+   "property": "does",
+   "value": "le sigue empeñado en venderle un décimo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p033",
+   "entity": "muchacho vendedor de lotería",
+   "property": "does",
+   "value": "grita «¡Mañana se juega!»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p034",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "rechaza por dos veces al muchacho, le da un palo y luego le compra el billete entero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p034",
+   "entity": "Velarde",
+   "property": "is at",
+   "value": "en su cuarto, tras llegar al final de la calle del Príncipe",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p034",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "pone en pie la estampa de la Virgen de Regla y escribe durante dos horas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p034",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "le regaló la estampa de la Virgen de Regla el día de su marcha",
+   "when": "día de su marcha",
+   "account": "story"
+  },
+  {
+   "para": "c10p035",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "borra con tachaduras el nombre de la condesa de Albornoz en su carta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p036",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "escribe a su madre que pasará agosto con ellos y que el 3 de julio irá a confesarse",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p036",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "escribe que el marqués de Butrón le aseguró que no tardaría un año en medrar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p037",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "pide a la Virgen de Regla que le saque bien del duelo de la mañana siguiente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p038",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "echa la carta en el correo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p038",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "se acuesta sin desnudarse del todo para descansar hasta el alba",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p038",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "asistió al baile del marqués de Butrón la noche anterior",
+   "when": "la noche anterior",
+   "account": "story"
+  },
+  {
+   "para": "c10p038",
+   "entity": "madre de Velarde",
+   "property": "is at",
+   "value": "en sueños, lo lleva de la mano al santuario de la Virgen de Regla",
+   "when": "durante el sueño",
+   "account": "sueño de Velarde"
+  },
+  {
+   "para": "c10p039",
+   "entity": "criado de Velarde",
+   "property": "does",
+   "value": "lo sacude por un brazo a las cuatro de la madrugada",
+   "when": "las cuatro de la madrugada",
+   "account": "story"
+  },
+  {
+   "para": "c10p039",
+   "entity": "dos señores",
+   "property": "does",
+   "value": "llegan en un coche y se espantan de que Velarde siga dormido",
+   "when": "madrugada",
+   "account": "story"
+  },
+  {
+   "para": "c10p039",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "se viste apresuradamente, baja y entra en el coche con ellos",
+   "when": "madrugada",
+   "account": "story"
+  },
+  {
+   "para": "c10p039",
+   "entity": "guardia de grandes patillas blancas",
+   "property": "does",
+   "value": "abre la verja del Retiro",
+   "when": "madrugada",
+   "account": "story"
+  },
+  {
+   "para": "c10p039",
+   "entity": "hombrecillo de patillas ralas y gafas de oro",
+   "property": "is at",
+   "value": "en una alameda del Retiro, pálido y tembloroso",
+   "when": "la mañana",
+   "account": "story"
+  },
+  {
+   "para": "c10p039",
+   "entity": "otros dos señores muy serios",
+   "property": "does",
+   "value": "miden el terreno y dan una pistola a cada uno",
+   "when": "la mañana",
+   "account": "story"
+  },
+  {
+   "para": "c10p039",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "se pone frente a frente con el hombrecillo, con una pistola en la mano",
+   "when": "la mañana",
+   "account": "story"
+  },
+  {
+   "para": "c10p039",
+   "entity": "Velarde",
+   "property": "does",
+   "value": "recibe un disparo, da un salto atroz y cae",
+   "when": "la mañana",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "condesa de Mazacán",
+   "property": "does",
+   "value": "se presenta en casa de la Albornoz para darle la noticia de la muerte de Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se inmuta atrozmente al saber la muerte de Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p002",
+   "entity": "la Mazacán",
+   "property": "does",
+   "value": "dice a Currita que todo Madrid habla de la madre de Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se revuelve furiosa contra la Mazacán y se disculpa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "Currita",
+   "property": "does",
+   "value": "grita que ella nada tiene que ver con la muerte de Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p005",
+   "entity": "la Mazacán",
+   "property": "does",
+   "value": "replica que el papel de Dulcinea también tiene sus quiebras",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p006",
+   "entity": "Currita",
+   "property": "does",
+   "value": "insinúa que la Mazacán tiene envidia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p007",
+   "entity": "la Mazacán",
+   "property": "does",
+   "value": "pregunta qué es ello",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p008",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que es la envidia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p009",
+   "entity": "la Mazacán",
+   "property": "does",
+   "value": "pregunta de quién es la envidia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p010",
+   "entity": "Currita",
+   "property": "does",
+   "value": "responde que la envidia es de la Mazacán hacia ella",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p011",
+   "entity": "la Mazacán",
+   "property": "does",
+   "value": "salta hecha una hiena, porque el tiro dio en el blanco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p012",
+   "entity": "la Mazacán",
+   "property": "does",
+   "value": "pregunta indignada si tiene envidia de Currita, la Villamelona",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p013",
+   "entity": "la Mazacán",
+   "property": "does",
+   "value": "se ríe a carcajadas y acentúa las sílabas «Vi…lla…me…lo…na»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p014",
+   "entity": "la Mazacán",
+   "property": "does",
+   "value": "se pelea a voces con Currita y rompe los guantes apretando los puños",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p014",
+   "entity": "Currita",
+   "property": "does",
+   "value": "escupe sus desvergüenzas sin moverse, tiesa en su asiento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p015",
+   "entity": "Isabel Mazacán",
+   "property": "does",
+   "value": "alude a las cartas del artillero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p015",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se marcha atropelladamente y corre en busca de su doncella Kate",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p015",
+   "entity": "Kate",
+   "property": "does",
+   "value": "sube a un coche y entrega a su señora todas las cartas, con el billete de lotería entre ellas",
+   "when": "una hora después",
+   "account": "story"
+  },
+  {
+   "para": "c11p015",
+   "entity": "Currita",
+   "property": "does",
+   "value": "cobra en secreto los 15.000 duros del billete de lotería que llegó entre las cartas",
+   "when": "después",
+   "account": "story"
+  },
+  {
+   "para": "c11p016",
+   "entity": "visitantes de la corte",
+   "property": "does",
+   "value": "desfilan por casa de Currita para darle el pésame",
+   "when": "ese día",
+   "account": "story"
+  },
+  {
+   "para": "c11p016",
+   "entity": "Currita",
+   "property": "is at",
+   "value": "en su casa, pasada de pena y mala de resultas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p017",
+   "entity": "Currita",
+   "property": "does",
+   "value": "baja la voz y confía en secreto a las charlatanas de la corte",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p018",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice en secreto que han depositado 15.000 duros para que la madre cobre la renta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p019",
+   "entity": "Currita",
+   "property": "does",
+   "value": "deposita en el Banco de España los 15.000 duros y escribe a la madre de Velarde dándole el pésame",
+   "when": "antes",
+   "account": "story"
+  },
+  {
+   "para": "c11p020",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se encoge de hombros y queda tan fresca tras terminar la carta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p021",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "prepara las habitaciones del hijo, feliz con la carta de Juanito",
+   "when": "scene",
+   "account": "creencia de la madre por la carta de Juanito"
+  },
+  {
+   "para": "c11p022",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "entra en las habitaciones cerradas del hijo y dispone lo que hará falta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p022",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "baja algo extrañada a recibir al párroco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p022",
+   "entity": "párroco",
+   "property": "does",
+   "value": "corre desolado a casa de la madre para prepararla antes de que otro le dé la noticia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p023",
+   "entity": "párroco",
+   "property": "does",
+   "value": "le dice con rodeos que su hijo está enfermo en Madrid y muy grave",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p024",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "salta de la silla blanca, extrañada e irritada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p025",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "grita que es imposible: «¡Si me escribió ayer!»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p026",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "busca la carta y la pone abierta ante los ojos del párroco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p027",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "dice que el hijo viene por agosto y que no puede morir",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p028",
+   "entity": "tres chicos",
+   "property": "does",
+   "value": "acuden demudados al oír los gritos de su madre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p028",
+   "entity": "dos criadas",
+   "property": "does",
+   "value": "acuden demudadas al oír los gritos de su madre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p028",
+   "entity": "párroco",
+   "property": "does",
+   "value": "toma la carta y comprende por la fecha que se escribió horas antes de la muerte",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p029",
+   "entity": "párroco",
+   "property": "does",
+   "value": "dice que sus noticias son posteriores: apoplejía fulminante y muy grave",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p030",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "clava la mano en el brazo del párroco y le pregunta con los labios blancos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p031",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "pregunta si se ha confesado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p032",
+   "entity": "párroco",
+   "property": "does",
+   "value": "no responde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p032",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "repite la pregunta sacudiéndole el brazo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p033",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "exclama con angustia por el alma de su hijo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p034",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "domina su dolor y da órdenes secas para marchar a Madrid aquel mismo día",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p034",
+   "entity": "Enrique",
+   "property": "does",
+   "value": "viajará con su madre a Madrid",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p034",
+   "entity": "Pedro",
+   "property": "does",
+   "value": "corre al parador a encargar un coche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p034",
+   "entity": "criadas",
+   "property": "does",
+   "value": "salen a disponer las maletas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p034",
+   "entity": "Luisito",
+   "property": "does",
+   "value": "comienza a llorar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p034",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "besa en la frente a Luisito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p035",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "le dice a Luisito que no llore",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p036",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "no derrama una lágrima",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p036",
+   "entity": "párroco",
+   "property": "does",
+   "value": "quiere detenerla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p037",
+   "entity": "párroco",
+   "property": "does",
+   "value": "le dice que no alcanzará el tren",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p038",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "responde que se pone un tren especial",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p039",
+   "entity": "párroco",
+   "property": "does",
+   "value": "le advierte que eso cuesta muy caro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p040",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "dice que tiene diez mil reales en casa y que, si no, se vende todo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p041",
+   "entity": "párroco",
+   "property": "does",
+   "value": "le pide que espere",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p042",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "grita por el alma de su hijo, que morirá solo y sin confesión",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p043",
+   "entity": "Perico",
+   "property": "does",
+   "value": "vuelve demudado, temblándole las manitas, sin haber llegado al parador",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p043",
+   "entity": "Martín Romero",
+   "property": "does",
+   "value": "dijo en el camino que tenía noticias de que Juanito estaba mejor, casi bien del todo",
+   "when": "en el camino",
+   "account": "story"
+  },
+  {
+   "para": "c11p044",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "grita triunfante «¿Lo ve usted?»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p045",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "tiene una explosión de alegría y ríe entrecortando la risa con sollozos sin lágrimas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p046",
+   "entity": "párroco",
+   "property": "does",
+   "value": "desmiente la falsa nueva y le dice que su hijo ha muerto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p047",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "recibe el golpe y se deja caer en una silla, sin voz ni lágrimas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p048",
+   "entity": "párroco",
+   "property": "does",
+   "value": "llora como un niño y procura consolarla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p048",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "escucha con los ojos fijos y enjutos, y al fin rompe a llorar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p048",
+   "entity": "tres chicos",
+   "property": "does",
+   "value": "se arrojan en sus brazos llorando",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p049",
+   "entity": "madre de Velarde",
+   "property": "is at",
+   "value": "en el pueblo, reunida con sus tres hijos cuando llega la carta de Currita",
+   "when": "tres días después",
+   "account": "story"
+  },
+  {
+   "para": "c11p050",
+   "entity": "madre de Velarde",
+   "property": "does",
+   "value": "hace pedazos los resguardos del Banco, los mete en un sobre con la carta y lo devuelve todo a la condesa sin añadir letra",
+   "when": "tres días después",
+   "account": "story"
+  },
+  {
+   "para": "c11p051",
+   "entity": "Currita",
+   "property": "does",
+   "value": "queda estupefacta y se encoge de hombros ante la respuesta",
+   "when": "tres días después",
+   "account": "story"
+  },
+  {
+   "para": "c11p052",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que será alguna vieja rara",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p053",
+   "entity": "Currita",
+   "property": "does",
+   "value": "piensa qué hacer con los 15.000 duros: una fiesta benéfica o un donativo al papa Pío IX",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p054",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "llega muy animada, cerca de las nueve, y urge a Currita a ir al Circo del Príncipe Alfonso",
+   "when": "esa noche",
+   "account": "story"
+  },
+  {
+   "para": "c11p054",
+   "entity": "Miss Jesup",
+   "property": "does",
+   "value": "debuta en el Circo del Príncipe Alfonso",
+   "when": "esa noche",
+   "account": "story"
+  },
+  {
+   "para": "c11p055",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "cuenta que Miss Jesup cantó el rondó de Cereréntola el lunes pasado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p056",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "canta con malísima voz el aria de la Traviata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p057",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "sigue cantando «Sempre libera»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p059",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que no tiene ganas de ópera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p060",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "le reprocha que no salga desde hace tres días",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p061",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que va de luto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p062",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "le dice que lleva cinco días de luto y que Velarde era muy soso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p063",
+   "entity": "Currita",
+   "property": "does",
+   "value": "decide ponerse esa noche medio luto, con un vestido blanco y negro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p064",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "le dice que aproveche la ocasión",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p065",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se levanta para tirar de la campanilla y dar órdenes a Kate",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p066",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se viste en breve tiempo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p066",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "conversa con Currita mientras se viste, ponderando la voz de Miss Jesup",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p066",
+   "entity": "Stagno",
+   "property": "does",
+   "value": "cantó Un ballo in maschera la noche anterior, sobre todo el aria final",
+   "when": "la noche anterior",
+   "account": "story"
+  },
+  {
+   "para": "c11p067",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "pregunta si la madre de Velarde le ha contestado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p068",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que hoy ha tenido carta de la madre de Velarde",
+   "when": "hoy",
+   "account": "story"
+  },
+  {
+   "para": "c11p069",
+   "entity": "Kate",
+   "property": "does",
+   "value": "pregunta si la señora llevará guantes blancos o negros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p070",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta a María qué le parece",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p071",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "dice que los blancos irán bien",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p072",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que caerán mejor los negros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p073",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pide a Kate que traiga un par de cada color",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p074",
+   "entity": "Currita",
+   "property": "does",
+   "value": "cuenta que la madre de Velarde se niega a recibir la pensión",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p075",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "exclama «¡Jesús, mujer, qué rareza!»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p076",
+   "entity": "Currita",
+   "property": "does",
+   "value": "cuenta que la madre le escribe una carta agradecida y dice que nada necesita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p077",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "le dice que mejor para ella",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p078",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que hará el donativo de los 15.000 duros al Padre Santo cuando vaya a Roma en octubre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p079",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "se queda muy edificada y sale con Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p079",
+   "entity": "Currita",
+   "property": "does",
+   "value": "lleva un guante blanco y otro negro y quiere volver a casa a cambiarlos, ya cerca del teatro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p079",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "ríe como una loca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p080",
+   "entity": "María Valdivieso",
+   "property": "does",
+   "value": "le dice que no sea tonta y que se los ponga",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p081",
+   "entity": "Currita",
+   "property": "does",
+   "value": "exclama encantada «¡Pues es verdad!»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p082",
+   "entity": "público del teatro",
+   "property": "does",
+   "value": "luce trajes de dos colores y guantes distintos la noche siguiente",
+   "when": "noche siguiente",
+   "account": "story"
+  },
+  {
+   "para": "c11p083",
+   "entity": "Miss Jesup",
+   "property": "does",
+   "value": "alcanza una ovación ruidosísima en su debut",
+   "when": "esa noche",
+   "account": "story"
+  },
+  {
+   "para": "c11p083",
+   "entity": "Miss Jesup",
+   "property": "does",
+   "value": "estornuda con estrépito al final del último acto, pillada por una racha de viento",
+   "when": "final del último acto",
+   "account": "story"
+  },
+  {
+   "para": "c11p083",
+   "entity": "Alfredo",
+   "property": "does",
+   "value": "entona el último terceto con su padre y el doctor",
+   "when": "final del último acto",
+   "account": "story"
+  },
+  {
+   "para": "c11p083",
+   "entity": "heroína de la ópera",
+   "property": "is at",
+   "value": "acabada de expirar en la escena",
+   "when": "final del último acto",
+   "account": "story"
+  },
+  {
+   "para": "c11p085",
+   "entity": "Currita",
+   "property": "does",
+   "value": "respira tranquila: la cola que temía queda cortada",
+   "when": "después",
+   "account": "story"
+  },
+  {
+   "para": "c11p089",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "prepara con grande afán las fotografías para los grabados de la Revista Ilustrada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "Un hombre de unos treinta años",
+   "property": "does",
+   "value": "salta el primero de un sleeping-car y atraviesa el andén hacia el carrefour",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "viajeros del expreso",
+   "property": "does",
+   "value": "llegan a París hambrientos y malhumorados, con cuatro horas de retraso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p002",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "hace señal a un coche de alquiler",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p002",
+   "entity": "cochero",
+   "property": "does",
+   "value": "acude presuroso y mide de pies a cabeza al viajero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p003",
+   "entity": "cochero",
+   "property": "does",
+   "value": "queda satisfecho al ver la cinta de condecoración en el ojal del viajero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p004",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "pone el pie en el estribo y habla en francés",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p005",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "pide al cochero: Grand Hôtel, Boulevard des Capucins",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p006",
+   "entity": "el viajero",
+   "property": "is at",
+   "value": "en el coche, que arranca dando tumbos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p007",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "revisa los papeles de la bolsa de viaje",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p010",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "da vueltas al cartapacio sellado y trata de verlo al trasluz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p011",
+   "entity": "el viajero",
+   "property": "is at",
+   "value": "en el coche, cruzando el bulevar del Temple, sin mirar París",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p012",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "hace cuentas en su carterita de piel de Rusia: esperanzas y realidades",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p013",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "sigue calculando y traza una raya: una deuda de 150.000 duros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p015",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "rompe la punta del lápiz entre los dientes y aparta los ojos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "el viajero",
+   "property": "is at",
+   "value": "en el coche, en la Plaza de la Concordia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p018",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "busca con la vista la terraza del Petit-Club",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p019",
+   "entity": "socios del Petit-Club",
+   "property": "does",
+   "value": "fuman y conversan bajo el pabellón de dril",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p019",
+   "entity": "dos o tres jóvenes",
+   "property": "does",
+   "value": "miran desfilar los carruajes, echados de bruces en la balaustrada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p019",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "se quita el sombrero para saludar el pabellón del Círculo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p021",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "se descubre, con la cabeza al aire, y saluda el pabellón del Baby",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p027",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "paga con esplendidez al cochero y sube las gradas del Grand Hôtel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p027",
+   "entity": "viejo de grandes patillas blancas",
+   "property": "does",
+   "value": "se dirige a la calle arrastrando los pies",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p028",
+   "entity": "el viajero",
+   "property": "does",
+   "value": "se vuelve para evitar el encuentro y entra en el bureau de réception",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p028",
+   "entity": "viejo de grandes patillas blancas",
+   "property": "does",
+   "value": "alcanza al fugitivo y le grita en castellano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p029",
+   "entity": "viejo de grandes patillas blancas",
+   "property": "does",
+   "value": "le pregunta si huye de él, pues trae dinero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p030",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se vuelve sorprendido y alborozado y le estrecha ambas manos a Diógenes, preguntándole «¿Tú aquí?»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p031",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "sacude la gran cabeza, da palmadas en la espalda a Jacobo y sentencia un refrán",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p032",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "recita el refrán sobre el hombre que nace pobre y el frío",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p033",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "grita riendo que es falso, que no ha nacido pobre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p034",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "dice que no lo es de nacimiento, sino por enfermedad",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p035",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "le propone juntarse: el constipado de uno cura el del otro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p036",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "pregunta a Jacobo qué ha hecho en Constantinopla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p037",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "levanta su exiguo equipaje a la altura de las narices de Diógenes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p038",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice en latín que toda su riqueza va con él",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p039",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "lo llama honrado plenipotenciario y farsante, y supone que dejó el botín en la estación",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p040",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que viene de Génova y pregunta qué hace Diógenes allí",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p041",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "cuenta que anoche una sota le desplumó de cinco mil francos",
+   "when": "anoche",
+   "account": "story"
+  },
+  {
+   "para": "c12p042",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se extraña de que dure la afición al juego",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p043",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "le invita a pasar por el Petit-Club, donde se juega gordo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p043",
+   "entity": "Ponoski",
+   "property": "does",
+   "value": "hizo anoche un copo de dos mil luises en el Petit-Club",
+   "when": "anoche",
+   "account": "story"
+  },
+  {
+   "para": "c12p044",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta por Ponoski y dice que se va mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p045",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "pregunta adónde va mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p046",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que va a Madrid",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p047",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "pregunta si le van a pegar un balazo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p048",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta si se reparte eso por allí",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p049",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "le informa de que Amadeo se ha marchado a Lisboa",
+   "when": "hoy por la mañana",
+   "account": "story"
+  },
+  {
+   "para": "c12p049",
+   "entity": "Amadeo",
+   "property": "does",
+   "value": "se marcha a Lisboa diciendo «Ahí queda eso»",
+   "when": "hoy por la mañana",
+   "account": "story"
+  },
+  {
+   "para": "c12p050",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "queda estupefacto y coge a Diógenes por un brazo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p051",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "exclama que eso es imposible",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "dice que el italiano presentó ayer su renuncia a las Cortes y hoy salió para Lisboa",
+   "when": "ayer y hoy",
+   "account": "story"
+  },
+  {
+   "para": "c12p053",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "sube con Jacobo las gradas hacia la terraza del Grand Hôtel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p053",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "sube con Diógenes las gradas hacia la terraza del Grand Hôtel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p054",
+   "entity": "Juanito Velarde",
+   "property": "does",
+   "value": "fuma tranquilo entre los gomosos y saluda a las damas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p054",
+   "entity": "damas, gomosos y políticos de la terraza",
+   "property": "is at",
+   "value": "en la terraza del Grand Hôtel, hablando en castellano a gritos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p055",
+   "entity": "damas, gomosos y políticos de la terraza",
+   "property": "does",
+   "value": "discuten las noticias de España y hacen pronósticos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p056",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "ha ido al pasaje Jouffroy en busca de noticias y aún no ha vuelto",
+   "when": "antes",
+   "account": "story"
+  },
+  {
+   "para": "c12p056",
+   "entity": "general Pastor",
+   "property": "does",
+   "value": "ha sido llamado con urgencia al palacio Basilewsky",
+   "when": "antes",
+   "account": "story"
+  },
+  {
+   "para": "c12p056",
+   "entity": "Cánovas del Castillo",
+   "property": "does",
+   "value": "ha sido llamado con urgencia al palacio Basilewsky",
+   "when": "antes",
+   "account": "story"
+  },
+  {
+   "para": "c12p056",
+   "entity": "la reina destronada",
+   "property": "does",
+   "value": "ha llamado con urgencia al general Pastor y a Cánovas al palacio Basilewsky",
+   "when": "antes",
+   "account": "story"
+  },
+  {
+   "para": "c12p057",
+   "entity": "Currita Albornoz",
+   "property": "is at",
+   "value": "sentada en un banco de hierro, a la derecha de la última puerta del salón de lectura",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p057",
+   "entity": "duquesa de Bara",
+   "property": "is at",
+   "value": "sentada en un banco de hierro junto a Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p057",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "perora con vehemencia ante un grupo de hombres, proponiendo empuñar las armas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p058",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "propone que la colonia madrileña eche al embajador a la calle y proclame rey a Alfonso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p059",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "tira de los botones del chaleco de los caballeros y los llama indecentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p059",
+   "entity": "caballeros del grupo",
+   "property": "does",
+   "value": "se ríen oyendo a Leopoldina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p059",
+   "entity": "Miss Walker",
+   "property": "does",
+   "value": "pasea los boulevards con calzones zuavos y chambergo, como médica del Serrallo de Túnez",
+   "when": "aquellos días",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "llega a la terraza y el concurso le recibe con mala impresión",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "formó parte de la Revolución de 1868 junto a Prim, fue diputado en las Constituyentes del 69 y luego ministro plenipotenciario en Constantinopla",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c12p061",
+   "entity": "presentes en la terraza",
+   "property": "does",
+   "value": "reciben a Jacobo con despreciativo recelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p062",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se cerciora de la verdad de las noticias de Diógenes, sin dejar ver su inquietud",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p062",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "viajó desde Constantinopla por Turín, Florencia, Génova, Bordighera, Niza y Mónaco, y llegó hoy en tren",
+   "when": "dos meses antes",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Currita",
+   "property": "does",
+   "value": "mira atentamente desde su asiento al apuesto viajero, su héroe Byron",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "does",
+   "value": "se casó hace doce años con la marquesa de Sabadell",
+   "when": "hace doce años",
+   "account": "story"
+  },
+  {
+   "para": "c12p064",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "pregunta si ha visto a Jacobo Téllez y dice que es un indecente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p065",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "responde con una paparrucha, mirándole con desprecio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p065",
+   "entity": "señoras",
+   "property": "does",
+   "value": "se echan a reír",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p066",
+   "entity": "Currita",
+   "property": "does",
+   "value": "exclama admirada que parece Byron en persona",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p067",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se levanta vivamente para ir a su encuentro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p067",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "la detiene bruscamente por el vestido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p068",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que es su primo y que no puede desairar a un pariente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p069",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se acerca al grupo y besa la mano a la duquesa y a Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p069",
+   "entity": "Currita",
+   "property": "does",
+   "value": "le hace sitio a su lado en el banco de hierro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p069",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se separó de su mujer hace dos años",
+   "when": "hace dos años",
+   "account": "story"
+  },
+  {
+   "para": "c12p070",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "vuelve del pasaje Jouffroy cargado de noticias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p070",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "corre al encuentro de tío Frasquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p070",
+   "entity": "Currita",
+   "property": "does",
+   "value": "le detiene a Jacobo por el brazo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p071",
+   "entity": "Currita",
+   "property": "does",
+   "value": "le pregunta si se verán y dice que quiere presentarle a Fernandito; viven en el segundo piso, número 120",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p072",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "se inclina al oído de Leopoldina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p073",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "dice que Currita quiere presentar a Jacobo a Fernandito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p074",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "hace una mueca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p075",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "replica «¿verde y con asa?»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p076",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "concluye «¡Alcarraza!»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p077",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "se echa a reír con inocente regocijo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p077",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "se echa a reír con la duquesa",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

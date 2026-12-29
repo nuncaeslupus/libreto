@@ -1,0 +1,1956 @@
+{
+ "facts": [
+  {
+   "para": "c13p001",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "entra con prisa en la terraza, acicalado y bailando sobre las puntas de los pies",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p003",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "asistió a la boda de la reina de Inglaterra como acompañante del enviado de España, y presenció la de su sobrina Eugenia de Guzmán",
+   "when": "1840 y 1853",
+   "account": "story"
+  },
+  {
+   "para": "c13p005",
+   "entity": "tío Frasquito",
+   "property": "is at",
+   "value": "vuelve del pasaje Jouffroy para confirmar la abdicación del duque de Aosta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p006",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "colecciona sellos diplomáticos, borda en tapicería y toca desastrosamente la flauta",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c13p007",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "persigue y acosa al tío Frasquito por estrados y salones con abrazos y besos intempestivos",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c13p007",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se refugia entre las faldas de las damas",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c13p009",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "entra en la terraza con ademanes de doncella atribulada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p010",
+   "entity": "don Amadeo",
+   "property": "does",
+   "value": "ha huido a Lisboa con su familia",
+   "when": "reciente",
+   "account": "noticia telegráfica"
+  },
+  {
+   "para": "c13p011",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "exclama '¡De la República española!' quitándose el sombrero con burla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p012",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "lee en su carterita los nombres de los nuevos ministros, con risas despectivas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p012",
+   "entity": "Figueras",
+   "property": "does",
+   "value": "figura en la lista de nuevos ministros",
+   "when": "reciente",
+   "account": "lista del telégrafo que lee tío Frasquito"
+  },
+  {
+   "para": "c13p012",
+   "entity": "Castelar",
+   "property": "does",
+   "value": "figura en la lista de nuevos ministros",
+   "when": "reciente",
+   "account": "lista del telégrafo que lee tío Frasquito"
+  },
+  {
+   "para": "c13p012",
+   "entity": "Pi y Margall",
+   "property": "does",
+   "value": "figura en la lista de nuevos ministros",
+   "when": "reciente",
+   "account": "lista del telégrafo que lee tío Frasquito"
+  },
+  {
+   "para": "c13p012",
+   "entity": "Salmerones (Nicolás)",
+   "property": "does",
+   "value": "figura en la lista de nuevos ministros",
+   "when": "reciente",
+   "account": "lista del telégrafo que lee tío Frasquito"
+  },
+  {
+   "para": "c13p012",
+   "entity": "Salmerones (Paquito)",
+   "property": "does",
+   "value": "figura en la lista de nuevos ministros",
+   "when": "reciente",
+   "account": "lista del telégrafo que lee tío Frasquito"
+  },
+  {
+   "para": "c13p012",
+   "entity": "Córdoba",
+   "property": "does",
+   "value": "figura en la lista de nuevos ministros",
+   "when": "reciente",
+   "account": "lista del telégrafo que lee tío Frasquito"
+  },
+  {
+   "para": "c13p014",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "exclama los nombres con erres guturales y recuerda a Fernandito Córdoba de los saraos de la Benavente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p014",
+   "entity": "Fernando VII",
+   "property": "does",
+   "value": "envió a Córdoba a Portugal con su hermano Luis, detrás del infante don Carlos",
+   "when": "pasado",
+   "account": "recuerdo de tío Frasquito"
+  },
+  {
+   "para": "c13p015",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "enumera los ministros restantes sin caer en la cuenta de la contradicción de fechas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p015",
+   "entity": "Echegaray",
+   "property": "does",
+   "value": "figura en la lista de nuevos ministros",
+   "when": "reciente",
+   "account": "lista del telégrafo que lee tío Frasquito"
+  },
+  {
+   "para": "c13p015",
+   "entity": "Beranger",
+   "property": "does",
+   "value": "figura en la lista de nuevos ministros",
+   "when": "reciente",
+   "account": "lista del telégrafo que lee tío Frasquito"
+  },
+  {
+   "para": "c13p015",
+   "entity": "Becerra",
+   "property": "does",
+   "value": "figura en la lista de nuevos ministros",
+   "when": "reciente",
+   "account": "lista del telégrafo que lee tío Frasquito"
+  },
+  {
+   "para": "c13p019",
+   "entity": "Currita",
+   "property": "does",
+   "value": "exclama '¡Qué delicia!' y pregunta si no les echó un discursito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p023",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "dice que, en cuanto cuelgue un jamón en la puerta, tendrá allí a Madrid entero, y que Curra irá la primera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p023",
+   "entity": "Currita",
+   "property": "is at",
+   "value": "en la terraza, aludida por Diógenes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p024",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se escurre disimuladamente soltando la noticia de la entrada de don Carlos en España",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p024",
+   "entity": "don Carlos",
+   "property": "does",
+   "value": "ha entrado en España por Zugarramurdi",
+   "when": "reciente",
+   "account": "noticia telegráfica"
+  },
+  {
+   "para": "c13p025",
+   "entity": "general Pastor",
+   "property": "does",
+   "value": "vuelve del palacio Basilewsky tras conferenciar con la reina y llega a confortar los ánimos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p025",
+   "entity": "Baltasar",
+   "property": "does",
+   "value": "abre paso al general Pastor como portero del hotel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p026",
+   "entity": "general Pastor",
+   "property": "does",
+   "value": "entra radiante y da cuenta a la condesa de Albornoz y a la duquesa de Bara de un encargo de la reina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p026",
+   "entity": "condesa de Albornoz",
+   "property": "does",
+   "value": "recibe de Pastor el encargo de acompañarle a la misa del día siguiente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p026",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "recibe de Pastor el encargo de acompañarle a la misa del día siguiente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p027",
+   "entity": "general Pastor",
+   "property": "does",
+   "value": "confirma las noticias y anuncia la Restauración y la intervención de las potencias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p027",
+   "entity": "Thiers",
+   "property": "does",
+   "value": "se niega a reconocer la nueva República",
+   "when": "reciente",
+   "account": "según lo que cuenta Pastor"
+  },
+  {
+   "para": "c13p028",
+   "entity": "míster Harrilin",
+   "property": "does",
+   "value": "reconoce la República en nombre de su Gobierno y pronuncia un discurso en la Presidencia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p029",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "protesta airada contra Harrilin",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p030",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "grita '¡Tu dixisti!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p031",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "insiste en que dirá cuatro palabras a Harrilin",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p033",
+   "entity": "Currita",
+   "property": "does",
+   "value": "bromea sobre la Jarretière y el suegro de Harrilin",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p035",
+   "entity": "Gorito Sardona",
+   "property": "does",
+   "value": "llega muy conmovido y anuncia la llegada de la señora de López Moreno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p035",
+   "entity": "la señora de López Moreno",
+   "property": "is at",
+   "value": "se apea en el Grand Hôtel, llegando de Madrid",
+   "when": "scene",
+   "account": "anuncio de Gorito Sardona"
+  },
+  {
+   "para": "c13p036",
+   "entity": "Gorito Sardona",
+   "property": "does",
+   "value": "dice que trae una oreja colgando y se tira de la suya",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p037",
+   "entity": "la duquesa de Bara",
+   "property": "does",
+   "value": "quiere escurrirse por la sala de lectura y se topa en el patio con la López Moreno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p037",
+   "entity": "la López Moreno",
+   "property": "is at",
+   "value": "llega al patio pálida y abatida, con el lóbulo de la oreja izquierda ensangrentado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p037",
+   "entity": "Lucy, hija de la López Moreno",
+   "property": "is at",
+   "value": "en el patio, con su madre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p038",
+   "entity": "la duquesa de Bara",
+   "property": "does",
+   "value": "sale al encuentro de la López Moreno con gran cariño",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p039",
+   "entity": "la duquesa de Bara",
+   "property": "does",
+   "value": "le reprocha a Ramona que no la haya avisado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p040",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "responde alarmada que casi la asesinan en el camino y que es un milagro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p041",
+   "entity": "la duquesa de Bara",
+   "property": "does",
+   "value": "exclama '¡Qué horror!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p042",
+   "entity": "la duquesa de Bara",
+   "property": "does",
+   "value": "mira en torno con la esperanza de que no le haya tocado el prodigio al marido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p043",
+   "entity": "la duquesa de Bara",
+   "property": "does",
+   "value": "pregunta dónde está el marido y si no viene",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p044",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "contesta con gesto de espanto, sin enternecerse",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p045",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "dice que el marido está en Matapuerca, si es que vive",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p045",
+   "entity": "López Moreno (marido)",
+   "property": "is at",
+   "value": "en Matapuerca, quizá con vida",
+   "when": "scene",
+   "account": "palabras de la López Moreno"
+  },
+  {
+   "para": "c13p046",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "se burla: 'Será en Matapuerco'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p047",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "replica que es en Matapuerca, sin entender la pulla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p048",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "comienza el relato de sus infortunios ante los españoles reunidos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p049",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "dice que se alegra y que aguarda la trompeta del Juicio Final",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p050",
+   "entity": "la duquesa de Bara",
+   "property": "does",
+   "value": "hace callar a Diógenes de un abanicazo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p050",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "recibe el abanicazo de la duquesa de Bara y calla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p050",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "continúa el relato de su susto: tren de cuarenta y dos coches y descargas en Alsasua",
+   "when": "scene",
+   "account": "relato de la propia López Moreno"
+  },
+  {
+   "para": "c13p051",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "cuenta a Lucy el asalto en el túnel y que le arrancaron una oreja",
+   "when": "scene",
+   "account": "relato de la propia López Moreno"
+  },
+  {
+   "para": "c13p051",
+   "entity": "Lucy, hija de la López Moreno",
+   "property": "is at",
+   "value": "escucha el relato de su madre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p052",
+   "entity": "Gorito Sardona",
+   "property": "does",
+   "value": "añade con su guasona formalidad",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p053",
+   "entity": "Gorito Sardona",
+   "property": "does",
+   "value": "pregunta si pensarían hacer una chuleta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p054",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "replica ofendida que se llevaron un brillante de quinientos duros y que fue el cura Santa Cruz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p054",
+   "entity": "cura Santa Cruz",
+   "property": "does",
+   "value": "sospechoso de haberse llevado el brillante en el túnel",
+   "when": "pasado",
+   "account": "sospecha de la López Moreno"
+  },
+  {
+   "para": "c13p054",
+   "entity": "Paulina, hija de la López Moreno",
+   "property": "does",
+   "value": "todavía tiembla al acordarse del asalto",
+   "when": "ahora",
+   "account": "palabras de la López Moreno"
+  },
+  {
+   "para": "c13p057",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "dice que vio a los carlistas y a don Carlos en un altito, y que un carlista bizco le hizo un gesto con el puño",
+   "when": "scene",
+   "account": "relato de la propia López Moreno"
+  },
+  {
+   "para": "c13p058",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "enarbola su puño con gesto horrible de amenaza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p062",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "replica que lo duda, sin renunciar a la honra de haber sido amenazada por un puño real",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p063",
+   "entity": "general Pastor",
+   "property": "does",
+   "value": "escucha complacidísimo y pregunta por levantamientos socialistas en Andalucía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p064",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "protesta con ira y pregunta si no saben lo de Matapuerca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p065",
+   "entity": "Currita",
+   "property": "does",
+   "value": "interrumpe con impertinencia y pregunta si no podría ser otra cosa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p066",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "describe Matapuerca: una dehesa de más de tres mil aranzadas con veintisiete caseríos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p066",
+   "entity": "López Moreno (marido)",
+   "property": "does",
+   "value": "compró Matapuerca cuando lo de Mendizábal",
+   "when": "pasado",
+   "account": "relato de la propia López Moreno"
+  },
+  {
+   "para": "c13p067",
+   "entity": "Currita",
+   "property": "does",
+   "value": "hace un gesto de resignación pacientísima y pregunta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p068",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta qué ha sucedido en el pequeño reino de Matapuerca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p069",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "cuenta la invasión de la dehesa, con el asesinato del aperador y de tres guardas",
+   "when": "scene",
+   "account": "relato de la propia López Moreno"
+  },
+  {
+   "para": "c13p069",
+   "entity": "López Moreno (marido)",
+   "property": "does",
+   "value": "sale corriendo para Matapuerca",
+   "when": "scene",
+   "account": "palabras de la López Moreno"
+  },
+  {
+   "para": "c13p070",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "exclama '¡Polaina!' y aconseja a doña Ramona tener paciencia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p071",
+   "entity": "la López Moreno",
+   "property": "is at",
+   "value": "iba a contestar muy picada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p071",
+   "entity": "general Pastor",
+   "property": "does",
+   "value": "la contiene frotándose las manos de júbilo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p072",
+   "entity": "general Pastor",
+   "property": "does",
+   "value": "dice que trae excelentes noticias y que la cosa marcha viento en popa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p073",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "exclama estupefacta que le hace gracia lo que dice el general",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p074",
+   "entity": "general Pastor",
+   "property": "does",
+   "value": "pide a doña Ramona que se resigne y le propone ir a Palacio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p075",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "piensa ahogarse de satisfacción",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p075",
+   "entity": "la duquesa de Bara",
+   "property": "does",
+   "value": "se apresura a pagarle con honras y relumbrones y exclama vivamente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p076",
+   "entity": "la duquesa de Bara",
+   "property": "does",
+   "value": "propone llevarla ella misma a Palacio y pedir audiencia para mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p077",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que la reina tendrá mucho gusto en oírla, porque doña Ramona narra muy bien",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p078",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "da gracias, enternecida, al general y a la duquesa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p079",
+   "entity": "general Pastor",
+   "property": "does",
+   "value": "calcula las sangrías que podrá hacer en las arcas de los López Moreno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p080",
+   "entity": "Currita",
+   "property": "does",
+   "value": "no pierde de vista a Jacobo y lo busca en la sala de lectura y en el patio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p080",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "escucha atentamente y luego sube a su cuarto a tomarse un vaso de leche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p081",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "sube la escalera dando el brazo a su sobrina espuria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p081",
+   "entity": "la López Moreno",
+   "property": "does",
+   "value": "se detiene en cada peldaño ponderando su susto, su dehesa y el dolor de su oreja",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p006",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "a los quince dirigía cotillones en la corte; a los veinte hacía gala de aventuras en el Veloz Club; a los veinticinco derrochaba los millones de su mujer",
+   "when": "entre los 15 y los 25 años",
+   "account": "story"
+  },
+  {
+   "para": "c14p007",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "a los treinta se arrastra por los rincones de lo terreno buscando placeres, con su casa arruinada",
+   "when": "a los 30 años",
+   "account": "story"
+  },
+  {
+   "para": "c14p008",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se hace político por curiosidad, aburrimiento y dinero",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c14p008",
+   "entity": "Garibaldi",
+   "property": "does",
+   "value": "le inicia en las logias de Milán",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c14p008",
+   "entity": "Prim",
+   "property": "does",
+   "value": "le introduce en Inglaterra en el complot contra el trono",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c14p009",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se ríe de las multitudes que lo llevan en hombros y corre a lavarse al separarse de ellas",
+   "when": "tras la Revolución",
+   "account": "story"
+  },
+  {
+   "para": "c14p011",
+   "entity": "Prim",
+   "property": "does",
+   "value": "es asesinado de un trabucazo en la calle del Turco",
+   "when": "27 de diciembre",
+   "account": "story"
+  },
+  {
+   "para": "c14p011",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "desaparece súbitamente de la corte a la misma hora del atentado",
+   "when": "27 de diciembre",
+   "account": "story"
+  },
+  {
+   "para": "c14p012",
+   "entity": "Prim",
+   "property": "does",
+   "value": "muere el día 30, llevándose la clave del misterio",
+   "when": "30 de diciembre",
+   "account": "story"
+  },
+  {
+   "para": "c14p012",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "es nombrado ministro en Constantinopla y escribe al presidente del Consejo que sus ilusiones están en Oriente",
+   "when": "tres meses después",
+   "account": "Gaceta y carta del propio Jacobo"
+  },
+  {
+   "para": "c14p014",
+   "entity": "Sarahí",
+   "property": "does",
+   "value": "no se asoma a su celosía y la puerta de su quiosco permanece cerrada",
+   "when": "la mañana siguiente",
+   "account": "rumor del palacio"
+  },
+  {
+   "para": "c14p017",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "sale de Constantinopla con gran urgencia, con una pequeña maleta de mano",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c14p017",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "is at",
+   "value": "llega al Grand Hôtel tras merodear dos meses por logias y garitos de Italia",
+   "when": "llegada",
+   "account": "story"
+  },
+  {
+   "para": "c14p018",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "is at",
+   "value": "en el cuarto piso del Grand Hôtel, en una habitación de doce francos diarios",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p019",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "devora los periódicos españoles y franceses a la luz de un candelabro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p020",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "arroja los periódicos, aprieta los puños y se hunde en la poltrona",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p021",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "se levanta de golpe y se ve reflejado en el espejo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p022",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "descorre la cortina y se dirige a la cómoda de nogal",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p023",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "saca el gran cartapacio y lo pone sobre un velador",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p024",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "echa la llave por dentro y caldea una hojilla en la chimenea",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p025",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "vacila un momento, presta oído y se decide",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p026",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "abre el lacre del cartapacio con la hojilla caldeada, sin romperlo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p027",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "registra el cartapacio: una carta en italiano y dos sobres sellados con la masonería",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p027",
+   "entity": "Vittorio Emmanuele",
+   "property": "does",
+   "value": "firma la carta en italiano hallada en el cartapacio",
+   "when": "pasado",
+   "account": "carta encontrada por Jacobo"
+  },
+  {
+   "para": "c14p028",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "abre los sellos de ambos sobres y lee el pliego de artículos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p029",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "lee con atención y sonríe al llegar a los artículos que nombran al marqués de Sabadell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p030",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "exclama '¡Ah, pillo!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p031",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "abre el último paquete y salta al ver un nombre escrito en un tercer sobre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p032",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "queda estupefacto, revuelve los papeles y mira hacia la puerta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p034",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "lo lee todo, se hunde las manos en el cabello y aprieta los papeles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p035",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "mira en torno con desconfianza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p036",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "pasea, gesticula ante el espejo y estruja gotas de cera de las bujías",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p037",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "apaga las bujías de un soplo y abre la ventana de par en par",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p038",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "duda entre devolver los documentos o quedárselos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p040",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "recuerda temblando la palabra 'Neckan' y piensa en la venganza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p042",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "sale a la calle, recorre bulevares y calles y vuelve al hotel dos horas después",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p044",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "does",
+   "value": "sube renqueando la escalera envuelto en un gabán de mackintosh",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p045",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "sube para alcanzar al viejo y luego entra en su aposento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p045",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "does",
+   "value": "esconde algo en el bolsillo y entra en el cuarto contiguo al de Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p046",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "se acerca de puntillas a la puertecita y escucha",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p046",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "does",
+   "value": "echa un fósforo, cierra con llave la puerta del corredor y se acerca a la puertecita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p047",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "saca del bolsillo un revólver de seis tiros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p049",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "vuelve a acercarse con el revólver montado y el oído atento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p049",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "does",
+   "value": "se aleja con pasitos y tose con tos asmática",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p050",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "does",
+   "value": "frota algo con rapidez sobre una superficie metálica o marmórea",
+   "when": "scene",
+   "account": "suposición de Jacobo"
+  },
+  {
+   "para": "c14p052",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "does",
+   "value": "va y viene junto a la puerta, luego se deja caer sobre un colchón y bosteza",
+   "when": "a la una",
+   "account": "story"
+  },
+  {
+   "para": "c14p054",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "pone el revólver sobre la mesa y vuelve a la lectura de los papeles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p055",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "salta azorado y empuña el revólver",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p055",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "does",
+   "value": "da un salto, golpea la puerta y pide socorro en castellano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p056",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "does",
+   "value": "vuelve a pedir auxilio, esta vez en francés",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p057",
+   "entity": "viejo del gabán de mackintosh",
+   "property": "does",
+   "value": "grita '¡Au secours!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p001",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "vuelve de mal humor al Grand Hôtel tras aguantar dos horas en el Círculo de la Unión",
+   "when": "aquella noche",
+   "account": "story"
+  },
+  {
+   "para": "c15p002",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "suele quejarse de dolor de muelas y muestra su dentadura",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c15p003",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se lamenta de dolores con una dentadura sana, sin confesar que la causa es una muela rezagada",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c15p004",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "apresura el paso, mira a todas partes y se saca la dentadura en la escalera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p005",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "apresura el paso al llegar al segundo piso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p005",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "sube de dos en dos la escalera para alcanzarle",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p006",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "esconde la cara en el cuello de pieles, guarda la dentadura y corre a la puerta de su cuarto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p007",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "exclama '¡Perrrverrsa suerrte!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p008",
+   "entity": "Jacobo, marqués de Sabadell",
+   "property": "does",
+   "value": "se detiene ante la puerta del cuarto vecino y lo mira de hito en hito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p009",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "piensa que mañana sabrá todo París que no tiene dientes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p010",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "entra atropelladamente, enciende la luz y asegura por dentro la puertecilla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p011",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "oye ruidos extraños tras el tabique y se tranquiliza al no ver rendijas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p011",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "hace ruidos extraños al otro lado del tabique",
+   "when": "scene",
+   "account": "lo percibe tío Frasquito"
+  },
+  {
+   "para": "c15p012",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "toma buchadas de elixir y limpia la dentadura con un cepillo de mango de plata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p013",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "explora de nuevo la puertecilla y tararea 'Las Hijas de Eva'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p015",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se quita la peluca y se pone un gorro de dormir con borla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p016",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "tarda media hora en desarmarse y se deja caer en la cama",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p017",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "lee una novela del vizconde d'Arlincourt, cabecea y se inclina a recoger el libro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p018",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se incorpora alarmado por un olor a trapo quemado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p019",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "busca el origen del olor bajo la almohada, entre las mantas y en la fosforera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p020",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "salta de la cama y corre a la chimenea",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p021",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "exclama '¡Cosa más singular!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p022",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "corre a la puerta, a la de comunicación y a la ventana buscando el incendio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p023",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "en camisa, en mitad del aposento, se pregunta qué se quema",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p024",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "ve en el espejo la llamita de su gorro y lanza un grito de espanto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p025",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "toca el timbre eléctrico, pide socorro y aporrea la puerta de Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p026",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "grita '¡Au secours!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p027",
+   "entity": "Jacobo",
+   "property": "is at",
+   "value": "aparece en la puertecilla con el revólver en la mano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p027",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "tiende los brazos hacia Jacobo, irreconocible",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p028",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "grita '¡Jacobo!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p029",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "le da un sopapo en la cabeza y el gorro inflamado rueda por el suelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p031",
+   "entity": "criado de servicio",
+   "property": "does",
+   "value": "llama a la puerta del cuarto, atraído por el timbre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p031",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se viste a toda prisa, se pone la dentadura y se refugia en el cuarto de Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p032",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "pide a Jacobo que conteste para que no lo vean",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p033",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "concibe una idea que le pondría al tío Frasquito atado de pies y manos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p034",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "despide al criado con una alarma infundada, apaga el gorro en la jofaina y vuelve a su cuarto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p034",
+   "entity": "tío Frasquito",
+   "property": "is at",
+   "value": "espera en el cuarto de Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p035",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "examina con aire de aficionado los tres sellos de lacre, arrellanado en la poltrona",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p035",
+   "entity": "Jacobo",
+   "property": "is at",
+   "value": "entra en su cuarto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p037",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "exclama '¡Qué alboroto más necio!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p038",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "intenta quitar importancia a la escena",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p039",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "pregunta qué sellos son y dice que no los conoce",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p040",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "colecciona sellos y días antes pagó doscientos francos por un sello de Yacoub Almanzor",
+   "when": "días antes",
+   "account": "story"
+  },
+  {
+   "para": "c15p041",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que la corona es italiana, sobre la cruz de Saboya, y que tiene uno idéntico de Víctor Manuel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p042",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "no contesta, embarazado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p042",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "da vueltas a los dos sellos verdes y pregunta sin cesar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p043",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "pregunta de quién son y si le sirven",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p044",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "contesta por decir algo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p045",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "le propone adivinar de quién son los sellos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p046",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "reconoce el compás, la escuadra y la ramita de acacia: huele a logia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p047",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se ríe forzadamente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p047",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se entusiasma como aficionado ante una ganga",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p048",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "pide a Jacobo los sellos y dice que se lleva uno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p049",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "tras cuatro horas dudando, decide entregar los sellos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p050",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que se los lleve los tres, encogiéndose de hombros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p052",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "envuelve los sellos con cuidado y se los guarda en el bolsillo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p052",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "lo mira con extraña sonrisa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p053",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "murmura en lengua turca '¡Olsum!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p055",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se levanta y propone pedir un bowl de punch, e insta con cariño a que se quede",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p055",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se excusa alegando lo avanzado de la hora",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p056",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "lo mira extrañado y acepta el ponche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p057",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "empieza sus confidencias entre copas, a media voz",
+   "when": "scene",
+   "account": "confidencia de Jacobo"
+  },
+  {
+   "para": "c15p058",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "da un brinco en el asiento y abre mucho los ojos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p058",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "inclina la cabeza entre las manos y guarda silencio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p059",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "murmura '¡Hombre, hombre... eso es serio!' y le sonsaca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p060",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "supone que será cuestión de faldas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p061",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "replica que en Turquía viene a ser lo mismo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p062",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "refiere de un tirón la historia de la cadina Sarahí",
+   "when": "scene",
+   "account": "relato de Jacobo"
+  },
+  {
+   "para": "c15p062",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "escucha con la boca abierta, encogiéndose en la poltrona",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p063",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "sonríe con triunfo al ver logrado su primer intento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p064",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se levanta, va a la maletilla y arroja sobre el velador una babucha",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p065",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice '¡Único recuerdo de mi idilio de Oriente!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p067",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se queda pasmado y se ve chiquitito junto a Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p068",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "desea pasear la babucha por todos los salones",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p069",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "parece adivinar el deseo del tío Frasquito y se dispone a concederlo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p070",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pide un favor al tío Frasquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p071",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "pregunta '¿Qué?'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p072",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "le pide que se guarde la babucha",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p073",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "protesta '¡Pero, hombre!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p074",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "insiste en que se la lleve y no la vuelva a ver",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p075",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "duda si debe aceptarla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p076",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que es la zapatilla de Ceneréntola y que se la devuelva si encuentra a quien le calce",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p077",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se queda la babucha, encantado, y dice que las mujeres de Turquía no se calzan así",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p078",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se despide de Jacobo, examina la babucha, huele y se disgusta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p079",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "mira la suela limpia y sospecha que Jacobo le ha engañado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p080",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "queda inmóvil mirando la suela y se encoge de hombros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p081",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "corre a dar golpecitos en la puerta de Jacobo y asoma tímidamente la cabeza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p081",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "esconde en el último rincón de la maleta la babucha compañera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p082",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "pide a Jacobo que no diga nada del incendio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p083",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta '¿Y qué es aquello?'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p084",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "le recuerda lo del gorro y del incendio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p085",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que ni siquiera se acordaba",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p086",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que es una tontería y que la gente se ríe de todo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p087",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "le asegura que no contará semejantes sandeces",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p088",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se despide y le pide que golpee el tabique si ocurre algo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p089",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se acuesta satisfecho y, al apagar la luz, tiene un escalofrío y ve en su imaginación al eunuco estrangulado tirándole de las narices",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p090",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se tapa la cabeza con la sábana, aprieta los ojos y se santigua tres veces",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

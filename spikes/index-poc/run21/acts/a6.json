@@ -1,0 +1,2124 @@
+{
+ "facts": [
+  {
+   "para": "c16p001",
+   "entity": "condesa de Albornoz",
+   "property": "does",
+   "value": "tiene la feliz idea de hacer circular su retrato por Europa",
+   "when": "antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c16p002",
+   "entity": "condesa de Albornoz",
+   "property": "does",
+   "value": "ideó hacerse retratar por Bonnat y enviar el cuadro de exposición en exposición",
+   "when": "antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "condesa de Albornoz",
+   "property": "does",
+   "value": "posa tres veces por semana para Bonnat",
+   "when": "desde noviembre",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "condesa de Albornoz",
+   "property": "is at",
+   "value": "en el estudio de Bonnat, en París",
+   "when": "desde noviembre",
+   "account": "story"
+  },
+  {
+   "para": "c16p004",
+   "entity": "Currita",
+   "property": "does",
+   "value": "manda un recado a Bonnat para que no la aguarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p004",
+   "entity": "Currita",
+   "property": "is at",
+   "value": "en su cuarto del Grand Hôtel, vistiéndose de mantilla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p004",
+   "entity": "Kate, la doncella inglesa",
+   "property": "does",
+   "value": "le prende con agujas de oro la mantilla de encajes en la cabeza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p005",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "ha avisado con su doncella que aguarda a Currita para ir al palacio Basilewsky",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p005",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta sin cesar a Kate si el marqués no ha vuelto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p006",
+   "entity": "Kate, la doncella inglesa",
+   "property": "does",
+   "value": "responde que el marqués no ha vuelto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p007",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta a qué hora salió el marqués y cómo ha madrugado tanto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p008",
+   "entity": "Kate, la doncella inglesa",
+   "property": "does",
+   "value": "dice que el marqués no ha salido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p009",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta cómo puede ser eso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p010",
+   "entity": "Kate, la doncella inglesa",
+   "property": "does",
+   "value": "dice que el marqués no ha vuelto desde anoche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p011",
+   "entity": "Currita",
+   "property": "does",
+   "value": "exclama «¡Ya!»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p012",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se arregla un rizo ante el espejo y rechaza el cigarrillo que le ofrece Kate",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p012",
+   "entity": "Kate, la doncella inglesa",
+   "property": "does",
+   "value": "ofrece un cigarrillo a Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p013",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "llega en busca de Currita, cansada de esperar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p014",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "pregunta a Currita qué hace y le avisa de que la reina aguarda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p014",
+   "entity": "Currita",
+   "property": "is at",
+   "value": "en su cuarto, sin salir todavía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p015",
+   "entity": "Beatriz, la duquesa de Bara",
+   "property": "does",
+   "value": "responde a Beatriz que no conoce a la señora: las doce darán sin salir de la cámara",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p016",
+   "entity": "Currita",
+   "property": "does",
+   "value": "observa que la duquesa lleva también mantilla española y exclama muy alborozada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p016",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "completa su toilette de luto con una mantilla española",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p017",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que han tenido la misma idea: «Les grands esprits se rencontrent»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p018",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "dice que para representar a España no cabía otra forma y lamenta no haber pensado en el abanico",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p019",
+   "entity": "Currita",
+   "property": "does",
+   "value": "ofrece a la duquesa un abanico que compró ayer en la Compagnie Lyormaise y propone que Kate le traiga otro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p020",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "siente aminorarse su prisa ante un abanico gratis",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p020",
+   "entity": "Kate, la doncella inglesa",
+   "property": "does",
+   "value": "sale y avisa que el marqués ha vuelto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p021",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pide a la duquesa un momento para despedirse de Fernandito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p022",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "hace un gesto de complacencia ante la ternura conyugal de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p023",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "dice que son un par de tórtolos y que le da envidia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p024",
+   "entity": "Currita",
+   "property": "does",
+   "value": "contesta desde la puerta con tono patético",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p025",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice que es un don del cielo no haber tenido un disgusto en catorce años de matrimonio; habla de sus hijos Lilí y Alfredito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p026",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "llega desaliñado y con olor a vino trasnochado, y se queda turbado ante Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p027",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "dice que ha estado viendo a los antropófagos en el Jardín de las Plantas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p028",
+   "entity": "Currita",
+   "property": "does",
+   "value": "exclama muy alarmada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p029",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta si los antropófagos están sueltos y si muerden",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p030",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "dice que son unos negros cualquiera, y más feos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p031",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "se abrocha el gabán con disimulo para ocultar que visitó a los antropófagos de frac",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p031",
+   "entity": "Currita",
+   "property": "does",
+   "value": "no repara en el disimulo y se apresura a preguntar con ingenuidad",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p032",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pregunta si hizo su encargo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p033",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "pregunta qué encargo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p034",
+   "entity": "Currita",
+   "property": "does",
+   "value": "le recuerda que debía ver a Jacobo Téllez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p035",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "pregunta quién es Jacobo Téllez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p036",
+   "entity": "Currita",
+   "property": "does",
+   "value": "aclara que Jacobo Téllez es Jacobo Sabadell, marido de su prima Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p037",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "dice que creía que se llamaba Benito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p038",
+   "entity": "Currita",
+   "property": "does",
+   "value": "se enfada: le brilla la ira en los ojos y a poco pierde su mansedumbre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p039",
+   "entity": "Currita",
+   "property": "does",
+   "value": "exclama que aunque se llamara Policarpo, no es razón para no hacer lo que le pide",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p040",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "reconoce que se le olvidó y pregunta qué ha hecho Currita con los quince mil duros de la lotería de Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p041",
+   "entity": "Currita",
+   "property": "does",
+   "value": "ordena que vaya ahora mismo a ver a Jacobo y lo convide a almorzar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p042",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "promete que así se hará y pregunta si se llama Benito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p043",
+   "entity": "Currita",
+   "property": "does",
+   "value": "le corrige: se llama Jacobo, es distinguidísimo y debe considerarlo como primo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p044",
+   "entity": "Currita",
+   "property": "does",
+   "value": "diserta sobre el amor de la familia, deja convencido a Fernandito y marcha a reunirse con la duquesa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p044",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "escucha a Currita bostezando",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p045",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "aparece presuroso, hace señas para que lo esperen, sube al coche y saca de una cajita la babucha",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p045",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "sube al carruaje y mira atónita la cajita de Frasquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p045",
+   "entity": "Currita",
+   "property": "does",
+   "value": "sube al carruaje y mira atónita la cajita de Frasquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p046",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "da vueltas a su proyecto sin salir de su aposento del Gran Hôtel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p047",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "al despertar ve su plan con claridad: sus collados son montañas, sus llanos desiertos y sus valles abismos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p048",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "había abierto él mismo el primer abismo la noche anterior, al jugarlo todo a una carta",
+   "when": "la noche anterior",
+   "account": "story"
+  },
+  {
+   "para": "c16p049",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "recorre las calles de París con la babucha en la mano en busca de celebridad",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p050",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "acude muy de mañana, atraído por el dinero que cree trae el plenipotenciario",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p051",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "se sienta de diario a la primera mesa puesta y pide prestado sin intención de pagar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p052",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "se ha propuesto almorzar con Jacobo y llevarlo al Petit-Club para darle un sablazo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p053",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se niega a salir del hotel: ha jurado no pisar París y saldrá al día siguiente para Biarritz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p054",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "escucha en silencio a Jacobo, mirándolo fijamente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p055",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "le dice que es como el gitano del cuento: pide que le pongan donde haya pan",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p056",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que no lo entiende",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p057",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "explica que la mujer de Jacobo ganó su pleito y tiene miles de renta; él irá a comerse el ternero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p058",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se altera con dignidad ofendida al oír expresado parte de su pensamiento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p059",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "asegura: «Te aseguro...»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p060",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "replica que conoce a los cojos por cómo andan",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p061",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "insiste: «Te digo...»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p062",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "replica que sabe bien el lino que cardea",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p063",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que crea lo que quiera, pero...",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p064",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "dice que ni uno ni otro tienen vergüenza; para ser pillo hace falta talento, y él ya está de vuelta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p065",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se sosiega tras un momento de silencio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p066",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta si su plan le parece un disparate",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p067",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "responde que es un negocio redondo para Jacobo y un robo a mano armada para ella",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p068",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta si cree que Elvira...",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p069",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "dice que Elvira se dejará robar y que la quiere igual que el primer día en que la engañó",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p070",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "responde «Pues entonces...»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p071",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "dice que queda el rabo por desollar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p072",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta de quién es ese rabo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p073",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "responde que es amigo suyo, del padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p074",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que ya se lo habían dicho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p075",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "le dice que no lo engañaron",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p076",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se queda pensativo, se rasca la cabeza y sonríe truhanescamente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p077",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que será preciso confesarse con el padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p078",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "se pone muy serio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p079",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "dice que respeta las cosas de Dios porque lo mamó con la leche, y venera a quien se esfuerza en ser bueno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p080",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "escucha estupefacto la arenga de Diógenes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p080",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "pronuncia su arenga, dando golpes en su pecho y en la mesa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p081",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta a qué viene todo eso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p082",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "le pide que deje tranquila a su mujer, porque con pensar en ella la mancha",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p083",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se burla de que Diógenes sea paladín de la Elvirita y pregunta dónde han hecho su compadrazgo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p084",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "responde que la ve y la aprecia en casa de María Villasis, su amiga íntima",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p085",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta si la Villasis es amiga íntima de Elvira, qué hace la viuda y si Elvira es su confidente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p086",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "amenaza a Jacobo con romperle el morro, poniendo el puño ante sus narices, y le pregunta si busca dinero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p087",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se incomoda de veras y, conteniéndose, responde con sonrisa forzada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p088",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que la borrachera de Diógenes le dura todavía y niega que vaya a venderse a su mujer",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p089",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "responde con el cuento del gitano que robó tres pesetas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p090",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "coge un periódico y se pone a leer junto a la chimenea, en el lado opuesto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p090",
+   "entity": "marqués de Villamelón",
+   "property": "does",
+   "value": "entra en el salón, restaurado de sus desperfectos de la mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p091",
+   "entity": "marqués de Villamelón",
+   "property": "does",
+   "value": "va derecho a Jacobo y le aprieta ambas manos con afecto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p091",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se levanta ceremoniosamente para recibirlo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p092",
+   "entity": "marqués de Villamelón",
+   "property": "does",
+   "value": "saluda: «Adiós, Benito, ¿cómo te va?»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p093",
+   "entity": "marqués de Villamelón",
+   "property": "does",
+   "value": "le da dos palmaditas cariñosas en el hombro izquierdo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p094",
+   "entity": "marqués de Villamelón",
+   "property": "does",
+   "value": "se disculpa por no haber ido a verlo y lo invita a almorzar con Curra a las dos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p095",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se ofende con los aires protectores de Villamelón y quiere declinar el convite",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p095",
+   "entity": "marqués de Villamelón",
+   "property": "does",
+   "value": "le ataja la palabra para insistir en el convite",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p096",
+   "entity": "marqués de Villamelón",
+   "property": "does",
+   "value": "no admite excusas: Curra se ofendería de muerte y delira por Benito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p097",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "grita desde su asiento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p098",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "corrige: «¡Si no se llama Benito!»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p099",
+   "entity": "marqués de Villamelón",
+   "property": "does",
+   "value": "admite que se equivoca y pregunta cómo se llamaba",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p100",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "responde: «Jacobo»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p101",
+   "entity": "marqués de Villamelón",
+   "property": "does",
+   "value": "pide perdón, se queja de su mala memoria y dice que tiene cincuenta y ocho años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p102",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "se queja con harta razón de su falta de memoria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p102",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "recita como si leyera en el periódico",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p103",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "recita los versos del necio que olvida y de su Inés, que le pide que haga también entendimiento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p104",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se mira con Villamelón, después mira a Diógenes, y ambos se echan a reír",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p104",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "ríe con Jacobo, mirando a Diógenes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p104",
+   "entity": "Diógenes",
+   "property": "is at",
+   "value": "está junto a la chimenea, en el lado opuesto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p105",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "dice que no hay remedio: hay que dejarlo o matarlo, y pregunta a Benito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p001",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "no puede ya con las piernas y se esfuerza en vano por discurrir una hazaña como la de Churruca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p002",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "recuerda que hace veinte años hizo sesenta y nueve visitas para anunciar un casamiento",
+   "when": "hace veinte años",
+   "account": "story"
+  },
+  {
+   "para": "c17p003",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "vuelve al Gran Hôtel desalentado tras enseñar la babucha a dos terceras partes de la colonia; se enternece y toma tres caramelos de malvavisco",
+   "when": "a las cuatro de la tarde",
+   "account": "story"
+  },
+  {
+   "para": "c17p004",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "acude de nuevo a Frasquito pidiendo auxilio y le abre su corazón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p005",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "escucha atento y boquiabierto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p005",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "deja el tono sentimental y pregunta en prosa llana dónde está su mujer Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p006",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "hace una mueca de disgusto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p007",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que Elvira debe de estar en Biarritz, pues la López Moreno dijo que la había visto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p008",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se queda mudo y pensativo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p008",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "reventando de curiosidad, se ofrece atento y oficioso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p009",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que conoce a alguien que puede dar noticias ciertas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p010",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta quién",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p011",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "responde: el padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p012",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta si conoce al padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p013",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que es su sobrino, hijo de Tonino Cifuentes, y que entró en la Compañía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p014",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta si también está en Biarritz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p015",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que está en París, en la rue de Sèvres; desde el 68 no ha estado en España sino de paso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p015",
+   "entity": "padre Cifuentes",
+   "property": "is at",
+   "value": "en París, en la rue de Sèvres",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p016",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "añade tímidamente, con recelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p017",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "ofrece ir a verlo por Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p018",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que quiere verlo él mismo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p019",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "brinca emocionado, imaginando ya la Trapa y el hospital; se apresura a decir",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p020",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que lo llevará cuando quiera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p021",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que sea mañana mismo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p022",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "acepta: «Conformes»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p023",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "previene a Jacobo: el padre Cifuentes es un cuitadito sin mundo, que habla del infierno con diablos groseros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p024",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "habla del clero, de la muerte del general Tercena y de Pepita Abando y Pablo Verra; dice que fuma sin cesar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p025",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "advierte a Jacobo, con el dedo en alto, que no le consulte vocación ni se confiese",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p026",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se ofende y pregunta de dónde saca eso de confesarse",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p027",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que Jacobo había dicho que deseaba hablarle",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p028",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta si el padre Cifuentes no es el confesor y director íntimo de su mujer",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p029",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que sí, por cierto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p030",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "quiere que el padre Cifuentes obligue a Elvira a acceder a sus pretensiones",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p031",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "pregunta muy alarmado cuáles son esas pretensiones",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p032",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que son reunirse con su mujer y olvidar lo pasado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p033",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "exclama «¡Aaah..., yaaa!», estupefacto y desolado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p034",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "enfurruñado y con espíritu de chismografía, se dispone a preguntar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p035",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "pregunta si ha meditado bien sus pretensiones",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p036",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta si acaso parecen imposibles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p037",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que imposibles no; pregunta si sabe la vida que hace Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p038",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que iba a preguntárselo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p039",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "hace visajes remilgados y contesta titubeando",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p040",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que la cosa es pública, pero no sabe si debe decirla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p041",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "exclama violento y azorado que tiene derecho a preguntar y su amigo el deber de responder",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p042",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se dice amigo de Jacobo, de su padre y de su abuelo, pero hay ciertas cosas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p043",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pide que las diga",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p044",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que la verdad es que su mujer ha dado mucho que hablar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p045",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta «¿De veras?»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p046",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que Elvira está déclassée y que sólo la trata la sobrina Villasis",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p047",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta qué hace Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p048",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "cuenta que Elvira no aparece en ninguna parte, que está fanatizada: ayuna y se disciplina con un gato",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p050",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "exclama que es una atrocidad, ¿con un gato?, ¡imposible!",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p051",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que así lo aseguraban, que se rieron en casa de Carmen Tagle, y que con un plumero también se podía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p052",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se tranquiliza al oír los horrores y corta el hilo del discurso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p052",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "relata los horrores de Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p053",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que de su cuenta corre desfanatizarla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p054",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "iba a replicar muy disgustado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p054",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "ataja a Frasquito y se dispone a preguntar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p055",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "pregunta cómo vive Elvira y si gasta mucho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p056",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que parece la viuda de un cesante; la vio en casa de Villasis y le pareció sucia; vive en un principal junto a las Carboneras",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p057",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que no es extraño: la pobre debe andar mal de cuartos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p058",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que está rica: ganó el pleito con la Monterrubio y tiene de quince a veinte mil duros de renta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p059",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "lo siente, muy pesaroso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p060",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "pregunta «¿De veras?»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p061",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que sí, tan de veras; malas lenguas atribuirán su vuelta al interés",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p062",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "exclama que quien piense eso no lo conoce",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p063",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice que ya lo verán; lo importante es entenderse con el padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p064",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "propone que vayan mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p065",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "dice «Sin falta»",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p066",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "convino con Jacobo la hora de la visita del día siguiente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p066",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "quiere marchar a Biarritz cuanto antes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p067",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se despide, corre a ponerse de punta en blanco y a bajar a la terraza para dar la noticia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p067",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "se despide de su protector",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p068",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "frota la suela de la babucha y la perfuma para que parezca usada antes de presentarla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p069",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "no ha encontrado ocasión de analizar la solemnidad religioso-política y pide prórroga a la banquera por sus piquillos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p069",
+   "entity": "señora de López Moreno",
+   "property": "does",
+   "value": "suspira por sus encinares de Matapuerca, sin olvidar la honra que la aguarda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p070",
+   "entity": "señora de López Moreno",
+   "property": "does",
+   "value": "responde «¡Lo que usted quiera!», concediendo la prórroga",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p071",
+   "entity": "señora de López Moreno",
+   "property": "does",
+   "value": "lanza una indirecta matrimonial con sonrisa indagatoria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p072",
+   "entity": "señora de López Moreno",
+   "property": "does",
+   "value": "dice que Lucy y Gonzalito, encantados de verse juntos, han ido al Skating-Rink",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p072",
+   "entity": "Lucy",
+   "property": "does",
+   "value": "va al Skating-Rink con Gonzalo, que le enseña a patinar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p072",
+   "entity": "Gonzalito",
+   "property": "does",
+   "value": "enseña a patinar a Lucy en el Skating-Rink",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p073",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "pesca la indirecta y responde con una sonrisa que encubre su pensamiento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p074",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "le dice que está fresca y que no la endose como nuera a la niña",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p075",
+   "entity": "Currita",
+   "property": "does",
+   "value": "guarda un solemne silencio con rabieta, tras descargar su ira en Villamelón; piensa retirarse temprano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p075",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "ha desairado el almuerzo de Currita con el pretexto de descansar del viaje",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p075",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "sentado a su espalda, piensa en las musarañas y recuerda la visita a los antropófagos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p076",
+   "entity": "Leopoldina Pastor",
+   "property": "does",
+   "value": "alborotada, se propone referir a Octavio Feuillet la historia de la cadina; lamenta que Jacobo no aparezca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p076",
+   "entity": "general Pastor",
+   "property": "does",
+   "value": "no ha logrado dar con Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p077",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "aparece de gran gala y anuncia que Jacobo quizá marche a Biarritz al día siguiente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p077",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "se levanta y va derecho al tío Frasquito, como si quisiera pegarle",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p077",
+   "entity": "Currita",
+   "property": "does",
+   "value": "comienza a lanzar injurias contra la marquesa de Sabadell, su muy amada prima",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p077",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "se pasma, recordando el sermón sobre el amor de la familia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p079",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "arremete contra las mujeres: maldición de gitanos, que todos los bichos, hasta las chinches, son mujeres",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p080",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "cuenta que Dios no formó a Eva de la costilla de Adán, sino del rabo de una mona",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p080",
+   "entity": "el Señor (en el cuento de Diógenes)",
+   "property": "does",
+   "value": "persigue a la mona y le arranca el rabo, que se queda en su mano",
+   "when": "scene",
+   "account": "cuento que cuenta Diógenes"
+  },
+  {
+   "para": "c17p080",
+   "entity": "mona (en el cuento de Diógenes)",
+   "property": "does",
+   "value": "arrebata el hueso a Adán y huye a su madriguera",
+   "when": "scene",
+   "account": "cuento que cuenta Diógenes"
+  },
+  {
+   "para": "c17p082",
+   "entity": "el Señor (en el cuento de Diógenes)",
+   "property": "does",
+   "value": "se encoge de hombros: para lo que va a hacer, lo mismo da",
+   "when": "scene",
+   "account": "cuento que cuenta Diógenes"
+  },
+  {
+   "para": "c17p083",
+   "entity": "el Señor (en el cuento de Diógenes)",
+   "property": "does",
+   "value": "forma con ese rabo a la madre del linaje humano",
+   "when": "scene",
+   "account": "cuento que cuenta Diógenes"
+  },
+  {
+   "para": "c17p084",
+   "entity": "Currita",
+   "property": "does",
+   "value": "pesarosa de su ira, se apresura a seguir la broma",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p085",
+   "entity": "Currita",
+   "property": "does",
+   "value": "cuenta que Dios creó a todos los animales y, cansado, tomó al primer animalillo que encontró",
+   "when": "scene",
+   "account": "cuento que cuenta Currita"
+  },
+  {
+   "para": "c17p085",
+   "entity": "Dios (en el cuento de Currita)",
+   "property": "does",
+   "value": "coge al primer animalillo a mano para formar al hombre",
+   "when": "scene",
+   "account": "cuento que cuenta Currita"
+  },
+  {
+   "para": "c17p086",
+   "entity": "Dios (en el cuento de Currita)",
+   "property": "does",
+   "value": "dice al animal «Mira, habla tú», y queda formado el hombre",
+   "when": "scene",
+   "account": "cuento que cuenta Currita"
+  },
+  {
+   "para": "c17p087",
+   "entity": "Currita",
+   "property": "does",
+   "value": "da un golpecito con la punta del abanico en el hombro de Villamelón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p087",
+   "entity": "Villamelón",
+   "property": "does",
+   "value": "interpreta la seña como reconciliación y sonríe satisfecho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p088",
+   "entity": "Currita",
+   "property": "does",
+   "value": "dice a Fernandito, inclinada a su oído, que vaya a ver si ha descansado Jacobo y lo convide a comer",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p088",
+   "entity": "Fernandito",
+   "property": "does",
+   "value": "recibe al oído el encargo de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p089",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "aprovecha la confusión del correo y coge al tío Frasquito por la solapa de su gabán de pieles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p089",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "queda sujeto por la solapa en las garras de Diógenes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p090",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "se azora, disimula sus temores, lo llama «Perriquito» y le ofrece cigarros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p090",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "le pregunta con malos modos si es cierto que está en compadrazgo con Jacobito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p091",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "niega ir con Jacobo: sólo le dio una tarjeta para el padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p092",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "escurre su solapa de las manos de Diógenes y se abrocha el gabán hasta la barba",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p092",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "lo deja hacer y vuelve a preguntar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p093",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "pregunta cuándo se va Jacobo a Biarritz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p094",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "responde: mañana por la noche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p095",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "añade con ademán misterioso y tono de íntima confianza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p096",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "dice que Jacobo va sólo por los millones de la Monterrubio que disfruta Elvira; afirma que ha leído el cartapacio del rey",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p097",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "le vuelve la espalda sin preguntar nada más",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p097",
+   "entity": "tío Frasquito",
+   "property": "does",
+   "value": "corre a contar a Currita que Diógenes toma partido por la Sabadell, y se queja a la de Bara",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p097",
+   "entity": "Currita",
+   "property": "does",
+   "value": "recibe la noticia que le lleva el tío Frasquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p097",
+   "entity": "duquesa de Bara",
+   "property": "does",
+   "value": "escucha distraída, pensando en su Gonzalo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p097",
+   "entity": "Gonzalo, el menor de los hijos de la duquesa",
+   "property": "is at",
+   "value": "sigue fuera, patinando",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p098",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "sale de la terraza por el salón de lectura, entra en un gabinete y escribe una carta con letra inverosímil",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p099",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "escribe el encabezamiento: «Mi querida María...»",
+   "when": "scene",
+   "account": "carta de Diógenes"
+  },
+  {
+   "para": "c17p100",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "se atasca, se rasca la nariz con el cabo de la pluma y añade un reverente encabezamiento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p101",
+   "entity": "Jacobo",
+   "property": "does",
+   "value": "saldrá mañana para Biarritz y tendrá una conferencia con el padre Cifuentes",
+   "when": "scene",
+   "account": "carta de Diógenes"
+  },
+  {
+   "para": "c17p102",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "nota que la concordancia es vizcaína y la corrige",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p103",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "se ofrece a ayudar a la pobrecita, incluso a romperle un esternón a Jacobito",
+   "when": "scene",
+   "account": "carta de Diógenes"
+  },
+  {
+   "para": "c17p104",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "se detiene dudoso sobre cuántos esternones pueda tener Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p105",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "se describe con sesenta y dos años a cuestas, camino de la cama del hospital",
+   "when": "scene",
+   "account": "carta de Diógenes"
+  },
+  {
+   "para": "c17p106",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "firma la carta a la manera de Antonio Pérez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p107",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "firma: «Perro desollado de vuestra señoría, Diógenes»",
+   "when": "scene",
+   "account": "carta de Diógenes"
+  },
+  {
+   "para": "c17p108",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "añade una posdata: un beso a Monina",
+   "when": "scene",
+   "account": "carta de Diógenes"
+  },
+  {
+   "para": "c17p109",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "se detiene perplejo, menea la gran cabezota y su rostro toma una expresión de ternura y tristeza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p110",
+   "entity": "Monina",
+   "property": "does",
+   "value": "antes tiraba de las patillas de Diógenes y lo hacía andar a cuatro pies, guiándolo por una oreja",
+   "when": "antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c17p111",
+   "entity": "Monina",
+   "property": "does",
+   "value": "rechaza un beso de Diógenes: «¡No..., que apesta!»",
+   "when": "antes de la escena",
+   "account": "recuerdo de Diógenes"
+  },
+  {
+   "para": "c17p112",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "siente vergüenza ante la repugnancia de la niña y llora; no bebe por tres días, y al cuarto recae",
+   "when": "antes de la escena",
+   "account": "recuerdo de Diógenes"
+  },
+  {
+   "para": "c17p113",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "tacha «beso» y pone que le llevará un muñeco a Monina; después escribe el sobre",
+   "when": "scene",
+   "account": "carta de Diógenes"
+  },
+  {
+   "para": "c17p114",
+   "entity": "Diógenes",
+   "property": "does",
+   "value": "escribe el sobre a Mme. la marquesa de Villasis",
+   "when": "scene",
+   "account": "sobre escrito por Diógenes"
+  },
+  {
+   "para": "c17p115",
+   "entity": "marquesa de Villasis",
+   "property": "is at",
+   "value": "está en Villa María",
+   "when": "scene",
+   "account": "según el sobre que escribe Diógenes"
+  },
+  {
+   "para": "c17p116",
+   "entity": "marquesa de Villasis",
+   "property": "is at",
+   "value": "está en Biarritz",
+   "when": "scene",
+   "account": "según el sobre que escribe Diógenes"
+  }
+ ]
+}
