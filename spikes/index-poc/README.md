@@ -866,3 +866,30 @@ the remaining gap on the hardest questions.
 small-model page and the whole book: 17/24 vs 16/24 (whole book 24/24). No real gain: the
 limit is how much a 12k-character page can hold about each arc, not who writes it. Keep the
 small model for this layer and let the loop fetch the detail.
+
+### Rhythm, tension, tone and voice from the upper layers (`run19/tone/`)
+
+A new exam of 12 craft questions on the French book (3 each on pace, tension, tone, voice),
+written by a larger model that read the whole book, with key points and evidence ids. Two
+answer sets by the same larger model, graded blind (labels shuffled):
+
+| Sources | Score /24 | Read per question |
+|--|--|--|
+| Whole book | 24 | ~283k chars |
+| `look.py` loop, starting from `book` | 21 | ~13k chars (~5 %) |
+
+Per kind: tone 6/6 for both; pace, tension and voice 5/6 for the loop. The three lost points:
+- **Pace (dialogue share)**: `layers.py` counted 6 % dialogue for a book that is about half
+  dialogue, because this edition marks speech with `--`. The answerer noticed the number looked
+  wrong and said so. Fixed: the dialogue check now accepts `--`; the profile now says 53 %. Older
+  profiles of books with the same mark (plain-text editions in Spanish and French) were
+  undercounted too.
+- **Tension peaks**: the loop named the main peak but missed two secondary ones; the scene
+  layer has the tension numbers, so this is a search miss, not a missing fact.
+- **Voice (free indirect style)**: needs quoted examples of the narrator slipping into a
+  character's idiom. No layer keeps style samples, so the loop could only describe it in
+  general. Next: a small "voice samples" layer (a few quoted sentences per voice device per
+  chapter, chosen by the scene step).
+
+Upper layers answer tone and most rhythm questions at ~5 % of the reading; style questions
+need quoted samples stored below them.

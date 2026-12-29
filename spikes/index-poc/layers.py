@@ -22,7 +22,7 @@ from pathlib import Path
 
 PARA = re.compile(r"^\[(c\d+p\d+)\]\s*(.*)$")
 SENT = re.compile(r"[^.!?…]+[.!?…]+[»«\"“”„']*|[^.!?…]+$")
-DIALOGUE = re.compile(r"[„“”«»\"]|^\s*[—–-]\s")
+DIALOGUE = re.compile(r"[„“”«»\"]|^\s*(?:[—–]|--|-\s)")  # "--" = dash in plain-text editions
 
 
 def paras(text):
