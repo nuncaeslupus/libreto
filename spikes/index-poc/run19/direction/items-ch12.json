@@ -1,0 +1,418 @@
+[
+{
+"id": "i001",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p011",
+"c12p011"
+],
+"a": "Les grilles sont fermées",
+"b": "Les pauvres en valent pis et les cabaretiers en sont plus riches"
+},
+{
+"id": "i014",
+"kind": "status",
+"para": "c12p019",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq est sauvé"
+},
+{
+"id": "i018",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p014",
+"c12p014"
+],
+"a": "Guy est très accablé",
+"b": "Il se laisse tomber dans un fauteuil et regarde l'aquarelle du manoir"
+},
+{
+"id": "i022",
+"kind": "status",
+"para": "c12p018",
+"status": "plan",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq ne retourne pas rue de Varenne"
+},
+{
+"id": "i025",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p002",
+"c12p003"
+],
+"a": "La vie de Jeanne à Paris les sépare",
+"b": "Il n’y a rien de commun entre Guy de Vieuvicq et Jeanne"
+},
+{
+"id": "i035",
+"kind": "status",
+"para": "c12p021",
+"status": "future",
+"holder": "Jeanne",
+"event": "Guy de Vieuvicq dînera avec Jeanne jeudi soir"
+},
+{
+"id": "i055",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c12p013",
+"c12p013"
+],
+"a": "Guy porte une méchante veste à Vieuvicq",
+"b": "Il reste pour tous monsieur le comte et on lui ôte son chapeau"
+},
+{
+"id": "i063",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c12p017",
+"c12p017"
+],
+"a": "L'amour partagé comble les abîmes",
+"b": "L'amitié, sans lui, languit et meurt au bord du précipice"
+},
+{
+"id": "i064",
+"kind": "status",
+"para": "c12p010",
+"status": "future",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq et Françoise retournent à Vieuvicq"
+},
+{
+"id": "i080",
+"kind": "status",
+"para": "c12p021",
+"status": "order or request",
+"holder": "Jeanne de Cormeuilles",
+"event": "Guy doit tenir sa promesse pour jeudi soir"
+},
+{
+"id": "i083",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c12p009",
+"c12p009"
+],
+"a": "Guy a un château qui l'attend",
+"b": "Il vivrait mieux avec vingt-cinq sous par jour qu'à Paris avec vingt-cinq francs"
+},
+{
+"id": "i089",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p001"
+],
+"a": "Guy de Vieuvicq a été déçu par sa journée avec Jeanne",
+"b": "Guy de Vieuvicq sent en lui un trouble et le chagrin d’une déception"
+},
+{
+"id": "i092",
+"kind": "status",
+"para": "c12p025",
+"status": "plan",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq ira retrouver Jeanne"
+},
+{
+"id": "i101",
+"kind": "status",
+"para": "c12p013",
+"status": "hypothetical",
+"holder": "Françoise",
+"event": "À Vieuvicq, Guy serait toujours monsieur le comte"
+},
+{
+"id": "i110",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c12p018",
+"c12p019"
+],
+"a": "Guy de Vieuvicq travaille jusqu’à une heure avancée de la nuit",
+"b": "Guy de Vieuvicq veut regagner son après-midi perdue et oublier Jeanne"
+},
+{
+"id": "i123",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p025"
+],
+"a": "Jeanne l’attend",
+"b": "Guy de Vieuvicq ira la voir"
+},
+{
+"id": "i126",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p001",
+"c12p001"
+],
+"a": "Guy ressent le chagrin d'une déception qu'il ne veut pas s'avouer",
+"b": "Guy met du temps à regagner son logis rue Monge"
+},
+{
+"id": "i127",
+"kind": "status",
+"para": "c12p010",
+"status": "plan or intention",
+"holder": "Guy de Vieuvicq",
+"event": "Guy et Françoise retourneront à Vieuvicq"
+},
+{
+"id": "i136",
+"kind": "status",
+"para": "c12p003",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Il n’y a rien de commun entre Guy de Vieuvicq et Jeanne"
+},
+{
+"id": "i153",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p005",
+"c12p005"
+],
+"a": "Guy est affamé à la fin de ses journées laborieuses",
+"b": "Il ne touche guère à son repas solitaire"
+},
+{
+"id": "i155",
+"kind": "status",
+"para": "c12p012",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Guy et Françoise retourneraient à Vieuvicq"
+},
+{
+"id": "i173",
+"kind": "status",
+"para": "c12p018",
+"status": "plan or intention",
+"holder": "Guy de Vieuvicq",
+"event": "Guy ne retournera pas rue de Varenne"
+},
+{
+"id": "i174",
+"kind": "status",
+"para": "c12p009",
+"status": "hypothetical",
+"holder": "Françoise",
+"event": "Guy vivrait mieux au château de Vieuvicq avec peu d'argent"
+},
+{
+"id": "i175",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p017"
+],
+"a": "Cette amitié menteuse nuit à son repos",
+"b": "Guy de Vieuvicq juge cette amitié impossible"
+},
+{
+"id": "i178",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p024"
+],
+"a": "L’expérience de la veille a laissé à Guy de Vieuvicq une sorte de défiance",
+"b": "Guy de Vieuvicq songe longtemps"
+},
+{
+"id": "i182",
+"kind": "status",
+"para": "c12p025",
+"status": "plan or intention",
+"holder": "Guy de Vieuvicq",
+"event": "Guy ira rue de Varenne"
+},
+{
+"id": "i187",
+"kind": "status",
+"para": "c12p022",
+"status": "question",
+"holder": "Guy de Vieuvicq",
+"event": "Quelle Jeanne est la vraie ?"
+},
+{
+"id": "i188",
+"kind": "status",
+"para": "c12p025",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Jeanne attend Guy"
+},
+{
+"id": "i199",
+"kind": "status",
+"para": "c12p006",
+"status": "possible",
+"holder": "Guy de Vieuvicq",
+"event": "Lord Mawbray est peut-être auprès de Jeanne"
+},
+{
+"id": "i200",
+"kind": "status",
+"para": "c12p018",
+"status": "question",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq oublie Jeanne"
+},
+{
+"id": "i202",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p024",
+"c12p024"
+],
+"a": "L'expérience de la veille a rendu Guy méfiant",
+"b": "Guy songe longtemps avant de répondre"
+},
+{
+"id": "i204",
+"kind": "status",
+"para": "c12p018",
+"status": "question",
+"holder": "Guy de Vieuvicq",
+"event": "Guy parviendra-t-il à oublier Jeanne"
+},
+{
+"id": "i211",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p003",
+"c12p003"
+],
+"a": "Jeanne est dépaysée dans le désert de Paris",
+"b": "Guy se sent lui aussi dépaysé près d'elle"
+},
+{
+"id": "i218",
+"kind": "status",
+"para": "c12p022",
+"status": "question",
+"holder": "narrator",
+"event": "Jeanne est la vraie femme, celle du Gleisker"
+},
+{
+"id": "i223",
+"kind": "status",
+"para": "c12p012",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq et Françoise retournent à Vieuvicq maintenant"
+},
+{
+"id": "i228",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p025",
+"c12p025"
+],
+"a": "Jeanne l'attend",
+"b": "Guy décide qu'il ira"
+},
+{
+"id": "i231",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p004",
+"c12p004"
+],
+"a": "Paris a changé Jeanne",
+"b": "Au Gleisker, sous le toit de son grand-père, elle n'était pas la même femme"
+},
+{
+"id": "i245",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c12p018",
+"c12p018"
+],
+"a": "Guy ne retournera pas rue de Varenne",
+"b": "Il se laissera oublier"
+},
+{
+"id": "i248",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p018"
+],
+"a": "Guy de Vieuvicq ne retournera pas rue de Varenne",
+"b": "Il se laissera oublier"
+},
+{
+"id": "i270",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p014"
+],
+"a": "Guy de Vieuvicq est très accablé",
+"b": "Il se laisse tomber dans un fauteuil et regarde une aquarelle"
+},
+{
+"id": "i275",
+"kind": "status",
+"para": "c12p017",
+"status": "dream",
+"holder": "Guy de Vieuvicq",
+"event": "Guy a rêvé d'appeler Jeanne son amie en l'appelant d'un autre nom"
+},
+{
+"id": "i277",
+"kind": "status",
+"para": "c12p010",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy voudrait déjà être à Vieuvicq"
+},
+{
+"id": "i287",
+"kind": "status",
+"para": "c12p004",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq arrache le médaillon de Jeanne"
+},
+{
+"id": "i291",
+"kind": "status",
+"para": "c12p006",
+"status": "possible",
+"holder": "Guy de Vieuvicq",
+"event": "Lord Mawbray est près de Jeanne"
+},
+{
+"id": "i304",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c12p019"
+],
+"a": "Guy de Vieuvicq a travaillé fiévreusement jusqu’à une heure avancée de la nuit",
+"b": "Le lendemain, Guy de Vieuvicq se sent étonnamment calme"
+}
+]
