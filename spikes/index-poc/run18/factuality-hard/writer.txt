@@ -1,0 +1,8 @@
+Write two chapters of an original short novel in Spanish (about 2,000 words each), invented characters and places only, plain realistic style. Format each as <home>/fact2/book/ch01.txt and ch02.txt: first line "# I" (or "# II"), then paragraphs separated by a blank line, each starting with an id [c01p001], [c01p002]… (c02 for chapter 2).
+Hide HARD cases, written naturally, never labelled, never commented by the narrator:
+- 2 lies that no one ever calls lies: a character says something, and elsewhere plain narration shows the opposite (in the other chapter).
+- 1 dream with NO hint at all except that something impossible happens in it (a dead person speaks, a burnt house stands), and the next paragraph simply continues the day.
+- 1 knowledge error: a character mentions something they could not know yet (they were absent when it happened and nobody told them, as the text shows).
+- 3 REAL contradictions of plain narrated fact, mentioned only in passing inside longer sentences (an age, a day of the week, who was present at a scene).
+- 3 apparent contradictions that are NOT errors: an old character the text shows as forgetful misremembers; an obvious exaggeration ("se lo he dicho mil veces" vs the scene where he said it once); irony (a character calls a disaster "un éxito").
+Write <home>/keys/fact2-key.json: {"lies": [{"para": "...", "holder": "...", "said": "...", "shown_by": ["..."]}], "dream": {"paras": [...], "what": "..."}, "knowledge": {"para": "...", "who": "...", "what": "...", "why": "..."}, "real": [{"paras": [...], "what": "..."}], "apparent": [{"paras": [...], "what": "...", "why_not": "..."}]}. Check the JSON loads. Reply only "ok".

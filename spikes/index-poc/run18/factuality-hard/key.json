@@ -1,0 +1,83 @@
+{
+ "lies": [
+  {
+   "para": "c01p031",
+   "holder": "Ramiro",
+   "said": "Dice que ha salido de Castrovel esa mañana (lunes) a primera hora y no ha parado.",
+   "shown_by": [
+    "c02p009"
+   ]
+  },
+  {
+   "para": "c02p005",
+   "holder": "Nieves",
+   "said": "Dice que los resultados del padre aún no han llegado.",
+   "shown_by": [
+    "c01p006",
+    "c01p009"
+   ]
+  }
+ ],
+ "dream": {
+  "paras": [
+   "c02p018"
+  ],
+  "what": "Rosaura, muerta hace tres inviernos, entra en la cocina y conversa con Nieves; el párrafo siguiente sigue el día sin más."
+ },
+ "knowledge": {
+  "para": "c02p025",
+  "who": "Ramiro",
+  "what": "Menciona que el padre rompió el azucarero de su madre.",
+  "why": "Se rompió antes de que Ramiro llegara (c01p024); Nieves escondió los trozos (c01p025), Inés prometió callar (c01p027) y Evaristo lo olvidó (c01p028). Nadie se lo contó."
+ },
+ "real": [
+  {
+   "paras": [
+    "c01p020",
+    "c02p024"
+   ],
+   "what": "Edad de Inés: cumplió dieciséis en marzo; después se la llama muchacha de dieciocho."
+  },
+  {
+   "paras": [
+    "c01p012",
+    "c02p013"
+   ],
+   "what": "Presencia: en el molino el lunes estuvieron solo Nieves y Saturnino (Inés en el instituto); después se dice que Inés también midió."
+  },
+  {
+   "paras": [
+    "c01p001",
+    "c01p033",
+    "c02p034"
+   ],
+   "what": "Día: la cena en que Evaristo se negó a vender fue el lunes; después se la llama la cena del miércoles."
+  }
+ ],
+ "apparent": [
+  {
+   "paras": [
+    "c01p023",
+    "c02p014"
+   ],
+   "what": "Evaristo dice que se casó en junio con calor; la foto pone trece de enero.",
+   "why_not": "Evaristo es olvidadizo y el texto lo muestra cambiando meses y nombres."
+  },
+  {
+   "paras": [
+    "c01p020",
+    "c02p022"
+   ],
+   "what": "'Mil veces te he dicho' cuando antes solo se lo había dicho una vez.",
+   "why_not": "Exageración propia del enfado."
+  },
+  {
+   "paras": [
+    "c02p028",
+    "c02p032"
+   ],
+   "what": "Saturnino llama éxito rotundo a la rotura de la compuerta y la inundación.",
+   "why_not": "Ironía."
+  }
+ ]
+}
