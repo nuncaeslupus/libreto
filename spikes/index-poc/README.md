@@ -795,3 +795,9 @@ and the whole book (`run18/top/grades16k.json`): loop + page 23/24, loop alone 2
 book 24/24, reading ~19k chars per question (the whole book is ~330k). The top page is worth
 keeping: on its own it gives the outline, and as the first step of the loop it closes most of
 the remaining gap on the hardest questions.
+
+**Large model for the top page?** The French page rewritten by the large model
+(`run19/top/book-sonnet.md`), same 12 questions from the page alone, graded blind with the
+small-model page and the whole book: 17/24 vs 16/24 (whole book 24/24). No real gain: the
+limit is how much a 12k-character page can hold about each arc, not who writes it. Keep the
+small model for this layer and let the loop fetch the detail.
