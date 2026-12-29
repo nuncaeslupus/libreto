@@ -1,0 +1,549 @@
+[
+{
+"id": "f006",
+"kind": "status",
+"para": "c30p018",
+"status": "hypothetical",
+"holder": "Jeanne",
+"event": "Guy risque la prison"
+},
+{
+"id": "f011",
+"kind": "status",
+"para": "c30p003",
+"status": "order",
+"holder": "Jeanne",
+"event": "Jeanne demande à Guy de Vieuvicq de fermer sa boutique et de remettre ses beaux habits"
+},
+{
+"id": "f014",
+"kind": "status",
+"para": "c30p042",
+"status": "belief",
+"holder": "Jeanne",
+"event": "Mawbray les a vus ensemble"
+},
+{
+"id": "f015",
+"kind": "status",
+"para": "c30p003",
+"status": "order or request",
+"holder": "Jeanne",
+"event": "Guy ferme sa boutique et se change"
+},
+{
+"id": "f018",
+"kind": "status",
+"para": "c30p026",
+"status": "plan",
+"holder": "Javerlhac",
+"event": "Javerlhac compte raconter son histoire au cercle"
+},
+{
+"id": "f021",
+"kind": "status",
+"para": "c30p015",
+"status": "rumour",
+"holder": "un compositeur d'imprimerie",
+"event": "Guy de Vieuvicq fabrique des ustensiles pour faire sauter le gouvernement"
+},
+{
+"id": "f022",
+"kind": "status",
+"para": "c30p045",
+"status": "future",
+"holder": "Guy",
+"event": "Guy n'aura plus qu'un ennemi, la mort"
+},
+{
+"id": "f023",
+"kind": "status",
+"para": "c30p031",
+"status": "belief",
+"holder": "la petite-fille de Champberteux",
+"event": "Jeanne savait bien que cela finirait ainsi"
+},
+{
+"id": "f025",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c30p004",
+"c30p004"
+],
+"a": "Jeanne va à la loge de la concierge",
+"b": "Jeanne sort et s'y rend, comme une personne qui a son but"
+},
+{
+"id": "f029",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p017",
+"c30p017"
+],
+"a": "la police rôde par là",
+"b": "la concierge n'a pas dormi à chercher quoi répondre"
+},
+{
+"id": "f036",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p044"
+],
+"a": "Certaines personnes ont failli séparer Jeanne de Guy de Vieuvicq",
+"b": "Jeanne tient ces personnes pour ses ennemis"
+},
+{
+"id": "f044",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p038",
+"c30p040"
+],
+"a": "Guy sait trop de choses sur Hémery",
+"b": "Jeanne lui demande de se calmer et de ne plus penser à elle"
+},
+{
+"id": "f055",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c30p027",
+"c30p028"
+],
+"a": "l'ami écoute l'histoire dès maintenant",
+"b": "Javerlhac promet que tout Paris la connaîtra demain"
+},
+{
+"id": "f061",
+"kind": "status",
+"para": "c30p040",
+"status": "hypothetical",
+"holder": "Guy",
+"event": "Guy pourrait en savoir plus sur Hémery"
+},
+{
+"id": "f067",
+"kind": "status",
+"para": "c30p026",
+"status": "belief",
+"holder": "Javerlhac",
+"event": "Jeanne est une ambitieuse convertie"
+},
+{
+"id": "f069",
+"kind": "status",
+"para": "c30p045",
+"status": "future",
+"holder": "Guy de Vieuvicq",
+"event": "La mort sera le seul ennemi de Jeanne"
+},
+{
+"id": "f081",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p042"
+],
+"a": "Lord Mawbray les a vus ensemble",
+"b": "Jeanne se dit vengée"
+},
+{
+"id": "f086",
+"kind": "status",
+"para": "c30p021",
+"status": "future",
+"holder": "Guy",
+"event": "Jeanne va se compromettre en sortant avec Guy"
+},
+{
+"id": "f101",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p017"
+],
+"a": "La concierge croit que la police rôde par ici",
+"b": "La concierge a passé plus d'une nuit sans dormir"
+},
+{
+"id": "f110",
+"kind": "status",
+"para": "c30p040",
+"status": "future",
+"holder": "Guy",
+"event": "Guy et Jeanne oublieront le nom d'Hémery"
+},
+{
+"id": "f114",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p024"
+],
+"a": "Javerlhac aperçoit Jeanne dans le coupé",
+"b": "Javerlhac s'arrête court, n'en pouvant croire ses yeux"
+},
+{
+"id": "f129",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p001",
+"c30p001"
+],
+"a": "les chevaux souffrent de la longue attente",
+"b": "leur tapis d'écume blanchit le pavé"
+},
+{
+"id": "f131",
+"kind": "status",
+"para": "c30p026",
+"status": "future",
+"holder": "Javerlhac",
+"event": "Jeanne fera son effet au cercle"
+},
+{
+"id": "f139",
+"kind": "status",
+"para": "c30p023",
+"status": "dream",
+"holder": "Guy de Vieuvicq",
+"event": "Tout ceci est un rêve pour Guy de Vieuvicq"
+},
+{
+"id": "f150",
+"kind": "status",
+"para": "c30p021",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Jeanne va se compromettre d'une façon terrible"
+},
+{
+"id": "f155",
+"kind": "status",
+"para": "c30p022",
+"status": "belief",
+"holder": "Jeanne",
+"event": "Jeanne pense que sa compromission ne sera point irréparable"
+},
+{
+"id": "f161",
+"kind": "status",
+"para": "c30p015",
+"status": "future",
+"holder": "compositeur d'imprimerie",
+"event": "Cet homme se réveillera en prison"
+},
+{
+"id": "f163",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p023"
+],
+"a": "Tout ceci ressemble trop à un rêve",
+"b": "Guy de Vieuvicq ne raisonne plus"
+},
+{
+"id": "f168",
+"kind": "status",
+"para": "c30p033",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq croit avoir bien caché son amour"
+},
+{
+"id": "f170",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p005"
+],
+"a": "Jeanne, semblable à une princesse de conte de fées, entre à la loge",
+"b": "L'enfant cache son visage rose parmi les haricots"
+},
+{
+"id": "f171",
+"kind": "status",
+"para": "c30p031",
+"status": "belief",
+"holder": "la petite-fille du baron de Champberteux",
+"event": "Cela finirait ainsi entre Jeanne et Guy de Vieuvicq"
+},
+{
+"id": "f174",
+"kind": "status",
+"para": "c30p028",
+"status": "future",
+"holder": "Javerlhac",
+"event": "Tout Paris connaîtra l'histoire demain"
+},
+{
+"id": "f179",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p026",
+"c30p028"
+],
+"a": "Javerlhac racontera son histoire au cercle",
+"b": "Tout Paris connaîtra l'histoire demain"
+},
+{
+"id": "f180",
+"kind": "status",
+"para": "c30p015",
+"status": "rumour",
+"holder": "compositeur d'imprimerie",
+"event": "Le nouveau locataire fabrique des ustensiles pour faire sauter le gouvernement"
+},
+{
+"id": "f182",
+"kind": "status",
+"para": "c30p040",
+"status": "plan",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq et Jeanne oublieront le nom de Madame Hémery"
+},
+{
+"id": "f185",
+"kind": "status",
+"para": "c30p037",
+"status": "wish",
+"holder": "Jeanne",
+"event": "Jeanne voudrait battre Madame Hémery"
+},
+{
+"id": "f191",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c30p018"
+],
+"a": "Jeanne donne de l'argent à la concierge",
+"b": "les haricots de la concierge ne soient pas trop secs ce soir"
+},
+{
+"id": "f193",
+"kind": "status",
+"para": "c30p039",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq aurait pu en savoir plus sur Madame Hémery"
+},
+{
+"id": "f209",
+"kind": "status",
+"para": "c30p044",
+"status": "belief",
+"holder": "Jeanne",
+"event": "Des ennemis ont failli les séparer"
+},
+{
+"id": "f215",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p015",
+"c30p015"
+],
+"a": "Guy a les mains trop blanches pour un ouvrier",
+"b": "la concierge doute de lui"
+},
+{
+"id": "f219",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c30p039",
+"c30p040"
+],
+"a": "Guy aurait pu en savoir plus sur Hémery",
+"b": "il ne veut plus penser à elle"
+},
+{
+"id": "f223",
+"kind": "status",
+"para": "c30p017",
+"status": "belief",
+"holder": "la concierge",
+"event": "La police rôde par ici"
+},
+{
+"id": "f230",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p013"
+],
+"a": "Guy de Vieuvicq reçoit des caisses de droite et de gauche",
+"b": "Les gens de la maison regardent Guy de Vieuvicq en dessous"
+},
+{
+"id": "f233",
+"kind": "status",
+"para": "c30p017",
+"status": "belief",
+"holder": "la concierge",
+"event": "La police rôde autour de l'immeuble"
+},
+{
+"id": "f236",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p013",
+"c30p013"
+],
+"a": "Guy ne cause guère",
+"b": "la concierge le trouve mystérieux et l'a crû suspect"
+},
+{
+"id": "f245",
+"kind": "status",
+"para": "c30p008",
+"status": "question",
+"holder": "la concierge",
+"event": "Jeanne est plus tranquille maintenant"
+},
+{
+"id": "f249",
+"kind": "status",
+"para": "c30p042",
+"status": "order",
+"holder": "Jeanne",
+"event": "Le coupé doit faire demi-tour"
+},
+{
+"id": "f252",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c30p042",
+"c30p042"
+],
+"a": "Jeanne veut être vue par Mawbray",
+"b": "elle demande de faire demi-tour"
+},
+{
+"id": "f253",
+"kind": "status",
+"para": "c30p026",
+"status": "belief",
+"holder": "Javerlhac",
+"event": "Jeanne est une ambitieuse convertie"
+},
+{
+"id": "f254",
+"kind": "status",
+"para": "c30p033",
+"status": "belief",
+"holder": "Guy",
+"event": "Guy croyait avoir bien caché son amour"
+},
+{
+"id": "f261",
+"kind": "status",
+"para": "c30p011",
+"status": "future",
+"holder": "Jeanne",
+"event": "Jeanne sera bientôt madame Guy"
+},
+{
+"id": "f265",
+"kind": "status",
+"para": "c30p015",
+"status": "future",
+"holder": "un compositeur d'imprimerie",
+"event": "Guy de Vieuvicq se réveillera en prison"
+},
+{
+"id": "f276",
+"kind": "status",
+"para": "c30p044",
+"status": "belief",
+"holder": "Jeanne",
+"event": "Ceux qui ont failli séparer Jeanne de Guy de Vieuvicq sont ses ennemis"
+},
+{
+"id": "f279",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p003",
+"c30p003"
+],
+"a": "c'est fête aujourd'hui",
+"b": "Jeanne demande à Guy de fermer sa boutique et de se faire beau"
+},
+{
+"id": "f281",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p034",
+"c30p034"
+],
+"a": "Guy a refusé une héritière cousue d'or qui se jetait à sa tête",
+"b": "Jeanne trouve cela peu naturel"
+},
+{
+"id": "f289",
+"kind": "status",
+"para": "c30p010",
+"status": "hypothetical",
+"holder": "la concierge",
+"event": "La concierge aurait connu le nom de Jeanne si elle le lui avait donné"
+},
+{
+"id": "f292",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c30p015"
+],
+"a": "Guy de Vieuvicq fabrique des ustensiles pour faire sauter le gouvernement",
+"b": "Guy de Vieuvicq se réveillera en prison"
+},
+{
+"id": "f293",
+"kind": "status",
+"para": "c30p037",
+"status": "wish",
+"holder": "Jeanne",
+"event": "Jeanne voudrait battre Hémery"
+},
+{
+"id": "f301",
+"kind": "status",
+"para": "c30p028",
+"status": "future",
+"holder": "Javerlhac",
+"event": "Tout Paris connaîtra l'histoire demain"
+},
+{
+"id": "f318",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p023",
+"c30p023"
+],
+"a": "tout cela ressemble à un rêve",
+"b": "Guy ne raisonne plus"
+},
+{
+"id": "f322",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c30p035"
+],
+"a": "Madame Hémery envoie à Jeanne un regard venimeux",
+"b": "Jeanne fait un mouvement comme si un serpent l'avait piquée"
+}
+]
