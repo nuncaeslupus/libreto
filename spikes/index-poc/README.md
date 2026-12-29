@@ -1128,3 +1128,25 @@ size. One judge pass + verify (judge wording as in run 20):
 
 0 traps on both; the other kept pairs (1 Spanish, 2 Italian) are real and in the examiner
 notes. Evidence in `run20/generic-v2/` and `run18/generic-v2/`.
+
+### One judge file per call, and where the misses are now (run 20)
+
+Same 9 group files as `run20/generic-v2/`, judged again with one file per call instead of four
+or five per call:
+
+| Judge calls | Seeds before verify | After verify | Traps |
+|-------------|--------------------:|-------------:|------:|
+| 4–5 files per call | 13 | 13/20 | 0 |
+| 1 file per call | 15 | 14/20 | 0 |
+| Union of both + who-knew-what layer | – | 16/20 | 0 |
+
+Within the usual ±2 of one pass, but the direction matches the earlier lesson (smaller
+inputs, better attention), at no extra reading cost. Rule from now on: one judge file per call.
+
+Where the remaining misses sit (code check, no model):
+- extraction: only 1 seed of 40 (both books) sits in a paragraph with no fact rows;
+- grouping: both sides now share a judge file for 18/20 (Spanish) and 15/20 (Italian);
+- same-chapter clashes: 1 seed of 40; the judge files skip groups inside one chapter, which
+  real manuscripts will need, but the tests cannot measure it yet;
+- so the judge is still the main loss; a second independent pass and the verifier remain the
+  cheapest fix.
