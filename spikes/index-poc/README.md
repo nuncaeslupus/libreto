@@ -677,3 +677,19 @@ the cause questions (L2 5 → 7) and halves what is read. Misses left: a trigger
 one line of dialogue, a pace judged from the prose itself, and one character's final view
 of the book's theme. Some discourse relations came out in English for a German book;
 `why` searches then miss them (the prompt says "language of the book"; enforce it in code).
+
+**Event status on a trap text** (`run18/factuality/`). Another model wrote two original
+chapters (Spanish, 3.9k words) hiding 14 events whose reality is not plain (2 dreams, 2
+lies, 2 plans, 2 wishes, a rumour, a hypothetical, a false belief, a negated event, a
+memory, a story told by a character), 3 real contradictions and 4 apparent ones (one side a
+dream, a lie, a rumour or a false belief). Small model for claims and discourse; large
+model for the contradiction check.
+- Status: 12 of 14 events got the right status. Both lies were missed (stored as a
+  question and as a future event): a lie is only visible when a later passage exposes it,
+  which a one-chapter pass cannot see. That needs a cross-chapter step: when a later fact
+  contradicts what a character said, mark the earlier line as a lie.
+- Contradictions: 3/3 real found and 0/4 apparent flagged, both with claims only and with
+  claims + status. The implicit claims prompt already records who says or believes what,
+  which is enough here. The test is too easy to show a difference; harder traps next
+  (a dream told without any hint until much later, a lie never exposed in words).
+- Again, part of the discourse output came out in English for a non-English book.
