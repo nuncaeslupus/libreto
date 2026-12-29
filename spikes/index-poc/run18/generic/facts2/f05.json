@@ -1,0 +1,684 @@
+{
+ "facts": [
+  {
+   "para": "c28p008",
+   "entity": "narratore",
+   "property": "ha studiato diritto all'università; ricorda il vadimonium studiato al terzo anno",
+   "value": "sì (al terzo anno)",
+   "when": "passato, all'università",
+   "account": "narratore ricorda"
+  },
+  {
+   "para": "c28p012",
+   "entity": "Augusto (figlio del narratore)",
+   "property": "è figlio del narratore",
+   "value": "figlio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c28p013",
+   "entity": "narratore",
+   "property": "in tempi lontani non aveva né un figlio né un cliente",
+   "value": "nessun figlio, nessun cliente",
+   "when": "prima della nascita di Augusto",
+   "account": "story"
+  },
+  {
+   "para": "c28p015",
+   "entity": "narratore",
+   "property": "fa l'avvocato",
+   "value": "avvocato",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c28p017",
+   "entity": "Augusto",
+   "property": "va a scuola ogni mattina con lo zaino ad armacollo",
+   "value": "zaino ad armacollo",
+   "when": "ogni mattina (abitudine)",
+   "account": "story"
+  },
+  {
+   "para": "c28p018",
+   "entity": "Augusto",
+   "property": "zaino enorme",
+   "value": "zaino enorme",
+   "when": "ogni mattina (abitudine)",
+   "account": "story"
+  },
+  {
+   "para": "c28p020",
+   "entity": "narratore",
+   "property": "è stato portato in giro da Augusto sul braccio teso; Augusto lo ammirava come forte",
+   "value": "forte",
+   "when": "tempo dell'infanzia di Augusto",
+   "account": "narratore ricorda"
+  },
+  {
+   "para": "c28p020",
+   "entity": "Augusto",
+   "property": "è andato in cucina dallo spaccalegna a dire che il babbo era più forte di lui",
+   "value": "il babbo più forte",
+   "when": "tempo dell'infanzia di Augusto",
+   "account": "narratore ricorda"
+  },
+  {
+   "para": "c28p021",
+   "entity": "narratore",
+   "property": "è un portento di dottrina",
+   "value": "portento di dottrina",
+   "when": "tempo dell'infanzia di Augusto",
+   "account": "Augusto crede (narratore riferisce)"
+  },
+  {
+   "para": "c28p022",
+   "entity": "narratore",
+   "property": "sa tutto",
+   "value": "tu sai tutto",
+   "when": "quando Augusto non sapeva nulla",
+   "account": "Augusto dice al narratore"
+  },
+  {
+   "para": "c28p023",
+   "entity": "maestro di Augusto",
+   "property": "avrebbe abusato della sua scienza per tormentare Augusto",
+   "value": "ipotesi su un giorno di scuola",
+   "when": "quel giorno",
+   "account": "narratore sospetta"
+  },
+  {
+   "para": "c28p023",
+   "entity": "narratore",
+   "property": "sa più del maestro",
+   "value": "tu sai più del maestro (talvolta)",
+   "when": "talvolta",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c28p038",
+   "entity": "cliente del narratore",
+   "property": "la sua roba è chiesta in sequestro dalla parte avversaria",
+   "value": "richiesta di sequestro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c28p041",
+   "entity": "cliente del narratore",
+   "property": "la sua roba non viene sequestrata",
+   "value": "non sequestrata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c29p001",
+   "entity": "narratore",
+   "property": "studia storia ogni sera, rubando mezz'ora alle cause",
+   "value": "mezz'ora ogni sera, sul compendio di storia",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c29p002",
+   "entity": "scolaresca di Augusto",
+   "property": "è arrivata in Persia al regno di Dario III Codomano; poi se n'è andata in Assiria",
+   "value": "Persia (Dario III Codomano), poi Assiria",
+   "when": "un mattino; la sera stessa",
+   "account": "story"
+  },
+  {
+   "para": "c29p002",
+   "entity": "Augusto",
+   "property": "nomina Salmanassarre e Sennacheribbo alla presenza del padre",
+   "value": "Salmanassarre, Sennacheribbo",
+   "when": "la sera di quel mattino",
+   "account": "story"
+  },
+  {
+   "para": "c29p004",
+   "entity": "libriccini di Augusto (geografia, storia sacra, aritmetica)",
+   "property": "sono tre libriccini di poche pagine",
+   "value": "tre libriccini",
+   "when": "per parecchie settimane",
+   "account": "story"
+  },
+  {
+   "para": "c29p008",
+   "entity": "Augusto",
+   "property": "contesta il padre nelle cose elementari, rispondendo 'L'ha detto il maestro!'",
+   "value": "'L'ha detto il maestro!'",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c29p010",
+   "entity": "Evangelina",
+   "property": "difende il narratore davanti ad Augusto",
+   "value": "tenta di sollevare il padre sopra il maestro; senza effetto",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c29p010",
+   "entity": "Augusto",
+   "property": "non fa più illusioni sulla dottrina del padre",
+   "value": "non si fa più illusioni",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c29p012",
+   "entity": "narratore",
+   "property": "studia in segreto montagne, popolazioni, ipotenusa, eucarestia",
+   "value": "argomenti studiati di nascosto",
+   "when": "in quel periodo",
+   "account": "story"
+  },
+  {
+   "para": "c30p001",
+   "entity": "Augusto",
+   "property": "non è forte nelle matematiche",
+   "value": "non forte",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c30p002",
+   "entity": "Augusto",
+   "property": "è curvo al tavolino tutta la mattina sul problema",
+   "value": "tutta la mattina",
+   "when": "quella mattina",
+   "account": "Evangelina dice al narratore"
+  },
+  {
+   "para": "c30p005",
+   "entity": "problema assegnato ad Augusto",
+   "property": "coinvolge la geometria piana",
+   "value": "geometria piana",
+   "when": "quella mattina",
+   "account": "Evangelina dice al narratore"
+  },
+  {
+   "para": "c30p008",
+   "entity": "problema assegnato ad Augusto",
+   "property": "un fabbricante di mattoni deve coprire con mattoni il pavimento di una stanza trapezoidale",
+   "value": "mattoni per una stanza trapezoidale",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c30p015",
+   "entity": "narratore",
+   "property": "rifiuta udienza a un cliente che voleva parlargli",
+   "value": "udienza rifiutata",
+   "when": "mentre risolve il problema",
+   "account": "story"
+  },
+  {
+   "para": "c30p019",
+   "entity": "Augusto",
+   "property": "torna da scuola abbattuto e sta in cucina",
+   "value": "come un cane battuto",
+   "when": "quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c30p020",
+   "entity": "problema assegnato ad Augusto",
+   "property": "è sbagliato, secondo Augusto",
+   "value": "'il problema è sbagliato'",
+   "when": "quel giorno",
+   "account": "Augusto dice al narratore"
+  },
+  {
+   "para": "c30p022",
+   "entity": "risposta attesa al problema",
+   "property": "doveva dare 4526 mattoni",
+   "value": "4526 mattoni",
+   "when": "quel giorno",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c30p022",
+   "entity": "risposta data dal narratore al problema",
+   "property": "ne dà 3916 mattoni",
+   "value": "3916 mattoni",
+   "when": "quel giorno",
+   "account": "Augusto dice"
+  },
+  {
+   "para": "c30p024",
+   "entity": "Laurina (figlia del narratore, la piccola studiosa)",
+   "property": "si è arrampicata sulla poltrona a leggere il codice di procedura",
+   "value": "codice di procedura",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c30p025",
+   "entity": "Laurina",
+   "property": "sa la serie di addizioni di due fino a trenta",
+   "value": "due più due... fino a trenta",
+   "when": "scene",
+   "account": "Laurina dice al padre"
+  },
+  {
+   "para": "c30p027",
+   "entity": "avvocato Epaminonda Placidi",
+   "property": "narra una scenetta che non lo riguarda",
+   "value": "scenetta tra Ermenegildo ed Ermenegilda",
+   "when": "cornice dell'intermezzo",
+   "account": "story"
+  },
+  {
+   "para": "c30p029",
+   "entity": "Ermenegilda",
+   "property": "è la moglie di Ermenegildo",
+   "value": "moglie",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c30p034",
+   "entity": "Ermenegildo",
+   "property": "sarebbe tornato da un viaggio con treno celerissimo; la moglie lo ha visto sul Corso",
+   "value": "ritorno da un viaggio",
+   "when": "quella mattina",
+   "account": "Ermenegilda dice al marito (scherzando)"
+  },
+  {
+   "para": "c30p047",
+   "entity": "Santi (amico di casa)",
+   "property": "ultima visita in casa",
+   "value": "circa due settimane fa",
+   "when": "ultima visita",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p048",
+   "entity": "Santi (amico di casa)",
+   "property": "ultima visita in casa",
+   "value": "più di venti giorni fa",
+   "when": "ultima visita",
+   "account": "Ermenegilda corregge il marito"
+  },
+  {
+   "para": "c30p051",
+   "entity": "Santi",
+   "property": "è un uomo di scienza, ha sposato la scienza",
+   "value": "uomo che ha sposato la scienza",
+   "when": "presente",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p061",
+   "entity": "Santi",
+   "property": "ultima visita in casa",
+   "value": "ventidue giorni fa",
+   "when": "ultima visita",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p062",
+   "entity": "Santi",
+   "property": "ultima visita in casa",
+   "value": "ventitré giorni fa, un mercoledì",
+   "when": "ultima visita",
+   "account": "Ermenegilda corregge: ventitré"
+  },
+  {
+   "para": "c30p062",
+   "entity": "Ermenegildo (con Santi)",
+   "property": "tornato a casa dopo la mezzanotte quella sera",
+   "value": "dopo mezzanotte",
+   "when": "sera della visita",
+   "account": "Ermenegilda dice"
+  },
+  {
+   "para": "c30p063",
+   "entity": "Santi",
+   "property": "ha preso il treno delle undici e venti",
+   "value": "treno delle 23:20",
+   "when": "sera della visita",
+   "account": "Ermenegildo dice (corregge la moglie)"
+  },
+  {
+   "para": "c30p063",
+   "entity": "Ermenegildo (con Santi)",
+   "property": "rientrato un quarto d'ora prima di mezzanotte",
+   "value": "un quarto d'ora prima di mezzanotte",
+   "when": "sera della visita",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p066",
+   "entity": "giorno della visita di Santi",
+   "property": "pioveva; la moglie era rimasta sola a casa",
+   "value": "pioggia",
+   "when": "sera della visita",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p066",
+   "entity": "Santi",
+   "property": "esce poco dopo il desinare; la moglie sta a casa",
+   "value": "esce poco",
+   "when": "tempo presente",
+   "account": "Santi dice a Ermenegildo, che lo riferisce"
+  },
+  {
+   "para": "c30p078",
+   "entity": "Santi",
+   "property": "ha la moglie che non riesce a capire certi suoi sentimenti",
+   "value": "la moglie non capisce",
+   "when": "tempo presente",
+   "account": "Santi dice a Ermenegildo, che lo riferisce"
+  },
+  {
+   "para": "c30p103",
+   "entity": "Santi",
+   "property": "ha un affetto purissimo per una donna lontana, che gli scrive",
+   "value": "affetto per un'amica lontana",
+   "when": "tempo presente",
+   "account": "Santi confida a Ermenegildo"
+  },
+  {
+   "para": "c30p107",
+   "entity": "Santi",
+   "property": "chiede se smettere la corrispondenza",
+   "value": "chiede consiglio",
+   "when": "tempo presente",
+   "account": "Santi chiede a Ermenegildo"
+  },
+  {
+   "para": "c30p111",
+   "entity": "corrispondenza tra Santi e l'amica lontana",
+   "property": "le lettere arrivano con un recapito segreto",
+   "value": "recapito segreto",
+   "when": "tempo presente",
+   "account": "Santi assicura Ermenegildo"
+  },
+  {
+   "para": "c30p113",
+   "entity": "amica lontana di Santi",
+   "property": "ha marito",
+   "value": "ha marito",
+   "when": "tempo presente",
+   "account": "Santi dice a Ermenegildo, che lo riferisce"
+  },
+  {
+   "para": "c30p115",
+   "entity": "amica lontana di Santi",
+   "property": "è giovane",
+   "value": "giovane",
+   "when": "tempo presente",
+   "account": "Santi dice a Ermenegildo"
+  },
+  {
+   "para": "c30p117",
+   "entity": "Santi e amica lontana",
+   "property": "si vedono raramente, quando lui viaggia; quasi non si riconoscono",
+   "value": "raramente",
+   "when": "tempo presente",
+   "account": "Santi dice a Ermenegildo"
+  },
+  {
+   "para": "c30p131",
+   "entity": "Ermenegilda",
+   "property": "è la corrispondente segreta di Santi da un anno",
+   "value": "da un anno",
+   "when": "da un anno",
+   "account": "Ermenegilda afferma (confessione)"
+  },
+  {
+   "para": "c30p134",
+   "entity": "giorno della visita di Santi",
+   "property": "era un mercoledì piovoso",
+   "value": "mercoledì, pioveva",
+   "when": "quel giorno",
+   "account": "Ermenegilda dice"
+  },
+  {
+   "para": "c30p150",
+   "entity": "foglio (autografo della modista)",
+   "property": "è un conto per un cappellino di paglia di Firenze, non ancora saldato, di poco costo",
+   "value": "cappellino non saldato, costo irrisorio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c30p085",
+   "entity": "pittore Vaghi",
+   "property": "ha sessantacinque anni",
+   "value": "sessantacinque anni",
+   "when": "presente",
+   "account": "Ermenegilda dice"
+  },
+  {
+   "para": "c30p086",
+   "entity": "pittore Vaghi",
+   "property": "ha ricominciato a dire che il matrimonio non conviene",
+   "value": "dieci anni fa",
+   "when": "dieci anni fa",
+   "account": "Ermenegildo dice"
+  },
+  {
+   "para": "c30p088",
+   "entity": "pittore Vaghi",
+   "property": "ha i capelli bianchi e non è ricco",
+   "value": "capelli bianchi, non ricco",
+   "when": "presente",
+   "account": "Ermenegildo immagina"
+  },
+  {
+   "para": "c31p009",
+   "entity": "Augusto e Laurina",
+   "property": "sono i figli del narratore ed Evangelina",
+   "value": "figli",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p021",
+   "entity": "avvocato Marozzi",
+   "property": "gli è morto il figlio l'altra notte",
+   "value": "morto l'altra notte",
+   "when": "l'altra notte",
+   "account": "narratore dice a Evangelina"
+  },
+  {
+   "para": "c31p022",
+   "entity": "figlio dell'avvocato Marozzi",
+   "property": "morto di angina maligna",
+   "value": "angina maligna",
+   "when": "recente",
+   "account": "narratore dice a Evangelina (conferma)"
+  },
+  {
+   "para": "c31p025",
+   "entity": "figlio dell'avvocato Marozzi",
+   "property": "era robusto e forte",
+   "value": "robusto, forte",
+   "when": "recente",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c31p026",
+   "entity": "figlio dell'avvocato Marozzi",
+   "property": "morto in pochi giorni di malattia",
+   "value": "pochi giorni",
+   "when": "recente",
+   "account": "narratore dice a Evangelina"
+  },
+  {
+   "para": "c31p028",
+   "entity": "figlio dell'avvocato Marozzi",
+   "property": "stava meglio l'altro ieri, morto ieri",
+   "value": "morto ieri",
+   "when": "recente",
+   "account": "narratore dice a Evangelina"
+  },
+  {
+   "para": "c31p028",
+   "entity": "medici del figlio di Marozzi",
+   "property": "gli bruciavano la gola e gli davano chinino",
+   "value": "bruciature alla gola, chinino",
+   "when": "recente",
+   "account": "narratore dice a Evangelina"
+  },
+  {
+   "para": "c31p037",
+   "entity": "Augusto",
+   "property": "ha una mezza pagnottina in tasca",
+   "value": "mezza pagnottina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c32p002",
+   "entity": "narratore",
+   "property": "legge ogni giorno il numero dei casi e le dicerie sulla malattia",
+   "value": "ogni mattina e sera",
+   "when": "nel periodo dell'epidemia",
+   "account": "story"
+  },
+  {
+   "para": "c32p003",
+   "entity": "medico condotto (di campagna)",
+   "property": "tutti i suoi ammalati sono guariti con la sua cura",
+   "value": "tutti guariti",
+   "when": "prima ricetta",
+   "account": "medico condotto afferma nella sua ricetta"
+  },
+  {
+   "para": "c32p007",
+   "entity": "due altri medici di campagna",
+   "property": "hanno metodi di cura diversi, entrambi infallibili",
+   "value": "metodi diversi, infallibili",
+   "when": "giorno dopo la prima ricetta",
+   "account": "i due medici dichiarano"
+  },
+  {
+   "para": "c32p007",
+   "entity": "rimedi proposti dai medici",
+   "property": "sugo di limone, acido fenico, ghiaccio puro",
+   "value": "sugo di limone, acido fenico, ghiaccio puro",
+   "when": "nel periodo dell'epidemia",
+   "account": "narratore riassume le ricette"
+  },
+  {
+   "para": "c32p013",
+   "entity": "bambino di sei anni",
+   "property": "colto dalla malattia mentre giocava, morto la mattina",
+   "value": "morto la mattina",
+   "when": "ieri",
+   "account": "Evangelina dice (dalle gazzette)"
+  },
+  {
+   "para": "c32p013",
+   "entity": "figlio di un medico",
+   "property": "morto in poche ore",
+   "value": "poche ore",
+   "when": "l'altro giorno",
+   "account": "Evangelina dice (dalle gazzette)"
+  },
+  {
+   "para": "c32p015",
+   "entity": "Evangelina",
+   "property": "è la moglie del narratore e legge le gazzette",
+   "value": "gazzette",
+   "when": "da qualche tempo",
+   "account": "story"
+  },
+  {
+   "para": "c33p004",
+   "entity": "casa dell'avvocato Placidi",
+   "property": "non aveva più un quattrino",
+   "value": "nessun quattrino",
+   "when": "un giorno del passato",
+   "account": "narratore ricorda con Evangelina"
+  },
+  {
+   "para": "c33p005",
+   "entity": "Vacheron del narratore",
+   "property": "messo a pegno, ogni volta ottanta lire",
+   "value": "ottanta lire ogni volta",
+   "when": "passato, più volte",
+   "account": "Evangelina ricorda"
+  },
+  {
+   "para": "c33p006",
+   "entity": "Vacheron del narratore",
+   "property": "mangiato e rimangiato, cioè impegnato più volte",
+   "value": "più volte",
+   "when": "un Natale",
+   "account": "narratore ricorda"
+  },
+  {
+   "para": "c33p006",
+   "entity": "Augusto",
+   "property": "si ammalò mentre era a balia",
+   "value": "malato",
+   "when": "tempo della balia",
+   "account": "narratore ricorda"
+  },
+  {
+   "para": "c33p006",
+   "entity": "Laurina",
+   "property": "ebbe un grosso furuncolo, operato da un chirurgo dell'Ospedale Maggiore",
+   "value": "furuncolo, chirurgo dell'Ospedale Maggiore",
+   "when": "tempo passato",
+   "account": "narratore ricorda"
+  },
+  {
+   "para": "c33p006",
+   "entity": "Evangelina",
+   "property": "ebbe una costipazione che le tolse la voce",
+   "value": "perse la voce",
+   "when": "tempo passato",
+   "account": "narratore ricorda"
+  },
+  {
+   "para": "c33p007",
+   "entity": "merlo di famiglia",
+   "property": "morto per aver inghiottito un ago da cucire",
+   "value": "ago da cucire",
+   "when": "tempo passato",
+   "account": "Evangelina scherza ricordando"
+  },
+  {
+   "para": "c33p010",
+   "entity": "Antonio, marito della balia",
+   "property": "sarebbe venuto ad avvisare che il bambino stava male",
+   "value": "avviso che il bambino stava male",
+   "when": "tempo della balia",
+   "account": "narratore ammette che non era vero"
+  },
+  {
+   "para": "c33p013",
+   "entity": "Augusto",
+   "property": "era stato a balia a Rho",
+   "value": "Rho",
+   "when": "tempo passato",
+   "account": "narratore ricorda"
+  },
+  {
+   "para": "c33p016",
+   "entity": "Vacheron del narratore",
+   "property": "messo a pegno tanti anni fa",
+   "value": "tanti anni fa",
+   "when": "tanti anni fa",
+   "account": "Evangelina ricorda"
+  },
+  {
+   "para": "c33p016",
+   "entity": "Laurina",
+   "property": "ebbe un rosso furuncolo",
+   "value": "furuncolo",
+   "when": "l'anno scorso",
+   "account": "Evangelina dice"
+  }
+ ]
+}

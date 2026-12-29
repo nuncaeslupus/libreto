@@ -1,0 +1,1092 @@
+{
+ "facts": [
+  {
+   "para": "c16p001",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "apellido",
+   "value": "Albornoz, nombre ilustre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p001",
+   "entity": "certamen de belleza femenina",
+   "property": "lugar de celebración",
+   "value": "primero en Spa y luego en Budapest",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p001",
+   "entity": "Cornelia Szekely",
+   "property": "premio",
+   "value": "húngara, laureada del certamen de belleza",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p002",
+   "entity": "retrato de la condesa de Albornoz",
+   "property": "pintor",
+   "value": "Bonnat",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p002",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "plan",
+   "value": "hacer circular el retrato de exposición en exposición para que el buril y la fotografía lo difundan",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p002",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "ojos",
+   "value": "pasados por agua, según la frase de Diógenes",
+   "when": "scene",
+   "account": "la condesa cree así de sus ojos (narrador: 'creíalos ella')"
+  },
+  {
+   "para": "c16p003",
+   "entity": "retrato de la condesa de Albornoz",
+   "property": "precio",
+   "value": "cuarenta mil francos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "retrato de la condesa de Albornoz",
+   "property": "fecha de entrega",
+   "value": "concluido para la próxima exposición de Viena",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "sesiones de posado",
+   "value": "tres veces por semana en el estudio de Bonnat, desde noviembre en París",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "Juanito Velarde",
+   "property": "estado en el sueño de Currita",
+   "value": "vivo y sonriente, le trae el retrato al hotel",
+   "when": "the night before the scene",
+   "account": "sueño de Currita (narrador)"
+  },
+  {
+   "para": "c16p004",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "recado a Bonnat",
+   "value": "pide que no la aguarde: debe acompañar a la reina a la capilla expiatoria del bulevar Haussmann",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c16p004",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "mantilla",
+   "value": "española de encajes, riquísima, prendida por Kate",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p004",
+   "entity": "Kate, la doncella",
+   "property": "nacionalidad y oficio",
+   "value": "doncella inglesa de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p004",
+   "entity": "reloj del Grand Hôtel",
+   "property": "hora",
+   "value": "dio las once",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c16p005",
+   "entity": "duquesa de Bara",
+   "property": "destino",
+   "value": "palacio Basilewsky, con Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p005",
+   "entity": "duquesa de Bara",
+   "property": "espera",
+   "value": "ha avisado a Currita con su doncella que la aguarda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p008",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "paradero",
+   "value": "no ha vuelto desde la noche anterior",
+   "when": "scene",
+   "account": "Kate dice a Currita"
+  },
+  {
+   "para": "c16p012",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "rasgo físico",
+   "value": "rizo rojo sobre la frente que encubre una manchita de pecas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p012",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "tabaco",
+   "value": "nunca ha soportado el humo del tabaco",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p015",
+   "entity": "duquesa de Bara",
+   "property": "nombre de pila",
+   "value": "Beatriz",
+   "when": "scene",
+   "account": "Currita la llama así"
+  },
+  {
+   "para": "c16p016",
+   "entity": "duquesa de Bara",
+   "property": "atuendo",
+   "value": "toilette de luto con mantilla española",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p019",
+   "entity": "abanico de Currita",
+   "property": "lugar de compra",
+   "value": "Compagnie Lyormaise, a la vuelta de la esquina",
+   "when": "the day before the scene",
+   "account": "Currita dice a la duquesa"
+  },
+  {
+   "para": "c16p019",
+   "entity": "abanico de Currita",
+   "property": "comprado por",
+   "value": "Currita, el día anterior",
+   "when": "the day before the scene",
+   "account": "Currita dice a la duquesa"
+  },
+  {
+   "para": "c16p020",
+   "entity": "abanico",
+   "property": "material",
+   "value": "nácar quemado, muy oscuro, con país de seda negra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p020",
+   "entity": "duquesa de Bara",
+   "property": "hábito con los pagos",
+   "value": "distraída para pagar sus deudas",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p020",
+   "entity": "Kate",
+   "property": "encargo",
+   "value": "pagaría el segundo abanico en la tienda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p020",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "regreso",
+   "value": "ha vuelto a casa",
+   "when": "scene",
+   "account": "Kate avisa a Currita"
+  },
+  {
+   "para": "c16p025",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "años de matrimonio",
+   "value": "catorce, sin un solo disgusto",
+   "when": "scene",
+   "account": "Currita dice a la duquesa"
+  },
+  {
+   "para": "c16p025",
+   "entity": "Lilí y Alfredito",
+   "property": "parentesco",
+   "value": "hijos de Currita",
+   "when": "scene",
+   "account": "Currita dice a la duquesa"
+  },
+  {
+   "para": "c16p026",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "aspecto al volver",
+   "value": "cuello del gabán levantado, camisa ajada, sombrero aplastado, ojos rojos e hinchados, aliento a vino trasnochado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p027",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "dónde estuvo",
+   "value": "dice que ha ido a ver a los antropófagos del Jardín de las Plantas",
+   "when": "the night before the scene",
+   "account": "Fernandito dice a Currita; el narrador lo presenta como mentira"
+  },
+  {
+   "para": "c16p031",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "vestimenta de la visita",
+   "value": "frac y corbata blanca a las diez de la mañana",
+   "when": "that morning",
+   "account": "story (ironía del narrador)"
+  },
+  {
+   "para": "c16p036",
+   "entity": "Jacobo Sabadell",
+   "property": "nombre y parentesco",
+   "value": "marido de la prima Elvira de Currita; se llama Jacobo Sabadell",
+   "when": "scene",
+   "account": "Currita dice a Fernandito"
+  },
+  {
+   "para": "c16p036",
+   "entity": "Elvira",
+   "property": "parentesco",
+   "value": "prima de Currita, esposa de Jacobo Sabadell",
+   "when": "scene",
+   "account": "Currita dice a Fernandito"
+  },
+  {
+   "para": "c16p037",
+   "entity": "Jacobo Sabadell",
+   "property": "nombre de pila",
+   "value": "Jacobo",
+   "when": "scene",
+   "account": "Fernandito cree que se llama Benito (error)"
+  },
+  {
+   "para": "c16p040",
+   "entity": "quince mil duros de la lotería",
+   "property": "ganados por",
+   "value": "Velarde",
+   "when": "before the scene",
+   "account": "Currita pregunta a Fernandito, que los habría cobrado a la chita callando"
+  },
+  {
+   "para": "c16p044",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "aversión",
+   "value": "aborrece los retratos; nunca ha tocado una máquina fotográfica",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p045",
+   "entity": "babucha de la cadina",
+   "property": "guardada en",
+   "value": "cajita de cartón entre papeles de seda perfumados, sobre las rodillas de las damas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p045",
+   "entity": "tío Frasquito",
+   "property": "lleva en el coche",
+   "value": "la cajita con la babucha",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p046",
+   "entity": "Jacobo Sabadell",
+   "property": "alojamiento",
+   "value": "su aposento del Gran Hôtel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p048",
+   "entity": "babucha de la cadina",
+   "property": "lugar de compra",
+   "value": "Gran Bazar",
+   "when": "before the scene",
+   "account": "dentro del pensamiento de Jacobo (narrador)"
+  },
+  {
+   "para": "c16p048",
+   "entity": "las dos víctimas de la historia de la babucha",
+   "property": "muerte",
+   "value": "una muerta con un dogal; la otra cosida a puñaladas y arrojada viva en un saco de cuero al mar de Mármara",
+   "when": "before the scene",
+   "account": "dentro del pensamiento de Jacobo sobre la historia de la babucha (narrador)"
+  },
+  {
+   "para": "c16p051",
+   "entity": "Diógenes",
+   "property": "vivienda",
+   "value": "modesta maison meublée",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p051",
+   "entity": "Diógenes",
+   "property": "hábito con las comidas",
+   "value": "se sienta a la primera mesa puesta sin esperar invitación",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p051",
+   "entity": "Diógenes",
+   "property": "máxima",
+   "value": "'Cobra y no pagues, que somos mortales'",
+   "when": "always",
+   "account": "máxima propia de Diógenes"
+  },
+  {
+   "para": "c16p051",
+   "entity": "Diógenes",
+   "property": "bebida",
+   "value": "en toda su vida no ha probado una gota de licor",
+   "when": "always",
+   "account": "story (contradicho por c16p054, c16p088 y c17p112)"
+  },
+  {
+   "para": "c16p051",
+   "entity": "Jacobo Sabadell",
+   "property": "gasto",
+   "value": "gasta en boato y caprichos en tiempo de vacas gordas y no paga en tiempo de flacas",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c16p053",
+   "entity": "Jacobo Sabadell",
+   "property": "juramento",
+   "value": "ha jurado no pisar el suelo de París ni tomar una carta en la mano",
+   "when": "scene",
+   "account": "Jacobo dice a Diógenes"
+  },
+  {
+   "para": "c16p053",
+   "entity": "Jacobo Sabadell",
+   "property": "viaje",
+   "value": "saldrá a la mañana siguiente para Biarritz; no irá a Madrid por el cambio político",
+   "when": "scene",
+   "account": "Jacobo dice a Diógenes"
+  },
+  {
+   "para": "c16p053",
+   "entity": "Jacobo Sabadell",
+   "property": "propósito",
+   "value": "intentará reconciliarse con su mujer en Biarritz",
+   "when": "scene",
+   "account": "Jacobo dice a Diógenes"
+  },
+  {
+   "para": "c16p057",
+   "entity": "Elvira",
+   "property": "fortuna",
+   "value": "ganó el pleito con la Monterrubio; tiene una porción de miles de renta",
+   "when": "scene",
+   "account": "Diógenes dice (supone el motivo de Jacobo)"
+  },
+  {
+   "para": "c16p069",
+   "entity": "Elvira",
+   "property": "sentimiento por Jacobo",
+   "value": "lo quiere lo mismo que el primer día",
+   "when": "scene",
+   "account": "Diógenes afirma"
+  },
+  {
+   "para": "c16p073",
+   "entity": "el rabo (el punto flaco del plan de Jacobo)",
+   "property": "pertenece a",
+   "value": "padre Cifuentes",
+   "when": "scene",
+   "account": "Diógenes dice a Jacobo"
+  },
+  {
+   "para": "c16p079",
+   "entity": "Diógenes",
+   "property": "autodescripción",
+   "value": "truhán, borracho, perdis",
+   "when": "scene",
+   "account": "Diógenes dice de sí mismo"
+  },
+  {
+   "para": "c16p079",
+   "entity": "Diógenes",
+   "property": "respeto",
+   "value": "respeta las cosas de Dios: lo mamó con la leche",
+   "when": "always",
+   "account": "Diógenes dice de sí mismo"
+  },
+  {
+   "para": "c16p084",
+   "entity": "María Villasis",
+   "property": "amistad",
+   "value": "amiga íntima de Elvira; Diógenes conoció a Elvira en su casa",
+   "when": "before the scene",
+   "account": "Diógenes dice a Jacobo"
+  },
+  {
+   "para": "c16p085",
+   "entity": "María Villasis",
+   "property": "estado civil",
+   "value": "viuda",
+   "when": "scene",
+   "account": "Jacobo repite lo que dijo la duquesa de Bara ('perfecta viuda')"
+  },
+  {
+   "para": "c16p088",
+   "entity": "Diógenes",
+   "property": "estado",
+   "value": "sigue borracho desde la víspera",
+   "when": "scene",
+   "account": "Jacobo dice a Diógenes"
+  },
+  {
+   "para": "c16p090",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "estado",
+   "value": "restaurado ya de sus desperfectos de la mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c16p092",
+   "entity": "Jacobo Sabadell",
+   "property": "nombre",
+   "value": "Benito (así lo llama Villamelón)",
+   "when": "scene",
+   "account": "Villamelón dice a Jacobo"
+  },
+  {
+   "para": "c16p094",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "almuerzo",
+   "value": "espera a Jacobo a almorzar a las dos",
+   "when": "scene",
+   "account": "Villamelón dice a Jacobo"
+  },
+  {
+   "para": "c16p094",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "servicio",
+   "value": "de servicio con la reina ese día",
+   "when": "scene",
+   "account": "Villamelón dice"
+  },
+  {
+   "para": "c16p095",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "hazaña",
+   "value": "héroe del combate navo-terrestre de Cabo Negro",
+   "when": "before the scene",
+   "account": "story (ironía del narrador)"
+  },
+  {
+   "para": "c16p096",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "afecto",
+   "value": "tiene debilidad por la familia y 'delira' por Benito (Jacobo)",
+   "when": "always",
+   "account": "Villamelón dice"
+  },
+  {
+   "para": "c16p101",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "edad",
+   "value": "cincuenta y ocho años cumplidos",
+   "when": "scene",
+   "account": "Villamelón dice de sí mismo"
+  },
+  {
+   "para": "c16p101",
+   "entity": "Fernandito (marqués de Villamelón)",
+   "property": "memoria",
+   "value": "muy mala, y cada día peor",
+   "when": "scene",
+   "account": "Villamelón dice de sí mismo"
+  },
+  {
+   "para": "c17p001",
+   "entity": "tío Frasquito",
+   "property": "estado",
+   "value": "no puede ya con las piernas",
+   "when": "scene",
+   "account": "story (ironía del narrador)"
+  },
+  {
+   "para": "c17p002",
+   "entity": "tío Frasquito",
+   "property": "visitas de una vez",
+   "value": "sesenta y nueve visitas en un día para anunciar un casamiento",
+   "when": "twenty years before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p002",
+   "entity": "Luisito Bonaparte",
+   "property": "título",
+   "value": "conde consorte de Teba",
+   "when": "twenty years before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p003",
+   "entity": "babucha de la cadina",
+   "property": "autenticidad",
+   "value": "apócrifa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p003",
+   "entity": "tío Frasquito",
+   "property": "exhibición de la babucha",
+   "value": "la mostró a dos terceras partes de la colonia española",
+   "when": "that afternoon",
+   "account": "story"
+  },
+  {
+   "para": "c17p004",
+   "entity": "Jacobo Sabadell",
+   "property": "edad",
+   "value": "treinta y tres años",
+   "when": "scene",
+   "account": "story (recuerdo de Jacobo)"
+  },
+  {
+   "para": "c17p007",
+   "entity": "Elvira",
+   "property": "paradero",
+   "value": "debe de estar en Biarritz",
+   "when": "scene",
+   "account": "tío Frasquito cree; dice que la López Moreno la vio ayer"
+  },
+  {
+   "para": "c17p013",
+   "entity": "padre Cifuentes",
+   "property": "parentesco",
+   "value": "sobrino del tío Frasquito; hermano de madre de la Vegallana",
+   "when": "scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p013",
+   "entity": "padre Cifuentes",
+   "property": "padre",
+   "value": "Tonino Cifuentes, que fue subsecretario de Estado en tiempo de Iztúriz",
+   "when": "before the scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p013",
+   "entity": "padre Cifuentes",
+   "property": "ingreso",
+   "value": "entró en la Compañía",
+   "when": "before the scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p015",
+   "entity": "padre Cifuentes",
+   "property": "residencia",
+   "value": "en París, rue de Sévres",
+   "when": "scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p015",
+   "entity": "padre Cifuentes",
+   "property": "viajes a España",
+   "value": "desde el 68 no ha estado en España sino de paso",
+   "when": "since 1868",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p023",
+   "entity": "padre Cifuentes",
+   "property": "carácter",
+   "value": "un cuitadito sin pizca de mundo que habla del infierno con diablos feos",
+   "when": "always",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p024",
+   "entity": "padre Cifuentes",
+   "property": "entierro del general Tercena",
+   "value": "estuvo y dio la tarde a Frasquito hablándole de la muerte",
+   "when": "before the scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p024",
+   "entity": "Pepita Abando",
+   "property": "relación",
+   "value": "amante de Pablo Verra; todo Madrid lo sabía",
+   "when": "before the scene",
+   "account": "tío Frasquito dice (rumor)"
+  },
+  {
+   "para": "c17p024",
+   "entity": "Pablo Verra (Pablitos)",
+   "property": "enfermedad y muerte",
+   "value": "enfermó y murió sin la visita del padre Cifuentes",
+   "when": "before the scene",
+   "account": "tío Frasquito dice (exagerando: 'lo dejó morir como un perro')"
+  },
+  {
+   "para": "c17p024",
+   "entity": "padre Cifuentes",
+   "property": "negativa",
+   "value": "no entró en la casa mientras Pepita estuviera en ella",
+   "when": "before the scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p028",
+   "entity": "padre Cifuentes",
+   "property": "papel con Elvira",
+   "value": "confesor y director íntimo de Elvira",
+   "when": "scene",
+   "account": "Jacobo pregunta; tío Frasquito confirma"
+  },
+  {
+   "para": "c17p032",
+   "entity": "Jacobo Sabadell",
+   "property": "pretensión",
+   "value": "reunirse con su mujer y olvidar lo pasado",
+   "when": "scene",
+   "account": "Jacobo dice a tío Frasquito"
+  },
+  {
+   "para": "c17p042",
+   "entity": "tío Frasquito",
+   "property": "relación con la familia Sabadell",
+   "value": "amigo del padre y del abuelo de Jacobo; conoció al abuelo siendo niño",
+   "when": "before the scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p044",
+   "entity": "Elvira",
+   "property": "reputación",
+   "value": "'déclassée'; todo Madrid le ha dado de lado; sólo trata con María Villasis",
+   "when": "since the separation",
+   "account": "tío Frasquito dice a Jacobo"
+  },
+  {
+   "para": "c17p046",
+   "entity": "María Villasis",
+   "property": "parentesco",
+   "value": "sobrina del tío Frasquito",
+   "when": "scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p048",
+   "entity": "Elvira",
+   "property": "vida social",
+   "value": "se separó de Jacobo y no se la ha visto en teatros, bailes, la Castellana ni casa de Montijo",
+   "when": "since the separation",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p048",
+   "entity": "Elvira",
+   "property": "práctica religiosa",
+   "value": "dicen que está fanatizada; ayuno, misa y vigilia",
+   "when": "since the separation",
+   "account": "tío Frasquito repite lo que dicen"
+  },
+  {
+   "para": "c17p048",
+   "entity": "Elvira",
+   "property": "penitencias",
+   "value": "dormía sobre una tarima, ayunaba a pan y agua y se disciplinaba con un gato",
+   "when": "since the separation",
+   "account": "tío Frasquito repite rumores (doncella de Carmen Tagle)"
+  },
+  {
+   "para": "c17p049",
+   "entity": "V. P. Eusebio Nieremberg",
+   "property": "disciplina",
+   "value": "solía disciplinarse con un instrumento de garfios de hierro llamado gato",
+   "when": "before the scene",
+   "account": "nota 12 del narrador"
+  },
+  {
+   "para": "c17p056",
+   "entity": "Elvira",
+   "property": "residencia",
+   "value": "un principal muy modesto junto a las Carboneras",
+   "when": "scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p056",
+   "entity": "Elvira",
+   "property": "aspecto",
+   "value": "seca y desgarbada; le pareció hasta sucia",
+   "when": "before the scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p056",
+   "entity": "tío Frasquito",
+   "property": "visitas a Elvira",
+   "value": "tres veces, sin que lo recibiera",
+   "when": "before the scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p058",
+   "entity": "Elvira",
+   "property": "fortuna",
+   "value": "ganó el pleito con la Monterrubio; tiene de quince a veinte mil duros de renta",
+   "when": "scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p061",
+   "entity": "Elvira",
+   "property": "fortuna comparada",
+   "value": "más rica que Jacobo",
+   "when": "scene",
+   "account": "Jacobo dice"
+  },
+  {
+   "para": "c17p066",
+   "entity": "Jacobo Sabadell",
+   "property": "viaje",
+   "value": "quiere marchar a Biarritz cuanto antes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p068",
+   "entity": "babucha de la cadina",
+   "property": "preparación",
+   "value": "suela frotada sobre el pavimento y perfumada para parecer usada y ocultar olor a zapato nuevo",
+   "when": "the night before the scene",
+   "account": "story (juicio del narrador sobre el tío Frasquito)"
+  },
+  {
+   "para": "c17p069",
+   "entity": "duquesa de Bara",
+   "property": "deuda",
+   "value": "adeuda a la señora de López Moreno piquillos desde hace varios años; pidió prórroga",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p069",
+   "entity": "señora de López Moreno",
+   "property": "posesiones",
+   "value": "encinares de Matapuerca, provincia de Toledo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p069",
+   "entity": "señora de López Moreno",
+   "property": "título",
+   "value": "reina destronada de Matapuerca; banquera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p069",
+   "entity": "reina",
+   "property": "recibe a la señora de López Moreno",
+   "value": "al día siguiente",
+   "when": "scene",
+   "account": "la duquesa de Bara le ha anunciado"
+  },
+  {
+   "para": "c17p072",
+   "entity": "Gonzalito",
+   "property": "parentesco",
+   "value": "primogénito de la duquesa de Bara",
+   "when": "scene",
+   "account": "señora de López Moreno dice"
+  },
+  {
+   "para": "c17p072",
+   "entity": "Lucy y Gonzalito",
+   "property": "actividad",
+   "value": "han ido al Skating-Rink; Gonzalo enseña a patinar a Lucy",
+   "when": "that afternoon",
+   "account": "señora de López Moreno dice"
+  },
+  {
+   "para": "c17p075",
+   "entity": "Jacobo Sabadell",
+   "property": "almuerzo con Currita",
+   "value": "lo desairó con el pretexto de descansar del viaje",
+   "when": "that day",
+   "account": "story"
+  },
+  {
+   "para": "c17p075",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "alojamiento",
+   "value": "habitaciones del cuarto piso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p076",
+   "entity": "Leopoldina Pastor",
+   "property": "marido",
+   "value": "general Pastor",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p077",
+   "entity": "Jacobo Sabadell",
+   "property": "salida",
+   "value": "pensaba marchar a Biarritz quizá al día siguiente",
+   "when": "scene",
+   "account": "tío Frasquito anuncia"
+  },
+  {
+   "para": "c17p077",
+   "entity": "Elvira",
+   "property": "título",
+   "value": "marquesa de Sabadell; muy amada prima de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p078",
+   "entity": "Elvira",
+   "property": "reputación en el corro",
+   "value": "intrigante, beata hipócrita, mala esposa; diez años entre curas y monaguillos",
+   "when": "scene",
+   "account": "las damas del corro (habladuría)"
+  },
+  {
+   "para": "c17p080",
+   "entity": "madre Eva",
+   "property": "origen según el cuento",
+   "value": "formada del rabo de una mona, no de la costilla de Adán",
+   "when": "scene",
+   "account": "cuento que cuenta Diógenes"
+  },
+  {
+   "para": "c17p081",
+   "entity": "cuentos de Diógenes",
+   "property": "origen",
+   "value": "cuentos populares de Andalucía, recogidos por el autor",
+   "when": "always",
+   "account": "nota 13 del narrador"
+  },
+  {
+   "para": "c17p087",
+   "entity": "Currita, condesa de Albornoz",
+   "property": "petición",
+   "value": "pide que Fernandito vaya a ver a Jacobo y lo invite a comer; le espera sin falta",
+   "when": "scene",
+   "account": "Currita dice a Fernandito"
+  },
+  {
+   "para": "c17p089",
+   "entity": "tío Frasquito",
+   "property": "pechera",
+   "value": "turquesa celeste bajo la corbata blanca; gabán de pieles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p090",
+   "entity": "Diógenes",
+   "property": "apodo",
+   "value": "'Perriquito', como lo llama tío Frasquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p090",
+   "entity": "tío Frasquito",
+   "property": "cigarros",
+   "value": "lleva cigarros que nunca fuma, por si acaso",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c17p091",
+   "entity": "tío Frasquito",
+   "property": "recomendación",
+   "value": "dio a Jacobo una tarjeta de recomendación para su sobrino el padre Cifuentes",
+   "when": "before the scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p091",
+   "entity": "tío Frasquito",
+   "property": "acompañar a Jacobo",
+   "value": "no irá con él",
+   "when": "scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p094",
+   "entity": "Jacobo Sabadell",
+   "property": "salida a Biarritz",
+   "value": "sale mañana por la noche",
+   "when": "the next day",
+   "account": "tío Frasquito dice a Diógenes"
+  },
+  {
+   "para": "c17p096",
+   "entity": "Elvira",
+   "property": "dinero",
+   "value": "disfruta los millones de la Monterrubio",
+   "when": "scene",
+   "account": "tío Frasquito dice"
+  },
+  {
+   "para": "c17p096",
+   "entity": "Elvira",
+   "property": "documentos",
+   "value": "ha leído entero el cartapacio del rey, lleno de cartas que comprometen a medio ministerio",
+   "when": "scene",
+   "account": "tío Frasquito dice, 'de buena tinta'"
+  },
+  {
+   "para": "c17p097",
+   "entity": "Diógenes",
+   "property": "postura",
+   "value": "toma partido por la Sabadell (Elvira)",
+   "when": "scene",
+   "account": "tío Frasquito cuenta a Currita"
+  },
+  {
+   "para": "c17p098",
+   "entity": "Diógenes",
+   "property": "carta",
+   "value": "escribe una carta a María Villasis",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p101",
+   "entity": "Jacobo Sabadell",
+   "property": "viaje",
+   "value": "sale al día siguiente hacia Biarritz para intentar reconciliarse con Elvira",
+   "when": "the next day",
+   "account": "carta de Diógenes a María Villasis"
+  },
+  {
+   "para": "c17p101",
+   "entity": "Jacobo Sabadell",
+   "property": "pasado",
+   "value": "anda huido de Constantinopla, donde ha hecho no sé qué atrocidades",
+   "when": "before the scene",
+   "account": "carta de Diógenes (chisme)"
+  },
+  {
+   "para": "c17p101",
+   "entity": "Elvira",
+   "property": "dinero",
+   "value": "tiene dinero",
+   "when": "scene",
+   "account": "carta de Diógenes"
+  },
+  {
+   "para": "c17p101",
+   "entity": "Jacobo Sabadell",
+   "property": "conferencia",
+   "value": "tendrá una conferencia con el padre Cifuentes antes de salir",
+   "when": "the next morning",
+   "account": "carta de Diógenes"
+  },
+  {
+   "para": "c17p103",
+   "entity": "Jacobo Sabadell",
+   "property": "posible daño",
+   "value": "Diógenes le rompería un esternón si hace falta",
+   "when": "scene",
+   "account": "carta de Diógenes (amenaza)"
+  },
+  {
+   "para": "c17p105",
+   "entity": "Diógenes",
+   "property": "edad",
+   "value": "sesenta y dos años",
+   "when": "scene",
+   "account": "carta de Diógenes"
+  },
+  {
+   "para": "c17p110",
+   "entity": "Monina",
+   "property": "edad",
+   "value": "cuatro años",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p110",
+   "entity": "Monina",
+   "property": "relación con Diógenes",
+   "value": "ídolo de su corazón; le tiraba de las patillas",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p111",
+   "entity": "Monina",
+   "property": "rechazo",
+   "value": "rechazó un beso de Diógenes: '¡No..., que apesta!'",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p112",
+   "entity": "Diógenes",
+   "property": "bebida",
+   "value": "tras el rechazo estuvo tres días sin beber; al cuarto, volvió a beber; nunca más besó a la niña",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c17p113",
+   "entity": "Monina",
+   "property": "regalo prometido",
+   "value": "un muñeco que dice papá y mamá, que le llevará Diógenes",
+   "when": "scene",
+   "account": "carta de Diógenes (posdata corregida)"
+  },
+  {
+   "para": "c17p114",
+   "entity": "María Villasis",
+   "property": "título y residencia",
+   "value": "marquesa de Villasis; Villa María, Biarritz",
+   "when": "scene",
+   "account": "sobre de la carta de Diógenes"
+  }
+ ]
+}

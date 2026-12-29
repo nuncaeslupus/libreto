@@ -1,0 +1,1060 @@
+{
+ "facts": [
+  {
+   "para": "c13p001",
+   "entity": "tío Frasquito",
+   "property": "aspecto",
+   "value": "engomado, teñido, peinado y reluciente a fuerza de cosméticos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p001",
+   "entity": "tío Frasquito",
+   "property": "calzado",
+   "value": "estrechísimo, le torturaba",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p001",
+   "entity": "tío Frasquito",
+   "property": "juanetes",
+   "value": "dos morrocotudos juanetes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p001",
+   "entity": "tío Frasquito",
+   "property": "rol social",
+   "value": "tío universal de toda la Grandeza de España",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p002",
+   "entity": "tío Frasquito",
+   "property": "apodo",
+   "value": "tío Frasquito, así lo llama todo el mundo",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p002",
+   "entity": "tío Frasquito",
+   "property": "parentesco",
+   "value": "acepta el parentesco de los de sangre azul; a los demás los llama sobrinos espurios",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p003",
+   "entity": "tío Frasquito",
+   "property": "edad",
+   "value": "no ha pasado de los treinta y tres años",
+   "when": "through 1840 to 1853",
+   "account": "story"
+  },
+  {
+   "para": "c13p003",
+   "entity": "tío Frasquito",
+   "property": "asistencia",
+   "value": "asistió a la boda de la reina de Inglaterra, acompañando al enviado extraordinario de España",
+   "when": "1840",
+   "account": "story"
+  },
+  {
+   "para": "c13p003",
+   "entity": "tío Frasquito",
+   "property": "asistencia",
+   "value": "presenció la boda de su sobrina Eugenia de Guzmán con Napoleón III",
+   "when": "1853",
+   "account": "story"
+  },
+  {
+   "para": "c13p003",
+   "entity": "tío Frasquito",
+   "property": "forma de nombrar a Napoleón III",
+   "value": "mi sobrino el conde consorte de Teba",
+   "when": "after 1853",
+   "account": "story"
+  },
+  {
+   "para": "c13p004",
+   "entity": "Eugenia de Guzmán",
+   "property": "título antes de casarse",
+   "value": "condesa de Teba",
+   "when": "before 1853",
+   "account": "story"
+  },
+  {
+   "para": "c13p005",
+   "entity": "tío Frasquito",
+   "property": "cuerpo",
+   "value": "lleva treinta y dos cosas postizas, entre ellas una nalga de corcho",
+   "when": "always",
+   "account": "rumour: la leyenda susurraba"
+  },
+  {
+   "para": "c13p005",
+   "entity": "tío Frasquito",
+   "property": "talle",
+   "value": "obesidad: talle de palmera convertido en puchero de Alcorcón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p006",
+   "entity": "tío Frasquito",
+   "property": "estado civil",
+   "value": "soltero",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p006",
+   "entity": "tío Frasquito",
+   "property": "fortuna",
+   "value": "rico; sin deudas; sin vicios conocidos",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p006",
+   "entity": "tío Frasquito",
+   "property": "aficiones",
+   "value": "colecciona sellos diplomáticos; borda en tapicería; toca la flauta",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c13p007",
+   "entity": "tío Frasquito",
+   "property": "apodo",
+   "value": "Francesca di Rimini, a veces señá Frasquita",
+   "when": "scene",
+   "account": "account: Diógenes calls him so"
+  },
+  {
+   "para": "c13p010",
+   "entity": "don Amadeo",
+   "property": "situación",
+   "value": "ha huido a Lisboa con su familia",
+   "when": "scene",
+   "account": "account: telegraph news reported in the terrace"
+  },
+  {
+   "para": "c13p012",
+   "entity": "ministros del primer gobierno republicano",
+   "property": "nombres",
+   "value": "Figueras, Castelar, Pi y Margall, los dos Salmerones, Nicolás y Paquito, Córdoba",
+   "when": "scene",
+   "account": "account: tío Frasquito reads from his notebook"
+  },
+  {
+   "para": "c13p014",
+   "entity": "Fernando Córdoba",
+   "property": "ideología",
+   "value": "republicano",
+   "when": "scene",
+   "account": "account: tío Frasquito says"
+  },
+  {
+   "para": "c13p014",
+   "entity": "Fernando Córdoba",
+   "property": "pasado",
+   "value": "iba con tío Frasquito a casa de la Benavente; Fernando VII lo envió a Portugal con Luis",
+   "when": "past",
+   "account": "account: tío Frasquito recalls"
+  },
+  {
+   "para": "c13p024",
+   "entity": "don Carlos",
+   "property": "entrada",
+   "value": "ha entrado en España por Zugarramurdi",
+   "when": "scene",
+   "account": "account: telegraph news reported in the terrace"
+  },
+  {
+   "para": "c13p025",
+   "entity": "general Pastor",
+   "property": "parentesco",
+   "value": "hermano de Leopoldina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p025",
+   "entity": "general Pastor",
+   "property": "visita",
+   "value": "volvía del palacio Basilewsky de conferenciar con la reina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p025",
+   "entity": "portero del hotel",
+   "property": "nombre",
+   "value": "suizo llamado Baltasar, como el portero de Currita en Madrid",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p026",
+   "entity": "príncipes de Orleans",
+   "property": "asistencia",
+   "value": "asistirían por primera vez, en público, a la misa de aniversario de Luis XVI, reconciliados con el conde de Chambord",
+   "when": "next day",
+   "account": "story"
+  },
+  {
+   "para": "c13p027",
+   "entity": "proclamación de la República",
+   "property": "valoración",
+   "value": "un paso gigantesco hacia la Restauración",
+   "when": "scene",
+   "account": "account: general Pastor says"
+  },
+  {
+   "para": "c13p027",
+   "entity": "Thiers",
+   "property": "postura",
+   "value": "se niega a reconocer la nueva República",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p028",
+   "entity": "míster Harrilin",
+   "property": "cargo",
+   "value": "embajador de los Estados Unidos en España",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p028",
+   "entity": "míster Harrilin",
+   "property": "acción",
+   "value": "reconoce el nuevo orden en nombre de su Gobierno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p029",
+   "entity": "Harrilin",
+   "property": "dato",
+   "value": "hace tres semanas bailaban todas en su casa",
+   "when": "scene",
+   "account": "account: Leopoldina Pastor says"
+  },
+  {
+   "para": "c13p031",
+   "entity": "Harrilin",
+   "property": "vestimenta",
+   "value": "llevaba medias azules de algodón en el último baile",
+   "when": "scene",
+   "account": "account: Leopoldina Pastor says"
+  },
+  {
+   "para": "c13p032",
+   "entity": "suegro de Harrilin",
+   "property": "negocio",
+   "value": "tiene en Boston una fábrica",
+   "when": "scene",
+   "account": "account: an unnamed speaker says"
+  },
+  {
+   "para": "c13p035",
+   "entity": "señora de López Moreno (Ramona)",
+   "property": "oficio",
+   "value": "banquera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p035",
+   "entity": "señora de López Moreno (Ramona)",
+   "property": "llegada",
+   "value": "llega al Grand Hôtel desde Madrid",
+   "when": "scene",
+   "account": "account: Gorito Sardona reports"
+  },
+  {
+   "para": "c13p036",
+   "entity": "señora de López Moreno (Ramona)",
+   "property": "estado",
+   "value": "trae una oreja colgando",
+   "when": "scene",
+   "account": "account: Gorito Sardona says"
+  },
+  {
+   "para": "c13p037",
+   "entity": "señora de López Moreno (Ramona)",
+   "property": "acompañantes",
+   "value": "su hija Lucy, dos doncellas, un criado, diecisiete baúles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p037",
+   "entity": "señora de López Moreno (Ramona)",
+   "property": "herida",
+   "value": "sangre en el lóbulo de la oreja izquierda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p037",
+   "entity": "duquesa de Bara",
+   "property": "deuda",
+   "value": "tiene hipotecas sobre sus tierras con la banquera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c13p045",
+   "entity": "señor López Moreno",
+   "property": "paradero",
+   "value": "en Matapuerca, si es que vive",
+   "when": "scene",
+   "account": "account: Ramona López Moreno says"
+  },
+  {
+   "para": "c13p050",
+   "entity": "tren",
+   "property": "composición",
+   "value": "cuarenta y dos coches atestados de gente",
+   "when": "scene",
+   "account": "account: Ramona López Moreno tells"
+  },
+  {
+   "para": "c13p050",
+   "entity": "Regimiento de Luchana",
+   "property": "tropa",
+   "value": "en Vitoria añadieron otra máquina y entraron cuatro compañías",
+   "when": "scene",
+   "account": "account: Ramona López Moreno tells"
+  },
+  {
+   "para": "c13p051",
+   "entity": "señora de López Moreno (Ramona)",
+   "property": "herida",
+   "value": "le arrancaron una oreja por la ventanilla",
+   "when": "scene",
+   "account": "account: Ramona López Moreno tells"
+  },
+  {
+   "para": "c13p054",
+   "entity": "brillante",
+   "property": "valor y lugar",
+   "value": "de quinientos duros, que llevaba en la oreja",
+   "when": "scene",
+   "account": "account: Ramona López Moreno tells"
+  },
+  {
+   "para": "c13p054",
+   "entity": "autor del robo",
+   "property": "identidad",
+   "value": "un pillete de la estación, según decían; ella cree que fue el cura Santa Cruz",
+   "when": "scene",
+   "account": "account: Ramona López Moreno believes"
+  },
+  {
+   "para": "c13p054",
+   "entity": "Paulina",
+   "property": "parentesco",
+   "value": "hija de la señora de López Moreno",
+   "when": "scene",
+   "account": "account: Ramona López Moreno says"
+  },
+  {
+   "para": "c13p057",
+   "entity": "don Carlos",
+   "property": "aspecto",
+   "value": "chiquitillo, bizco, con barba rubia, picado de viruelas",
+   "when": "scene",
+   "account": "account: Ramona López Moreno says she saw"
+  },
+  {
+   "para": "c13p059",
+   "entity": "don Carlos",
+   "property": "aspecto",
+   "value": "alto, moreno, con barba negra",
+   "when": "always",
+   "account": "account: a speaker says, who met him in Vevey"
+  },
+  {
+   "para": "c13p061",
+   "entity": "don Carlos",
+   "property": "estatura",
+   "value": "dos metros de largo",
+   "when": "always",
+   "account": "account: a speaker says"
+  },
+  {
+   "para": "c13p063",
+   "entity": "general Pastor",
+   "property": "intención",
+   "value": "busca mantener el desorden, de donde ha de salir la Restauración",
+   "when": "scene",
+   "account": "account: narrator reports his aims"
+  },
+  {
+   "para": "c13p063",
+   "entity": "general Pastor",
+   "property": "conocimiento",
+   "value": "está al tanto de manejos de levantamientos socialistas en Andalucía",
+   "when": "scene",
+   "account": "account: narrator reports"
+  },
+  {
+   "para": "c13p066",
+   "entity": "Matapuerca",
+   "property": "descripción",
+   "value": "dehesa en Extremadura, de más de tres mil aranzadas, con veintisiete caseríos",
+   "when": "always",
+   "account": "account: Ramona López Moreno says"
+  },
+  {
+   "para": "c13p066",
+   "entity": "Matapuerca",
+   "property": "propiedad",
+   "value": "era de los frailes Agustinos; el marido de Ramona la compró en lo de Mendizábal",
+   "when": "past",
+   "account": "account: Ramona López Moreno says"
+  },
+  {
+   "para": "c13p069",
+   "entity": "Matapuerca",
+   "property": "suceso",
+   "value": "tras la proclamación, una horda invadió la dehesa, asesinó al aperador y a tres guardas, y se repartió las tierras",
+   "when": "scene",
+   "account": "account: Ramona López Moreno says"
+  },
+  {
+   "para": "c13p074",
+   "entity": "señora de López Moreno (Ramona)",
+   "property": "apodo",
+   "value": "reina destronada de Matapuerca",
+   "when": "scene",
+   "account": "account: general Pastor jokes"
+  },
+  {
+   "para": "c13p079",
+   "entity": "consortes López Moreno",
+   "property": "fortuna",
+   "value": "tienen repletas arcas",
+   "when": "scene",
+   "account": "account: narrator reports Pastor's calculation"
+  },
+  {
+   "para": "c13p080",
+   "entity": "Jacobo",
+   "property": "bebida",
+   "value": "vaso de leche prescrito por un médico de París, en lugar del whisky",
+   "when": "that week",
+   "account": "story"
+  },
+  {
+   "para": "c13p081",
+   "entity": "tío Frasquito",
+   "property": "parentesco",
+   "value": "sobrina espuria: la señora de López Moreno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p002",
+   "entity": "Jacobo Téllez",
+   "property": "autoimagen",
+   "value": "debió nacer en la Revolución francesa, para ser Mirabeau o Lafayette",
+   "when": "always",
+   "account": "account: Jacobo believes"
+  },
+  {
+   "para": "c14p002",
+   "entity": "Jacobo Téllez",
+   "property": "valoración",
+   "value": "como político, un pobre demonio; como caudillo, un gran mentecato",
+   "when": "1868",
+   "account": "account: those who knew him judged"
+  },
+  {
+   "para": "c14p004",
+   "entity": "Jacobo Téllez",
+   "property": "origen",
+   "value": "nacido en la aristocrática piña",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c14p005",
+   "entity": "Jacobo Téllez",
+   "property": "vida",
+   "value": "recorrió toda su larga jornada en menos de treinta años",
+   "when": "before thirty",
+   "account": "story"
+  },
+  {
+   "para": "c14p006",
+   "entity": "Jacobo Téllez",
+   "property": "edad 15",
+   "value": "sietemesino galán que dirigía cotillones en grandes salones de la corte",
+   "when": "at 15",
+   "account": "story"
+  },
+  {
+   "para": "c14p006",
+   "entity": "Jacobo Téllez",
+   "property": "edad 20",
+   "value": "tenorio que hacía gala en el Veloz Club de aventuras escandalosas",
+   "when": "at 20",
+   "account": "story"
+  },
+  {
+   "para": "c14p006",
+   "entity": "Jacobo Téllez",
+   "property": "edad 25",
+   "value": "perdido aristocrático que derrochaba los millones de su mujer",
+   "when": "at 25",
+   "account": "story"
+  },
+  {
+   "para": "c14p007",
+   "entity": "Jacobo Téllez",
+   "property": "edad 30",
+   "value": "casa arruinada por locas prodigalidades",
+   "when": "at 30",
+   "account": "story"
+  },
+  {
+   "para": "c14p008",
+   "entity": "Jacobo Téllez",
+   "property": "iniciación política",
+   "value": "Garibaldi le inició en las logias de Milán; Prim le introdujo en Inglaterra en el complot",
+   "when": "before the Revolution",
+   "account": "story"
+  },
+  {
+   "para": "c14p011",
+   "entity": "general Prim",
+   "property": "muerte",
+   "value": "asesinado en la calle del Turco el 27 de diciembre; murió el día 30",
+   "when": "27-30 December",
+   "account": "story"
+  },
+  {
+   "para": "c14p011",
+   "entity": "marqués de Sabadell (Jacobo Téllez)",
+   "property": "relación",
+   "value": "amigo íntimo y portaestandarte de Prim",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p011",
+   "entity": "marqués de Sabadell (Jacobo Téllez)",
+   "property": "cargo previsto",
+   "value": "indicado para la cartera de Fomento",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p011",
+   "entity": "marqués de Sabadell (Jacobo Téllez)",
+   "property": "paradero",
+   "value": "desaparece de la corte a la misma hora del atentado",
+   "when": "27 December",
+   "account": "story"
+  },
+  {
+   "para": "c14p012",
+   "entity": "marqués de Sabadell (Jacobo Téllez)",
+   "property": "cargo",
+   "value": "nombrado ministro plenipotenciario en Constantinopla",
+   "when": "three months after Prim's death",
+   "account": "story"
+  },
+  {
+   "para": "c14p012",
+   "entity": "marqués de Sabadell (Jacobo Téllez)",
+   "property": "carta",
+   "value": "sus disposiciones naturales son para la vida de Oriente",
+   "when": "after appointment",
+   "account": "account: his letter to the president of the Council"
+  },
+  {
+   "para": "c14p014",
+   "entity": "cadina Sarahí",
+   "property": "situación",
+   "value": "no se asoma a su celosía; la puerta del quiosco permanece cerrada",
+   "when": "one morning",
+   "account": "story"
+  },
+  {
+   "para": "c14p014",
+   "entity": "palacio",
+   "property": "rumor",
+   "value": "la noche antes resonó un lamento y se vieron dos sombras llevando una cosa negra",
+   "when": "night before",
+   "account": "account: whispered in the palace"
+  },
+  {
+   "para": "c14p015",
+   "entity": "centinela de la torre del mar de Mármara",
+   "property": "observación",
+   "value": "escuchó sobre el agua un golpe siniestro",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c14p016",
+   "entity": "eunuco",
+   "property": "hallazgo",
+   "value": "cadáver estrangulado en la orilla opuesta del Bósforo",
+   "when": "morning",
+   "account": "story"
+  },
+  {
+   "para": "c14p016",
+   "entity": "eunuco",
+   "property": "arma",
+   "value": "zurriago de cuero de hipopótamo, insignia de su clase, que sirvió de dogal",
+   "when": "morning",
+   "account": "story"
+  },
+  {
+   "para": "c14p016",
+   "entity": "embajada española",
+   "property": "ubicación",
+   "value": "en lo alto de Pera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p017",
+   "entity": "Jacobo Téllez",
+   "property": "salida",
+   "value": "sale de Constantinopla de noche con una pequeña maleta de mano",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c14p017",
+   "entity": "Jacobo Téllez",
+   "property": "estancia previa",
+   "value": "merodea dos meses por logias y garitos de Italia",
+   "when": "two months before Paris",
+   "account": "story"
+  },
+  {
+   "para": "c14p018",
+   "entity": "Jacobo Téllez",
+   "property": "alojamiento",
+   "value": "cuarto piso del hotel, habitación de doce francos diarios",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p018",
+   "entity": "Jacobo Téllez",
+   "property": "deuda",
+   "value": "tres millones de deuda al 15 por 100",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p018",
+   "entity": "Jacobo Téllez",
+   "property": "nombre completo",
+   "value": "excelentísimo señor don Jacobo Téllez-Ponce Melgarejo, marqués consorte de Sabadell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p023",
+   "entity": "cartera de viaje",
+   "property": "cierre",
+   "value": "cajón superior cerrado con llave, que Jacobo tiene en el bolsillo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p027",
+   "entity": "carta del cartapacio",
+   "property": "autor",
+   "value": "firmada por Vittorio Emmanuele, en italiano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p027",
+   "entity": "sobres sellados",
+   "property": "sello",
+   "value": "compás y escuadra cruzados en forma de rombo, sobre lacre verde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p028",
+   "entity": "pliego del cartapacio",
+   "property": "contenido",
+   "value": "artículos numerados con romanos, anotados al margen por la misma letra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p031",
+   "entity": "tercer paquete",
+   "property": "contenido",
+   "value": "dos sobres en blanco y un tercero con un nombre que hace saltar a Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p033",
+   "entity": "documentos del paquete",
+   "property": "naturaleza",
+   "value": "cartas comprometedoras con memoria adjunta; letras de cambio pagaderas a la vista",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p040",
+   "entity": "palabra 'Neckan'",
+   "property": "significado",
+   "value": "¡Venganza!",
+   "when": "scene",
+   "account": "account: Jacobo recalls it from the lodges"
+  },
+  {
+   "para": "c14p044",
+   "entity": "viejo de gabán de mackintosh",
+   "property": "descripción",
+   "value": "sube renqueando por la escalera, envuelto en gabán de mackintosh",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p045",
+   "entity": "viejo de gabán de mackintosh",
+   "property": "identidad",
+   "value": "Sabadell lo toma por el tío Frasquito, y luego lo duda",
+   "when": "scene",
+   "account": "account: Jacobo takes him for tío Frasquito, then doubts"
+  },
+  {
+   "para": "c14p045",
+   "entity": "viejo de gabán de mackintosh",
+   "property": "alojamiento",
+   "value": "entra en el cuarto contiguo al de Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p046",
+   "entity": "puertecita de comunicación",
+   "property": "construcción",
+   "value": "divide en dos un solo departamento; doble pasador por cada lado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p048",
+   "entity": "puerta del cuarto vecino",
+   "property": "material",
+   "value": "charolada, sin agujero ni resquicio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c14p052",
+   "entity": "hora",
+   "property": "momento",
+   "value": "al dar la una, golpe como de cuerpo pesado que cae sobre un colchón de muelles",
+   "when": "one o'clock",
+   "account": "story"
+  },
+  {
+   "para": "c14p055",
+   "entity": "voz del cuarto vecino",
+   "property": "lengua",
+   "value": "grita en castellano ¡Socorro! y luego en francés Au secours",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c15p001",
+   "entity": "tío Frasquito",
+   "property": "lugar",
+   "value": "pasó dos horas en el Círculo de la Unión",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c15p002",
+   "entity": "tío Frasquito",
+   "property": "dentadura postiza",
+   "value": "costó diez mil francos en casa de Ernest, dentista de Napoleón III",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p003",
+   "entity": "tío Frasquito",
+   "property": "muela",
+   "value": "una muela rezagada, única propia, que le duele; lo oculta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p004",
+   "entity": "tío Frasquito",
+   "property": "dentadura",
+   "value": "se la saca en la escalera y la envuelve en el pañuelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p005",
+   "entity": "tío Frasquito",
+   "property": "alojamiento",
+   "value": "tiene su habitación en el piso cuarto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p009",
+   "entity": "tío Frasquito",
+   "property": "pensamiento",
+   "value": "pensando que mañana sabrá todo París que no tiene dientes",
+   "when": "scene",
+   "account": "account: tío Frasquito thinks"
+  },
+  {
+   "para": "c15p012",
+   "entity": "tío Frasquito",
+   "property": "dentadura",
+   "value": "la limpia con cepillo de mango atornillado de plata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p015",
+   "entity": "tío Frasquito",
+   "property": "peluca",
+   "value": "perfumada peluca, que se quita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p015",
+   "entity": "tío Frasquito",
+   "property": "gorro",
+   "value": "gorro de dormir piramidal terminado en borlita (casque à mèche)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p017",
+   "entity": "tío Frasquito",
+   "property": "lectura",
+   "value": "novela del vizconde d'Arlincourt",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p024",
+   "entity": "tío Frasquito",
+   "property": "gorro",
+   "value": "la borlita del gorro arde en una rojiza llamita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p025",
+   "entity": "borlita del gorro",
+   "property": "causa",
+   "value": "se inflamó en la palmatoria al inclinarse a recoger el libro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p029",
+   "entity": "tío Frasquito",
+   "property": "cabeza",
+   "value": "sin peluca, calavera monda y lironda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p031",
+   "entity": "tío Frasquito",
+   "property": "atuendo",
+   "value": "gorra de pelo, abrigo de pieles y dentadura puesta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p036",
+   "entity": "papeles",
+   "property": "lugar",
+   "value": "guardados bajo llave en la cómoda del fondo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p040",
+   "entity": "tío Frasquito",
+   "property": "colección",
+   "value": "álbum de sellos; pagó doscientos francos por un sello de cera de Yacoub Almanzor",
+   "when": "days before",
+   "account": "story"
+  },
+  {
+   "para": "c15p041",
+   "entity": "sello con corona",
+   "property": "identificación",
+   "value": "corona real sobre la cruz de Saboya, de Italia",
+   "when": "scene",
+   "account": "account: tío Frasquito identifies"
+  },
+  {
+   "para": "c15p041",
+   "entity": "tío Frasquito",
+   "property": "colección",
+   "value": "tiene uno idéntico de Víctor Manuel",
+   "when": "scene",
+   "account": "account: tío Frasquito says"
+  },
+  {
+   "para": "c15p046",
+   "entity": "sellos verdes",
+   "property": "identificación",
+   "value": "compás, escuadra y ramita de acacia: logia masónica",
+   "when": "scene",
+   "account": "account: tío Frasquito says"
+  },
+  {
+   "para": "c15p050",
+   "entity": "tres sellos",
+   "property": "entrega",
+   "value": "Jacobo los entrega al tío Frasquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p057",
+   "entity": "Jacobo Téllez",
+   "property": "confesión",
+   "value": "abrumado por un remordimiento; obligado a huir de Constantinopla con la conciencia salpicada de sangre",
+   "when": "that night",
+   "account": "account: Jacobo tells tío Frasquito"
+  },
+  {
+   "para": "c15p062",
+   "entity": "cadina Sarahí",
+   "property": "historia",
+   "value": "Jacobo refiere con todos sus detalles la terrible historia",
+   "when": "that night",
+   "account": "account: Jacobo tells tío Frasquito"
+  },
+  {
+   "para": "c15p063",
+   "entity": "historia de la cadina",
+   "property": "difusión",
+   "value": "correrá por París al día siguiente",
+   "when": "next day",
+   "account": "account: Jacobo expects"
+  },
+  {
+   "para": "c15p065",
+   "entity": "babucha",
+   "property": "origen",
+   "value": "único recuerdo de su idilio de Oriente",
+   "when": "scene",
+   "account": "account: Jacobo claims"
+  },
+  {
+   "para": "c15p066",
+   "entity": "babucha",
+   "property": "descripción",
+   "value": "de raso blanco, puntera de filigrana de oro, lazos de pluma de cisne con esmeraldas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p076",
+   "entity": "babucha",
+   "property": "nombre",
+   "value": "zapatilla de Cenicienta; quien pueda calzarla es la mujer que Jacobo busca",
+   "when": "scene",
+   "account": "account: Jacobo says"
+  },
+  {
+   "para": "c15p078",
+   "entity": "babucha",
+   "property": "olor",
+   "value": "no tiene perfume de Esmirna; huele a cuero sin adobar y engrudo medio podrido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p079",
+   "entity": "babucha",
+   "property": "suela",
+   "value": "limpia y flamante, como si nunca hubiera tocado el suelo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p079",
+   "entity": "tío Frasquito",
+   "property": "sospecha",
+   "value": "que Jacobo sea un grandísimo embustero",
+   "when": "scene",
+   "account": "account: tío Frasquito suspects"
+  },
+  {
+   "para": "c15p081",
+   "entity": "babucha",
+   "property": "origen real",
+   "value": "la compró Jacobo en el Gran Bazar, a un viejo turco; la historia de la cadina sí es cierta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p081",
+   "entity": "babucha",
+   "property": "pareja",
+   "value": "la otra babucha queda guardada en el último rincón de la maleta de Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c15p082",
+   "entity": "incidente del gorro",
+   "property": "petición",
+   "value": "tío Frasquito pide a Jacobo que no cuente nada",
+   "when": "scene",
+   "account": "account: tío Frasquito asks"
+  },
+  {
+   "para": "c15p088",
+   "entity": "tío Frasquito",
+   "property": "sueño",
+   "value": "tiene el sueño de un pájaro",
+   "when": "scene",
+   "account": "account: tío Frasquito says"
+  },
+  {
+   "para": "c15p089",
+   "entity": "eunuco estrangulado",
+   "property": "visión",
+   "value": "en la oscuridad le tira de las narices",
+   "when": "that night",
+   "account": "account: tío Frasquito imagines"
+  }
+ ]
+}

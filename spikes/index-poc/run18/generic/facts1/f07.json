@@ -1,0 +1,452 @@
+{
+ "facts": [
+  {
+   "para": "c37p004",
+   "entity": "Laurina",
+   "property": "location while sleeping",
+   "value": "in una camera ignota, in un letto non suo",
+   "when": "scene",
+   "account": "narrator imagines"
+  },
+  {
+   "para": "c37p008",
+   "entity": "Evangelina",
+   "property": "where she rests",
+   "value": "nella camera vicina",
+   "when": "notte alta (sogno)",
+   "account": "narrator dreams"
+  },
+  {
+   "para": "c37p009",
+   "entity": "cronista di una gazzetta",
+   "property": "judgement of narrator's eloquence",
+   "value": "narratore troppo grave; eloquenza vecchiotta e sentimentale",
+   "when": "la prima volta (passato)",
+   "account": "narrator remembers the chronicler's words"
+  },
+  {
+   "para": "c37p009",
+   "entity": "avvocato Righi",
+   "property": "narrator's rival",
+   "value": "avvocato Righi, rivale del narratore",
+   "when": "passato",
+   "account": "narrator remembers"
+  },
+  {
+   "para": "c37p009",
+   "entity": "avvocato Righi",
+   "property": "praised as",
+   "value": "arguto ed efficace",
+   "when": "passato",
+   "account": "chronicler's words, quoted by narrator"
+  },
+  {
+   "para": "c37p013",
+   "entity": "narratore",
+   "property": "profession",
+   "value": "avvocato",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c37p015",
+   "entity": "Augusto",
+   "property": "says in dream",
+   "value": "Babbo, non piangere; non lo dire alla mamma, io muoio",
+   "when": "sogno",
+   "account": "narrator dreams"
+  },
+  {
+   "para": "c37p020",
+   "entity": "Evangelina",
+   "property": "face",
+   "value": "patita ma serena",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c38p001",
+   "entity": "narratore",
+   "property": "has not left home",
+   "value": "da quando pende la minaccia di morte sul figlio",
+   "when": "durante la malattia di Augusto",
+   "account": "story"
+  },
+  {
+   "para": "c38p001",
+   "entity": "Augusto",
+   "property": "condition",
+   "value": "minacciato di morte dalla malattia",
+   "when": "presente",
+   "account": "story"
+  },
+  {
+   "para": "c38p002",
+   "entity": "finestra del narratore",
+   "property": "view from window",
+   "value": "cortile, portone d'ingresso e un tratto di via",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c38p003",
+   "entity": "passante con calzoni di tela azzurra",
+   "property": "occupation",
+   "value": "operaio",
+   "when": "scene",
+   "account": "narrator guesses"
+  },
+  {
+   "para": "c38p003",
+   "entity": "passante lento con cenci e ciabatte",
+   "property": "status",
+   "value": "accattone",
+   "when": "scene",
+   "account": "narrator guesses"
+  },
+  {
+   "para": "c38p005",
+   "entity": "Augusto",
+   "property": "medicine taken",
+   "value": "chinino",
+   "when": "poc'anzi",
+   "account": "story"
+  },
+  {
+   "para": "c38p008",
+   "entity": "passante con stivali canterini",
+   "property": "status",
+   "value": "damerino",
+   "when": "scene",
+   "account": "narrator guesses"
+  },
+  {
+   "para": "c38p009",
+   "entity": "passante con gambe sbilenche",
+   "property": "legs",
+   "value": "gambe sbilenche; i calzoni non seguono la gamba fino all'ultimo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c38p012",
+   "entity": "uomo storpio di strada",
+   "property": "how he moves",
+   "value": "cammina con le mani, trascinando le gambe paralitiche e contorte, su una base di legno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c38p015",
+   "entity": "uomo storpio di strada",
+   "property": "hand",
+   "value": "una mano nascosta in una grossa ciabatta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p002",
+   "entity": "Augusto",
+   "property": "condition",
+   "value": "non sta peggio del solito",
+   "when": "scene",
+   "account": "Evangelina says"
+  },
+  {
+   "para": "c39p003",
+   "entity": "narratore",
+   "property": "condition",
+   "value": "non sta meglio affatto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p006",
+   "entity": "Milano",
+   "property": "setting",
+   "value": "città in cui si svolge la storia (giardini pubblici, bastioni)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p007",
+   "entity": "narratore",
+   "property": "name as people would say it",
+   "value": "avvocato Placidi",
+   "when": "scene",
+   "account": "narrator imagines what people will say"
+  },
+  {
+   "para": "c39p012",
+   "entity": "Laurina",
+   "property": "where she lives",
+   "value": "in una casa diversa da quella dei genitori",
+   "when": "durante la malattia",
+   "account": "story"
+  },
+  {
+   "para": "c39p014",
+   "entity": "narratore",
+   "property": "carries",
+   "value": "contagio dell'angina maligna",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p014",
+   "entity": "amico del narratore",
+   "property": "has a daughter",
+   "value": "una figlioletta che adora",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p015",
+   "entity": "Laurina",
+   "property": "activity",
+   "value": "gioca con la bambola",
+   "when": "scene",
+   "account": "narrator imagines"
+  },
+  {
+   "para": "c39p018",
+   "entity": "fantesca di Laurina",
+   "property": "accompanied Laurina on walk",
+   "value": "fantesca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p024",
+   "entity": "Laurina",
+   "property": "promised a doll by narrator",
+   "value": "una bambola nuova",
+   "when": "scene",
+   "account": "narrator promises"
+  },
+  {
+   "para": "c39p028",
+   "entity": "Laurina",
+   "property": "kiss from narrator",
+   "value": "baciata in fronte",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p030",
+   "entity": "Laurina",
+   "property": "kiss from narrator",
+   "value": "non baciata in bocca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c40p001",
+   "entity": "narratore",
+   "property": "has not wept",
+   "value": "non ha più pianto dopo il primo giorno",
+   "when": "da due giorni",
+   "account": "story"
+  },
+  {
+   "para": "c40p001",
+   "entity": "Augusto",
+   "property": "condition",
+   "value": "leggero miglioramento",
+   "when": "da due giorni",
+   "account": "doctor notes, narrator reports"
+  },
+  {
+   "para": "c40p002",
+   "entity": "Augusto",
+   "property": "during a crisis",
+   "value": "si afferra la gola con tutte e due le mani",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c40p003",
+   "entity": "Augusto",
+   "property": "face",
+   "value": "acceso in volto per la febbre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c40p010",
+   "entity": "Augusto",
+   "property": "seemed dead",
+   "value": "poc'anzi mi è sembrato di vederlo morto",
+   "when": "poc'anzi",
+   "account": "Evangelina says"
+  },
+  {
+   "para": "c40p013",
+   "entity": "Augusto",
+   "property": "survival",
+   "value": "Egli visse!",
+   "when": "dopo la crisi",
+   "account": "story"
+  },
+  {
+   "para": "c40p017",
+   "entity": "Augusto",
+   "property": "love interest",
+   "value": "s'innamora",
+   "when": "capitolo successivo",
+   "account": "chapter heading"
+  },
+  {
+   "para": "c41p001",
+   "entity": "Augusto",
+   "property": "studies",
+   "value": "storia antica",
+   "when": "ora",
+   "account": "story"
+  },
+  {
+   "para": "c41p001",
+   "entity": "Augusto",
+   "property": "as a child asked narrator",
+   "value": "se le stelle sono lumicini e perchè il sole tramonta",
+   "when": "da bambino",
+   "account": "narrator remembers"
+  },
+  {
+   "para": "c41p006",
+   "entity": "Augusto",
+   "property": "school",
+   "value": "scuola pubblica",
+   "when": "dopo l'infanzia",
+   "account": "story"
+  },
+  {
+   "para": "c41p003",
+   "entity": "Evangelina",
+   "property": "relation to narrator",
+   "value": "moglie del narratore",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c41p003",
+   "entity": "suocero del narratore",
+   "property": "relation",
+   "value": "padre di Evangelina",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c41p011",
+   "entity": "Laurina",
+   "property": "relation",
+   "value": "la piccola Laurina, sorella di Augusto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c41p014",
+   "entity": "donne",
+   "property": "cost",
+   "value": "costano meno degli uomini",
+   "when": "scene",
+   "account": "Augusto says"
+  },
+  {
+   "para": "c41p016",
+   "entity": "donne",
+   "property": "cost",
+   "value": "costano più",
+   "when": "scene",
+   "account": "Laurina says"
+  },
+  {
+   "para": "c41p023",
+   "entity": "Laurina",
+   "property": "lacks what milk requires",
+   "value": "una cosa che lei non ha",
+   "when": "scene",
+   "account": "Augusto says"
+  },
+  {
+   "para": "c42p001",
+   "entity": "Laurina",
+   "property": "future marriage",
+   "value": "sposerà il babbo",
+   "when": "un giorno",
+   "account": "Laurina says"
+  },
+  {
+   "para": "c42p007",
+   "entity": "Laurina",
+   "property": "relation to Augusto",
+   "value": "sorellina di Augusto",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c42p008",
+   "entity": "narratore",
+   "property": "future appearance",
+   "value": "capelli bianchi, faccia segnata, senza denti",
+   "when": "futuro (ipotetico)",
+   "account": "Augusto says"
+  },
+  {
+   "para": "c42p009",
+   "entity": "narratore",
+   "property": "teeth",
+   "value": "denti rimessi",
+   "when": "futuro (ipotetico)",
+   "account": "narrator says"
+  },
+  {
+   "para": "c42p012",
+   "entity": "il nostro direttore",
+   "property": "hair",
+   "value": "pochi capelli bianchi dietro le orecchie",
+   "when": "scene",
+   "account": "Augusto says"
+  },
+  {
+   "para": "c42p018",
+   "entity": "Evangelina",
+   "property": "future appearance",
+   "value": "faccia segnata e capelli bianchi",
+   "when": "futuro (ipotetico)",
+   "account": "Evangelina says"
+  },
+  {
+   "para": "c42p024",
+   "entity": "Augusto",
+   "property": "school grade",
+   "value": "scolaro di quarta elementare",
+   "when": "scene",
+   "account": "narrator's words, Augusto presumed"
+  },
+  {
+   "para": "c42p029",
+   "entity": "narratore",
+   "property": "said",
+   "value": "prima di sposarsi si fa l'amore",
+   "when": "passato",
+   "account": "Augusto recalls narrator said"
+  },
+  {
+   "para": "c42p033",
+   "entity": "spina di pesce",
+   "property": "danger",
+   "value": "se ti va una spina in corpo, muori",
+   "when": "scene",
+   "account": "narrator says"
+  },
+  {
+   "para": "c42p034",
+   "entity": "Evangelina",
+   "property": "action",
+   "value": "toglie le spine dalla porzione di pesce di Laurina",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "flags": [
+  {
+   "a": "c16p051",
+   "b": "c16p079",
+   "what": "Diógenes: has never tasted a drop of liquor in his life vs calls himself a drunkard, both story",
+   "sure": false,
+   "group": "diógene"
+  },
+  {
+   "a": "c16p051",
+   "b": "c16p088",
+   "what": "Diógenes: has never tasted a drop of liquor in his life vs still drunk from the night before",
+   "sure": true,
+   "group": "diógene"
+  },
+  {
+   "a": "c16p051",
+   "b": "c17p090",
+   "what": "Diógenes: has never tasted a drop of liquor in his life vs eyes swollen from rum and gin, both story",
+   "sure": true,
+   "group": "diógene"
+  },
+  {
+   "a": "c16p051",
+   "b": "c17p112",
+   "what": "Diógenes: has never tasted a drop of liquor in his life vs went three days without drinking and then drank again, both story",
+   "sure": true,
+   "group": "diógene"
+  }
+ ]
+}

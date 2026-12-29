@@ -1,0 +1,580 @@
+{
+ "facts": [
+  {
+   "para": "c52p001",
+   "entity": "Libero de' Liberi",
+   "property": "stato mentale",
+   "value": "non era un matto; non si credeva tale",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c52p002",
+   "entity": "Libero de' Liberi",
+   "property": "azione",
+   "value": "aspettò Placidi per giorni nei viali dei giardini pubblici e in galleria, poi si presentò a casa per chiedere la mano di Laurina",
+   "when": "giorni prima della scena",
+   "account": "story"
+  },
+  {
+   "para": "c52p003",
+   "entity": "avvocato Placidi",
+   "property": "lavoro in corso",
+   "value": "ricorso in cassazione contro la sentenza d'appello che dava torto al suo cliente",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c52p003",
+   "entity": "sentenza d'appello (ricorso di Placidi)",
+   "property": "cause di nullità trovate",
+   "value": "undici",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c52p005",
+   "entity": "biglietto di visita di Libero de' Liberi",
+   "property": "mostra",
+   "value": "stemma coronato e il nome Libero de' Liberi",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c52p010",
+   "entity": "Libero de' Liberi",
+   "property": "aspetto",
+   "value": "appena uscito dalle mani del parrucchiere",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c52p022",
+   "entity": "affare di Libero de' Liberi",
+   "property": "riguarda",
+   "value": "il suo futuro matrimonio",
+   "when": "scena",
+   "account": "Libero de' Liberi dice a Placidi"
+  },
+  {
+   "para": "c52p024",
+   "entity": "Libero de' Liberi",
+   "property": "stato civile",
+   "value": "celibe",
+   "when": "scena",
+   "account": "Libero de' Liberi dice a Placidi"
+  },
+  {
+   "para": "c52p026",
+   "entity": "Libero de' Liberi",
+   "property": "età",
+   "value": "cinquantacinque anni, non ancora compiuti; li compirà fra un mese e sette giorni",
+   "when": "scena",
+   "account": "Libero de' Liberi dice a Placidi"
+  },
+  {
+   "para": "c52p039",
+   "entity": "Libero de' Liberi",
+   "property": "differenza di età con Placidi",
+   "value": "quindici anni più di Placidi",
+   "when": "scena",
+   "account": "Placidi dice a Libero"
+  },
+  {
+   "para": "c52p050",
+   "entity": "Libero de' Liberi",
+   "property": "patrimonio",
+   "value": "ottocentomila franchi, quasi tutti in cedole del debito pubblico e in risaie",
+   "when": "scena",
+   "account": "Libero de' Liberi dice a Placidi"
+  },
+  {
+   "para": "c52p050",
+   "entity": "Libero de' Liberi",
+   "property": "origine delle ricchezze",
+   "value": "ereditate dal padre, morto",
+   "when": "scena",
+   "account": "Libero de' Liberi dice a Placidi"
+  },
+  {
+   "para": "c52p050",
+   "entity": "Libero de' Liberi",
+   "property": "case",
+   "value": "casa di città e casa di campagna, entrambe munite di parafulmini",
+   "when": "scena",
+   "account": "Libero de' Liberi dice a Placidi"
+  },
+  {
+   "para": "c52p058",
+   "entity": "Libero de' Liberi",
+   "property": "aspetto",
+   "value": "non bello ma di lineamenti regolari; pochi capelli, neri (forse ritinti)",
+   "when": "scena",
+   "account": "Placidi pensa"
+  },
+  {
+   "para": "c52p061",
+   "entity": "Laura",
+   "property": "nome completo",
+   "value": "Laura Antonietta Maria Eugenia",
+   "when": "scena",
+   "account": "Placidi dice a Libero"
+  },
+  {
+   "para": "c52p061",
+   "entity": "Laura",
+   "property": "età",
+   "value": "sedici anni",
+   "when": "scena",
+   "account": "Placidi dice a Libero"
+  },
+  {
+   "para": "c52p063",
+   "entity": "Laura",
+   "property": "comportamento",
+   "value": "al braccio del babbo gioca alla signorina; va a scuola e veste ancora la bambola di nascosto",
+   "when": "scena",
+   "account": "Placidi dice a Libero"
+  },
+  {
+   "para": "c52p065",
+   "entity": "Laura",
+   "property": "sviluppo fisico",
+   "value": "molto sviluppata",
+   "when": "scena",
+   "account": "Libero de' Liberi dice"
+  },
+  {
+   "para": "c52p071",
+   "entity": "Libero de' Liberi",
+   "property": "desiderio per la moglie",
+   "value": "una moglie non oltre i vent'anni",
+   "when": "scena",
+   "account": "Libero de' Liberi dice a Placidi"
+  },
+  {
+   "para": "c52p086",
+   "entity": "Laura",
+   "property": "consultazione",
+   "value": "non sarà consultata: 'essa è in età che non mi obbliga a consultarla'",
+   "when": "scena",
+   "account": "Placidi dice a Libero"
+  },
+  {
+   "para": "c52p091",
+   "entity": "Laura",
+   "property": "sentimento passato",
+   "value": "fino a due anni fa era contenta di sposare il babbo",
+   "when": "due anni prima della scena",
+   "account": "Placidi dice a Libero"
+  },
+  {
+   "para": "c52p096",
+   "entity": "Evangelina",
+   "property": "rapporto",
+   "value": "moglie di Placidi",
+   "when": "dopo la scena",
+   "account": "story"
+  },
+  {
+   "para": "c53p007",
+   "entity": "Libero de' Liberi",
+   "property": "auto-descrizione",
+   "value": "ricco, ben conservato, sa tutta l'arte di amare",
+   "when": "scena",
+   "account": "Libero de' Liberi dice (riportato da Placidi a Evangelina)"
+  },
+  {
+   "para": "c54p008",
+   "entity": "suocero di Placidi (padre di Evangelina)",
+   "property": "età",
+   "value": "passata la sessantina",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c54p008",
+   "entity": "suocero di Placidi (padre di Evangelina)",
+   "property": "lavoro",
+   "value": "dirige la filanda di Monza, 'suo castello'",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c54p009",
+   "entity": "suocero di Placidi (padre di Evangelina)",
+   "property": "abitudine",
+   "value": "manda frequenti lettere a figlia, genero e soprattutto nipote",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c54p010",
+   "entity": "Augusto (figlio di Placidi)",
+   "property": "studi",
+   "value": "studente di leggi all'Università di Pavia",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c54p010",
+   "entity": "suocero di Placidi",
+   "property": "motto",
+   "value": "'L'avvenire è di chi sa aspettarlo'",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c54p011",
+   "entity": "Laura",
+   "property": "posto nell'epistolario del nonno",
+   "value": "tre pagine in tutto",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c54p017",
+   "entity": "Laura",
+   "property": "orario di scuola",
+   "value": "fino alle due a scuola",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c54p020",
+   "entity": "Augusto (figlio di Placidi)",
+   "property": "studio",
+   "value": "studia troppo",
+   "when": "scena",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c54p031",
+   "entity": "Laura",
+   "property": "capacità",
+   "value": "sa la storia, sa sonare il pianoforte, sa far di conto",
+   "when": "scena",
+   "account": "suocero dice a Placidi"
+  },
+  {
+   "para": "c54p046",
+   "entity": "Laura",
+   "property": "stato",
+   "value": "è una donnina e bisognerà darle marito presto",
+   "when": "scena",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c54p049",
+   "entity": "Libero de' Liberi",
+   "property": "età",
+   "value": "cinquantacinque anni sonati",
+   "when": "scena",
+   "account": "Placidi dice al suocero"
+  },
+  {
+   "para": "c54p060",
+   "entity": "Libero de' Liberi",
+   "property": "incontro con Laura",
+   "value": "l'ha incontrata per strada e sull'omnibus, chiedendo 'La signorina Placidi?'; è sceso e l'ha lasciata sola",
+   "when": "il giorno prima e il giorno della scena",
+   "account": "Laura racconta al nonno"
+  },
+  {
+   "para": "c54p062",
+   "entity": "Libero de' Liberi",
+   "property": "intenzione",
+   "value": "va a trovare il babbo di Laura per un negozio importante",
+   "when": "scena",
+   "account": "Libero dice a Laura, Laura racconta al nonno"
+  },
+  {
+   "para": "c54p064",
+   "entity": "Libero de' Liberi",
+   "property": "parole a Laura",
+   "value": "le ha detto di conservarsi 'sempre così'",
+   "when": "scena",
+   "account": "Laura racconta al nonno"
+  },
+  {
+   "para": "c54p012",
+   "entity": "Libero de' Liberi",
+   "property": "proposta",
+   "value": "ha chiesto la mano di Laurina",
+   "when": "scena",
+   "account": "Placidi scrive al suocero"
+  },
+  {
+   "para": "c55p020",
+   "entity": "Libero de' Liberi",
+   "property": "impegno",
+   "value": "aspetterà che Laura abbia venti anni",
+   "when": "scena",
+   "account": "Libero de' Liberi dice"
+  },
+  {
+   "para": "c55p034",
+   "entity": "Libero de' Liberi",
+   "property": "capacità",
+   "value": "è capace di aspettare quattro anni e di sposarla",
+   "when": "scena",
+   "account": "Placidi dice al suocero"
+  },
+  {
+   "para": "c55p036",
+   "entity": "suocero di Placidi",
+   "property": "intenzione",
+   "value": "trovare subito un marito per Laurina",
+   "when": "scena",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c55p019",
+   "entity": "suocero di Placidi",
+   "property": "capelli",
+   "value": "ispidi peli bianchi",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p001",
+   "entity": "suocero di Placidi",
+   "property": "azione",
+   "value": "scrive al ragioniere per affittare o vendere la filanda",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p010",
+   "entity": "suocero di Placidi",
+   "property": "intenzione",
+   "value": "dare marito a Laurina il più presto possibile",
+   "when": "scena",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c56p018",
+   "entity": "suocero di Placidi",
+   "property": "desiderio",
+   "value": "diventare bisnonno",
+   "when": "scena",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c56p020",
+   "entity": "filanda di Monza",
+   "property": "stato della vendita",
+   "value": "notizie contraddittorie: compratore non trovato, poi trovato, poi pentito",
+   "when": "scena",
+   "account": "notizie da Monza"
+  },
+  {
+   "para": "c56p024",
+   "entity": "Evangelina",
+   "property": "età al matrimonio",
+   "value": "quasi diciotto anni",
+   "when": "passato",
+   "account": "Evangelina dice al padre"
+  },
+  {
+   "para": "c56p026",
+   "entity": "casa del Cavaliere",
+   "property": "apertura",
+   "value": "aperta ogni giorno",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p031",
+   "entity": "casa del Cavaliere",
+   "property": "offerta",
+   "value": "caffè, birra e rosolio",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p035",
+   "entity": "casa del Cavaliere",
+   "property": "frequenza",
+   "value": "affluenza straordinaria di amici in tutte le stagioni",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p036",
+   "entity": "Cavaliere",
+   "property": "età",
+   "value": "sessantacinque anni",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p036",
+   "entity": "Cavaliere",
+   "property": "aspetto",
+   "value": "senza un pelo di barba, faccia rifiorita",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p036",
+   "entity": "Cavaliere",
+   "property": "malattia",
+   "value": "una malattia di nervi, il suo unico nemico",
+   "when": "passato",
+   "account": "story"
+  },
+  {
+   "para": "c57p001",
+   "entity": "casa del Cavaliere",
+   "property": "giorno di gala",
+   "value": "il mercoledì",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p001",
+   "entity": "colonnello Ipsilonne",
+   "property": "stato",
+   "value": "creduto morto nella battaglia di Novara",
+   "when": "passato",
+   "account": "Cavaliere credeva"
+  },
+  {
+   "para": "c57p001",
+   "entity": "colonnello Ipsilonne",
+   "property": "arrivo",
+   "value": "all'una dopo mezzanotte, per ripartire all'alba",
+   "when": "scena",
+   "account": "telegramma"
+  },
+  {
+   "para": "c57p003",
+   "entity": "involto",
+   "property": "destinazione",
+   "value": "perduto dalla ferrovia e ritrovato dal Cavaliere",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p008",
+   "entity": "maggiore giubilato",
+   "property": "ruolo",
+   "value": "dà ordini e contrordini alla comitiva",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p008",
+   "entity": "avvocato M.",
+   "property": "professione",
+   "value": "collega di Placidi, conosciuto per l'eloquenza e la pancia",
+   "when": "scena",
+   "account": "Placidi narra"
+  },
+  {
+   "para": "c57p008",
+   "entity": "Arturo il bello",
+   "property": "ruolo",
+   "value": "giovine impiegato d'ordine, con alto concetto di sé",
+   "when": "scena",
+   "account": "Placidi narra"
+  },
+  {
+   "para": "c57p011",
+   "entity": "Arturo il bello",
+   "property": "aspetto",
+   "value": "alto e biondo, con occhialetto a sghimbescio",
+   "when": "scena",
+   "account": "Placidi dice al suocero"
+  },
+  {
+   "para": "c57p014",
+   "entity": "signor Paolo",
+   "property": "abitudine",
+   "value": "viene a leggere la gazzetta una volta alla settimana, sotto la protezione della madre",
+   "when": "scena",
+   "account": "Placidi dice al suocero"
+  },
+  {
+   "para": "c57p016",
+   "entity": "signor Paolo",
+   "property": "attività",
+   "value": "studia, dipinge, suona e se ne vergogna; forse fa versi",
+   "when": "scena",
+   "account": "Placidi dice al suocero"
+  },
+  {
+   "para": "c57p028",
+   "entity": "involto del colonnello",
+   "property": "destinatario",
+   "value": "diretto a Libero De' Liberi",
+   "when": "scena",
+   "account": "Cavaliere racconta"
+  },
+  {
+   "para": "c57p028",
+   "entity": "Cavaliere",
+   "property": "consegna",
+   "value": "ha lasciato l'involto dal portinaio con un biglietto di visita e un bigliettino a matita",
+   "when": "scena",
+   "account": "Cavaliere racconta"
+  },
+  {
+   "para": "c57p030",
+   "entity": "Libero de' Liberi",
+   "property": "visita al Cavaliere",
+   "value": "dopo mezzodì, a ringraziare; parla di Placidi come di una vecchia conoscenza",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p032",
+   "entity": "Libero de' Liberi",
+   "property": "invito",
+   "value": "invitato ai mercoledì",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p034",
+   "entity": "Libero de' Liberi",
+   "property": "patrimonio dichiarato in un crocchio",
+   "value": "trecentomila franchi",
+   "when": "scena",
+   "account": "Libero dichiara in un crocchio; contraddice gli ottocentomila franchi dichiarati a Placidi"
+  },
+  {
+   "para": "c57p035",
+   "entity": "Libero de' Liberi",
+   "property": "repertorio",
+   "value": "ha barzellette, aneddoti e sciarade",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p038",
+   "entity": "Libero de' Liberi",
+   "property": "attività",
+   "value": "fa i giochi di prestigio",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p049",
+   "entity": "signor Paolo",
+   "property": "abilità",
+   "value": "suona benissimo",
+   "when": "scena",
+   "account": "narratore"
+  },
+  {
+   "para": "c57p025",
+   "entity": "Evangelina",
+   "property": "conoscenza",
+   "value": "non aveva mai sentito il nome De' Liberi",
+   "when": "scena",
+   "account": "story"
+  }
+ ]
+}

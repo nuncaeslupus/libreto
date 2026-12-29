@@ -1016,3 +1016,86 @@ alarms** (13 with the first verdict). By kind: knowledge 3/3, place 2/3, object 
 2/3, kinship 1/1, event 1/2, minor names 1/2, numbers 1/3. The full path (claims, sweep,
 story) was not run on this book, so how much the two layers add to it there is not measured.
 
+## One general fact shape instead of lists of kinds (2026-12-29)
+
+The owner's concern: each fix so far named its cases (flashback, dream, lie, habit,
+window, holder...), and a book will bring cases nobody listed. So the detail layer was
+rebuilt around one shape that does not enumerate anything:
+
+`entity · property · value · when · account` (`fact-step.md`). `when` is the story time the
+fact holds for, as the text gives it. `account` is whose account the fact belongs to:
+`story` when the narration states it as true, otherwise the chain of whose words, mind or
+document it lives in and how, described in the model's own words ("X remembers", "X's
+letter", "narrator guesses", "X lies to Y"); there is no list to pick from. Flashbacks,
+dreams, lies, plans, letters, rumours and whatever a book invents are all just accounts and
+times. The judge (`fact-judge-step.md`) applies one rule: two rows clash only if same
+entity and property, overlapping times, incompatible values, and both accounts claim to
+describe the book's world; a row whose account could not exist (someone knows what no
+earlier row lets them know) is flagged too, so knowledge falls out of the same rule.
+
+Run 18 (Italian, same seeds; the generic prompts were written after the run-18 results
+above but name no case from it):
+
+| | Seeds | Traps flagged before verify | After verify (seeds, traps) |
+|--|--|--|--|
+| Detail layer (lists of kinds), 3 judge passes | 12 | 2 | 12, 0 |
+| Generic facts, 1 extraction pass, whole + groups | 10 | 0 | 10, 0 |
+| Generic facts, 2 extraction passes, groups only + pass 1 | 13 | 0 | **13, 0** |
+
+The general shape found kinds the lists never did (a habit reversed, a hair colour, two
+amounts, a memory of words never heard) and missed others the lists caught (kinship,
+minor names). With no trap list it flagged no trap even before the verifier. After the
+verifier, 6 other pairs were kept as real: 3 are inconsistencies already in the original
+(rooms, ages, in `examiner-notes.md`), 3 are unchecked. Union of everything (generic, lists,
+who-knew): 18 of 20 seeds.
+
+Cost of the 2-pass version: 24 small-model calls (two chapter splits, 920 and 991 rows)
+and 8 + 5 strong calls on ~190k chars of multi-chapter groups, then one verify call.
+`details.py` now also reads `WORK/facts*/` (one folder per pass). Evidence:
+`run18/generic/`. Next: the same on a book none of these prompts has seen.
+
+
+### Held-out check on a Spanish book (run 20)
+
+Coloma, *Pequeñeces*, books I–II (66k words, 19 chapters). An independent examiner planted
+20 seeds and 3 traps; no prompt changed after the book was picked.
+
+| Path | Seeds after verify | Traps kept | Rows hold both sides |
+|------|-------------------:|-----------:|---------------------:|
+| General fact shape (2 passes, group judge) | 8/20 | 1 | 18 |
+| Lists of kinds (whole table + groups) | 11/20 | 0 | 17 |
+| Who knew what (know step + judge) | 2/3 knowledge | 0 | – |
+| Union | 15/20 | 1 | – |
+
+- On this book the lists did better than the general shape; on the Italian book it was the
+  other way round (13 vs 12). Neither alone is enough, and the union gains on both.
+- The rows hold both sides of 17–18 seeds: the judge is still the bottleneck, not extraction.
+- Kept trap: a dream paragraph paired with a planted "alive again" seed; the verifier read the
+  dream as story.
+- After this run the fact judge's time rule changed (review finding): differing `when` values
+  only excuse a change when the times do not overlap (`always` overlaps every scene). Runs 18
+  and 20 used the older wording.
+
+### Grouping by linked names (after run 20)
+
+Both books showed the same generic cause of misses: the two sides of a clash sat under
+different names ("<Nick>" in one row, "<Title> of <Surname>" in the other; a place as its own
+entity in one row and as a value of its owner in another), so they landed in different groups
+and no judge saw them together. `details.py` now groups by names, not by first word:
+
+- a row joins the group of every capitalised name in its subject **and in its value**;
+- names written together in one subject ("<Nick> (<Title> of <Surname>)") join one group;
+- a name seen beside many different names (a title, "Mister", "Countess") links nothing;
+- a subject with no name keeps its first-word group.
+- detail-step rows (lists of kinds) use the same grouping now; that path was not re-run.
+
+Code-only check (both sides of a seed in one judge file): Spanish 12 → 15, Italian 14 → 14.
+One judge pass (5 group files per call, judge wording as in run 20) + verify:
+
+| Book | Old grouping | Linked names | Traps | Other kept pairs |
+|------|-------------:|-------------:|------:|-----------------:|
+| Spanish (run 20, held out) | 8/20 | 11/20 | 0 | 0 |
+| Italian (run 18) | ~10/20 (1 pass, before verify) | 11/20 | 0 | 3, all real (in examiner notes) |
+
+Cost: ~1.4× rows in the group files (a row with two names appears twice). Evidence in
+`run20/generic-alias/` and `run18/generic-alias/`.

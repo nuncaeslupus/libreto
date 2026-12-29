@@ -1,0 +1,851 @@
+{
+ "details": [
+  {
+   "para": "c18p004",
+   "kind": "thing",
+   "subject": "Villa María",
+   "attribute": "location",
+   "value": "en la carretera de Bayona, hacia el lado del mar"
+  },
+  {
+   "para": "c18p004",
+   "kind": "thing",
+   "subject": "gran verja de Villa María",
+   "attribute": "material",
+   "value": "hierro"
+  },
+  {
+   "para": "c18p004",
+   "kind": "thing",
+   "subject": "letrero de la verja",
+   "attribute": "text",
+   "value": "Villa María"
+  },
+  {
+   "para": "c18p005",
+   "kind": "thing",
+   "subject": "tres gradas",
+   "attribute": "material",
+   "value": "mármol blanco"
+  },
+  {
+   "para": "c18p005",
+   "kind": "thing",
+   "subject": "gabinete",
+   "attribute": "upholstery",
+   "value": "cretona con grandes flores cobrizas"
+  },
+  {
+   "para": "c18p005",
+   "kind": "thing",
+   "subject": "chimenea del gabinete",
+   "attribute": "material",
+   "value": "mármol blanco"
+  },
+  {
+   "para": "c18p005",
+   "kind": "thing",
+   "subject": "gran ventana de cristales del gabinete",
+   "attribute": "state",
+   "value": "abierta de arriba abajo"
+  },
+  {
+   "para": "c18p006",
+   "kind": "thing",
+   "subject": "reloj del torreoncito",
+   "attribute": "location",
+   "value": "torreoncito de la villa"
+  },
+  {
+   "para": "c18p006",
+   "kind": "place",
+   "subject": "marquesa de Sabadell",
+   "attribute": "stays in",
+   "value": "gabinete de la villa, sentada a un lado de la chimenea"
+  },
+  {
+   "para": "c18p006",
+   "kind": "place",
+   "subject": "marquesa de Villasis",
+   "attribute": "stays in",
+   "value": "gabinete de la villa, sentada al otro lado de la chimenea"
+  },
+  {
+   "para": "c18p007",
+   "kind": "thing",
+   "subject": "peine de concha",
+   "attribute": "material",
+   "value": "concha"
+  },
+  {
+   "para": "c18p007",
+   "kind": "holder",
+   "subject": "marquesa de Villasis",
+   "attribute": "wears",
+   "value": "peine de concha en la cabellera"
+  },
+  {
+   "para": "c18p007",
+   "kind": "thing",
+   "subject": "cabellera de la marquesa de Villasis",
+   "attribute": "colour",
+   "value": "blanca casi por completo"
+  },
+  {
+   "para": "c18p007",
+   "kind": "thing",
+   "subject": "bata de la marquesa de Villasis",
+   "attribute": "material",
+   "value": "paño labrado, con vueltas de terciopelo"
+  },
+  {
+   "para": "c18p007",
+   "kind": "place",
+   "subject": "marquesa de Villasis",
+   "attribute": "age",
+   "value": "más de cuarenta años"
+  },
+  {
+   "para": "c18p008",
+   "kind": "relation",
+   "subject": "marquesa de Villasis",
+   "attribute": "origin",
+   "value": "andaluza (ceceo)"
+  },
+  {
+   "para": "c18p009",
+   "kind": "thing",
+   "subject": "sombrero de la marquesa de Sabadell",
+   "attribute": "colour",
+   "value": "oscuro, sin velo"
+  },
+  {
+   "para": "c18p009",
+   "kind": "thing",
+   "subject": "abrigo de la marquesa de Sabadell",
+   "attribute": "material",
+   "value": "piel de nutria, largo"
+  },
+  {
+   "para": "c18p009",
+   "kind": "thing",
+   "subject": "manguito de la marquesa de Sabadell",
+   "attribute": "material",
+   "value": "piel de nutria"
+  },
+  {
+   "para": "c18p009",
+   "kind": "habit",
+   "subject": "marquesa de Sabadell",
+   "attribute": "state",
+   "value": "enferma, abatida; oculta sus manos enguantadas en el manguito"
+  },
+  {
+   "para": "c18p010",
+   "kind": "relation",
+   "subject": "marquesa de Villasis",
+   "attribute": "friend of",
+   "value": "marquesa de Sabadell (amiga íntima)"
+  },
+  {
+   "para": "c18p010",
+   "kind": "place",
+   "subject": "marquesa de Sabadell",
+   "attribute": "stays in",
+   "value": "casa de la marquesa de Villasis"
+  },
+  {
+   "para": "c18p011",
+   "kind": "holder",
+   "subject": "marquesa de Villasis",
+   "attribute": "receives",
+   "value": "carta de Diógenes"
+  },
+  {
+   "para": "c18p011",
+   "kind": "holder",
+   "subject": "marquesa de Villasis",
+   "attribute": "receives",
+   "value": "carta del padre Cifuentes, larga y detallada"
+  },
+  {
+   "para": "c18p011",
+   "kind": "holder",
+   "subject": "marquesa de Sabadell",
+   "attribute": "receives",
+   "value": "carta (de Jacobo), al volver de misa"
+  },
+  {
+   "para": "c18p012",
+   "kind": "saw",
+   "subject": "marquesa de Sabadell",
+   "attribute": "has not seen",
+   "value": "letra de Jacobo en diez años"
+  },
+  {
+   "para": "c18p013",
+   "kind": "place",
+   "subject": "marquesa de Sabadell",
+   "attribute": "goes to",
+   "value": "su alcoba"
+  },
+  {
+   "para": "c18p013",
+   "kind": "holder",
+   "subject": "marquesa de Sabadell",
+   "attribute": "drinks from",
+   "value": "sorbo de agua, con mano trémula"
+  },
+  {
+   "para": "c18p014",
+   "kind": "relation",
+   "subject": "Jacobo",
+   "attribute": "husband of",
+   "value": "marquesa de Sabadell (Elvira)"
+  },
+  {
+   "para": "c18p016",
+   "kind": "habit",
+   "subject": "Jacobo",
+   "attribute": "habit",
+   "value": "pequeñas infidelidades, grandes ofensas, vicios enormes, costumbres disolutas"
+  },
+  {
+   "para": "c18p021",
+   "kind": "thing",
+   "subject": "tríptico precioso",
+   "attribute": "location",
+   "value": "fondo de la alcoba"
+  },
+  {
+   "para": "c18p021",
+   "kind": "thing",
+   "subject": "reclinatorio sencillísimo",
+   "attribute": "location",
+   "value": "alcoba, a los pies de la Virgen"
+  },
+  {
+   "para": "c18p021",
+   "kind": "place",
+   "subject": "marquesa de Sabadell",
+   "attribute": "stays in",
+   "value": "alcoba, arrodillada en el reclinatorio para leer la carta"
+  },
+  {
+   "para": "c18p022",
+   "kind": "saw",
+   "subject": "marquesa de Sabadell",
+   "attribute": "told",
+   "value": "Jacobo anuncia en carta su próxima llegada"
+  },
+  {
+   "para": "c18p022",
+   "kind": "relation",
+   "subject": "padre Cifuentes",
+   "attribute": "known to",
+   "value": "Jacobo, conocido en París"
+  },
+  {
+   "para": "c18p027",
+   "kind": "saw",
+   "subject": "marquesa de Villasis",
+   "attribute": "told",
+   "value": "detalle de la entrevista de Jacobo con el padre Cifuentes"
+  },
+  {
+   "para": "c18p028",
+   "kind": "thing",
+   "subject": "pañuelo del padre Cifuentes",
+   "attribute": "colour",
+   "value": "de hierbas, a cuadros azules y amarillos, con algunos vivitos verdes"
+  },
+  {
+   "para": "c18p028",
+   "kind": "thing",
+   "subject": "tabaquera del padre Cifuentes",
+   "attribute": "material",
+   "value": "cuerno"
+  },
+  {
+   "para": "c18p028",
+   "kind": "habit",
+   "subject": "padre Cifuentes",
+   "attribute": "habit",
+   "value": "no saca las manos de las mangas, salvo para tomar rapé"
+  },
+  {
+   "para": "c18p027",
+   "kind": "relation",
+   "subject": "padre Cifuentes",
+   "attribute": "profession",
+   "value": "jesuita"
+  },
+  {
+   "para": "c18p031",
+   "kind": "place",
+   "subject": "marquesa de Sabadell",
+   "attribute": "about to leave",
+   "value": "Biarritz"
+  },
+  {
+   "para": "c18p032",
+   "kind": "relation",
+   "subject": "tío Frasquito",
+   "attribute": "uncle of",
+   "value": "padre Cifuentes, Jacobo, marquesa de Villasis y marquesa de Sabadell (sobrinos)"
+  },
+  {
+   "para": "c18p032",
+   "kind": "saw",
+   "subject": "tío Frasquito",
+   "attribute": "witnessed",
+   "value": "la conferencia entre Jacobo y el padre Cifuentes"
+  },
+  {
+   "para": "c18p033",
+   "kind": "relation",
+   "subject": "padre Cifuentes",
+   "attribute": "name",
+   "value": "don Gregorio"
+  },
+  {
+   "para": "c18p033",
+   "kind": "holder",
+   "subject": "Jacobo",
+   "attribute": "receives",
+   "value": "carta del padre Cifuentes para la marquesa de Villasis"
+  },
+  {
+   "para": "c18p036",
+   "kind": "saw",
+   "subject": "marquesa de Villasis",
+   "attribute": "told",
+   "value": "juicio del padre Cifuentes sobre los planes de Jacobo"
+  },
+  {
+   "para": "c18p037",
+   "kind": "holder",
+   "subject": "Elvira",
+   "attribute": "holds",
+   "value": "carta de Jacobo, que le devuelve la Villasis"
+  },
+  {
+   "para": "c18p053",
+   "kind": "place",
+   "subject": "Elvira",
+   "attribute": "destination",
+   "value": "Lourdes, con la Villasis esperando allí"
+  },
+  {
+   "para": "c18p058",
+   "kind": "relation",
+   "subject": "Alfonsito",
+   "attribute": "son of",
+   "value": "Elvira"
+  },
+  {
+   "para": "c18p058",
+   "kind": "place",
+   "subject": "Alfonsito",
+   "attribute": "stays in",
+   "value": "colegio"
+  },
+  {
+   "para": "c18p061",
+   "kind": "holder",
+   "subject": "Elvira",
+   "attribute": "takes",
+   "value": "caldo y copa de vino generoso, ofrecidos por la Villasis"
+  },
+  {
+   "para": "c18p062",
+   "kind": "place",
+   "subject": "Elvira",
+   "attribute": "leaves tonight for",
+   "value": "Lourdes, acompañada de mademoiselle Carmagnac"
+  },
+  {
+   "para": "c18p062",
+   "kind": "relation",
+   "subject": "mademoiselle Carmagnac",
+   "attribute": "former aya of",
+   "value": "única hija de la marquesa de Villasis"
+  },
+  {
+   "para": "c18p062",
+   "kind": "holder",
+   "subject": "Elvira",
+   "attribute": "carries",
+   "value": "carta dictada por la Villasis para Jacobo"
+  },
+  {
+   "para": "c18p064",
+   "kind": "place",
+   "subject": "Elvira",
+   "attribute": "lunch at",
+   "value": "casa de la Sabadell"
+  },
+  {
+   "para": "c18p064",
+   "kind": "holder",
+   "subject": "Elvira",
+   "attribute": "gives",
+   "value": "papeles importantes a la Villasis"
+  },
+  {
+   "para": "c18p064",
+   "kind": "place",
+   "subject": "Guichon",
+   "attribute": "kind",
+   "value": "aldehuela entre Bayona y Biarritz, con colegio de jesuitas expulsados de España"
+  },
+  {
+   "para": "c18p065",
+   "kind": "place",
+   "subject": "Alfonsito",
+   "attribute": "stays in",
+   "value": "colegio de Guichon"
+  },
+  {
+   "para": "c18p065",
+   "kind": "saw",
+   "subject": "rector del colegio",
+   "attribute": "knows",
+   "value": "pesadumbres de Elvira; solo deja visitar al niño a la marquesa de Villasis"
+  },
+  {
+   "para": "c18p065",
+   "kind": "place",
+   "subject": "Elvira",
+   "attribute": "departs from",
+   "value": "estación de la Negresse"
+  },
+  {
+   "para": "c18p065",
+   "kind": "place",
+   "subject": "marquesa de Villasis",
+   "attribute": "returns to",
+   "value": "Villa María, no recibe a nadie"
+  },
+  {
+   "para": "c18p066",
+   "kind": "habit",
+   "subject": "marquesa de Villasis",
+   "attribute": "habit",
+   "value": "se levanta muy de mañana, oye dos misas y comulga"
+  },
+  {
+   "para": "c18p066",
+   "kind": "place",
+   "subject": "marquesa de Villasis",
+   "attribute": "goes to",
+   "value": "capilla de Santa Eugenia"
+  },
+  {
+   "para": "c18p067",
+   "kind": "thing",
+   "subject": "mirador de cristales del gabinete",
+   "attribute": "state",
+   "value": "abierto de par en par"
+  },
+  {
+   "para": "c18p067",
+   "kind": "habit",
+   "subject": "marquesa de Villasis",
+   "attribute": "habit",
+   "value": "ama el sol y el aire"
+  },
+  {
+   "para": "c18p067",
+   "kind": "habit",
+   "subject": "Monina",
+   "attribute": "habit",
+   "value": "salta a la cuerda en el jardín"
+  },
+  {
+   "para": "c18p067",
+   "kind": "place",
+   "subject": "Monina",
+   "attribute": "location",
+   "value": "jardín"
+  },
+  {
+   "para": "c18p068",
+   "kind": "relation",
+   "subject": "Monina",
+   "attribute": "granddaughter of",
+   "value": "marquesa de Villasis, hija de su única hija"
+  },
+  {
+   "para": "c18p068",
+   "kind": "relation",
+   "subject": "madre de Monina",
+   "attribute": "died",
+   "value": "al darla a luz, cinco años antes"
+  },
+  {
+   "para": "c18p068",
+   "kind": "relation",
+   "subject": "Monina",
+   "attribute": "father",
+   "value": "muerto; huérfana de padre"
+  },
+  {
+   "para": "c18p068",
+   "kind": "thing",
+   "subject": "pequeño secrétaire",
+   "attribute": "location",
+   "value": "gabinete, junto a la marquesa de Villasis"
+  },
+  {
+   "para": "c18p068",
+   "kind": "saw",
+   "subject": "marquesa de Villasis",
+   "attribute": "told",
+   "value": "un criado anuncia al marqués de Sabadell"
+  },
+  {
+   "para": "c18p069",
+   "kind": "thing",
+   "subject": "cuadro de la Virgen",
+   "attribute": "location",
+   "value": "testero del gabinete"
+  },
+  {
+   "para": "c19p005",
+   "kind": "holder",
+   "subject": "logia de Milán",
+   "attribute": "sends",
+   "value": "papeles a Víctor Manuel"
+  },
+  {
+   "para": "c19p005",
+   "kind": "holder",
+   "subject": "Víctor Manuel",
+   "attribute": "receives",
+   "value": "papeles de la logia de Milán"
+  },
+  {
+   "para": "c19p006",
+   "kind": "place",
+   "subject": "marqués de Sabadell",
+   "attribute": "arrives in",
+   "value": "Milán, fugitivo de Constantinopla"
+  },
+  {
+   "para": "c19p006",
+   "kind": "relation",
+   "subject": "Garibaldi",
+   "attribute": "initiated",
+   "value": "marqués de Sabadell, en una logia de Milán"
+  },
+  {
+   "para": "c19p007",
+   "kind": "place",
+   "subject": "marqués de Sabadell",
+   "attribute": "stays in",
+   "value": "París, solo y arruinado"
+  },
+  {
+   "para": "c19p008",
+   "kind": "saw",
+   "subject": "tío Frasquito",
+   "attribute": "told",
+   "value": "la novelesca historia de la cadina (fuga de Constantinopla)"
+  },
+  {
+   "para": "c19p009",
+   "kind": "thing",
+   "subject": "deudas del marqués de Sabadell",
+   "attribute": "amount",
+   "value": "trescientos mil duros al 15 por 100"
+  },
+  {
+   "para": "c19p011",
+   "kind": "saw",
+   "subject": "Jacobo",
+   "attribute": "met",
+   "value": "marquesa de Villasis en Bruselas, hace cinco años"
+  },
+  {
+   "para": "c19p014",
+   "kind": "thing",
+   "subject": "cabeza de la marquesa de Villasis",
+   "attribute": "colour",
+   "value": "blanca"
+  },
+  {
+   "para": "c19p015",
+   "kind": "habit",
+   "subject": "marquesa de Villasis",
+   "attribute": "habit",
+   "value": "se empolva el pelo (dicho por Jacobo)"
+  },
+  {
+   "para": "c19p017",
+   "kind": "thing",
+   "subject": "cintita del ojal de Jacobo",
+   "attribute": "colour",
+   "value": "encarnada"
+  },
+  {
+   "para": "c19p017",
+   "kind": "holder",
+   "subject": "Jacobo",
+   "attribute": "wears",
+   "value": "cintita encarnada en el ojal, como siempre"
+  },
+  {
+   "para": "c19p017",
+   "kind": "thing",
+   "subject": "pequeño secrétaire",
+   "attribute": "location",
+   "value": "entre Jacobo y la marquesa de Villasis"
+  },
+  {
+   "para": "c19p017",
+   "kind": "place",
+   "subject": "Biarritz",
+   "attribute": "kind",
+   "value": "llegan políticos de todos colores en aquellos días"
+  },
+  {
+   "para": "c19p024",
+   "kind": "relation",
+   "subject": "marquesa de Villasis",
+   "attribute": "role",
+   "value": "plenipotenciaria, nombrada por Elvira"
+  },
+  {
+   "para": "c19p025",
+   "kind": "holder",
+   "subject": "Jacobo",
+   "attribute": "holds",
+   "value": "carta de Elvira, escrita la víspera y dictada por la Villasis"
+  },
+  {
+   "para": "c19p025",
+   "kind": "thing",
+   "subject": "carta de Elvira",
+   "attribute": "location",
+   "value": "sobre la mesita del secrétaire"
+  },
+  {
+   "para": "c19p026",
+   "kind": "holder",
+   "subject": "marquesa de Villasis",
+   "attribute": "reads and returns",
+   "value": "carta de Elvira a Jacobo"
+  },
+  {
+   "para": "c19p036",
+   "kind": "holder",
+   "subject": "Jacobo",
+   "attribute": "takes off",
+   "value": "guantes, puestos sobre la mesa del secrétaire"
+  },
+  {
+   "para": "c19p036",
+   "kind": "holder",
+   "subject": "Jacobo",
+   "attribute": "wears",
+   "value": "magnífico brillante en uno de sus meñiques"
+  },
+  {
+   "para": "c19p062",
+   "kind": "holder",
+   "subject": "Jacobo",
+   "attribute": "owns",
+   "value": "torre de Téllez-Ponce, con terrenos de labor y montes espesísimos"
+  },
+  {
+   "para": "c19p062",
+   "kind": "thing",
+   "subject": "torre de Téllez-Ponce",
+   "attribute": "kind",
+   "value": "castillo antiguo, en tierra de Granada"
+  },
+  {
+   "para": "c19p064",
+   "kind": "thing",
+   "subject": "escritura de venta de la torre de Téllez-Ponce",
+   "attribute": "location",
+   "value": "entre los papeles de Elvira en el secrétaire"
+  },
+  {
+   "para": "c19p064",
+   "kind": "holder",
+   "subject": "Elvira",
+   "attribute": "owns",
+   "value": "torre de Téllez-Ponce, comprada bajo cuerda en subasta de los acreedores de Jacobo"
+  },
+  {
+   "para": "c19p068",
+   "kind": "saw",
+   "subject": "Jacobo",
+   "attribute": "heard in París",
+   "value": "de tío Frasquito que Elvira ganó un pleito de interés y es muy rica"
+  },
+  {
+   "para": "c19p068",
+   "kind": "holder",
+   "subject": "Jacobo",
+   "attribute": "owns",
+   "value": "finca de Téllez-Ponce, de él propia"
+  },
+  {
+   "para": "c19p069",
+   "kind": "relation",
+   "subject": "Alfonsito",
+   "attribute": "son of",
+   "value": "Jacobo y Elvira"
+  },
+  {
+   "para": "c19p081",
+   "kind": "thing",
+   "subject": "orejas de Jacobo",
+   "attribute": "colour",
+   "value": "color de grana"
+  },
+  {
+   "para": "c19p082",
+   "kind": "holder",
+   "subject": "marquesa de Villasis",
+   "attribute": "holds",
+   "value": "documento de renuncia, escrito por ella la noche antes"
+  },
+  {
+   "para": "c19p082",
+   "kind": "thing",
+   "subject": "documento de renuncia",
+   "attribute": "location",
+   "value": "sobre la mesa, arrojado por Jacobo"
+  },
+  {
+   "para": "c19p104",
+   "kind": "place",
+   "subject": "Elvira",
+   "attribute": "will not come to",
+   "value": "Biarritz"
+  },
+  {
+   "para": "c19p107",
+   "kind": "relation",
+   "subject": "Jacobo",
+   "attribute": "legal status with Elvira",
+   "value": "no separados legalmente"
+  },
+  {
+   "para": "c19p118",
+   "kind": "holder",
+   "subject": "marquesa de Villasis",
+   "attribute": "holds",
+   "value": "paquete de cuatro o cinco cartas"
+  },
+  {
+   "para": "c19p118",
+   "kind": "thing",
+   "subject": "paquete de cartas",
+   "attribute": "location",
+   "value": "cajoncillo del secrétaire"
+  },
+  {
+   "para": "c19p119",
+   "kind": "saw",
+   "subject": "letra de Rosa Peñarrón y de Jacobo",
+   "attribute": "visible in",
+   "value": "cartas del paquete"
+  },
+  {
+   "para": "c19p119",
+   "kind": "relation",
+   "subject": "Rosa Peñarrón",
+   "attribute": "accomplice of",
+   "value": "Jacobo (único cómplice)"
+  },
+  {
+   "para": "c19p120",
+   "kind": "thing",
+   "subject": "ventana de cristales",
+   "attribute": "state",
+   "value": "abierta de un solo golpe"
+  },
+  {
+   "para": "c19p121",
+   "kind": "habit",
+   "subject": "Monina",
+   "attribute": "habit",
+   "value": "salta a la cuerda"
+  },
+  {
+   "para": "c19p121",
+   "kind": "holder",
+   "subject": "mademoiselle",
+   "attribute": "takes",
+   "value": "cuerda de Monina"
+  },
+  {
+   "para": "c19p121",
+   "kind": "relation",
+   "subject": "mademoiselle",
+   "attribute": "role",
+   "value": "aya de Monina"
+  },
+  {
+   "para": "c19p126",
+   "kind": "relation",
+   "subject": "Monina",
+   "attribute": "granddaughter of",
+   "value": "marquesa de Villasis"
+  },
+  {
+   "para": "c19p131",
+   "kind": "holder",
+   "subject": "marquesa de Villasis",
+   "attribute": "holds",
+   "value": "tres o cuatro cartas de sus administradores"
+  },
+  {
+   "para": "c19p131",
+   "kind": "relation",
+   "subject": "Rosa Peñarrón",
+   "attribute": "state",
+   "value": "muerta dos años antes"
+  },
+  {
+   "para": "c19p131",
+   "kind": "thing",
+   "subject": "cartas de sus administradores",
+   "attribute": "location",
+   "value": "cajoncito del secrétaire"
+  },
+  {
+   "para": "c19p120",
+   "kind": "thing",
+   "subject": "Monina",
+   "attribute": "location",
+   "value": "en la ventana, asomada al jardín"
+  },
+  {
+   "para": "c19p133",
+   "kind": "habit",
+   "subject": "Monina",
+   "attribute": "habit",
+   "value": "se chupa tres dedos a la vez"
+  },
+  {
+   "para": "c19p134",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "goes to",
+   "value": "Bayona, Hotel de Saint Etienne, donde se había apeado la víspera"
+  },
+  {
+   "para": "c19p137",
+   "kind": "thing",
+   "subject": "pañuelo a cuadros azules y amarillos del padre Cifuentes",
+   "attribute": "use",
+   "value": "imaginado para estrangular a la Villasis"
+  }
+ ]
+}

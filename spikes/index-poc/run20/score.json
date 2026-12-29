@@ -1,0 +1,6 @@
+{"book": "Coloma, Pequeñeces, books I-II (Spanish, 66k words, 19 chapters), held out: no prompt changed after seeing it",
+ "seeds": 20, "traps": 3,
+ "generic_facts": {"before_verify": 10, "after_verify": ["S05","S06","S08","S11","S13","S18","S19","S20"], "traps_kept": ["T03 (a pair touching the dream paragraph)"], "rows_hold_both_sides": 18},
+ "detail_lists": {"before_verify": 13, "after_verify": ["S04","S05","S07","S08","S09","S11","S12","S15","S18","S19","S20"], "traps_kept": [], "rows_hold_both_sides": 17},
+ "know": {"flags": 4, "after_verify": ["S01","S03"], "false": 0},
+ "union_after_verify": 15, "missed": ["S02 knowledge","S10 place","S14 event","S16 minor relative","S17 age"]}

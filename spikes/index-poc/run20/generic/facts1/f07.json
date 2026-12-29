@@ -1,0 +1,1028 @@
+{
+ "facts": [
+  {
+   "para": "c18p002",
+   "entity": "la emperatriz Eugenia",
+   "property": "built in Biarritz",
+   "value": "la ville Eugénie",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p002",
+   "entity": "Biarritz",
+   "property": "standing",
+   "value": "al nivel de Trouville, Dieppe y Etretat",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p002",
+   "entity": "Spanish visitors to Biarritz",
+   "property": "season",
+   "value": "verano",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c18p002",
+   "entity": "English visitors to Biarritz",
+   "property": "season",
+   "value": "invierno",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c18p002",
+   "entity": "Russian visitors to Biarritz",
+   "property": "season",
+   "value": "otoño",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c18p003",
+   "entity": "Biarritz",
+   "property": "churches",
+   "value": "apenas si existe una iglesia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p004",
+   "entity": "Villa María",
+   "property": "location",
+   "value": "en la carretera de Bayona, hacia el lado del mar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p004",
+   "entity": "Villa María",
+   "property": "gate sign",
+   "value": "letrero 'Villa María' en la gran verja de hierro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p004",
+   "entity": "Villa María",
+   "property": "forecourt",
+   "value": "plazoleta semicircular llena de flores, patio de honor",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p005",
+   "entity": "Villa María",
+   "property": "entrance steps",
+   "value": "tres gradas de mármol blanco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p005",
+   "entity": "gabinete of Villa María",
+   "property": "upholstery",
+   "value": "cretona con grandes flores cobrizas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p005",
+   "entity": "gabinete of Villa María",
+   "property": "fireplace",
+   "value": "chimenea de mármol blanco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p005",
+   "entity": "gabinete of Villa María",
+   "property": "window",
+   "value": "gran ventana de cristales, abierta de arriba abajo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p006",
+   "entity": "clock of the villa's little tower",
+   "property": "time struck",
+   "value": "las once",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p007",
+   "entity": "marquesa de Villasis",
+   "property": "apparent age",
+   "value": "más de cuarenta años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p007",
+   "entity": "marquesa de Villasis",
+   "property": "hair",
+   "value": "abundante cabellera casi por completo blanca, sujeta con peine de concha",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p008",
+   "entity": "marquesa de Villasis",
+   "property": "origin",
+   "value": "andaluza, shown by a slight lisp",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p008",
+   "entity": "marquesa de Villasis",
+   "property": "face",
+   "value": "algo moreno y de rasgos nada correctos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p009",
+   "entity": "marquesa de Sabadell (Elvira)",
+   "property": "health",
+   "value": "enferma y abatida",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p009",
+   "entity": "marquesa de Sabadell (Elvira)",
+   "property": "eyes",
+   "value": "grandes, azules, de mirada vaga",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p009",
+   "entity": "marquesa de Sabadell (Elvira)",
+   "property": "face",
+   "value": "rostro descolorido que forma un óvalo perfecto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p009",
+   "entity": "marquesa de Sabadell (Elvira)",
+   "property": "clothing",
+   "value": "sombrero oscuro sin velo, largo abrigo de piel de nutria, manguito de la misma piel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p010",
+   "entity": "marquesa de Sabadell (Elvira)",
+   "property": "relation to Villasis",
+   "value": "amiga íntima de la marquesa de Villasis",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p011",
+   "entity": "carta de Diógenes",
+   "property": "received by",
+   "value": "marquesa de Villasis, aquella mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p011",
+   "entity": "padre Cifuentes",
+   "property": "wrote to",
+   "value": "marquesa de Villasis, larga y detallada carta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p011",
+   "entity": "letter from Jacobo",
+   "property": "received by",
+   "value": "marquesa de Sabadell, al volver de misa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p012",
+   "entity": "Jacobo's handwriting",
+   "property": "not seen by Elvira for",
+   "value": "diez años",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p016",
+   "entity": "Jacobo",
+   "property": "vices",
+   "value": "vicios enormes, inclinaciones depravadas, pasiones indómitas, costumbres disolutas",
+   "when": "before the scene",
+   "account": "Elvira remembers"
+  },
+  {
+   "para": "c18p020",
+   "entity": "Alfonsito",
+   "property": "mother",
+   "value": "Elvira, marquesa de Sabadell",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p022",
+   "entity": "Jacobo's letter to Elvira",
+   "property": "announces",
+   "value": "su próxima llegada para tratar asuntos importantes",
+   "when": "scene",
+   "account": "Jacobo writes to Elvira"
+  },
+  {
+   "para": "c18p022",
+   "entity": "Jacobo's letter to Elvira",
+   "property": "says",
+   "value": "asuntos cuyo arreglo le había aconsejado el padre Cifuentes",
+   "when": "scene",
+   "account": "Jacobo writes to Elvira"
+  },
+  {
+   "para": "c18p022",
+   "entity": "padre Cifuentes",
+   "property": "known to Jacobo from",
+   "value": "París",
+   "when": "before the scene",
+   "account": "Jacobo writes to Elvira"
+  },
+  {
+   "para": "c18p024",
+   "entity": "Elvira's daily prayer",
+   "property": "duration",
+   "value": "doce años",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p027",
+   "entity": "padre Cifuentes's letter to Villasis",
+   "property": "contains",
+   "value": "cuenta detallada de su entrevista con Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p028",
+   "entity": "padre Cifuentes",
+   "property": "physique",
+   "value": "pequeñito, insignificante, con las manos siempre metidas en las mangas",
+   "when": "scene",
+   "account": "narrator, through Jacobo's eyes"
+  },
+  {
+   "para": "c18p028",
+   "entity": "padre Cifuentes",
+   "property": "snuff box",
+   "value": "tabaquera de cuerno",
+   "when": "scene",
+   "account": "narrator, through Jacobo's eyes"
+  },
+  {
+   "para": "c18p028",
+   "entity": "padre Cifuentes's handkerchief",
+   "property": "pattern",
+   "value": "a cuadros azules y amarillos, con algunos vivitos verdes",
+   "when": "scene",
+   "account": "narrator, through Jacobo's eyes"
+  },
+  {
+   "para": "c18p028",
+   "entity": "Jacobo",
+   "property": "tells Cifuentes",
+   "value": "wants to reconcile with his wife and that Cifuentes should advise her to accept",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p029",
+   "entity": "padre Cifuentes",
+   "property": "judged by Jacobo as",
+   "value": "un infeliz, un cuitadito sin pizca de mundo",
+   "when": "scene",
+   "account": "Jacobo thinks, following tío Frasquito"
+  },
+  {
+   "para": "c18p031",
+   "entity": "marqués de Sabadell (Jacobo)",
+   "property": "believed by Cifuentes",
+   "value": "la marquesa de Sabadell está a punto de salir de Biarritz",
+   "when": "scene",
+   "account": "padre Cifuentes believes (tiene entendido, le parecía probable)"
+  },
+  {
+   "para": "c18p031",
+   "entity": "padre Cifuentes",
+   "property": "offers Jacobo",
+   "value": "carta para la marquesa de Villasis",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p032",
+   "entity": "tío Frasquito",
+   "property": "relation",
+   "value": "tío de Cifuentes, Jacobo, Villasis y Sabadell (los llama sobrinos)",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p032",
+   "entity": "tío Frasquito",
+   "property": "role in the conference",
+   "value": "testigo de la conferencia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p033",
+   "entity": "padre Cifuentes",
+   "property": "first name",
+   "value": "Gregorio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p033",
+   "entity": "Jacobo",
+   "property": "plans",
+   "value": "escribir a Elvira para detener su marcha",
+   "when": "scene",
+   "account": "Jacobo intends"
+  },
+  {
+   "para": "c18p034",
+   "entity": "padre Cifuentes",
+   "property": "dress",
+   "value": "sotana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p036",
+   "entity": "padre Cifuentes",
+   "property": "judgment of Jacobo's plans",
+   "value": "coincide con el de Diógenes",
+   "when": "scene",
+   "account": "padre Cifuentes writes to Villasis"
+  },
+  {
+   "para": "c18p036",
+   "entity": "marquesa de Villasis",
+   "property": "asked by Cifuentes to",
+   "value": "evitar que Elvira y Jacobo se vean",
+   "when": "scene",
+   "account": "padre Cifuentes writes to Villasis"
+  },
+  {
+   "para": "c18p037",
+   "entity": "marquesa de Villasis",
+   "property": "withholds from Elvira",
+   "value": "las noticias de la carta de Diógenes y del padre Cifuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p041",
+   "entity": "Jacobo",
+   "property": "character",
+   "value": "ha mentido tanto y ha rodado tanto",
+   "when": "before the scene",
+   "account": "Villasis tells Elvira"
+  },
+  {
+   "para": "c18p062",
+   "entity": "Elvira",
+   "property": "departure plan",
+   "value": "Lourdes, aquella misma noche, acompañada de mademoiselle Carmagnac",
+   "when": "that night (planned)",
+   "account": "story"
+  },
+  {
+   "para": "c18p062",
+   "entity": "mademoiselle Carmagnac",
+   "property": "former role",
+   "value": "aya de la única hija de la marquesa de Villasis",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p062",
+   "entity": "letter Elvira gives Jacobo",
+   "property": "content",
+   "value": "asuntos urgentes impiden a Elvira esperarle en Biarritz; Villasis con amplios poderes",
+   "when": "scene",
+   "account": "letter dictated by Villasis"
+  },
+  {
+   "para": "c18p062",
+   "entity": "marquesa de Villasis",
+   "property": "powers",
+   "value": "amplios poderes para tratar con Jacobo",
+   "when": "scene",
+   "account": "Elvira's letter dictated by Villasis"
+  },
+  {
+   "para": "c18p064",
+   "entity": "Guichon",
+   "property": "location",
+   "value": "aldehuela entre Bayona y Biarritz",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p064",
+   "entity": "colegio de Guichon",
+   "property": "run by",
+   "value": "jesuitas expulsados de España por la Revolución",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p064",
+   "entity": "Alfonsito Téllez",
+   "property": "schooling",
+   "value": "colegio de Guichon",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p065",
+   "entity": "Elvira",
+   "property": "left son without saying",
+   "value": "cuándo ni adónde iba",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p065",
+   "entity": "rector of the school",
+   "property": "instructed to allow",
+   "value": "solo la visita de la marquesa de Villasis durante la ausencia de la madre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p065",
+   "entity": "Elvira",
+   "property": "departed from",
+   "value": "estación de la Negresse",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p065",
+   "entity": "Villa María",
+   "property": "orders on return",
+   "value": "no recibir a nadie",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p066",
+   "entity": "marquesa de Villasis",
+   "property": "studied",
+   "value": "papeles de Elvira; escribió documentos en artículos numerados",
+   "when": "the night before",
+   "account": "story"
+  },
+  {
+   "para": "c18p066",
+   "entity": "marquesa de Villasis",
+   "property": "attended",
+   "value": "dos misas y comunión en la capilla de Santa Eugenia",
+   "when": "the following morning",
+   "account": "story"
+  },
+  {
+   "para": "c18p067",
+   "entity": "marquesa de Villasis",
+   "property": "loves",
+   "value": "el sol y el aire, con la pasión con que los aman los pobres",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c18p067",
+   "entity": "Monina",
+   "property": "activity",
+   "value": "saltaba a la cuerda en el jardín",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p068",
+   "entity": "Monina",
+   "property": "relation",
+   "value": "nieta de la marquesa de Villasis, hija de su única hija",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p068",
+   "entity": "Villasis's only daughter",
+   "property": "fate",
+   "value": "murió al dar a luz a Monina",
+   "when": "five years before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p068",
+   "entity": "Monina",
+   "property": "father",
+   "value": "muerto, huérfana de padre",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p068",
+   "entity": "Jacobo",
+   "property": "arrival",
+   "value": "anunciado en el gabinete como marqués de Sabadell, tras oír un coche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c18p069",
+   "entity": "marquesa de Villasis",
+   "property": "eyes",
+   "value": "grandes y vivos ojos negros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p002",
+   "entity": "Masonry in Spain",
+   "property": "status",
+   "value": "triunfante al estallar la Revolución de 1868",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p002",
+   "entity": "Spanish Republic",
+   "property": "readiness",
+   "value": "no estaba aún maduro el pueblo español para plantearla",
+   "when": "before the scene",
+   "account": "some masonic caciques judged"
+  },
+  {
+   "para": "c19p002",
+   "entity": "duque de Aosta",
+   "property": "status",
+   "value": "monarca constitucional elegido por la secta, instrumento de sus manos",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p002",
+   "entity": "general Prim and Manuel Ruiz Zorrilla",
+   "property": "role",
+   "value": "delegados de la secta que ofrecieron la corona al duque de Aosta",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p002",
+   "entity": "Manuel Ruiz Zorrilla",
+   "property": "later honour",
+   "value": "Gran Oriente honorario del Supremo Consejo de España",
+   "when": "after the offer",
+   "account": "story"
+  },
+  {
+   "para": "c19p003",
+   "entity": "general Prim",
+   "property": "fate",
+   "value": "asesinado, tras disidencias en el seno de las logias",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p003",
+   "entity": "commission offering the crown to duque de Aosta",
+   "property": "timing",
+   "value": "volvía de Florencia cuando Prim fue asesinado",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p004",
+   "entity": "unnamed commission member (personaje)",
+   "property": "carried",
+   "value": "papeles que comprometían a secuaces de la política contraria",
+   "when": "during the trip to Florence",
+   "account": "story"
+  },
+  {
+   "para": "c19p004",
+   "entity": "unnamed commission member (personaje)",
+   "property": "sect affiliation",
+   "value": "sin dato fidedigno que lo pruebe",
+   "when": "before the scene",
+   "account": "narrator says no reliable evidence"
+  },
+  {
+   "para": "c19p005",
+   "entity": "unnamed commission member (personaje)",
+   "property": "death",
+   "value": "Génova, 11 de diciembre",
+   "when": "after the trip",
+   "account": "story"
+  },
+  {
+   "para": "c19p005",
+   "entity": "commission member's papers",
+   "property": "later sent to",
+   "value": "Víctor Manuel, por una logia de Milán; cómo llegaron allí se ignora",
+   "when": "after the death",
+   "account": "story"
+  },
+  {
+   "para": "c19p005",
+   "entity": "commission member's papers",
+   "property": "purpose",
+   "value": "afianzar el trono de su hijo en España",
+   "when": "after the death",
+   "account": "story"
+  },
+  {
+   "para": "c19p006",
+   "entity": "marqués de Sabadell (Jacobo)",
+   "property": "condition",
+   "value": "perdido y arruinado, fugitivo de Constantinopla",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p006",
+   "entity": "marqués de Sabadell (Jacobo)",
+   "property": "initiated by",
+   "value": "Garibaldi, en la logia de Milán, años antes",
+   "when": "years before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p006",
+   "entity": "marqués de Sabadell (Jacobo)",
+   "property": "presented to",
+   "value": "Víctor Manuel como hombre para llevar documentos a España",
+   "when": "after the commission member's death",
+   "account": "story"
+  },
+  {
+   "para": "c19p007",
+   "entity": "marqués de Sabadell (Jacobo)",
+   "property": "situation in Paris",
+   "value": "solo y arruinado tras la caída del duque de Aosta",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p007",
+   "entity": "Jacobo's calculations in Paris",
+   "property": "fate",
+   "value": "destruidas por la caída del duque de Aosta",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p008",
+   "entity": "Jacobo",
+   "property": "plan",
+   "value": "poner sus armas al servicio de alfonsinos o carlistas",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p008",
+   "entity": "'cadina' story",
+   "property": "use",
+   "value": "propalada por tío Frasquito para justificar su fuga de Constantinopla",
+   "when": "before the scene",
+   "account": "Jacobo's own version, spread through tío Frasquito"
+  },
+  {
+   "para": "c19p009",
+   "entity": "marqués de Sabadell (Jacobo)",
+   "property": "debts",
+   "value": "trescientos mil duros al 15 por 100",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p009",
+   "entity": "Jacobo",
+   "property": "plan",
+   "value": "reconciliarse con Elvira y vivir un año de sus rentas",
+   "when": "scene",
+   "account": "Jacobo's plan"
+  },
+  {
+   "para": "c19p011",
+   "entity": "Jacobo",
+   "property": "last met Villasis",
+   "value": "hace cinco años en Bruselas",
+   "when": "five years before the scene",
+   "account": "Villasis says to Jacobo"
+  },
+  {
+   "para": "c19p017",
+   "entity": "Jacobo",
+   "property": "buttonhole",
+   "value": "cintita encarnada, como siempre",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c19p017",
+   "entity": "Biarritz",
+   "property": "visitors",
+   "value": "afluencia de hombres políticos de todos colores",
+   "when": "those days",
+   "account": "story"
+  },
+  {
+   "para": "c19p023",
+   "entity": "Castelar",
+   "property": "quoted by Jacobo",
+   "value": "el mundo es de las faldas y de las sotanas",
+   "when": "before the scene",
+   "account": "Jacobo recalls Castelar's words"
+  },
+  {
+   "para": "c19p024",
+   "entity": "marquesa de Villasis",
+   "property": "role",
+   "value": "plenipotenciaria con poderes de Elvira",
+   "when": "scene",
+   "account": "Villasis says to Jacobo"
+  },
+  {
+   "para": "c19p026",
+   "entity": "Elvira's letter to Jacobo",
+   "property": "author",
+   "value": "escrita por Elvira, dictada por Villasis, la víspera",
+   "when": "the day before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p036",
+   "entity": "Jacobo",
+   "property": "jewel",
+   "value": "magnífico brillante en uno de sus meñiques",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p037",
+   "entity": "Elvira",
+   "property": "image",
+   "value": "ángel con alas de cisne",
+   "when": "scene",
+   "account": "Jacobo's compliment"
+  },
+  {
+   "para": "c19p037",
+   "entity": "marquesa de Villasis",
+   "property": "image",
+   "value": "ángel con alas de águila",
+   "when": "scene",
+   "account": "Jacobo's compliment"
+  },
+  {
+   "para": "c19p052",
+   "entity": "padre Cifuentes",
+   "property": "gave Jacobo",
+   "value": "carta para Villasis",
+   "when": "scene",
+   "account": "Jacobo tells Villasis"
+  },
+  {
+   "para": "c19p055",
+   "entity": "Jacobo",
+   "property": "proposed life",
+   "value": "retirarse a Téllez-Ponce y vivir de las rentas de la finca",
+   "when": "scene",
+   "account": "Jacobo's pitch"
+  },
+  {
+   "para": "c19p062",
+   "entity": "torre de Téllez-Ponce",
+   "property": "location",
+   "value": "tierra de Granada, castillo antiguo",
+   "when": "scene",
+   "account": "Jacobo claims it is his"
+  },
+  {
+   "para": "c19p063",
+   "entity": "marquesa de Villasis",
+   "property": "had read a similar idea in",
+   "value": "Veuillot, años atrás",
+   "when": "years before the scene",
+   "account": "Villasis remembers"
+  },
+  {
+   "para": "c19p064",
+   "entity": "torre de Téllez-Ponce",
+   "property": "sold",
+   "value": "escritura de venta subastada por los acreedores de Jacobo y comprada bajo cuerda por Elvira",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p064",
+   "entity": "escritura de venta de la torre de Téllez-Ponce",
+   "property": "location",
+   "value": "en el secrétaire, entre los papeles de Elvira",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p068",
+   "entity": "Elvira",
+   "property": "wealth",
+   "value": "ganó un pleito de interés; es muy rica",
+   "when": "before the scene",
+   "account": "Jacobo learned it from tío Frasquito in Paris"
+  },
+  {
+   "para": "c19p068",
+   "entity": "Jacobo",
+   "property": "plan",
+   "value": "retirarse a Téllez-Ponce y vivir de las rentas de su finca",
+   "when": "scene",
+   "account": "Jacobo's pitch"
+  },
+  {
+   "para": "c19p069",
+   "entity": "Jacobo",
+   "property": "first mention of son",
+   "value": "nombra al niño por primera vez, para una impostura",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p076",
+   "entity": "documento de renuncia",
+   "property": "author",
+   "value": "la marquesa de Villasis, la noche antes",
+   "when": "the night before",
+   "account": "story"
+  },
+  {
+   "para": "c19p082",
+   "entity": "documento de renuncia",
+   "property": "content",
+   "value": "renuncia a toda intervención y derecho sobre los bienes de Elvira y el usufructo del caudal de su hijo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p081",
+   "entity": "Jacobo",
+   "property": "response to document",
+   "value": "se niega: '¡Yo no firmo eso!'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p103",
+   "entity": "Diógenes",
+   "property": "wrote from Paris",
+   "value": "que Jacobo andaba huido y venía al olor del dinero de Elvira",
+   "when": "before the scene",
+   "account": "Jacobo claims Diógenes wrote it"
+  },
+  {
+   "para": "c19p107",
+   "entity": "Jacobo",
+   "property": "legal status",
+   "value": "no están separados legalmente; la ley le autoriza a reclamar a su mujer y a su hijo",
+   "when": "scene",
+   "account": "Jacobo claims"
+  },
+  {
+   "para": "c19p109",
+   "entity": "Elvira",
+   "property": "would file",
+   "value": "demanda de divorcio, si Jacobo da el primer paso",
+   "when": "hypothetical",
+   "account": "Villasis threatens Jacobo"
+  },
+  {
+   "para": "c19p112",
+   "entity": "Elvira's proofs",
+   "property": "content",
+   "value": "suficientes para alcanzar un divorcio",
+   "when": "scene",
+   "account": "Villasis tells Jacobo; the narrator later reveals it was a bluff"
+  },
+  {
+   "para": "c19p119",
+   "entity": "cartas en el cajón del secrétaire",
+   "property": "authors",
+   "value": "letra de Rosa Peñarrón y de Jacobo",
+   "when": "scene",
+   "account": "Villasis says to Jacobo"
+  },
+  {
+   "para": "c19p131",
+   "entity": "cartas en el cajoncito del secrétaire",
+   "property": "content",
+   "value": "tres o cuatro cartas de sus administradores",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p131",
+   "entity": "Rosa Peñarrón",
+   "property": "status",
+   "value": "muerta dos años antes; único cómplice de Jacobo",
+   "when": "two years before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p131",
+   "entity": "proofs of Jacobo's affair",
+   "property": "existence",
+   "value": "no existían",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p121",
+   "entity": "Monina",
+   "property": "location",
+   "value": "en el jardín, saltando a la cuerda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p121",
+   "entity": "mademoiselle Carmagnac",
+   "property": "activity",
+   "value": "quita a la niña la cuerda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p129",
+   "entity": "Monina",
+   "property": "activity",
+   "value": "entra seguida del aya y se echa en el regazo de su abuela",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p133",
+   "entity": "Monina",
+   "property": "gesture",
+   "value": "se chupa tres dedos mientras ve marchar a Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p134",
+   "entity": "Jacobo",
+   "property": "lodging",
+   "value": "Hotel de Saint Etienne, en Bayona, donde se había apeado la víspera",
+   "when": "the day before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p134",
+   "entity": "Biarritz",
+   "property": "émigré population",
+   "value": "alfonsinos y carlistas poblaban los contornos desde mucho tiempo antes",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p134",
+   "entity": "don Amadeo",
+   "property": "status",
+   "value": "caído; la República proclamada",
+   "when": "shortly before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c19p137",
+   "entity": "Jacobo",
+   "property": "imagines",
+   "value": "estrangular a Villasis con el pañuelo a cuadros de Cifuentes",
+   "when": "scene",
+   "account": "Jacobo imagines"
+  }
+ ]
+}

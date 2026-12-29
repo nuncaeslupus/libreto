@@ -1,0 +1,964 @@
+{
+ "facts": [
+  {
+   "para": "c01p001",
+   "entity": "narratore",
+   "property": "stato civile",
+   "value": "sposato con Evangelina, senza secondi fini",
+   "when": "passato (le nozze)",
+   "account": "story"
+  },
+  {
+   "para": "c01p001",
+   "entity": "Evangelina",
+   "property": "sentimento verso il narratore",
+   "value": "lo amava molto",
+   "when": "prima della scena",
+   "account": "story"
+  },
+  {
+   "para": "c01p002",
+   "entity": "narratore",
+   "property": "nome di battesimo",
+   "value": "Epaminonda",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c01p002",
+   "entity": "narratore",
+   "property": "soprannome usato dalla moglie",
+   "value": "Onda",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c01p002",
+   "entity": "studio dell'avvocato Placidi",
+   "property": "stato",
+   "value": "poco più di una buona intenzione",
+   "when": "a quel tempo (primi mesi di matrimonio)",
+   "account": "story"
+  },
+  {
+   "para": "c01p002",
+   "entity": "narratore",
+   "property": "professione",
+   "value": "avvocato con studio appena avviato",
+   "when": "a quel tempo",
+   "account": "story"
+  },
+  {
+   "para": "c01p004",
+   "entity": "Evangelina",
+   "property": "reazione alle battute",
+   "value": "arrossisce",
+   "when": "al ritorno dal viaggio di nozze",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "suocero",
+   "property": "carattere",
+   "value": "ometto pieno di buon umore e di vivacità",
+   "when": "al ritorno dal viaggio di nozze",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "nozze del narratore",
+   "property": "mese",
+   "value": "luglio",
+   "when": "passato",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "professore di aritmetica",
+   "property": "previsione",
+   "value": "il figlio verrà in marzo, con le prime viole",
+   "when": "dopo le nozze",
+   "account": "il professore sostiene con un calcolo"
+  },
+  {
+   "para": "c01p007",
+   "entity": "suocero",
+   "property": "previsione sul sesso del figlio",
+   "value": "maschio (un ingegnere)",
+   "when": "durante l'attesa",
+   "account": "il suocero sostiene"
+  },
+  {
+   "para": "c01p007",
+   "entity": "zia Simplicia",
+   "property": "previsione sul sesso del figlio",
+   "value": "femmina",
+   "when": "durante l'attesa",
+   "account": "zia Simplicia sostiene"
+  },
+  {
+   "para": "c01p007",
+   "entity": "zia Simplicia",
+   "property": "ruolo",
+   "value": "si offre di tenere il bambino al fonte battesimale",
+   "when": "durante l'attesa",
+   "account": "story"
+  },
+  {
+   "para": "c01p007",
+   "entity": "figlio (nascituro)",
+   "property": "sesso",
+   "value": "neutro",
+   "when": "durante l'attesa",
+   "account": "narratore risponde per scherzo ai parenti"
+  },
+  {
+   "para": "c01p009",
+   "entity": "figlio (nascituro)",
+   "property": "arrivo previsto",
+   "value": "dopo le viole, con mughetti e ciliege",
+   "when": "durante l'attesa",
+   "account": "narratore e moglie scherzano"
+  },
+  {
+   "para": "c01p010",
+   "entity": "parenti e amici",
+   "property": "giudizio sulla coppia",
+   "value": "due buoni a nulla",
+   "when": "ogni mese senza figli",
+   "account": "parenti e amici lasciano intendere"
+  },
+  {
+   "para": "c01p014",
+   "entity": "Evangelina",
+   "property": "sentimento",
+   "value": "si vergogna di non poter dare un figlio",
+   "when": "durante l'attesa",
+   "account": "Evangelina confida al narratore"
+  },
+  {
+   "para": "c01p016",
+   "entity": "appartamento",
+   "property": "numero di stanze",
+   "value": "quattro, più un bugigattolo per la fantesca",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c01p016",
+   "entity": "fantesca",
+   "property": "ruolo",
+   "value": "ha un bugigattolo nell'appartamento",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c01p017",
+   "entity": "Evangelina",
+   "property": "peso",
+   "value": "non è leggera",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c01p033",
+   "entity": "sei seggiole",
+   "property": "materiale",
+   "value": "di noce, con fondo di paglia",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c01p033",
+   "entity": "sei seggiole",
+   "property": "disposizione",
+   "value": "due ai capi della tavola, quattro alle pareti",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c01p040",
+   "entity": "narratore",
+   "property": "attesa professionale",
+   "value": "aspetta la clientela con impazienza",
+   "when": "al tempo del matrimonio",
+   "account": "story"
+  },
+  {
+   "para": "c01p041",
+   "entity": "Evangelina",
+   "property": "dote",
+   "value": "mingherlina",
+   "when": "al tempo del matrimonio",
+   "account": "story"
+  },
+  {
+   "para": "c01p041",
+   "entity": "narratore",
+   "property": "titolo",
+   "value": "diploma dottorale",
+   "when": "al tempo del matrimonio",
+   "account": "story"
+  },
+  {
+   "para": "c01p042",
+   "entity": "suocero",
+   "property": "dote",
+   "value": "ha sudato a metterla insieme",
+   "when": "al tempo del matrimonio",
+   "account": "story"
+  },
+  {
+   "para": "c01p045",
+   "entity": "narratore e Evangelina",
+   "property": "abitudini serali",
+   "value": "vanno al caffè la sera e al teatro",
+   "when": "prima del figlio",
+   "account": "story"
+  },
+  {
+   "para": "c01p046",
+   "entity": "narratore",
+   "property": "abitudine",
+   "value": "fuma sigari",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c02p001",
+   "entity": "narratore e Evangelina",
+   "property": "abitudine",
+   "value": "pranzano alla trattoria, cambiando ogni giorno",
+   "when": "dal matrimonio",
+   "account": "story"
+  },
+  {
+   "para": "c02p002",
+   "entity": "trattoria",
+   "property": "sala d'inverno",
+   "value": "molto più larga delle quattro stanze di casa, con deschetto presso i vetri",
+   "when": "d'inverno",
+   "account": "Evangelina descrive"
+  },
+  {
+   "para": "c02p002",
+   "entity": "trattoria",
+   "property": "giardino",
+   "value": "si sta al fresco in giardino",
+   "when": "d'estate",
+   "account": "Evangelina descrive"
+  },
+  {
+   "para": "c02p004",
+   "entity": "trattoria e cucina di casa",
+   "property": "costo",
+   "value": "il desinare in trattoria costa meno che in casa",
+   "when": "al tempo delle spese",
+   "account": "Evangelina sostiene con i conti"
+  },
+  {
+   "para": "c02p005",
+   "entity": "coppia di vecchietti",
+   "property": "abitudine",
+   "value": "vengono ogni giorno alla trattoria",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "vecchietta",
+   "property": "cappello",
+   "value": "cappellino che pareva un imbuto",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c02p006",
+   "entity": "narratore e Evangelina",
+   "property": "figli",
+   "value": "non hanno figli né altri impicci",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c02p011",
+   "entity": "bambino del terzo piano",
+   "property": "comportamento",
+   "value": "strilla come una prima donna",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c02p013",
+   "entity": "bimbo che fa i primi passi",
+   "property": "comportamento",
+   "value": "si pianta in mezzo alla via e strilla",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c02p017",
+   "entity": "figlio immaginato",
+   "property": "luogo di studio",
+   "value": "Università di Pavia",
+   "when": "futuro immaginato",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c02p017",
+   "entity": "signora Rosa",
+   "property": "ruolo",
+   "value": "amica degli studenti, presta al venti per cento il mese",
+   "when": "futuro immaginato",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c02p018",
+   "entity": "figlio immaginato",
+   "property": "vicenda",
+   "value": "rischia un duello con un compagno di scuola",
+   "when": "futuro immaginato",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c02p021",
+   "entity": "narratore e Evangelina",
+   "property": "apparenza",
+   "value": "sembrano sposi freschi e felici",
+   "when": "scena",
+   "account": "passanti dicono"
+  },
+  {
+   "para": "c03p001",
+   "entity": "merlo (uccello in gabbia)",
+   "property": "specie",
+   "value": "si chiamava merlo, ma non era propriamente un merlo",
+   "when": "al tempo della gabbia",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "merlo",
+   "property": "canto e fischio",
+   "value": "canta come un tenore di cartello, fischia come un abbonato",
+   "when": "al tempo della gabbia",
+   "account": "story"
+  },
+  {
+   "para": "c03p001",
+   "entity": "merlo",
+   "property": "ruolo in famiglia",
+   "value": "compagno della famiglia, cantava il loro epitalamio",
+   "when": "al tempo della gabbia",
+   "account": "story"
+  },
+  {
+   "para": "c03p002",
+   "entity": "merlo",
+   "property": "stato",
+   "value": "immobile, con gli occhi velati, becca svogliatamente",
+   "when": "il giorno della morte",
+   "account": "story"
+  },
+  {
+   "para": "c03p002",
+   "entity": "portinaio",
+   "property": "ruolo",
+   "value": "aveva il merlo in cura negli ultimi giorni",
+   "when": "ultimi giorni",
+   "account": "story"
+  },
+  {
+   "para": "c03p002",
+   "entity": "merlo",
+   "property": "causa di morte",
+   "value": "aveva trangugiato un ago da cucire, che gli aveva forato il ventricolo",
+   "when": "il giorno della morte",
+   "account": "portinaio scopre all'autopsia, come riferisce il narratore"
+  },
+  {
+   "para": "c03p002",
+   "entity": "merlo",
+   "property": "morte",
+   "value": "suicidio",
+   "when": "il giorno della morte",
+   "account": "narratore è convinto"
+  },
+  {
+   "para": "c03p003",
+   "entity": "merlo",
+   "property": "sepoltura",
+   "value": "sepolto in giardino",
+   "when": "dopo la morte",
+   "account": "story"
+  },
+  {
+   "para": "c03p003",
+   "entity": "portinaio",
+   "property": "comportamento",
+   "value": "impaccio, penna sul lembo della giacca, premura nel dire dove era sepolto il merlo",
+   "when": "dopo la morte",
+   "account": "narratore sospetta"
+  },
+  {
+   "para": "c03p004",
+   "entity": "ago da cucire",
+   "property": "appartenenza",
+   "value": "rubato a mia moglie",
+   "when": "il giorno della morte",
+   "account": "narratore afferma"
+  },
+  {
+   "para": "c03p004",
+   "entity": "merlo",
+   "property": "peso",
+   "value": "grasso",
+   "when": "fino alla morte",
+   "account": "story"
+  },
+  {
+   "para": "c03p006",
+   "entity": "merlo",
+   "property": "abitudine",
+   "value": "saluta ogni mattina a gola spiegata e becca le dita",
+   "when": "al tempo della gabbia",
+   "account": "story"
+  },
+  {
+   "para": "c03p006",
+   "entity": "narratore",
+   "property": "professione e nome",
+   "value": "avvocato Placidi; moglie signora Evangelina Placidi",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c03p006",
+   "entity": "merlo",
+   "property": "futuro immaginato",
+   "value": "forse cagnolino o rinato uomo figlio di Evangelina",
+   "when": "dopo la morte",
+   "account": "narratore scherza con Evangelina"
+  },
+  {
+   "para": "c03p012",
+   "entity": "studio del narratore",
+   "property": "clienti",
+   "value": "nessun cliente ancora; le carte non sembrano pratiche avviate",
+   "when": "al tempo dell'attesa",
+   "account": "story"
+  },
+  {
+   "para": "c03p014",
+   "entity": "Evangelina",
+   "property": "salute",
+   "value": "soffre da una settimana, non mangia quasi, ha doglie e languore",
+   "when": "una settimana prima della scena",
+   "account": "story"
+  },
+  {
+   "para": "c03p017",
+   "entity": "medico celebre",
+   "property": "abitazione e modo",
+   "value": "sta al primo piano e fa le visite in carrozza",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c03p017",
+   "entity": "medico celebre",
+   "property": "guadagno",
+   "value": "in un giorno guadagna quanto la rendita mensile del narratore",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c03p019",
+   "entity": "Evangelina",
+   "property": "diagnosi",
+   "value": "non è nulla",
+   "when": "scena",
+   "account": "il medico sentenzia"
+  },
+  {
+   "para": "c03p021",
+   "entity": "Evangelina",
+   "property": "stato",
+   "value": "incinta (non detto esplicitamente)",
+   "when": "scena",
+   "account": "il medico lo lascia intendere al narratore"
+  },
+  {
+   "para": "c03p027",
+   "entity": "malattia di Evangelina",
+   "property": "nome scherzoso",
+   "value": "Augusto",
+   "when": "scena",
+   "account": "narratore scherza"
+  },
+  {
+   "para": "c04p001",
+   "entity": "Evangelina",
+   "property": "salute",
+   "value": "guarita",
+   "when": "scena",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c04p010",
+   "entity": "narratore",
+   "property": "comportamento futuro",
+   "value": "quando avrà il figlio non la guarderà neppure",
+   "when": "futuro immaginato",
+   "account": "Evangelina scherza"
+  },
+  {
+   "para": "c04p011",
+   "entity": "Evangelina",
+   "property": "aspetto",
+   "value": "pallida",
+   "when": "scena",
+   "account": "narratore descrive"
+  },
+  {
+   "para": "c04p016",
+   "entity": "fantesca",
+   "property": "carattere",
+   "value": "ciarliera",
+   "when": "scena",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c04p019",
+   "entity": "Evangelina",
+   "property": "menzogna alla fantesca",
+   "value": "dice di essere costipata, ma non è vero",
+   "when": "scena",
+   "account": "Evangelina mente alla fantesca"
+  },
+  {
+   "para": "c04p021",
+   "entity": "cavalli del dottore",
+   "property": "luogo",
+   "value": "in scuderia, nello stesso palazzo",
+   "when": "scena",
+   "account": "Evangelina descrive per iperbole"
+  },
+  {
+   "para": "c04p022",
+   "entity": "gravidanza di Evangelina",
+   "property": "segreto",
+   "value": "da tenere segreta, salvo al padre di lei",
+   "when": "scena",
+   "account": "narratore propone"
+  },
+  {
+   "para": "c05p001",
+   "entity": "inquilino del secondo piano",
+   "property": "luogo",
+   "value": "abita al secondo piano e esce di casa",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c05p007",
+   "entity": "bambino (Emilietto)",
+   "property": "aspetto",
+   "value": "gambette in movimento, spalle nude, faccia ridente",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c05p009",
+   "entity": "bambino",
+   "property": "affetto",
+   "value": "dice di volergli bene tanto così",
+   "when": "scena",
+   "account": "il bambino dice"
+  },
+  {
+   "para": "c05p011",
+   "entity": "bambino",
+   "property": "nome",
+   "value": "Emilio",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c05p013",
+   "entity": "bambino",
+   "property": "attrazione",
+   "value": "fissa il bottoncino di vetro del narratore",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c05p013",
+   "entity": "bottoncino del narratore",
+   "property": "materiale",
+   "value": "vetro sfaccettato",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c05p014",
+   "entity": "giovane madre",
+   "property": "rapporto con il bambino",
+   "value": "è sua madre",
+   "when": "scena",
+   "account": "la giovane madre dice"
+  },
+  {
+   "para": "c05p026",
+   "entity": "narratore",
+   "property": "età",
+   "value": "settant'anni",
+   "when": "presente (il narrare)",
+   "account": "story"
+  },
+  {
+   "para": "c05p026",
+   "entity": "figli del narratore",
+   "property": "stato",
+   "value": "sono arrivati tutti da un pezzo",
+   "when": "presente (il narrare)",
+   "account": "story"
+  },
+  {
+   "para": "c05p027",
+   "entity": "narratore",
+   "property": "età",
+   "value": "venticinque anni",
+   "when": "il giorno del viale",
+   "account": "story"
+  },
+  {
+   "para": "c05p029",
+   "entity": "figlio del narratore",
+   "property": "stato",
+   "value": "ancora nascituro",
+   "when": "il giorno del viale",
+   "account": "story"
+  },
+  {
+   "para": "c05p029",
+   "entity": "narratore",
+   "property": "esami",
+   "value": "ha dato gli esami di laurea per necessità",
+   "when": "prima del figlio",
+   "account": "story"
+  },
+  {
+   "para": "c05p031",
+   "entity": "narratore",
+   "property": "esame",
+   "value": "ha superato la prova di diritto canonico all'Università di Pavia",
+   "when": "passato",
+   "account": "story"
+  },
+  {
+   "para": "c05p031",
+   "entity": "narratore",
+   "property": "matrimonio",
+   "value": "ha sposato Evangelina dinanzi al sindaco",
+   "when": "passato",
+   "account": "story"
+  },
+  {
+   "para": "c05p033",
+   "entity": "vecchierello canuto",
+   "property": "abitudine",
+   "value": "siede ogni volta sulla stessa panca di granito",
+   "when": "al tempo del viale",
+   "account": "story"
+  },
+  {
+   "para": "c05p033",
+   "entity": "vecchierello",
+   "property": "figli",
+   "value": "avrebbero l'età del narratore",
+   "when": "presente",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c05p034",
+   "entity": "vecchierello",
+   "property": "figli",
+   "value": "sono morti",
+   "when": "presente",
+   "account": "narratore immagina che direbbe"
+  },
+  {
+   "para": "c05p034",
+   "entity": "vecchierello",
+   "property": "vita",
+   "value": "si è giocata la vita e l'ha perduta",
+   "when": "presente",
+   "account": "narratore giudica"
+  },
+  {
+   "para": "c05p038",
+   "entity": "acacia della siepe",
+   "property": "carattere",
+   "value": "spinosa",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c05p038",
+   "entity": "fringuello",
+   "property": "nido",
+   "value": "nido incominciato sull'acacia",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c05p039",
+   "entity": "laghetto",
+   "property": "contenuto",
+   "value": "anitrelle e pesciolini d'oro",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c05p049",
+   "entity": "giovane donna sulla panca",
+   "property": "aspetto",
+   "value": "naso aquilino, occhioni azzurri, capelli biondi, faccetta capricciosa",
+   "when": "scena",
+   "account": "narratore vede"
+  },
+  {
+   "para": "c05p049",
+   "entity": "uomo sulla panca",
+   "property": "aspetto",
+   "value": "dev'essere bello",
+   "when": "scena",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c05p052",
+   "entity": "giovane donna",
+   "property": "ornamento",
+   "value": "un fiore del prato fra i capelli",
+   "when": "scena",
+   "account": "narratore vede"
+  },
+  {
+   "para": "c06p004",
+   "entity": "Evangelina",
+   "property": "stato dichiarato",
+   "value": "non era vero niente",
+   "when": "scena",
+   "account": "Evangelina dice al narratore"
+  },
+  {
+   "para": "c06p007",
+   "entity": "narratore",
+   "property": "assenza",
+   "value": "un'ora e venti minuti",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "orologio di casa",
+   "property": "tipo",
+   "value": "unico orologio a pendolo",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "Evangelina",
+   "property": "attività durante l'assenza",
+   "value": "alzata dal letto, vestita, stanze rassettate",
+   "when": "durante l'assenza",
+   "account": "Evangelina racconta"
+  },
+  {
+   "para": "c06p009",
+   "entity": "limonata",
+   "property": "motivo della mancata bevuta",
+   "value": "mancava zucchero e limone",
+   "when": "durante l'assenza",
+   "account": "story"
+  },
+  {
+   "para": "c06p014",
+   "entity": "narratore e Evangelina",
+   "property": "condizione economica",
+   "value": "non sono ricchi",
+   "when": "scena",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c06p020",
+   "entity": "medici",
+   "property": "opinione",
+   "value": "le voglie dipendono dall'ansia delle madri, non dalla voglia",
+   "when": "scena",
+   "account": "Evangelina attribuisce ai medici"
+  },
+  {
+   "para": "c06p023",
+   "entity": "libro in folio",
+   "property": "argomento",
+   "value": "ostetricia",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p023",
+   "entity": "libro in folio",
+   "property": "collocazione",
+   "value": "ultimo palchetto della libreria del narratore",
+   "when": "prima della scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p023",
+   "entity": "Evangelina",
+   "property": "azione",
+   "value": "ha preso il libro salendo sullo scaleo, e dice di averlo letto tutto",
+   "when": "durante l'assenza",
+   "account": "Evangelina confessa"
+  },
+  {
+   "para": "c06p024",
+   "entity": "libro",
+   "property": "contenuto",
+   "value": "un capitolo su certi ferri e il modo di servirsene",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p025",
+   "entity": "libro",
+   "property": "collocazione",
+   "value": "chiuso a chiave nella scrivania del narratore",
+   "when": "dopo la scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p026",
+   "entity": "suocero",
+   "property": "luogo e occupazione",
+   "value": "in campagna, si occupa di bachi da seta",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p027",
+   "entity": "nascituro",
+   "property": "previsione",
+   "value": "maschio, ingegnere, alto, robusto, bruno, con barba nera",
+   "when": "futuro",
+   "account": "il suocero sostiene"
+  },
+  {
+   "para": "c06p034",
+   "entity": "nascituro",
+   "property": "data prevista di nascita",
+   "value": "gennaio",
+   "when": "futuro",
+   "account": "story"
+  },
+  {
+   "para": "c06p034",
+   "entity": "statistica",
+   "property": "affermazione",
+   "value": "i più grandi intelletti nascono in gennaio",
+   "when": "scena",
+   "account": "narratore riferisce una lettura"
+  },
+  {
+   "para": "c06p037",
+   "entity": "padre e nonno del narratore",
+   "property": "malattie",
+   "value": "non soggetti a malattie ereditarie",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c06p037",
+   "entity": "narratore",
+   "property": "malattie",
+   "value": "non soggetto a malattie ereditarie",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c06p037",
+   "entity": "Evangelina",
+   "property": "malattie",
+   "value": "non soggetta a malattie ereditarie",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c06p038",
+   "entity": "due puttini di gesso",
+   "property": "numero e aspetto",
+   "value": "due copie, nudi e grassocci",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p038",
+   "entity": "puttino che ride",
+   "property": "collocazione e stato",
+   "value": "in stanza da letto, ride perché ha preso un uccellino",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p038",
+   "entity": "puttino che piange",
+   "property": "collocazione e stato",
+   "value": "in salotto, piange perché l'uccellino è scappato",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p038",
+   "entity": "donne greche",
+   "property": "aspetto",
+   "value": "hanno grand'occhi e belle forme",
+   "when": "scena",
+   "account": "un libro serio sostiene"
+  },
+  {
+   "para": "c06p040",
+   "entity": "Evangelina",
+   "property": "stato",
+   "value": "consolata alla meglio dalla sarta, si rassegna",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c06p042",
+   "entity": "camicini",
+   "property": "dimensioni",
+   "value": "paiono soverchiamente piccoli",
+   "when": "scena",
+   "account": "narratore pensa"
+  },
+  {
+   "para": "c06p043",
+   "entity": "camicino",
+   "property": "adattamento",
+   "value": "un po' stretto sul puttino",
+   "when": "scena",
+   "account": "narratore osserva"
+  },
+  {
+   "para": "c06p044",
+   "entity": "camicini",
+   "property": "dimensioni",
+   "value": "tenuti più grandi del modello",
+   "when": "scena",
+   "account": "Evangelina dice"
+  }
+ ]
+}

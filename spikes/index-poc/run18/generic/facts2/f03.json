@@ -1,0 +1,652 @@
+{
+ "facts": [
+  {
+   "para": "c16p002",
+   "entity": "la giovenca di Marianna",
+   "property": "colore",
+   "value": "bianca (l'unica giovenca)",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p002",
+   "entity": "il cavallo balzano (di Giuseppe)",
+   "property": "mantello",
+   "value": "balzano",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "stalla di Marianna a Musocco",
+   "property": "finestra",
+   "value": "unico finestrino chiuso con carta da gazzette",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p003",
+   "entity": "Augusto",
+   "property": "luogo del primo inverno",
+   "value": "presso la stalla di Marianna, a Musocco",
+   "when": "il resto del suo primo inverno",
+   "account": "Epaminonda sa (narrazione)"
+  },
+  {
+   "para": "c16p005",
+   "entity": "Augusto",
+   "property": "figlio di",
+   "value": "Epaminonda ed Evangelina",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p008",
+   "entity": "Giuseppe",
+   "property": "arrivo",
+   "value": "senza preavviso; non ha suonato il campanello",
+   "when": "quel giorno",
+   "account": "Giuseppe confessa alla moglie Marianna"
+  },
+  {
+   "para": "c16p009",
+   "entity": "carriola e cavallo di Giuseppe",
+   "property": "posizione",
+   "value": "lasciati da un oste fuori porta",
+   "when": "quel giorno",
+   "account": "story"
+  },
+  {
+   "para": "c16p012",
+   "entity": "Augusto",
+   "property": "abbigliamento",
+   "value": "cuffia e merletti del camicino",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p014",
+   "entity": "Marianna",
+   "property": "ruolo",
+   "value": "balia di Augusto",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p018",
+   "entity": "Giuseppe",
+   "property": "rapporto con Marianna",
+   "value": "marito di Marianna",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p024",
+   "entity": "appartamento di Epaminonda ed Evangelina",
+   "property": "piano",
+   "value": "quarto piano",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p025",
+   "entity": "Augusto",
+   "property": "nastro",
+   "value": "azzurro",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p023",
+   "entity": "Augusto",
+   "property": "affetto verso i genitori",
+   "value": "non ci voleva bene: ci lasciava senza angoscia",
+   "when": "scena",
+   "account": "Epaminonda pensa, senza dirlo a Evangelina"
+  },
+  {
+   "para": "c16p034",
+   "entity": "Musocco",
+   "property": "distanza",
+   "value": "a pochi chilometri dalla porta; dieci minuti in treno, quattro passi a piedi",
+   "when": "scena",
+   "account": "Epaminonda dice a Evangelina"
+  },
+  {
+   "para": "c16p036",
+   "entity": "carta geografica dell'Italia nello studio",
+   "property": "contenuto",
+   "value": "Musocco non vi compare",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c16p037",
+   "entity": "Musocco",
+   "property": "posizione",
+   "value": "in mezzo fra Rho e Milano (aggiunto a matita)",
+   "when": "scena",
+   "account": "Epaminonda dice"
+  },
+  {
+   "para": "c17p001",
+   "entity": "culla di Augusto nella casa dei genitori",
+   "property": "stato",
+   "value": "vuota",
+   "when": "la mattina dopo la partenza",
+   "account": "story"
+  },
+  {
+   "para": "c17p007",
+   "entity": "camerone di Musocco",
+   "property": "immagine",
+   "value": "culla di vimini accanto a un letto con coperta a scacchi rossi",
+   "when": "scena",
+   "account": "Epaminonda immagina; Evangelina vede la stessa scena"
+  },
+  {
+   "para": "c17p029",
+   "entity": "culla di Augusto a Musocco",
+   "property": "materiale",
+   "value": "legno, non vimini",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p029",
+   "entity": "letto della camera nuziale di Musocco",
+   "property": "coperta",
+   "value": "a grandi fiorami gialli",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p029",
+   "entity": "camera nuziale di Musocco",
+   "property": "arredi",
+   "value": "un forziere enorme e un grosso mucchio di grano",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p031",
+   "entity": "Augusto",
+   "property": "notte a Musocco",
+   "value": "buono, docile, pieno di appetito",
+   "when": "la notte prima",
+   "account": "Marianna racconta ai genitori"
+  },
+  {
+   "para": "c17p032",
+   "entity": "Augusto",
+   "property": "notte a Musocco",
+   "value": "ha mangiato e dormito, non ha pianto",
+   "when": "la notte prima",
+   "account": "Marianna racconta ai genitori"
+  },
+  {
+   "para": "c17p040",
+   "entity": "Augusto",
+   "property": "carattere",
+   "value": "furbo",
+   "when": "scena",
+   "account": "Marianna dice"
+  },
+  {
+   "para": "c17p042",
+   "entity": "cavallo balzano",
+   "property": "dove si trova",
+   "value": "è andato con Giuseppe",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p052",
+   "entity": "Augusto",
+   "property": "affetto verso i genitori",
+   "value": "non ci ama più",
+   "when": "scena",
+   "account": "Evangelina pensa e teme"
+  },
+  {
+   "para": "c17p055",
+   "entity": "Venanzio Solera",
+   "property": "mestiere",
+   "value": "fittaiuolo della bassa",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c17p061",
+   "entity": "Venanzio Solera",
+   "property": "ruolo",
+   "value": "primo cliente di Epaminonda",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p007",
+   "entity": "Venanzio Solera da Cuggiono",
+   "property": "professione e residenza",
+   "value": "possidente, di Cuggiono",
+   "when": "scena",
+   "account": "Venanzio Solera dichiara di sé"
+  },
+  {
+   "para": "c18p011",
+   "entity": "Venanzio Solera",
+   "property": "diritto sul muro",
+   "value": "atto notarile del nonno, codice e giurisprudenza a suo favore",
+   "when": "scena",
+   "account": "Venanzio Solera sostiene"
+  },
+  {
+   "para": "c18p012",
+   "entity": "Luigi Magni del fu Pietro",
+   "property": "infissi",
+   "value": "ha lasciato infissi nel muro divisorio comune",
+   "when": "scena",
+   "account": "Venanzio Solera sostiene"
+  },
+  {
+   "para": "c18p013",
+   "entity": "Venanzio Solera",
+   "property": "salute",
+   "value": "gli infissi gli fanno male",
+   "when": "scena",
+   "account": "Venanzio Solera dice"
+  },
+  {
+   "para": "c18p030",
+   "entity": "Luigi Magni del fu Pietro",
+   "property": "carattere",
+   "value": "un orso male allevato",
+   "when": "scena",
+   "account": "Venanzio Solera dice"
+  },
+  {
+   "para": "c18p034",
+   "entity": "suocero di Epaminonda",
+   "property": "residenza",
+   "value": "Monza",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p034",
+   "entity": "suocero di Epaminonda",
+   "property": "attività",
+   "value": "non si occupa di seta, bozzoli né bachi",
+   "when": "scena",
+   "account": "suocero fa intendere a Epaminonda"
+  },
+  {
+   "para": "c18p037",
+   "entity": "Venanzio Solera",
+   "property": "atti",
+   "value": "firma la procura ad lites e fa il deposito per le prime spese",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p068",
+   "entity": "casa di Epaminonda ed Evangelina",
+   "property": "numero di stanze",
+   "value": "cinque, troppo poche",
+   "when": "futuro",
+   "account": "Epaminonda dice"
+  },
+  {
+   "para": "c18p081",
+   "entity": "Benedetta Corti",
+   "property": "pretesa",
+   "value": "cinquantacinque lire al mese per venire in casa",
+   "when": "prima di Marianna",
+   "account": "Epaminonda ricorda"
+  },
+  {
+   "para": "c18p084",
+   "entity": "data della scena",
+   "property": "mese",
+   "value": "gennaio passato, più di metà febbraio",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p100",
+   "entity": "suocero di Epaminonda",
+   "property": "mestiere",
+   "value": "allevatore di bachi",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c18p106",
+   "entity": "Giovanni Resta",
+   "property": "obbligo",
+   "value": "si era obbligato a comprare bozzoli a un prezzo dato, ora lo nega",
+   "when": "scena",
+   "account": "suocero sostiene"
+  },
+  {
+   "para": "c18p106",
+   "entity": "suocero di Epaminonda",
+   "property": "attività",
+   "value": "vende bozzoli a Giovanni Resta",
+   "when": "scena",
+   "account": "suocero racconta a Epaminonda (contraddice c18p034)"
+  },
+  {
+   "para": "c18p110",
+   "entity": "contratto con Giovanni Resta",
+   "property": "forma",
+   "value": "verbale, nulla di scritto",
+   "when": "scena",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c18p112",
+   "entity": "testimone del contratto con Giovanni Resta",
+   "property": "memoria",
+   "value": "non si ricorda di nulla",
+   "when": "scena",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c18p125",
+   "entity": "Venanzio Solera e Luigi Magni",
+   "property": "residenza e vicinato",
+   "value": "entrambi a Cuggiono, vicini di casa, con un muro divisorio comune",
+   "when": "scena",
+   "account": "Epaminonda dice al suocero"
+  },
+  {
+   "para": "c18p131",
+   "entity": "lite con Giovanni Resta",
+   "property": "natura",
+   "value": "finta, per dare una causa a Epaminonda",
+   "when": "scena",
+   "account": "suocero confessa a Epaminonda"
+  },
+  {
+   "para": "c19p005",
+   "entity": "madre di Epaminonda",
+   "property": "stato",
+   "value": "morta (buon'anima)",
+   "when": "passato",
+   "account": "story"
+  },
+  {
+   "para": "c19p009",
+   "entity": "orologio da taschino di Epaminonda",
+   "property": "marca",
+   "value": "Vacheron di Ginevra, d'oro",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c19p013",
+   "entity": "banco dei pegni",
+   "property": "numero della porta",
+   "value": "numero 3, in una viottola deserta",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c19p014",
+   "entity": "calzolaio della viottola",
+   "property": "posizione",
+   "value": "dirimpetto al banco dei pegni",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c19p008",
+   "entity": "spese impreviste (giorni di pioggia)",
+   "property": "frequenza",
+   "value": "per lo più i lunedì dell'ultima settimana del mese",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c19p020",
+   "entity": "prestito sull'orologio",
+   "property": "somma",
+   "value": "cinquanta lire",
+   "when": "ogni volta",
+   "account": "story"
+  },
+  {
+   "para": "c19p030",
+   "entity": "orologio di Epaminonda",
+   "property": "carica",
+   "value": "dimenticato di caricarlo la notte prima; si fermerà alle dieci",
+   "when": "la notte prima",
+   "account": "Epaminonda dice a Evangelina"
+  },
+  {
+   "para": "c19p032",
+   "entity": "impegno dell'orologio",
+   "property": "previsione",
+   "value": "sarà l'ultima volta",
+   "when": "futuro",
+   "account": "Evangelina è sicura"
+  },
+  {
+   "para": "c19p034",
+   "entity": "Epaminonda",
+   "property": "riscatto e pegno",
+   "value": "riscatta l'orologio una domenica e lo impegna di nuovo un lunedì",
+   "when": "cronaca (domenica, poi lunedì)",
+   "account": "story"
+  },
+  {
+   "para": "c20p005",
+   "entity": "famiglia di Epaminonda",
+   "property": "città",
+   "value": "Milano",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c20p013",
+   "entity": "allattamento",
+   "property": "durata abituale",
+   "value": "fino a un anno e mezzo; alcuni fino a due o tre anni",
+   "when": "sempre",
+   "account": "Evangelina dice, in generale"
+  },
+  {
+   "para": "c20p016",
+   "entity": "giovenca di Marianna",
+   "property": "colore",
+   "value": "nera (contraddice c16p002)",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c20p018",
+   "entity": "Augusto",
+   "property": "talento",
+   "value": "ha talento, diventerà qualcosa",
+   "when": "scena",
+   "account": "Marianna dice"
+  },
+  {
+   "para": "c20p022",
+   "entity": "Augusto",
+   "property": "notte",
+   "value": "dorme nel letto della balia quando ha freddo",
+   "when": "di notte",
+   "account": "Marianna racconta"
+  },
+  {
+   "para": "c20p023",
+   "entity": "Marianna",
+   "property": "istruzione dei genitori",
+   "value": "non deve tenere Augusto nel suo letto di notte",
+   "when": "prima",
+   "account": "i genitori l'avevano raccomandato"
+  },
+  {
+   "para": "c20p031",
+   "entity": "Augusto",
+   "property": "età",
+   "value": "sei mesi",
+   "when": "in quel periodo",
+   "account": "Marianna dice"
+  },
+  {
+   "para": "c20p033",
+   "entity": "alimentazione di Augusto",
+   "property": "regola",
+   "value": "prime pappe nel guscio d'uovo; semolina ben cotta in brodo di pollo o manzo",
+   "when": "scena",
+   "account": "Epaminonda consiglia, dai libri"
+  },
+  {
+   "para": "c20p043",
+   "entity": "bilancio mensile",
+   "property": "voce",
+   "value": "un vasetto di estratto di carne",
+   "when": "da quella sera",
+   "account": "story"
+  },
+  {
+   "para": "c21p001",
+   "entity": "Epaminonda Placidi",
+   "property": "fumo",
+   "value": "non fuma",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p001",
+   "entity": "calendario",
+   "property": "posizione",
+   "value": "nello studiolo, sopra il caminetto",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p001",
+   "entity": "termometro",
+   "property": "tipo",
+   "value": "Réamur",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p001",
+   "entity": "portasigari",
+   "property": "contenuto",
+   "value": "pieno di virginie",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p001",
+   "entity": "gradinata di legno dell'anticamera",
+   "property": "finitura",
+   "value": "verniciata per sembrare rovere",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p001",
+   "entity": "orologio a muro",
+   "property": "funzione",
+   "value": "suona le ore e le mezz'ore",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p001",
+   "entity": "candelabri",
+   "property": "numero e materiale",
+   "value": "due, di porcellana",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p002",
+   "entity": "merlo di casa",
+   "property": "stato",
+   "value": "morto da più di un anno (gabbia in lutto)",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p002",
+   "entity": "nuovo merlo",
+   "property": "origine",
+   "value": "regalo di Evangelina, successore del merlo",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p002",
+   "entity": "albo di ritratti",
+   "property": "posizione",
+   "value": "sul tavolino del salotto",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p008",
+   "entity": "cestello di carta",
+   "property": "autrice e posizione",
+   "value": "fatto da Evangelina, appeso al centro del soffitto del salotto",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p019",
+   "entity": "lampada",
+   "property": "acquisto",
+   "value": "comprata al bazar",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p021",
+   "entity": "lampada",
+   "property": "posizione",
+   "value": "appesa al centro del salotto, sopra il tavolino",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p021",
+   "entity": "cestello di carta",
+   "property": "posizione",
+   "value": "spostato nel vano della finestra",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p024",
+   "entity": "Augusto",
+   "property": "prima visita alla casa paterna",
+   "value": "luglio, la prima volta",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p049",
+   "entity": "fantesca",
+   "property": "ruolo",
+   "value": "in cucina, scalda il brodo",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c21p054",
+   "entity": "specchi della casa",
+   "property": "numero",
+   "value": "tre",
+   "when": "scena",
+   "account": "story"
+  }
+ ]
+}

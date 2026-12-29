@@ -1,0 +1,732 @@
+{
+ "rows": [
+  {
+   "para": "c16p026",
+   "kind": "private",
+   "event": "Villamelón miente a Currita: dice que ha estado con los antropófagos",
+   "knowers": [
+    "Villamelón"
+   ],
+   "not": [
+    "Currita"
+   ]
+  },
+  {
+   "para": "c16p040",
+   "kind": "private",
+   "event": "Villamelón cobró a la chita callando los quince mil duros de la lotería de Velarde",
+   "knowers": [
+    "Villamelón",
+    "Currita"
+   ],
+   "not": []
+  },
+  {
+   "para": "c16p037",
+   "kind": "shows",
+   "who": "Villamelón",
+   "event": "recuerda que Currita llamaba Benito a Jacobo"
+  },
+  {
+   "para": "c16p045",
+   "kind": "shows",
+   "who": "Frasquito",
+   "event": "saca la babucha de la cadina de su cajita ante las damas"
+  },
+  {
+   "para": "c16p048",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "recuerda la babucha del Gran Bazar y la muerte de la cadina en el mar de Mármara"
+  },
+  {
+   "para": "c16p050",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "sabe que el plenipotenciario trae dinero"
+  },
+  {
+   "para": "c16p053",
+   "kind": "private",
+   "event": "Jacobo cuenta a Diógenes que irá a Biarritz a reconciliarse con su mujer",
+   "knowers": [
+    "Jacobo",
+    "Diógenes"
+   ],
+   "not": []
+  },
+  {
+   "para": "c16p057",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "sabe que Elvira ganó el pleito con la Monterrubio y tiene renta"
+  },
+  {
+   "para": "c16p069",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "dice que Elvira sigue queriendo a Jacobo"
+  },
+  {
+   "para": "c16p074",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "ya le habían dicho que el padre Cifuentes estaba detrás del asunto"
+  },
+  {
+   "para": "c16p084",
+   "kind": "private",
+   "event": "Diógenes ve a Elvira en casa de Villasis, su amiga íntima",
+   "knowers": [
+    "Diógenes",
+    "Elvira"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c16p085",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "insinúa que Diógenes es confidente de Elvira y de Villasis"
+  },
+  {
+   "para": "c16p096",
+   "kind": "shows",
+   "who": "Villamelón",
+   "event": "sabe que Currita habla siempre de Benito"
+  },
+  {
+   "para": "c16p098",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "corrige el nombre: el marqués se llama Jacobo"
+  },
+  {
+   "para": "c17p003",
+   "kind": "private",
+   "event": "La babucha es apócrifa; sólo Frasquito y Jacobo lo saben",
+   "knowers": [
+    "Frasquito",
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c17p004",
+   "kind": "private",
+   "event": "Jacobo confía su corazón a Frasquito",
+   "knowers": [
+    "Jacobo",
+    "Frasquito"
+   ],
+   "not": []
+  },
+  {
+   "para": "c17p007",
+   "kind": "shows",
+   "who": "Frasquito",
+   "event": "dice que Elvira está en Biarritz, según la López Moreno"
+  },
+  {
+   "para": "c17p013",
+   "kind": "shows",
+   "who": "Frasquito",
+   "event": "dice que Cifuentes es su sobrino, hijo de Tonino Cifuentes"
+  },
+  {
+   "para": "c17p015",
+   "kind": "shows",
+   "who": "Frasquito",
+   "event": "sabe que Cifuentes vive en París, rue de Sévres, desde el 68"
+  },
+  {
+   "para": "c17p024",
+   "kind": "shows",
+   "who": "Frasquito",
+   "event": "cuenta que cuando Pepita Abando, Cifuentes no quiso entrar en la casa"
+  },
+  {
+   "para": "c17p028",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "sabe que Cifuentes es el confesor y director íntimo de Elvira"
+  },
+  {
+   "para": "c17p046",
+   "kind": "shows",
+   "who": "Frasquito",
+   "event": "sabe que Elvira sólo trata a su sobrina Villasis"
+  },
+  {
+   "para": "c17p048",
+   "kind": "private",
+   "event": "Una doncella de Carmen Tagle cuenta lo que hacía Elvira en casa",
+   "knowers": [
+    "Carmen Tagle"
+   ],
+   "not": []
+  },
+  {
+   "para": "c17p056",
+   "kind": "private",
+   "event": "Frasquito intenta visitar a Elvira tres veces; ella no lo recibe",
+   "knowers": [
+    "Frasquito"
+   ],
+   "not": [
+    "Elvira"
+   ]
+  },
+  {
+   "para": "c17p058",
+   "kind": "shows",
+   "who": "Frasquito",
+   "event": "sabe que Elvira ganó el pleito con la Monterrubio y tiene quince a veinte mil duros de renta"
+  },
+  {
+   "para": "c17p066",
+   "kind": "private",
+   "event": "Frasquito y Jacobo acuerdan ir a ver a Cifuentes al día siguiente",
+   "knowers": [
+    "Frasquito",
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c17p068",
+   "kind": "private",
+   "event": "Frasquito frota la babucha y la perfuma para que parezca usada",
+   "knowers": [
+    "Frasquito"
+   ],
+   "not": []
+  },
+  {
+   "para": "c17p069",
+   "kind": "private",
+   "event": "La duquesa de Bara pide a López Moreno prórroga para pagar sus deudas",
+   "knowers": [
+    "Beatriz",
+    "López Moreno"
+   ],
+   "not": []
+  },
+  {
+   "para": "c17p074",
+   "kind": "shows",
+   "who": "Beatriz",
+   "event": "entiende la indirecta de López Moreno para casar a Lucy con Gonzalo"
+  },
+  {
+   "para": "c17p075",
+   "kind": "private",
+   "event": "Jacobo desaira el almuerzo de Currita con el pretexto de descansar del viaje",
+   "knowers": [
+    "Jacobo",
+    "Currita"
+   ],
+   "not": []
+  },
+  {
+   "para": "c17p088",
+   "kind": "private",
+   "event": "Currita pide en voz baja a Villamelón que invite a Jacobo a comer",
+   "knowers": [
+    "Currita",
+    "Villamelón"
+   ],
+   "not": []
+  },
+  {
+   "para": "c17p090",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "sabe que Frasquito anda en compadrazgo con Jacobo"
+  },
+  {
+   "para": "c17p091",
+   "kind": "private",
+   "event": "Frasquito ofreció a Jacobo una tarjeta para el padre Cifuentes",
+   "knowers": [
+    "Frasquito",
+    "Jacobo"
+   ],
+   "not": [
+    "Diógenes"
+   ]
+  },
+  {
+   "para": "c17p093",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "pregunta cuándo se va Jacobo a Biarritz"
+  },
+  {
+   "para": "c17p096",
+   "kind": "shows",
+   "who": "Frasquito",
+   "event": "sabe que Elvira ha leído el cartapacio del rey y que hay cartas que comprometen a medio ministerio"
+  },
+  {
+   "para": "c17p097",
+   "kind": "private",
+   "event": "Frasquito cuenta a Currita que Diógenes toma partido por la Sabadell",
+   "knowers": [
+    "Frasquito",
+    "Currita"
+   ],
+   "not": [
+    "Diógenes"
+   ]
+  },
+  {
+   "para": "c17p098",
+   "kind": "private",
+   "event": "Diógenes escribe en secreto a Villasis en el gabinete del salón de lectura",
+   "knowers": [
+    "Diógenes"
+   ],
+   "not": [
+    "Jacobo",
+    "Currita"
+   ]
+  },
+  {
+   "para": "c17p101",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "sabe que Jacobo verá a Cifuentes y que huyó de Constantinopla"
+  },
+  {
+   "para": "c17p108",
+   "kind": "shows",
+   "who": "Diógenes",
+   "event": "manda un beso a Monina"
+  },
+  {
+   "para": "c18p011",
+   "kind": "private",
+   "event": "Villasis recibe la carta de Diógenes y otra del padre Cifuentes",
+   "knowers": [
+    "Villasis"
+   ],
+   "not": [
+    "Elvira"
+   ]
+  },
+  {
+   "para": "c18p012",
+   "kind": "shows",
+   "who": "Elvira",
+   "event": "reconoce la letra de Jacobo en el sobre"
+  },
+  {
+   "para": "c18p022",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "menciona en su carta el consejo del padre Cifuentes"
+  },
+  {
+   "para": "c18p027",
+   "kind": "private",
+   "event": "Cifuentes da a Villasis cuenta detallada de su entrevista con Jacobo",
+   "knowers": [
+    "Cifuentes",
+    "Villasis"
+   ],
+   "not": [
+    "Elvira"
+   ]
+  },
+  {
+   "para": "c18p028",
+   "kind": "private",
+   "event": "Cifuentes dice a Jacobo que Elvira debe aceptar sus pretensiones",
+   "knowers": [
+    "Cifuentes",
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c18p030",
+   "kind": "shows",
+   "who": "Cifuentes",
+   "event": "sabe que la marquesa nada le había consultado"
+  },
+  {
+   "para": "c18p033",
+   "kind": "private",
+   "event": "Cifuentes envía a Jacobo a ver a Villasis con una carta, con Frasquito de testigo",
+   "knowers": [
+    "Cifuentes",
+    "Jacobo",
+    "Frasquito"
+   ],
+   "not": []
+  },
+  {
+   "para": "c18p033",
+   "kind": "private",
+   "event": "Jacobo piensa escribir a Elvira para detener su marcha",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": [
+    "Elvira"
+   ]
+  },
+  {
+   "para": "c18p034",
+   "kind": "private",
+   "event": "Cifuentes murmura para su sotana contra Jacobo y su tío",
+   "knowers": [
+    "Cifuentes"
+   ],
+   "not": []
+  },
+  {
+   "para": "c18p036",
+   "kind": "private",
+   "event": "Cifuentes escribe a Villasis que evite el encuentro de Elvira y Jacobo",
+   "knowers": [
+    "Cifuentes",
+    "Villasis"
+   ],
+   "not": [
+    "Elvira",
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c18p036",
+   "kind": "shows",
+   "who": "Cifuentes",
+   "event": "su juicio sobre los planes de Jacobo coincide con el de Diógenes"
+  },
+  {
+   "para": "c18p037",
+   "kind": "private",
+   "event": "Villasis oculta a Elvira las noticias de Cifuentes",
+   "knowers": [
+    "Villasis"
+   ],
+   "not": [
+    "Elvira"
+   ]
+  },
+  {
+   "para": "c18p038",
+   "kind": "shows",
+   "who": "Villasis",
+   "event": "dice a Elvira que Jacobo es un turco y que no le cree"
+  },
+  {
+   "para": "c18p041",
+   "kind": "shows",
+   "who": "Villasis",
+   "event": "recuerda que Jacobo ha mentido y rodado tanto"
+  },
+  {
+   "para": "c18p053",
+   "kind": "private",
+   "event": "Villasis propone a Elvira irse a Lourdes",
+   "knowers": [
+    "Villasis",
+    "Elvira"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c18p055",
+   "kind": "private",
+   "event": "Villasis promete detener a Jacobo",
+   "knowers": [
+    "Villasis",
+    "Elvira"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c18p062",
+   "kind": "private",
+   "event": "Villasis dicta a Elvira una carta para Jacobo; Elvira parte esa noche con Carmagnac",
+   "knowers": [
+    "Villasis",
+    "Elvira"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c18p064",
+   "kind": "private",
+   "event": "Elvira entrega a Villasis papeles importantes",
+   "knowers": [
+    "Elvira",
+    "Villasis"
+   ],
+   "not": []
+  },
+  {
+   "para": "c18p064",
+   "kind": "private",
+   "event": "Villasis y Elvira visitan el colegio de Guichon donde estudia Alfonsito",
+   "knowers": [
+    "Villasis",
+    "Elvira"
+   ],
+   "not": [
+    "Alfonsito"
+   ]
+  },
+  {
+   "para": "c18p065",
+   "kind": "private",
+   "event": "Elvira se despide de su hijo sin decir cuándo ni adónde va",
+   "knowers": [
+    "Elvira"
+   ],
+   "not": [
+    "Alfonsito"
+   ]
+  },
+  {
+   "para": "c18p065",
+   "kind": "private",
+   "event": "El rector del colegio recibe la orden de admitir sólo a Villasis",
+   "knowers": [
+    "Villasis"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c18p066",
+   "kind": "private",
+   "event": "Villasis estudia los papeles de Elvira y escribe artículos numerados",
+   "knowers": [
+    "Villasis"
+   ],
+   "not": [
+    "Elvira"
+   ]
+  },
+  {
+   "para": "c18p069",
+   "kind": "private",
+   "event": "Jacobo entra en el gabinete de Villasis; Elvira ya no está",
+   "knowers": [
+    "Villasis",
+    "Jacobo"
+   ],
+   "not": [
+    "Elvira"
+   ]
+  },
+  {
+   "para": "c19p006",
+   "kind": "private",
+   "event": "Milán acoge a Jacobo como enviado y lo presenta a Víctor Manuel",
+   "knowers": [
+    "Jacobo",
+    "Víctor Manuel"
+   ],
+   "not": []
+  },
+  {
+   "para": "c19p007",
+   "kind": "private",
+   "event": "Jacobo decide usar en provecho propio los papeles del depósito",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c19p008",
+   "kind": "private",
+   "event": "Jacobo propala por medio de Frasquito la historia de la cadina",
+   "knowers": [
+    "Jacobo",
+    "Frasquito"
+   ],
+   "not": []
+  },
+  {
+   "para": "c19p009",
+   "kind": "private",
+   "event": "Jacobo planea reconciliarse con Elvira para vivir de sus rentas",
+   "knowers": [
+    "Jacobo"
+   ],
+   "not": [
+    "Elvira"
+   ]
+  },
+  {
+   "para": "c19p011",
+   "kind": "shows",
+   "who": "Villasis",
+   "event": "recuerda el encuentro con Jacobo en Bruselas hace cinco años"
+  },
+  {
+   "para": "c19p019",
+   "kind": "shows",
+   "who": "Villasis",
+   "event": "alude a las negociaciones diplomáticas de Biarritz"
+  },
+  {
+   "para": "c19p024",
+   "kind": "private",
+   "event": "Elvira ha nombrado a Villasis plenipotenciaria",
+   "knowers": [
+    "Villasis",
+    "Elvira",
+    "Jacobo"
+   ],
+   "not": []
+  },
+  {
+   "para": "c19p032",
+   "kind": "shows",
+   "who": "Villasis",
+   "event": "alude a perdonar las deudas de Jacobo"
+  },
+  {
+   "para": "c19p053",
+   "kind": "private",
+   "event": "Villasis finge no conocer la carta de Cifuentes",
+   "knowers": [
+    "Villasis"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c19p064",
+   "kind": "private",
+   "event": "Elvira compró bajo cuerda la torre de Téllez-Ponce en subasta",
+   "knowers": [
+    "Elvira",
+    "Villasis"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c19p068",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "sabe por Frasquito que Elvira ganó un pleito y es rica"
+  },
+  {
+   "para": "c19p071",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "sabe lo que se cuenta de los hombres y lo alude por experiencia propia"
+  },
+  {
+   "para": "c19p078",
+   "kind": "private",
+   "event": "Villasis tenía preparado la noche antes un documento de renuncia para Jacobo",
+   "knowers": [
+    "Villasis"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c19p103",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "sabe que Diógenes escribió a Villasis desde París"
+  },
+  {
+   "para": "c19p104",
+   "kind": "private",
+   "event": "Villasis dice a Jacobo que Elvira no vendrá a Biarritz",
+   "knowers": [
+    "Villasis",
+    "Elvira"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c19p112",
+   "kind": "private",
+   "event": "Villasis afirma que tiene pruebas suficientes para un divorcio",
+   "knowers": [
+    "Villasis"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c19p118",
+   "kind": "private",
+   "event": "Villasis guarda en el secrétaire cuatro o cinco cartas",
+   "knowers": [
+    "Villasis"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c19p119",
+   "kind": "shows",
+   "who": "Villasis",
+   "event": "menciona las cartas de Rosa Peñarrón y la letra de Jacobo"
+  },
+  {
+   "para": "c19p125",
+   "kind": "private",
+   "event": "Villasis tiene a Monina en la casa; Jacobo no lo sabía",
+   "knowers": [
+    "Villasis"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c19p130",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "se pregunta cómo llegaron a manos de Elvira sus cartas"
+  },
+  {
+   "para": "c19p131",
+   "kind": "private",
+   "event": "Las cartas no eran pruebas; sólo Villasis lo sabe",
+   "knowers": [
+    "Villasis"
+   ],
+   "not": [
+    "Jacobo"
+   ]
+  },
+  {
+   "para": "c19p137",
+   "kind": "shows",
+   "who": "Jacobo",
+   "event": "imagina estrangular a Villasis con el pañuelo de Cifuentes"
+  }
+ ]
+}

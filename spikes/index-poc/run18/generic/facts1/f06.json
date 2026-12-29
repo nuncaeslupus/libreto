@@ -1,0 +1,492 @@
+{
+ "facts": [
+  {
+   "para": "c31p001",
+   "entity": "narratore",
+   "property": "stato d'animo nascosto",
+   "value": "cuore turbato, faccia ridente per ingannare Evangelina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p003",
+   "entity": "Augusto e Laurina",
+   "property": "attività",
+   "value": "giocano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p006",
+   "entity": "Evangelina",
+   "property": "ruolo",
+   "value": "moglie e madre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p010",
+   "entity": "Augusto e Laurina",
+   "property": "rapporto col narratore",
+   "value": "figli del narratore (sue creature)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p013",
+   "entity": "Augusto",
+   "property": "gioco",
+   "value": "fa il tamburino e il generale",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p013",
+   "entity": "Laurina",
+   "property": "gioco",
+   "value": "fa l'esercito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p021",
+   "entity": "figlio dell'avvocato Marozzi",
+   "property": "stato",
+   "value": "morto l'altra notte di angina maligna",
+   "when": "l'altra notte (prima della scena)",
+   "account": "narratore tells Evangelina"
+  },
+  {
+   "para": "c31p025",
+   "entity": "figlio dell'avvocato Marozzi",
+   "property": "aspetto",
+   "value": "un bel ragazzo, robusto, forte",
+   "when": "prima della malattia",
+   "account": "Evangelina says"
+  },
+  {
+   "para": "c31p026",
+   "entity": "figlio dell'avvocato Marozzi",
+   "property": "durata della malattia",
+   "value": "in pochi giorni",
+   "when": "prima della morte",
+   "account": "narratore tells Evangelina"
+  },
+  {
+   "para": "c31p028",
+   "entity": "medici del figlio dell'avvocato Marozzi",
+   "property": "cura",
+   "value": "non ne capivano nulla; gli bruciavano la gola, gli davano chinino",
+   "when": "durante la malattia",
+   "account": "narratore tells Evangelina"
+  },
+  {
+   "para": "c31p028",
+   "entity": "figlio dell'avvocato Marozzi",
+   "property": "decorso",
+   "value": "stava meglio l'altro ieri, morto ieri",
+   "when": "ieri e l'altro ieri",
+   "account": "narratore tells Evangelina"
+  },
+  {
+   "para": "c31p035",
+   "entity": "Augusto",
+   "property": "rapporto con la sorella",
+   "value": "fratello maggiore di Laurina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p035",
+   "entity": "Laurina",
+   "property": "carattere",
+   "value": "sussiego; non si sente obbligata a seguire il fratello maggiore",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p037",
+   "entity": "Augusto",
+   "property": "tasca",
+   "value": "ha una mezza pagnottina in tasca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p039",
+   "entity": "vestitino di Laurina",
+   "property": "tasche",
+   "value": "senza tasche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p041",
+   "entity": "Augusto",
+   "property": "cinturino",
+   "value": "una corda che gli serve da cinturino",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c31p042",
+   "entity": "Augusto e Laurina",
+   "property": "gioco",
+   "value": "gioco del medico: lei ammalata, lui la guarisce",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c32p002",
+   "entity": "narratore",
+   "property": "abitudine",
+   "value": "apprende ogni mattina e sera il numero dei casi",
+   "when": "durante l'epidemia",
+   "account": "story"
+  },
+  {
+   "para": "c32p003",
+   "entity": "medico condotto",
+   "property": "cura",
+   "value": "prima ricetta contro l'angina maligna; dice che tutti i suoi ammalati sono guariti",
+   "when": "dopo la comparsa dell'epidemia",
+   "account": "medico condotto asserts in his published recipe"
+  },
+  {
+   "para": "c32p007",
+   "entity": "altri due medici di campagna",
+   "property": "cura",
+   "value": "due metodi differenti tra loro e dal primo; entrambi 'infallibili'",
+   "when": "il giorno dopo",
+   "account": "the two doctors assert in their published recipes"
+  },
+  {
+   "para": "c32p008",
+   "entity": "rimedi proposti dai medici di campagna",
+   "property": "elenco",
+   "value": "sugo di limone, acido fenico, ghiaccio puro",
+   "when": "dopo le prime ricette",
+   "account": "recipes collected by narratore"
+  },
+  {
+   "para": "c32p009",
+   "entity": "ricette e casi di angina maligna",
+   "property": "numero",
+   "value": "le ricette e i casi si moltiplicano",
+   "when": "in seguito",
+   "account": "story"
+  },
+  {
+   "para": "c32p010",
+   "entity": "narratore",
+   "property": "abitudine",
+   "value": "continua per abitudine la raccolta delle ricette",
+   "when": "in seguito",
+   "account": "story"
+  },
+  {
+   "para": "c32p013",
+   "entity": "bambino di sei anni",
+   "property": "morte",
+   "value": "colto dalla malattia mentre giocava, morto la mattina dopo",
+   "when": "ieri",
+   "account": "Evangelina tells narratore (from the newspapers)"
+  },
+  {
+   "para": "c32p013",
+   "entity": "figlio di un medico",
+   "property": "morte",
+   "value": "morto in poche ore",
+   "when": "l'altro giorno",
+   "account": "Evangelina tells narratore (from the newspapers)"
+  },
+  {
+   "para": "c32p015",
+   "entity": "Evangelina",
+   "property": "abitudine",
+   "value": "legge le gazzette da qualche tempo",
+   "when": "da qualche tempo",
+   "account": "story"
+  },
+  {
+   "para": "c33p004",
+   "entity": "avvocato Placidi",
+   "property": "situazione economica",
+   "value": "in casa non era rimasto un quattrino",
+   "when": "passato",
+   "account": "narratore remembers, speaking to Evangelina"
+  },
+  {
+   "para": "c33p005",
+   "entity": "Vacheron del narratore",
+   "property": "destino",
+   "value": "messo a pegno più volte",
+   "when": "passato",
+   "account": "narratore remembers; Evangelina confirms"
+  },
+  {
+   "para": "c33p005",
+   "entity": "pegno del Vacheron",
+   "property": "somma",
+   "value": "ottanta lire ogni volta",
+   "when": "passato",
+   "account": "Evangelina remembers"
+  },
+  {
+   "para": "c33p006",
+   "entity": "Vacheron del narratore",
+   "property": "destino",
+   "value": "impegnato e riscattato più volte, un certo Natale",
+   "when": "passato",
+   "account": "narratore remembers"
+  },
+  {
+   "para": "c33p006",
+   "entity": "Augusto",
+   "property": "salute",
+   "value": "si ammalò stando a balia",
+   "when": "passato",
+   "account": "narratore remembers"
+  },
+  {
+   "para": "c33p006",
+   "entity": "Laurina",
+   "property": "salute",
+   "value": "ebbe un grosso furuncolo; fu operata da un chirurgo dell'Ospedale Maggiore",
+   "when": "passato",
+   "account": "narratore remembers"
+  },
+  {
+   "para": "c33p006",
+   "entity": "narratore",
+   "property": "salute",
+   "value": "costipazione tremenda che gli tolse la voce",
+   "when": "passato",
+   "account": "narratore remembers"
+  },
+  {
+   "para": "c33p007",
+   "entity": "merlo di casa",
+   "property": "morte",
+   "value": "morto dopo aver inghiottito un ago da cucire",
+   "when": "passato",
+   "account": "Evangelina remembers, ironically"
+  },
+  {
+   "para": "c33p010",
+   "entity": "Antonio",
+   "property": "ruolo",
+   "value": "marito della balia; venne ad avvisare che il bambino stava male",
+   "when": "passato",
+   "account": "narratore remembers"
+  },
+  {
+   "para": "c33p013",
+   "entity": "Augusto",
+   "property": "luogo",
+   "value": "era stato a balia a Rho",
+   "when": "passato",
+   "account": "Evangelina remembers"
+  },
+  {
+   "para": "c33p016",
+   "entity": "Laurina",
+   "property": "salute",
+   "value": "ebbe un rosso furuncolo",
+   "when": "l'anno scorso",
+   "account": "Evangelina says"
+  },
+  {
+   "para": "c34p002",
+   "entity": "Augusto",
+   "property": "comportamento a tavola",
+   "value": "capovolge bruscamente il piatto del lesso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p007",
+   "entity": "Nini",
+   "property": "abitudine a tavola",
+   "value": "fa sempre così a tavola, cioè rifiuta di mangiare",
+   "when": "sempre",
+   "account": "Laurina says"
+  },
+  {
+   "para": "c34p008",
+   "entity": "Nini",
+   "property": "carattere",
+   "value": "personcina potentissima che tratta i suoi genitori con molta severità",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c34p008",
+   "entity": "Augusto",
+   "property": "giorno precedente",
+   "value": "invitato a desinare dal vicino di casa per far compagnia al Nini",
+   "when": "il giorno prima",
+   "account": "narratore accepts as possible"
+  },
+  {
+   "para": "c34p017",
+   "entity": "Augusto",
+   "property": "temperatura",
+   "value": "fronte calda, scotta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p018",
+   "entity": "Augusto",
+   "property": "posizione",
+   "value": "messo a letto, vestito, nel suo lettuccio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p022",
+   "entity": "fantesca",
+   "property": "ruolo",
+   "value": "da mandare a chiamare il medico",
+   "when": "scene",
+   "account": "Evangelina proposes"
+  },
+  {
+   "para": "c34p024",
+   "entity": "Laurina",
+   "property": "posizione",
+   "value": "seduta sulla seggiola alta nella sala da pranzo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c35p003",
+   "entity": "malattia di Augusto",
+   "property": "diagnosi precedente",
+   "value": "una infreddatura, una leggera gastrica",
+   "when": "prima della visita del medico",
+   "account": "narratore's hope (inner voice)"
+  },
+  {
+   "para": "c35p004",
+   "entity": "cura di Augusto",
+   "property": "prescrizione",
+   "value": "pezzuole fredde sulla gola, cambiate spesso; pezzetti di ghiaccio in bocca; una cucchiaiata di chinino ogni mezz'ora",
+   "when": "scene",
+   "account": "medico prescribes"
+  },
+  {
+   "para": "c35p007",
+   "entity": "Laurina",
+   "property": "contagio",
+   "value": "va allontanata dal fratello malato",
+   "when": "scene",
+   "account": "medico says"
+  },
+  {
+   "para": "c35p009",
+   "entity": "malattia di Augusto",
+   "property": "diagnosi",
+   "value": "angina maligna",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c35p013",
+   "entity": "malattia di Augusto",
+   "property": "gravità",
+   "value": "non pare delle più gravi, si vedrà la sera",
+   "when": "scene",
+   "account": "medico says"
+  },
+  {
+   "para": "c35p020",
+   "entity": "Laurina",
+   "property": "destinazione",
+   "value": "lasciata la casa quella sera, tenuta per mano da un amico che si è portato a casa il contagio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c35p021",
+   "entity": "Laurina",
+   "property": "futuro",
+   "value": "non la rivedrà se non quando il suo destino sarà compiuto",
+   "when": "scene",
+   "account": "narratore's inner voice (presentiment)"
+  },
+  {
+   "para": "c36p002",
+   "entity": "narratore",
+   "property": "luogo della veglia",
+   "value": "veglia Augusto in una cameretta",
+   "when": "notti della malattia",
+   "account": "story"
+  },
+  {
+   "para": "c36p008",
+   "entity": "Augusto",
+   "property": "gusto del chinino",
+   "value": "il chinino non gli piace",
+   "when": "notti della malattia",
+   "account": "story"
+  },
+  {
+   "para": "c36p008",
+   "entity": "narratore",
+   "property": "ruolo",
+   "value": "inesorabile con la medicina",
+   "when": "notti della malattia",
+   "account": "story"
+  },
+  {
+   "para": "c36p013",
+   "entity": "narratore",
+   "property": "azione",
+   "value": "lascia Augusto a prendere da solo la medicina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c36p014",
+   "entity": "Augusto",
+   "property": "azione",
+   "value": "trangugia la bevanda amara; il narratore ha mezz'ora di pace",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c36p024",
+   "entity": "Evangelina",
+   "property": "sonno",
+   "value": "ha dormito e fatto un bel sogno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c36p027",
+   "entity": "Augusto",
+   "property": "stato",
+   "value": "il suo sonno è tranquillo; sta meglio",
+   "when": "scene",
+   "account": "Evangelina believes"
+  },
+  {
+   "para": "c36p027",
+   "entity": "narratore",
+   "property": "nome",
+   "value": "Epaminonda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c36p030",
+   "entity": "Augusto",
+   "property": "parentela",
+   "value": "figlio del narratore",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

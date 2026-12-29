@@ -1,0 +1,39 @@
+{
+ "flags": [
+  {
+   "a": "c43p026",
+   "b": "c48p001",
+   "what": "Giulia: Angela's elder sister vs Angela's cousin, both story",
+   "sure": true,
+   "group": "giulia"
+  },
+  {
+   "a": "c52p050",
+   "b": "c57p034",
+   "what": "De' Liberi's wealth: eight hundred thousand francs vs three hundred thousand, both his own statements",
+   "sure": true,
+   "group": "liberi"
+  },
+  {
+   "a": "c52p026",
+   "b": "c54p041",
+   "what": "Libero's age: turns 55 only in a month and seven days vs 'cinquantacinque anni sonati' (narrator), unless that time has passed",
+   "sure": false,
+   "group": "libero"
+  },
+  {
+   "a": "c52p038",
+   "b": "c52p061",
+   "what": "Age gap between Libero and Laura: narrator says fifteen, but the ages are about 55 and 16",
+   "sure": false,
+   "group": "libero"
+  },
+  {
+   "a": "c26p001",
+   "b": "c30p024",
+   "what": "Laura/Laurina as a small child: cannot read yet vs reads the code of procedure (may be play-acting)",
+   "sure": false,
+   "group": "laurina"
+  }
+ ]
+}

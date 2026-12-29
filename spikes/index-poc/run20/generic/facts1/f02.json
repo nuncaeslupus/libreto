@@ -1,0 +1,948 @@
+{
+ "facts": [
+  {
+   "para": "c04p001",
+   "entity": "Paquito Luján",
+   "property": "llega a casa",
+   "value": "al comenzar a oscurecer",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p001",
+   "entity": "estatuas del vestíbulo de Villamelón",
+   "property": "material y número",
+   "value": "cuatro estatuas desnudas de mármol blanco que sostienen candelabros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p001",
+   "entity": "candelabros de bronce del vestíbulo",
+   "property": "mecheros",
+   "value": "seis por candelabro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p001",
+   "entity": "oso de Noruega (Bruin)",
+   "property": "posición y función",
+   "value": "sentado al pie de la escalera; sostiene una bandeja de plata para tarjetas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p001",
+   "entity": "oso de Noruega (Bruin)",
+   "property": "origen",
+   "value": "capricho del príncipe de Gales, visto por Currita en Sandringham y copiado a costa de dinero",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "oso de Noruega (Bruin)",
+   "property": "nombre en casa",
+   "value": "Bruin",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "don Joselito (el enano)",
+   "property": "estatura",
+   "value": "poco más de un metro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "don Joselito (el enano)",
+   "property": "vestido",
+   "value": "frac, corbata blanca, calzón corto, media de seda negra y zapato con hebilla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "don Joselito (el enano)",
+   "property": "sueldo",
+   "value": "siete mil reales",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "don Joselito (el enano)",
+   "property": "función",
+   "value": "anunciar las visitas y realzar la originalidad de Currita",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "Roby (enano)",
+   "property": "historia",
+   "value": "presentado en la mesa del rey de Sajonia dentro de un pastel de venado",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p003",
+   "entity": "premios de Paquito",
+   "property": "número",
+   "value": "cinco, y dos excelencias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p002",
+   "entity": "Lilí",
+   "property": "parentesco",
+   "value": "hermanita de Paquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p004",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "estado",
+   "value": "acostada media hora antes con espantosa jaqueca; no recibe",
+   "when": "scene",
+   "account": "don Joselito tells Paquito"
+  },
+  {
+   "para": "c04p005",
+   "entity": "Villamelón (marqués)",
+   "property": "actividad",
+   "value": "repantigado en una butaca, hablando en secreto con el ministro de la Gobernación",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p008",
+   "entity": "Villamelón (marqués)",
+   "property": "dinero dado a Paquito",
+   "value": "dos pesetas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p008",
+   "entity": "Germán",
+   "property": "encargo",
+   "value": "llevar a Paquito al circo esa noche",
+   "when": "scene",
+   "account": "Villamelón says"
+  },
+  {
+   "para": "c04p010",
+   "entity": "dos pesetas de Villamelón",
+   "property": "destino",
+   "value": "arrojadas por Paquito dentro de la boca abierta de una figura japonesa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p010",
+   "entity": "la Nursery",
+   "property": "qué es",
+   "value": "departamento para niños, aislado del resto de la familia; la condesa lo importó de Inglaterra",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p012",
+   "entity": "Lilí",
+   "property": "actividad",
+   "value": "toca el piano; ejercicios de Hanon",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p015",
+   "entity": "Lilí",
+   "property": "edad",
+   "value": "nueve años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p015",
+   "entity": "Lilí",
+   "property": "cabello",
+   "value": "bucles de oro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p022",
+   "entity": "madre de Pepito Vargas",
+   "property": "costumbre",
+   "value": "pone los premios en un marco",
+   "when": "always",
+   "account": "Paquito says, citing Pepito Vargas"
+  },
+  {
+   "para": "c04p022",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "gesto",
+   "value": "dio un beso a Paquito delante de todos tras oírle los versos a la Virgen",
+   "when": "the day of the prizes",
+   "account": "Paquito tells Lilí"
+  },
+  {
+   "para": "c04p028",
+   "entity": "institutriz inglesa de Lilí (Miss)",
+   "property": "orden",
+   "value": "Lilí debe estudiar la lección de piano hasta las ocho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p030",
+   "entity": "Paquito Luján",
+   "property": "estado",
+   "value": "dormido en la Nursery, vestido, con los premios en la mano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p031",
+   "entity": "Villamelón (marqués)",
+   "property": "edad",
+   "value": "más de cuarenta años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p031",
+   "entity": "Villamelón (marqués)",
+   "property": "rostro",
+   "value": "nariz encarnada y algo granujienta; mejillas hundidas; pómulos salientes; abdomen arqueado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p031",
+   "entity": "Villamelón (marqués)",
+   "property": "peinado",
+   "value": "raya desde la raíz del pelo hasta el cogote, formando dos cuernecitos sobre las orejas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p031",
+   "entity": "Villamelón (marqués)",
+   "property": "parecido",
+   "value": "igual que el enano El Primo de Felipe IV, retratado por Velázquez y grabado por Goya",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p034",
+   "entity": "Martínez (ministro de la Gobernación)",
+   "property": "cargo",
+   "value": "excelentísimo; ministro de la Gobernación",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p034",
+   "entity": "Martínez (ministro de la Gobernación)",
+   "property": "indigestiones",
+   "value": "cólicos tras el pâté foie-gras del último viernes de Palacio y el chou à la crème de la embajada francesa",
+   "when": "two days before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p034",
+   "entity": "Martínez (ministro de la Gobernación)",
+   "property": "origen",
+   "value": "niñez entre pilletes en una playa de las costas asturianas",
+   "when": "childhood",
+   "account": "story"
+  },
+  {
+   "para": "c04p036",
+   "entity": "dos pasteles del jueves próximo",
+   "property": "plan",
+   "value": "serán servidos sin decir su contenido, para ver qué opinión gana",
+   "when": "next Thursday",
+   "account": "Villamelón says"
+  },
+  {
+   "para": "c04p038",
+   "entity": "cocina de Villamelón",
+   "property": "tipo",
+   "value": "cocina eléctrica",
+   "when": "scene",
+   "account": "Villamelón claims"
+  },
+  {
+   "para": "c04p041",
+   "entity": "príncipe Orloff",
+   "property": "físico",
+   "value": "un ojo tuerto y un brazo manco",
+   "when": "past",
+   "account": "Villamelón says"
+  },
+  {
+   "para": "c04p041",
+   "entity": "concurso de cocineros del príncipe Orloff",
+   "property": "episodio",
+   "value": "en París; diez aspirantes; Villamelón fue del jurado; probaron ciento cuarenta platos",
+   "when": "past",
+   "account": "Villamelón claims"
+  },
+  {
+   "para": "c04p043",
+   "entity": "madre de Villamelón",
+   "property": "tratamiento",
+   "value": "siempre llamada santa",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p044",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "cena",
+   "value": "no asiste; tomó un consommé en sus habitaciones y se acostó con jaqueca",
+   "when": "scene",
+   "account": "a servant announces"
+  },
+  {
+   "para": "c04p045",
+   "entity": "trinchante de oro macizo",
+   "property": "origen",
+   "value": "regalo de Fernando VII, usado por Villamelón toda su vida",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p045",
+   "entity": "Villamelón (marqués)",
+   "property": "costumbre en la comida",
+   "value": "hace bolitas de miga de pan y las dispara a las narices de los comensales, sobre todo en los postres",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p045",
+   "entity": "nombramiento de camarera mayor",
+   "property": "estado",
+   "value": "empieza a mover la cola",
+   "when": "scene",
+   "account": "narrator, with Butrón fearing it"
+  },
+  {
+   "para": "c04p046",
+   "entity": "lámpara del boudoir de Currita",
+   "property": "sostenida por",
+   "value": "negro desnudo de tamaño natural, tallado en ébano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p047",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "escritura",
+   "value": "letra inglesa elegante, fina y corrida; luego copia en caracteres disfrazados",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p048",
+   "entity": "carta anónima de Currita",
+   "property": "dirigida a",
+   "value": "Excmo. Sr. Gobernador Civil de Madrid; sin timbre ni inicial",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p050",
+   "entity": "sello de la carta",
+   "property": "colocación",
+   "value": "busto del rey don Amadeo puesto boca abajo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p051",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "vestuario de salida",
+   "value": "falda de lana negra, mantilla muy usada con velo; bujía en palmatoria de plata y una llave grande",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p051",
+   "entity": "reloj lejano",
+   "property": "hora",
+   "value": "daba las once y media",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p052",
+   "entity": "pasadizo del palacio de Villamelón",
+   "property": "distribución",
+   "value": "termina en el cuarto de Kate y en una escalerilla que va a un jardín",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p052",
+   "entity": "Kate",
+   "property": "rol",
+   "value": "doncella inglesa de Currita",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p052",
+   "entity": "puertecita del jardín",
+   "property": "ubicación",
+   "value": "abierta en la tapia del jardín, detrás de un pequeño invernadero, a espaldas del palacio",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p052",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "salidas nocturnas",
+   "value": "no es la primera vez que sale a escondidas por la noche",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c04p054",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "salidas en carruaje",
+   "value": "tan raras veces baja de su carruaje",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p054",
+   "entity": "carta anónima de Currita",
+   "property": "depositada",
+   "value": "en el buzón de la Casa de Correos, calle de Carretas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p055",
+   "entity": "perra chica",
+   "property": "valor",
+   "value": "moneda de cinco céntimos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p059",
+   "entity": "casa de Villamelón",
+   "property": "criados",
+   "value": "diecisiete criados dedicados a su servicio",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p059",
+   "entity": "Paquito Luján",
+   "property": "estado",
+   "value": "despierta gritando en la Nursery, tres horas después de la escena",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p001",
+   "entity": "Miss Buteffull",
+   "property": "edad",
+   "value": "cuarenta y cinco años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p001",
+   "entity": "Paquito Luján",
+   "property": "edad",
+   "value": "once años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p002",
+   "entity": "Magdalena",
+   "property": "rol",
+   "value": "doncella de Lilí, duerme cerca de la Nursery",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p003",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "trato a los hijos",
+   "value": "de cuando en cuando sufre crisis de amor materno; pasa horas en la Nursery; llama a sus hijos pichoncitos",
+   "when": "from time to time",
+   "account": "story"
+  },
+  {
+   "para": "c05p003",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "trato a los preceptores",
+   "value": "se complace en poner en ridículo a Miss Buteffull y a los padres del colegio",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c05p005",
+   "entity": "Paquito Luján",
+   "property": "rencor",
+   "value": "guarda en un rinconcillo la lista de agravios; rencor que ya no puede olvidar",
+   "when": "since then",
+   "account": "narrator"
+  },
+  {
+   "para": "c05p007",
+   "entity": "cabaña de Villamelón",
+   "property": "función",
+   "value": "espléndida cabaña, taller fotográfico de Villamelón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p013",
+   "entity": "Paquito Luján",
+   "property": "lo que le dijo su padre",
+   "value": "que se fuera, y le dio dos pesetas",
+   "when": "the day before",
+   "account": "Paquito tells Currita"
+  },
+  {
+   "para": "c05p015",
+   "entity": "Villamelón (marqués)",
+   "property": "afición",
+   "value": "fotografía; no tiene aptitud para artes más elevadas",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c05p016",
+   "entity": "Tock",
+   "property": "descripción y función",
+   "value": "perrazo de Kamschatka, blanco amarillento; antiguo paje continuo de Currita en excursiones a caballo",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c05p016",
+   "entity": "Villamelón (marqués)",
+   "property": "vestimenta",
+   "value": "bata escocesa que apenas le pasa de la cintura",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p017",
+   "entity": "diploma de los premios",
+   "property": "origen",
+   "value": "facsímile de una miniatura del siglo XV",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p021",
+   "entity": "diploma de los premios",
+   "property": "estado",
+   "value": "desteñido en algunos sitios, como por gotas de agua",
+   "when": "scene",
+   "account": "narrator: caused by Paquito's tears of the night before"
+  },
+  {
+   "para": "c05p024",
+   "entity": "Martínez (ministro de la Gobernación)",
+   "property": "apodo",
+   "value": "buey Apis",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c05p032",
+   "entity": "Villamelón (marqués)",
+   "property": "recuerdo de lo dicho por Martínez",
+   "value": "el pastel de ratas debía de ser muy indigesto",
+   "when": "before the scene",
+   "account": "Villamelón remembers"
+  },
+  {
+   "para": "c05p032",
+   "entity": "Villamelón (marqués)",
+   "property": "plan declarado a Velarde",
+   "value": "reclamar la aceptación del nombramiento apoyándose en una carta",
+   "when": "before the scene",
+   "account": "Villamelón tells Juanito Velarde"
+  },
+  {
+   "para": "c05p037",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "instrucción dada a Villamelón",
+   "value": "no soltar por escrito una sola letra",
+   "when": "before the scene",
+   "account": "Currita tells Villamelón"
+  },
+  {
+   "para": "c05p034",
+   "entity": "carta de Villamelón",
+   "property": "autor",
+   "value": "Villamelón",
+   "when": "scene",
+   "account": "Villamelón admits it"
+  },
+  {
+   "para": "c05p040",
+   "entity": "carta de Villamelón",
+   "property": "uso previsto",
+   "value": "Martínez la presentará a Currita",
+   "when": "scene",
+   "account": "Juanito Velarde says"
+  },
+  {
+   "para": "c05p050",
+   "entity": "escena del boudoir",
+   "property": "fecha y clima",
+   "value": "25 de junio; calor sofocante",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p050",
+   "entity": "Martínez (ministro de la Gobernación)",
+   "property": "cargo",
+   "value": "ministro de la Gobernación, don Juan Antonio Martínez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p048",
+   "entity": "Tock",
+   "property": "collar",
+   "value": "collar de hierro repujado con las cinco medallas de los premios",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p048",
+   "entity": "Paquito Luján",
+   "property": "lo que dice a Lilí",
+   "value": "dará todos sus premios a Tock",
+   "when": "scene",
+   "account": "Paquito tells Lilí"
+  },
+  {
+   "para": "c05p051",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "recibe",
+   "value": "solo a Martínez ese día",
+   "when": "scene",
+   "account": "Currita tells Martínez"
+  },
+  {
+   "para": "c05p052",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "estado de salud",
+   "value": "dice tener calentura y escalofríos",
+   "when": "scene",
+   "account": "Currita claims to Martínez; the narrator shows her pretending"
+  },
+  {
+   "para": "c05p058",
+   "entity": "Martínez (ministro de la Gobernación)",
+   "property": "consejo dado",
+   "value": "dos ruedas de patatas en las sienes",
+   "when": "scene",
+   "account": "Martínez tells Currita"
+  },
+  {
+   "para": "c05p063",
+   "entity": "Palacio",
+   "property": "estado",
+   "value": "muy disgustado por el nombramiento",
+   "when": "scene",
+   "account": "Martínez tells Currita"
+  },
+  {
+   "para": "c05p065",
+   "entity": "rey Amadeo",
+   "property": "estado",
+   "value": "muy ofendido",
+   "when": "scene",
+   "account": "Martínez tells Currita"
+  },
+  {
+   "para": "c05p065",
+   "entity": "reina María Victoria",
+   "property": "estado",
+   "value": "sentidísima",
+   "when": "scene",
+   "account": "Martínez tells Currita"
+  },
+  {
+   "para": "c05p066",
+   "entity": "Martínez (ministro de la Gobernación)",
+   "property": "ideología",
+   "value": "ministro demócrata",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c05p067",
+   "entity": "reina María Victoria",
+   "property": "apodo",
+   "value": "La Cisterna",
+   "when": "scene",
+   "account": "Currita asks, mocking"
+  },
+  {
+   "para": "c05p069",
+   "entity": "reina de España",
+   "property": "nombre",
+   "value": "doña María Victoria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p071",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "acusación",
+   "value": "solicitó el cargo de camarera mayor para desairarlo luego",
+   "when": "scene",
+   "account": "Martínez accuses Currita"
+  },
+  {
+   "para": "c05p074",
+   "entity": "Juanito Velarde",
+   "property": "lo solicitado",
+   "value": "Secretaría particular del rey",
+   "when": "scene",
+   "account": "Martínez says Currita asked it"
+  },
+  {
+   "para": "c05p074",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "salario solicitado",
+   "value": "seis mil duros",
+   "when": "scene",
+   "account": "Martínez says, citing the minister of Ultramar"
+  },
+  {
+   "para": "c05p075",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "respuesta",
+   "value": "niega haber pedido el cargo",
+   "when": "scene",
+   "account": "Currita tells Martínez"
+  },
+  {
+   "para": "c05p079",
+   "entity": "carta de Villamelón",
+   "property": "contenido",
+   "value": "Villamelón, de acuerdo con su esposa, pide camarera mayor por medio del ministro de Ultramar, con Secretaría para Velarde y seis mil duros",
+   "when": "scene",
+   "account": "the letter's own words"
+  },
+  {
+   "para": "c05p079",
+   "entity": "Martínez (ministro de la Gobernación)",
+   "property": "vista",
+   "value": "miope; usa gafas de oro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p079",
+   "entity": "carta de Villamelón",
+   "property": "destino",
+   "value": "arrojada al fuego por Currita y convertida en cenizas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "Baltasar",
+   "property": "oficio",
+   "value": "portero de Villamelón",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "Baltasar",
+   "property": "librea",
+   "value": "larga librea azul con franjas en bocamangas y cuello, cubierta de escudos heráldicos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "vidrios esmerilados de la mampara",
+   "property": "adorno",
+   "value": "cifra y corona de Villamelón",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "don Joselito (el enano)",
+   "property": "tarea",
+   "value": "frota con cáscara de limón las varillas que sujetan la alfombra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "registro del palacio",
+   "property": "fecha y hora",
+   "value": "26 de junio, a las diez de la mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p002",
+   "entity": "jefe de orden público",
+   "property": "mandato",
+   "value": "registrar el palacio de la condesa e incautarse de sus papeles, en nombre del gobernador",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p002",
+   "entity": "grupo que invade el palacio",
+   "property": "composición",
+   "value": "media docena de guardias municipales, un alcalde de barrio y diez o doce hombres con garrotes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "hábito",
+   "value": "se levantó muy temprano, contra su costumbre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "pinche de cocina",
+   "property": "acción",
+   "value": "saltó la tapia del jardín y llevó la embajada de la condesa al marqués de Butrón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "marqués de Butrón",
+   "property": "oficio",
+   "value": "diplomático",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "Villamelón (marqués)",
+   "property": "excusa",
+   "value": "dice estar constipado y sudoroso, y que cogería un pasmo",
+   "when": "scene",
+   "account": "Villamelón tells Currita"
+  },
+  {
+   "para": "c06p004",
+   "entity": "Villamelón (marqués)",
+   "property": "postura",
+   "value": "acurrucado en la cama, se da por muerto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p005",
+   "entity": "mandato del gobernador",
+   "property": "estado",
+   "value": "rasgado en dos por Currita; según las leyes solo un juez podía autorizarlo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p005",
+   "entity": "Kate",
+   "property": "estado",
+   "value": "llora desconsolada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p005",
+   "entity": "Miss Buteffull",
+   "property": "estado",
+   "value": "con sombrero y guantes, como esperando la orden de marchar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p006",
+   "entity": "Villamelón (marqués)",
+   "property": "estado",
+   "value": "postrado en cama, muy afectado y nervioso",
+   "when": "scene",
+   "account": "Currita tells the visiting ladies"
+  },
+  {
+   "para": "c06p007",
+   "entity": "Pedro López",
+   "property": "oficio",
+   "value": "cronista de los salones elegantes",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "Pedro López",
+   "property": "hábito",
+   "value": "frac con bolsillos forrados de hule para llevarse dulces y emparedados",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Leopoldina Pastor",
+   "property": "devoción",
+   "value": "hace una novena en San Pascual para pedir una apoplejía fulminante para Olózaga",
+   "when": "during the scene's period",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Villamelón (marqués)",
+   "property": "desayuno cotidiano",
+   "value": "bandeja con tazón chino de chocolate hirviente",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Villamelón (marqués)",
+   "property": "lugar y actividad",
+   "value": "en el comedor, come a toda prisa chocolate y picatostes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Leopoldina Pastor",
+   "property": "hora",
+   "value": "eran las doce; estaba en ayunas",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

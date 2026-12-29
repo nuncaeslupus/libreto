@@ -1,0 +1,1012 @@
+{
+ "facts": [
+  {
+   "para": "c07p001",
+   "entity": "marqués de Butrón",
+   "property": "dye of beard",
+   "value": "se tiñe cuidadosamente la barba (secreta flaqueza)",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c07p001",
+   "entity": "marqués de Butrón",
+   "property": "beard colour",
+   "value": "blanca ya por completo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p001",
+   "entity": "marqués de Butrón",
+   "property": "hair colour",
+   "value": "cabellera negra como las alas del cuervo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p002",
+   "entity": "recado de Currita",
+   "property": "message to Butrón",
+   "value": "recado urgente sobre Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p002",
+   "entity": "marqués de Butrón",
+   "property": "transport to palace",
+   "value": "simón (coche de alquiler)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p002",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "character",
+   "value": "tramposa; bellaquería de la condesa",
+   "when": "always",
+   "account": "Butrón thinks"
+  },
+  {
+   "para": "c07p003",
+   "entity": "Miss Buteffull",
+   "property": "demeanour",
+   "value": "siempre tiesa e impasible",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p003",
+   "entity": "hijos de Currita",
+   "property": "place during scene",
+   "value": "agarrados a la falda de Miss Buteffull",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p004",
+   "entity": "barba de Butrón",
+   "property": "state seen by Gorito Sardona",
+   "value": "desteñida; Gorito lo comunica a Carmen Tagle",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p010",
+   "entity": "Fernandito (marido de Currita)",
+   "property": "character",
+   "value": "imbécil",
+   "when": "scene",
+   "account": "Currita says to Butrón"
+  },
+  {
+   "para": "c07p012",
+   "entity": "Martínez (don Juan Antonio Martínez)",
+   "property": "conduct toward Currita",
+   "value": "la engañó y la comprometió",
+   "when": "scene",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p015",
+   "entity": "nombramiento de camarera de Currita",
+   "property": "status",
+   "value": "cierto, según lo que decían",
+   "when": "scene",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p017",
+   "entity": "Fernandito",
+   "property": "action on the post",
+   "value": "escribió al ministro pidiendo el cargo para Currita sin consultarla",
+   "when": "scene",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p019",
+   "entity": "Currita",
+   "property": "refusal of camarera post",
+   "value": "dijo que se había negado, ofendida",
+   "when": "two days before the scene",
+   "account": "Currita tells Butrón (her claim in Beatriz's house)"
+  },
+  {
+   "para": "c07p019",
+   "entity": "Martínez",
+   "property": "conduct the day before",
+   "value": "entró furioso, amenazó con una carta de Fernandito",
+   "when": "the day before",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p023",
+   "entity": "carta de Fernandito al ministro",
+   "property": "intended publication",
+   "value": "el ministro la publicaría si ella no aceptaba el cargo",
+   "when": "the day before",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p023",
+   "entity": "pago por la carta",
+   "property": "amount",
+   "value": "3000 duros (regateado desde 5000)",
+   "when": "the night before",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p023",
+   "entity": "joyas de Currita",
+   "property": "fate",
+   "value": "empeñadas para pagar",
+   "when": "recent",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p026",
+   "entity": "devolución de la carta",
+   "property": "time",
+   "value": "a la una de la noche anterior",
+   "when": "the night before",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p026",
+   "entity": "registro policial",
+   "property": "time of arrival",
+   "value": "a las diez de la mañana",
+   "when": "scene",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p028",
+   "entity": "carta de Martínez/Apis",
+   "property": "fate",
+   "value": "rota y tirada por el vertedero del baño",
+   "when": "scene",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p030",
+   "entity": "condesa de Albornoz (Currita)",
+   "property": "character",
+   "value": "tramposa",
+   "when": "always",
+   "account": "Butrón thinks"
+  },
+  {
+   "para": "c07p039",
+   "entity": "Isabel Mazacán",
+   "property": "character",
+   "value": "chismosa; tiene envidia de Currita",
+   "when": "always",
+   "account": "Currita says to Butrón"
+  },
+  {
+   "para": "c07p042",
+   "entity": "jefe de orden público",
+   "property": "action",
+   "value": "pidió permiso para presentar excusas a la condesa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p047",
+   "entity": "don Pablo Solera",
+   "property": "role",
+   "value": "viejo empleado de la contaduría; presenció el registro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p048",
+   "entity": "registro policial",
+   "property": "duration",
+   "value": "dos horas enteras",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p048",
+   "entity": "registro policial",
+   "property": "items taken",
+   "value": "cartas, papeles y libros; lo sospechoso va al gobernador",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p048",
+   "entity": "recibo del registro",
+   "property": "signed by",
+   "value": "jefe de orden público",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p051",
+   "entity": "paquete de cartas",
+   "property": "description",
+   "value": "veinticinco cartas atadas con cinta color de rosa",
+   "when": "scene",
+   "account": "story (police inventory)"
+  },
+  {
+   "para": "c07p052",
+   "entity": "baile de Butrón",
+   "property": "date and purpose",
+   "value": "la noche siguiente, de carácter político en honor de Currita",
+   "when": "the next evening",
+   "account": "Butrón plans"
+  },
+  {
+   "para": "c07p052",
+   "entity": "protesta de la Castellana",
+   "property": "dress of ladies",
+   "value": "mantilla española y peineta de teja",
+   "when": "the afternoon of 26 June",
+   "account": "Butrón orders"
+  },
+  {
+   "para": "c07p052",
+   "entity": "emblema borbónico",
+   "property": "colours",
+   "value": "flor de lis para damas; lazo blanco y azul para caballeros",
+   "when": "the evening of 26 June",
+   "account": "Butrón orders"
+  },
+  {
+   "para": "c07p053",
+   "entity": "abanicos de moda",
+   "property": "name",
+   "value": "Pericones",
+   "when": "that summer",
+   "account": "story"
+  },
+  {
+   "para": "c07p058",
+   "entity": "Villamelón",
+   "property": "hiding place",
+   "value": "tras cortinas, puertas y tapices",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p058",
+   "entity": "mampara de abajo",
+   "property": "damage",
+   "value": "dos cristales rotos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p062",
+   "entity": "25 cartas",
+   "property": "read by",
+   "value": "jefe de orden público leyó tres o cuatro y se las guardó",
+   "when": "scene",
+   "account": "don Pablo Solera tells Currita"
+  },
+  {
+   "para": "c07p064",
+   "entity": "25 cartas",
+   "property": "hiding place",
+   "value": "cajón con secreto de la arquita antigua del gabinete",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p065",
+   "entity": "secrétaire del boudoir",
+   "property": "contents believed",
+   "value": "no había nada",
+   "when": "scene",
+   "account": "Currita believes"
+  },
+  {
+   "para": "c07p066",
+   "entity": "arquilla del boudoir",
+   "property": "material",
+   "value": "ébano con incrustaciones de carey, plata, jaspes y bronces",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p066",
+   "entity": "arquilla del boudoir",
+   "property": "origin",
+   "value": "marquetería italiana del siglo XVI",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p066",
+   "entity": "arquilla del boudoir",
+   "property": "lining",
+   "value": "terciopelo rojo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p069",
+   "entity": "cajón oculto de la arquilla",
+   "property": "contents",
+   "value": "ramo marchito de violetas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p069",
+   "entity": "cajón oculto de la arquilla",
+   "property": "smell",
+   "value": "olor a violetas secas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p069",
+   "entity": "Currita",
+   "property": "recollection",
+   "value": "recuerda algo sin decir qué",
+   "when": "scene",
+   "account": "Currita remembers"
+  },
+  {
+   "para": "c08p001",
+   "entity": "Gobierno",
+   "property": "knowledge of police visit",
+   "value": "ignora la causa de la visita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p001",
+   "entity": "Gobierno",
+   "property": "plan for Albornoz",
+   "value": "espera obligarla a aceptar el cargo de camarera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p001",
+   "entity": "compromisos de Currita con el Gobierno",
+   "property": "status",
+   "value": "reales y positivos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p001",
+   "entity": "condesa de Mazacán (Isabel)",
+   "property": "claim",
+   "value": "aseguró dos días antes en casa de la duquesa de Bara que Currita tenía compromisos con el Gobierno",
+   "when": "two days before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p002",
+   "entity": "Currita",
+   "property": "resentment",
+   "value": "resentida por lo que creía un desaire de la abdicación",
+   "when": "before the scene",
+   "account": "Currita believes"
+  },
+  {
+   "para": "c08p002",
+   "entity": "Currita",
+   "property": "switch of side",
+   "value": "se pasa al bando del nuevo monarca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p002",
+   "entity": "nuevo monarca",
+   "property": "description",
+   "value": "joven y guapo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p003",
+   "entity": "condiciones de Currita",
+   "property": "terms",
+   "value": "aumento de sueldo y la Secretaría particular de don Amadeo para Juanito Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p003",
+   "entity": "Juanito Velarde",
+   "property": "position",
+   "value": "adorado amigo que privaba en la corte",
+   "when": "that time",
+   "account": "story"
+  },
+  {
+   "para": "c08p003",
+   "entity": "Martínez y ministro de Ultramar",
+   "property": "relation to Currita",
+   "value": "atraídos a su casa desde tiempo atrás",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p004",
+   "entity": "carta de Villamelón al ministro",
+   "property": "author and violation",
+   "value": "escrita por Villamelón contra la orden de Currita",
+   "when": "the day of the scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p004",
+   "entity": "Villamelón",
+   "property": "appointment",
+   "value": "cita con cierta viuda a la misma hora que el ministro",
+   "when": "the day of the scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p005",
+   "entity": "carta de la reina Isabel",
+   "property": "effect",
+   "value": "desbarató todo lo hecho; Currita volvió atrás",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p005",
+   "entity": "anónimo de Currita al gobernador",
+   "property": "content",
+   "value": "acusa a Albornoz y Butrón de un complot con papeles importantes",
+   "when": "the day of the scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p005",
+   "entity": "gobernador",
+   "property": "claim",
+   "value": "la conspiración la dirigía Butrón; Currita es una trapisondista",
+   "when": "scene",
+   "account": "governor claims to Martínez"
+  },
+  {
+   "para": "c08p007",
+   "entity": "Currita",
+   "property": "salary demanded",
+   "value": "diez mil duros de sueldo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p007",
+   "entity": "carta arrojada al fuego",
+   "property": "witnesses",
+   "value": "ministros del gabinete, que se rieron",
+   "when": "the day of the scene",
+   "account": "Martínez tells governor"
+  },
+  {
+   "para": "c08p008",
+   "entity": "plieguecillo con el timbre de Albornoz",
+   "property": "inscription",
+   "value": "¡Qué animal tan hermoso es el hombre!",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p008",
+   "entity": "plieguecillo y anónimo",
+   "property": "handwriting",
+   "value": "misma letra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p011",
+   "entity": "25 cartas",
+   "property": "found by",
+   "value": "el gobernador, entre los papeles devueltos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p012",
+   "entity": "papeles de Currita",
+   "property": "preparation",
+   "value": "revisados la noche anterior; la carta de Isabel quedó visible",
+   "when": "the night before",
+   "account": "story"
+  },
+  {
+   "para": "c08p012",
+   "entity": "25 cartas",
+   "property": "hidden for",
+   "value": "más de tres años en el cajón oculto",
+   "when": "more than three years before",
+   "account": "story"
+  },
+  {
+   "para": "c08p012",
+   "entity": "25 cartas",
+   "property": "author",
+   "value": "un capitán de artillería andaluz, de gran familia, antecesor de Juanito Velarde",
+   "when": "more than three years before",
+   "account": "story"
+  },
+  {
+   "para": "c08p013",
+   "entity": "existencia de las cartas",
+   "property": "public knowledge",
+   "value": "todo Madrid sabe o supone que existen",
+   "when": "scene",
+   "account": "Martínez says"
+  },
+  {
+   "para": "c08p018",
+   "entity": "devolución de las cartas",
+   "property": "recipient",
+   "value": "al marido, no a la mujer",
+   "when": "scene",
+   "account": "Martínez proposes"
+  },
+  {
+   "para": "c08p020",
+   "entity": "nota del gobernador a Villamelón",
+   "property": "content",
+   "value": "disculpas y devolución de los papeles incautados",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p021",
+   "entity": "García Gómez",
+   "property": "role",
+   "value": "ministro, el dandy del gabinete progresista",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p021",
+   "entity": "García Gómez",
+   "property": "information source",
+   "value": "informado por Isabel Mazacán de la manifestación",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p025",
+   "entity": "Claudio Molinos",
+   "property": "reputation",
+   "value": "galeoto del Gobierno y reclutador de la partida de la porra",
+   "when": "always",
+   "account": "public rumour (la voz pública)"
+  },
+  {
+   "para": "c08p026",
+   "entity": "carruajes",
+   "property": "destination at 6:30 pm",
+   "value": "Fuente Castellana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p028",
+   "entity": "landó de Binder",
+   "property": "horses and driver",
+   "value": "dos bayos oscuros; cochero Tom Sickles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p028",
+   "entity": "Currita",
+   "property": "dress",
+   "value": "traje amarillo con mantilla negra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p028",
+   "entity": "marquesa de Valdivieso",
+   "property": "relation to Currita",
+   "value": "prima de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p028",
+   "entity": "marquesa de Valdivieso",
+   "property": "dress",
+   "value": "rojo con mantilla blanca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p029",
+   "entity": "landó de Butrón",
+   "property": "colours",
+   "value": "oscuros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p029",
+   "entity": "señora de López Moreno",
+   "property": "daughter and dress",
+   "value": "hija Lucy, de azul con mantilla blanca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p030",
+   "entity": "landó a la Daumont",
+   "property": "origin",
+   "value": "desconocido; dicen que del Hipódromo, del barrio de Salamanca o de un hotelito",
+   "when": "scene",
+   "account": "rumour"
+  },
+  {
+   "para": "c08p030",
+   "entity": "landó a la Daumont",
+   "property": "occupants",
+   "value": "dos mujerzuelas vestidas de encarnado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p032",
+   "entity": "Martínez",
+   "property": "watched scene",
+   "value": "desde una ventana del hotelito",
+   "when": "the day of the scene",
+   "account": "rumour (díjose luego)"
+  },
+  {
+   "para": "c08p034",
+   "entity": "guardias de orden público",
+   "property": "action",
+   "value": "intervinieron en favor de las mujerzuelas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p001",
+   "entity": "periódicos ministeriales de la tarde",
+   "property": "stance",
+   "value": "silencio sobre la visita policial",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p002",
+   "entity": "artículo 'El primer paso'",
+   "property": "publication",
+   "value": "publicado por La Flor de Lis esa tarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p004",
+   "entity": "Villamelón",
+   "property": "state",
+   "value": "postrado en el lecho, llorando de despecho",
+   "when": "scene",
+   "account": "Pedro López's article claims"
+  },
+  {
+   "para": "c09p004",
+   "entity": "Currita",
+   "property": "dress",
+   "value": "saut du lit de seda con falda plissée",
+   "when": "scene",
+   "account": "Pedro López's article claims"
+  },
+  {
+   "para": "c09p004",
+   "entity": "Butrón",
+   "property": "action",
+   "value": "habló y animó a los presentes",
+   "when": "scene",
+   "account": "Pedro López's article claims"
+  },
+  {
+   "para": "c09p011",
+   "entity": "lunch de Villamelón",
+   "property": "serving",
+   "value": "sorbetes de naranja servidos en la misma cáscara",
+   "when": "scene",
+   "account": "Pedro López's article claims"
+  },
+  {
+   "para": "c09p012",
+   "entity": "revista",
+   "property": "plan",
+   "value": "publicar el retrato de Currita con el traje de esa tarde",
+   "when": "that afternoon",
+   "account": "agreed with Currita"
+  },
+  {
+   "para": "c09p014",
+   "entity": "marqués de Butrón",
+   "property": "character",
+   "value": "muy aficionado al arte",
+   "when": "always",
+   "account": "Currita tells the reporter"
+  },
+  {
+   "para": "c09p015",
+   "entity": "marqués de Butrón",
+   "property": "whereabouts",
+   "value": "salió a las cuatro en la berlina y no había vuelto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p016",
+   "entity": "carta del artillero",
+   "property": "quote",
+   "value": "'bueno será que le suprimamos el villa y le dejemos melón'",
+   "when": "before the scene",
+   "account": "the artillery captain's letter"
+  },
+  {
+   "para": "c09p016",
+   "entity": "Fernandito",
+   "property": "action",
+   "value": "leyó el B. L. M. del gobernador y registró los papeles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p017",
+   "entity": "bastón de Fernandito",
+   "property": "material",
+   "value": "caña de bambú con puño de plata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p018",
+   "entity": "perro de Kamschatka",
+   "property": "description",
+   "value": "gran perro de Kamschatka",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p020",
+   "entity": "perro de Kamschatka",
+   "property": "coat colour",
+   "value": "negro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p020",
+   "entity": "Villamelón",
+   "property": "action",
+   "value": "golpeó al perro con el bastón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p022",
+   "entity": "Villamelón",
+   "property": "route",
+   "value": "Fornos, el Casino y el Veloz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p023",
+   "entity": "Pedro de Vivar (Diógenes)",
+   "property": "family position",
+   "value": "segundón de una gran casa",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c09p023",
+   "entity": "Diógenes",
+   "property": "living",
+   "value": "vive del juego",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c09p023",
+   "entity": "Diógenes",
+   "property": "appearance",
+   "value": "cabellera blanca, patillas canas, rostro encarnado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p035",
+   "entity": "registro policial",
+   "property": "authority",
+   "value": "auto del juez y orden del gobernador",
+   "when": "the day of the scene",
+   "account": "La España con Honra claims"
+  },
+  {
+   "para": "c09p035",
+   "entity": "cartas incautadas",
+   "property": "content",
+   "value": "cartas de índole puramente doméstica",
+   "when": "the day of the scene",
+   "account": "La España con Honra claims"
+  },
+  {
+   "para": "c09p035",
+   "entity": "gobernador",
+   "property": "action",
+   "value": "devolvió los papeles a Villamelón",
+   "when": "the day of the scene",
+   "account": "La España con Honra claims"
+  },
+  {
+   "para": "c09p036",
+   "entity": "registro policial",
+   "property": "result",
+   "value": "sí produjo resultado; el gobernador 'equivocó la pieza'",
+   "when": "the day of the scene",
+   "account": "El Puente de Alcolea claims"
+  },
+  {
+   "para": "c09p039",
+   "entity": "Butrón",
+   "property": "appearance at Villamelón palace",
+   "value": "llegó con la barba blanca por completo",
+   "when": "the day of the scene",
+   "account": "El Puente de Alcolea claims"
+  },
+  {
+   "para": "c09p039",
+   "entity": "barba de Butrón",
+   "property": "usual colour",
+   "value": "negra de ordinario",
+   "when": "always",
+   "account": "El Puente de Alcolea claims"
+  },
+  {
+   "para": "c09p045",
+   "entity": "perro de Kamschatka",
+   "property": "coat colour",
+   "value": "amarillento",
+   "when": "after the scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p045",
+   "entity": "Juanito Velarde",
+   "property": "reaction",
+   "value": "acudió alarmado a pedir explicaciones",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p045",
+   "entity": "fecha de las cartas",
+   "property": "effect on Velarde",
+   "value": "le tranquilizó por completo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p047",
+   "entity": "trinchante de plata de Villamelón",
+   "property": "origin",
+   "value": "regalo de su augusto padrino",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p047",
+   "entity": "Currita, Villamelón y Velarde",
+   "property": "action",
+   "value": "comieron juntos en familia",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p049",
+   "entity": "casa de Butrón",
+   "property": "state at 11 pm",
+   "value": "puertas y ventanas abiertas; salones atestados",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p050",
+   "entity": "Currita",
+   "property": "arrival",
+   "value": "11:45 apoyada en el brazo de Juanito Velarde; su marido detrás",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p052",
+   "entity": "Juanito Velarde",
+   "property": "dress",
+   "value": "lacito azul y blanco en el frac",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p052",
+   "entity": "Secretaría particular de don Amadeo",
+   "property": "status",
+   "value": "desechada",
+   "when": "before the ball",
+   "account": "story"
+  },
+  {
+   "para": "c09p055",
+   "entity": "Butrón",
+   "property": "dance",
+   "value": "bailó con Currita",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p055",
+   "entity": "marquesa de Butrón",
+   "property": "dance",
+   "value": "bailó con Fernandito",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p055",
+   "entity": "Juanito Velarde",
+   "property": "dance",
+   "value": "bailó con la duquesa de Astorga",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p057",
+   "entity": "sorbetes a la Albornoz",
+   "property": "serving",
+   "value": "helados de naranja en media cáscara",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p057",
+   "entity": "librea de la casa de Butrón",
+   "property": "colours",
+   "value": "verde y amarillo",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p059",
+   "entity": "Diógenes",
+   "property": "state",
+   "value": "está malo",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c09p060",
+   "entity": "Diógenes",
+   "property": "meal",
+   "value": "ensalada de pepinos en San Antonio esa tarde",
+   "when": "that afternoon",
+   "account": "story"
+  },
+  {
+   "para": "c09p071",
+   "entity": "marquesa de Lebrija",
+   "property": "role",
+   "value": "presidenta general de tres asociaciones piadosas",
+   "when": "always",
+   "account": "story"
+  }
+ ]
+}

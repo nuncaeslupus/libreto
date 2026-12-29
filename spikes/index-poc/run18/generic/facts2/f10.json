@@ -1,0 +1,732 @@
+{
+ "facts": [
+  {
+   "para": "c58p001",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "tocca un bemolle che non era in chiave",
+   "value": "sì, per errore; sbigottita all'inizio",
+   "when": "quella sera",
+   "account": "story"
+  },
+  {
+   "para": "c58p001",
+   "entity": "pezzo suonato a quattro mani",
+   "property": "numero di bemolli in chiave",
+   "value": "quattro",
+   "when": "quella sera",
+   "account": "De' Liberi lo fa notare a Laurina"
+  },
+  {
+   "para": "c58p008",
+   "entity": "signor De' Liberi",
+   "property": "pianista",
+   "value": "di prima forza",
+   "when": "quella sera",
+   "account": "il Cavaliere dichiara"
+  },
+  {
+   "para": "c58p008",
+   "entity": "signor De' Liberi",
+   "property": "tocca il pianoforte",
+   "value": "da più di un anno non lo tocca",
+   "when": "quella sera",
+   "account": "De' Liberi dice alla compagnia"
+  },
+  {
+   "para": "c58p016",
+   "entity": "signor De' Liberi",
+   "property": "età",
+   "value": "cinquantacinque anni",
+   "when": "quella sera",
+   "account": "narratore dice, con malizia"
+  },
+  {
+   "para": "c58p017",
+   "entity": "signor De' Liberi",
+   "property": "età apparente",
+   "value": "sessanta anni",
+   "when": "quella sera",
+   "account": "il bell'Arturo afferma"
+  },
+  {
+   "para": "c58p018",
+   "entity": "signor De' Liberi",
+   "property": "età apparente",
+   "value": "non più di quarantacinque anni, anzi meno",
+   "when": "quella sera",
+   "account": "le signore presenti protestano in coro"
+  },
+  {
+   "para": "c58p024",
+   "entity": "signor De' Liberi",
+   "property": "frequenza in casa del narratore",
+   "value": "ospite assiduo, amicizia trapiantata in casa del narratore",
+   "when": "dopo alcuni giorni",
+   "account": "story"
+  },
+  {
+   "para": "c58p027",
+   "entity": "signor De' Liberi",
+   "property": "cura dell'aspetto",
+   "value": "polsini insaldati e lucidi, si rade ogni mattina, si fa pettinare dal parrucchiere",
+   "when": "al tempo del corteggiamento",
+   "account": "story"
+  },
+  {
+   "para": "c58p033",
+   "entity": "signor Paolo",
+   "property": "carattere",
+   "value": "gran bravo giovane, ottimo cuore, bell'ingegno, un po' timido",
+   "when": "quella sera",
+   "account": "De' Liberi lo descrive, imitandolo"
+  },
+  {
+   "para": "c58p035",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "pretendenti sposati",
+   "value": "nessun marito si è ancora presentato",
+   "when": "intanto passavano i mesi",
+   "account": "story"
+  },
+  {
+   "para": "c58p036",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "età",
+   "value": "diciassette anni",
+   "when": "al tempo del corteggiamento",
+   "account": "story"
+  },
+  {
+   "para": "c58p041",
+   "entity": "narratore",
+   "property": "salute",
+   "value": "digestioni lente, vista indebolita, sistema nervoso offeso",
+   "when": "al tempo della narrazione",
+   "account": "narratore sente i nemici dire queste cose (voci immaginate)"
+  },
+  {
+   "para": "c58p042",
+   "entity": "narratore",
+   "property": "età rispetto a De' Liberi",
+   "value": "quindici anni meno di De' Liberi",
+   "when": "al tempo della narrazione",
+   "account": "story"
+  },
+  {
+   "para": "c58p043",
+   "entity": "signor De' Liberi",
+   "property": "costituzione",
+   "value": "magnifica fibra",
+   "when": "al tempo della narrazione",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c58p048",
+   "entity": "signor De' Liberi",
+   "property": "denti",
+   "value": "gli è caduto un altro dente",
+   "when": "al tempo della narrazione",
+   "account": "story"
+  },
+  {
+   "para": "c58p048",
+   "entity": "signor De' Liberi",
+   "property": "rughe",
+   "value": "tre rughe sulla fronte che non spariscono dopo il temporale",
+   "when": "al tempo della narrazione",
+   "account": "story"
+  },
+  {
+   "para": "c58p055",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "studi",
+   "value": "storia; è ai re longobardi, non ancora all'evo moderno",
+   "when": "al tempo della narrazione",
+   "account": "story"
+  },
+  {
+   "para": "c59p001",
+   "entity": "festa in casa del Cavaliere",
+   "property": "data",
+   "value": "notte di san Silvestro",
+   "when": "notte di fine anno",
+   "account": "story"
+  },
+  {
+   "para": "c59p002",
+   "entity": "signor De' Liberi",
+   "property": "imitazione",
+   "value": "vagito dell'anno nuovo con voce di ventriloquo",
+   "when": "notte di fine anno",
+   "account": "story"
+  },
+  {
+   "para": "c59p003",
+   "entity": "signor Paolo",
+   "property": "al pianoforte",
+   "value": "dalle nove a mezzanotte",
+   "when": "notte di fine anno",
+   "account": "narratore ricorda, confusamente"
+  },
+  {
+   "para": "c59p007",
+   "entity": "signor Paolo",
+   "property": "sentimento",
+   "value": "innamorato di Laurina, diventerà suo marito",
+   "when": "notte di fine anno",
+   "account": "mio suocero è certo"
+  },
+  {
+   "para": "c59p014",
+   "entity": "signor Paolo",
+   "property": "comportamento",
+   "value": "rimasto tutta la sera al pianoforte, guardava Laurina",
+   "when": "notte di fine anno",
+   "account": "mio suocero ha osservato"
+  },
+  {
+   "para": "c59p014",
+   "entity": "signore lungo (nome dimenticato)",
+   "property": "ballo",
+   "value": "ha ballato con Laurina",
+   "when": "notte di fine anno",
+   "account": "mio suocero"
+  },
+  {
+   "para": "c59p021",
+   "entity": "pezzuola di seta di Laurina",
+   "property": "uso",
+   "value": "servita a bendare il signore lungo nel cotillon",
+   "when": "notte di fine anno",
+   "account": "mio suocero ricorda"
+  },
+  {
+   "para": "c59p022",
+   "entity": "pezzuola di seta di Laurina",
+   "property": "restituzione",
+   "value": "restituita a Laurina",
+   "when": "notte di fine anno",
+   "account": "Laurina dice"
+  },
+  {
+   "para": "c59p023",
+   "entity": "pezzuola di seta di Laurina",
+   "property": "ritrovamento",
+   "value": "trovata nelle tasche di mio suocero",
+   "when": "notte di fine anno",
+   "account": "mio suocero dice"
+  },
+  {
+   "para": "c59p025",
+   "entity": "pezzuola di seta di Laurina",
+   "property": "stato",
+   "value": "perduta, Laurina non la trova",
+   "when": "notte di fine anno",
+   "account": "Laurina dice"
+  },
+  {
+   "para": "c59p029",
+   "entity": "signor Paolo",
+   "property": "furto",
+   "value": "ha preso la pezzuola di seta di Laurina e l'ha messa in tasca",
+   "when": "notte di fine anno",
+   "account": "mio suocero afferma d'averlo visto con i propri occhi"
+  },
+  {
+   "para": "c59p030",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "abitudine",
+   "value": "perde sempre qualcosa; perso un guanto l'altro giorno",
+   "when": "l'altro giorno",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c59p034",
+   "entity": "signor Paolo",
+   "property": "furto",
+   "value": "ha preso anche il guanto di Laurina",
+   "when": "notte di fine anno",
+   "account": "mio suocero ne è convinto"
+  },
+  {
+   "para": "c59p040",
+   "entity": "signor Paolo",
+   "property": "professione",
+   "value": "ingegnere meccanico",
+   "when": "al tempo della narrazione",
+   "account": "mio suocero, informatosi"
+  },
+  {
+   "para": "c59p040",
+   "entity": "madre del signor Paolo",
+   "property": "condizione",
+   "value": "non molto ricca; non ha altri figli",
+   "when": "al tempo della narrazione",
+   "account": "mio suocero, informatosi"
+  },
+  {
+   "para": "c59p046",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "studi",
+   "value": "un po' di chimica; non ancora la storia moderna",
+   "when": "al tempo della narrazione",
+   "account": "mio suocero dice"
+  },
+  {
+   "para": "c59p048",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "conoscenza del segreto",
+   "value": "non informata di nulla",
+   "when": "il giorno dopo",
+   "account": "narratore ed Evangelina ne sono convinti"
+  },
+  {
+   "para": "c59p061",
+   "entity": "signor Paolo",
+   "property": "visita promessa",
+   "value": "non sale in casa; accompagna De' Liberi fin sull'uscio, con la scusa d'un'emicrania",
+   "when": "sabato previsto",
+   "account": "si seppe più tardi"
+  },
+  {
+   "para": "c59p062",
+   "entity": "signor Paolo",
+   "property": "passaggio",
+   "value": "passa sul marciapiedi di fronte alla casa, alla luce d'un lampione",
+   "when": "quella sera",
+   "account": "story"
+  },
+  {
+   "para": "c60p009",
+   "entity": "dottor Lelli",
+   "property": "età",
+   "value": "ventinove anni",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p009",
+   "entity": "dottor Lelli",
+   "property": "visite in casa del Cavaliere",
+   "value": "una volta sola, di passaggio",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p009",
+   "entity": "dottor Lelli",
+   "property": "carriera",
+   "value": "ha vinto il concorso per una cattedra a Pavia e lascerà il reggimento",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p013",
+   "entity": "dottor Lelli",
+   "property": "padre",
+   "value": "figlio d'un antico compagno d'armi del Cavaliere",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p013",
+   "entity": "dottor Lelli",
+   "property": "orfano",
+   "value": "rimasto orfano a venti anni",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p013",
+   "entity": "dottor Lelli",
+   "property": "patrimonio",
+   "value": "un piccolo patrimonio",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p015",
+   "entity": "dottor Lelli",
+   "property": "statura",
+   "value": "molto alto, magnifica statura",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p017",
+   "entity": "dottor Lelli",
+   "property": "aspetto",
+   "value": "baffi neri, capelli neri, occhi dolci",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p019",
+   "entity": "dottor Lelli",
+   "property": "professione",
+   "value": "dottore di reggimento fino a due giorni prima; ora professore all'Università di Pavia",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p021",
+   "entity": "dottor Lelli",
+   "property": "sentimento",
+   "value": "innamorato di Laurina, vorrebbe sposarla",
+   "when": "dopo una sola sera di ballo",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p025",
+   "entity": "dottor Lelli",
+   "property": "comunicazione",
+   "value": "ha scritto al Cavaliere una lunga lettera",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p027",
+   "entity": "dottor Lelli",
+   "property": "stato sociale",
+   "value": "deve il proprio stato al proprio ingegno",
+   "when": "al tempo della narrazione",
+   "account": "Cavaliere dice al narratore"
+  },
+  {
+   "para": "c60p028",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "età",
+   "value": "diciassette anni",
+   "when": "al tempo della narrazione",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c61p010",
+   "entity": "dottor Lelli",
+   "property": "professione",
+   "value": "dottore, si chiama Lelli; il signore lungo",
+   "when": "al tempo della narrazione",
+   "account": "narratore dice a Laurina"
+  },
+  {
+   "para": "c61p010",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "ballo",
+   "value": "ha ballato con Lelli l'altra sera",
+   "when": "l'altra sera",
+   "account": "narratore dice a Laurina"
+  },
+  {
+   "para": "c61p019",
+   "entity": "dottor Lelli",
+   "property": "padre",
+   "value": "figlio d'un ottimo amico del Cavaliere",
+   "when": "al tempo della presentazione",
+   "account": "Cavaliere presenta"
+  },
+  {
+   "para": "c61p021",
+   "entity": "signora Amalia",
+   "property": "visita attesa",
+   "value": "dichiara di non aspettarsi la visita",
+   "when": "al tempo della visita",
+   "account": "Amalia dice una bugia concordata col marito"
+  },
+  {
+   "para": "c61p022",
+   "entity": "motivo della visita del narratore",
+   "property": "pretesto",
+   "value": "andare a teatro, rinunciato all'ultimo momento",
+   "when": "al tempo della visita",
+   "account": "Evangelina dice una bugia"
+  },
+  {
+   "para": "c61p027",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "scuola",
+   "value": "non andrà più a scuola; studia storia moderna in casa",
+   "when": "fino a primavera",
+   "account": "mio suocero decide"
+  },
+  {
+   "para": "c61p027",
+   "entity": "nozze di Laurina",
+   "property": "data",
+   "value": "a primavera",
+   "when": "futuro",
+   "account": "mio suocero sentenzia"
+  },
+  {
+   "para": "c61p031",
+   "entity": "signor De' Liberi",
+   "property": "capelli",
+   "value": "biondi, tinti dal parrucchiere",
+   "when": "quando ricomparve",
+   "account": "story"
+  },
+  {
+   "para": "c61p031",
+   "entity": "signor De' Liberi",
+   "property": "nozze",
+   "value": "annuncia le proprie nozze future",
+   "when": "quando ricomparve",
+   "account": "story"
+  },
+  {
+   "para": "c61p033",
+   "entity": "signorina Alice",
+   "property": "rapporto con Laurina",
+   "value": "compagna di scuola di Laurina",
+   "when": "al tempo della narrazione",
+   "account": "story"
+  },
+  {
+   "para": "c61p034",
+   "entity": "signorina Alice",
+   "property": "età",
+   "value": "non ha ancora diciotto anni",
+   "when": "al tempo della narrazione",
+   "account": "mio suocero dice"
+  },
+  {
+   "para": "c61p036",
+   "entity": "signorina Alice",
+   "property": "aspetto",
+   "value": "bella",
+   "when": "al tempo della narrazione",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c61p037",
+   "entity": "signor Paolo",
+   "property": "presenza",
+   "value": "si aggira per alcune sere nei dintorni di casa del narratore",
+   "when": "dopo le nozze annunciate",
+   "account": "story"
+  },
+  {
+   "para": "c62p001",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "partenza",
+   "value": "parte in treno con il marito, per il viaggio di nozze",
+   "when": "il giorno della partenza",
+   "account": "story"
+  },
+  {
+   "para": "c62p001",
+   "entity": "dottor Lelli",
+   "property": "stato d'animo",
+   "value": "contento come una pasqua",
+   "when": "il giorno della partenza",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c62p007",
+   "entity": "compagni di vagone",
+   "property": "numero",
+   "value": "due vecchietti soltanto",
+   "when": "il giorno della partenza",
+   "account": "story"
+  },
+  {
+   "para": "c62p008",
+   "entity": "compagni di vagone (vecchietti)",
+   "property": "destinazione",
+   "value": "biglietto per Parma",
+   "when": "il giorno della partenza",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c62p016",
+   "entity": "Augusto",
+   "property": "ruolo",
+   "value": "avvocatino, studia per avvocato",
+   "when": "al tempo della narrazione",
+   "account": "mio suocero lo chiama così"
+  },
+  {
+   "para": "c62p019",
+   "entity": "mio suocero",
+   "property": "vita",
+   "value": "ha passato quasi tutta la vita a Como, nella sua filanda di bozzoli",
+   "when": "al tempo della narrazione",
+   "account": "story"
+  },
+  {
+   "para": "c62p023",
+   "entity": "Augusto",
+   "property": "saluto ai genitori in pubblico",
+   "value": "cenno del capo di sotto in su, senza voltarsi",
+   "when": "il giorno della partenza",
+   "account": "narratore osserva"
+  },
+  {
+   "para": "c62p023",
+   "entity": "Augusto",
+   "property": "università",
+   "value": "frequenta l'università",
+   "when": "al tempo della narrazione",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c62p036",
+   "entity": "Augusto",
+   "property": "affetto in pubblico",
+   "value": "si vergogna di mostrare affetto in pubblico",
+   "when": "al tempo della narrazione",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c62p040",
+   "entity": "Augusto",
+   "property": "età",
+   "value": "ventidue anni",
+   "when": "al tempo della narrazione",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c62p045",
+   "entity": "Laurina (figlia del narratore)",
+   "property": "stato civile",
+   "value": "sposa, partita, non più sola",
+   "when": "al tempo della narrazione",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c62p047",
+   "entity": "cameretta di Laurina",
+   "property": "stato",
+   "value": "abbandonata; entra un raggio di sole",
+   "when": "il giorno della partenza",
+   "account": "story"
+  },
+  {
+   "para": "c63p003",
+   "entity": "scrivania di Laurina",
+   "property": "contenuto",
+   "value": "poche carte sparse",
+   "when": "il giorno della partenza",
+   "account": "story"
+  },
+  {
+   "para": "c63p004",
+   "entity": "biglietto di Laurina",
+   "property": "destinatario",
+   "value": "«Alla mia cara mamma»",
+   "when": "il giorno della partenza",
+   "account": "scritto da Laurina, trovato dal narratore"
+  },
+  {
+   "para": "c63p004",
+   "entity": "Laurina",
+   "property": "ultimo pensiero di fanciulla",
+   "value": "per la mamma",
+   "when": "il giorno della partenza",
+   "account": "scritto da Laurina"
+  },
+  {
+   "para": "c63p010",
+   "entity": "Laurina",
+   "property": "penultimo pensiero di fanciulla",
+   "value": "per il babbo",
+   "when": "il giorno della partenza",
+   "account": "narratore congettura; non è scritto"
+  },
+  {
+   "para": "c63p012",
+   "entity": "signor Paolo",
+   "property": "pensiero del marito",
+   "value": "immagina che Laurina abbia dimenticato babbo e mamma",
+   "when": "il giorno della partenza",
+   "account": "narratore immagina che lo immagini il marito"
+  },
+  {
+   "para": "c63p027",
+   "entity": "dottor Lelli",
+   "property": "passato",
+   "value": "ha avuto troppe curiosità, e ci ha messo molto tempo a soddisfarle",
+   "when": "prima del matrimonio",
+   "account": "Evangelina riferisce le parole di Lelli"
+  },
+  {
+   "para": "c63p029",
+   "entity": "dottor Lelli",
+   "property": "esperienza del mondo",
+   "value": "non è un ingenuo; sa la sua parte di mondo",
+   "when": "al tempo della narrazione",
+   "account": "narratore deduce"
+  },
+  {
+   "para": "c63p036",
+   "entity": "treno degli sposi",
+   "property": "posizione",
+   "value": "a Codogno, quasi a Piacenza",
+   "when": "il giorno della partenza",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c63p037",
+   "entity": "treno degli sposi",
+   "property": "posizione",
+   "value": "non ancora oltre Lodi",
+   "when": "il giorno della partenza",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c63p040",
+   "entity": "treno degli sposi",
+   "property": "posizione",
+   "value": "a metà strada tra Casalpusterlengo e Codogno",
+   "when": "il giorno della partenza",
+   "account": "orario letto da Evangelina"
+  },
+  {
+   "para": "c63p041",
+   "entity": "treno degli sposi",
+   "property": "posizione",
+   "value": "un po' più che a metà strada",
+   "when": "il giorno della partenza",
+   "account": "narratore corregge"
+  },
+  {
+   "para": "c63p042",
+   "entity": "treno degli sposi",
+   "property": "fermata",
+   "value": "Codogno",
+   "when": "il giorno della partenza",
+   "account": "story"
+  },
+  {
+   "para": "c63p042",
+   "entity": "orologio del narratore",
+   "property": "marca e aspetto",
+   "value": "Vacheron, con calotta d'argento annerita dagli anni",
+   "when": "al tempo della narrazione",
+   "account": "story"
+  },
+  {
+   "para": "c63p044",
+   "entity": "treno degli sposi",
+   "property": "ritardo",
+   "value": "due minuti",
+   "when": "il giorno della partenza",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c63p052",
+   "entity": "nastrino azzurro di Laurina",
+   "property": "luogo",
+   "value": "sulla specchiera; il narratore se lo mette in tasca",
+   "when": "il giorno della partenza",
+   "account": "story"
+  },
+  {
+   "para": "c63p060",
+   "entity": "Laurina e suo marito",
+   "property": "futuro",
+   "value": "saranno felici e avranno un figlio presto",
+   "when": "futuro",
+   "account": "mio suocero predice"
+  }
+ ]
+}

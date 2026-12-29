@@ -1,0 +1,932 @@
+{
+ "facts": [
+  {
+   "para": "c06p001",
+   "entity": "Baltasar, portero de Villamelón",
+   "property": "occupation",
+   "value": "portero del palacio de Villamelón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "Baltasar",
+   "property": "livery",
+   "value": "larga librea azul, con anchas franjas en bocamangas y cuello, cubierta de escudos heráldicos; aún sin vestir",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "Bruin, el oso de Noruega",
+   "property": "description",
+   "value": "oso de Noruega; mudo compañero de Baltasar, a quien este peina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "vestíbulo del palacio de Villamelón",
+   "property": "contents",
+   "value": "arcas florentinas, enormes sitiales antiguos y armaduras de brillante acero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "dos vidrios esmerilados de la mampara de cristales",
+   "property": "state",
+   "value": "rotos; ostentaban la cifra y corona de Villamelón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "don Joselito",
+   "property": "description",
+   "value": "diminuto; enano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "don Joselito",
+   "property": "activity",
+   "value": "frotaba con cáscara de limón las varillas que sujetaban la alfombra de la escalera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "invasión del palacio de Villamelón",
+   "property": "time",
+   "value": "26 de junio, las diez de la mañana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p002",
+   "entity": "jefe de orden público",
+   "property": "mission",
+   "value": "registrar el palacio de la condesa de Albornoz e incautar sus papeles, en nombre del gobernador",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p002",
+   "entity": "partida de la porra",
+   "property": "members",
+   "value": "media docena de guardias municipales, un alcalde de barrio y diez o doce hombres de mala catadura con garrotes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "behaviour",
+   "value": "levantada muy temprano, contra su costumbre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "Kate",
+   "property": "role",
+   "value": "doncella inglesa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "pinche de cocina",
+   "property": "action",
+   "value": "saltó la tapia del jardín para llevar la embajada de la condesa al marqués de Butrón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "Villamelón",
+   "property": "state",
+   "value": "al despertar, aterrado; se acurrucó en la cama y se dio por muerto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "carta imprudente de Villamelón",
+   "property": "effect",
+   "value": "causa de la repentina llegada de la policía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "Martínez, el buey Apis",
+   "property": "description",
+   "value": "colosal; se imagina conduciendo a Villamelón al Saladero",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "Villamelón",
+   "property": "excuse",
+   "value": "dice estar constipado y sudoroso, y que cogería un pasmo",
+   "when": "scene",
+   "account": "Villamelón tells Currita, as an excuse"
+  },
+  {
+   "para": "c06p005",
+   "entity": "Currita",
+   "property": "action",
+   "value": "rasgó en dos el mandato del gobernador tras leerlo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p005",
+   "entity": "Kate",
+   "property": "state",
+   "value": "lloraba desconsolada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p005",
+   "entity": "Miss Buteffull",
+   "property": "state",
+   "value": "se había puesto sombrero y guantes, como si esperase la orden de marchar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p005",
+   "entity": "Lilí y Paquito",
+   "property": "relation",
+   "value": "hijos de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p006",
+   "entity": "Fernandito (Villamelón)",
+   "property": "health",
+   "value": "muy afectado y nervioso, postrado en cama",
+   "when": "scene",
+   "account": "Currita says, lamenting"
+  },
+  {
+   "para": "c06p007",
+   "entity": "Pedro López",
+   "property": "role",
+   "value": "cronista de los salones elegantes; bolsillos del frac forrados de hule",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Leopoldina Pastor",
+   "property": "activity",
+   "value": "venía de Misa; hacía una novena en San Pascual por una apoplejía fulminante para don Salustiano de Olózaga",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Villamelón",
+   "property": "hunger",
+   "value": "en ayunas y con hambre; llamó en vano a los criados para su chocolate de cada día",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Villamelón",
+   "property": "location",
+   "value": "en un rincón del comedor, apoyado en un trinchero de roble",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Villamelón",
+   "property": "eating",
+   "value": "comiendo de pie una inmensa jícara de chocolate con picatostes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "comedor de Villamelón",
+   "property": "time",
+   "value": "las doce del mediodía",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p012",
+   "entity": "criados",
+   "property": "behaviour",
+   "value": "diseminados por la casa; no acudían a la llamada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p012",
+   "entity": "Villamelón",
+   "property": "action",
+   "value": "bajó por pasadizos y corredores hasta la cocina y comió en un rincón",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p013",
+   "entity": "Villamelón",
+   "property": "clothing",
+   "value": "bata con cortos faldones",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p015",
+   "entity": "maître d'hôtel y don Joselito",
+   "property": "action",
+   "value": "sirven un lunch improvisado y un pic-nic a la concurrencia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p001",
+   "entity": "marqués de Butrón (Robinsón)",
+   "property": "habit",
+   "value": "se tiñe cuidadosamente la barba",
+   "when": "habitual",
+   "account": "story"
+  },
+  {
+   "para": "c07p001",
+   "entity": "barba de Butrón",
+   "property": "color",
+   "value": "blanca por completo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p001",
+   "entity": "cabellera de Butrón",
+   "property": "color",
+   "value": "negra como las alas del cuervo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p002",
+   "entity": "marqués de Butrón",
+   "property": "action",
+   "value": "pidió un simón y corrió al palacio de la condesa con la barba sin teñir",
+   "when": "26 de junio, mañana",
+   "account": "story"
+  },
+  {
+   "para": "c07p002",
+   "entity": "polizontes de la puerta",
+   "property": "role",
+   "value": "guardaban la puerta según la consigna",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p003",
+   "entity": "Butrón",
+   "property": "address",
+   "value": "llama a Currita 'hija mía'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p003",
+   "entity": "Lilí y Paquito",
+   "property": "location",
+   "value": "se agarraban asustados a la falda de Miss Buteffull",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p004",
+   "entity": "Gorito Sardona",
+   "property": "action",
+   "value": "vio la barba desteñida de Butrón y lo comunicó a Carmen Tagle",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p005",
+   "entity": "Butrón",
+   "property": "state",
+   "value": "sudaba como un pato; la camisa no le llegaba al cuerpo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p010",
+   "entity": "Fernandito",
+   "property": "character",
+   "value": "imbécil",
+   "when": "scene",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p012",
+   "entity": "Martínez",
+   "property": "action",
+   "value": "engañó a Fernandito y comprometió atrozmente a Currita",
+   "when": "scene",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p017",
+   "entity": "Fernandito",
+   "property": "action",
+   "value": "escribió al ministro pidiendo para Currita el cargo de camarera, sin contar con ella",
+   "when": "before the scene",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p019",
+   "entity": "Currita",
+   "property": "claimed refusal",
+   "value": "se había negado al cargo de camarera; lo dijo en casa de Beatriz",
+   "when": "antes de ayer",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p019",
+   "entity": "Martínez",
+   "property": "claimed threat",
+   "value": "amenazó con una carta de Fernandito para restregársela por los hocicos",
+   "when": "ayer",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p023",
+   "entity": "Martínez",
+   "property": "asked",
+   "value": "pidió cinco mil duros y luego tres mil",
+   "when": "anoche",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p023",
+   "entity": "Currita",
+   "property": "claimed payment",
+   "value": "pagó tres mil duros por la carta",
+   "when": "anoche, a la una",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p023",
+   "entity": "Currita",
+   "property": "claimed pawn",
+   "value": "empeñó una porción de joyas para pagar",
+   "when": "reciente",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p028",
+   "entity": "carta de Fernandito al ministro",
+   "property": "fate",
+   "value": "rota por Currita y echada por el vertedero del baño",
+   "when": "26 de junio",
+   "account": "Currita tells Butrón"
+  },
+  {
+   "para": "c07p030",
+   "entity": "Currita",
+   "property": "character",
+   "value": "tramposa",
+   "when": "scene",
+   "account": "Butrón believes"
+  },
+  {
+   "para": "c07p034",
+   "entity": "Fernandito",
+   "property": "character",
+   "value": "imbécil; lo sabe todo el mundo",
+   "when": "scene",
+   "account": "Butrón tells Currita"
+  },
+  {
+   "para": "c07p039",
+   "entity": "Isabel Mazacán",
+   "property": "character",
+   "value": "chismosa; tiene envidia de Currita",
+   "when": "scene",
+   "account": "Currita says"
+  },
+  {
+   "para": "c07p047",
+   "entity": "don Pablo Solera",
+   "property": "role",
+   "value": "viejo empleado en la contaduría de la casa; presenció el registro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p048",
+   "entity": "registro de la casa",
+   "property": "duration",
+   "value": "dos horas enteras",
+   "when": "26 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c07p048",
+   "entity": "jefe de orden público",
+   "property": "action",
+   "value": "leyó todas las cartas y puso aparte los papeles sospechosos",
+   "when": "26 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c07p051",
+   "entity": "paquete de cartas",
+   "property": "description",
+   "value": "veinticinco cartas atadas con cinta de color de rosa",
+   "when": "26 de junio",
+   "account": "search receipt (inventory list)"
+  },
+  {
+   "para": "c07p052",
+   "entity": "señoras",
+   "property": "plan",
+   "value": "acudir a la Castellana con mantillas y peinetas de teja y flor de lis en la cabeza",
+   "when": "tarde siguiente",
+   "account": "Butrón plans"
+  },
+  {
+   "para": "c07p052",
+   "entity": "Butrón",
+   "property": "plan",
+   "value": "gran baile en honra de Currita la noche siguiente",
+   "when": "noche siguiente",
+   "account": "Butrón plans"
+  },
+  {
+   "para": "c07p052",
+   "entity": "caballeros",
+   "property": "plan",
+   "value": "lazo blanco y azul en el ojal del frac",
+   "when": "tarde siguiente",
+   "account": "Butrón plans"
+  },
+  {
+   "para": "c07p056",
+   "entity": "Gorito Sardona",
+   "property": "action",
+   "value": "canta 'Giusta é la guerra' de Meyerbeer en Los Hugonotes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p058",
+   "entity": "Villamelón",
+   "property": "location",
+   "value": "escondido tras cortinas, puertas y tapices; no se presentó",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p062",
+   "entity": "jefe de orden público",
+   "property": "action",
+   "value": "leyó tres o cuatro cartas y se las guardó con una risita",
+   "when": "26 de junio",
+   "account": "don Pablo tells Currita"
+  },
+  {
+   "para": "c07p064",
+   "entity": "arquita antigua",
+   "property": "location",
+   "value": "en el gabinete de la condesa; cajoncito con secreto",
+   "when": "scene",
+   "account": "don Pablo tells Currita"
+  },
+  {
+   "para": "c07p065",
+   "entity": "secrétaire del boudoir",
+   "property": "contents",
+   "value": "allí no había nada",
+   "when": "scene",
+   "account": "Currita says"
+  },
+  {
+   "para": "c07p066",
+   "entity": "arquilla",
+   "property": "description",
+   "value": "marquetería italiana del siglo XVI; ébano con incrustaciones de carey, plata, jaspes y bronces; fondo de terciopelo rojo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p068",
+   "entity": "cajoncito oculto de la arquilla",
+   "property": "location",
+   "value": "se abre con un resorte de bronce, en la parte de abajo",
+   "when": "scene",
+   "account": "don Pablo tells Currita"
+  },
+  {
+   "para": "c07p069",
+   "entity": "cajoncito oculto",
+   "property": "smell",
+   "value": "olor de violetas secas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p069",
+   "entity": "ramo de violetas",
+   "property": "location",
+   "value": "ramo marchito en el fondo del cajoncito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p069",
+   "entity": "Currita",
+   "property": "memory",
+   "value": "recuerda algo al ver el ramo de violetas: '¡Ya!'",
+   "when": "scene",
+   "account": "Currita remembers"
+  },
+  {
+   "para": "c08p001",
+   "entity": "altas esferas del Gobierno",
+   "property": "reaction",
+   "value": "sorpresa y disgusto por la visita de la policía",
+   "when": "26 de junio, dos de la tarde",
+   "account": "story"
+  },
+  {
+   "para": "c08p001",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "commitment",
+   "value": "compromisos con el Gobierno eran reales, como aseguró la condesa de Mazacán en casa de la duquesa de Bara",
+   "when": "dos días antes",
+   "account": "story"
+  },
+  {
+   "para": "c08p001",
+   "entity": "escena entre Currita y Martínez",
+   "property": "time",
+   "value": "cómico-dramática",
+   "when": "la víspera",
+   "account": "story"
+  },
+  {
+   "para": "c08p002",
+   "entity": "Currita",
+   "property": "motive",
+   "value": "resentida por la abdicación; decidió pasarse al enemigo",
+   "when": "antes de la escena",
+   "account": "narrator, on Currita's motive"
+  },
+  {
+   "para": "c08p002",
+   "entity": "nuevo monarca",
+   "property": "description",
+   "value": "joven y guapo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p002",
+   "entity": "Currita",
+   "property": "model",
+   "value": "quiere parecerse a mademoiselle de La Vallière y a la princesa de los Ursinos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p003",
+   "entity": "Villamelón",
+   "property": "stance",
+   "value": "encastillado en su honor; quería vivir y morir fiel a la dinastía caída",
+   "when": "before being persuaded",
+   "account": "story"
+  },
+  {
+   "para": "c08p003",
+   "entity": "Currita",
+   "property": "conditions",
+   "value": "aumento de sueldo para ella y Secretaría particular de don Amadeo para Juanito Velarde",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p003",
+   "entity": "Juanito Velarde",
+   "property": "role",
+   "value": "adorado amigo que privaba",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p003",
+   "entity": "Martínez y ministro de Ultramar",
+   "property": "role",
+   "value": "personajes que Currita había atraído a su casa desde mucho antes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p004",
+   "entity": "Villamelón",
+   "property": "blunder",
+   "value": "dejó escapar la carta dirigida al ministro por faltar a una cita con cierta viuda",
+   "when": "26 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c08p004",
+   "entity": "Currita",
+   "property": "instruction to Villamelón",
+   "value": "no soltar prenda por escrito en el negocio",
+   "when": "previo",
+   "account": "story"
+  },
+  {
+   "para": "c08p005",
+   "entity": "carta de la reina Isabel",
+   "property": "effect",
+   "value": "desbarató todo lo hecho",
+   "when": "after the letter arrived",
+   "account": "story"
+  },
+  {
+   "para": "c08p005",
+   "entity": "Currita",
+   "property": "action",
+   "value": "escribió un anónimo al gobernador denunciando a la condesa y a Butrón de complot",
+   "when": "after the queen's letter",
+   "account": "story"
+  },
+  {
+   "para": "c08p005",
+   "entity": "Isabel Mazacán",
+   "property": "role",
+   "value": "atizaba los rumores",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p005",
+   "entity": "gobernador",
+   "property": "claim",
+   "value": "le consta una conspiración alfonsina dirigida por Butrón; la condesa es una trapisondista",
+   "when": "scene",
+   "account": "governor claims, to Martínez"
+  },
+  {
+   "para": "c08p007",
+   "entity": "Martínez",
+   "property": "report",
+   "value": "contó al gobernador la escena de la carta arrojada al fuego ante el ministro",
+   "when": "scene",
+   "account": "Martínez tells the governor"
+  },
+  {
+   "para": "c08p007",
+   "entity": "Currita",
+   "property": "request",
+   "value": "pidió diez mil duros de sueldo para sí",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p008",
+   "entity": "plieguecillo de esquela",
+   "property": "description",
+   "value": "con el timbre de la condesa de Albornoz; letrero '¡Qué animal tan hermoso es el hombre!' en letras diversas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p008",
+   "entity": "letra del plieguecillo",
+   "property": "match",
+   "value": "es la misma letra que el anónimo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p011",
+   "entity": "paquete de las veinticinco cartas",
+   "property": "found by",
+   "value": "el gobernador lo encontró entre los papeles",
+   "when": "26 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c08p012",
+   "entity": "Currita",
+   "property": "precaution",
+   "value": "hizo un escrutinio de sus papeles la noche anterior",
+   "when": "la noche anterior",
+   "account": "story"
+  },
+  {
+   "para": "c08p012",
+   "entity": "cajoncito oculto de la arquilla",
+   "property": "forgotten",
+   "value": "contenía desde hacía más de tres años un paquete de cartas",
+   "when": "más de tres años",
+   "account": "story"
+  },
+  {
+   "para": "c08p012",
+   "entity": "paquete de cartas",
+   "property": "author",
+   "value": "de un capitán de artillería, andaluz, de gran familia",
+   "when": "más de tres años",
+   "account": "story"
+  },
+  {
+   "para": "c08p012",
+   "entity": "capitán de artillería",
+   "property": "role",
+   "value": "había antecedido a Juanito Velarde en el puesto de confianza",
+   "when": "pasado",
+   "account": "story"
+  },
+  {
+   "para": "c08p012",
+   "entity": "carta de la reina Isabel",
+   "property": "placement",
+   "value": "quedó tan visible que el jefe de orden público la encontró",
+   "when": "26 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c08p014",
+   "entity": "Martínez",
+   "property": "claim",
+   "value": "todo Madrid sabe o supone que esas cartas existen o han existido",
+   "when": "scene",
+   "account": "Martínez tells the governor"
+  },
+  {
+   "para": "c08p018",
+   "entity": "cartas",
+   "property": "destination",
+   "value": "se enviarán al marido, Villamelón",
+   "when": "scene",
+   "account": "Martínez's proposal"
+  },
+  {
+   "para": "c08p020",
+   "entity": "gobernador",
+   "property": "letter",
+   "value": "escribe a Villamelón con excusas, devolución de papeles y petición de repasar las veinticinco cartas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p021",
+   "entity": "García Gómez",
+   "property": "role",
+   "value": "ministro; dandy del gabinete progresista",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p021",
+   "entity": "manifestación de mantillas y peinetas",
+   "property": "information",
+   "value": "orden del día dada por Butrón en casa de Currita",
+   "when": "26 de junio",
+   "account": "Isabel Mazacán tells García Gómez"
+  },
+  {
+   "para": "c08p021",
+   "entity": "manifestación de mantillas y peinetas",
+   "property": "place",
+   "value": "Fuente Castellana, esa tarde",
+   "when": "26 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c08p025",
+   "entity": "Claudio Molinos",
+   "property": "role",
+   "value": "bribón consumado; galeoto del Gobierno; reclutador y generalísimo de la partida de la porra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p026",
+   "entity": "Retiro y Parque",
+   "property": "state",
+   "value": "sin un solo carruaje a las seis y media de la tarde",
+   "when": "26 de junio, 18:30",
+   "account": "story"
+  },
+  {
+   "para": "c08p028",
+   "entity": "landó de Binder de Currita",
+   "property": "description",
+   "value": "capotas de chagrín caídas; dos bayos oscuros steppers; cochero Tom Sickles",
+   "when": "26 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c08p028",
+   "entity": "Currita",
+   "property": "clothing",
+   "value": "traje amarillo con mantilla negra",
+   "when": "26 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c08p028",
+   "entity": "marquesa de Valdivieso",
+   "property": "relation",
+   "value": "amiga y prima de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p028",
+   "entity": "marquesa de Valdivieso",
+   "property": "clothing",
+   "value": "traje rojo con mantilla blanca",
+   "when": "26 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c08p029",
+   "entity": "Isabel Mazacán",
+   "property": "companion",
+   "value": "va con Leopoldina Pastor en un milord",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p029",
+   "entity": "señora de López Moreno",
+   "property": "companion",
+   "value": "va con su hija Lucy, de azul con mantilla blanca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p029",
+   "entity": "carretela de López Moreno",
+   "property": "crew",
+   "value": "cochero y lacayo con sombrero calañés",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p030",
+   "entity": "landó a la Daumont",
+   "property": "occupants",
+   "value": "dos mujerzuelas vestidas de encarnado y un rufián con sombrero de copa y patillas postizas",
+   "when": "26 de junio, tarde",
+   "account": "story"
+  },
+  {
+   "para": "c08p031",
+   "entity": "nota 8 (escena del landó)",
+   "property": "historical status",
+   "value": "histórico todo",
+   "when": "scene",
+   "account": "story (author's note)"
+  },
+  {
+   "para": "c08p032",
+   "entity": "Martínez",
+   "property": "location",
+   "value": "desde una ventana del hotelito escondido presenció la escena",
+   "when": "26 de junio",
+   "account": "rumour (Díjose luego)"
+  },
+  {
+   "para": "c08p034",
+   "entity": "guardias de orden público",
+   "property": "action",
+   "value": "intervinieron en favor de las mujerzuelas",
+   "when": "26 de junio",
+   "account": "story"
+  },
+  {
+   "para": "c08p035",
+   "entity": "Currita",
+   "property": "action",
+   "value": "quedó en su coche cuando huyeron los demás",
+   "when": "26 de junio",
+   "account": "story"
+  }
+ ]
+}

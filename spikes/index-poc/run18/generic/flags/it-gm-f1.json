@@ -1,0 +1,60 @@
+{
+ "flags": [
+  {
+   "a": "c46p005",
+   "b": "c49p004",
+   "what": "Angela's hair: blonde vs ebony black, both story",
+   "sure": true,
+   "group": "angela"
+  },
+  {
+   "a": "c43p021",
+   "b": "c49p004",
+   "what": "Angela's hair: silk-and-gold (narrator) vs ebony black",
+   "sure": true,
+   "group": "angela"
+  },
+  {
+   "a": "c46p006",
+   "b": "c49p003",
+   "what": "Angela taller than Augusto by two fingers vs four fingers (growth over the months possible)",
+   "sure": false,
+   "group": "angela"
+  },
+  {
+   "a": "c49p019",
+   "b": "c69p005",
+   "what": "Angela set free by Augusto: the narrator did not hear the words and only guesses them, later remembers the speech word for word",
+   "sure": false,
+   "group": "angela"
+  },
+  {
+   "a": "c20p002",
+   "b": "c33p013",
+   "what": "Augusto's wet nurse: at Musocco (story) vs at Rho (remembered by Evangelina/narrator)",
+   "sure": true,
+   "group": "augusto"
+  },
+  {
+   "a": "c66p080",
+   "b": "c67p007",
+   "what": "Augusto in Naples: parents had written that grandfather was unwell vs they had written him nothing",
+   "sure": true,
+   "group": "augusto"
+  },
+  {
+   "a": "c66p081",
+   "b": "c67p007",
+   "what": "Parents wrote Augusto about grandfather's illness (Laurina tells grandfather, narrator present) vs narrator: they wrote nothing (may be a kind lie by Laurina)",
+   "sure": false,
+   "group": "augusto"
+  },
+  {
+   "a": "c20p022",
+   "b": "c33p006",
+   "what": "Narrator remembers Augusto falling ill while at nurse; no earlier row shows such an illness",
+   "sure": false,
+   "group": "augusto"
+  }
+ ]
+}

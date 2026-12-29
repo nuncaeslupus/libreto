@@ -1,0 +1,780 @@
+{
+ "facts": [
+  {
+   "para": "c01p001",
+   "entity": "epigraph",
+   "property": "source quoted",
+   "value": "Shakespeare, Hamlet",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c01p001",
+   "entity": "epigraph (c01p001)",
+   "property": "translation",
+   "value": "Hay algo en Dinamarca que huele a podrido.",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c01p003",
+   "entity": "colegio",
+   "property": "location",
+   "value": "on the edge of Madrid, among barren plains, near the court",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p003",
+   "entity": "colegio",
+   "property": "towers",
+   "value": "two small towers (dos torrecillas)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p003",
+   "entity": "colegio",
+   "property": "garden",
+   "value": "green garden with lilacs and lilies in an arid plain",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p003",
+   "entity": "Madrid",
+   "property": "season of the scene",
+   "value": "first days of June",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p004",
+   "entity": "colegio",
+   "property": "event",
+   "value": "end of the school year; prizes already distributed",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "colegio",
+   "property": "number of pupils",
+   "value": "one hundred pupils (los cien alumnos)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "colegio pupils",
+   "property": "uniform",
+   "value": "blue and silver",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "colegio",
+   "property": "patron image",
+   "value": "painting of the Dolorosa, Nuestra Señora del Recuerdo, school's patron",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p005",
+   "entity": "cardenal arzobispo de Toledo",
+   "property": "role at the act",
+   "value": "presides the act, under a rich canopy",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "rector",
+   "property": "description",
+   "value": "elderly religious, honour and glory of his Order",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "rector",
+   "property": "speech",
+   "value": "could not finish his brief speech; tears cut his words",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p006",
+   "entity": "orchestra",
+   "property": "piece played",
+   "value": "overture of Semíramis",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p008",
+   "entity": "pupils",
+   "property": "applause",
+   "value": "from about two hundred little hands",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p009",
+   "entity": "niño pequeñito",
+   "property": "age",
+   "value": "eight years old",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p009",
+   "entity": "niño pequeñito",
+   "property": "action",
+   "value": "climbed the steps of the stage and sent a kiss to his mother with the diploma",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p010",
+   "entity": "Paquito Luján",
+   "property": "appearance",
+   "value": "blond and white-skinned, with long blond hair cut in front like a 15th-century page",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p010",
+   "entity": "Paquito Luján",
+   "property": "manner",
+   "value": "aristocratic, delicate; compared to a Fra Angélico angel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p010",
+   "entity": "Paquito Luján",
+   "property": "resemblance",
+   "value": "like the prince Richard in Millais's Los hijos de Eduardo",
+   "when": "scene",
+   "account": "narrator comparison"
+  },
+  {
+   "para": "c01p011",
+   "entity": "Paquito Luján",
+   "property": "eyes",
+   "value": "large blue eyes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p014",
+   "entity": "poem Dulcísimo recuerdo de mi vida",
+   "property": "author",
+   "value": "padre Alarcón",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c01p014",
+   "entity": "poem Dulcísimo recuerdo de mi vida",
+   "property": "note",
+   "value": "read at a similar solemnity",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c01p021",
+   "entity": "anciano general",
+   "property": "relation",
+   "value": "grandfather of a pupil of the school",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p021",
+   "entity": "anciano general",
+   "property": "reaction",
+   "value": "shouted 'Sí! Sí!' from afar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p028",
+   "entity": "Paquito Luján",
+   "property": "award reception",
+   "value": "declaimed the verses and was left alone, without father or mother to embrace him",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p028",
+   "entity": "Paquito Luján's trunk (mundo)",
+   "property": "initials",
+   "value": "F. L. on the lid",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p028",
+   "entity": "Paquito Luján",
+   "property": "state",
+   "value": "sat alone with his prizes, head low, cap in hand, crying silently",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p029",
+   "entity": "chiquillo gordinflón (Calixto)",
+   "property": "prize",
+   "value": "won only a gymnastics prize",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p029",
+   "entity": "señora gorda, de aspecto bondadoso",
+   "property": "description",
+   "value": "stout, kind-looking; Calixto's mother",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p032",
+   "entity": "Paquito Luján",
+   "property": "prizes won",
+   "value": "five prizes and two 'excelencias'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p040",
+   "entity": "Paquito Luján",
+   "property": "mother's absence",
+   "value": "his mother did not come to the school (Mi mamá no ha venido)",
+   "when": "scene",
+   "account": "Paquito tells the lady"
+  },
+  {
+   "para": "c01p041",
+   "entity": "Paquito Luján",
+   "property": "mother's name",
+   "value": "La condesa de Albornoz",
+   "when": "scene",
+   "account": "Paquito tells the lady"
+  },
+  {
+   "para": "c01p043",
+   "entity": "condesa de Albornoz",
+   "property": "reputation",
+   "value": "scandalizing Madrid as she usually does",
+   "when": "scene",
+   "account": "Calixto's mother says"
+  },
+  {
+   "para": "c01p043",
+   "entity": "condesa de Albornoz",
+   "property": "attitude toward son",
+   "value": "an 'pícara madre' who lets her son cry",
+   "when": "scene",
+   "account": "Calixto's mother says"
+  },
+  {
+   "para": "c01p049",
+   "entity": "niño que recita (Paquito)",
+   "property": "full name",
+   "value": "Paquito Luján",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p050",
+   "entity": "Calixto's mother",
+   "property": "gift",
+   "value": "offers two boxes of sweets to Paquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p053",
+   "entity": "Paquito Luján",
+   "property": "sibling",
+   "value": "has a sister or brother named Lilí",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p055",
+   "entity": "lacayo",
+   "property": "livery",
+   "value": "long olive-green livery, count's crowns on buttons, top hat with cockade",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p055",
+   "entity": "coche",
+   "property": "status",
+   "value": "waiting for Paquito",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p056",
+   "entity": "padre rector",
+   "property": "action",
+   "value": "stopped Paquito at the garden gate and spoke softly in his ear",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c01p062",
+   "entity": "Madrid",
+   "property": "description",
+   "value": "seen as 'la gran charca' from the road",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p001",
+   "entity": "duquesa de Bara",
+   "property": "condition",
+   "value": "lying on a chaise-longue, complaining of a migraine, smoking a cigar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p001",
+   "entity": "duquesa de Bara",
+   "property": "garment",
+   "value": "silk matinée with silk delantillo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p003",
+   "entity": "Carmen Tagle",
+   "property": "action",
+   "value": "drinking whisky",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p004",
+   "entity": "whisky, tea, brioches, sandwiches",
+   "property": "container",
+   "value": "Bohemian crystal flask",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "señora de López Moreno (Ramona)",
+   "property": "description",
+   "value": "fat, majestic, a banker (banquera)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "Lucy",
+   "property": "relation",
+   "value": "daughter of the señora de López Moreno, just out of school",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p005",
+   "entity": "Angelito Castropardo",
+   "property": "status",
+   "value": "a grande de España",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p006",
+   "entity": "López Moreno's husband",
+   "property": "debt",
+   "value": "holds mortgages on the duquesa de Bara's estates of over two million",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p007",
+   "entity": "Leopoldina Pastor",
+   "property": "description",
+   "value": "spinster over forty, handsome, very learned",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p007",
+   "entity": "don Casimiro Pantojas",
+   "property": "status",
+   "value": "former director of Public Instruction, académico de la Lengua, celebrated writer",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p007",
+   "entity": "tranvía del barrio de Salamanca",
+   "property": "event",
+   "value": "inaugurated that week",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p008",
+   "entity": "don Salustiano Olózaga",
+   "property": "status",
+   "value": "académico de la Lengua",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "marqués de Butrón",
+   "property": "former post",
+   "value": "minister plenipotentiary before the gloriosa, gourmet after it",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "marqués de Butrón",
+   "property": "appearance",
+   "value": "extremely hairy; the queen Isabel called him Robinsón Crusoe",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p010",
+   "entity": "Fernando Gallarta and Gorito Sardona",
+   "property": "status",
+   "value": "gomosos of the Veloz club",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p015",
+   "entity": "García Gómez",
+   "property": "status",
+   "value": "a current minister, very young and very handsome",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p015",
+   "entity": "María Valdivieso and Paco Vélez",
+   "property": "location",
+   "value": "hidden behind a red velvet easel, arguing for half an hour",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p019",
+   "entity": "Lucy",
+   "property": "belief",
+   "value": "asks if Paco Vélez is María Valdivieso's husband",
+   "when": "scene",
+   "account": "Lucy asks Castropardo"
+  },
+  {
+   "para": "c02p023",
+   "entity": "Amadeo de Saboya and María Victoria",
+   "property": "location",
+   "value": "shut in the palace of the Plaza de Oriente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p023",
+   "entity": "duquesa de Bara",
+   "property": "opinion of the court",
+   "value": "surrounded by cabos furrieles and tenderos acomodados",
+   "when": "scene",
+   "account": "duquesa de Bara's view"
+  },
+  {
+   "para": "c02p023",
+   "entity": "flor de lis",
+   "property": "meaning",
+   "value": "emblem of the Restauración, worn in headdresses",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "rey (don Amadeo)",
+   "property": "state",
+   "value": "isolated, looking toward the frontier, awaiting reply to his 3 April speech, none by 21 June",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "ministerio de Santa Rita",
+   "property": "fact",
+   "value": "a ministry called 'de Santa Rita'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "18 June riot",
+   "property": "event",
+   "value": "populace stoned windows and street lamps",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "Paco Vélez",
+   "property": "action",
+   "value": "among the gomosos who paid three saboyanitos to interrupt the theatre performance",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p024",
+   "entity": "El Príncipe Lila",
+   "property": "fact",
+   "value": "satire naming the king 'Macarroni I'",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p027",
+   "entity": "marqués de Butrón",
+   "property": "prediction",
+   "value": "warns of a 'noventa y tres' with all its horrors",
+   "when": "scene",
+   "account": "Butrón predicts"
+  },
+  {
+   "para": "c02p029",
+   "entity": "duquesa de Bara",
+   "property": "claim",
+   "value": "saw in London, at madame Toussaud's, the guillotine used for Louis XVI",
+   "when": "scene",
+   "account": "duquesa says"
+  },
+  {
+   "para": "c02p032",
+   "entity": "don Casimiro Pantojas (spelled 'Panojas' once)",
+   "property": "nickname",
+   "value": "el Ciclón Literario",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p032",
+   "entity": "don Casimiro Pantojas",
+   "property": "habit",
+   "value": "breaks objects absentmindedly, e.g. a porcelain rabbit's tail",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p033",
+   "entity": "Isabel Mazacán",
+   "property": "description",
+   "value": "Diana-like huntress walk; too noble for a cocotte and too bold for a grande dame",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p036",
+   "entity": "camarera mayor de Palacio",
+   "property": "appointment",
+   "value": "Isabel Mazacán announces it has been named",
+   "when": "scene",
+   "account": "Isabel Mazacán announces"
+  },
+  {
+   "para": "c02p040",
+   "entity": "camarera mayor de Palacio",
+   "property": "requirement",
+   "value": "requires the grandeza de España; vacant post",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p040",
+   "entity": "reina María Victoria",
+   "property": "fact",
+   "value": "the post had been left vacant to snub her",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p047",
+   "entity": "Curra Albornoz",
+   "property": "status",
+   "value": "grande de España",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p051",
+   "entity": "Curra Albornoz",
+   "property": "status",
+   "value": "grande de la corte, 'y de la cepa'",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p056",
+   "entity": "Curra Albornoz",
+   "property": "appointment claim",
+   "value": "is the new camarera mayor",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p064",
+   "entity": "García Gómez",
+   "property": "source",
+   "value": "told Isabel Mazacán about the appointment",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p068",
+   "entity": "Curra Albornoz",
+   "property": "abdication event",
+   "value": "was in Paris at the queen's abdication and was not invited to the ceremony",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p068",
+   "entity": "Villamelón",
+   "property": "fact",
+   "value": "Curra's husband; let the slight slip at Camponegro's house",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p068",
+   "entity": "Curra Albornoz",
+   "property": "request",
+   "value": "requested the post herself",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p070",
+   "entity": "camarera mayor post",
+   "property": "salary",
+   "value": "six thousand duros a year",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p071",
+   "entity": "Palace salaries",
+   "property": "maximum",
+   "value": "no Palace salary exceeded three thousand duros",
+   "when": "scene",
+   "account": "duquesa de Bara says"
+  },
+  {
+   "para": "c02p072",
+   "entity": "Curra Albornoz",
+   "property": "additional post",
+   "value": "also holds the private secretariat of don Amadeo",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p074",
+   "entity": "Juanito Velarde",
+   "property": "status",
+   "value": "now the king's intimate counsellor",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p078",
+   "entity": "Curra Albornoz's lover",
+   "property": "fact",
+   "value": "the friend Villamelón walks with",
+   "when": "scene",
+   "account": "Isabel Mazacán says"
+  },
+  {
+   "para": "c02p086",
+   "entity": "marqués de Butrón",
+   "property": "witness",
+   "value": "was present at the abdication",
+   "when": "scene",
+   "account": "Butrón says"
+  },
+  {
+   "para": "c02p086",
+   "entity": "Curra Albornoz",
+   "property": "resentment",
+   "value": "resented the abdication slight; Butrón wrote to the queen to make amends",
+   "when": "scene",
+   "account": "Butrón says"
+  },
+  {
+   "para": "c02p086",
+   "entity": "Pepe Cerneta",
+   "property": "source",
+   "value": "told Butrón about the abdication",
+   "when": "scene",
+   "account": "Butrón says"
+  },
+  {
+   "para": "c02p088",
+   "entity": "reina María Victoria",
+   "property": "reply",
+   "value": "would invite Curra to the first communion of 'nuestro príncipe' in Rome",
+   "when": "scene",
+   "account": "Butrón says the queen replied"
+  },
+  {
+   "para": "c02p093",
+   "entity": "Curra Albornoz",
+   "property": "role",
+   "value": "member of the Junta de Damas; visiting the Inclusa children today",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p101",
+   "entity": "Curra Albornoz (dama pequeñita)",
+   "property": "appearance",
+   "value": "very small, thin, high heels, red hair, freckled face, pale grey eyes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p102",
+   "entity": "Leopoldina Pastor",
+   "property": "action",
+   "value": "plays the Erard piano, the hymn of María Victoria",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p102",
+   "entity": "Gorito Sardona",
+   "property": "action",
+   "value": "bows with a silver tray as a hat, in the king's manner",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c02p103",
+   "entity": "Currita",
+   "property": "description",
+   "value": "timid, ingenuous schoolgirl air",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

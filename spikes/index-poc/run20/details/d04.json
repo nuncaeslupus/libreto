@@ -1,0 +1,1292 @@
+{
+ "details": [
+  {
+   "para": "c10p003",
+   "kind": "thing",
+   "subject": "cristales de la mampara",
+   "attribute": "state",
+   "value": "dos rotos; Villamelón ordena que no se compongan"
+  },
+  {
+   "para": "c10p003",
+   "kind": "thing",
+   "subject": "cristales de la casa de Wellington",
+   "attribute": "state",
+   "value": "rotos por el pueblo de Londres y nunca repuestos"
+  },
+  {
+   "para": "c10p004",
+   "kind": "thing",
+   "subject": "periódico La España con Honra",
+   "attribute": "kind",
+   "value": "periódico"
+  },
+  {
+   "para": "c10p004",
+   "kind": "saw",
+   "subject": "Currita",
+   "attribute": "reads",
+   "value": "en los periódicos la coletilla de La España con Honra"
+  },
+  {
+   "para": "c10p007",
+   "kind": "place",
+   "subject": "Velarde y Currita",
+   "attribute": "stays",
+   "value": "boudoir de Currita, hasta bien entrada la noche"
+  },
+  {
+   "para": "c10p008",
+   "kind": "place",
+   "subject": "almuerzo que encargará Currita",
+   "attribute": "place",
+   "value": "Fornos"
+  },
+  {
+   "para": "c10p008",
+   "kind": "thing",
+   "subject": "almuerzo en Fornos",
+   "attribute": "dish",
+   "value": "écrevisses à la Bordelaise"
+  },
+  {
+   "para": "c10p010",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "travels to",
+   "value": "palacio de Villamelón, a pie por las calles"
+  },
+  {
+   "para": "c10p010",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "stays",
+   "value": "Plaza de Oriente, en un banco frente al palacio"
+  },
+  {
+   "para": "c10p010",
+   "kind": "thing",
+   "subject": "banco de la Plaza de Oriente",
+   "attribute": "place",
+   "value": "frente al palacio"
+  },
+  {
+   "para": "c10p011",
+   "kind": "thing",
+   "subject": "centinelas de las garitas del palacio",
+   "attribute": "holds",
+   "value": "armas al brazo, a la puerta de sus garitas"
+  },
+  {
+   "para": "c10p011",
+   "kind": "place",
+   "subject": "chorro de luz de la puerta del príncipe",
+   "attribute": "place",
+   "value": "palacio, jardines"
+  },
+  {
+   "para": "c10p013",
+   "kind": "holder",
+   "subject": "Velarde",
+   "attribute": "holds",
+   "value": "su elegante roten con puño de malaquita"
+  },
+  {
+   "para": "c10p013",
+   "kind": "thing",
+   "subject": "roten de Velarde",
+   "attribute": "handle",
+   "value": "puño de malaquita"
+  },
+  {
+   "para": "c10p016",
+   "kind": "habit",
+   "subject": "Juanito Velarde",
+   "attribute": "favourite dish",
+   "value": "écrevisses à la Bordelaise"
+  },
+  {
+   "para": "c10p017",
+   "kind": "holder",
+   "subject": "Juanito Velarde",
+   "attribute": "inheritance from province",
+   "value": "un árbol, una teja y una armadura"
+  },
+  {
+   "para": "c10p017",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "comes from",
+   "value": "su provincia"
+  },
+  {
+   "para": "c10p017",
+   "kind": "habit",
+   "subject": "Juanito Velarde",
+   "attribute": "prefers",
+   "value": "la vida aparatosa del palaciego a la vida activa del político"
+  },
+  {
+   "para": "c10p017",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "enters",
+   "value": "todos los salones de la corte"
+  },
+  {
+   "para": "c10p021",
+   "kind": "thing",
+   "subject": "aguaducho",
+   "attribute": "place",
+   "value": "a la espalda de Velarde, en la calle"
+  },
+  {
+   "para": "c10p021",
+   "kind": "thing",
+   "subject": "mesilla de hierro",
+   "attribute": "material",
+   "value": "hierro"
+  },
+  {
+   "para": "c10p021",
+   "kind": "thing",
+   "subject": "vaso de horchata helada de chufas",
+   "attribute": "content",
+   "value": "horchata helada de chufas, en medio de la mesilla"
+  },
+  {
+   "para": "c10p021",
+   "kind": "holder",
+   "subject": "muchachote",
+   "attribute": "holds",
+   "value": "cuchara metida en el vaso de horchata"
+  },
+  {
+   "para": "c10p021",
+   "kind": "relation",
+   "subject": "muchachote",
+   "attribute": "son of",
+   "value": "la vieja que era sin duda su madre"
+  },
+  {
+   "para": "c10p022",
+   "kind": "relation",
+   "subject": "Juanito Velarde",
+   "attribute": "eldest son of",
+   "value": "su madre"
+  },
+  {
+   "para": "c10p022",
+   "kind": "relation",
+   "subject": "hermanos pequeñitos de Velarde",
+   "attribute": "brother of",
+   "value": "Juanito Velarde"
+  },
+  {
+   "para": "c10p023",
+   "kind": "relation",
+   "subject": "Juanito Velarde",
+   "attribute": "father",
+   "value": "muerto; murió como un santo"
+  },
+  {
+   "para": "c10p024",
+   "kind": "holder",
+   "subject": "madre de Velarde",
+   "attribute": "state",
+   "value": "a medio vestir, descalza, por el pasillo de la cerradura"
+  },
+  {
+   "para": "c10p024",
+   "kind": "thing",
+   "subject": "llave",
+   "attribute": "place",
+   "value": "en la cerradura de la puerta del cuarto de Velarde"
+  },
+  {
+   "para": "c10p024",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "stays",
+   "value": "su cuarto, cerrando las maletas"
+  },
+  {
+   "para": "c10p026",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "travels to",
+   "value": "se va mañana"
+  },
+  {
+   "para": "c10p029",
+   "kind": "saw",
+   "subject": "madre de Velarde",
+   "attribute": "absent",
+   "value": "tres años sin verla"
+  },
+  {
+   "para": "c10p029",
+   "kind": "habit",
+   "subject": "Juanito Velarde",
+   "attribute": "writes to his mother",
+   "value": "no escribía desde hacía cerca de dos meses"
+  },
+  {
+   "para": "c10p030",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "travels to",
+   "value": "su casa, a grandes pasos"
+  },
+  {
+   "para": "c10p032",
+   "kind": "place",
+   "subject": "Velarde",
+   "attribute": "walks",
+   "value": "mitad de la calle del Arenal"
+  },
+  {
+   "para": "c10p034",
+   "kind": "holder",
+   "subject": "Juanito Velarde",
+   "attribute": "holds",
+   "value": "billete entero de lotería (compra un décimo)"
+  },
+  {
+   "para": "c10p034",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "lives in",
+   "value": "calle del Príncipe, al final de la calle, su casa"
+  },
+  {
+   "para": "c10p034",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "stays",
+   "value": "su cuarto, donde se encierra dos horas a escribir"
+  },
+  {
+   "para": "c10p034",
+   "kind": "thing",
+   "subject": "escritorio de Velarde",
+   "attribute": "contains",
+   "value": "cuadrito con la estampa de la Virgen de Regla"
+  },
+  {
+   "para": "c10p034",
+   "kind": "thing",
+   "subject": "estampa de la Virgen de Regla",
+   "attribute": "framing",
+   "value": "cuadrito"
+  },
+  {
+   "para": "c10p034",
+   "kind": "holder",
+   "subject": "estampa de la Virgen de Regla",
+   "attribute": "given by",
+   "value": "madre de Velarde, el día de su marcha"
+  },
+  {
+   "para": "c10p034",
+   "kind": "thing",
+   "subject": "tintero de Velarde",
+   "attribute": "holds",
+   "value": "estampa de la Virgen de Regla apoyada"
+  },
+  {
+   "para": "c10p036",
+   "kind": "relation",
+   "subject": "Enrique y Pedro",
+   "attribute": "brother of",
+   "value": "Juanito Velarde"
+  },
+  {
+   "para": "c10p036",
+   "kind": "relation",
+   "subject": "Luisito, el chiquitín",
+   "attribute": "brother of",
+   "value": "Juanito Velarde; su niño querido, su ojito derecho"
+  },
+  {
+   "para": "c10p036",
+   "kind": "place",
+   "subject": "Enrique y Pedro",
+   "attribute": "travels to",
+   "value": "Madrid, con Velarde"
+  },
+  {
+   "para": "c10p036",
+   "kind": "place",
+   "subject": "Luisito, el chiquitín",
+   "attribute": "stays",
+   "value": "Madrid, hasta graduarse de bachiller"
+  },
+  {
+   "para": "c10p036",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "travels to",
+   "value": "casa de su madre, agosto hasta el 8 de septiembre"
+  },
+  {
+   "para": "c10p038",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "stays",
+   "value": "baile del marqués de Butrón, la noche anterior"
+  },
+  {
+   "para": "c10p038",
+   "kind": "holder",
+   "subject": "Juanito Velarde",
+   "attribute": "sends",
+   "value": "carta echada al correo por él mismo"
+  },
+  {
+   "para": "c10p038",
+   "kind": "place",
+   "subject": "santuario de la Virgen de Regla",
+   "attribute": "place",
+   "value": "encaramado sobre un peñasco, dominando el mar"
+  },
+  {
+   "para": "c10p039",
+   "kind": "thing",
+   "subject": "cartel de toros",
+   "attribute": "place",
+   "value": "esquina de la casa de Alcañices"
+  },
+  {
+   "para": "c10p039",
+   "kind": "place",
+   "subject": "Retiro",
+   "attribute": "place",
+   "value": "verja que abre un guardia"
+  },
+  {
+   "para": "c10p039",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "travels to",
+   "value": "en coche, a la entrada de una inmensa alameda"
+  },
+  {
+   "para": "c10p039",
+   "kind": "holder",
+   "subject": "Juanito Velarde",
+   "attribute": "holds",
+   "value": "una pistola"
+  },
+  {
+   "para": "c10p039",
+   "kind": "holder",
+   "subject": "hombrecillo de patillas ralas y gafas de oro",
+   "attribute": "holds",
+   "value": "otra pistola"
+  },
+  {
+   "para": "c11p001",
+   "kind": "place",
+   "subject": "Currita (condesa de Albornoz)",
+   "attribute": "lives in",
+   "value": "casa de la Albornoz, Madrid"
+  },
+  {
+   "para": "c11p001",
+   "kind": "saw",
+   "subject": "Currita",
+   "attribute": "told",
+   "value": "muerte de Velarde, por la condesa de Mazacán"
+  },
+  {
+   "para": "c11p002",
+   "kind": "relation",
+   "subject": "madre de Velarde",
+   "attribute": "son is",
+   "value": "Juanito Velarde, su único amparo"
+  },
+  {
+   "para": "c11p014",
+   "kind": "thing",
+   "subject": "guantes de la Mazacán",
+   "attribute": "state",
+   "value": "rotos, de apretar los puños"
+  },
+  {
+   "para": "c11p015",
+   "kind": "holder",
+   "subject": "Juanito Velarde",
+   "attribute": "holds",
+   "value": "porción de cartas de Currita"
+  },
+  {
+   "para": "c11p015",
+   "kind": "holder",
+   "subject": "Kate, doncella de Currita",
+   "attribute": "gives to Currita",
+   "value": "todas las cartas"
+  },
+  {
+   "para": "c11p015",
+   "kind": "place",
+   "subject": "Kate",
+   "attribute": "travels to",
+   "value": "en coche, una hora"
+  },
+  {
+   "para": "c11p015",
+   "kind": "thing",
+   "subject": "billete de la lotería",
+   "attribute": "holder",
+   "value": "comprado por Velarde la noche anterior; llega por equivocación entre las cartas de Currita"
+  },
+  {
+   "para": "c11p015",
+   "kind": "thing",
+   "subject": "billete de la lotería",
+   "attribute": "state",
+   "value": "premiado con 15.000 duros"
+  },
+  {
+   "para": "c11p018",
+   "kind": "thing",
+   "subject": "15.000 duros",
+   "attribute": "deposited at",
+   "value": "Banco de España"
+  },
+  {
+   "para": "c11p018",
+   "kind": "holder",
+   "subject": "Currita y Fernandito",
+   "attribute": "holds",
+   "value": "15.000 duros depositados en el Banco de España"
+  },
+  {
+   "para": "c11p019",
+   "kind": "relation",
+   "subject": "Fernandito",
+   "attribute": "husband of",
+   "value": "Currita (su marido)"
+  },
+  {
+   "para": "c11p019",
+   "kind": "holder",
+   "subject": "madre de Velarde",
+   "attribute": "receives",
+   "value": "carta de Currita y resguardos del Banco, adjuntos"
+  },
+  {
+   "para": "c11p021",
+   "kind": "thing",
+   "subject": "habitaciones de Velarde en casa de su madre",
+   "attribute": "state",
+   "value": "cerradas tres años"
+  },
+  {
+   "para": "c11p022",
+   "kind": "habit",
+   "subject": "madre de Velarde",
+   "attribute": "visits",
+   "value": "sola visita las habitaciones cerradas del hijo"
+  },
+  {
+   "para": "c11p022",
+   "kind": "saw",
+   "subject": "párroco",
+   "attribute": "read",
+   "value": "en los periódicos la terrible catástrofe"
+  },
+  {
+   "para": "c11p023",
+   "kind": "place",
+   "subject": "Juanito Velarde",
+   "attribute": "stays",
+   "value": "Madrid, enfermo y muy grave (noticia falsa del cura)"
+  },
+  {
+   "para": "c11p025",
+   "kind": "thing",
+   "subject": "carta de Velarde",
+   "attribute": "holder",
+   "value": "madre de Velarde, la tiene"
+  },
+  {
+   "para": "c11p025",
+   "kind": "thing",
+   "subject": "carta de Velarde",
+   "attribute": "date",
+   "value": "escrita el día anterior (según la madre)"
+  },
+  {
+   "para": "c11p028",
+   "kind": "thing",
+   "subject": "carta de Velarde",
+   "attribute": "date",
+   "value": "escrita algunas horas antes de su muerte"
+  },
+  {
+   "para": "c11p028",
+   "kind": "saw",
+   "subject": "tres chicos y dos criadas",
+   "attribute": "hear",
+   "value": "los gritos de su madre"
+  },
+  {
+   "para": "c11p029",
+   "kind": "saw",
+   "subject": "madre de Velarde",
+   "attribute": "told",
+   "value": "Juanito tiene apoplejía fulminante, muy grave, por el cura"
+  },
+  {
+   "para": "c11p034",
+   "kind": "place",
+   "subject": "primera estación de la vía férrea",
+   "attribute": "distance",
+   "value": "dos horas de coche"
+  },
+  {
+   "para": "c11p034",
+   "kind": "place",
+   "subject": "Enrique",
+   "attribute": "travels to",
+   "value": "con su madre"
+  },
+  {
+   "para": "c11p034",
+   "kind": "place",
+   "subject": "Pedro",
+   "attribute": "travels to",
+   "value": "parador, a encargar un coche"
+  },
+  {
+   "para": "c11p034",
+   "kind": "holder",
+   "subject": "criadas",
+   "attribute": "prepare",
+   "value": "maletas"
+  },
+  {
+   "para": "c11p040",
+   "kind": "holder",
+   "subject": "madre de Velarde",
+   "attribute": "has",
+   "value": "diez mil reales en casa"
+  },
+  {
+   "para": "c11p040",
+   "kind": "holder",
+   "subject": "madre de Velarde",
+   "attribute": "would sell",
+   "value": "todo lo de la casa"
+  },
+  {
+   "para": "c11p043",
+   "kind": "place",
+   "subject": "Perico",
+   "attribute": "travels to",
+   "value": "parador; no llegó"
+  },
+  {
+   "para": "c11p043",
+   "kind": "saw",
+   "subject": "Martín Romero",
+   "attribute": "told Perico",
+   "value": "Juanito estaba mejor, casi bien del todo"
+  },
+  {
+   "para": "c11p046",
+   "kind": "saw",
+   "subject": "madre de Velarde",
+   "attribute": "told",
+   "value": "su hijo había muerto"
+  },
+  {
+   "para": "c11p049",
+   "kind": "holder",
+   "subject": "madre de Velarde",
+   "attribute": "receives",
+   "value": "carta de Currita a los tres días"
+  },
+  {
+   "para": "c11p050",
+   "kind": "thing",
+   "subject": "resguardos del Banco",
+   "attribute": "state",
+   "value": "hechos pedazos"
+  },
+  {
+   "para": "c11p050",
+   "kind": "holder",
+   "subject": "madre de Velarde",
+   "attribute": "gives back",
+   "value": "resguardos y carta, en un sobre, a la condesa"
+  },
+  {
+   "para": "c11p053",
+   "kind": "holder",
+   "subject": "Currita",
+   "attribute": "holds",
+   "value": "15.000 duros"
+  },
+  {
+   "para": "c11p053",
+   "kind": "place",
+   "subject": "Currita",
+   "attribute": "travels to",
+   "value": "Bélgica, al fin de semana"
+  },
+  {
+   "para": "c11p053",
+   "kind": "place",
+   "subject": "Currita",
+   "attribute": "travels to",
+   "value": "Roma, a principios de otoño"
+  },
+  {
+   "para": "c11p054",
+   "kind": "place",
+   "subject": "Miss Jesup",
+   "attribute": "debuts at",
+   "value": "Circo del Príncipe Alfonso"
+  },
+  {
+   "para": "c11p054",
+   "kind": "relation",
+   "subject": "María Valdivieso",
+   "attribute": "cousin of",
+   "value": "Currita (prima)"
+  },
+  {
+   "para": "c11p054",
+   "kind": "relation",
+   "subject": "Miss Jesup",
+   "attribute": "daughter of",
+   "value": "un general yanqui"
+  },
+  {
+   "para": "c11p054",
+   "kind": "saw",
+   "subject": "Paco Vélez",
+   "attribute": "told",
+   "value": "Miss Jesup fue recomendada a Pepa Alcocer y a la Grandeza"
+  },
+  {
+   "para": "c11p055",
+   "kind": "place",
+   "subject": "Miss Jesup",
+   "attribute": "sang at",
+   "value": "casa de Alcocer, el lunes (día que murió Velarde)"
+  },
+  {
+   "para": "c11p059",
+   "kind": "thing",
+   "subject": "luto de Currita",
+   "attribute": "state",
+   "value": "de luto, cinco días"
+  },
+  {
+   "para": "c11p062",
+   "kind": "habit",
+   "subject": "Currita",
+   "attribute": "goes out",
+   "value": "no sale desde hace tres días"
+  },
+  {
+   "para": "c11p063",
+   "kind": "thing",
+   "subject": "vestido de Currita",
+   "attribute": "colour",
+   "value": "blanco y negro"
+  },
+  {
+   "para": "c11p063",
+   "kind": "thing",
+   "subject": "vestido de Currita",
+   "attribute": "state",
+   "value": "sin estrenar"
+  },
+  {
+   "para": "c11p065",
+   "kind": "thing",
+   "subject": "campanilla",
+   "attribute": "use",
+   "value": "para llamar a Kate"
+  },
+  {
+   "para": "c11p069",
+   "kind": "thing",
+   "subject": "guantes de Currita",
+   "attribute": "colour",
+   "value": "blancos o negros"
+  },
+  {
+   "para": "c11p073",
+   "kind": "holder",
+   "subject": "Kate",
+   "attribute": "brings",
+   "value": "un par de guantes de cada color"
+  },
+  {
+   "para": "c11p074",
+   "kind": "holder",
+   "subject": "madre de Velarde",
+   "attribute": "refuses",
+   "value": "la pensión"
+  },
+  {
+   "para": "c11p076",
+   "kind": "holder",
+   "subject": "Currita",
+   "attribute": "receives",
+   "value": "carta de la madre de Velarde"
+  },
+  {
+   "para": "c11p076",
+   "kind": "thing",
+   "subject": "carta de la madre de Velarde",
+   "attribute": "content",
+   "value": "nada necesita, todo le sobra"
+  },
+  {
+   "para": "c11p078",
+   "kind": "place",
+   "subject": "Currita",
+   "attribute": "travels to",
+   "value": "Roma, por octubre"
+  },
+  {
+   "para": "c11p078",
+   "kind": "holder",
+   "subject": "15.000 duros",
+   "attribute": "to be given to",
+   "value": "Padre Santo"
+  },
+  {
+   "para": "c11p079",
+   "kind": "thing",
+   "subject": "guantes de Currita",
+   "attribute": "state",
+   "value": "uno blanco y otro negro"
+  },
+  {
+   "para": "c11p079",
+   "kind": "place",
+   "subject": "Currita",
+   "attribute": "travels to",
+   "value": "teatro (se da cuenta cerca del teatro)"
+  },
+  {
+   "para": "c11p082",
+   "kind": "habit",
+   "subject": "gente del teatro de Madrid",
+   "attribute": "wear",
+   "value": "trajes de dos colores con guantes de dos colores"
+  },
+  {
+   "para": "c11p089",
+   "kind": "holder",
+   "subject": "Villamelón",
+   "attribute": "prepares",
+   "value": "fotografías para los grabados de la Revista Ilustrada"
+  },
+  {
+   "para": "c12p001",
+   "kind": "thing",
+   "subject": "tren expreso de Marsella a París",
+   "attribute": "state",
+   "value": "cuatro horas de retraso"
+  },
+  {
+   "para": "c12p001",
+   "kind": "thing",
+   "subject": "puente entre Gallician y Saint-Gilles",
+   "attribute": "state",
+   "value": "roto la noche antes"
+  },
+  {
+   "para": "c12p001",
+   "kind": "place",
+   "subject": "el viajero (Jacobo)",
+   "attribute": "arrives at",
+   "value": "gare de Lyon, París, a las cuatro y media"
+  },
+  {
+   "para": "c12p002",
+   "kind": "holder",
+   "subject": "el viajero (Jacobo)",
+   "attribute": "holds",
+   "value": "por todo equipaje, una funda inglesa arrollada en correas"
+  },
+  {
+   "para": "c12p003",
+   "kind": "thing",
+   "subject": "abrigo del viajero (Jacobo)",
+   "attribute": "lining",
+   "value": "ricas pieles"
+  },
+  {
+   "para": "c12p003",
+   "kind": "thing",
+   "subject": "americana del viajero (Jacobo)",
+   "attribute": "button hole",
+   "value": "cintita amarilla y blanca"
+  },
+  {
+   "para": "c12p005",
+   "kind": "place",
+   "subject": "el viajero (Jacobo)",
+   "attribute": "travels to",
+   "value": "Grand Hôtel, Boulevard des Capucins"
+  },
+  {
+   "para": "c12p006",
+   "kind": "thing",
+   "subject": "almohadones del coche",
+   "attribute": "fabric",
+   "value": "raído paño azul"
+  },
+  {
+   "para": "c12p008",
+   "kind": "thing",
+   "subject": "bolsa de viaje del viajero (Jacobo)",
+   "attribute": "strap",
+   "value": "cruza el pecho de derecha a izquierda"
+  },
+  {
+   "para": "c12p008",
+   "kind": "thing",
+   "subject": "bolsa de viaje, bolsillo derecho",
+   "attribute": "contains",
+   "value": "cartas abiertas, papeles sueltos y un atadito de billetes de Banco"
+  },
+  {
+   "para": "c12p008",
+   "kind": "thing",
+   "subject": "bolsa de viaje, bolsillo izquierdo",
+   "attribute": "contains",
+   "value": "gran cartapacio sellado con corona real sobre lacre rojo"
+  },
+  {
+   "para": "c12p009",
+   "kind": "thing",
+   "subject": "cartapacio",
+   "attribute": "addressed to",
+   "value": "A SU ALTEZA REAL, EL DUQUE DE AOSTA, REY DE ESPAÑA"
+  },
+  {
+   "para": "c12p010",
+   "kind": "thing",
+   "subject": "sobre del cartapacio",
+   "attribute": "material",
+   "value": "rico papel de hilo, satinado"
+  },
+  {
+   "para": "c12p010",
+   "kind": "thing",
+   "subject": "sobre del cartapacio",
+   "attribute": "handwriting",
+   "value": "letras gordas y corridas, mano italiana"
+  },
+  {
+   "para": "c12p011",
+   "kind": "place",
+   "subject": "el coche",
+   "attribute": "route",
+   "value": "bulevar Beaumarchais, Filles du Calvaire, del Temple, des Italiens, Capucines"
+  },
+  {
+   "para": "c12p012",
+   "kind": "thing",
+   "subject": "cartera del viajero (Jacobo)",
+   "attribute": "material",
+   "value": "piel de Rusia"
+  },
+  {
+   "para": "c12p012",
+   "kind": "thing",
+   "subject": "cartera del viajero (Jacobo)",
+   "attribute": "esperanzas",
+   "value": "Doscientos mil duros y una cartera"
+  },
+  {
+   "para": "c12p012",
+   "kind": "thing",
+   "subject": "cartera del viajero (Jacobo)",
+   "attribute": "realidades",
+   "value": "Cero"
+  },
+  {
+   "para": "c12p013",
+   "kind": "holder",
+   "subject": "el viajero (Jacobo)",
+   "attribute": "owes",
+   "value": "150.000 duros al 15 por 100"
+  },
+  {
+   "para": "c12p015",
+   "kind": "thing",
+   "subject": "lápiz del viajero (Jacobo)",
+   "attribute": "state",
+   "value": "punta rota entre los dientes"
+  },
+  {
+   "para": "c12p016",
+   "kind": "place",
+   "subject": "el coche",
+   "attribute": "crosses",
+   "value": "Plaza de la Concordia"
+  },
+  {
+   "para": "c12p016",
+   "kind": "thing",
+   "subject": "Magdalena",
+   "attribute": "columns",
+   "value": "cincuenta y dos columnas corintias"
+  },
+  {
+   "para": "c12p016",
+   "kind": "thing",
+   "subject": "obelisco Lucsor",
+   "attribute": "place",
+   "value": "en medio de la plaza, entre las dos fuentes"
+  },
+  {
+   "para": "c12p016",
+   "kind": "thing",
+   "subject": "Tullerías",
+   "attribute": "state",
+   "value": "algunos muros calcinados por el incendio"
+  },
+  {
+   "para": "c12p018",
+   "kind": "place",
+   "subject": "Petit-Club (Baby)",
+   "attribute": "place",
+   "value": "terraza que domina toda la Plaza de la Concordia"
+  },
+  {
+   "para": "c12p019",
+   "kind": "thing",
+   "subject": "pabellón del Petit-Club",
+   "attribute": "material",
+   "value": "dril"
+  },
+  {
+   "para": "c12p019",
+   "kind": "thing",
+   "subject": "pabellón del Petit-Club",
+   "attribute": "stripes",
+   "value": "listado de blanco y rojo"
+  },
+  {
+   "para": "c12p019",
+   "kind": "habit",
+   "subject": "socios del Petit-Club",
+   "attribute": "habit",
+   "value": "fuman y conversan bajo el pabellón"
+  },
+  {
+   "para": "c12p019",
+   "kind": "holder",
+   "subject": "el viajero (Jacobo)",
+   "attribute": "holds",
+   "value": "sombrero, que se quita al saludar el pabellón"
+  },
+  {
+   "para": "c12p019",
+   "kind": "place",
+   "subject": "calle de Boissy d'Anglas",
+   "attribute": "place",
+   "value": "carruajes que se dirigen al Bosque"
+  },
+  {
+   "para": "c12p025",
+   "kind": "thing",
+   "subject": "correas del viajero (Jacobo)",
+   "attribute": "material",
+   "value": "piel de Rusia, con hebillas y asa de plata"
+  },
+  {
+   "para": "c12p027",
+   "kind": "place",
+   "subject": "el coche",
+   "attribute": "stops at",
+   "value": "Boulevard des Capucines, ante el Grand Hôtel"
+  },
+  {
+   "para": "c12p027",
+   "kind": "place",
+   "subject": "Diógenes",
+   "attribute": "leaves",
+   "value": "la calle, arrastrando los pies"
+  },
+  {
+   "para": "c12p028",
+   "kind": "holder",
+   "subject": "el viajero (Jacobo)",
+   "attribute": "gives",
+   "value": "su tarjeta en el bureau de réception"
+  },
+  {
+   "para": "c12p036",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "was in",
+   "value": "Constantinopla, como embajador"
+  },
+  {
+   "para": "c12p037",
+   "kind": "thing",
+   "subject": "equipaje de Jacobo",
+   "attribute": "size",
+   "value": "exiguo"
+  },
+  {
+   "para": "c12p040",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "comes from",
+   "value": "Génova"
+  },
+  {
+   "para": "c12p041",
+   "kind": "holder",
+   "subject": "Diógenes",
+   "attribute": "lost",
+   "value": "cinco mil francos, anoche, en una sota"
+  },
+  {
+   "para": "c12p041",
+   "kind": "habit",
+   "subject": "Diógenes",
+   "attribute": "gambles",
+   "value": "en el Petit-Club"
+  },
+  {
+   "para": "c12p043",
+   "kind": "holder",
+   "subject": "Ponoski",
+   "attribute": "won",
+   "value": "copo de dos mil luises, anoche"
+  },
+  {
+   "para": "c12p043",
+   "kind": "place",
+   "subject": "Petit-Club",
+   "attribute": "gambling",
+   "value": "se juega gordo"
+  },
+  {
+   "para": "c12p044",
+   "kind": "place",
+   "subject": "el viajero (Jacobo)",
+   "attribute": "travels to",
+   "value": "Madrid, mañana"
+  },
+  {
+   "para": "c12p049",
+   "kind": "place",
+   "subject": "Amadeo",
+   "attribute": "travels to",
+   "value": "Lisboa, hoy por la mañana, a las seis"
+  },
+  {
+   "para": "c12p049",
+   "kind": "saw",
+   "subject": "Jacobo",
+   "attribute": "told",
+   "value": "Amadeo se ha largado a Lisboa; la República en Madrid"
+  },
+  {
+   "para": "c12p052",
+   "kind": "saw",
+   "subject": "Jacobo",
+   "attribute": "told",
+   "value": "renuncia de Amadeo a las Cortes, aceptada una hora después"
+  },
+  {
+   "para": "c12p052",
+   "kind": "place",
+   "subject": "Grand Hôtel",
+   "attribute": "has",
+   "value": "más de veinte telegramas pidiendo cuartos"
+  },
+  {
+   "para": "c12p054",
+   "kind": "place",
+   "subject": "terraza del Grand Hôtel",
+   "attribute": "place",
+   "value": "salón aristocrático, en castellano"
+  },
+  {
+   "para": "c12p054",
+   "kind": "saw",
+   "subject": "Juanito Velarde",
+   "attribute": "present",
+   "value": "fumaba tranquilo entre los gomosos en la terraza"
+  },
+  {
+   "para": "c12p054",
+   "kind": "habit",
+   "subject": "Juanito Velarde",
+   "attribute": "habit",
+   "value": "fuma; saluda a las damas a derecha e izquierda"
+  },
+  {
+   "para": "c12p056",
+   "kind": "place",
+   "subject": "general Pastor y Cánovas del Castillo",
+   "attribute": "travels to",
+   "value": "palacio Basilewsky, llamados por la reina destronada"
+  },
+  {
+   "para": "c12p056",
+   "kind": "place",
+   "subject": "tío Frasquito",
+   "attribute": "travels to",
+   "value": "pasaje Jouffroy, en busca de noticias"
+  },
+  {
+   "para": "c12p057",
+   "kind": "thing",
+   "subject": "bancos de hierro",
+   "attribute": "material",
+   "value": "hierro"
+  },
+  {
+   "para": "c12p057",
+   "kind": "thing",
+   "subject": "bancos de hierro",
+   "attribute": "place",
+   "value": "terraza, a la derecha de la última puerta del salón de lectura"
+  },
+  {
+   "para": "c12p057",
+   "kind": "holder",
+   "subject": "Currita Albornoz",
+   "attribute": "sits",
+   "value": "en un banco de hierro, con la duquesa de Bara"
+  },
+  {
+   "para": "c12p060",
+   "kind": "relation",
+   "subject": "Jacobo",
+   "attribute": "separated from wife",
+   "value": "diez años antes"
+  },
+  {
+   "para": "c12p060",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "lived in",
+   "value": "París e Italia, de soltero, diez años antes"
+  },
+  {
+   "para": "c12p060",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "returned to",
+   "value": "España, el año 68"
+  },
+  {
+   "para": "c12p060",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "was minister in",
+   "value": "Constantinopla, hasta el asesinato de Prim"
+  },
+  {
+   "para": "c12p062",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "left",
+   "value": "Constantinopla para Turín, dos meses antes"
+  },
+  {
+   "para": "c12p062",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "travelled to",
+   "value": "Florencia y Génova"
+  },
+  {
+   "para": "c12p062",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "travelled to",
+   "value": "Bordighera, Niza y Mónaco, cerca de una semana"
+  },
+  {
+   "para": "c12p063",
+   "kind": "relation",
+   "subject": "Jacobo Téllez-Ponce",
+   "attribute": "married to",
+   "value": "la marquesa de Sabadell, hace doce años"
+  },
+  {
+   "para": "c12p063",
+   "kind": "relation",
+   "subject": "marquesa de Sabadell",
+   "attribute": "cousin of",
+   "value": "Currita (prima lejana)"
+  },
+  {
+   "para": "c12p063",
+   "kind": "thing",
+   "subject": "busto de Byron",
+   "attribute": "material",
+   "value": "mármol blanco"
+  },
+  {
+   "para": "c12p063",
+   "kind": "thing",
+   "subject": "busto de Byron",
+   "attribute": "place",
+   "value": "boudoir de Currita, siempre a la vista"
+  },
+  {
+   "para": "c12p064",
+   "kind": "saw",
+   "subject": "Currita",
+   "attribute": "told",
+   "value": "Jacobo se había casado en Constantinopla con una turca monísima (por Leopoldina Pastor)"
+  },
+  {
+   "para": "c12p068",
+   "kind": "relation",
+   "subject": "Jacobo",
+   "attribute": "relation to Currita",
+   "value": "primo; la abuela de su mujer y la de Currita, primas segundas"
+  },
+  {
+   "para": "c12p069",
+   "kind": "place",
+   "subject": "Jacobo",
+   "attribute": "sits at",
+   "value": "banco de hierro, al lado de Currita"
+  },
+  {
+   "para": "c12p070",
+   "kind": "relation",
+   "subject": "tío Frasquito",
+   "attribute": "relation",
+   "value": "tío (sin decir de quién)"
+  },
+  {
+   "para": "c12p071",
+   "kind": "place",
+   "subject": "Currita y Fernandito",
+   "attribute": "lives in",
+   "value": "segundo piso, número 120"
+  },
+  {
+   "para": "c12p071",
+   "kind": "relation",
+   "subject": "Fernandito",
+   "attribute": "husband of",
+   "value": "Currita"
+  }
+ ]
+}

@@ -1,0 +1,660 @@
+{
+ "facts": [
+  {
+   "para": "c55p001",
+   "entity": "De' Liberi",
+   "property": "accoglie il narratore",
+   "value": "con inchino e sorriso, gli stringe la mano",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c55p003",
+   "entity": "mio suocero",
+   "property": "è chiamato 'il nonno'",
+   "value": "il nonno; 'è il suo ritratto'",
+   "when": "scena",
+   "account": "De' Liberi lo dice come bugia lusinghiera"
+  },
+  {
+   "para": "c55p007",
+   "entity": "De' Liberi",
+   "property": "ha chiesto la mano di Laurina",
+   "value": "richiesta di matrimonio",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c55p016",
+   "entity": "mio suocero",
+   "property": "rispetto a De' Liberi",
+   "value": "qualche anno più di lui",
+   "when": "scena",
+   "account": "mio suocero dichiara nel dialogo"
+  },
+  {
+   "para": "c55p018",
+   "entity": "Laurina",
+   "property": "età",
+   "value": "sedici anni (De' Liberi: 'alle ragazze di sedici anni')",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c55p034",
+   "entity": "De' Liberi",
+   "property": "disposto ad aspettare prima di sposare Laurina",
+   "value": "quattro anni",
+   "when": "futuro",
+   "account": "il narratore teme e prevede"
+  },
+  {
+   "para": "c55p037",
+   "entity": "filanda di mio suocero",
+   "property": "si trova a",
+   "value": "Monza",
+   "when": "passato lungo (tutta la vita)",
+   "account": "story"
+  },
+  {
+   "para": "c56p001",
+   "entity": "ragioniere di mio suocero",
+   "property": "incaricato di",
+   "value": "assestare ogni cosa e affittare o vendere la filanda",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p001",
+   "entity": "filanda di mio suocero",
+   "property": "tenuto prigioniero da",
+   "value": "tutta la vita di mio suocero",
+   "when": "passato lungo",
+   "account": "mio suocero dice; 'prigioniero' è sua immagine"
+  },
+  {
+   "para": "c56p005",
+   "entity": "mio suocero",
+   "property": "ha rinunciato alla filanda",
+   "value": "circa un anno prima (così gli sembra)",
+   "when": "circa un anno prima della scena",
+   "account": "mio suocero dice: 'mi sembra un anno'"
+  },
+  {
+   "para": "c56p013",
+   "entity": "mio suocero",
+   "property": "è già nonno",
+   "value": "sì, nonno",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p018",
+   "entity": "mio suocero",
+   "property": "desidera diventare bisnonno",
+   "value": "voglia di essere bisnonno",
+   "when": "scena",
+   "account": "mio suocero dichiara"
+  },
+  {
+   "para": "c56p022",
+   "entity": "Laurina",
+   "property": "età",
+   "value": "sedici anni",
+   "when": "scena",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c56p023",
+   "entity": "Laurina",
+   "property": "età",
+   "value": "quasi diciassette",
+   "when": "scena",
+   "account": "mio suocero dice"
+  },
+  {
+   "para": "c56p024",
+   "entity": "Evangelina",
+   "property": "età al matrimonio",
+   "value": "quasi diciotto anni",
+   "when": "al matrimonio",
+   "account": "Evangelina corregge il padre"
+  },
+  {
+   "para": "c56p026",
+   "entity": "Cavaliere",
+   "property": "casa del Cavaliere",
+   "value": "luogo di ritrovo degli amici, Laurina potrebbe farsi vedere",
+   "when": "scena",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c56p030",
+   "entity": "casa del Cavaliere",
+   "property": "apertura",
+   "value": "aperta ogni giorno",
+   "when": "scena",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c56p031",
+   "entity": "casa del Cavaliere",
+   "property": "offre in tavola",
+   "value": "caffè, birra e rosolio",
+   "when": "scena",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c56p032",
+   "entity": "casa del Cavaliere",
+   "property": "ragazze trovano marito",
+   "value": "qualche volta sì",
+   "when": "scena",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c56p035",
+   "entity": "casa del Cavaliere",
+   "property": "affluenza di amici",
+   "value": "straordinaria in tutte le stagioni",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p036",
+   "entity": "Cavaliere",
+   "property": "età",
+   "value": "sessantacinque anni",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p036",
+   "entity": "Cavaliere",
+   "property": "aspetto",
+   "value": "senza un pelo di barba sulla faccia rifiorita",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c56p036",
+   "entity": "Cavaliere",
+   "property": "malattia del passato",
+   "value": "una malattia di nervi, unico nemico",
+   "when": "in passato",
+   "account": "story"
+  },
+  {
+   "para": "c57p001",
+   "entity": "casa del Cavaliere",
+   "property": "ritrovo del mercoledì",
+   "value": "giorno di gala il mercoledì",
+   "when": "ricorrente",
+   "account": "story"
+  },
+  {
+   "para": "c57p001",
+   "entity": "colonnello Ipsilonne",
+   "property": "creduto morto",
+   "value": "nella battaglia di Novara",
+   "when": "passato",
+   "account": "il Cavaliere lo credeva"
+  },
+  {
+   "para": "c57p001",
+   "entity": "colonnello Ipsilonne",
+   "property": "arrivo in stazione",
+   "value": "alle una dopo mezzanotte, ripartenza all'alba",
+   "when": "quella notte",
+   "account": "telegramma del colonnello"
+  },
+  {
+   "para": "c57p003",
+   "entity": "involto del colonnello Ipsilonne",
+   "property": "stato",
+   "value": "smarrito in stazione e poi ritrovato dal Cavaliere",
+   "when": "quella notte",
+   "account": "story"
+  },
+  {
+   "para": "c57p008",
+   "entity": "vecchio maggiore",
+   "property": "condizione",
+   "value": "giubilato",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p008",
+   "entity": "avvocato M.",
+   "property": "professione",
+   "value": "avvocato, collega del narratore",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p008",
+   "entity": "Arturo (bell'Arturo)",
+   "property": "professione",
+   "value": "giovane impiegato d'ordine",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p011",
+   "entity": "Arturo (bell'Arturo)",
+   "property": "aspetto",
+   "value": "alto e biondo, occhialetto a sghimbescio",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p014",
+   "entity": "signor Paolo",
+   "property": "abitudine",
+   "value": "legge la gazzetta una volta alla settimana, con la madre",
+   "when": "scena",
+   "account": "narratore (in dialogo)"
+  },
+  {
+   "para": "c57p016",
+   "entity": "signor Paolo",
+   "property": "attività",
+   "value": "studia, dipinge, suona",
+   "when": "scena",
+   "account": "narratore; ne ha vergogna e forse scrive versi (non sicuro)"
+  },
+  {
+   "para": "c57p020",
+   "entity": "madre del signor Paolo",
+   "property": "presenza",
+   "value": "piccola vecchietta che trema in un angolo",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p025",
+   "entity": "Evangelina",
+   "property": "conoscenza",
+   "value": "non aveva mai sentito il nome di De' Liberi",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p028",
+   "entity": "involto del colonnello Ipsilonne",
+   "property": "destinatario",
+   "value": "Libero De' Liberi",
+   "when": "scena",
+   "account": "Cavaliere spiega il fatto"
+  },
+  {
+   "para": "c57p029",
+   "entity": "Cavaliere",
+   "property": "consegna",
+   "value": "lascia l'involto dal portinaio di De' Liberi con biglietto da visita e bigliettino a matita 'Il Cavaliere Tal dei tali manda da parte del colonnello Ipsilonne'",
+   "when": "quella mattina",
+   "account": "story"
+  },
+  {
+   "para": "c57p030",
+   "entity": "avvocato Placidi",
+   "property": "rapporto con De' Liberi",
+   "value": "vecchia conoscenza (così dice De' Liberi)",
+   "when": "scena",
+   "account": "De' Liberi finge"
+  },
+  {
+   "para": "c57p034",
+   "entity": "De' Liberi",
+   "property": "ricchezza",
+   "value": "possiede trecentomila franchi",
+   "when": "scena",
+   "account": "De' Liberi lo fa sapere in un crocchio"
+  },
+  {
+   "para": "c57p049",
+   "entity": "signor Paolo",
+   "property": "abilità",
+   "value": "suona benissimo il pianoforte",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c57p054",
+   "entity": "Evangelina (nel testo; contesto: Laurina)",
+   "property": "reazione",
+   "value": "ride all'invito di De' Liberi a suonare a quattro mani",
+   "when": "scena",
+   "account": "story; il nome nel testo è forse un refuso per Laurina"
+  },
+  {
+   "para": "c57p007",
+   "entity": "moglie del Cavaliere",
+   "property": "condizione",
+   "value": "padrona di casa, moglie del Cavaliere",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c58p008",
+   "entity": "De' Liberi",
+   "property": "uso del pianoforte",
+   "value": "non lo tocca da più di un anno",
+   "when": "scena",
+   "account": "De' Liberi dichiara"
+  },
+  {
+   "para": "c58p008",
+   "entity": "De' Liberi",
+   "property": "stato civile",
+   "value": "scapolo",
+   "when": "scena",
+   "account": "De' Liberi dichiara"
+  },
+  {
+   "para": "c58p016",
+   "entity": "De' Liberi",
+   "property": "età",
+   "value": "cinquantacinque anni",
+   "when": "scena",
+   "account": "il narratore risponde con malizia"
+  },
+  {
+   "para": "c58p017",
+   "entity": "De' Liberi",
+   "property": "età apparente",
+   "value": "sessanta",
+   "when": "scena",
+   "account": "Arturo dichiara con astio"
+  },
+  {
+   "para": "c58p018",
+   "entity": "De' Liberi",
+   "property": "età apparente",
+   "value": "non più di cinquant'anni, anzi quarantacinque",
+   "when": "scena",
+   "account": "signore e signorine protestano"
+  },
+  {
+   "para": "c58p021",
+   "entity": "De' Liberi",
+   "property": "talento",
+   "value": "imita sega, locomotiva e canto del gallo",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c58p027",
+   "entity": "De' Liberi",
+   "property": "abitudini",
+   "value": "si rade ogni mattina e si fa pettinare dal parrucchiere",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c58p033",
+   "entity": "signor Paolo",
+   "property": "carattere",
+   "value": "gran bravo giovane, un po' timido",
+   "when": "scena",
+   "account": "De' Liberi lo dice imitandolo"
+  },
+  {
+   "para": "c58p036",
+   "entity": "Laurina",
+   "property": "età",
+   "value": "diciassette anni",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c58p042",
+   "entity": "De' Liberi",
+   "property": "età rispetto al narratore",
+   "value": "quindici anni più del narratore",
+   "when": "scena",
+   "account": "il narratore pensa"
+  },
+  {
+   "para": "c58p048",
+   "entity": "De' Liberi",
+   "property": "segni dell'età",
+   "value": "tre rughe sulla fronte, ha perso un altro dente",
+   "when": "scena",
+   "account": "il narratore osserva"
+  },
+  {
+   "para": "c58p055",
+   "entity": "Laurina",
+   "property": "studio",
+   "value": "va a scuola e studia la storia; è ai re longobardi",
+   "when": "scena",
+   "account": "il narratore dice"
+  },
+  {
+   "para": "c58p024",
+   "entity": "De' Liberi",
+   "property": "frequenta",
+   "value": "la casa del narratore, dove visita la moglie",
+   "when": "dopo la sera al Cavaliere",
+   "account": "story"
+  },
+  {
+   "para": "c58p020",
+   "entity": "De' Liberi",
+   "property": "frequenza",
+   "value": "uno dei più assidui in casa del Cavaliere",
+   "when": "dopo la festa",
+   "account": "story"
+  },
+  {
+   "para": "c59p002",
+   "entity": "De' Liberi",
+   "property": "talento",
+   "value": "imita con la voce il vagito del neonato",
+   "when": "notte di San Silvestro",
+   "account": "story"
+  },
+  {
+   "para": "c59p007",
+   "entity": "mio suocero",
+   "property": "afferma",
+   "value": "ha trovato il marito di Laurina",
+   "when": "quella notte",
+   "account": "mio suocero dice"
+  },
+  {
+   "para": "c59p009",
+   "entity": "signor Paolo",
+   "property": "ruolo",
+   "value": "è l'innamorato di Laurina, sarà suo marito",
+   "when": "quella notte",
+   "account": "mio suocero sostiene"
+  },
+  {
+   "para": "c59p014",
+   "entity": "signor Paolo",
+   "property": "comportamento",
+   "value": "rimasto tutta la sera al pianoforte",
+   "when": "quella notte",
+   "account": "mio suocero dice d'aver osservato"
+  },
+  {
+   "para": "c59p021",
+   "entity": "pezzuola di seta di Laurina",
+   "property": "uso",
+   "value": "bendava il signore lungo nel cotillon",
+   "when": "quella notte",
+   "account": "story"
+  },
+  {
+   "para": "c59p023",
+   "entity": "mio suocero",
+   "property": "possesso",
+   "value": "aveva la pezzuola di Laurina nelle sue tasche",
+   "when": "quella notte",
+   "account": "story"
+  },
+  {
+   "para": "c59p025",
+   "entity": "Laurina",
+   "property": "possesso",
+   "value": "ha perduto la propria pezzuola",
+   "when": "quella notte",
+   "account": "Laurina dice"
+  },
+  {
+   "para": "c59p029",
+   "entity": "signor Paolo",
+   "property": "azione",
+   "value": "ha rubato la pezzuola di Laurina e l'ha baciata",
+   "when": "quella notte",
+   "account": "mio suocero sostiene di aver visto"
+  },
+  {
+   "para": "c59p030",
+   "entity": "guanto di Laurina",
+   "property": "stato",
+   "value": "perso l'altro giorno, mai ritrovato",
+   "when": "l'altro giorno",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c59p031",
+   "entity": "Laurina",
+   "property": "ipotesi",
+   "value": "guanto lasciato in casa del Cavaliere",
+   "when": "l'altro giorno",
+   "account": "Laurina ipotizza"
+  },
+  {
+   "para": "c59p040",
+   "entity": "signor Paolo",
+   "property": "professione",
+   "value": "ingegnere meccanico",
+   "when": "scena",
+   "account": "mio suocero dice d'averlo saputo informandosi"
+  },
+  {
+   "para": "c59p040",
+   "entity": "madre del signor Paolo",
+   "property": "condizione",
+   "value": "non molto ricca, non ha altri figli",
+   "when": "scena",
+   "account": "mio suocero dice d'averlo saputo informandosi"
+  },
+  {
+   "para": "c59p040",
+   "entity": "signor Paolo",
+   "property": "patrimonio",
+   "value": "si sta facendo il nido (sta mettendo da parte)",
+   "when": "scena",
+   "account": "hearsay: 'm'hanno detto'"
+  },
+  {
+   "para": "c59p046",
+   "entity": "Laurina",
+   "property": "studi",
+   "value": "ha studiato un po' di chimica",
+   "when": "scena",
+   "account": "mio suocero chiede"
+  },
+  {
+   "para": "c59p051",
+   "entity": "signor Paolo",
+   "property": "abitudine",
+   "value": "ruba i mazzolini e gli spilli di Laurina",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c59p053",
+   "entity": "De' Liberi",
+   "property": "azione",
+   "value": "suona a quattro mani con Laurina e le tocca la mano sinistra",
+   "when": "scena",
+   "account": "story"
+  },
+  {
+   "para": "c59p061",
+   "entity": "signor Paolo",
+   "property": "assenza",
+   "value": "non è salito, pretesto d'emicrania",
+   "when": "quella sera",
+   "account": "si seppe più tardi"
+  },
+  {
+   "para": "c60p007",
+   "entity": "dottor Lelli",
+   "property": "visita",
+   "value": "venne in casa del Cavaliere una sola volta, di passaggio",
+   "when": "passato",
+   "account": "Cavaliere dice"
+  },
+  {
+   "para": "c60p009",
+   "entity": "dottor Lelli",
+   "property": "età",
+   "value": "ventinove anni",
+   "when": "scena",
+   "account": "Cavaliere dice"
+  },
+  {
+   "para": "c60p009",
+   "entity": "dottor Lelli",
+   "property": "progetto",
+   "value": "andava a Pavia per un concorso, lo ha vinto e lascia il reggimento",
+   "when": "scena",
+   "account": "Cavaliere dice"
+  },
+  {
+   "para": "c60p013",
+   "entity": "dottor Lelli",
+   "property": "famiglia",
+   "value": "figlio d'un antico compagno d'armi del Cavaliere; orfano a venti anni",
+   "when": "scena",
+   "account": "Cavaliere dice"
+  },
+  {
+   "para": "c60p013",
+   "entity": "dottor Lelli",
+   "property": "patrimonio",
+   "value": "ha un piccolo patrimonio",
+   "when": "scena",
+   "account": "Cavaliere dice"
+  },
+  {
+   "para": "c60p015",
+   "entity": "dottor Lelli",
+   "property": "aspetto",
+   "value": "molto alto, baffi neri, capelli neri, occhi dolci",
+   "when": "scena",
+   "account": "Cavaliere dice"
+  },
+  {
+   "para": "c60p019",
+   "entity": "dottor Lelli",
+   "property": "professione",
+   "value": "ex dottore di reggimento, ora professore all'Università di Pavia",
+   "when": "scena",
+   "account": "Cavaliere dice"
+  },
+  {
+   "para": "c60p021",
+   "entity": "dottor Lelli",
+   "property": "sentimento",
+   "value": "innamorato di Laurina, vorrebbe sposarla",
+   "when": "scena",
+   "account": "Cavaliere sostiene"
+  },
+  {
+   "para": "c60p025",
+   "entity": "dottor Lelli",
+   "property": "comunicazione",
+   "value": "ha scritto al Cavaliere una lunga lettera",
+   "when": "scena",
+   "account": "Cavaliere dice"
+  }
+ ]
+}

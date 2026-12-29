@@ -1,0 +1,1089 @@
+{
+ "details": [
+  {
+   "para": "c07p001",
+   "kind": "habit",
+   "subject": "Butrón",
+   "attribute": "habit",
+   "value": "teñirse cuidadosamente la barba"
+  },
+  {
+   "para": "c07p001",
+   "kind": "thing",
+   "subject": "barba de Butrón",
+   "attribute": "colour",
+   "value": "blanca ya por completo"
+  },
+  {
+   "para": "c07p001",
+   "kind": "thing",
+   "subject": "cabellera de Butrón",
+   "attribute": "colour",
+   "value": "negra como las alas del cuervo"
+  },
+  {
+   "para": "c07p002",
+   "kind": "thing",
+   "subject": "barba de Butrón",
+   "attribute": "state",
+   "value": "sin teñir"
+  },
+  {
+   "para": "c07p002",
+   "kind": "thing",
+   "subject": "simón",
+   "attribute": "kind",
+   "value": "un simón"
+  },
+  {
+   "para": "c07p002",
+   "kind": "place",
+   "subject": "Butrón",
+   "attribute": "goes to",
+   "value": "palacio de la condesa de Albornoz"
+  },
+  {
+   "para": "c07p003",
+   "kind": "relation",
+   "subject": "Currita",
+   "attribute": "children",
+   "value": "sus hijos"
+  },
+  {
+   "para": "c07p003",
+   "kind": "habit",
+   "subject": "Miss Buteffull",
+   "attribute": "manner",
+   "value": "siempre tiesa e impasible"
+  },
+  {
+   "para": "c07p004",
+   "kind": "saw",
+   "subject": "Gorito Sardona",
+   "attribute": "saw",
+   "value": "la desteñida barba del diplomático"
+  },
+  {
+   "para": "c07p004",
+   "kind": "thing",
+   "subject": "barba de Butrón",
+   "attribute": "state",
+   "value": "desteñida"
+  },
+  {
+   "para": "c07p004",
+   "kind": "saw",
+   "subject": "Carmen Tagle",
+   "attribute": "told",
+   "value": "el descubrimiento de la barba"
+  },
+  {
+   "para": "c07p005",
+   "kind": "place",
+   "subject": "Currita",
+   "attribute": "goes to",
+   "value": "próximo gabinete"
+  },
+  {
+   "para": "c07p007",
+   "kind": "thing",
+   "subject": "sofá",
+   "attribute": "place",
+   "value": "Currita se dejó caer en un sofá"
+  },
+  {
+   "para": "c07p017",
+   "kind": "relation",
+   "subject": "Fernandito",
+   "attribute": "husband of",
+   "value": "marido de Currita"
+  },
+  {
+   "para": "c07p019",
+   "kind": "place",
+   "subject": "Currita",
+   "attribute": "visited",
+   "value": "casa de Beatriz"
+  },
+  {
+   "para": "c07p019",
+   "kind": "holder",
+   "subject": "carta de Fernandito",
+   "attribute": "holder",
+   "value": "Martínez amenazaba con ella"
+  },
+  {
+   "para": "c07p023",
+   "kind": "holder",
+   "subject": "carta",
+   "attribute": "holder",
+   "value": "volvió a entregarme la carta"
+  },
+  {
+   "para": "c07p023",
+   "kind": "state",
+   "subject": "joyas de Currita",
+   "attribute": "state",
+   "value": "empeñar una porción de joyas"
+  },
+  {
+   "para": "c07p028",
+   "kind": "thing",
+   "subject": "carta",
+   "attribute": "state",
+   "value": "rota"
+  },
+  {
+   "para": "c07p028",
+   "kind": "thing",
+   "subject": "carta",
+   "attribute": "place",
+   "value": "vertedero del baño"
+  },
+  {
+   "para": "c07p047",
+   "kind": "thing",
+   "subject": "recibo del registro",
+   "attribute": "holder",
+   "value": "don Pablo Solera"
+  },
+  {
+   "para": "c07p047",
+   "kind": "place",
+   "subject": "don Pablo Solera",
+   "attribute": "works in",
+   "value": "contaduría"
+  },
+  {
+   "para": "c07p051",
+   "kind": "thing",
+   "subject": "paquete de veinticinco cartas",
+   "attribute": "number",
+   "value": "veinticinco cartas"
+  },
+  {
+   "para": "c07p051",
+   "kind": "thing",
+   "subject": "paquete de veinticinco cartas",
+   "attribute": "tied with",
+   "value": "cinta de color de rosa"
+  },
+  {
+   "para": "c07p052",
+   "kind": "thing",
+   "subject": "lazo del ojal del frac",
+   "attribute": "colour",
+   "value": "blanco y azul"
+  },
+  {
+   "para": "c07p052",
+   "kind": "thing",
+   "subject": "flor de lis",
+   "attribute": "worn on",
+   "value": "la cabeza"
+  },
+  {
+   "para": "c07p052",
+   "kind": "place",
+   "subject": "Castellana",
+   "attribute": "goes to",
+   "value": "a la Castellana"
+  },
+  {
+   "para": "c07p052",
+   "kind": "thing",
+   "subject": "mantillas y peinetas de teja",
+   "attribute": "kind",
+   "value": "señal convenida de valiente protesta"
+  },
+  {
+   "para": "c07p053",
+   "kind": "thing",
+   "subject": "abanicos",
+   "attribute": "kind",
+   "value": "Pericones"
+  },
+  {
+   "para": "c07p058",
+   "kind": "thing",
+   "subject": "mampara",
+   "attribute": "state",
+   "value": "dos cristales rotos"
+  },
+  {
+   "para": "c07p058",
+   "kind": "place",
+   "subject": "Villamelón",
+   "attribute": "hides",
+   "value": "tras cortinas, puertas y tapices"
+  },
+  {
+   "para": "c07p062",
+   "kind": "place",
+   "subject": "arquita antigua",
+   "attribute": "place",
+   "value": "gabinete de la condesa"
+  },
+  {
+   "para": "c07p062",
+   "kind": "saw",
+   "subject": "jefe de orden público",
+   "attribute": "saw",
+   "value": "leyó tres o cuatro cartas"
+  },
+  {
+   "para": "c07p064",
+   "kind": "thing",
+   "subject": "arquita antigua",
+   "attribute": "state",
+   "value": "cajoncito con secreto"
+  },
+  {
+   "para": "c07p065",
+   "kind": "thing",
+   "subject": "secrétaire",
+   "attribute": "place",
+   "value": "boudoir"
+  },
+  {
+   "para": "c07p065",
+   "kind": "thing",
+   "subject": "secrétaire del boudoir",
+   "attribute": "contents",
+   "value": "allí no había nada"
+  },
+  {
+   "para": "c07p066",
+   "kind": "place",
+   "subject": "arquilla",
+   "attribute": "place",
+   "value": "un rincón del boudoir"
+  },
+  {
+   "para": "c07p066",
+   "kind": "thing",
+   "subject": "arquilla",
+   "attribute": "material",
+   "value": "ébano, con incrustaciones de carey, plata, jaspes y bronces"
+  },
+  {
+   "para": "c07p066",
+   "kind": "thing",
+   "subject": "arquilla",
+   "attribute": "period",
+   "value": "siglo XVI"
+  },
+  {
+   "para": "c07p066",
+   "kind": "thing",
+   "subject": "arquilla",
+   "attribute": "lining",
+   "value": "fondo de terciopelo rojo"
+  },
+  {
+   "para": "c07p066",
+   "kind": "thing",
+   "subject": "arquilla",
+   "attribute": "hinges and locks",
+   "value": "doradas"
+  },
+  {
+   "para": "c07p069",
+   "kind": "thing",
+   "subject": "ramo de violetas",
+   "attribute": "state",
+   "value": "marchito"
+  },
+  {
+   "para": "c07p069",
+   "kind": "place",
+   "subject": "ramo de violetas",
+   "attribute": "place",
+   "value": "cajoncito oculto, en el fondo"
+  },
+  {
+   "para": "c07p069",
+   "kind": "thing",
+   "subject": "cajoncito oculto",
+   "attribute": "material",
+   "value": "resorte de bronce"
+  },
+  {
+   "para": "c07p069",
+   "kind": "thing",
+   "subject": "cajoncito oculto",
+   "attribute": "smell",
+   "value": "olor a violetas secas"
+  },
+  {
+   "para": "c08p001",
+   "kind": "place",
+   "subject": "condesa de Mazacán",
+   "attribute": "stays in",
+   "value": "casa de la duquesa de Bara"
+  },
+  {
+   "para": "c08p003",
+   "kind": "relation",
+   "subject": "Juanito Velarde",
+   "attribute": "friend of",
+   "value": "adorado amigo"
+  },
+  {
+   "para": "c08p003",
+   "kind": "habit",
+   "subject": "Villamelón",
+   "attribute": "habit",
+   "value": "vivir y morir fiel a la dinastía caída"
+  },
+  {
+   "para": "c08p004",
+   "kind": "thing",
+   "subject": "carta dirigida al ministro",
+   "attribute": "holder",
+   "value": "dejó escapar aquella malhadada carta"
+  },
+  {
+   "para": "c08p005",
+   "kind": "thing",
+   "subject": "carta de la reina Isabel",
+   "attribute": "holder",
+   "value": "la carta de la reina Isabel"
+  },
+  {
+   "para": "c08p005",
+   "kind": "thing",
+   "subject": "anónimo",
+   "attribute": "holder",
+   "value": "escribiéndole un anónimo al gobernador"
+  },
+  {
+   "para": "c08p007",
+   "kind": "thing",
+   "subject": "sueldo de Currita",
+   "attribute": "amount",
+   "value": "diez mil duros de sueldo"
+  },
+  {
+   "para": "c08p008",
+   "kind": "thing",
+   "subject": "plieguecillo de esquela",
+   "attribute": "letterhead",
+   "value": "timbre de la condesa de Albornoz"
+  },
+  {
+   "para": "c08p008",
+   "kind": "thing",
+   "subject": "plieguecillo de esquela",
+   "attribute": "writing",
+   "value": "¡Qué animal tan hermoso es el hombre!"
+  },
+  {
+   "para": "c08p008",
+   "kind": "thing",
+   "subject": "letra del plieguecillo",
+   "attribute": "matches",
+   "value": "letra del anónimo"
+  },
+  {
+   "para": "c08p011",
+   "kind": "thing",
+   "subject": "paquete de las veinticinco cartas",
+   "attribute": "holder",
+   "value": "gobernador"
+  },
+  {
+   "para": "c08p012",
+   "kind": "place",
+   "subject": "cajoncito oculto de la arquilla",
+   "attribute": "holds",
+   "value": "paquete de cartas"
+  },
+  {
+   "para": "c08p012",
+   "kind": "relation",
+   "subject": "capitán de artillería",
+   "attribute": "predecessor of",
+   "value": "Juanito Velarde"
+  },
+  {
+   "para": "c08p012",
+   "kind": "thing",
+   "subject": "plieguecillo de pruebas caligráficas",
+   "attribute": "state",
+   "value": "traspapelado"
+  },
+  {
+   "para": "c08p016",
+   "kind": "thing",
+   "subject": "paquete de cartas",
+   "attribute": "holder",
+   "value": "se las envía al marido"
+  },
+  {
+   "para": "c08p020",
+   "kind": "thing",
+   "subject": "B. L. M. del gobernador",
+   "attribute": "holder",
+   "value": "marqués de Villamelón"
+  },
+  {
+   "para": "c08p021",
+   "kind": "thing",
+   "subject": "esquelita perfumada",
+   "attribute": "smell",
+   "value": "perfumada"
+  },
+  {
+   "para": "c08p021",
+   "kind": "thing",
+   "subject": "esquelita perfumada",
+   "attribute": "holder",
+   "value": "ministro García Gómez"
+  },
+  {
+   "para": "c08p021",
+   "kind": "relation",
+   "subject": "Isabel Mazacán",
+   "attribute": "friend of",
+   "value": "García Gómez"
+  },
+  {
+   "para": "c08p021",
+   "kind": "saw",
+   "subject": "Isabel Mazacán",
+   "attribute": "told",
+   "value": "la orden del día dada por el marqués de Butrón"
+  },
+  {
+   "para": "c08p026",
+   "kind": "place",
+   "subject": "Retiro",
+   "attribute": "place",
+   "value": "ni en el Retiro ni en el Parque"
+  },
+  {
+   "para": "c08p026",
+   "kind": "place",
+   "subject": "Paseo de Recoletos",
+   "attribute": "place",
+   "value": "el Paseo de Recoletos"
+  },
+  {
+   "para": "c08p026",
+   "kind": "place",
+   "subject": "Fuente Castellana",
+   "attribute": "goes to",
+   "value": "la Fuente Castellana"
+  },
+  {
+   "para": "c08p027",
+   "kind": "place",
+   "subject": "calle de Alcalá",
+   "attribute": "place",
+   "value": "la calle de Alcalá"
+  },
+  {
+   "para": "c08p028",
+   "kind": "place",
+   "subject": "Casa de la Moneda",
+   "attribute": "place",
+   "value": "a la altura de la Casa de la Moneda"
+  },
+  {
+   "para": "c08p028",
+   "kind": "thing",
+   "subject": "landó",
+   "attribute": "maker",
+   "value": "Binder"
+  },
+  {
+   "para": "c08p028",
+   "kind": "thing",
+   "subject": "landó",
+   "attribute": "state",
+   "value": "capotas de chagrín finísimo caídas"
+  },
+  {
+   "para": "c08p028",
+   "kind": "thing",
+   "subject": "caballos del landó",
+   "attribute": "colour",
+   "value": "bayos oscuros"
+  },
+  {
+   "para": "c08p028",
+   "kind": "holder",
+   "subject": "Tom Sickles",
+   "attribute": "holder",
+   "value": "manejaba el landó"
+  },
+  {
+   "para": "c08p028",
+   "kind": "thing",
+   "subject": "traje de la condesa de Albornoz",
+   "attribute": "colour",
+   "value": "amarillo"
+  },
+  {
+   "para": "c08p028",
+   "kind": "thing",
+   "subject": "mantilla de la condesa de Albornoz",
+   "attribute": "colour",
+   "value": "negra"
+  },
+  {
+   "para": "c08p028",
+   "kind": "thing",
+   "subject": "traje de la marquesa de Valdivieso",
+   "attribute": "colour",
+   "value": "rojo"
+  },
+  {
+   "para": "c08p028",
+   "kind": "thing",
+   "subject": "mantilla de la marquesa de Valdivieso",
+   "attribute": "colour",
+   "value": "blanca"
+  },
+  {
+   "para": "c08p028",
+   "kind": "thing",
+   "subject": "peinetas de las dos primas",
+   "attribute": "material",
+   "value": "carey"
+  },
+  {
+   "para": "c08p028",
+   "kind": "relation",
+   "subject": "marquesa de Valdivieso",
+   "attribute": "relation",
+   "value": "amiga y pariente de la condesa de Albornoz"
+  },
+  {
+   "para": "c08p029",
+   "kind": "thing",
+   "subject": "landó de Butrón",
+   "attribute": "colour",
+   "value": "colores oscuros"
+  },
+  {
+   "para": "c08p029",
+   "kind": "holder",
+   "subject": "Isabel Mazacán",
+   "attribute": "holder",
+   "value": "milord preciosísimo"
+  },
+  {
+   "para": "c08p029",
+   "kind": "thing",
+   "subject": "carretela de la señora de López Moreno",
+   "attribute": "harness",
+   "value": "arreos a la calesera"
+  },
+  {
+   "para": "c08p029",
+   "kind": "thing",
+   "subject": "cochero y lacayo de López Moreno",
+   "attribute": "hat",
+   "value": "sombrero calañés"
+  },
+  {
+   "para": "c08p029",
+   "kind": "thing",
+   "subject": "chupa de cochero y lacayo",
+   "attribute": "material",
+   "value": "oscuro terciopelo"
+  },
+  {
+   "para": "c08p029",
+   "kind": "thing",
+   "subject": "Lucy",
+   "attribute": "colour",
+   "value": "vestida de azul"
+  },
+  {
+   "para": "c08p029",
+   "kind": "thing",
+   "subject": "mantilla de Lucy",
+   "attribute": "colour",
+   "value": "blanca"
+  },
+  {
+   "para": "c08p029",
+   "kind": "relation",
+   "subject": "Lucy",
+   "attribute": "daughter of",
+   "value": "señora de López Moreno"
+  },
+  {
+   "para": "c08p030",
+   "kind": "thing",
+   "subject": "landó a la Daumont",
+   "attribute": "horses",
+   "value": "cuatro caballos blancos"
+  },
+  {
+   "para": "c08p030",
+   "kind": "thing",
+   "subject": "mujerzuelas del landó",
+   "attribute": "colour",
+   "value": "encarnado"
+  },
+  {
+   "para": "c08p030",
+   "kind": "thing",
+   "subject": "sombrero de copa del rufián",
+   "attribute": "state",
+   "value": "un poco ladeado"
+  },
+  {
+   "para": "c08p030",
+   "kind": "thing",
+   "subject": "patillas del rufián",
+   "attribute": "state",
+   "value": "postizas"
+  },
+  {
+   "para": "c08p030",
+   "kind": "place",
+   "subject": "hotelito",
+   "attribute": "place",
+   "value": "emboscado en un jardín de la Castellana"
+  },
+  {
+   "para": "c08p030",
+   "kind": "saw",
+   "subject": "Martínez",
+   "attribute": "saw",
+   "value": "la escena desde una ventana del hotelito"
+  },
+  {
+   "para": "c08p035",
+   "kind": "relation",
+   "subject": "marquesa de Valdivieso",
+   "attribute": "cousin of",
+   "value": "Currita"
+  },
+  {
+   "para": "c09p002",
+   "kind": "thing",
+   "subject": "La Flor de Lis",
+   "attribute": "published",
+   "value": "aquella tarde"
+  },
+  {
+   "para": "c09p004",
+   "kind": "place",
+   "subject": "palacio de los marqueses",
+   "attribute": "place",
+   "value": "palacio de los marqueses"
+  },
+  {
+   "para": "c09p004",
+   "kind": "thing",
+   "subject": "alfombras del palacio",
+   "attribute": "state",
+   "value": "profanadas por groseros pies"
+  },
+  {
+   "para": "c09p004",
+   "kind": "saw",
+   "subject": "Pedro López",
+   "attribute": "saw",
+   "value": "la condesa de Albornoz con saut du lit"
+  },
+  {
+   "para": "c09p004",
+   "kind": "thing",
+   "subject": "saut du lit de Currita",
+   "attribute": "material",
+   "value": "fular de seda y encajes crema"
+  },
+  {
+   "para": "c09p004",
+   "kind": "state",
+   "subject": "Villamelón",
+   "attribute": "state",
+   "value": "postrado en el lecho del dolor"
+  },
+  {
+   "para": "c09p011",
+   "kind": "thing",
+   "subject": "sorbetes de naranja",
+   "attribute": "served in",
+   "value": "la misma cáscara de la fruta"
+  },
+  {
+   "para": "c09p012",
+   "kind": "holder",
+   "subject": "director de revista",
+   "attribute": "holder",
+   "value": "tarjeta del marqués de Butrón"
+  },
+  {
+   "para": "c09p012",
+   "kind": "thing",
+   "subject": "retrato de la condesa",
+   "attribute": "clothes",
+   "value": "traje de aquella misma tarde"
+  },
+  {
+   "para": "c09p012",
+   "kind": "thing",
+   "subject": "grabado",
+   "attribute": "subject",
+   "value": "fachada del palacio"
+  },
+  {
+   "para": "c09p015",
+   "kind": "thing",
+   "subject": "berlina",
+   "attribute": "holder",
+   "value": "Fernandito, pedida a las cuatro"
+  },
+  {
+   "para": "c09p015",
+   "kind": "place",
+   "subject": "Fernandito",
+   "attribute": "away from home",
+   "value": "no había vuelto a su casa"
+  },
+  {
+   "para": "c09p016",
+   "kind": "thing",
+   "subject": "B. L. M. del gobernador",
+   "attribute": "holder",
+   "value": "Fernandito"
+  },
+  {
+   "para": "c09p016",
+   "kind": "thing",
+   "subject": "papeles devueltos",
+   "attribute": "holder",
+   "value": "Fernandito"
+  },
+  {
+   "para": "c09p016",
+   "kind": "thing",
+   "subject": "segunda carta",
+   "attribute": "written by",
+   "value": "artillero"
+  },
+  {
+   "para": "c09p017",
+   "kind": "thing",
+   "subject": "bastón",
+   "attribute": "material",
+   "value": "puño de plata"
+  },
+  {
+   "para": "c09p017",
+   "kind": "thing",
+   "subject": "caña de bambú",
+   "attribute": "material",
+   "value": "bambú nudosa y flexible"
+  },
+  {
+   "para": "c09p017",
+   "kind": "place",
+   "subject": "cuarto de vestir",
+   "attribute": "place",
+   "value": "cuarto de vestir de Fernandito"
+  },
+  {
+   "para": "c09p018",
+   "kind": "place",
+   "subject": "gran galería",
+   "attribute": "state",
+   "value": "adornada con plantas exóticas, jaulas de pájaros y curiosidades"
+  },
+  {
+   "para": "c09p018",
+   "kind": "thing",
+   "subject": "perro de Kamschatka",
+   "attribute": "kind",
+   "value": "gran perro"
+  },
+  {
+   "para": "c09p020",
+   "kind": "thing",
+   "subject": "perro de Kamschatka",
+   "attribute": "colour",
+   "value": "negro pelaje erizado"
+  },
+  {
+   "para": "c09p020",
+   "kind": "thing",
+   "subject": "perro de Kamschatka",
+   "attribute": "state",
+   "value": "tendido sobre la alfombra"
+  },
+  {
+   "para": "c09p022",
+   "kind": "place",
+   "subject": "Fornos",
+   "attribute": "visited",
+   "value": "fuese derecho a Fornos"
+  },
+  {
+   "para": "c09p022",
+   "kind": "place",
+   "subject": "Casino",
+   "attribute": "visited",
+   "value": "luego al Casino"
+  },
+  {
+   "para": "c09p022",
+   "kind": "place",
+   "subject": "Veloz",
+   "attribute": "visited",
+   "value": "luego al Veloz"
+  },
+  {
+   "para": "c09p023",
+   "kind": "relation",
+   "subject": "Pedro de Vivar",
+   "attribute": "relation",
+   "value": "segundón de una gran casa"
+  },
+  {
+   "para": "c09p023",
+   "kind": "habit",
+   "subject": "Pedro de Vivar",
+   "attribute": "habit",
+   "value": "vivía del juego el tiempo que no estaba borracho"
+  },
+  {
+   "para": "c09p023",
+   "kind": "thing",
+   "subject": "botella de ginebra",
+   "attribute": "kind",
+   "value": "gran botella de ginebra"
+  },
+  {
+   "para": "c09p023",
+   "kind": "thing",
+   "subject": "copa",
+   "attribute": "material",
+   "value": "cristal"
+  },
+  {
+   "para": "c09p023",
+   "kind": "thing",
+   "subject": "terrones de azúcar",
+   "attribute": "kind",
+   "value": "azúcar"
+  },
+  {
+   "para": "c09p023",
+   "kind": "thing",
+   "subject": "traje de Pedro de Vivar",
+   "attribute": "state",
+   "value": "abandonado y hasta sucio"
+  },
+  {
+   "para": "c09p023",
+   "kind": "place",
+   "subject": "Veloz",
+   "attribute": "place",
+   "value": "apartado gabinete del Veloz"
+  },
+  {
+   "para": "c09p023",
+   "kind": "relation",
+   "subject": "Pedro de Vivar",
+   "attribute": "nickname",
+   "value": "Diógenes"
+  },
+  {
+   "para": "c09p034",
+   "kind": "thing",
+   "subject": "La España con Honra",
+   "attribute": "kind",
+   "value": "periódico ministerial"
+  },
+  {
+   "para": "c09p035",
+   "kind": "holder",
+   "subject": "paquete de cartas",
+   "attribute": "holder",
+   "value": "marqués de Villamelón"
+  },
+  {
+   "para": "c09p036",
+   "kind": "thing",
+   "subject": "El Puente de Alcolea",
+   "attribute": "kind",
+   "value": "periódico ministerial"
+  },
+  {
+   "para": "c09p039",
+   "kind": "thing",
+   "subject": "barba de Butrón",
+   "attribute": "colour",
+   "value": "blanca por completo"
+  },
+  {
+   "para": "c09p039",
+   "kind": "habit",
+   "subject": "Butrón",
+   "attribute": "habit",
+   "value": "secretos de alquimia de su tocador"
+  },
+  {
+   "para": "c09p039",
+   "kind": "saw",
+   "subject": "Butrón",
+   "attribute": "saw",
+   "value": "llegó con la barba blanca"
+  },
+  {
+   "para": "c09p040",
+   "kind": "thing",
+   "subject": "monje de Alemania",
+   "attribute": "colour",
+   "value": "barba negra"
+  },
+  {
+   "para": "c09p040",
+   "kind": "thing",
+   "subject": "monje de Alemania",
+   "attribute": "colour",
+   "value": "pelo blanco por completo"
+  },
+  {
+   "para": "c09p042",
+   "kind": "thing",
+   "subject": "embajador polaco",
+   "attribute": "colour",
+   "value": "cabello negro y barba blanca"
+  },
+  {
+   "para": "c09p045",
+   "kind": "thing",
+   "subject": "perro de Kamschatka",
+   "attribute": "colour",
+   "value": "amarillento"
+  },
+  {
+   "para": "c09p045",
+   "kind": "relation",
+   "subject": "Juanito Velarde",
+   "attribute": "friend of",
+   "value": "fina amistad de Currita"
+  },
+  {
+   "para": "c09p047",
+   "kind": "place",
+   "subject": "casa del marqués de Butrón",
+   "attribute": "place",
+   "value": "casa del marqués de Butrón"
+  },
+  {
+   "para": "c09p047",
+   "kind": "thing",
+   "subject": "gran trinchante de plata",
+   "attribute": "holder",
+   "value": "Villamelón"
+  },
+  {
+   "para": "c09p047",
+   "kind": "relation",
+   "subject": "padrino de Villamelón",
+   "attribute": "gave",
+   "value": "gran trinchante de plata"
+  },
+  {
+   "para": "c09p049",
+   "kind": "place",
+   "subject": "salones del marqués de Butrón",
+   "attribute": "state",
+   "value": "abiertas de par en par"
+  },
+  {
+   "para": "c09p049",
+   "kind": "place",
+   "subject": "gabinete más próximo al vestíbulo",
+   "attribute": "holder",
+   "value": "marqués y marquesa de Butrón recibían"
+  },
+  {
+   "para": "c09p050",
+   "kind": "place",
+   "subject": "Fernandito",
+   "attribute": "walks behind",
+   "value": "a retaguardia"
+  },
+  {
+   "para": "c09p050",
+   "kind": "saw",
+   "subject": "Juanito Velarde",
+   "attribute": "holder",
+   "value": "brazo de Currita"
+  },
+  {
+   "para": "c09p052",
+   "kind": "thing",
+   "subject": "abanico de Currita",
+   "attribute": "material",
+   "value": "plumas"
+  },
+  {
+   "para": "c09p052",
+   "kind": "thing",
+   "subject": "lacito azul y blanco",
+   "attribute": "holder",
+   "value": "Juanito Velarde"
+  },
+  {
+   "para": "c09p057",
+   "kind": "place",
+   "subject": "salón bajo",
+   "attribute": "place",
+   "value": "prolongaba en un pequeño jardín"
+  },
+  {
+   "para": "c09p057",
+   "kind": "thing",
+   "subject": "farolillos",
+   "attribute": "kind",
+   "value": "a la veneciana"
+  },
+  {
+   "para": "c09p057",
+   "kind": "thing",
+   "subject": "librea de la casa",
+   "attribute": "colour",
+   "value": "verde y amarilla"
+  },
+  {
+   "para": "c09p057",
+   "kind": "thing",
+   "subject": "bandejas",
+   "attribute": "material",
+   "value": "plata"
+  },
+  {
+   "para": "c09p057",
+   "kind": "thing",
+   "subject": "lacayos",
+   "attribute": "hair",
+   "value": "pelucas empolvadas"
+  },
+  {
+   "para": "c09p058",
+   "kind": "holder",
+   "subject": "duquesa de Bara",
+   "attribute": "holder",
+   "value": "sorbete"
+  },
+  {
+   "para": "c09p063",
+   "kind": "place",
+   "subject": "Diógenes",
+   "attribute": "place",
+   "value": "San Antonio"
+  }
+ ]
+}

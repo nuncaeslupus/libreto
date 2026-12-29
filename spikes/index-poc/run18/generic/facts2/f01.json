@@ -1,0 +1,916 @@
+{
+ "facts": [
+  {
+   "para": "c04p001",
+   "entity": "Evangelina",
+   "property": "salute",
+   "value": "guarita (dice di esserlo)",
+   "when": "scene",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c04p011",
+   "entity": "Evangelina",
+   "property": "stato",
+   "value": "incinta, il figlio non ancora nato",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p016",
+   "entity": "fantesca (domestica di casa)",
+   "property": "lavoro",
+   "value": "porta il caffè",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p019",
+   "entity": "Evangelina",
+   "property": "stato di salute dichiarato alla fantesca",
+   "value": "costipata",
+   "when": "scene",
+   "account": "Evangelina dice alla fantesca; il narratore lo chiama una bugia"
+  },
+  {
+   "para": "c04p021",
+   "entity": "dottore (inquilino della casa)",
+   "property": "abita",
+   "value": "nella casa, con cavalli in scuderia",
+   "when": "scene",
+   "account": "narratore dice"
+  },
+  {
+   "para": "c04p021",
+   "entity": "cavalli del dottore",
+   "property": "tenuti in",
+   "value": "scuderia della casa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p022",
+   "entity": "gravidanza di Evangelina",
+   "property": "conosciuta da",
+   "value": "solo dal padre di Evangelina (proposta)",
+   "when": "scene",
+   "account": "narratore propone a Evangelina"
+  },
+  {
+   "para": "c05p001",
+   "entity": "inquilino del secondo piano",
+   "property": "abita",
+   "value": "al secondo piano della casa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p007",
+   "entity": "Emilio (bambino)",
+   "property": "aspetto",
+   "value": "bambino piccolo, spalle nude, faccia ridente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p009",
+   "entity": "Emilio (bambino)",
+   "property": "dice di voler bene al narratore",
+   "value": "tanto così",
+   "when": "scene",
+   "account": "Emilio dice al narratore"
+  },
+  {
+   "para": "c05p011",
+   "entity": "giovane madre (di Emilio)",
+   "property": "abita o lavora",
+   "value": "in una bottega vicina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p012",
+   "entity": "Emilio (bambino)",
+   "property": "nome",
+   "value": "Emilio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p013",
+   "entity": "Emilio (bambino)",
+   "property": "vede il bottone del narratore come",
+   "value": "un brillante d'acqua purissima",
+   "when": "scene",
+   "account": "narratore descrive lo sguardo di Emilio"
+  },
+  {
+   "para": "c05p013",
+   "entity": "bottone da camicia del narratore",
+   "property": "materiale",
+   "value": "vetro sfaccettato",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p014",
+   "entity": "giovane madre (di Emilio)",
+   "property": "figlio",
+   "value": "Emilio, è suo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p020",
+   "entity": "figlio non ancora nato del narratore",
+   "property": "appartiene a",
+   "value": "il narratore",
+   "when": "scene",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c05p026",
+   "entity": "narratore (Epaminonda)",
+   "property": "professione",
+   "value": "avvocato senza clientela",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p026",
+   "entity": "narratore (Epaminonda)",
+   "property": "età attuale",
+   "value": "settant'anni sonati",
+   "when": "narrator's old age (narrating now)",
+   "account": "story"
+  },
+  {
+   "para": "c05p027",
+   "entity": "narratore (Epaminonda)",
+   "property": "età",
+   "value": "venticinque anni",
+   "when": "that May morning",
+   "account": "story"
+  },
+  {
+   "para": "c05p029",
+   "entity": "narratore (Epaminonda)",
+   "property": "carattere da giovane",
+   "value": "cinico per vezzo, scioperato per abitudine, marito per imitazione",
+   "when": "before the birth (youth)",
+   "account": "narratore descrive sé stesso"
+  },
+  {
+   "para": "c05p031",
+   "entity": "narratore (Epaminonda)",
+   "property": "esame di diritto canonico",
+   "value": "superato all'Università di Pavia",
+   "when": "before the marriage",
+   "account": "story"
+  },
+  {
+   "para": "c05p031",
+   "entity": "narratore (Epaminonda)",
+   "property": "sposa",
+   "value": "Evangelina, davanti al sindaco",
+   "when": "before the birth",
+   "account": "story"
+  },
+  {
+   "para": "c05p033",
+   "entity": "vecchio sulla panca di granito",
+   "property": "abitudine",
+   "value": "siede sempre nella stessa panca sotto le acacie",
+   "when": "often (as remembered)",
+   "account": "narratore ricorda"
+  },
+  {
+   "para": "c05p034",
+   "entity": "figli del vecchio",
+   "property": "stato",
+   "value": "morti, sepolti sotto la sabbia del viale",
+   "when": "scene",
+   "account": "narratore immagina le parole del vecchio"
+  },
+  {
+   "para": "c05p034",
+   "entity": "figli del vecchio",
+   "property": "età",
+   "value": "avrebbero avuto l'età del narratore",
+   "when": "scene",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c05p038",
+   "entity": "fringuello (nido)",
+   "property": "nido",
+   "value": "nido incominciato nell'acacia della siepe",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p039",
+   "entity": "laghetto del viale",
+   "property": "contiene",
+   "value": "anitrelle e pesciolini d'oro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p049",
+   "entity": "donnina bionda sulla panca sotto la glicinia",
+   "property": "aspetto",
+   "value": "faccetta capricciosa, naso aquilino, occhi azzurri, capelli biondi",
+   "when": "scene",
+   "account": "narratore osserva"
+  },
+  {
+   "para": "c05p049",
+   "entity": "uomo con la donnina bionda",
+   "property": "aspetto",
+   "value": "dev'essere bello",
+   "when": "scene",
+   "account": "narratore immagina"
+  },
+  {
+   "para": "c05p052",
+   "entity": "donnina bionda",
+   "property": "ha fra i capelli",
+   "value": "un fiore del prato",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p002",
+   "entity": "narratore (Epaminonda)",
+   "property": "pianerottolo",
+   "value": "l'ultimo della scala prima di casa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "Evangelina",
+   "property": "dice al narratore sul suo sospetto",
+   "value": "non era vero niente",
+   "when": "scene",
+   "account": "Evangelina dice al narratore"
+  },
+  {
+   "para": "c06p007",
+   "entity": "orologio a pendolo",
+   "property": "posizione nella casa",
+   "value": "unico orologio della casa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "narratore (Epaminonda)",
+   "property": "assenza da casa",
+   "value": "un'ora e venti minuti",
+   "when": "scene",
+   "account": "narratore riferisce, basandosi sull'orologio"
+  },
+  {
+   "para": "c06p007",
+   "entity": "Evangelina",
+   "property": "cosa ha fatto durante l'assenza",
+   "value": "si è alzata, vestita, riordinato le stanze, desiderato una limonata",
+   "when": "during the narrator's absence",
+   "account": "story"
+  },
+  {
+   "para": "c06p009",
+   "entity": "Evangelina",
+   "property": "limonata",
+   "value": "non bevuta: mancavano zucchero e limone",
+   "when": "during the narrator's absence",
+   "account": "story"
+  },
+  {
+   "para": "c06p014",
+   "entity": "famiglia (narratore ed Evangelina)",
+   "property": "ricchezza",
+   "value": "non ricchi",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p017",
+   "entity": "narratore (Epaminonda)",
+   "property": "clienti",
+   "value": "un primo cliente che non sa decidersi a litigare",
+   "when": "scene",
+   "account": "narratore scherza"
+  },
+  {
+   "para": "c06p020",
+   "entity": "medici",
+   "property": "voglie in gravidanza",
+   "value": "dipendono dall'ansia delle madri, non dalla voglia",
+   "when": "scene",
+   "account": "Evangelina sostiene, citando dei medici"
+  },
+  {
+   "para": "c06p023",
+   "entity": "Evangelina",
+   "property": "letture durante l'assenza del narratore",
+   "value": "ha letto un grosso volume in folio di ostetricia",
+   "when": "during the narrator's absence",
+   "account": "Evangelina dice di averlo letto tutto"
+  },
+  {
+   "para": "c06p023",
+   "entity": "volume in folio di ostetricia",
+   "property": "posto",
+   "value": "ultimo palchetto della libreria del narratore",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p025",
+   "entity": "volume in folio di ostetricia",
+   "property": "custodito",
+   "value": "chiuso a chiave nella scrivania del narratore",
+   "when": "that evening",
+   "account": "story"
+  },
+  {
+   "para": "c06p026",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "lavoro e luogo",
+   "value": "in campagna, con bacherozzoli (bachi)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p027",
+   "entity": "nascituro",
+   "property": "sesso e aspetto secondo il suocero",
+   "value": "maschio, ingegnere alto e robusto, bruno, con barba nera",
+   "when": "future (after birth)",
+   "account": "suocero sostiene"
+  },
+  {
+   "para": "c06p034",
+   "entity": "nascituro (figlio)",
+   "property": "data di nascita prevista",
+   "value": "gennaio",
+   "when": "future (due date)",
+   "account": "story"
+  },
+  {
+   "para": "c06p034",
+   "entity": "gennaio (mese)",
+   "property": "statistica",
+   "value": "è il mese dei più grandi intelletti dell'umanità",
+   "when": "scene",
+   "account": "narratore riferisce una statistica che ha letto"
+  },
+  {
+   "para": "c06p037",
+   "entity": "padre e nonno del narratore",
+   "property": "malattie ereditarie",
+   "value": "non ne soffrivano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p037",
+   "entity": "narratore (Epaminonda)",
+   "property": "malattie ereditarie",
+   "value": "nessuna",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p037",
+   "entity": "Evangelina",
+   "property": "malattie ereditarie",
+   "value": "nessuna",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p038",
+   "entity": "puttino di gesso che ride",
+   "property": "posto",
+   "value": "camera da letto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p038",
+   "entity": "puttino di gesso che piange",
+   "property": "posto",
+   "value": "salotto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p040",
+   "entity": "sarta",
+   "property": "azione",
+   "value": "consola Evangelina alla meglio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p042",
+   "entity": "Evangelina",
+   "property": "lavoro",
+   "value": "prepara camicini per il nascituro",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p042",
+   "entity": "camicini del nascituro",
+   "property": "misura",
+   "value": "sembrano soverchiamente piccoli",
+   "when": "scene",
+   "account": "narratore sospetta"
+  },
+  {
+   "para": "c06p043",
+   "entity": "camicino misurato sul puttino",
+   "property": "misura",
+   "value": "un po' stretto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p044",
+   "entity": "camicino per il nascituro",
+   "property": "rispetto al modello",
+   "value": "più grande del modello",
+   "when": "scene",
+   "account": "Evangelina dice"
+  },
+  {
+   "para": "c07p007",
+   "entity": "nascituro (figlio)",
+   "property": "arrivo previsto",
+   "value": "oggi o domani",
+   "when": "early January",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c07p009",
+   "entity": "levatrice",
+   "property": "presenza",
+   "value": "al parto, in casa",
+   "when": "the day of birth",
+   "account": "story"
+  },
+  {
+   "para": "c07p009",
+   "entity": "medico",
+   "property": "posto durante il parto",
+   "value": "in salotto",
+   "when": "the day of birth",
+   "account": "story"
+  },
+  {
+   "para": "c07p013",
+   "entity": "medico",
+   "property": "giudizio sui padri presenti",
+   "value": "sono d'impiccio",
+   "when": "the day of birth",
+   "account": "medico dice"
+  },
+  {
+   "para": "c07p019",
+   "entity": "nascituro (figlio)",
+   "property": "sesso",
+   "value": "maschio",
+   "when": "the day of birth",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c07p021",
+   "entity": "ippocastani dei viali",
+   "property": "stato",
+   "value": "nudi e coperti di neve",
+   "when": "that winter",
+   "account": "story"
+  },
+  {
+   "para": "c07p022",
+   "entity": "nido dell'acacia",
+   "property": "stato",
+   "value": "scomparso",
+   "when": "that winter",
+   "account": "narratore vede; ipotizza che lo abbia preso un monello"
+  },
+  {
+   "para": "c07p023",
+   "entity": "nascituro (figlio)",
+   "property": "sesso, dubbio",
+   "value": "se non fosse un maschio",
+   "when": "the day of birth",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c07p026",
+   "entity": "nascituro (figlio)",
+   "property": "stato",
+   "value": "già nato",
+   "when": "the day of birth",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c07p029",
+   "entity": "portinaia",
+   "property": "sa della nascita",
+   "value": "non sapeva nulla",
+   "when": "the narrator's return",
+   "account": "story"
+  },
+  {
+   "para": "c07p033",
+   "entity": "narratore (Epaminonda)",
+   "property": "sente",
+   "value": "il grido del neonato",
+   "when": "the day of birth",
+   "account": "story"
+  },
+  {
+   "para": "c08p003",
+   "entity": "Augusto (figlio)",
+   "property": "sesso",
+   "value": "maschio",
+   "when": "at birth",
+   "account": "story"
+  },
+  {
+   "para": "c08p005",
+   "entity": "Augusto (figlio)",
+   "property": "sesso",
+   "value": "bel maschio",
+   "when": "at birth",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c08p007",
+   "entity": "Evangelina",
+   "property": "stato",
+   "value": "pallida, a letto dopo il parto",
+   "when": "after birth",
+   "account": "story"
+  },
+  {
+   "para": "c08p011",
+   "entity": "Augusto (figlio)",
+   "property": "aspetto",
+   "value": "corpicino minuscolo in fascia candida, faccia rossa, cuffia troppo larga",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p013",
+   "entity": "Augusto (figlio)",
+   "property": "nome",
+   "value": "Augusto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p013",
+   "entity": "Augusto (figlio)",
+   "property": "indole",
+   "value": "bonino, probabilmente paziente e rassegnato",
+   "when": "scene",
+   "account": "narratore deduce"
+  },
+  {
+   "para": "c08p017",
+   "entity": "Augusto (figlio)",
+   "property": "non gli piacciono",
+   "value": "i baci della gente baffuta",
+   "when": "scene",
+   "account": "narratore interpreta il suo strillo"
+  },
+  {
+   "para": "c08p022",
+   "entity": "Augusto (figlio)",
+   "property": "reazione al padre",
+   "value": "smette di piangere quando il narratore lo prende",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p026",
+   "entity": "specchiera",
+   "property": "appartiene a",
+   "value": "Evangelina, accanto al letto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p027",
+   "entity": "narratore (Epaminonda)",
+   "property": "aspetto",
+   "value": "ha i baffi",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p029",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "ritiene che i gesti di Augusto siano diretti a lui",
+   "value": "sì",
+   "when": "scene",
+   "account": "suocero sostiene"
+  },
+  {
+   "para": "c08p031",
+   "entity": "Evangelina",
+   "property": "da neonata",
+   "value": "succhiava allo stesso modo il naso del padre",
+   "when": "at her own birth",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c08p034",
+   "entity": "signora Geltrude",
+   "property": "ruolo",
+   "value": "collaboratrice in casa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p036",
+   "entity": "signora Geltrude",
+   "property": "prepara",
+   "value": "bicchiere d'acqua tiepida inzuccherata con fantoccino di tela",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p038",
+   "entity": "narratore (Epaminonda)",
+   "property": "ruolo",
+   "value": "balia di Augusto, con il fantoccino di tela",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p041",
+   "entity": "Augusto (figlio)",
+   "property": "succhia",
+   "value": "da maestro, non per insegnamento della mamma",
+   "when": "scene",
+   "account": "suocero scherza"
+  },
+  {
+   "para": "c08p042",
+   "entity": "Augusto (figlio)",
+   "property": "si addormenta",
+   "value": "sul petto del narratore",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p001",
+   "entity": "narratore (Epaminonda)",
+   "property": "ruolo",
+   "value": "prima balia di Augusto per tre giorni interi",
+   "when": "the first three days",
+   "account": "story"
+  },
+  {
+   "para": "c09p002",
+   "entity": "Evangelina",
+   "property": "allatta",
+   "value": "Augusto",
+   "when": "the third day",
+   "account": "story"
+  },
+  {
+   "para": "c09p003",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "toglie di mezzo",
+   "value": "il deschetto e il bicchiere dell'acqua inzuccherata",
+   "when": "the third day",
+   "account": "story"
+  },
+  {
+   "para": "c09p004",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "geloso",
+   "value": "del nipote e della paternità del narratore",
+   "when": "the third days",
+   "account": "narratore riferisce"
+  },
+  {
+   "para": "c09p006",
+   "entity": "Augusto (figlio)",
+   "property": "appartiene",
+   "value": "più a Evangelina che al narratore",
+   "when": "scene",
+   "account": "narratore argomenta per ironia"
+  },
+  {
+   "para": "c09p009",
+   "entity": "figlie",
+   "property": "sono",
+   "value": "un altro paio di maniche",
+   "when": "scene",
+   "account": "suocero prova a dire"
+  },
+  {
+   "para": "c09p010",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "fermata",
+   "value": "rimane oltre i due giorni previsti",
+   "when": "after the third day",
+   "account": "story"
+  },
+  {
+   "para": "c09p011",
+   "entity": "medico",
+   "property": "giudizio",
+   "value": "tutto va benissimo; Augusto sta a meraviglia; la puerpera è fuor di pericolo",
+   "when": "after the third day",
+   "account": "story"
+  },
+  {
+   "para": "c09p012",
+   "entity": "signora Geltrude",
+   "property": "ruolo",
+   "value": "viene alcuni giorni ancora a dare lezioni a Evangelina",
+   "when": "after the birth",
+   "account": "story"
+  },
+  {
+   "para": "c09p013",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "partenza",
+   "value": "partirà domani",
+   "when": "the third days",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c09p015",
+   "entity": "giorno della partenza",
+   "property": "giorno",
+   "value": "venerdì",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c09p016",
+   "entity": "valigia del suocero",
+   "property": "viaggia",
+   "value": "da Monza a Milano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p016",
+   "entity": "valigia del suocero",
+   "property": "stato",
+   "value": "non si chiude",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c09p016",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "casa",
+   "value": "Monza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p016",
+   "entity": "narratore ed Evangelina",
+   "property": "città",
+   "value": "Milano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p027",
+   "entity": "cravatta del suocero",
+   "property": "stato",
+   "value": "non si trova",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c09p031",
+   "entity": "cravatta del suocero",
+   "property": "posto",
+   "value": "nella valigia",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c09p033",
+   "entity": "partenza del treno",
+   "property": "orario",
+   "value": "undici e mezza",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c09p033",
+   "entity": "orologio a pendolo della casa",
+   "property": "segna",
+   "value": "tre quarti",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c09p033",
+   "entity": "orologio da tasca del suocero",
+   "property": "segna",
+   "value": "poco più della mezza",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c09p035",
+   "entity": "orologio da tasca del suocero",
+   "property": "è",
+   "value": "in regola",
+   "when": "that morning",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c09p036",
+   "entity": "orologio a pendolo della casa",
+   "property": "segna",
+   "value": "l'ora di Roma",
+   "when": "that morning",
+   "account": "Evangelina scherza"
+  },
+  {
+   "para": "c09p036",
+   "entity": "orologio da tasca del suocero",
+   "property": "segna",
+   "value": "l'ora di Monza",
+   "when": "that morning",
+   "account": "Evangelina scherza"
+  },
+  {
+   "para": "c09p040",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "viaggio",
+   "value": "perde il treno: sportello dei biglietti già chiuso",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c09p042",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "decisione",
+   "value": "non parte oggi perché è venerdì",
+   "when": "that morning",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c09p044",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "passa i gabellieri",
+   "value": "con la valigia, che viene pesata",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c09p048",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "non può restare una settimana",
+   "value": "ha mille faccende a Monza",
+   "when": "scene",
+   "account": "suocero dice"
+  },
+  {
+   "para": "c09p048",
+   "entity": "suocero (padre di Evangelina)",
+   "property": "battesimo di Augusto",
+   "value": "lo battezza domenica",
+   "when": "scene",
+   "account": "suocero promette al narratore"
+  },
+  {
+   "para": "c09p049",
+   "entity": "zia Simplicia",
+   "property": "stato e luogo",
+   "value": "guarita, abita a Pavia, disposta a venire come madrina",
+   "when": "scene",
+   "account": "Evangelina riferisce una lettera di Simplicia"
+  },
+  {
+   "para": "c09p053",
+   "entity": "battesimo di Augusto",
+   "property": "svolgimento",
+   "value": "solenne, con confetti per gli amici, pagati dal suocero",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

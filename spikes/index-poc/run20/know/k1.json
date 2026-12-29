@@ -1,0 +1,440 @@
+{
+ "rows": [
+  {
+   "para": "c01p043",
+   "kind": "shows",
+   "who": "señora gorda",
+   "event": "dice que la condesa escandaliza a Madrid como acostumbra"
+  },
+  {
+   "para": "c01p044",
+   "kind": "private",
+   "event": "la señora gorda y la joven acompañante hablan de la condesa a la vista del niño",
+   "knowers": [
+    "señora gorda",
+    "joven acompañante"
+   ],
+   "not": [
+    "Paquito Luján"
+   ]
+  },
+  {
+   "para": "c01p056",
+   "kind": "private",
+   "event": "el padre rector habla breve rato al oído de Paquito en la verja",
+   "knowers": [
+    "padre rector",
+    "Paquito Luján"
+   ],
+   "not": []
+  },
+  {
+   "para": "c02p015",
+   "kind": "private",
+   "event": "María Valdivieso y Paco Vélez discuten a escondidas tras el caballete; Lucy escucha",
+   "knowers": [
+    "María Valdivieso",
+    "Paco Vélez"
+   ],
+   "not": [
+    "Lucy"
+   ]
+  },
+  {
+   "para": "c02p066",
+   "kind": "private",
+   "event": "García Gómez le ha dicho a Isabel Mazacán lo del nombramiento",
+   "knowers": [
+    "Isabel Mazacán",
+    "García Gómez"
+   ],
+   "not": []
+  },
+  {
+   "para": "c02p074",
+   "kind": "private",
+   "event": "Isabel Mazacán revela que Juanito Velarde tendrá la Secretaría particular",
+   "knowers": [
+    "Isabel Mazacán"
+   ],
+   "not": [
+    "Pilar Balsano"
+   ]
+  },
+  {
+   "para": "c02p078",
+   "kind": "shows",
+   "who": "Isabel Mazacán",
+   "event": "insinúa que Velarde es el amante de Currita"
+  },
+  {
+   "para": "c02p086",
+   "kind": "shows",
+   "who": "Butrón",
+   "event": "recuerda que estuvo en la abdicación y que se lo contó Pepe Cerneta"
+  },
+  {
+   "para": "c02p088",
+   "kind": "private",
+   "event": "la reina le ha contestado que invitará a Currita a la comunión en Roma",
+   "knowers": [
+    "Butrón"
+   ],
+   "not": [
+    "Isabel Mazacán"
+   ]
+  },
+  {
+   "para": "c02p097",
+   "kind": "private",
+   "event": "Butrón pide que nadie diga nada a Currita antes de que él hable con ella",
+   "knowers": [
+    "Butrón",
+    "Isabel Mazacán",
+    "duquesa de Bara",
+    "Carmen Tagle",
+    "Gorito Sardona"
+   ],
+   "not": [
+    "Currita"
+   ]
+  },
+  {
+   "para": "c03p043",
+   "kind": "private",
+   "event": "en el consejillo el ministro de Ultramar propone que se ofrezca el cargo a Currita",
+   "knowers": [
+    "ministro de Ultramar"
+   ],
+   "not": []
+  },
+  {
+   "para": "c03p046",
+   "kind": "private",
+   "event": "el presidente del Consejo hace la propuesta a Villamelón, con una escena",
+   "knowers": [
+    "Villamelón",
+    "presidente del Consejo"
+   ],
+   "not": [
+    "Currita"
+   ]
+  },
+  {
+   "para": "c03p053",
+   "kind": "private",
+   "event": "Mazacán cuenta lo que García Gómez le dijo del consejillo",
+   "knowers": [
+    "García Gómez",
+    "Isabel Mazacán"
+   ],
+   "not": [
+    "Currita"
+   ]
+  },
+  {
+   "para": "c03p055",
+   "kind": "shows",
+   "who": "Isabel Mazacán",
+   "event": "afirma que García Gómez le contó lo mismo que Currita dice"
+  },
+  {
+   "para": "c03p057",
+   "kind": "private",
+   "event": "la correspondencia de París, incluida la carta de la reina, pasa por el gabinete negro de García Gómez",
+   "knowers": [
+    "García Gómez"
+   ],
+   "not": []
+  },
+  {
+   "para": "c03p061",
+   "kind": "private",
+   "event": "Butrón lleva a Mazacán al hueco de una ventana y hablan a solas",
+   "knowers": [
+    "Butrón",
+    "Isabel Mazacán"
+   ],
+   "not": [
+    "Currita",
+    "duquesa de Bara"
+   ]
+  },
+  {
+   "para": "c03p062",
+   "kind": "private",
+   "event": "Currita tiene cita con la reina en Marsella el 15 de octubre",
+   "knowers": [
+    "Currita"
+   ],
+   "not": []
+  },
+  {
+   "para": "c03p065",
+   "kind": "private",
+   "event": "Currita envía por correo a mademoiselle Dosne una caricatura de los Thiers",
+   "knowers": [
+    "Currita",
+    "mademoiselle Dosne"
+   ],
+   "not": []
+  },
+  {
+   "para": "c03p067",
+   "kind": "private",
+   "event": "Pantojas piensa la hipocresía de las damas sin decirlo",
+   "knowers": [
+    "Casimiro Pantojas"
+   ],
+   "not": [
+    "duquesa de Bara",
+    "López Moreno",
+    "Carmen Tagle"
+   ]
+  },
+  {
+   "para": "c03p076",
+   "kind": "private",
+   "event": "Butrón pide a Currita explicaciones a solas en la berlina",
+   "knowers": [
+    "Currita",
+    "Butrón"
+   ],
+   "not": [
+    "Isabel Mazacán"
+   ]
+  },
+  {
+   "para": "c03p084",
+   "kind": "private",
+   "event": "Butrón susurra a Currita que los van a tomar por conspiradores",
+   "knowers": [
+    "Currita",
+    "Butrón"
+   ],
+   "not": [
+    "gobernador civil"
+   ]
+  },
+  {
+   "para": "c03p085",
+   "kind": "private",
+   "event": "Currita concibe una idea atrevida al oír a Butrón",
+   "knowers": [
+    "Currita"
+   ],
+   "not": [
+    "Butrón"
+   ]
+  },
+  {
+   "para": "c03p093",
+   "kind": "private",
+   "event": "Currita entra por la escalera de servicio sin que la vea nadie",
+   "knowers": [
+    "Currita",
+    "Kate"
+   ],
+   "not": [
+    "Martínez",
+    "duque de Bringas",
+    "Juanito Velarde"
+   ]
+  },
+  {
+   "para": "c03p102",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "recuerda que Paquito vuelve hoy del colegio"
+  },
+  {
+   "para": "c04p005",
+   "kind": "private",
+   "event": "Villamelón habla misteriosamente con el ministro de la Gobernación",
+   "knowers": [
+    "Villamelón",
+    "Martínez"
+   ],
+   "not": [
+    "Paquito Luján"
+   ]
+  },
+  {
+   "para": "c04p010",
+   "kind": "private",
+   "event": "Paquito tira a escondidas las dos pesetas dentro de la figura japonesa",
+   "knowers": [
+    "Paquito Luján"
+   ],
+   "not": [
+    "Villamelón",
+    "Martínez"
+   ]
+  },
+  {
+   "para": "c04p036",
+   "kind": "private",
+   "event": "Villamelón anuncia que servirá dos pasteles sin decir lo que contienen",
+   "knowers": [
+    "Villamelón",
+    "Martínez"
+   ],
+   "not": []
+  },
+  {
+   "para": "c04p046",
+   "kind": "private",
+   "event": "Currita escribe a solas una carta anónima en su boudoir",
+   "knowers": [
+    "Currita"
+   ],
+   "not": []
+  },
+  {
+   "para": "c04p051",
+   "kind": "private",
+   "event": "Currita sale de noche por la puerta del jardín, sin que la vean",
+   "knowers": [
+    "Currita"
+   ],
+   "not": [
+    "Kate",
+    "Villamelón"
+   ]
+  },
+  {
+   "para": "c04p059",
+   "kind": "private",
+   "event": "Paquito pasa la noche olvidado en la Nursery",
+   "knowers": [
+    "Paquito Luján"
+   ],
+   "not": [
+    "Currita",
+    "Villamelón"
+   ]
+  },
+  {
+   "para": "c05p001",
+   "kind": "private",
+   "event": "Miss Buteffull oye llorar al niño y no entra",
+   "knowers": [
+    "Miss Buteffull"
+   ],
+   "not": [
+    "Currita",
+    "Villamelón"
+   ]
+  },
+  {
+   "para": "c05p002",
+   "kind": "private",
+   "event": "Magdalena consuela a Paquito hasta que se duerme",
+   "knowers": [
+    "Magdalena",
+    "Paquito Luján"
+   ],
+   "not": [
+    "Currita",
+    "Villamelón"
+   ]
+  },
+  {
+   "para": "c05p005",
+   "kind": "shows",
+   "who": "Paquito Luján",
+   "event": "guarda en la memoria la lista de todos los agravios de sus padres"
+  },
+  {
+   "para": "c05p013",
+   "kind": "shows",
+   "who": "Paquito Luján",
+   "event": "recuerda que su padre le dijo que se fuera y le dio dos pesetas"
+  },
+  {
+   "para": "c05p024",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "pregunta si el buey Apis comió ayer en casa"
+  },
+  {
+   "para": "c05p028",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "pregunta si el buey Apis dijo algo anoche sobre el nombramiento"
+  },
+  {
+   "para": "c05p032",
+   "kind": "shows",
+   "who": "Villamelón",
+   "event": "recuerda lo que el ministro dijo del pastel de ratas"
+  },
+  {
+   "para": "c05p032",
+   "kind": "private",
+   "event": "Villamelón dice a Velarde que presentará a Currita una carta",
+   "knowers": [
+    "Villamelón",
+    "Juanito Velarde"
+   ],
+   "not": [
+    "Currita"
+   ]
+  },
+  {
+   "para": "c05p037",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "recuerda a Villamelón que le dijo que fuera a hablar y no escribiera nada"
+  },
+  {
+   "para": "c05p039",
+   "kind": "shows",
+   "who": "Currita",
+   "event": "pregunta si Velarde dijo que iba a presentarle la carta"
+  },
+  {
+   "para": "c05p048",
+   "kind": "private",
+   "event": "Lilí dice un secreto a Paquito al oído",
+   "knowers": [
+    "Lilí"
+   ],
+   "not": [
+    "Paquito Luján"
+   ]
+  },
+  {
+   "para": "c05p050",
+   "kind": "private",
+   "event": "Currita recibe a Martínez a solas en el boudoir, fingiendo enfermedad",
+   "knowers": [
+    "Currita",
+    "Martínez"
+   ],
+   "not": []
+  },
+  {
+   "para": "c05p071",
+   "kind": "shows",
+   "who": "Martínez",
+   "event": "sabe que Currita pidió el cargo de camarera mayor y quiere desdecirse"
+  },
+  {
+   "para": "c05p074",
+   "kind": "shows",
+   "who": "Martínez",
+   "event": "menciona las condiciones pedidas: Secretaría para Velarde y seis mil duros"
+  },
+  {
+   "para": "c05p079",
+   "kind": "private",
+   "event": "Currita arrebata la carta a Martínez y la quema",
+   "knowers": [
+    "Currita",
+    "Martínez"
+   ],
+   "not": []
+  }
+ ]
+}

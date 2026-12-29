@@ -1,0 +1,39 @@
+{
+ "flags": [
+  {
+   "a": "c19p009",
+   "b": "c63p042",
+   "what": "Vacheron del narratore: orologio d'oro vs calotta d'argento annerita",
+   "sure": true,
+   "group": "vacheron"
+  },
+  {
+   "a": "c16p003",
+   "b": "c33p013",
+   "what": "Augusto a balia: a Musocco vs a Rho",
+   "sure": true,
+   "group": "~augusto"
+  },
+  {
+   "a": "c20p002",
+   "b": "c33p013",
+   "what": "Augusto a balia: presso la balia a Musocco vs a Rho",
+   "sure": true,
+   "group": "~augusto"
+  },
+  {
+   "a": "c66p080",
+   "b": "c67p007",
+   "what": "Augusto a Napoli: gli hanno scritto che il nonno sta male vs i genitori non gli avevano scritto nulla",
+   "sure": true,
+   "group": "~augusto"
+  },
+  {
+   "a": "c66p081",
+   "b": "c67p007",
+   "what": "Augusto informato della malattia del nonno (Laurina al nonno) vs i genitori non gli avevano scritto nulla",
+   "sure": false,
+   "group": "~augusto"
+  }
+ ]
+}

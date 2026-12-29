@@ -1,0 +1,924 @@
+{
+ "facts": [
+  {
+   "para": "c10p003",
+   "entity": "Villamelón",
+   "property": "registro de la policía",
+   "value": "dos cristales de la mampara rotos; ordena que no se repongan",
+   "when": "antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "periódico La España con Honra",
+   "property": "publica sobre Currita",
+   "value": "«el lance no tendría consecuencias, dada la prudencia proverbial de las personas interesadas»",
+   "when": "antes de la escena",
+   "account": "nota publicada por La España con Honra, citada"
+  },
+  {
+   "para": "c10p005",
+   "entity": "Currita (condesa de Albornoz)",
+   "property": "fama",
+   "value": "mujer a la moda, de celebridad mayor que toreros o cantantes en la corte",
+   "when": "antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c10p006",
+   "entity": "Juanito Velarde",
+   "property": "padrino de Currita",
+   "value": "nombrado paladín de la causa de la condesa de Albornoz",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p007",
+   "entity": "Currita y Velarde",
+   "property": "entrevista",
+   "value": "larga entrevista a solas hasta bien entrada la noche",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p008",
+   "entity": "Currita",
+   "property": "encargo",
+   "value": "almuerzo en Fornos con écrevisses à la Bordelaise, tras el lance",
+   "when": "scene",
+   "account": "Currita propone a Velarde"
+  },
+  {
+   "para": "c10p011",
+   "entity": "día de la escena",
+   "property": "día de la semana",
+   "value": "domingo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p013",
+   "entity": "Juanito Velarde",
+   "property": "duelo",
+   "value": "debe batirse al amanecer del día siguiente con el director de La España con Honra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p013",
+   "entity": "duelo de Velarde",
+   "property": "quién lo exige",
+   "value": "Currita, ávida de ruido",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p013",
+   "entity": "roten de Velarde",
+   "property": "puño",
+   "value": "de malaquita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p016",
+   "entity": "Juanito Velarde",
+   "property": "plato favorito",
+   "value": "écrevisses à la Bordelaise en los días de broma",
+   "when": "scene",
+   "account": "pensamiento de Currita"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Juanito Velarde",
+   "property": "patrimonio al llegar a Madrid",
+   "value": "un árbol, una teja y una armadura",
+   "when": "al llegar de su provincia",
+   "account": "story"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Juanito Velarde",
+   "property": "protección",
+   "value": "el marqués de Butrón le prometió la víspera un porvenir brillante",
+   "when": "la noche anterior",
+   "account": "story"
+  },
+  {
+   "para": "c10p018",
+   "entity": "Juanito Velarde",
+   "property": "antecedente",
+   "value": "estuvo a punto de ser secretario particular del rey",
+   "when": "antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c10p022",
+   "entity": "Juanito Velarde",
+   "property": "familia",
+   "value": "primogénito de su madre; tiene hermanos pequeños",
+   "when": "antes de la escena",
+   "account": "Velarde recuerda"
+  },
+  {
+   "para": "c10p022",
+   "entity": "Juanito Velarde",
+   "property": "partida de casa",
+   "value": "se fue de su provincia dejando a su madre y hermanos llorando, tres años antes",
+   "when": "tres años antes de la escena",
+   "account": "Velarde recuerda"
+  },
+  {
+   "para": "c10p023",
+   "entity": "padre de Velarde",
+   "property": "muerte",
+   "value": "murió «como un santo»",
+   "when": "hace tiempo",
+   "account": "palabras de la madre, recordadas por Velarde"
+  },
+  {
+   "para": "c10p023",
+   "entity": "madre de Velarde",
+   "property": "devoción pedida",
+   "value": "que su hijo rece a la Virgen de Regla",
+   "when": "tres años antes de la escena",
+   "account": "palabras de la madre, recordadas por Velarde"
+  },
+  {
+   "para": "c10p024",
+   "entity": "Juanito Velarde",
+   "property": "viaje",
+   "value": "sale para su tierra al día siguiente",
+   "when": "la noche de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c10p030",
+   "entity": "Juanito Velarde",
+   "property": "catequesis de niño",
+   "value": "la madre le explicó que eran tres los enemigos del alma",
+   "when": "hace veinte años",
+   "account": "Velarde recuerda"
+  },
+  {
+   "para": "c10p031",
+   "entity": "Juanito Velarde",
+   "property": "edad",
+   "value": "unos veintiséis años (tenía seis cuando la catequesis, veinte años antes)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p034",
+   "entity": "Juanito Velarde",
+   "property": "compra",
+   "value": "compra el billete entero de lotería, no solo el décimo",
+   "when": "la noche de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c10p034",
+   "entity": "casa de Velarde",
+   "property": "situación",
+   "value": "al final de la calle del Príncipe",
+   "when": "la noche de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c10p034",
+   "entity": "estampa de la Virgen de Regla",
+   "property": "ubicación",
+   "value": "en un cajón de su escritorio; regalo de su madre el día de su marcha",
+   "when": "la noche de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c10p034",
+   "entity": "negocios de Velarde",
+   "property": "estado",
+   "value": "marchan muy bien; la Restauración es cosa segura",
+   "when": "la noche de la escena",
+   "account": "Velarde piensa mientras escribe su carta"
+  },
+  {
+   "para": "c10p035",
+   "entity": "nombre de la condesa de Albornoz en la carta",
+   "property": "contenido",
+   "value": "tachado y sustituido por el del marqués de Butrón",
+   "when": "la noche de la escena",
+   "account": "Velarde, al escribir la carta"
+  },
+  {
+   "para": "c10p036",
+   "entity": "marqués de Butrón",
+   "property": "promesa",
+   "value": "aseguró a Velarde que no tardaría un año y prometió un porvenir brillantísimo",
+   "when": "hace poco",
+   "account": "Velarde, en su carta a su madre"
+  },
+  {
+   "para": "c10p036",
+   "entity": "Juanito Velarde",
+   "property": "plan",
+   "value": "pasar agosto con su familia hasta el 8 de septiembre, novena de la Virgen de Regla",
+   "when": "próximo agosto",
+   "account": "Velarde, en su carta a su madre"
+  },
+  {
+   "para": "c10p036",
+   "entity": "padre de Velarde",
+   "property": "aniversario",
+   "value": "murió el 3 de julio",
+   "when": "3 de julio",
+   "account": "Velarde, en su carta a su madre"
+  },
+  {
+   "para": "c10p036",
+   "entity": "Luisito (hermano pequeño de Velarde)",
+   "property": "estudios",
+   "value": "quedaría en el lugar hasta graduarse de bachiller",
+   "when": "futuro",
+   "account": "Velarde, en su carta a su madre"
+  },
+  {
+   "para": "c10p036",
+   "entity": "Enrique y Pedro (hermanos de Velarde)",
+   "property": "plan",
+   "value": "podrían venirse con él a Madrid",
+   "when": "futuro",
+   "account": "Velarde, en su carta a su madre"
+  },
+  {
+   "para": "c10p038",
+   "entity": "Juanito Velarde",
+   "property": "noche anterior al duelo",
+   "value": "asistió al baile del marqués de Butrón",
+   "when": "la noche anterior al duelo",
+   "account": "story"
+  },
+  {
+   "para": "c10p039",
+   "entity": "Juanito Velarde",
+   "property": "duelo",
+   "value": "herido de bala en el duelo y cae; no vuelve a ver nada",
+   "when": "amanecer del duelo",
+   "account": "percepción de Velarde al caer"
+  },
+  {
+   "para": "c10p039",
+   "entity": "guarda de la verja del Retiro",
+   "property": "aspecto",
+   "value": "grandes patillas blancas, iguales a las de Diógenes",
+   "when": "amanecer del duelo",
+   "account": "Velarde lo ve"
+  },
+  {
+   "para": "c10p039",
+   "entity": "director de La España con Honra",
+   "property": "aspecto",
+   "value": "hombrecillo de patillas ralas y gafas de oro, pálido",
+   "when": "amanecer del duelo",
+   "account": "Velarde lo ve"
+  },
+  {
+   "para": "c11p001",
+   "entity": "muerte de Velarde",
+   "property": "noticia",
+   "value": "llega a Madrid al punto; la condesa de Mazacán la lleva a casa de Currita",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p002",
+   "entity": "madre de Velarde",
+   "property": "sostén",
+   "value": "Velarde era su único amparo",
+   "when": "tras el duelo",
+   "account": "condesa de Mazacán dice"
+  },
+  {
+   "para": "c11p004",
+   "entity": "Currita",
+   "property": "responsabilidad",
+   "value": "niega haber pedido a Velarde que se batiera",
+   "when": "tras el duelo",
+   "account": "Currita dice a la condesa de Mazacán"
+  },
+  {
+   "para": "c11p015",
+   "entity": "billete de lotería de Velarde",
+   "property": "premio",
+   "value": "premiado con 15.000 duros",
+   "when": "la noche anterior al duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p015",
+   "entity": "billete de lotería de Velarde",
+   "property": "cobro",
+   "value": "cobrado en secreto por Currita",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p015",
+   "entity": "cartas de Velarde",
+   "property": "recogida",
+   "value": "Kate recoge las cartas de Currita; entre ellas, por equivocación, el billete de lotería",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p015",
+   "entity": "Kate",
+   "property": "oficio",
+   "value": "doncella de Currita",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p016",
+   "entity": "Velarde",
+   "property": "ocultó",
+   "value": "su desafío a Fernandito y a Currita",
+   "when": "antes del duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p018",
+   "entity": "15.000 duros",
+   "property": "destino declarado",
+   "value": "depositados en el Banco de España para la renta de la madre",
+   "when": "tras el duelo",
+   "account": "Currita cuenta a las cotillas"
+  },
+  {
+   "para": "c11p019",
+   "entity": "15.000 duros",
+   "property": "destino real",
+   "value": "depositados en el Banco de España",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p019",
+   "entity": "carta de Currita a la madre de Velarde",
+   "property": "contenido",
+   "value": "pésame por la «heroica muerte»; ofrece renta y capital con resguardos adjuntos",
+   "when": "tras el duelo",
+   "account": "Currita escribe a la madre"
+  },
+  {
+   "para": "c11p021",
+   "entity": "habitaciones de Velarde en casa de su madre",
+   "property": "estado",
+   "value": "cerradas desde hace tres años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c11p025",
+   "entity": "carta de Velarde a su madre",
+   "property": "fecha y llegada",
+   "value": "escrita horas antes de morir; la madre dice que la recibió ayer",
+   "when": "tras el duelo",
+   "account": "madre dice; el narrador confirma por la fecha"
+  },
+  {
+   "para": "c11p029",
+   "entity": "Velarde",
+   "property": "estado según el párroco",
+   "value": "apoplejía fulminante, muy grave",
+   "when": "tras el duelo",
+   "account": "párroco, por noticia falsa"
+  },
+  {
+   "para": "c11p043",
+   "entity": "Velarde",
+   "property": "estado según rumor",
+   "value": "estaba mejor, casi bien del todo",
+   "when": "tras el duelo",
+   "account": "Martín Romero, de camino"
+  },
+  {
+   "para": "c11p046",
+   "entity": "Velarde",
+   "property": "muerte",
+   "value": "había muerto",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p028",
+   "entity": "casa de la madre de Velarde",
+   "property": "ocupantes",
+   "value": "tres muchachos y dos criadas",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p034",
+   "entity": "madre de Velarde",
+   "property": "viaje",
+   "value": "quiere ir a Madrid ese mismo día; dos horas de coche a la primera estación del ferrocarril",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p040",
+   "entity": "madre de Velarde",
+   "property": "dinero",
+   "value": "diez mil reales en casa",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p050",
+   "entity": "madre de Velarde",
+   "property": "respuesta a Currita",
+   "value": "devuelve los resguardos rotos en un sobre, sin una letra",
+   "when": "tres días después",
+   "account": "story"
+  },
+  {
+   "para": "c11p053",
+   "entity": "15.000 duros",
+   "property": "destino proyectado",
+   "value": "donativo al papa Pío IX en Roma a principios de otoño",
+   "when": "futuro",
+   "account": "Currita piensa"
+  },
+  {
+   "para": "c11p053",
+   "entity": "Currita",
+   "property": "viaje",
+   "value": "debe viajar a Bélgica al fin de semana",
+   "when": "próximos días",
+   "account": "story"
+  },
+  {
+   "para": "c11p054",
+   "entity": "Miss Jesup",
+   "property": "origen",
+   "value": "hija de un general yanqui; debuta en Madrid",
+   "when": "la noche de la escena",
+   "account": "María Valdivieso cuenta"
+  },
+  {
+   "para": "c11p055",
+   "entity": "Velarde",
+   "property": "día de su muerte",
+   "value": "murió un lunes",
+   "when": "lunes pasado",
+   "account": "María Valdivieso dice"
+  },
+  {
+   "para": "c11p060",
+   "entity": "Currita",
+   "property": "luto y encierro",
+   "value": "lleva tres días sin salir",
+   "when": "la escena",
+   "account": "story"
+  },
+  {
+   "para": "c11p062",
+   "entity": "Currita",
+   "property": "luto",
+   "value": "lleva cinco días de luto",
+   "when": "la escena",
+   "account": "story"
+  },
+  {
+   "para": "c11p068",
+   "entity": "madre de Velarde",
+   "property": "carta a Currita",
+   "value": "Currita dice haber recibido hoy carta suya",
+   "when": "la escena",
+   "account": "Currita dice"
+  },
+  {
+   "para": "c11p074",
+   "entity": "madre de Velarde",
+   "property": "pensión",
+   "value": "se niega a recibirla; dice que nada necesita y que todo le sobra",
+   "when": "después de la carta",
+   "account": "Currita cuenta a Valdivieso (contradice c11p050)"
+  },
+  {
+   "para": "c11p078",
+   "entity": "15.000 duros",
+   "property": "destino proyectado",
+   "value": "donarlos al Padre Santo para que conceda indulgencias, en octubre en Roma",
+   "when": "futuro",
+   "account": "Currita dice"
+  },
+  {
+   "para": "c11p079",
+   "entity": "Currita",
+   "property": "guantes",
+   "value": "lleva un guante blanco y otro negro",
+   "when": "la noche de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c11p082",
+   "entity": "moda de la ciudad",
+   "property": "guantes",
+   "value": "trajes de dos colores y guantes distintos se ven en el teatro la noche siguiente",
+   "when": "la noche siguiente",
+   "account": "story"
+  },
+  {
+   "para": "c11p083",
+   "entity": "Miss Jesup",
+   "property": "debut",
+   "value": "ovación; estornudo sonoro tras morir en escena",
+   "when": "la noche de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c11p084",
+   "entity": "Currita",
+   "property": "cargo",
+   "value": "nombramiento de camarera",
+   "when": "reciente",
+   "account": "story"
+  },
+  {
+   "para": "c11p085",
+   "entity": "Currita",
+   "property": "cola política",
+   "value": "la cola que Butrón había profetizado queda cortada",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c11p089",
+   "entity": "Villamelón",
+   "property": "actividad",
+   "value": "prepara fotografías para los grabados de la Revista Ilustrada",
+   "when": "tras el duelo",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "expreso de Marsella a París",
+   "property": "retraso",
+   "value": "cuatro horas, por puente roto la noche anterior entre Gallician y Saint-Gilles",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "el viajero (luego Jacobo Téllez-Ponce)",
+   "property": "edad",
+   "value": "unos treinta años",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "el viajero",
+   "property": "llegada",
+   "value": "a las cuatro y media en la gare de Lyon",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p002",
+   "entity": "equipaje del viajero",
+   "property": "forma",
+   "value": "una funda inglesa arrollada en correas",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p003",
+   "entity": "el viajero",
+   "property": "condecoración",
+   "value": "cintita amarilla y blanca en el ojal de su americana",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p005",
+   "entity": "el viajero",
+   "property": "destino",
+   "value": "Grand Hôtel, Boulevard des Capucines",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p007",
+   "entity": "bolsa de viaje, lado derecho",
+   "property": "contenido",
+   "value": "cartas abiertas, papeles sueltos y un atado de billetes de Banco",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p008",
+   "entity": "cartapacio (lado izquierdo de la bolsa)",
+   "property": "contenido",
+   "value": "sellado con corona real sobre lacre rojo; dirigido al duque de Aosta, rey de España",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p012",
+   "entity": "cuentas del viajero",
+   "property": "esperanzas",
+   "value": "«Doscientos mil duros y una cartera»",
+   "when": "la llegada",
+   "account": "cuaderno del viajero"
+  },
+  {
+   "para": "c12p012",
+   "entity": "cuentas del viajero",
+   "property": "realidades",
+   "value": "«Cero»",
+   "when": "la llegada",
+   "account": "cuaderno del viajero"
+  },
+  {
+   "para": "c12p013",
+   "entity": "deuda del viajero",
+   "property": "cantidad",
+   "value": "«150.000 duros al 15 por 100»",
+   "when": "la llegada",
+   "account": "cuaderno del viajero"
+  },
+  {
+   "para": "c12p016",
+   "entity": "las Tullerías",
+   "property": "estado",
+   "value": "solo quedan muros calcinados por el incendio",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p019",
+   "entity": "Petit-Club (Baby)",
+   "property": "actividad",
+   "value": "club de la haute gomme; desde su terraza se ve la plaza de la Concordia; «se juega gordo»",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p019",
+   "entity": "el viajero",
+   "property": "acción",
+   "value": "se descubre ante el pabellón del Círculo",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p021",
+   "entity": "el viajero",
+   "property": "parecido",
+   "value": "tiene la hermosura de lord Byron",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p022",
+   "entity": "el viajero",
+   "property": "rasgos",
+   "value": "ojos pardos, cabello castaño, frente ancha, barba algo saliente, pliegue amargo en los labios",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p024",
+   "entity": "el viajero",
+   "property": "edad",
+   "value": "veinticinco años (en la comparación con Byron); contradice «unos treinta» de c12p001",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p024",
+   "entity": "el viajero",
+   "property": "cojera",
+   "value": "su pie izquierdo no cojea, a diferencia de Byron",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p027",
+   "entity": "Diógenes",
+   "property": "aspecto",
+   "value": "alto, con grandes patillas blancas",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p029",
+   "entity": "el viajero",
+   "property": "apodo",
+   "value": "«Polaina», según Diógenes",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p034",
+   "entity": "Diógenes",
+   "property": "pobreza",
+   "value": "no es pobre de nacimiento, sino por «enfermedad»",
+   "when": "la llegada",
+   "account": "Diógenes dice de sí mismo"
+  },
+  {
+   "para": "c12p036",
+   "entity": "Jacobo (el viajero)",
+   "property": "cargo pasado",
+   "value": "embajador o plenipotenciario en Constantinopla",
+   "when": "hasta hace poco",
+   "account": "Diógenes lo supone"
+  },
+  {
+   "para": "c12p040",
+   "entity": "el viajero",
+   "property": "procedencia",
+   "value": "viene de Génova",
+   "when": "la llegada",
+   "account": "story"
+  },
+  {
+   "para": "c12p041",
+   "entity": "Diógenes",
+   "property": "pérdida de juego",
+   "value": "cinco mil francos perdidos anoche ante una sota",
+   "when": "la noche anterior",
+   "account": "Diógenes dice"
+  },
+  {
+   "para": "c12p043",
+   "entity": "Ponoski",
+   "property": "juego",
+   "value": "hizo un copo de dos mil luises en el Petit-Club anoche",
+   "when": "la noche anterior",
+   "account": "Diógenes dice"
+  },
+  {
+   "para": "c12p044",
+   "entity": "el viajero",
+   "property": "plan",
+   "value": "sale mañana para Madrid",
+   "when": "el día siguiente",
+   "account": "story"
+  },
+  {
+   "para": "c12p049",
+   "entity": "Amadeo",
+   "property": "salida",
+   "value": "se ha ido a Lisboa esta mañana, diciendo «Ahí queda eso»",
+   "when": "la mañana de la escena",
+   "account": "Diógenes, según los partes"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Amadeo",
+   "property": "renuncia",
+   "value": "presentó su renuncia a las Cortes el día anterior; aceptada una hora después",
+   "when": "el día anterior",
+   "account": "Diógenes, según las noticias"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Amadeo",
+   "property": "partida",
+   "value": "salió para Lisboa a las seis",
+   "when": "la mañana de la escena",
+   "account": "Diógenes, según las noticias"
+  },
+  {
+   "para": "c12p054",
+   "entity": "Juanito Velarde",
+   "property": "presencia",
+   "value": "fuma tranquilo en la terraza del Grand Hôtel, entre los gomosos (contradice su muerte en ch10–11)",
+   "when": "la escena",
+   "account": "story"
+  },
+  {
+   "para": "c12p056",
+   "entity": "reina destronada (Isabel II)",
+   "property": "convocatoria",
+   "value": "ha llamado con urgencia a Pastor y Cánovas al palacio Basilewsky",
+   "when": "la escena",
+   "account": "narrador, según lo que se espera"
+  },
+  {
+   "para": "c12p056",
+   "entity": "tío Frasquito",
+   "property": "misión",
+   "value": "fue al pasaje Jouffroy en busca de noticias",
+   "when": "la escena",
+   "account": "story"
+  },
+  {
+   "para": "c12p058",
+   "entity": "Leopoldina Pastor",
+   "property": "plan",
+   "value": "plantar al embajador don Salustiano en la calle y proclamar rey al príncipe Alfonso",
+   "when": "la escena",
+   "account": "Leopoldina propone"
+  },
+  {
+   "para": "c12p059",
+   "entity": "Miss Walker",
+   "property": "vestimenta",
+   "value": "pasea los bulevares con calzones zuavos y chambergo",
+   "when": "en aquellos días",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "vida pasada",
+   "value": "vida lujosa de soltero en París e Italia hasta que sus acreedores le persiguieron",
+   "when": "diez años antes",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "regreso a España",
+   "value": "vuelve en el año 68 y participa en la Revolución con Prim",
+   "when": "el año 68",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "cargo",
+   "value": "diputado en las Cortes Constituyentes del 69",
+   "when": "el año 69",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "cargo",
+   "value": "desaparece tras el asesinato de Prim; luego ministro plenipotenciario en Constantinopla",
+   "when": "después del asesinato de Prim",
+   "account": "story"
+  },
+  {
+   "para": "c12p062",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "itinerario",
+   "value": "salió dos meses antes de Constantinopla para Turín, Florencia, Génova, Bordighera, Niza y Mónaco",
+   "when": "dos meses antes",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Currita",
+   "property": "gusto",
+   "value": "Byron es su poeta favorito; tiene su busto de mármol blanco en el boudoir",
+   "when": "siempre",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "matrimonio",
+   "value": "casado hace doce años con la marquesa de Sabadell, prima lejana de Currita",
+   "when": "hace doce años",
+   "account": "story"
+  },
+  {
+   "para": "c12p064",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "esposa",
+   "value": "decían que se había casado en Constantinopla con una turca",
+   "when": "reciente",
+   "account": "Leopoldina Pastor dice (rumor)"
+  },
+  {
+   "para": "c12p068",
+   "entity": "Jacobo y Currita",
+   "property": "parentesco",
+   "value": "primos: la abuela de su mujer y la de Currita son primas segundas",
+   "when": "la escena",
+   "account": "Currita dice"
+  },
+  {
+   "para": "c12p071",
+   "entity": "Currita y Fernandito",
+   "property": "domicilio",
+   "value": "viven en el segundo piso, número 120",
+   "when": "la escena",
+   "account": "Currita dice a Jacobo"
+  },
+  {
+   "para": "c12p071",
+   "entity": "Fernandito",
+   "property": "proyecto",
+   "value": "Currita quiere presentarle a Jacobo",
+   "when": "la escena",
+   "account": "Currita dice a Jacobo"
+  }
+ ]
+}

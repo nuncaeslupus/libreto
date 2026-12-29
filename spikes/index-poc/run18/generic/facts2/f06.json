@@ -1,0 +1,700 @@
+{
+ "facts": [
+  {
+   "para": "c34p001",
+   "entity": "la famiglia",
+   "property": "sta",
+   "value": "a tavola",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p002",
+   "entity": "Augusto, figlio del narratore",
+   "property": "ha mangiato",
+   "value": "la zuppa",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p002",
+   "entity": "Augusto, figlio del narratore",
+   "property": "motivo dichiarato per aver mangiato la zuppa",
+   "value": "per accontentare la mamma",
+   "when": "scene",
+   "account": "Augusto dichiara"
+  },
+  {
+   "para": "c34p002",
+   "entity": "Augusto, figlio del narratore",
+   "property": "carattere",
+   "value": "burlone",
+   "when": "prima della scena",
+   "account": "il narratore ricorda"
+  },
+  {
+   "para": "c34p002",
+   "entity": "Augusto, figlio del narratore",
+   "property": "gesto a tavola",
+   "value": "capovolge bruscamente il piatto del lesso",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p004",
+   "entity": "Augusto, figlio del narratore",
+   "property": "dichiara",
+   "value": "non vuole mangiare",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p006",
+   "entity": "Augusto, figlio del narratore",
+   "property": "dichiara",
+   "value": "non ha nulla ma non vuole mangiare",
+   "when": "scene",
+   "account": "Augusto sostiene"
+  },
+  {
+   "para": "c34p007",
+   "entity": "Nini",
+   "property": "abitudine a tavola",
+   "value": "fa sempre così a tavola",
+   "when": "abitualmente",
+   "account": "Laurina afferma"
+  },
+  {
+   "para": "c34p007",
+   "entity": "Augusto, figlio del narratore",
+   "property": "avrebbe imitato",
+   "value": "il Nini",
+   "when": "scene",
+   "account": "Laurina afferma"
+  },
+  {
+   "para": "c34p008",
+   "entity": "Nini",
+   "property": "pranzo del giorno prima",
+   "value": "invitato a desinare da un vicino di casa per far compagnia al Nini",
+   "when": "il giorno prima",
+   "account": "story"
+  },
+  {
+   "para": "c34p008",
+   "entity": "Nini",
+   "property": "carattere",
+   "value": "una personcina potentissima",
+   "when": "abitualmente",
+   "account": "story"
+  },
+  {
+   "para": "c34p008",
+   "entity": "Nini",
+   "property": "rapporto con i genitori",
+   "value": "li tratta con molta severità",
+   "when": "abitualmente",
+   "account": "story"
+  },
+  {
+   "para": "c34p011",
+   "entity": "il narratore",
+   "property": "reazione",
+   "value": "fa la voce grossa e chiede il piatto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p012",
+   "entity": "Augusto, figlio del narratore",
+   "property": "azione",
+   "value": "scosta la seggiola dalla mensa e si lascia scivolare a terra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p013",
+   "entity": "Evangelina, moglie del narratore",
+   "property": "stato",
+   "value": "tremante",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p017",
+   "entity": "Augusto, figlio del narratore",
+   "property": "temperatura",
+   "value": "la fronte scotta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p018",
+   "entity": "Augusto, figlio del narratore",
+   "property": "posizione",
+   "value": "messo a letto così vestito, nel suo lettuccio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p022",
+   "entity": "Evangelina, moglie del narratore",
+   "property": "compito",
+   "value": "spoglia Augusto e lo mette a letto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p024",
+   "entity": "Laurina, figlia del narratore",
+   "property": "posizione",
+   "value": "seduta sulla sua seggiola alta nella stanza da pranzo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c34p027",
+   "entity": "Augusto, figlio del narratore",
+   "property": "condizione",
+   "value": "ammalato",
+   "when": "scene",
+   "account": "il narratore dice a Laurina"
+  },
+  {
+   "para": "c35p003",
+   "entity": "Augusto, figlio del narratore",
+   "property": "malattia creduta dal narratore",
+   "value": "una infreddatura, una leggera gastrica",
+   "when": "prima della visita del medico",
+   "account": "il narratore ricorda le rassicurazioni ricevute"
+  },
+  {
+   "para": "c35p003",
+   "entity": "il medico",
+   "property": "espressione",
+   "value": "il viso si era oscurato",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c35p004",
+   "entity": "Augusto, figlio del narratore",
+   "property": "cura prescritta: impacchi",
+   "value": "pezzuole fredde sulla gola, da mutare con frequenza",
+   "when": "scene",
+   "account": "il medico prescrive"
+  },
+  {
+   "para": "c35p004",
+   "entity": "Augusto, figlio del narratore",
+   "property": "cura prescritta: ghiaccio",
+   "value": "pezzetti di ghiaccio in bocca di continuo",
+   "when": "scene",
+   "account": "il medico prescrive"
+  },
+  {
+   "para": "c35p004",
+   "entity": "Augusto, figlio del narratore",
+   "property": "cura prescritta: chinino",
+   "value": "una cucchiaiata di chinino ogni mezz'ora",
+   "when": "scene",
+   "account": "il medico prescrive"
+  },
+  {
+   "para": "c35p004",
+   "entity": "la malattia di Augusto",
+   "property": "nome della malattia",
+   "value": "angina maligna",
+   "when": "scene",
+   "account": "il narratore sa"
+  },
+  {
+   "para": "c35p007",
+   "entity": "Laurina, figlia del narratore",
+   "property": "da allontanare",
+   "value": "la sorellina deve essere allontanata dal fratello malato",
+   "when": "scene",
+   "account": "il medico dice"
+  },
+  {
+   "para": "c35p010",
+   "entity": "la malattia di Augusto",
+   "property": "nome della malattia",
+   "value": "angina maligna",
+   "when": "scene",
+   "account": "il medico conferma"
+  },
+  {
+   "para": "c35p011",
+   "entity": "la malattia di Augusto",
+   "property": "gravità",
+   "value": "non pare delle più gravi",
+   "when": "scene",
+   "account": "il medico dice"
+  },
+  {
+   "para": "c35p017",
+   "entity": "Laurina, figlia del narratore",
+   "property": "posizione",
+   "value": "al capezzale del fratellino, in punta di piedi",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c35p020",
+   "entity": "Laurina, figlia del narratore",
+   "property": "lascia la casa",
+   "value": "quella sera, tenuta per mano da un amico",
+   "when": "quella sera",
+   "account": "story"
+  },
+  {
+   "para": "c35p020",
+   "entity": "amico che accompagna Laurina",
+   "property": "rischio",
+   "value": "non ha avuto paura di portarsi a casa il contagio",
+   "when": "quella sera",
+   "account": "story"
+  },
+  {
+   "para": "c35p020",
+   "entity": "Laurina, figlia del narratore",
+   "property": "promessa",
+   "value": "torno subito",
+   "when": "quella sera",
+   "account": "story"
+  },
+  {
+   "para": "c35p021",
+   "entity": "Laurina, figlia del narratore",
+   "property": "ritorno",
+   "value": "il narratore non la rivedrà se non quando il suo destino sarà compiuto",
+   "when": "quella sera",
+   "account": "una voce nel pensiero del narratore"
+  },
+  {
+   "para": "c35p021",
+   "entity": "Evangelina, moglie del narratore",
+   "property": "dice",
+   "value": "Coraggio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c36p001",
+   "entity": "il narratore",
+   "property": "veglia",
+   "value": "notti passate al capezzale di Augusto",
+   "when": "durante la malattia",
+   "account": "story"
+  },
+  {
+   "para": "c36p008",
+   "entity": "Augusto, figlio del narratore",
+   "property": "rifiuta",
+   "value": "il chinino non gli piace",
+   "when": "durante la malattia",
+   "account": "story"
+  },
+  {
+   "para": "c36p013",
+   "entity": "il narratore",
+   "property": "espediente",
+   "value": "dice ad Augusto che deve prendere il chinino da solo mentre lui è di là",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c36p014",
+   "entity": "Augusto, figlio del narratore",
+   "property": "azione",
+   "value": "trangugia il chinino",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c36p014",
+   "entity": "il narratore",
+   "property": "pausa",
+   "value": "ha mezz'ora di pace",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c36p016",
+   "entity": "il narratore",
+   "property": "pensiero",
+   "value": "forse nulla gli resta, nemmeno l'amore",
+   "when": "durante la malattia",
+   "account": "il narratore pensa"
+  },
+  {
+   "para": "c36p018",
+   "entity": "il narratore",
+   "property": "giudizio sul proprio passato",
+   "value": "forte e baldanzoso, avrebbe potuto restare solo a sfidare la povertà",
+   "when": "prima della famiglia",
+   "account": "il narratore giudica se stesso"
+  },
+  {
+   "para": "c36p018",
+   "entity": "il narratore",
+   "property": "giudizio sul proprio passato",
+   "value": "sventato",
+   "when": "prima della famiglia",
+   "account": "il narratore giudica se stesso"
+  },
+  {
+   "para": "c36p021",
+   "entity": "Evangelina, moglie del narratore",
+   "property": "dice",
+   "value": "vatti a riposare, sono qua io",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c36p023",
+   "entity": "Evangelina, moglie del narratore",
+   "property": "rapporto",
+   "value": "moglie del narratore",
+   "when": "sempre",
+   "account": "story"
+  },
+  {
+   "para": "c36p024",
+   "entity": "Evangelina, moglie del narratore",
+   "property": "sogno",
+   "value": "ha fatto un bel sogno",
+   "when": "scene",
+   "account": "Evangelina afferma"
+  },
+  {
+   "para": "c36p027",
+   "entity": "Augusto, figlio del narratore",
+   "property": "stato",
+   "value": "il sonno è tranquillo",
+   "when": "scene",
+   "account": "Evangelina afferma"
+  },
+  {
+   "para": "c36p027",
+   "entity": "il narratore",
+   "property": "nome",
+   "value": "Epaminonda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c37p001",
+   "entity": "il narratore",
+   "property": "posizione",
+   "value": "si butta vestito sopra un letto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c37p004",
+   "entity": "Laurina, figlia del narratore",
+   "property": "dimenticata",
+   "value": "il narratore l'ha dimenticata in questi giorni",
+   "when": "in questi giorni",
+   "account": "il narratore ammette"
+  },
+  {
+   "para": "c37p004",
+   "entity": "Laurina, figlia del narratore",
+   "property": "posizione immaginata",
+   "value": "dorme in una camera ignota, in un letto non suo",
+   "when": "scene",
+   "account": "il narratore immagina"
+  },
+  {
+   "para": "c37p008",
+   "entity": "il narratore",
+   "property": "sogno: gioie",
+   "value": "le gioie erano speranze, tutto per i figli",
+   "when": "sogno",
+   "account": "il narratore sogna"
+  },
+  {
+   "para": "c37p009",
+   "entity": "il narratore",
+   "property": "eloquenza passata",
+   "value": "vecchiotta e sentimentale, secondo un cronista di gazzetta",
+   "when": "un mese prima",
+   "account": "un cronista di gazzetta scrisse, il narratore ricorda in sogno"
+  },
+  {
+   "para": "c37p009",
+   "entity": "il narratore",
+   "property": "gravità passata",
+   "value": "troppo grave, secondo un cronista di gazzetta",
+   "when": "un mese prima",
+   "account": "un cronista di gazzetta scrisse, il narratore ricorda in sogno"
+  },
+  {
+   "para": "c37p009",
+   "entity": "avvocato Righi, rivale del narratore",
+   "property": "stile",
+   "value": "arguto ed efficace",
+   "when": "un mese prima",
+   "account": "un cronista di gazzetta scrisse, il narratore ricorda in sogno"
+  },
+  {
+   "para": "c37p011",
+   "entity": "avvocato Righi, rivale del narratore",
+   "property": "statura immaginata",
+   "value": "un colosso",
+   "when": "domani",
+   "account": "il narratore immagina un cronista futuro"
+  },
+  {
+   "para": "c37p012",
+   "entity": "il narratore",
+   "property": "autogiudizio in sogno",
+   "value": "un asino, un cretino",
+   "when": "sogno",
+   "account": "il narratore, in sogno, si giudica"
+  },
+  {
+   "para": "c37p016",
+   "entity": "Augusto, figlio del narratore",
+   "property": "esito nel sogno",
+   "value": "muore; dice al padre di non dirlo alla mamma",
+   "when": "sogno",
+   "account": "il narratore sogna"
+  },
+  {
+   "para": "c37p018",
+   "entity": "il canterano e l'armadio",
+   "property": "significato",
+   "value": "un segnale",
+   "when": "scene",
+   "account": "il narratore interpreta"
+  },
+  {
+   "para": "c37p020",
+   "entity": "Evangelina, moglie del narratore",
+   "property": "aspetto",
+   "value": "volto patito ma sereno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c38p001",
+   "entity": "il narratore",
+   "property": "uscita di casa",
+   "value": "non è ancora uscito di casa da quando Augusto è minacciato di morte",
+   "when": "dall'inizio della malattia",
+   "account": "story"
+  },
+  {
+   "para": "c38p002",
+   "entity": "il narratore",
+   "property": "osservazione",
+   "value": "guarda dalla finestra chiusa, attraverso il cortile, fino al portone",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c38p003",
+   "entity": "passante con calzoni di tela azzurra",
+   "property": "mestiere",
+   "value": "un operaio",
+   "when": "scene",
+   "account": "il narratore immagina"
+  },
+  {
+   "para": "c38p003",
+   "entity": "passante con cenci e ciabatte",
+   "property": "mestiere",
+   "value": "un accattone",
+   "when": "scene",
+   "account": "il narratore immagina"
+  },
+  {
+   "para": "c38p005",
+   "entity": "Augusto, figlio del narratore",
+   "property": "stato",
+   "value": "dorme, ha preso il chinino poc'anzi",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c38p008",
+   "entity": "passante con stivali canterini",
+   "property": "mestiere",
+   "value": "un damerino",
+   "when": "scene",
+   "account": "il narratore immagina"
+  },
+  {
+   "para": "c38p009",
+   "entity": "passante con stivali canterini",
+   "property": "aspetto",
+   "value": "gambe sbilenche, i calzoni restano sospesi sul collo del piede",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c38p014",
+   "entity": "uomo che striscia sul marciapiede",
+   "property": "condizione",
+   "value": "gambe paralitiche e contorte; cammina con le mani, su una base di legno",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c38p015",
+   "entity": "uomo che striscia sul marciapiede",
+   "property": "gesto",
+   "value": "cava una mano dalla grossa ciabatta in cui la nasconde, si asciuga il sudore",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p001",
+   "entity": "Evangelina, moglie del narratore",
+   "property": "richiesta",
+   "value": "vuole che il narratore esca a respirare aria buona",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p002",
+   "entity": "Augusto, figlio del narratore",
+   "property": "stato",
+   "value": "non sta peggio del solito; va a spasso",
+   "when": "scene",
+   "account": "Evangelina afferma"
+  },
+  {
+   "para": "c39p003",
+   "entity": "il narratore",
+   "property": "stato",
+   "value": "non sta meglio affatto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p005",
+   "entity": "vicino di casa",
+   "property": "azione",
+   "value": "guarda il narratore con curiosità",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p006",
+   "entity": "giardini pubblici di Milano",
+   "property": "aria",
+   "value": "l'aria è più buona",
+   "when": "scene",
+   "account": "il narratore crede"
+  },
+  {
+   "para": "c39p007",
+   "entity": "il narratore",
+   "property": "nome e titolo",
+   "value": "avvocato Placidi",
+   "when": "scene",
+   "account": "il narratore immagina le parole della gente"
+  },
+  {
+   "para": "c39p007",
+   "entity": "la gente per strada",
+   "property": "reazione",
+   "value": "lo saluta in modo insolito, con una specie d'ammirazione",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p011",
+   "entity": "il narratore",
+   "property": "percorso",
+   "value": "ha preso la via più lunga per i giardini",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p012",
+   "entity": "Laurina, figlia del narratore",
+   "property": "dimora",
+   "value": "abita in una casa verso cui il narratore è condotto dall'istinto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p014",
+   "entity": "il narratore",
+   "property": "contagio",
+   "value": "porta con sé il contagio dell'angina maligna",
+   "when": "scene",
+   "account": "il narratore crede"
+  },
+  {
+   "para": "c39p014",
+   "entity": "un amico del narratore",
+   "property": "figlia",
+   "value": "ha una figlioletta che adora",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p014",
+   "entity": "un amico del narratore",
+   "property": "azione",
+   "value": "ha scantonato vedendo il narratore da lontano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p015",
+   "entity": "Laurina, figlia del narratore",
+   "property": "attività immaginata",
+   "value": "gioca con la bambola a quest'ora",
+   "when": "scene",
+   "account": "il narratore immagina"
+  },
+  {
+   "para": "c39p018",
+   "entity": "Laurina, figlia del narratore",
+   "property": "ritorno dalla passeggiata",
+   "value": "tornava dalla passeggiata con la fantesca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p019",
+   "entity": "Laurina, figlia del narratore",
+   "property": "richiesta",
+   "value": "vuole tornare a casa e vedere la mamma",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p023",
+   "entity": "il narratore",
+   "property": "gesto",
+   "value": "bacia Laurina sulla fronte e sui capelli",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p024",
+   "entity": "il narratore",
+   "property": "promessa a Laurina",
+   "value": "verrà a prenderla per portarla a casa; promette una bambola nuova",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c39p028",
+   "entity": "il narratore",
+   "property": "gesto",
+   "value": "ha baciato in fronte la figlia",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}
