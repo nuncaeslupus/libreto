@@ -815,6 +815,18 @@ never the bare event". Same five chapters, status only, judged blind mixed with 
 More entries too (132 vs 84). Kept in `discourse-step.md`. The old prompt scores 73 % and
 64 % under two judges: the ±9 points are judge variance, the gap is far larger.
 
+Whole final prompt (both rules, both parts, `run19/direction/full/`), same five chapters,
+third blind judge mixed with the old output:
+
+| Records | Old prompt ok | Final prompt ok |
+|--|--|--|
+| Relations (cause, purpose, condition) | 54/72 (75 %) | 68/77 (88 %) |
+| Status entries | 48/84 (57 %) | 76/93 (82 %) |
+
+Both gains hold when the rules run together, smaller than in the separate tests (94 % and
+95 %): one seed per test, so the true gain is likely between the two readings. Remaining
+status misses are still mostly bare events (14 of 93).
+
 **Self-check before answering** (`run19/exam/ans-look3.txt`). The answerer splits the question
 into its parts and makes one more call for each part not yet backed by a paragraph id. Graded
 blind side by side with the first loop: 45/48 vs 43/48 (L4 8 vs 6, L5 8 vs 7, L1 6 vs 7),

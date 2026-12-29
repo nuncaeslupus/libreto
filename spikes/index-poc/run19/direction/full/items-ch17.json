@@ -1,0 +1,604 @@
+[
+{
+"id": "f005",
+"kind": "status",
+"para": "c17p072",
+"status": "belief",
+"holder": "le médecin",
+"event": "Guy se tue par sa toux et ses sorties"
+},
+{
+"id": "f024",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c17p016",
+"c17p016"
+],
+"a": "Jeanne quitte la table et rejoint d'Avricourt au salon",
+"b": "Jeanne conclut son marché pour une jument avec d'Avricourt"
+},
+{
+"id": "f039",
+"kind": "status",
+"para": "c17p031",
+"status": "order",
+"holder": "Jeanne",
+"event": "Jeanne demande à Guy de Vieuvicq une promesse"
+},
+{
+"id": "f040",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p015",
+"c17p016"
+],
+"a": "D'Avricourt a fait demander Jeanne pour une jument",
+"b": "Jeanne va le rejoindre au salon"
+},
+{
+"id": "f042",
+"kind": "status",
+"para": "c17p066",
+"status": "hypothetical",
+"holder": "narrator",
+"event": "Guy de Vieuvicq aurait pu devenir l'homme à la mode de la saison"
+},
+{
+"id": "f046",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p001",
+"c17p002"
+],
+"a": "Le vicomte de la Tourtelière interrompt l'entretien de Jeanne et de Guy de Vieuvicq",
+"b": "La fièvre de la chasse fait oublier à Jeanne son attendrissement"
+},
+{
+"id": "f047",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c17p073"
+],
+"a": "Jeanne force Guy de Vieuvicq à partir et à prendre son coupé",
+"b": "Guy de Vieuvicq rentre rue Monge"
+},
+{
+"id": "f053",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p001"
+],
+"a": "Jeanne porte un chapeau d'homme et des knickerbockers pour la chasse",
+"b": "Jeanne ne peut pas être sentimentale"
+},
+{
+"id": "f057",
+"kind": "status",
+"para": "c17p037",
+"status": "plan",
+"holder": "Jeanne",
+"event": "Jeanne promet une longue station demain matin porte du Bois"
+},
+{
+"id": "f065",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p005",
+"c17p004"
+],
+"a": "Guy et Jeanne ne se voient que rarement, par la seule invitation d'un déjeuner",
+"b": "Jeanne écrit à Guy pour lui proposer un déjeuner"
+},
+{
+"id": "f075",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c17p014",
+"c17p014"
+],
+"a": "Jeanne laisse partir sa couturière Caroline",
+"b": "Jeanne doit aller chez sa couturière"
+},
+{
+"id": "f077",
+"kind": "status",
+"para": "c17p034",
+"status": "question",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq demande si Jeanne ne parle pas de l'amazone Froufrou"
+},
+{
+"id": "f082",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p002",
+"c17p002"
+],
+"a": "La fièvre de la chasse et la chute du faisan occupent Jeanne",
+"b": "Jeanne oublie l'attendrissement ressenti pour Guy"
+},
+{
+"id": "f084",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p044",
+"c17p045"
+],
+"a": "Jeanne porte au poignet un bracelet de cuir à boucle d'or",
+"b": "Guy de Vieuvicq demande en riant si c'est un collier de chien"
+},
+{
+"id": "f085",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c17p064",
+"c17p064"
+],
+"a": "Guy veut oublier la réalité",
+"b": "La logique inexorable des faits y met bon ordre"
+},
+{
+"id": "f089",
+"kind": "status",
+"para": "c17p075",
+"status": "wish",
+"holder": "Guy",
+"event": "Guy préfère le bruit où il voit Jeanne au silence où il pense à elle"
+},
+{
+"id": "f090",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p036",
+"c17p035"
+],
+"a": "Jeanne n'est pas poitrinaire",
+"b": "Le nom de Froufrou ne lui convient pas"
+},
+{
+"id": "f094",
+"kind": "status",
+"para": "c17p037",
+"status": "future",
+"holder": "Jeanne",
+"event": "Jeanne et Guy se retrouveront au Bois le lendemain à neuf heures"
+},
+{
+"id": "f095",
+"kind": "status",
+"para": "c17p031",
+"status": "plan",
+"holder": "Jeanne",
+"event": "Jeanne veut montrer sa nouvelle jument à Guy de Vieuvicq"
+},
+{
+"id": "f107",
+"kind": "status",
+"para": "c17p005",
+"status": "order",
+"holder": "Jeanne",
+"event": "Jeanne demande à Guy de Vieuvicq de venir déjeuner le lendemain"
+},
+{
+"id": "f112",
+"kind": "status",
+"para": "c17p068",
+"status": "question",
+"holder": "Jeanne",
+"event": "Jeanne demande à Guy de Vieuvicq comment il la trouve ce soir"
+},
+{
+"id": "f113",
+"kind": "status",
+"para": "c17p001",
+"status": "hypothetical",
+"holder": "narrator",
+"event": "Jeanne aurait pu se laisser entraîner par son cœur si Guy de Vieuvicq l'avait trouvée autrement"
+},
+{
+"id": "f119",
+"kind": "status",
+"para": "c17p049",
+"status": "wish",
+"holder": "Guy",
+"event": "Guy aurait préféré voir Jeanne moins parfaite"
+},
+{
+"id": "f122",
+"kind": "status",
+"para": "c17p003",
+"status": "belief",
+"holder": "Jeanne",
+"event": "Jeanne croit encore n'aimer personne"
+},
+{
+"id": "f125",
+"kind": "status",
+"para": "c17p068",
+"status": "question",
+"holder": "Jeanne",
+"event": "Jeanne demande comment Guy la trouve ce soir"
+},
+{
+"id": "f126",
+"kind": "status",
+"para": "c17p074",
+"status": "possible",
+"holder": "Guy",
+"event": "Guy prévoit une nuit d'insomnie sur son lit"
+},
+{
+"id": "f132",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c17p005"
+],
+"a": "Jeanne écrit à Guy de Vieuvicq de venir déjeuner",
+"b": "Jeanne et Guy de Vieuvicq se voient"
+},
+{
+"id": "f133",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c17p005",
+"c17p005"
+],
+"a": "Jeanne écrit à Guy de venir déjeuner une demi-heure à l'avance",
+"b": "Jeanne veut causer seule avec Guy"
+},
+{
+"id": "f138",
+"kind": "status",
+"para": "c17p048",
+"status": "hypothetical",
+"holder": "Guy de Vieuvicq",
+"event": "On saurait où ramener Jeanne si elle se perdait dans Paris"
+},
+{
+"id": "f140",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p065",
+"c17p065"
+],
+"a": "La vie double que mène Guy l'épuise physiquement",
+"b": "La santé de Guy s'altère"
+},
+{
+"id": "f142",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p064"
+],
+"a": "Guy de Vieuvicq a choisi de rester auprès de Jeanne",
+"b": "Guy de Vieuvicq ne peut ni se plaindre ni blâmer personne"
+},
+{
+"id": "f146",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p067"
+],
+"a": "Jeanne ne donne à Guy de Vieuvicq qu'un serrement de main",
+"b": "Guy de Vieuvicq rentre sans avoir été dédommagé"
+},
+{
+"id": "f147",
+"kind": "status",
+"para": "c17p063",
+"status": "belief",
+"holder": "Guy de Vieuvicq",
+"event": "Un cavalier attend Jeanne au Bois"
+},
+{
+"id": "f148",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p019"
+],
+"a": "On vient chercher Jeanne pour l'Hôtel des ventes",
+"b": "Jeanne doit s'habiller"
+},
+{
+"id": "f164",
+"kind": "status",
+"para": "c17p001",
+"status": "hypothetical",
+"holder": "narrator",
+"event": "Jeanne serait entraînée par un amour rare si Vieuvicq l'avait trouvée autrement"
+},
+{
+"id": "f165",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p074"
+],
+"a": "Guy de Vieuvicq est blotti dans les fourrures parfumées de Jeanne",
+"b": "Le cœur de Guy de Vieuvicq se fond"
+},
+{
+"id": "f188",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c17p064"
+],
+"a": "Guy de Vieuvicq veut oublier la réalité",
+"b": "L'inexorable logique des faits y met bon ordre"
+},
+{
+"id": "f189",
+"kind": "status",
+"para": "c17p010",
+"status": "memory",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq a joué à quatre mains le Carnaval de Venise avec Jeanne"
+},
+{
+"id": "f207",
+"kind": "status",
+"para": "c17p005",
+"status": "order or request",
+"holder": "Jeanne",
+"event": "Guy doit venir déjeuner une demi-heure à l'avance"
+},
+{
+"id": "f208",
+"kind": "status",
+"para": "c17p007",
+"status": "question",
+"holder": "Jeanne",
+"event": "Jeanne demande à Guy de Vieuvicq si elle ne joue pas bien"
+},
+{
+"id": "f210",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c17p066"
+],
+"a": "Guy de Vieuvicq a passé la nuit au bal",
+"b": "Guy de Vieuvicq doit être au travail le lendemain"
+},
+{
+"id": "f211",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p070",
+"c17p070"
+],
+"a": "Jeanne a pour Guy une tendresse de sœur",
+"b": "Guy redoute cette tendresse, qui détrempe son courage"
+},
+{
+"id": "f212",
+"kind": "status",
+"para": "c17p031",
+"status": "plan or intention",
+"holder": "Jeanne",
+"event": "Jeanne veut montrer sa jument à Guy"
+},
+{
+"id": "f220",
+"kind": "status",
+"para": "c17p005",
+"status": "plan or intention",
+"holder": "Jeanne",
+"event": "Jeanne veut causer avec Guy"
+},
+{
+"id": "f226",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p002",
+"c17p002"
+],
+"a": "Le vicomte de la Tourtelière est arrivé et a interrompu l'entretien de Guy et Jeanne",
+"b": "L'entretien de Guy et Jeanne a pris fin sans aller au bout"
+},
+{
+"id": "f234",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p074",
+"c17p074"
+],
+"a": "Guy s'installe dans la voiture au parfum de Jeanne, bien blotti dans les fourrures",
+"b": "Le cœur de Guy se fond dans cette tiédeur"
+},
+{
+"id": "f240",
+"kind": "status",
+"para": "c17p005",
+"status": "plan",
+"holder": "Jeanne",
+"event": "Jeanne veut parler avec Guy de Vieuvicq"
+},
+{
+"id": "f247",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p035",
+"c17p036"
+],
+"a": "Jeanne n'est pas poitrinaire",
+"b": "Le nom de Froufrou ne lui convient pas"
+},
+{
+"id": "f257",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p070"
+],
+"a": "La tendresse de sœur de Jeanne détrempe le courage de Guy de Vieuvicq",
+"b": "Guy de Vieuvicq redoute la tendresse de Jeanne"
+},
+{
+"id": "f263",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p059",
+"c17p060"
+],
+"a": "Guy dit qu'il ne peut pas sentir l'adverbe « un peu »",
+"b": "Jeanne supprime le mot et prend congé de Guy"
+},
+{
+"id": "f266",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p010"
+],
+"a": "Le Carnaval de Venise leur a donné bien du mal",
+"b": "Guy de Vieuvicq est dégoûté pour jamais de Venise et du carnaval"
+},
+{
+"id": "f267",
+"kind": "status",
+"para": "c17p058",
+"status": "question",
+"holder": "Jeanne",
+"event": "Jeanne demande si Guy la trouve un peu jolie"
+},
+{
+"id": "f268",
+"kind": "status",
+"para": "c17p072",
+"status": "belief",
+"holder": "un célèbre médecin",
+"event": "Guy de Vieuvicq se tue à courir les salons malgré sa toux"
+},
+{
+"id": "f270",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p072",
+"c17p073"
+],
+"a": "Un célèbre médecin dit que Guy de Vieuvicq se tue avec sa toux",
+"b": "Jeanne quitte le bras de lord Mawbray pour s'approcher de Guy de Vieuvicq"
+},
+{
+"id": "f271",
+"kind": "status",
+"para": "c17p033",
+"status": "future",
+"holder": "Jeanne",
+"event": "Une amazone que Guy sera bien aise de voir est annoncée"
+},
+{
+"id": "f272",
+"kind": "status",
+"para": "c17p023",
+"status": "question",
+"holder": "Jeanne",
+"event": "Jeanne demande comment elle pourrait se lever plus tôt"
+},
+{
+"id": "f280",
+"kind": "relation",
+"type": "cause",
+"paras": [
+"c17p065"
+],
+"a": "La vie double épuise Guy de Vieuvicq physiquement",
+"b": "La santé de Guy de Vieuvicq s'altère"
+},
+{
+"id": "f290",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c17p031"
+],
+"a": "Jeanne demande une promesse à Guy de Vieuvicq",
+"b": "Guy de Vieuvicq vient voir la nouvelle jument"
+},
+{
+"id": "f291",
+"kind": "status",
+"para": "c17p034",
+"status": "question",
+"holder": "Guy",
+"event": "Jeanne est-elle la vraie amazone nommée Froufrou ?"
+},
+{
+"id": "f294",
+"kind": "status",
+"para": "c17p064",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq veut oublier la réalité"
+},
+{
+"id": "f297",
+"kind": "status",
+"para": "c17p072",
+"status": "order",
+"holder": "un célèbre médecin",
+"event": "Madame de Rambure doit persuader Guy de Vieuvicq de ne plus courir les salons"
+},
+{
+"id": "f314",
+"kind": "relation",
+"type": "purpose",
+"paras": [
+"c17p073",
+"c17p073"
+],
+"a": "Jeanne force Guy à partir et à prendre son coupé",
+"b": "Guy rentre rue Monge pour se reposer"
+},
+{
+"id": "f317",
+"kind": "status",
+"para": "c17p049",
+"status": "wish",
+"holder": "Guy de Vieuvicq",
+"event": "Guy de Vieuvicq aurait préféré voir moins de Jeanne"
+},
+{
+"id": "f321",
+"kind": "relation",
+"type": "condition",
+"paras": [
+"c17p014"
+],
+"a": "Jeanne laisse partir sa couturière Caroline",
+"b": "Jeanne devra aller chez Caroline"
+},
+{
+"id": "f325",
+"kind": "status",
+"para": "c17p066",
+"status": "hypothetical",
+"holder": "Guy",
+"event": "Guy aurait pu devenir l'homme à la mode de la saison"
+}
+]
