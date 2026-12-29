@@ -866,3 +866,54 @@ the remaining gap on the hardest questions.
 small-model page and the whole book: 17/24 vs 16/24 (whole book 24/24). No real gain: the
 limit is how much a 12k-character page can hold about each arc, not who writes it. Keep the
 small model for this layer and let the loop fetch the detail.
+
+### Rhythm, tension, tone and voice from the upper layers (`run19/tone/`)
+
+A new exam of 12 craft questions on the French book (3 each on pace, tension, tone, voice),
+written by a larger model that read the whole book, with key points and evidence ids. Two
+answer sets by the same larger model, graded blind (labels shuffled):
+
+| Sources | Score /24 | Read per question |
+|--|--|--|
+| Whole book | 24 | ~283k chars |
+| `look.py` loop, starting from `book` | 21 | ~13k chars (~5 %) |
+
+Per kind: tone 6/6 for both; pace, tension and voice 5/6 for the loop. The three lost points:
+- **Pace (dialogue share)**: `layers.py` counted 6 % dialogue for a book that is about half
+  dialogue, because this edition marks speech with `--`. The answerer noticed the number looked
+  wrong and said so. Fixed: the dialogue check now accepts `--`; the profile now says 53 %. Older
+  profiles of books with the same mark (plain-text editions in Spanish and French) were
+  undercounted too.
+- **Tension peaks**: the loop named the main peak but missed two secondary ones; the scene
+  layer has the tension numbers, so this is a search miss, not a missing fact.
+- **Voice (free indirect style)**: needs quoted examples of the narrator slipping into a
+  character's idiom. No layer keeps style samples, so the loop could only describe it in
+  general. Next: a small "voice samples" layer (a few quoted sentences per voice device per
+  chapter, chosen by the scene step).
+
+Upper layers answer tone and most rhythm questions at ~5 % of the reading; style questions
+need quoted samples stored below them.
+
+### Typography per language (`typo.py`)
+
+The dialogue bug above was one case of a general problem: each language and each edition
+marks speech and sentences its own way (dash lines in Spanish, Portuguese, Italian and French
+editions, written `--` in plain-text ones; « » for speech in French and Italian but for
+quotes inside narration in Spanish; » « and „ “ in German and Dutch; ’ as an apostrophe in
+l’, dell’, ’t; ¿ ¡ never ending a sentence; abbreviations such as Sr., Mme., z.B.). `typo.py`
+holds these rules per language, guesses the language from common words, and gives
+`is_dialogue` and `sentences`; `layers.py` now uses it. Code only, no model.
+
+Test: paragraphs from seven books in seven languages, labelled "holds direct speech or not"
+by a small model that saw only the text.
+
+| Sample | Old check right | `typo.py` right |
+|--|--|--|
+| Tuning sample, random paragraphs (175) | 128 (73 %) | 170 (97 %) |
+| Held-out sample, 30 random per book (210) | 157 (75 %) | 206 (98 %) |
+
+The rules were adjusted once on the tuning sample (short cries like «Peccato!», a speech
+that ends a paragraph after starting in an earlier one), then frozen before the held-out
+sample was drawn. Largest gains: Spanish 8 → 30 of 30, French 12 → 30, Portuguese 22 → 30.
+Language guessed right on all ten books tried. Files: `typo-test/`. `run18/profile.md` and
+`run19/profile.md` regenerated with it.

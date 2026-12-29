@@ -20,9 +20,10 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+import typo
+
 PARA = re.compile(r"^\[(c\d+p\d+)\]\s*(.*)$")
-SENT = re.compile(r"[^.!?…]+[.!?…]+[»«\"“”„']*|[^.!?…]+$")
-DIALOGUE = re.compile(r"[„“”«»\"]|^\s*[—–-]\s")
+LANG = {"code": "en"}  # set once per book in main(); typo.py knows each language's marks
 
 
 def paras(text):
@@ -35,10 +36,10 @@ def paras(text):
 
 
 def metrics(ps):
-    sents = [s.strip() for _, t in ps for s in SENT.findall(t) if s.strip()]
+    sents = [x for _, t in ps for x in typo.sentences(t, LANG["code"])]
     lens = [len(s.split()) for s in sents] or [0]
     words = sum(len(t.split()) for _, t in ps)
-    dia = sum(len(t.split()) for _, t in ps if DIALOGUE.search(t))
+    dia = sum(len(t.split()) for _, t in ps if typo.is_dialogue(t, LANG["code"]))
     n = max(1, len(sents))
     return {"words": words, "sentences": len(sents), "sent_mean": round(st.mean(lens), 1),
             "sent_sd": round(st.pstdev(lens), 1), "para_words": round(words / max(1, len(ps)), 1),
@@ -63,6 +64,7 @@ def runs(seq, key, min_len):
 
 def main(work):
     w = Path(work)
+    LANG["code"] = typo.detect(" ".join(f.read_text(encoding="utf-8") for f in sorted((w / "book").glob("ch*.txt"))))
     scenes, chapters = [], []
     for f in sorted((w / "scenes").glob("ch*.json")):
         ch = "c" + f.stem[2:]
