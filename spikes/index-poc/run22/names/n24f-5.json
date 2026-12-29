@@ -1,0 +1,32 @@
+{
+ "flags": [
+  {
+   "a": "c03p003",
+   "b": "c06p001",
+   "what": "Name of en Pere's wife: la Pona (sharecropper's wife) vs Tecla (muller d'en Pere), both story",
+   "sure": true,
+   "group": "pere"
+  },
+  {
+   "a": "c03p002",
+   "b": "c08p031",
+   "what": "Pere's time at La Coma farm: ten years (story) vs twenty-five years (Pere's complaint), far more than the time elapsed appears to allow",
+   "sure": true,
+   "group": "pere"
+  },
+  {
+   "a": "c03p003",
+   "b": "c08p035",
+   "what": "Sister of en Pere's wife: Sileta vs la Marcela; may be two sisters",
+   "sure": false,
+   "group": "pere"
+  },
+  {
+   "a": "c06p001",
+   "b": "c06p001",
+   "what": "Pere accepts the settlement proposed by the Notari vs does not accept it, both story; may be a change within the paragraph",
+   "sure": false,
+   "group": "pere"
+  }
+ ]
+}

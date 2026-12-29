@@ -1,0 +1,25 @@
+{
+ "flags": [
+  {
+   "a": "c02p001",
+   "b": "c11p001",
+   "what": "Opening of the railway: 15 June 1865 vs 3 May 1859, both story",
+   "sure": true,
+   "group": "~carril"
+  },
+  {
+   "a": "c10p015",
+   "b": "c10p016",
+   "what": "La coixeta is not let out, not even to the door, vs waits outside at the castle door until the Tuyas opens, both story",
+   "sure": false,
+   "group": "~coixeta"
+  },
+  {
+   "a": "c09p002",
+   "b": "c09p026",
+   "what": "Guard says no train will pass vs guard drinks with the tartaner while they wait for a train",
+   "sure": false,
+   "group": "~guarda"
+  }
+ ]
+}
