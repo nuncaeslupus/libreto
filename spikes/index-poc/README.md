@@ -937,3 +937,18 @@ blind next to the two earlier answer sets (`run19/tone/voice-rerun/`):
 
 With it the craft exam would be 23/24 for the loop vs 24/24 for the whole book. The
 answer prompt also now starts from `book SECTION` (a bare `book` only lists sections).
+
+Held-out check on the German book (`run16/tone/`, `run16/voice/`): a new 12-question craft
+exam written by a model that read the book, the three answer sets graded blind with shuffled
+labels. Voice samples: 152 in 4 small-model calls, 149 found verbatim.
+
+| Sources | Whole exam /24 | Voice questions /6 | Read per question |
+|--|--|--|--|
+| Loop without voice samples | 21 | 5 | ~23k chars |
+| Loop with voice samples | 21 | 6 | ~16k chars |
+| Whole book | 23 | 6 | whole book |
+
+The voice gain holds (smaller: 5 → 6), and the loop reads less with the samples. The loop's
+other losses are omitted examples (a stall in a summary chapter, a recurring image), the
+same kind as on the French book.
+
