@@ -952,3 +952,67 @@ The voice gain holds (smaller: 5 → 6), and the loop reads less with the sample
 other losses are omitted examples (a stall in a summary chapter, a recurring image), the
 same kind as on the French book.
 
+## Detail layer: objects, habits, places, small ties (2026-12-29)
+
+The misses left after round 8 were small physical facts: a desk's wood, a window kept open
+or shut, a villa's town, who held an object, a husband's name. `detail-step.md` (small
+model, 6 chapters per call) lists every such detail as a row `para | kind | subject |
+attribute | value` (kinds: thing, holder, place, habit, relation, saw). `details.py` (code)
+sorts the rows so rows about the same thing or person sit together (`WORK/details.md`) and
+cuts the groups that span 2+ chapters into ~15k-char files (`details-multi-N.md`). A strong
+model then judges the whole table once (`detail-judge-step.md`) and each group file
+(`+ detail-judge-groups.md`).
+
+Cost per book (~80-100k words): 12-13 small-model calls, then 1 + 3 strong calls on
+70-85k chars. Rows: 971 (German), 1,159 (Dutch), 1,064 (Italian).
+
+| Book | Both sides of a seed in the rows | Seeds found, details only | Before (full path) | Full path + details |
+|--|--|--|--|--|
+| German (run 16), not held out | 18/20 | 14/20, whole table only | 16/20 | 19/20 |
+| Dutch (run 17), not held out | — | 10/20, whole table only | 14/20 | 16/20 |
+| Italian (run 18, new, held out) | 16/20 | 11/20, 2 of 3 traps flagged as unsure | not run | — |
+
+Not held out: the German and Dutch misses were known when `detail-step.md` was written,
+and its examples (open/closed, kind of picture) echo two of them. Run 18 is a new book
+(Farina, *Mio figlio!*, 1881, GITenberg 64810, 82k words, 70 chapters) with 20 seeds and 3
+traps planted by an examiner who did not know the tool (`run18/examiner-call.txt`); the
+detail prompts were fixed before it. One group-pass example list written after looking at
+run 18's misses was thrown away; the scored run uses the neutral wording now in
+`detail-judge-groups.md` (`run18/score.json`).
+
+Run 18 by kind: object 2/3, habit 2/3, place 2/3, knowledge 1/3, event 1/2, minor names
+1/2, numbers 1/3, kinship 1/1. The rows held both sides of 16 seeds, so the loss is in the
+comparison: the two judge passes vary (the same prompt found 9, 10 and 12 seeds on three
+runs) and their union is better than either. Of the 9 other flags, several are
+inconsistencies already in the original (`run18/examiner-notes.md`: smoking, rooms,
+ages). Knowledge ("who saw what") stays the weakest kind: a row says who saw something,
+but not who was absent, so the judge cannot tell.
+
+**Stable comparison: union, then verify.** The judge passes miss different seeds, so run 18
+took the union of three clean passes (whole table, the table cut in 4 chunks, the group
+pass: 28 distinct candidate pairs, 12 seeds and 2 traps among them) and gave it to one more
+strong call that reads both paragraphs of each candidate in the book
+(`detail-verify-step.md`: real / explained / wrong). Kept as real: **12 of 20 seeds, 0 of 3
+traps, 0 false alarms**, plus 1 inconsistency already in the original (four rooms vs five).
+The verifier dropped both traps (a hair dye the text explains, a dream) and 6 misreadings
+(`run18/flags/candidates.json`, `verdicts.json`). Cost: 5 strong calls in all, the last one
+reading ~2 paragraphs per candidate.
+
+**Who knew what.** The detail rows say who saw something but rarely who did not, so a
+separate small pass, `know-step.md` (Haiku, 10 chapters per call, 271 rows for run 18),
+lists `private` events (who was there or told, who was not) and `shows` rows (someone
+mentions, asks or remembers an event). One strong call over all rows in book order
+(`know-judge-step.md`, 31k chars) flags anyone showing knowledge they cannot have: 4 flags,
+the 2 knowledge seeds the detail layer had missed among them, 0 traps
+(`run18/know/`). The verifier first explained one seed away ("she may have learned it
+since", `verdicts-1.json`); with the rule already used in the story step since round 5,
+written into `detail-verify-step.md` ("may have heard it off-page" is not an explanation,
+only a shown telling is), it kept both seeds and dropped the other 2 flags
+(`verdicts-2.json`). That rule was added after seeing this miss, so the second verdict is
+not held out.
+
+Run 18 (held out) with details + who-knew: **14 of 20 seeds, 0 of 3 traps, 0 false
+alarms** (13 with the first verdict). By kind: knowledge 3/3, place 2/3, object 2/3, habit
+2/3, kinship 1/1, event 1/2, minor names 1/2, numbers 1/3. The full path (claims, sweep,
+story) was not run on this book, so how much the two layers add to it there is not measured.
+

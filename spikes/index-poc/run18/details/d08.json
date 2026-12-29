@@ -1,0 +1,375 @@
+{
+ "details": [
+  {
+   "para": "c43p001",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "son of",
+   "value": "figlio del narratore"
+  },
+  {
+   "para": "c43p001",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "wife of",
+   "value": "moglie del narratore"
+  },
+  {
+   "para": "c43p001",
+   "kind": "holder",
+   "subject": "piccolo documento (biglietto di Augusto)",
+   "attribute": "holder",
+   "value": "babbo e mamma, che ne sono padroni"
+  },
+  {
+   "para": "c43p003",
+   "kind": "habit",
+   "subject": "Giovanna",
+   "attribute": "habit",
+   "value": "tu ridi sempre troppo"
+  },
+  {
+   "para": "c43p007",
+   "kind": "holder",
+   "subject": "foglio (biglietto di Augusto)",
+   "attribute": "holder",
+   "value": "Evangelina, che gliel'ha preso di mano"
+  },
+  {
+   "para": "c43p014",
+   "kind": "thing",
+   "subject": "biglietto di Augusto a Giovanna",
+   "attribute": "state",
+   "value": "«Cara» sottolineato"
+  },
+  {
+   "para": "c43p018",
+   "kind": "relation",
+   "subject": "Giovanna",
+   "attribute": "works as",
+   "value": "bambinaia del padrone di casa"
+  },
+  {
+   "para": "c43p018",
+   "kind": "habit",
+   "subject": "Evangelina",
+   "attribute": "habit",
+   "value": "ride sempre"
+  },
+  {
+   "para": "c43p022",
+   "kind": "place",
+   "subject": "Augusto e Giovanna",
+   "attribute": "meet in",
+   "value": "cortile, alla luce del crepuscolo"
+  },
+  {
+   "para": "c43p023",
+   "kind": "place",
+   "subject": "Angela e le altre bimbe",
+   "attribute": "play in",
+   "value": "giardino"
+  },
+  {
+   "para": "c43p026",
+   "kind": "habit",
+   "subject": "Giovanna",
+   "attribute": "habit",
+   "value": "si pigliava in braccio il ricalcitrante innamorato e lo baciava a forza"
+  },
+  {
+   "para": "c43p026",
+   "kind": "relation",
+   "subject": "Giulia",
+   "attribute": "sister of",
+   "value": "Angela (sorella maggiore)"
+  },
+  {
+   "para": "c43p027",
+   "kind": "habit",
+   "subject": "Giulia",
+   "attribute": "habit",
+   "value": "non scendeva mai in cortile"
+  },
+  {
+   "para": "c43p027",
+   "kind": "relation",
+   "subject": "Giulia",
+   "attribute": "engaged to",
+   "value": "ufficiale di cavalleria"
+  },
+  {
+   "para": "c43p028",
+   "kind": "holder",
+   "subject": "Giovanna",
+   "attribute": "holder",
+   "value": "porta la lettera e la risposta in un cartoccio di confetti"
+  },
+  {
+   "para": "c43p028",
+   "kind": "thing",
+   "subject": "cartoccio di confetti",
+   "attribute": "kind",
+   "value": "contiene la lettera e la risposta"
+  },
+  {
+   "para": "c43p028",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "stays",
+   "value": "sulle scale, per dare un bacio a Giulia"
+  },
+  {
+   "para": "c43p028",
+   "kind": "habit",
+   "subject": "Giulia",
+   "attribute": "habit",
+   "value": "soleva uscire per andare alla messa"
+  },
+  {
+   "para": "c43p029",
+   "kind": "place",
+   "subject": "Evangelina",
+   "attribute": "travels to",
+   "value": "famiglia della bella Giulia"
+  },
+  {
+   "para": "c44p001",
+   "kind": "place",
+   "subject": "Giulia e l'ufficiale",
+   "attribute": "married at",
+   "value": "palazzo municipale, poi in chiesa"
+  },
+  {
+   "para": "c44p001",
+   "kind": "place",
+   "subject": "gli sposi",
+   "attribute": "go to",
+   "value": "casa, per una refezione leggera prima di partire"
+  },
+  {
+   "para": "c44p002",
+   "kind": "thing",
+   "subject": "versi di Augusto",
+   "attribute": "kind",
+   "value": "quattordici versi endecasillabi"
+  },
+  {
+   "para": "c44p009",
+   "kind": "thing",
+   "subject": "arcade antico",
+   "attribute": "state",
+   "value": "vecchio e polveroso"
+  },
+  {
+   "para": "c44p009",
+   "kind": "holder",
+   "subject": "arcade antico",
+   "attribute": "holder",
+   "value": "Augusto, trovato in un vecchio scaffale"
+  },
+  {
+   "para": "c44p011",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "goes to",
+   "value": "ginnasio"
+  },
+  {
+   "para": "c44p011",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "comes home",
+   "value": "casa, come un vinto"
+  },
+  {
+   "para": "c45p007",
+   "kind": "habit",
+   "subject": "Laurina",
+   "attribute": "habit",
+   "value": "parla il milanese benissimo"
+  },
+  {
+   "para": "c45p014",
+   "kind": "saw",
+   "subject": "Laurina",
+   "attribute": "overhears",
+   "value": "suo fratello che parla dentro di sé il latino"
+  },
+  {
+   "para": "c45p014",
+   "kind": "relation",
+   "subject": "Laurina",
+   "attribute": "sister of",
+   "value": "Augusto"
+  },
+  {
+   "para": "c45p017",
+   "kind": "place",
+   "subject": "il duomo",
+   "attribute": "size",
+   "value": "più grande di una casa"
+  },
+  {
+   "para": "c45p019",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "travels to",
+   "value": "duomo"
+  },
+  {
+   "para": "c45p019",
+   "kind": "thing",
+   "subject": "quadro nel duomo",
+   "attribute": "subject",
+   "value": "Madonna con le mani giunte, in mezzo a tanti angeli"
+  },
+  {
+   "para": "c45p020",
+   "kind": "thing",
+   "subject": "quadro nel duomo",
+   "attribute": "state",
+   "value": "angeli rotti (testine alate)"
+  },
+  {
+   "para": "c46p003",
+   "kind": "place",
+   "subject": "mammine e babbi",
+   "attribute": "stay",
+   "value": "alle finestre del cortile"
+  },
+  {
+   "para": "c46p004",
+   "kind": "place",
+   "subject": "spettatore indulgente",
+   "attribute": "stays",
+   "value": "balcone del terzo piano"
+  },
+  {
+   "para": "c46p006",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "saw",
+   "value": "Angela due buone dita più alta di Augusto"
+  },
+  {
+   "para": "c46p016",
+   "kind": "holder",
+   "subject": "benda",
+   "attribute": "holder",
+   "value": "Augusto, che la applica ad Angela"
+  },
+  {
+   "para": "c46p016",
+   "kind": "thing",
+   "subject": "benda",
+   "attribute": "state",
+   "value": "non stretta, senza tappare le orecchie"
+  },
+  {
+   "para": "c47p001",
+   "kind": "place",
+   "subject": "Angela e Augusto",
+   "attribute": "scene",
+   "value": "cortile, a tarda sera, si staccano dal muro"
+  },
+  {
+   "para": "c47p002",
+   "kind": "relation",
+   "subject": "Laura",
+   "attribute": "daughter of",
+   "value": "il narratore"
+  },
+  {
+   "para": "c47p003",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "stays",
+   "value": "a tavolino, a tarda sera"
+  },
+  {
+   "para": "c47p004",
+   "kind": "holder",
+   "subject": "pezzetto di carta (lettera d'amore)",
+   "attribute": "holder",
+   "value": "Augusto"
+  },
+  {
+   "para": "c48p001",
+   "kind": "relation",
+   "subject": "Giulia",
+   "attribute": "cousin of",
+   "value": "Angela (sua cugina)"
+  },
+  {
+   "para": "c48p001",
+   "kind": "relation",
+   "subject": "Giulia",
+   "attribute": "married to",
+   "value": "ufficiale di cavalleria"
+  },
+  {
+   "para": "c48p003",
+   "kind": "relation",
+   "subject": "Angela",
+   "attribute": "daughter-in-law of",
+   "value": "il narratore (suocero)"
+  },
+  {
+   "para": "c48p003",
+   "kind": "habit",
+   "subject": "Angela",
+   "attribute": "habit",
+   "value": "scrive poco, con laconismo"
+  },
+  {
+   "para": "c48p005",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "geloso"
+  },
+  {
+   "para": "c48p005",
+   "kind": "habit",
+   "subject": "compagno di scuola di Augusto",
+   "attribute": "habit",
+   "value": "bacia impunemente tutte le ragazze e dà scapaccioni ai maschi"
+  },
+  {
+   "para": "c48p005",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "restituisce coscienziosamente gli scapaccioni"
+  },
+  {
+   "para": "c48p012",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "invece di correre in cortile dopo il desinare, fa il compito o studia la lezione ad alta voce"
+  },
+  {
+   "para": "c48p012",
+   "kind": "place",
+   "subject": "narratore (padre)",
+   "attribute": "stays",
+   "value": "alla finestra"
+  },
+  {
+   "para": "c48p012",
+   "kind": "saw",
+   "subject": "Angela",
+   "attribute": "saw",
+   "value": "il padre alla finestra, che le sorride"
+  },
+  {
+   "para": "c48p014",
+   "kind": "saw",
+   "subject": "Augusto",
+   "attribute": "is seen by",
+   "value": "Angela, mentre studia accanto al padre"
+  }
+ ]
+}

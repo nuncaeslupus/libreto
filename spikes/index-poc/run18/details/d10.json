@@ -1,0 +1,837 @@
+{
+ "details": [
+  {
+   "para": "c55p002",
+   "kind": "relation",
+   "subject": "Mio suocero",
+   "attribute": "tie",
+   "value": "suocero del narratore"
+  },
+  {
+   "para": "c55p003",
+   "kind": "thing",
+   "subject": "il suo ritratto",
+   "attribute": "kind",
+   "value": "ritratto (il nonno)"
+  },
+  {
+   "para": "c55p020",
+   "kind": "habit",
+   "subject": "il signor De' Liberi",
+   "attribute": "habit",
+   "value": "aspetterò che ne abbia venti"
+  },
+  {
+   "para": "c55p027",
+   "kind": "habit",
+   "subject": "il signor De' Liberi",
+   "attribute": "habit",
+   "value": "non mi dispero mai, perchè so aspettare"
+  },
+  {
+   "para": "c55p031",
+   "kind": "place",
+   "subject": "casa del narratore",
+   "attribute": "place",
+   "value": "cortile, sotto la finestra di Laurina"
+  },
+  {
+   "para": "c55p031",
+   "kind": "saw",
+   "subject": "narratore e nonno",
+   "attribute": "saw",
+   "value": "si ritirano in fretta per non farsi scorgere dal signor De' Liberi"
+  },
+  {
+   "para": "c55p031",
+   "kind": "saw",
+   "subject": "signor De' Liberi",
+   "attribute": "saw",
+   "value": "alza gli occhi alla finestra, forse per vedere la piccola dama dei suoi pensieri"
+  },
+  {
+   "para": "c55p032",
+   "kind": "relation",
+   "subject": "Laurina",
+   "attribute": "daughter of",
+   "value": "mia figlia"
+  },
+  {
+   "para": "c55p037",
+   "kind": "place",
+   "subject": "la filanda",
+   "attribute": "lives in",
+   "value": "Monza"
+  },
+  {
+   "para": "c55p038",
+   "kind": "place",
+   "subject": "mio suocero",
+   "attribute": "goes to",
+   "value": "in casa tua (proposta di trasferirsi)"
+  },
+  {
+   "para": "c55p039",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "daughter of",
+   "value": "tua figlia (del nonno)"
+  },
+  {
+   "para": "c55p039",
+   "kind": "relation",
+   "subject": "Laurina",
+   "attribute": "granddaughter of",
+   "value": "tua nipote (del nonno)"
+  },
+  {
+   "para": "c56p001",
+   "kind": "holder",
+   "subject": "lettera preziosa (al ragioniere)",
+   "attribute": "holder",
+   "value": "il narratore, perché la avvii a Monza"
+  },
+  {
+   "para": "c56p001",
+   "kind": "relation",
+   "subject": "il ragioniere",
+   "attribute": "works for",
+   "value": "suo ragioniere (del nonno)"
+  },
+  {
+   "para": "c56p001",
+   "kind": "thing",
+   "subject": "la filanda",
+   "attribute": "state",
+   "value": "da affittare o vendere"
+  },
+  {
+   "para": "c56p005",
+   "kind": "thing",
+   "subject": "la filanda",
+   "attribute": "state",
+   "value": "rinunciato alla filanda"
+  },
+  {
+   "para": "c56p016",
+   "kind": "relation",
+   "subject": "mio suocero",
+   "attribute": "grandfather of",
+   "value": "già nonno"
+  },
+  {
+   "para": "c56p018",
+   "kind": "relation",
+   "subject": "mio suocero",
+   "attribute": "wants to be",
+   "value": "bisnonno"
+  },
+  {
+   "para": "c56p020",
+   "kind": "habit",
+   "subject": "mio suocero",
+   "attribute": "habit",
+   "value": "non tollera in casa una sola cosa fuori di posto"
+  },
+  {
+   "para": "c56p022",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "wife of",
+   "value": "mia moglie"
+  },
+  {
+   "para": "c56p026",
+   "kind": "habit",
+   "subject": "famiglia del narratore",
+   "attribute": "habit",
+   "value": "va in casa del Cavaliere"
+  },
+  {
+   "para": "c56p030",
+   "kind": "place",
+   "subject": "casa del Cavaliere",
+   "attribute": "stays",
+   "value": "aperta ogni giorno"
+  },
+  {
+   "para": "c56p031",
+   "kind": "thing",
+   "subject": "chicchera di caffè",
+   "attribute": "place",
+   "value": "sempre pronta in casa del Cavaliere"
+  },
+  {
+   "para": "c56p031",
+   "kind": "thing",
+   "subject": "bicchiere di birra",
+   "attribute": "place",
+   "value": "sempre pronto in casa del Cavaliere"
+  },
+  {
+   "para": "c56p031",
+   "kind": "thing",
+   "subject": "bicchiere di rosolio",
+   "attribute": "place",
+   "value": "sempre pronto in casa del Cavaliere"
+  },
+  {
+   "para": "c56p036",
+   "kind": "habit",
+   "subject": "il Cavaliere",
+   "attribute": "habit",
+   "value": "va a sedersi nel posto più infelice"
+  },
+  {
+   "para": "c56p036",
+   "kind": "habit",
+   "subject": "il Cavaliere",
+   "attribute": "habit",
+   "value": "scrive dieci lettere di quattro pagine per raccomandare persone ignote"
+  },
+  {
+   "para": "c56p036",
+   "kind": "habit",
+   "subject": "il Cavaliere",
+   "attribute": "habit",
+   "value": "accompagna il narratore fino all'uscio di casa"
+  },
+  {
+   "para": "c56p036",
+   "kind": "place",
+   "subject": "il Cavaliere",
+   "attribute": "arrives at",
+   "value": "stazione, dove il narratore gli è andato incontro"
+  },
+  {
+   "para": "c57p001",
+   "kind": "thing",
+   "subject": "telegramma",
+   "attribute": "holder",
+   "value": "arrivato al Cavaliere la notte prima"
+  },
+  {
+   "para": "c57p001",
+   "kind": "relation",
+   "subject": "colonnello Ipsilonne",
+   "attribute": "companion of",
+   "value": "antico compagno d'armi del Cavaliere"
+  },
+  {
+   "para": "c57p001",
+   "kind": "place",
+   "subject": "colonnello Ipsilonne",
+   "attribute": "was at",
+   "value": "creduto morto nella battaglia di Novara"
+  },
+  {
+   "para": "c57p001",
+   "kind": "place",
+   "subject": "colonnello Ipsilonne",
+   "attribute": "arrives at",
+   "value": "all'una dopo mezzanotte, per ripartire all'alba"
+  },
+  {
+   "para": "c57p001",
+   "kind": "habit",
+   "subject": "il Cavaliere",
+   "attribute": "habit",
+   "value": "mercoledì: giorno di gala (ricevimento)"
+  },
+  {
+   "para": "c57p002",
+   "kind": "saw",
+   "subject": "Cavaliere",
+   "attribute": "is told",
+   "value": "«trovati alla stazione»"
+  },
+  {
+   "para": "c57p003",
+   "kind": "thing",
+   "subject": "involto",
+   "attribute": "state",
+   "value": "perduto"
+  },
+  {
+   "para": "c57p003",
+   "kind": "holder",
+   "subject": "involto",
+   "attribute": "holder",
+   "value": "il Cavaliere, incaricato di farlo pervenire al suo recapito"
+  },
+  {
+   "para": "c57p003",
+   "kind": "place",
+   "subject": "Cavaliere",
+   "attribute": "stays",
+   "value": "caffè della stazione, dove cena pagando lui"
+  },
+  {
+   "para": "c57p004",
+   "kind": "holder",
+   "subject": "involto",
+   "attribute": "holder",
+   "value": "il Cavaliere, con tutte e due le mani occupate"
+  },
+  {
+   "para": "c57p004",
+   "kind": "habit",
+   "subject": "cocchiere",
+   "attribute": "habit",
+   "value": "dorme a cassetta"
+  },
+  {
+   "para": "c57p006",
+   "kind": "habit",
+   "subject": "fedeli frequentatori",
+   "attribute": "habit",
+   "value": "se ne vanno intorno alla mezzanotte"
+  },
+  {
+   "para": "c57p006",
+   "kind": "habit",
+   "subject": "il Cavaliere",
+   "attribute": "habit",
+   "value": "accompagna gli ospiti fin sulla strada"
+  },
+  {
+   "para": "c57p007",
+   "kind": "relation",
+   "subject": "padrona di casa",
+   "attribute": "married to",
+   "value": "il Cavaliere suo marito"
+  },
+  {
+   "para": "c57p008",
+   "kind": "relation",
+   "subject": "avvocato M.",
+   "attribute": "colleague of",
+   "value": "mio buon collega"
+  },
+  {
+   "para": "c57p009",
+   "kind": "holder",
+   "subject": "mio suocero",
+   "attribute": "holds",
+   "value": "seggiolone a dondolo, dove si sdraia"
+  },
+  {
+   "para": "c57p009",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "stays",
+   "value": "accanto al pianoforte"
+  },
+  {
+   "para": "c57p012",
+   "kind": "habit",
+   "subject": "bell'Arturo",
+   "attribute": "habit",
+   "value": "viene qui regolarmente"
+  },
+  {
+   "para": "c57p014",
+   "kind": "habit",
+   "subject": "signor Paolo",
+   "attribute": "habit",
+   "value": "legge la gazzetta una volta alla settimana"
+  },
+  {
+   "para": "c57p014",
+   "kind": "relation",
+   "subject": "madre del signor Paolo",
+   "attribute": "mother of",
+   "value": "la mamma (sua madre, vecchietta)"
+  },
+  {
+   "para": "c57p016",
+   "kind": "habit",
+   "subject": "signor Paolo",
+   "attribute": "habit",
+   "value": "studia, dipinge, suona"
+  },
+  {
+   "para": "c57p024",
+   "kind": "saw",
+   "subject": "narratore e nonno",
+   "attribute": "saw",
+   "value": "De' Liberi finge di non vederli"
+  },
+  {
+   "para": "c57p025",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "saw",
+   "value": "non aveva mai inteso nemmeno il nome di De' Liberi"
+  },
+  {
+   "para": "c57p028",
+   "kind": "thing",
+   "subject": "involto",
+   "attribute": "holder",
+   "value": "diretto al signor Libero De' Liberi"
+  },
+  {
+   "para": "c57p029",
+   "kind": "holder",
+   "subject": "portinaio (De' Liberi)",
+   "attribute": "holder",
+   "value": "tiene l'involto, un biglietto di visita e una bugia scritta a matita"
+  },
+  {
+   "para": "c57p029",
+   "kind": "thing",
+   "subject": "biglietto con la bugia",
+   "attribute": "material",
+   "value": "scritto con la matita"
+  },
+  {
+   "para": "c57p029",
+   "kind": "place",
+   "subject": "casa De' Liberi",
+   "attribute": "place",
+   "value": "porta di casa, dal portinaio"
+  },
+  {
+   "para": "c57p030",
+   "kind": "place",
+   "subject": "signor Libero De' Liberi",
+   "attribute": "goes to",
+   "value": "casa del Cavaliere, dopo il mezzodì"
+  },
+  {
+   "para": "c57p030",
+   "kind": "relation",
+   "subject": "avvocato Placidi",
+   "attribute": "acquaintance of",
+   "value": "vecchia conoscenza di De' Liberi"
+  },
+  {
+   "para": "c57p034",
+   "kind": "holder",
+   "subject": "signor De' Liberi",
+   "attribute": "holder",
+   "value": "possiede trecentomila franchi"
+  },
+  {
+   "para": "c57p038",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "fa i giochi di prestigio in casa del Cavaliere"
+  },
+  {
+   "para": "c57p039",
+   "kind": "thing",
+   "subject": "pianoforte",
+   "attribute": "place",
+   "value": "in sala, in casa del Cavaliere"
+  },
+  {
+   "para": "c57p040",
+   "kind": "habit",
+   "subject": "signor Paolo",
+   "attribute": "habit",
+   "value": "non vuol suonare davanti a tanta gente"
+  },
+  {
+   "para": "c57p046",
+   "kind": "thing",
+   "subject": "pezzo a quattro mani",
+   "attribute": "key",
+   "value": "si bemolle"
+  },
+  {
+   "para": "c57p048",
+   "kind": "thing",
+   "subject": "tavola da giuoco",
+   "attribute": "size",
+   "value": "ampia"
+  },
+  {
+   "para": "c58p001",
+   "kind": "thing",
+   "subject": "chiave del pezzo",
+   "attribute": "state",
+   "value": "quattro bemolli"
+  },
+  {
+   "para": "c58p008",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "da più di un anno non tocca un pianoforte"
+  },
+  {
+   "para": "c58p008",
+   "kind": "relation",
+   "subject": "signor De' Liberi",
+   "attribute": "marital status",
+   "value": "scapolo"
+  },
+  {
+   "para": "c58p010",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "goes to",
+   "value": "giardino"
+  },
+  {
+   "para": "c58p011",
+   "kind": "place",
+   "subject": "signor De' Liberi e Cavaliere",
+   "attribute": "goes to",
+   "value": "giardino"
+  },
+  {
+   "para": "c58p020",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "assiduo in casa del Cavaliere"
+  },
+  {
+   "para": "c58p021",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "imita la sega, la locomotiva e il canto del gallo"
+  },
+  {
+   "para": "c58p022",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "fa il temporale con gli occhi e il fuoco d'artifizio con la bocca e le braccia"
+  },
+  {
+   "para": "c58p023",
+   "kind": "habit",
+   "subject": "due burloni",
+   "attribute": "habit",
+   "value": "si siedono l'uno accanto all'altro"
+  },
+  {
+   "para": "c58p027",
+   "kind": "thing",
+   "subject": "polsini",
+   "attribute": "state",
+   "value": "insaldati e lucidi"
+  },
+  {
+   "para": "c58p027",
+   "kind": "thing",
+   "subject": "polsini",
+   "attribute": "place",
+   "value": "escono dalle maniche per quattro buone dita"
+  },
+  {
+   "para": "c58p027",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "si rade ogni mattina e si fa pettinare dal parrucchiere"
+  },
+  {
+   "para": "c58p028",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "scredita la gioventù e mette in burletta i giovani"
+  },
+  {
+   "para": "c58p032",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "imita i giovanotti esagerandone le debolezze"
+  },
+  {
+   "para": "c58p055",
+   "kind": "habit",
+   "subject": "Laura",
+   "attribute": "habit",
+   "value": "va alla scuola e studia la storia"
+  },
+  {
+   "para": "c59p001",
+   "kind": "place",
+   "subject": "casa del Cavaliere",
+   "attribute": "place",
+   "value": "notte di san Silvestro"
+  },
+  {
+   "para": "c59p002",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "imita il vagito dell'anno nuovo con voce di ventriloquo"
+  },
+  {
+   "para": "c59p003",
+   "kind": "thing",
+   "subject": "bottiglie",
+   "attribute": "state",
+   "value": "venerabili, stappate dal Cavaliere"
+  },
+  {
+   "para": "c59p003",
+   "kind": "thing",
+   "subject": "orologio a pendolo",
+   "attribute": "kind",
+   "value": "a pendolo, in sala"
+  },
+  {
+   "para": "c59p003",
+   "kind": "place",
+   "subject": "nuovi cavalieri",
+   "attribute": "place",
+   "value": "guarnigione di Milano"
+  },
+  {
+   "para": "c59p003",
+   "kind": "place",
+   "subject": "qualcuno (pianista)",
+   "attribute": "stays",
+   "value": "al pianoforte, dalle nove fino alla mezzanotte"
+  },
+  {
+   "para": "c59p005",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "sparla della gioventù frolla a voce alta"
+  },
+  {
+   "para": "c59p005",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "balla polca e mazurca"
+  },
+  {
+   "para": "c59p014",
+   "kind": "place",
+   "subject": "signor Paolo",
+   "attribute": "stays",
+   "value": "tutta la sera al pianoforte, senza muoversi"
+  },
+  {
+   "para": "c59p014",
+   "kind": "saw",
+   "subject": "signor Paolo",
+   "attribute": "saw",
+   "value": "vede Laura che balla con quel signore lungo"
+  },
+  {
+   "para": "c59p019",
+   "kind": "thing",
+   "subject": "pezzuola di seta",
+   "attribute": "material",
+   "value": "seta"
+  },
+  {
+   "para": "c59p019",
+   "kind": "holder",
+   "subject": "pezzuola di seta",
+   "attribute": "holder",
+   "value": "del nonno, poi data a Laura per bendare il signore lungo nel cotillon"
+  },
+  {
+   "para": "c59p022",
+   "kind": "holder",
+   "subject": "pezzuola di seta",
+   "attribute": "holder",
+   "value": "restituita al nonno dopo il cotillon"
+  },
+  {
+   "para": "c59p023",
+   "kind": "holder",
+   "subject": "pezzuola di seta",
+   "attribute": "holder",
+   "value": "ritrovata dal nonno nelle sue tasche"
+  },
+  {
+   "para": "c59p025",
+   "kind": "thing",
+   "subject": "pezzuola di Laurina",
+   "attribute": "state",
+   "value": "perduta"
+  },
+  {
+   "para": "c59p029",
+   "kind": "thing",
+   "subject": "pezzuola di Laurina",
+   "attribute": "place",
+   "value": "deposta sul pianoforte"
+  },
+  {
+   "para": "c59p029",
+   "kind": "holder",
+   "subject": "pezzuola di Laurina",
+   "attribute": "holder",
+   "value": "il signor Paolo, secondo il nonno, se l'è cacciata in tasca"
+  },
+  {
+   "para": "c59p031",
+   "kind": "thing",
+   "subject": "guanto di Laurina",
+   "attribute": "state",
+   "value": "perduto, non trovato"
+  },
+  {
+   "para": "c59p031",
+   "kind": "place",
+   "subject": "guanto di Laurina",
+   "attribute": "place",
+   "value": "in casa del Cavaliere (ipotesi)"
+  },
+  {
+   "para": "c59p040",
+   "kind": "habit",
+   "subject": "signor Paolo",
+   "attribute": "habit",
+   "value": "studia, lavora e guadagna"
+  },
+  {
+   "para": "c59p040",
+   "kind": "habit",
+   "subject": "signor Paolo",
+   "attribute": "profession",
+   "value": "ingegnere meccanico"
+  },
+  {
+   "para": "c59p040",
+   "kind": "relation",
+   "subject": "signor Paolo",
+   "attribute": "siblings",
+   "value": "nessun altro figlio: sua madre non ha altri figli"
+  },
+  {
+   "para": "c59p051",
+   "kind": "holder",
+   "subject": "mazzolini e spilli di Laurina",
+   "attribute": "holder",
+   "value": "rubati da Paolo"
+  },
+  {
+   "para": "c59p062",
+   "kind": "place",
+   "subject": "narratore e nonno",
+   "attribute": "stays",
+   "value": "in una camera lontana, dietro i vetri d'una finestra, al buio"
+  },
+  {
+   "para": "c59p062",
+   "kind": "saw",
+   "subject": "signor Paolo",
+   "attribute": "saw",
+   "value": "passa sul marciapiede dirimpetto, alla luce d'un lampione"
+  },
+  {
+   "para": "c59p065",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "suona il pianoforte in casa del Cavaliere"
+  },
+  {
+   "para": "c60p001",
+   "kind": "place",
+   "subject": "narratore",
+   "attribute": "goes to",
+   "value": "casa del Cavaliere"
+  },
+  {
+   "para": "c60p004",
+   "kind": "holder",
+   "subject": "manicotto, sciallo e cappello (delle signore)",
+   "attribute": "holder",
+   "value": "il Cavaliere li aiuta a deporre"
+  },
+  {
+   "para": "c60p008",
+   "kind": "place",
+   "subject": "dottor Lelli",
+   "attribute": "visited",
+   "value": "casa del Cavaliere, una volta sola, di passaggio"
+  },
+  {
+   "para": "c60p009",
+   "kind": "place",
+   "subject": "dottor Lelli",
+   "attribute": "goes to",
+   "value": "Pavia, per concorrere a una cattedra"
+  },
+  {
+   "para": "c60p010",
+   "kind": "place",
+   "subject": "signor Paolo",
+   "attribute": "stays",
+   "value": "al pianoforte, con il nonno alle spalle che gli volta le pagine"
+  },
+  {
+   "para": "c60p011",
+   "kind": "thing",
+   "subject": "romanza",
+   "attribute": "holder",
+   "value": "sonata da Paolo al pianoforte"
+  },
+  {
+   "para": "c60p013",
+   "kind": "relation",
+   "subject": "dottor Lelli",
+   "attribute": "son of",
+   "value": "figlio d'un antico compagno d'armi del Cavaliere"
+  },
+  {
+   "para": "c60p013",
+   "kind": "relation",
+   "subject": "dottor Lelli",
+   "attribute": "parents",
+   "value": "orfano a venti anni"
+  },
+  {
+   "para": "c60p019",
+   "kind": "place",
+   "subject": "dottor Lelli",
+   "attribute": "works at",
+   "value": "Università di Pavia, professore"
+  },
+  {
+   "para": "c60p021",
+   "kind": "habit",
+   "subject": "signor De' Liberi",
+   "attribute": "habit",
+   "value": "canticchia romanze"
+  },
+  {
+   "para": "c60p025",
+   "kind": "thing",
+   "subject": "lettera lunga",
+   "attribute": "holder",
+   "value": "scritta dal dottor Lelli al Cavaliere"
+  },
+  {
+   "para": "c60p026",
+   "kind": "thing",
+   "subject": "ventaglio",
+   "attribute": "holder",
+   "value": "di Evangelina"
+  },
+  {
+   "para": "c60p026",
+   "kind": "thing",
+   "subject": "ventaglio",
+   "attribute": "state",
+   "value": "caduto"
+  },
+  {
+   "para": "c60p033",
+   "kind": "place",
+   "subject": "dottor Lelli",
+   "attribute": "goes to",
+   "value": "casa del Cavaliere, a far visita"
+  }
+ ]
+}

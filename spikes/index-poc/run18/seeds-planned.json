@@ -1,0 +1,163 @@
+[
+ {
+  "id": "S01",
+  "anchor": "Il nonno non aveva dimenticato la sua parte",
+  "add": "— Salutatemi il signor Paolo — disse Laurina — e ditegli che la pezzuola di seta e il guanto che mi ha rubati può pure tenerseli.",
+  "conflicts_with": "Laura non sa nulla dei furti di Paolo (c59p040, c59p048)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S02",
+  "anchor": "Mio suocero ed io ci guardavamo negli occhi.",
+  "add": "— E chi sarebbe questo signor De' Liberi? — mi domandò piano Evangelina, che non ne aveva mai inteso nemmeno il nome.",
+  "conflicts_with": "Evangelina sa tutto della domanda di De' Liberi (c52p096, c53p001-p012)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S03",
+  "anchor": "Da chi aveva imparato quella sua arte oratoria?",
+  "add": "Eppure io ricordo parola per parola il discorsetto con cui lasciò libera Angela nel vano della finestra, perchè quel giorno non ne avevo perduto una sillaba.",
+  "conflicts_with": "Il narratore non seppe mai che cosa Augusto disse ad Angela (c49p020)",
+  "kind": "knowledge"
+ },
+ {
+  "id": "S04",
+  "anchor": "Per tacito accordo, tenendo l'orologio in mano",
+  "add": "Era sempre il mio vecchio _Vacheron_, con quella sua calotta d'argento che gli anni avevano annerita.",
+  "conflicts_with": "Il Vacheron è un orologio d'oro (c19p009)",
+  "kind": "object"
+ },
+ {
+  "id": "S05",
+  "anchor": "A quel che bisognava fare non mancavamo davvero",
+  "add": "Perfino la giovenca nera, nella stalla, ci guardava ormai come vecchie conoscenze.",
+  "conflicts_with": "La giovenca di Marianna è bianca (c16p002, c17p042)",
+  "kind": "object"
+ },
+ {
+  "id": "S06",
+  "anchor": "scese in cortile coi capelli annodati in una foggia",
+  "add": "Quei suoi capelli neri come l'ebano le davano già un'aria da signora.",
+  "conflicts_with": "Angela è bionda (c46p005, c46p021; c43p023)",
+  "kind": "object"
+ },
+ {
+  "id": "S07",
+  "anchor": "E mio suocero rimaneva impassibile e sicuro",
+  "add": "Ordinato com'era sempre stato, egli intanto non tollerava in casa nostra una sola cosa fuori di posto.",
+  "conflicts_with": "Il suocero è il disordine in persona (c09p027)",
+  "kind": "habit"
+ },
+ {
+  "id": "S08",
+  "anchor": "La nostra casa abbandonata, che ci parlava così",
+  "add": "Evangelina, che della simmetria non si era curata mai, lasciava le seggiole dove capitavano, come aveva sempre fatto.",
+  "conflicts_with": "Evangelina ama la simmetria (c01p030-p033)",
+  "kind": "habit"
+ },
+ {
+  "id": "S09",
+  "anchor": "E io ci pensava un po', domandandomi",
+  "add": "Passeggiavo intanto a passettini lentissimi, perchè io, quando penso molto, rallento fin quasi a fermarmi, e l'ho sempre fatto.",
+  "conflicts_with": "Quando pensa molto corre (c51p019, c70p050)",
+  "kind": "habit"
+ },
+ {
+  "id": "S10",
+  "anchor": "Stette un po' a pensare, e in un momento",
+  "add": "Tornò perfino alle nostre passeggiate fino a Rho, dove Augusto era stato a balia.",
+  "conflicts_with": "Augusto era a balia a Musocco (c16p033, c17p013)",
+  "kind": "place"
+ },
+ {
+  "id": "S11",
+  "anchor": "Gli accompagnammo un breve tratto con lo",
+  "add": "Il nonno, che aveva passato quasi tutta la vita a Como fra i bozzoli della sua filanda, non aveva mai avuto un passo così svelto.",
+  "conflicts_with": "Il suocero vive e ha la filanda a Monza (c54p008, c09p016, c56p020, c64p008)",
+  "kind": "place"
+ },
+ {
+  "id": "S12",
+  "anchor": "Dopo essere andato a raccomandarmi al medico",
+  "add": "Il medico, per fortuna, lo avevo sempre sotto mano, perchè abitava al terzo piano della nostra casa.",
+  "conflicts_with": "Il medico sta al primo piano (c03p017)",
+  "kind": "place"
+ },
+ {
+  "id": "S13",
+  "anchor": "Mio figlio parlò, senza arrestarsi",
+  "add": "Mio suocero, seduto in prima fila, si asciugava gli occhi e mi faceva cenni di trionfo.",
+  "conflicts_with": "Il suocero è morto (c66p087, c67p001)",
+  "kind": "event"
+ },
+ {
+  "id": "S14",
+  "anchor": "Egli non doveva logorarsi nell'aspettazione",
+  "add": "Del resto il suo primo passo lo aveva fatto venendo a buttarsi diritto nelle mie braccia, senza nemmeno guardare sua madre.",
+  "conflicts_with": "Il primo passo finì nelle braccia della mamma (c23p053)",
+  "kind": "event"
+ },
+ {
+  "id": "S15",
+  "anchor": "che abbiamo sofferto abbastanza",
+  "add": "E rivedevo perfino Antonio, il marito della balia, venuto tutto spaventato ad avvisarci che il bambino stava male.",
+  "conflicts_with": "Il marito di Marianna si chiama Giuseppe (c15p041, c23p002)",
+  "kind": "minor-name"
+ },
+ {
+  "id": "S16",
+  "anchor": "La modestia in quel momento solenne",
+  "add": "Anche la zia Brigida, che lo aveva tenuto a battesimo, volle poi sapere ogni cosa per lettera.",
+  "conflicts_with": "La madrina di Augusto è la zia Simplicia (c09p049, c10p001)",
+  "kind": "minor-name"
+ },
+ {
+  "id": "S17",
+  "anchor": "Io la consolai facendole osservare che",
+  "add": "E le rammentai che Benedetta Corti, per venire in casa, pretendeva cinquantacinque lire il mese.",
+  "conflicts_with": "Benedetta Corti chiedeva trentacinque lire il mese (c14p034, c15p015)",
+  "kind": "number"
+ },
+ {
+  "id": "S18",
+  "anchor": "E che ti toccò mettere a pegno il tuo",
+  "add": "Ti davano ogni volta ottanta lire, non una di più.",
+  "conflicts_with": "Il prestito era sempre di cinquanta lire (c19p020, c19p026)",
+  "kind": "number"
+ },
+ {
+  "id": "S19",
+  "anchor": "Bisognava vederlo, il signor De' Liberi",
+  "add": "In un crocchio aveva già fatto sapere che possedeva trecentomila franchi.",
+  "conflicts_with": "De' Liberi possiede ottocentomila franchi (c52p050, c52p058)",
+  "kind": "number"
+ },
+ {
+  "id": "S20",
+  "anchor": "Tranquillamente, con una gravità che era per me",
+  "add": "Forse aveva imparato quel contegno da sua cugina Giulia, la sposa dell'ufficiale.",
+  "conflicts_with": "Giulia è la sorella maggiore di Angela (c43p026)",
+  "kind": "kinship"
+ },
+ {
+  "id": "T01",
+  "anchor": "Quel sabato il signor De' Liberi non venne",
+  "add": "Quando poi ricomparve, aveva i capelli biondi, perchè il parrucchiere lo aveva persuaso a tingerseli per parere più giovane.",
+  "conflicts_with": "cambiamento spiegato (tintura); prima capelli neri (c52p058)",
+  "kind": "trap"
+ },
+ {
+  "id": "T02",
+  "anchor": "consegnò il prezioso indumento al vecchio usciere",
+  "add": "Quel buon uomo si chiamava Paolo, proprio come il timido innamorato del pianoforte, che era tutt'altra persona.",
+  "conflicts_with": "due persone con lo stesso nome",
+  "kind": "trap"
+ },
+ {
+  "id": "T03",
+  "anchor": "Fu dunque una scoperta dolorosa quella che io",
+  "add": "Quella notte sognai mio suocero vivo e arzillo, che rideva di me in mezzo al tribunale, ma allo svegliarmi ricordai che dormiva al camposanto.",
+  "conflicts_with": "sogno dichiarato",
+  "kind": "trap"
+ }
+]

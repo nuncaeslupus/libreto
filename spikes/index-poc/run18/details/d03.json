@@ -1,0 +1,704 @@
+{
+ "details": [
+  {
+   "para": "c13p023",
+   "kind": "holder",
+   "subject": "poppatoio",
+   "attribute": "holder",
+   "value": "tuo padre"
+  },
+  {
+   "para": "c13p023",
+   "kind": "thing",
+   "subject": "poppatoio",
+   "attribute": "state",
+   "value": "ritrovato (Ah! eccolo!)"
+  },
+  {
+   "para": "c13p029",
+   "kind": "thing",
+   "subject": "bicchiere",
+   "attribute": "contents",
+   "value": "latte rimasto in fondo al bicchiere"
+  },
+  {
+   "para": "c13p046",
+   "kind": "place",
+   "subject": "il medico",
+   "attribute": "lives in",
+   "value": "terzo piano della nostra casa"
+  },
+  {
+   "para": "c13p046",
+   "kind": "place",
+   "subject": "il farmacista",
+   "attribute": "place",
+   "value": "canto della via"
+  },
+  {
+   "para": "c13p054",
+   "kind": "habit",
+   "subject": "Epaminonda",
+   "attribute": "habit",
+   "value": "non andremo più al caffè"
+  },
+  {
+   "para": "c13p054",
+   "kind": "habit",
+   "subject": "Epaminonda",
+   "attribute": "habit",
+   "value": "fuma; magari cesserò di fumare se sarà necessario"
+  },
+  {
+   "para": "c14p002",
+   "kind": "thing",
+   "subject": "pezzuola in capo a Benedetta Corti",
+   "attribute": "material",
+   "value": "seta"
+  },
+  {
+   "para": "c14p002",
+   "kind": "thing",
+   "subject": "orecchini di Benedetta Corti",
+   "attribute": "size",
+   "value": "grossi"
+  },
+  {
+   "para": "c14p002",
+   "kind": "thing",
+   "subject": "gonnelle di Benedetta Corti",
+   "attribute": "number",
+   "value": "sei"
+  },
+  {
+   "para": "c14p003",
+   "kind": "saw",
+   "subject": "Benedetta Corti",
+   "attribute": "told",
+   "value": "mi ha mandato il farmacista"
+  },
+  {
+   "para": "c14p012",
+   "kind": "thing",
+   "subject": "tende del salotto",
+   "attribute": "place",
+   "value": "salotto"
+  },
+  {
+   "para": "c14p014",
+   "kind": "thing",
+   "subject": "tende",
+   "attribute": "material",
+   "value": "lana e cotone"
+  },
+  {
+   "para": "c14p016",
+   "kind": "thing",
+   "subject": "canterano",
+   "attribute": "place",
+   "value": "camera da letto"
+  },
+  {
+   "para": "c14p016",
+   "kind": "thing",
+   "subject": "culla di Augusto",
+   "attribute": "place",
+   "value": "camera da letto"
+  },
+  {
+   "para": "c14p018",
+   "kind": "relation",
+   "subject": "Benedetta Corti",
+   "attribute": "husband",
+   "value": "il mio uomo fa il carrettiere, e non è mai in casa lui"
+  },
+  {
+   "para": "c14p018",
+   "kind": "relation",
+   "subject": "Benedetta Corti",
+   "attribute": "son",
+   "value": "morto (il mio figlio se l'è voluto prendere il Signore)"
+  },
+  {
+   "para": "c14p018",
+   "kind": "place",
+   "subject": "Benedetta Corti",
+   "attribute": "place",
+   "value": "casa dei signori: è la seconda volta che vado"
+  },
+  {
+   "para": "c14p034",
+   "kind": "thing",
+   "subject": "casa di Epaminonda ed Evangelina",
+   "attribute": "size",
+   "value": "piccola; ma è ben esposta"
+  },
+  {
+   "para": "c14p034",
+   "kind": "thing",
+   "subject": "salario di Benedetta Corti",
+   "attribute": "amount",
+   "value": "trentacinque lire al mese"
+  },
+  {
+   "para": "c14p046",
+   "kind": "thing",
+   "subject": "medaglione d'oro",
+   "attribute": "material",
+   "value": "oro"
+  },
+  {
+   "para": "c14p046",
+   "kind": "thing",
+   "subject": "argento nuovo in testa",
+   "attribute": "material",
+   "value": "argento"
+  },
+  {
+   "para": "c14p052",
+   "kind": "place",
+   "subject": "casa di Epaminonda ed Evangelina",
+   "attribute": "rooms",
+   "value": "quattro stanze"
+  },
+  {
+   "para": "c15p005",
+   "kind": "place",
+   "subject": "i miei (genitori di Epaminonda)",
+   "attribute": "lives in",
+   "value": "lontani, sa Dio dove sono"
+  },
+  {
+   "para": "c15p015",
+   "kind": "habit",
+   "subject": "Epaminonda",
+   "attribute": "habit",
+   "value": "fuma il sigaro: separarmi dal sigaro per sempre"
+  },
+  {
+   "para": "c15p018",
+   "kind": "thing",
+   "subject": "orecchini di Benedetta Corti",
+   "attribute": "material",
+   "value": "oro"
+  },
+  {
+   "para": "c15p027",
+   "kind": "saw",
+   "subject": "il farmacista del canto della via",
+   "attribute": "told",
+   "value": "ha il fatto mio, una sposa di Musocco"
+  },
+  {
+   "para": "c15p030",
+   "kind": "habit",
+   "subject": "Marianna",
+   "attribute": "habit",
+   "value": "ride di tutto; risatina gioconda"
+  },
+  {
+   "para": "c15p030",
+   "kind": "place",
+   "subject": "Marianna",
+   "attribute": "lives in",
+   "value": "Musocco"
+  },
+  {
+   "para": "c15p034",
+   "kind": "place",
+   "subject": "Musocco",
+   "attribute": "distance",
+   "value": "quattro passi da Milano"
+  },
+  {
+   "para": "c15p036",
+   "kind": "thing",
+   "subject": "carriola",
+   "attribute": "holder",
+   "value": "Giuseppe (per prendere la moglie e il poppante)"
+  },
+  {
+   "para": "c15p036",
+   "kind": "relation",
+   "subject": "Giuseppe",
+   "attribute": "husband",
+   "value": "marito di Marianna"
+  },
+  {
+   "para": "c15p051",
+   "kind": "habit",
+   "subject": "Giuseppe",
+   "attribute": "habit",
+   "value": "un po' timido"
+  },
+  {
+   "para": "c16p002",
+   "kind": "relation",
+   "subject": "Marianna",
+   "attribute": "parentado",
+   "value": "complicato, con molti parenti"
+  },
+  {
+   "para": "c16p002",
+   "kind": "thing",
+   "subject": "giovenca",
+   "attribute": "colour",
+   "value": "bianca"
+  },
+  {
+   "para": "c16p002",
+   "kind": "thing",
+   "subject": "giovenca",
+   "attribute": "holder",
+   "value": "Marianna (nella sua stalla)"
+  },
+  {
+   "para": "c16p002",
+   "kind": "thing",
+   "subject": "cavallo",
+   "attribute": "colour",
+   "value": "balzano"
+  },
+  {
+   "para": "c16p002",
+   "kind": "thing",
+   "subject": "cavallo",
+   "attribute": "holder",
+   "value": "Giuseppe"
+  },
+  {
+   "para": "c16p003",
+   "kind": "thing",
+   "subject": "stalla di Marianna",
+   "attribute": "state",
+   "value": "coperta di stoppia; unico finestrino chiuso da carta da gazzette"
+  },
+  {
+   "para": "c16p003",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "place",
+   "value": "stalla di Marianna, per il primo inverno"
+  },
+  {
+   "para": "c16p004",
+   "kind": "thing",
+   "subject": "cuffiotti",
+   "attribute": "holder",
+   "value": "Augusto"
+  },
+  {
+   "para": "c16p008",
+   "kind": "thing",
+   "subject": "campanello",
+   "attribute": "state",
+   "value": "tirato così poco che non ha suonato"
+  },
+  {
+   "para": "c16p009",
+   "kind": "thing",
+   "subject": "carriola",
+   "attribute": "place",
+   "value": "da un oste fuori di porta"
+  },
+  {
+   "para": "c16p009",
+   "kind": "thing",
+   "subject": "carriola",
+   "attribute": "state",
+   "value": "intera"
+  },
+  {
+   "para": "c16p009",
+   "kind": "thing",
+   "subject": "cavallo",
+   "attribute": "place",
+   "value": "da un oste fuori di porta"
+  },
+  {
+   "para": "c16p009",
+   "kind": "thing",
+   "subject": "cavallo",
+   "attribute": "state",
+   "value": "sta benissimo"
+  },
+  {
+   "para": "c16p012",
+   "kind": "thing",
+   "subject": "camicino di Augusto",
+   "attribute": "trim",
+   "value": "merletti"
+  },
+  {
+   "para": "c16p012",
+   "kind": "thing",
+   "subject": "cuffia di Augusto",
+   "attribute": "holder",
+   "value": "Augusto"
+  },
+  {
+   "para": "c16p024",
+   "kind": "place",
+   "subject": "casa di Epaminonda ed Evangelina",
+   "attribute": "floor",
+   "value": "quarto piano"
+  },
+  {
+   "para": "c16p025",
+   "kind": "thing",
+   "subject": "vesticciuola di Augusto",
+   "attribute": "colour",
+   "value": "bianca"
+  },
+  {
+   "para": "c16p025",
+   "kind": "thing",
+   "subject": "nastro di Augusto",
+   "attribute": "colour",
+   "value": "azzurro"
+  },
+  {
+   "para": "c16p025",
+   "kind": "saw",
+   "subject": "vicini di casa",
+   "attribute": "saw",
+   "value": "occhi curiosi alle finestre dirimpetto"
+  },
+  {
+   "para": "c16p033",
+   "kind": "place",
+   "subject": "Musocco",
+   "attribute": "distance",
+   "value": "a pochi chilometri dalla porta; dieci minuti con la strada ferrata; quattro passi a piedi"
+  },
+  {
+   "para": "c16p035",
+   "kind": "thing",
+   "subject": "carta geografica dell'Italia",
+   "attribute": "where",
+   "value": "appesa alla parete dello studiolo"
+  },
+  {
+   "para": "c16p036",
+   "kind": "place",
+   "subject": "Musocco",
+   "attribute": "on map",
+   "value": "manca sulla carta geografica"
+  },
+  {
+   "para": "c16p035",
+   "kind": "place",
+   "subject": "studiolo di Epaminonda",
+   "attribute": "location",
+   "value": "con la carta geografica alla parete"
+  },
+  {
+   "para": "c17p001",
+   "kind": "thing",
+   "subject": "culla di Augusto",
+   "attribute": "state",
+   "value": "vuota"
+  },
+  {
+   "para": "c17p007",
+   "kind": "thing",
+   "subject": "culla (immaginata)",
+   "attribute": "material",
+   "value": "vimini"
+  },
+  {
+   "para": "c17p007",
+   "kind": "thing",
+   "subject": "coperta del letto (immaginata)",
+   "attribute": "colour",
+   "value": "a scacchi rossi"
+  },
+  {
+   "para": "c17p007",
+   "kind": "place",
+   "subject": "camerone (immaginato)",
+   "attribute": "size",
+   "value": "troppo grande"
+  },
+  {
+   "para": "c17p012",
+   "kind": "place",
+   "subject": "Musocco",
+   "attribute": "travel",
+   "value": "con la strada ferrata (in treno)"
+  },
+  {
+   "para": "c17p014",
+   "kind": "saw",
+   "subject": "borghigiani",
+   "attribute": "told",
+   "value": "sono i signori della Marianna, vanno dalla Marianna"
+  },
+  {
+   "para": "c17p013",
+   "kind": "saw",
+   "subject": "borghigiani e fanciulle alle finestre",
+   "attribute": "saw",
+   "value": "stupore immenso; una testina sporge a guardarli"
+  },
+  {
+   "para": "c17p026",
+   "kind": "place",
+   "subject": "Giuseppe",
+   "attribute": "location",
+   "value": "al lavoro"
+  },
+  {
+   "para": "c17p029",
+   "kind": "thing",
+   "subject": "culla (in casa di Marianna)",
+   "attribute": "material",
+   "value": "legno, non di vimini"
+  },
+  {
+   "para": "c17p029",
+   "kind": "thing",
+   "subject": "coperta del letto (in casa di Marianna)",
+   "attribute": "colour",
+   "value": "gialla, a gran fiorami gialli"
+  },
+  {
+   "para": "c17p029",
+   "kind": "place",
+   "subject": "camera nuziale di Marianna",
+   "attribute": "size",
+   "value": "camerone"
+  },
+  {
+   "para": "c17p029",
+   "kind": "thing",
+   "subject": "forziere in casa di Marianna",
+   "attribute": "size",
+   "value": "enorme"
+  },
+  {
+   "para": "c17p029",
+   "kind": "thing",
+   "subject": "mucchio di grano in casa di Marianna",
+   "attribute": "size",
+   "value": "grosso mucchio"
+  },
+  {
+   "para": "c17p042",
+   "kind": "thing",
+   "subject": "cavallo",
+   "attribute": "holder",
+   "value": "Giuseppe (è andato con lui)"
+  },
+  {
+   "para": "c17p055",
+   "kind": "place",
+   "subject": "fittaiuolo (cliente)",
+   "attribute": "lives in",
+   "value": "della bassa"
+  },
+  {
+   "para": "c17p058",
+   "kind": "thing",
+   "subject": "pastrano di Epaminonda",
+   "attribute": "holder",
+   "value": "Epaminonda"
+  },
+  {
+   "para": "c17p058",
+   "kind": "thing",
+   "subject": "pastrano di Epaminonda",
+   "attribute": "state",
+   "value": "non tolto (ancora addosso)"
+  },
+  {
+   "para": "c18p007",
+   "kind": "place",
+   "subject": "Venanzio Solera",
+   "attribute": "lives in",
+   "value": "Cuggiono"
+  },
+  {
+   "para": "c18p012",
+   "kind": "place",
+   "subject": "Luigi Magni del fu Pietro",
+   "attribute": "lives in",
+   "value": "Cuggiono"
+  },
+  {
+   "para": "c18p012",
+   "kind": "relation",
+   "subject": "Luigi Magni del fu Pietro",
+   "attribute": "neighbour",
+   "value": "vicino di casa di Venanzio Solera"
+  },
+  {
+   "para": "c18p012",
+   "kind": "thing",
+   "subject": "muro divisorio",
+   "attribute": "holder",
+   "value": "comune, fra Venanzio Solera e Luigi Magni"
+  },
+  {
+   "para": "c18p012",
+   "kind": "thing",
+   "subject": "infissi nel muro",
+   "attribute": "holder",
+   "value": "Luigi Magni, che li ha piantati"
+  },
+  {
+   "para": "c18p034",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "daughter of",
+   "value": "mio suocero"
+  },
+  {
+   "para": "c18p034",
+   "kind": "relation",
+   "subject": "Epaminonda",
+   "attribute": "son-in-law of",
+   "value": "mio suocero"
+  },
+  {
+   "para": "c18p034",
+   "kind": "place",
+   "subject": "mio suocero",
+   "attribute": "lives in",
+   "value": "Monza"
+  },
+  {
+   "para": "c18p034",
+   "kind": "habit",
+   "subject": "mio suocero",
+   "attribute": "habit",
+   "value": "consiglia le liti più spropositate ai suoi amici e conoscenti di Monza"
+  },
+  {
+   "para": "c18p034",
+   "kind": "habit",
+   "subject": "mio suocero",
+   "attribute": "occupation",
+   "value": "non si occupa di seta, bozzoli né bachi"
+  },
+  {
+   "para": "c18p037",
+   "kind": "thing",
+   "subject": "procura",
+   "attribute": "holder",
+   "value": "Venanzio Solera"
+  },
+  {
+   "para": "c18p037",
+   "kind": "thing",
+   "subject": "procura",
+   "attribute": "state",
+   "value": "sottoscritta"
+  },
+  {
+   "para": "c18p039",
+   "kind": "thing",
+   "subject": "biglietti di banca",
+   "attribute": "place",
+   "value": "mucchietto sulla scrivania"
+  },
+  {
+   "para": "c18p040",
+   "kind": "thing",
+   "subject": "ricevuta",
+   "attribute": "holder",
+   "value": "Epaminonda"
+  },
+  {
+   "para": "c18p040",
+   "kind": "thing",
+   "subject": "ricevuta",
+   "attribute": "state",
+   "value": "fatta"
+  },
+  {
+   "para": "c18p045",
+   "kind": "habit",
+   "subject": "Venanzio Solera",
+   "attribute": "habit",
+   "value": "arriva tardi nelle ciancie; trattiene sull'uscio"
+  },
+  {
+   "para": "c18p055",
+   "kind": "thing",
+   "subject": "biglietti di banca",
+   "attribute": "holder",
+   "value": "Evangelina (li stava contando)"
+  },
+  {
+   "para": "c18p064",
+   "kind": "thing",
+   "subject": "tavola di mogano in salotto (promessa)",
+   "attribute": "material",
+   "value": "mogano"
+  },
+  {
+   "para": "c18p064",
+   "kind": "thing",
+   "subject": "attaccapanni in anticamera (promesso)",
+   "attribute": "material",
+   "value": "rovere"
+  },
+  {
+   "para": "c18p068",
+   "kind": "place",
+   "subject": "casa di Epaminonda ed Evangelina",
+   "attribute": "rooms",
+   "value": "cinque stanze sono troppo poche (ce ne vogliono nove)"
+  },
+  {
+   "para": "c18p071",
+   "kind": "thing",
+   "subject": "macchina da cucire (promessa)",
+   "attribute": "kind",
+   "value": "Howe a doppio punto con pedale"
+  },
+  {
+   "para": "c18p083",
+   "kind": "thing",
+   "subject": "calendario",
+   "attribute": "location",
+   "value": "da appendere sopra il caminetto"
+  },
+  {
+   "para": "c18p086",
+   "kind": "thing",
+   "subject": "lettera al suocero",
+   "attribute": "length",
+   "value": "quattro pagine fitte"
+  },
+  {
+   "para": "c18p100",
+   "kind": "habit",
+   "subject": "mio suocero",
+   "attribute": "occupation",
+   "value": "allevatore di bachi"
+  },
+  {
+   "para": "c18p110",
+   "kind": "place",
+   "subject": "mio suocero",
+   "attribute": "travel",
+   "value": "torno a Monza col primo treno"
+  },
+  {
+   "para": "c18p111",
+   "kind": "saw",
+   "subject": "testimone del contratto verbale",
+   "attribute": "saw",
+   "value": "non si ricorda di nulla"
+  },
+  {
+   "para": "c18p135",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "nonno",
+   "value": "mio suocero"
+  }
+ ]
+}

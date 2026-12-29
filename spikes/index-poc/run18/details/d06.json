@@ -1,0 +1,466 @@
+{
+ "details": [
+  {
+   "para": "c31p005",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "saw",
+   "value": "il marito con il cuore turbato e la faccia ridente"
+  },
+  {
+   "para": "c31p009",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "son of",
+   "value": "il narratore"
+  },
+  {
+   "para": "c31p009",
+   "kind": "relation",
+   "subject": "Laurina",
+   "attribute": "daughter of",
+   "value": "il narratore"
+  },
+  {
+   "para": "c31p009",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "brother of",
+   "value": "Laurina"
+  },
+  {
+   "para": "c31p011",
+   "kind": "thing",
+   "subject": "finestra",
+   "attribute": "state",
+   "value": "chiusa?"
+  },
+  {
+   "para": "c31p012",
+   "kind": "place",
+   "subject": "Augusto e Laurina",
+   "attribute": "scene",
+   "value": "in cucina"
+  },
+  {
+   "para": "c31p021",
+   "kind": "relation",
+   "subject": "avvocato Marozzi",
+   "attribute": "father of",
+   "value": "il figlio morto l'altra notte"
+  },
+  {
+   "para": "c31p021",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "told",
+   "value": "morte del figlio dell'avvocato Marozzi"
+  },
+  {
+   "para": "c31p024",
+   "kind": "thing",
+   "subject": "tamburo di guerra",
+   "attribute": "kind",
+   "value": "tamburo (gioco dei bambini)"
+  },
+  {
+   "para": "c31p024",
+   "kind": "place",
+   "subject": "cucina e anticamera",
+   "attribute": "scene",
+   "value": "da dove giunge il chiasso del tamburo"
+  },
+  {
+   "para": "c31p028",
+   "kind": "thing",
+   "subject": "chinino",
+   "attribute": "kind",
+   "value": "medicina data dai medici"
+  },
+  {
+   "para": "c31p033",
+   "kind": "thing",
+   "subject": "molle del comando",
+   "attribute": "kind",
+   "value": "gioco di Augusto, cacciate in un fodero ideale"
+  },
+  {
+   "para": "c31p035",
+   "kind": "habit",
+   "subject": "Laurina",
+   "attribute": "habit",
+   "value": "sussiego (col suo solito sussiego)"
+  },
+  {
+   "para": "c31p037",
+   "kind": "thing",
+   "subject": "mezza pagnottina",
+   "attribute": "holder",
+   "value": "Augusto, in tasca"
+  },
+  {
+   "para": "c31p037",
+   "kind": "holder",
+   "subject": "Augusto",
+   "attribute": "holds",
+   "value": "mezza pagnottina in tasca"
+  },
+  {
+   "para": "c31p039",
+   "kind": "thing",
+   "subject": "vestitino di Laurina",
+   "attribute": "state",
+   "value": "senza tasche"
+  },
+  {
+   "para": "c31p041",
+   "kind": "thing",
+   "subject": "corda",
+   "attribute": "state",
+   "value": "sciolta, era il cinturino di Augusto"
+  },
+  {
+   "para": "c32p002",
+   "kind": "habit",
+   "subject": "Epaminonda",
+   "attribute": "habit",
+   "value": "legge il numero dei casi mattina e sera"
+  },
+  {
+   "para": "c32p003",
+   "kind": "place",
+   "subject": "medico condotto",
+   "attribute": "lives in",
+   "value": "un paesello di campagna"
+  },
+  {
+   "para": "c32p006",
+   "kind": "thing",
+   "subject": "ricetta",
+   "attribute": "kept in",
+   "value": "taccuino (tagliata con le forbici)"
+  },
+  {
+   "para": "c32p006",
+   "kind": "holder",
+   "subject": "Epaminonda",
+   "attribute": "holds",
+   "value": "le ricette tagliate, nel taccuino"
+  },
+  {
+   "para": "c32p007",
+   "kind": "place",
+   "subject": "due medici",
+   "attribute": "lives in",
+   "value": "di campagna"
+  },
+  {
+   "para": "c32p008",
+   "kind": "thing",
+   "subject": "sugo di limone",
+   "attribute": "kind",
+   "value": "rimedio contro l'angina maligna"
+  },
+  {
+   "para": "c32p008",
+   "kind": "thing",
+   "subject": "acido fenico",
+   "attribute": "kind",
+   "value": "rimedio contro l'angina maligna"
+  },
+  {
+   "para": "c32p008",
+   "kind": "thing",
+   "subject": "ghiaccio puro",
+   "attribute": "kind",
+   "value": "rimedio contro l'angina maligna"
+  },
+  {
+   "para": "c32p010",
+   "kind": "habit",
+   "subject": "Epaminonda",
+   "attribute": "habit",
+   "value": "continua per abitudine la raccolta delle ricette"
+  },
+  {
+   "para": "c32p015",
+   "kind": "habit",
+   "subject": "Evangelina",
+   "attribute": "habit",
+   "value": "da qualche tempo legge le gazzette"
+  },
+  {
+   "para": "c33p004",
+   "kind": "place",
+   "subject": "casa dell'avvocato Placidi",
+   "attribute": "scene",
+   "value": "non era rimasto un quattrino"
+  },
+  {
+   "para": "c33p005",
+   "kind": "thing",
+   "subject": "Vacheron",
+   "attribute": "state",
+   "value": "messo a pegno, ottanta lire"
+  },
+  {
+   "para": "c33p005",
+   "kind": "holder",
+   "subject": "Epaminonda",
+   "attribute": "pawned",
+   "value": "il Vacheron"
+  },
+  {
+   "para": "c33p006",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "nursed at",
+   "value": "balia"
+  },
+  {
+   "para": "c33p006",
+   "kind": "place",
+   "subject": "chirurgo dell'Ospedale Maggiore",
+   "attribute": "came to",
+   "value": "tagliare il furuncolo di Laurina"
+  },
+  {
+   "para": "c33p007",
+   "kind": "thing",
+   "subject": "merlo",
+   "attribute": "state",
+   "value": "morto per avere inghiottito un ago da cucire"
+  },
+  {
+   "para": "c33p010",
+   "kind": "relation",
+   "subject": "Antonio",
+   "attribute": "husband of",
+   "value": "la balia"
+  },
+  {
+   "para": "c33p013",
+   "kind": "place",
+   "subject": "Rho",
+   "attribute": "scene",
+   "value": "passeggiate; Augusto era stato a balia"
+  },
+  {
+   "para": "c34p002",
+   "kind": "thing",
+   "subject": "piatto di Augusto",
+   "attribute": "state",
+   "value": "capovolto bruscamente"
+  },
+  {
+   "para": "c34p002",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "burlone"
+  },
+  {
+   "para": "c34p007",
+   "kind": "habit",
+   "subject": "Nini",
+   "attribute": "habit",
+   "value": "fa sempre così a tavola (non mangia)"
+  },
+  {
+   "para": "c34p008",
+   "kind": "place",
+   "subject": "Nini",
+   "attribute": "dined at",
+   "value": "vicino di casa, la vigilia"
+  },
+  {
+   "para": "c34p008",
+   "kind": "habit",
+   "subject": "Nini",
+   "attribute": "habit",
+   "value": "tratta i suoi genitori con molta severità"
+  },
+  {
+   "para": "c34p012",
+   "kind": "thing",
+   "subject": "seggiola di Augusto",
+   "attribute": "state",
+   "value": "scostata dalla mensa"
+  },
+  {
+   "para": "c34p018",
+   "kind": "thing",
+   "subject": "lettuccio di Augusto",
+   "attribute": "kind",
+   "value": "lettuccio"
+  },
+  {
+   "para": "c34p018",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "bed in",
+   "value": "il suo lettuccio, vestito"
+  },
+  {
+   "para": "c34p022",
+   "kind": "relation",
+   "subject": "fantesca",
+   "attribute": "works in",
+   "value": "la casa"
+  },
+  {
+   "para": "c34p023",
+   "kind": "saw",
+   "subject": "Augusto",
+   "attribute": "saw",
+   "value": "il padre che esce dalla stanza"
+  },
+  {
+   "para": "c34p024",
+   "kind": "thing",
+   "subject": "seggiola alta",
+   "attribute": "holder",
+   "value": "Laurina, seduta"
+  },
+  {
+   "para": "c34p024",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "scene",
+   "value": "stanza da pranzo, sulla seggiola alta"
+  },
+  {
+   "para": "c34p026",
+   "kind": "saw",
+   "subject": "Laurina",
+   "attribute": "asked",
+   "value": "perchè Augusto faceva il cattivo"
+  },
+  {
+   "para": "c34p030",
+   "kind": "saw",
+   "subject": "Laurina",
+   "attribute": "asked",
+   "value": "se il babbo l'avesse sgridato"
+  },
+  {
+   "para": "c35p004",
+   "kind": "thing",
+   "subject": "pezzuole",
+   "attribute": "state",
+   "value": "fredde, da mutare spesso sulla gola"
+  },
+  {
+   "para": "c35p004",
+   "kind": "thing",
+   "subject": "ghiaccio",
+   "attribute": "kind",
+   "value": "pezzetti in bocca ad Augusto"
+  },
+  {
+   "para": "c35p004",
+   "kind": "thing",
+   "subject": "chinino",
+   "attribute": "kind",
+   "value": "una cucchiaiata ogni mezz'ora"
+  },
+  {
+   "para": "c35p005",
+   "kind": "place",
+   "subject": "Evangelina",
+   "attribute": "scene",
+   "value": "in anticamera"
+  },
+  {
+   "para": "c35p017",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "scene",
+   "value": "cameretta di Augusto, al capezzale del fratellino"
+  },
+  {
+   "para": "c35p020",
+   "kind": "relation",
+   "subject": "Laurina",
+   "attribute": "held by",
+   "value": "un amico, per mano"
+  },
+  {
+   "para": "c35p020",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "leaves",
+   "value": "il cortile, quella sera"
+  },
+  {
+   "para": "c35p020",
+   "kind": "place",
+   "subject": "genitori",
+   "attribute": "stood at",
+   "value": "la finestra"
+  },
+  {
+   "para": "c35p020",
+   "kind": "saw",
+   "subject": "genitori",
+   "attribute": "saw",
+   "value": "Laurina che se ne va"
+  },
+  {
+   "para": "c36p002",
+   "kind": "place",
+   "subject": "cameretta",
+   "attribute": "scene",
+   "value": "del bimbo malato"
+  },
+  {
+   "para": "c36p004",
+   "kind": "thing",
+   "subject": "pezzuole",
+   "attribute": "state",
+   "value": "agghiacciate sulla gola del bimbo"
+  },
+  {
+   "para": "c36p004",
+   "kind": "thing",
+   "subject": "orologio",
+   "attribute": "kind",
+   "value": "interrogato dal narratore"
+  },
+  {
+   "para": "c36p007",
+   "kind": "thing",
+   "subject": "chinino",
+   "attribute": "kind",
+   "value": "medicina che Augusto non vuole"
+  },
+  {
+   "para": "c36p014",
+   "kind": "thing",
+   "subject": "bevanda",
+   "attribute": "taste",
+   "value": "amara, trangugiata da Augusto"
+  },
+  {
+   "para": "c36p018",
+   "kind": "thing",
+   "subject": "casa",
+   "attribute": "owner",
+   "value": "il narratore"
+  },
+  {
+   "para": "c36p027",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "wife of",
+   "value": "Epaminonda"
+  },
+  {
+   "para": "c36p030",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "son of",
+   "value": "Epaminonda"
+  }
+ ]
+}

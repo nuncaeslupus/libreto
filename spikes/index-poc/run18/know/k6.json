@@ -1,0 +1,451 @@
+{
+ "rows": [
+  {
+   "para": "c51p026",
+   "kind": "shows",
+   "who": "Laurina",
+   "event": "dice che il signore le ha guardate fisse anche l'altro giorno"
+  },
+  {
+   "para": "c51p028",
+   "kind": "shows",
+   "who": "Laurina",
+   "event": "ricorda che l'altro giorno erano in galleria"
+  },
+  {
+   "para": "c51p031",
+   "kind": "shows",
+   "who": "Laurina",
+   "event": "riconosce il signor De' Liberi dal passo: «Zitto, è lui!»"
+  },
+  {
+   "para": "c51p047",
+   "kind": "private",
+   "event": "Placidi tiene per sè il suo sospetto e dice a Laurina che il vecchio è un matto",
+   "knowers": [
+    "Placidi"
+   ],
+   "not": [
+    "Laurina"
+   ]
+  },
+  {
+   "para": "c52p063",
+   "kind": "shows",
+   "who": "Placidi",
+   "event": "dice al signor De' Liberi che Laurina va a scuola e veste ancora la bambola di nascosto"
+  },
+  {
+   "para": "c52p065",
+   "kind": "shows",
+   "who": "Libero de' Liberi",
+   "event": "dice di aver visto Laurina alla passeggiata"
+  },
+  {
+   "para": "c52p086",
+   "kind": "private",
+   "event": "Placidi dichiara che Laurina non saprà nulla delle intenzioni di De' Liberi",
+   "knowers": [
+    "Placidi",
+    "Libero de' Liberi"
+   ],
+   "not": [
+    "Laurina"
+   ]
+  },
+  {
+   "para": "c52p091",
+   "kind": "shows",
+   "who": "Placidi",
+   "event": "ricorda che fino a due anni fa Laurina era contenta di sposare il babbo"
+  },
+  {
+   "para": "c52p092",
+   "kind": "shows",
+   "who": "Libero de' Liberi",
+   "event": "ripete con gioia che Laurina voleva sposare il babbo"
+  },
+  {
+   "para": "c53p007",
+   "kind": "shows",
+   "who": "Placidi",
+   "event": "ripete che De' Liberi si crede sicuro di pigliarsela e che dice di essere ricco"
+  },
+  {
+   "para": "c53p016",
+   "kind": "private",
+   "event": "i genitori smettono di parlare del signor De' Liberi quando entra Laurina",
+   "knowers": [
+    "Placidi",
+    "Evangelina"
+   ],
+   "not": [
+    "Laurina"
+   ]
+  },
+  {
+   "para": "c54p003",
+   "kind": "shows",
+   "who": "Evangelina",
+   "event": "sa che Laura ha già avuto una proposta di matrimonio"
+  },
+  {
+   "para": "c54p004",
+   "kind": "private",
+   "event": "i genitori inventano a Laurina una storiella sulla proposta",
+   "knowers": [
+    "Placidi",
+    "Evangelina"
+   ],
+   "not": [
+    "Laurina"
+   ]
+  },
+  {
+   "para": "c54p012",
+   "kind": "private",
+   "event": "Placidi scrive al nonno della domanda di matrimonio del signor De' Liberi",
+   "knowers": [
+    "Placidi",
+    "Evangelina",
+    "il nonno"
+   ],
+   "not": []
+  },
+  {
+   "para": "c54p017",
+   "kind": "shows",
+   "who": "il nonno",
+   "event": "chiede di Laurina sapendo che fino alle due è sempre a scuola"
+  },
+  {
+   "para": "c54p020",
+   "kind": "shows",
+   "who": "il nonno",
+   "event": "cita la lettera di Augusto e dice che studia troppo"
+  },
+  {
+   "para": "c54p031",
+   "kind": "shows",
+   "who": "il nonno",
+   "event": "cita le letterine francesi che Laurina gli manda"
+  },
+  {
+   "para": "c54p038",
+   "kind": "shows",
+   "who": "il nonno",
+   "event": "chiede se il signor De' Liberi è ritornato"
+  },
+  {
+   "para": "c54p041",
+   "kind": "shows",
+   "who": "il nonno",
+   "event": "chiede l'età del signor De' Liberi, già scritta nelle lettere"
+  },
+  {
+   "para": "c54p055",
+   "kind": "shows",
+   "who": "Placidi",
+   "event": "riconosce il signor De' Liberi che accompagna Laurina nel cortile"
+  },
+  {
+   "para": "c54p056",
+   "kind": "private",
+   "event": "il signor De' Liberi accompagna Laurina nel cortile mentre la fantesca arriva in ritardo",
+   "knowers": [
+    "Libero de' Liberi",
+    "Laurina"
+   ],
+   "not": [
+    "la fantesca"
+   ]
+  },
+  {
+   "para": "c54p060",
+   "kind": "private",
+   "event": "Laurina incontra il signor De' Liberi dopo la scuola e viaggia con lui in omnibus",
+   "knowers": [
+    "Laurina",
+    "Libero de' Liberi"
+   ],
+   "not": []
+  },
+  {
+   "para": "c54p062",
+   "kind": "private",
+   "event": "il signor De' Liberi dice a Laurina di avere un affare importante con suo padre",
+   "knowers": [
+    "Libero de' Liberi",
+    "Laurina"
+   ],
+   "not": []
+  },
+  {
+   "para": "c55p008",
+   "kind": "shows",
+   "who": "il nonno",
+   "event": "fa capire di sapere tutto della richiesta del signor De' Liberi"
+  },
+  {
+   "para": "c56p003",
+   "kind": "private",
+   "event": "il nonno tiene segreto a Placidi il suo capriccio",
+   "knowers": [
+    "il nonno"
+   ],
+   "not": [
+    "Placidi",
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c56p010",
+   "kind": "private",
+   "event": "il nonno rivela a Placidi il progetto di dare marito a Laurina al più presto",
+   "knowers": [
+    "il nonno",
+    "Placidi"
+   ],
+   "not": []
+  },
+  {
+   "para": "c56p011",
+   "kind": "shows",
+   "who": "Placidi",
+   "event": "esclama «Sapevamcelo!», già sapendo del progetto"
+  },
+  {
+   "para": "c56p018",
+   "kind": "shows",
+   "who": "Placidi",
+   "event": "capisce il segreto del nonno: vuole diventare bisnonno"
+  },
+  {
+   "para": "c57p025",
+   "kind": "private",
+   "event": "Placidi e il nonno conoscono il signor De' Liberi, ma Evangelina non ne ha mai sentito il nome",
+   "knowers": [
+    "Placidi",
+    "il nonno"
+   ],
+   "not": [
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c57p029",
+   "kind": "private",
+   "event": "il Cavaliere lascia al portinaio di De' Liberi l'involto con un biglietto e una bugia",
+   "knowers": [
+    "il Cavaliere",
+    "il portinaio"
+   ],
+   "not": []
+  },
+  {
+   "para": "c57p030",
+   "kind": "shows",
+   "who": "Libero de' Liberi",
+   "event": "parla dell'avvocato Placidi come di una vecchia conoscenza"
+  },
+  {
+   "para": "c57p037",
+   "kind": "private",
+   "event": "il signor De' Liberi depone omaggi ai piedi di Laurina, che non se ne accorge",
+   "knowers": [
+    "Libero de' Liberi",
+    "Placidi"
+   ],
+   "not": [
+    "Laurina"
+   ]
+  },
+  {
+   "para": "c58p009",
+   "kind": "private",
+   "event": "Placidi e il signor De' Liberi si scambiano un cenno muto: no, poi sì",
+   "knowers": [
+    "Placidi",
+    "Libero de' Liberi"
+   ],
+   "not": [
+    "Laurina",
+    "Evangelina"
+   ]
+  },
+  {
+   "para": "c58p011",
+   "kind": "private",
+   "event": "il signor De' Liberi trae il padrone di casa in giardino",
+   "knowers": [
+    "Libero de' Liberi",
+    "il Cavaliere"
+   ],
+   "not": []
+  },
+  {
+   "para": "c58p024",
+   "kind": "shows",
+   "who": "Libero de' Liberi",
+   "event": "approfitta della licenza ottenuta per far visita alla signora Placidi"
+  },
+  {
+   "para": "c58p032",
+   "kind": "shows",
+   "who": "Libero de' Liberi",
+   "event": "imita i gesti e l'accento del signor Paolo"
+  },
+  {
+   "para": "c58p052",
+   "kind": "private",
+   "event": "il signor De' Liberi tiene segreto a Placidi il giorno del suo segreto",
+   "knowers": [
+    "Libero de' Liberi"
+   ],
+   "not": [
+    "Placidi"
+   ]
+  },
+  {
+   "para": "c59p009",
+   "kind": "private",
+   "event": "il nonno rivela a Placidi che l'innamorato di Laurina è il signor Paolo",
+   "knowers": [
+    "il nonno",
+    "Placidi"
+   ],
+   "not": []
+  },
+  {
+   "para": "c59p014",
+   "kind": "shows",
+   "who": "il nonno",
+   "event": "dice di aver osservato Paolo al pianoforte e i suoi sguardi verso Laurina"
+  },
+  {
+   "para": "c59p022",
+   "kind": "shows",
+   "who": "Laurina",
+   "event": "dice di aver restituito la pezzuola di seta al padre"
+  },
+  {
+   "para": "c59p027",
+   "kind": "private",
+   "event": "il nonno mormora a Placidi che Paolo ha rubato la pezzuola di Laurina",
+   "knowers": [
+    "il nonno",
+    "Placidi"
+   ],
+   "not": [
+    "Laurina"
+   ]
+  },
+  {
+   "para": "c59p029",
+   "kind": "shows",
+   "who": "il nonno",
+   "event": "dice di aver visto Paolo baciare la pezzuola e nasconderla in tasca"
+  },
+  {
+   "para": "c59p030",
+   "kind": "shows",
+   "who": "Evangelina",
+   "event": "ricorda che Laurina l'altro giorno perse un guanto"
+  },
+  {
+   "para": "c59p034",
+   "kind": "shows",
+   "who": "il nonno",
+   "event": "dice «Anche il guanto!», sapendo del guanto perso"
+  },
+  {
+   "para": "c59p046",
+   "kind": "shows",
+   "who": "il nonno",
+   "event": "dice che Paolo ha parlato con il pianoforte, toccando il segreto amore"
+  },
+  {
+   "para": "c59p048",
+   "kind": "private",
+   "event": "Placidi, Evangelina e il nonno capiscono che Laurina non sa nulla dell'amore di Paolo",
+   "knowers": [
+    "Placidi",
+    "Evangelina",
+    "il nonno"
+   ],
+   "not": [
+    "Laurina"
+   ]
+  },
+  {
+   "para": "c59p051",
+   "kind": "private",
+   "event": "Paolo segue Laurina con gli occhi e tocca ciò che lei ha toccato, senza parlarle",
+   "knowers": [
+    "Paolo"
+   ],
+   "not": [
+    "Laurina"
+   ]
+  },
+  {
+   "para": "c59p060",
+   "kind": "private",
+   "event": "Placidi invita Paolo a casa per il sabato successivo",
+   "knowers": [
+    "Placidi",
+    "il nonno"
+   ],
+   "not": []
+  },
+  {
+   "para": "c59p062",
+   "kind": "private",
+   "event": "Placidi e il nonno osservano Paolo di nascosto dalla finestra",
+   "knowers": [
+    "Placidi",
+    "il nonno"
+   ],
+   "not": [
+    "Paolo"
+   ]
+  },
+  {
+   "para": "c60p005",
+   "kind": "private",
+   "event": "il Cavaliere confida a Placidi la sua missione presso di lui per il dottor Lelli",
+   "knowers": [
+    "il Cavaliere",
+    "Placidi"
+   ],
+   "not": [
+    "Evangelina",
+    "Laurina"
+   ]
+  },
+  {
+   "para": "c60p007",
+   "kind": "shows",
+   "who": "il Cavaliere",
+   "event": "ricorda che Placidi ha visto il dottor Lelli in casa sua"
+  },
+  {
+   "para": "c60p021",
+   "kind": "shows",
+   "who": "il Cavaliere",
+   "event": "sa che il dottor Lelli ha ballato con Laurina e se n'è innamorato"
+  },
+  {
+   "para": "c60p033",
+   "kind": "private",
+   "event": "Placidi e il nonno si accordano per far incontrare Laurina con il dottor Lelli",
+   "knowers": [
+    "Placidi",
+    "il nonno"
+   ],
+   "not": [
+    "Laurina"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "details": [
+  {
+   "para": "c61p014",
+   "kind": "place",
+   "subject": "Cavaliere",
+   "attribute": "lives in",
+   "value": "casa del Cavaliere"
+  },
+  {
+   "para": "c61p017",
+   "kind": "place",
+   "subject": "dottor Lelli",
+   "attribute": "stands",
+   "value": "in fondo"
+  },
+  {
+   "para": "c61p019",
+   "kind": "relation",
+   "subject": "dottor Lelli",
+   "attribute": "figlio di",
+   "value": "un mio ottimo amico"
+  },
+  {
+   "para": "c61p021",
+   "kind": "saw",
+   "subject": "signora Amalia",
+   "attribute": "not told",
+   "value": "non si aspettava la nostra visita"
+  },
+  {
+   "para": "c61p022",
+   "kind": "place",
+   "subject": "noi (famiglia)",
+   "attribute": "intended to go to",
+   "value": "teatro"
+  },
+  {
+   "para": "c61p027",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "studies at",
+   "value": "in casa"
+  },
+  {
+   "para": "c61p027",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "goes to school",
+   "value": "non andrà a scuola"
+  },
+  {
+   "para": "c61p031",
+   "kind": "thing",
+   "subject": "capelli del signor De' Liberi",
+   "attribute": "colour",
+   "value": "biondi"
+  },
+  {
+   "para": "c61p031",
+   "kind": "thing",
+   "subject": "capelli del signor De' Liberi",
+   "attribute": "state",
+   "value": "tinti dal parrucchiere"
+  },
+  {
+   "para": "c61p033",
+   "kind": "relation",
+   "subject": "signorina Alice",
+   "attribute": "compagna di scuola di",
+   "value": "Laurina"
+  },
+  {
+   "para": "c61p037",
+   "kind": "place",
+   "subject": "signor Paolo",
+   "attribute": "stands",
+   "value": "nei dintorni di casa mia"
+  },
+  {
+   "para": "c61p037",
+   "kind": "habit",
+   "subject": "signor Paolo",
+   "attribute": "habit",
+   "value": "ripigliò eroicamente la gazzetta"
+  },
+  {
+   "para": "c62p001",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "at",
+   "value": "allo sportello"
+  },
+  {
+   "para": "c62p001",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "at",
+   "value": "dal finestrino accanto"
+  },
+  {
+   "para": "c62p002",
+   "kind": "thing",
+   "subject": "lumicino",
+   "attribute": "state",
+   "value": "acceso"
+  },
+  {
+   "para": "c62p002",
+   "kind": "thing",
+   "subject": "lumicino",
+   "attribute": "holder",
+   "value": "mio suocero, Evangelina e io"
+  },
+  {
+   "para": "c62p003",
+   "kind": "thing",
+   "subject": "pezzuola",
+   "attribute": "holder",
+   "value": "Laurina"
+  },
+  {
+   "para": "c62p004",
+   "kind": "thing",
+   "subject": "luminaria",
+   "attribute": "state",
+   "value": "spenta"
+  },
+  {
+   "para": "c62p006",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "stands",
+   "value": "in un canto"
+  },
+  {
+   "para": "c62p007",
+   "kind": "saw",
+   "subject": "compagni di vagone",
+   "attribute": "present",
+   "value": "due vecchietti soltanto"
+  },
+  {
+   "para": "c62p008",
+   "kind": "place",
+   "subject": "due vecchietti",
+   "attribute": "travel to",
+   "value": "Parma"
+  },
+  {
+   "para": "c62p009",
+   "kind": "place",
+   "subject": "sposi",
+   "attribute": "travel to",
+   "value": "Firenze, da Parma"
+  },
+  {
+   "para": "c62p011",
+   "kind": "place",
+   "subject": "partenza degli sposi",
+   "attribute": "place",
+   "value": "stazione"
+  },
+  {
+   "para": "c62p019",
+   "kind": "place",
+   "subject": "nonno",
+   "attribute": "lived in",
+   "value": "Como"
+  },
+  {
+   "para": "c62p023",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "saluta il babbo e la mamma con un movimento del capo di sotto in su"
+  },
+  {
+   "para": "c62p023",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "studies at",
+   "value": "università"
+  },
+  {
+   "para": "c62p032",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "separated at",
+   "value": "sul portone"
+  },
+  {
+   "para": "c62p040",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "si vergogna di baciare sua madre in pubblico"
+  },
+  {
+   "para": "c62p047",
+   "kind": "thing",
+   "subject": "cameretta di Laura",
+   "attribute": "state",
+   "value": "abbandonata"
+  },
+  {
+   "para": "c62p048",
+   "kind": "place",
+   "subject": "cameretta di Laura",
+   "attribute": "room",
+   "value": "cameretta gentile"
+  },
+  {
+   "para": "c62p049",
+   "kind": "thing",
+   "subject": "guanciale di Laura",
+   "attribute": "holder",
+   "value": "Laura"
+  },
+  {
+   "para": "c63p001",
+   "kind": "thing",
+   "subject": "parato della cameretta",
+   "attribute": "decoration",
+   "value": "putti rosei"
+  },
+  {
+   "para": "c63p002",
+   "kind": "thing",
+   "subject": "stivaletto",
+   "attribute": "place",
+   "value": "sotto una seggiola"
+  },
+  {
+   "para": "c63p003",
+   "kind": "thing",
+   "subject": "piccola scrivania di Laura",
+   "attribute": "state",
+   "value": "su cui erano sparse poche carte"
+  },
+  {
+   "para": "c63p004",
+   "kind": "relation",
+   "subject": "Laura",
+   "attribute": "figlia di",
+   "value": "mia cara mamma"
+  },
+  {
+   "para": "c63p012",
+   "kind": "relation",
+   "subject": "dottor Lelli",
+   "attribute": "marito di",
+   "value": "Laurina"
+  },
+  {
+   "para": "c63p027",
+   "kind": "saw",
+   "subject": "io",
+   "attribute": "told by",
+   "value": "dottor Lelli"
+  },
+  {
+   "para": "c63p027",
+   "kind": "relation",
+   "subject": "signor De' Liberi",
+   "attribute": "rivale di",
+   "value": "dottor Lelli"
+  },
+  {
+   "para": "c63p027",
+   "kind": "habit",
+   "subject": "dottor Lelli",
+   "attribute": "habit",
+   "value": "aveva avuto troppe curiosità"
+  },
+  {
+   "para": "c63p036",
+   "kind": "place",
+   "subject": "sposi",
+   "attribute": "travel to",
+   "value": "Piacenza"
+  },
+  {
+   "para": "c63p037",
+   "kind": "place",
+   "subject": "sposi",
+   "attribute": "travel to",
+   "value": "Lodi"
+  },
+  {
+   "para": "c63p040",
+   "kind": "place",
+   "subject": "sposi",
+   "attribute": "between",
+   "value": "Casalpusterlengo e Codogno"
+  },
+  {
+   "para": "c63p042",
+   "kind": "thing",
+   "subject": "orologio Vacheron",
+   "attribute": "material",
+   "value": "calotta d'argento"
+  },
+  {
+   "para": "c63p042",
+   "kind": "thing",
+   "subject": "orologio Vacheron",
+   "attribute": "state",
+   "value": "calotta annerita dagli anni"
+  },
+  {
+   "para": "c63p042",
+   "kind": "thing",
+   "subject": "orologio Vacheron",
+   "attribute": "holder",
+   "value": "io"
+  },
+  {
+   "para": "c63p052",
+   "kind": "thing",
+   "subject": "nastrino azzurro",
+   "attribute": "colour",
+   "value": "azzurro"
+  },
+  {
+   "para": "c63p052",
+   "kind": "thing",
+   "subject": "nastrino azzurro",
+   "attribute": "worn by",
+   "value": "mia figlia, al collo la vigilia"
+  },
+  {
+   "para": "c63p052",
+   "kind": "thing",
+   "subject": "nastrino azzurro",
+   "attribute": "state",
+   "value": "abbandonato sulla specchiera"
+  },
+  {
+   "para": "c63p052",
+   "kind": "thing",
+   "subject": "nastrino azzurro",
+   "attribute": "holder",
+   "value": "io, nel taschino del panciotto"
+  },
+  {
+   "para": "c63p053",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "not noticed",
+   "value": "non si avvide di nulla"
+  },
+  {
+   "para": "c63p054",
+   "kind": "place",
+   "subject": "nonno",
+   "attribute": "enters",
+   "value": "camera di Laurina"
+  },
+  {
+   "para": "c63p055",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "studies",
+   "value": "di là"
+  },
+  {
+   "para": "c64p003",
+   "kind": "saw",
+   "subject": "lettera di Laura",
+   "attribute": "received by",
+   "value": "noi"
+  },
+  {
+   "para": "c64p004",
+   "kind": "place",
+   "subject": "sposi",
+   "attribute": "arrived at",
+   "value": "in casa"
+  },
+  {
+   "para": "c64p005",
+   "kind": "place",
+   "subject": "nonno",
+   "attribute": "stands",
+   "value": "in salotto"
+  },
+  {
+   "para": "c64p005",
+   "kind": "thing",
+   "subject": "pezzuola di seta",
+   "attribute": "material",
+   "value": "seta"
+  },
+  {
+   "para": "c64p005",
+   "kind": "thing",
+   "subject": "pezzuola di seta",
+   "attribute": "holder",
+   "value": "signor Paolo"
+  },
+  {
+   "para": "c64p005",
+   "kind": "thing",
+   "subject": "guanto",
+   "attribute": "holder",
+   "value": "signor Paolo"
+  },
+  {
+   "para": "c64p006",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "studies at",
+   "value": "università di Pavia"
+  },
+  {
+   "para": "c64p007",
+   "kind": "thing",
+   "subject": "bagaglio degli sposi",
+   "attribute": "holder",
+   "value": "sposi"
+  },
+  {
+   "para": "c64p008",
+   "kind": "place",
+   "subject": "Angelo ed Evangelina",
+   "attribute": "lived in",
+   "value": "Monza"
+  },
+  {
+   "para": "c64p008",
+   "kind": "place",
+   "subject": "Angelo ed Evangelina",
+   "attribute": "moved to",
+   "value": "Milano"
+  },
+  {
+   "para": "c64p012",
+   "kind": "habit",
+   "subject": "Angelo ed Evangelina",
+   "attribute": "habit",
+   "value": "andavamo volentieri a spasso"
+  },
+  {
+   "para": "c64p012",
+   "kind": "habit",
+   "subject": "Evangelina",
+   "attribute": "habit",
+   "value": "lascia le seggiole dove capitano"
+  },
+  {
+   "para": "c64p012",
+   "kind": "thing",
+   "subject": "seggiole",
+   "attribute": "state",
+   "value": "lasciate dove capitano"
+  },
+  {
+   "para": "c64p014",
+   "kind": "relation",
+   "subject": "nonno",
+   "attribute": "nonno di",
+   "value": "nipoti (Augusto e Laurina)"
+  },
+  {
+   "para": "c64p014",
+   "kind": "saw",
+   "subject": "nonno",
+   "attribute": "receives news",
+   "value": "da Pavia"
+  },
+  {
+   "para": "c65p001",
+   "kind": "place",
+   "subject": "nonno",
+   "attribute": "travel to",
+   "value": "Pavia"
+  },
+  {
+   "para": "c65p002",
+   "kind": "place",
+   "subject": "Angelo",
+   "attribute": "travel to",
+   "value": "Pavia"
+  },
+  {
+   "para": "c65p003",
+   "kind": "thing",
+   "subject": "tesi di laurea di Augusto",
+   "attribute": "topic",
+   "value": "persona giuridica secondo il diritto romano"
+  },
+  {
+   "para": "c65p003",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "figlio di",
+   "value": "mio figlio (Angelo)"
+  },
+  {
+   "para": "c65p006",
+   "kind": "relation",
+   "subject": "cognato di Augusto",
+   "attribute": "cognato di",
+   "value": "Augusto"
+  },
+  {
+   "para": "c65p008",
+   "kind": "thing",
+   "subject": "mantellina nera del candidato",
+   "attribute": "colour",
+   "value": "nera"
+  },
+  {
+   "para": "c65p008",
+   "kind": "thing",
+   "subject": "mantellina nera del candidato",
+   "attribute": "state",
+   "value": "stretta e svolazzante"
+  },
+  {
+   "para": "c65p026",
+   "kind": "relation",
+   "subject": "Augusto Placidi",
+   "attribute": "figlio di",
+   "value": "Epaminonda"
+  },
+  {
+   "para": "c65p027",
+   "kind": "relation",
+   "subject": "zia Brigida",
+   "attribute": "madrina di",
+   "value": "Augusto"
+  },
+  {
+   "para": "c65p027",
+   "kind": "saw",
+   "subject": "zia Brigida",
+   "attribute": "told by letter",
+   "value": "ogni cosa per lettera"
+  },
+  {
+   "para": "c65p028",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "arrived at",
+   "value": "casa"
+  },
+  {
+   "para": "c65p029",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "fratello di",
+   "value": "Laurina"
+  }
+ ]
+}

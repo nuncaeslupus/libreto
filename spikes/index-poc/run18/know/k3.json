@@ -1,0 +1,249 @@
+{
+ "rows": [
+  {
+   "para": "c21p005",
+   "kind": "private",
+   "event": "Evangelina prepara in segreto una sorpresa per la casa, senza dirla al marito",
+   "knowers": [
+    "Evangelina"
+   ],
+   "not": []
+  },
+  {
+   "para": "c21p006",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "finge con la moglie di non sapere nulla, ma dice \"tu me n'hai fatta qualcuna\""
+  },
+  {
+   "para": "c21p052",
+   "kind": "private",
+   "event": "Evangelina manda la balia in cucina e il marito chiude l'uscio, restando solo con loro due e il bimbo",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": [
+    "Marianna"
+   ]
+  },
+  {
+   "para": "c22p007",
+   "kind": "private",
+   "event": "Epaminonda fa un cenno alla fantesca, che lo capisce",
+   "knowers": [
+    "Epaminonda",
+    "la fantesca"
+   ],
+   "not": []
+  },
+  {
+   "para": "c22p029",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "porta due mazzolini di viole, sapendo che piacciono alla mamma"
+  },
+  {
+   "para": "c22p049",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "cerca intorno nella culla la balia e i genitori, ricordandoli"
+  },
+  {
+   "para": "c22p062",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "riconosce la situazione del mettersi a letto e richiama i genitori con uno strillo"
+  },
+  {
+   "para": "c23p008",
+   "kind": "private",
+   "event": "Epaminonda dice a Marianna che Augusto ha pianto ieri, cosa non vera",
+   "knowers": [
+    "Epaminonda",
+    "Marianna"
+   ],
+   "not": []
+  },
+  {
+   "para": "c23p026",
+   "kind": "private",
+   "event": "Evangelina promette a Marianna che la farà vedere Augusto, senza dirlo al marito",
+   "knowers": [
+    "Evangelina",
+    "Marianna"
+   ],
+   "not": [
+    "Epaminonda"
+   ]
+  },
+  {
+   "para": "c23p035",
+   "kind": "private",
+   "event": "Marianna e Giuseppe guardano Augusto dal buco della serratura",
+   "knowers": [
+    "Marianna",
+    "Giuseppe",
+    "Epaminonda"
+   ],
+   "not": [
+    "Augusto"
+   ]
+  },
+  {
+   "para": "c23p040",
+   "kind": "shows",
+   "who": "Marianna",
+   "event": "dice che Augusto non sa che lei è lì dietro l'uscio"
+  },
+  {
+   "para": "c26p005",
+   "kind": "shows",
+   "who": "Laura",
+   "event": "recita a memoria \"due più due quattro...\" dal Compendio di Storia, pur non sapendo leggere"
+  },
+  {
+   "para": "c27p025",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "dice al padre \"La so tutta!\" della lezione su Dario"
+  },
+  {
+   "para": "c27p034",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "chiede al padre \"Lo sai bene che l'ha trovata?\", mostrando di sapere chi Dario ha sposato"
+  },
+  {
+   "para": "c27p035",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "nomina Ester, orfana, con lo zio Mardocheo, e chiede perché Mardocheo non si fosse fatto conoscere"
+  },
+  {
+   "para": "c27p040",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "sa il nome di \"quell'altro\", Amanno"
+  },
+  {
+   "para": "c28p017",
+   "kind": "private",
+   "event": "Epaminonda recita il monologo sulla storia credendosi solo; Augusto lo sente",
+   "knowers": [
+    "Augusto"
+   ],
+   "not": []
+  },
+  {
+   "para": "c28p020",
+   "kind": "private",
+   "event": "Augusto va a dire allo spaccalegna che il babbo è più forte di lui",
+   "knowers": [
+    "Augusto",
+    "lo spaccalegna"
+   ],
+   "not": []
+  },
+  {
+   "para": "c28p023",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "dice \"Tu sai più del maestro!\", dicendo che il maestro ha abusato della sua scienza"
+  },
+  {
+   "para": "c28p040",
+   "kind": "shows",
+   "who": "Epaminonda",
+   "event": "in tribunale cita Assuero e Amanno per il suo cliente"
+  },
+  {
+   "para": "c29p002",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "nomina Salmanassarre e Sennacheribbo davanti al padre"
+  },
+  {
+   "para": "c29p008",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "corregge il padre citando il maestro: \"L'ha detto il maestro!\""
+  },
+  {
+   "para": "c30p013",
+   "kind": "private",
+   "event": "Epaminonda risolve il problema di Augusto al tavolino, mentre il figlio è in cortile",
+   "knowers": [
+    "Epaminonda",
+    "Evangelina"
+   ],
+   "not": [
+    "Augusto"
+   ]
+  },
+  {
+   "para": "c30p022",
+   "kind": "shows",
+   "who": "Augusto",
+   "event": "dice che il problema doveva dare 4526 mattoni, e il padre ne ha dati 3916"
+  },
+  {
+   "para": "c30p025",
+   "kind": "shows",
+   "who": "Laura",
+   "event": "recita \"due più due quattro... due trenta\" dal codice, come sentito in casa"
+  },
+  {
+   "para": "c30p062",
+   "kind": "shows",
+   "who": "Ermenegilda",
+   "event": "ricorda la data della visita di Santi, un mercoledì, e il rientro dopo mezzanotte"
+  },
+  {
+   "para": "c30p063",
+   "kind": "shows",
+   "who": "Ermenegildo",
+   "event": "ricorda che Santi aveva preso il treno delle undici e venti"
+  },
+  {
+   "para": "c30p084",
+   "kind": "shows",
+   "who": "Ermenegilda",
+   "event": "cita il pittore Vaghi e la sua età di sessantacinque anni"
+  },
+  {
+   "para": "c30p086",
+   "kind": "shows",
+   "who": "Ermenegildo",
+   "event": "sa che Vaghi ha rinunciato a trovare moglie dieci anni fa"
+  },
+  {
+   "para": "c30p103",
+   "kind": "private",
+   "event": "Ermenegildo racconta alla moglie l'affetto segreto che Santi gli ha confidato per una donna lontana",
+   "knowers": [
+    "Ermenegildo",
+    "Ermenegilda"
+   ],
+   "not": []
+  },
+  {
+   "para": "c30p131",
+   "kind": "private",
+   "event": "Ermenegilda confessa al marito di essere lei la corrispondente di Santi",
+   "knowers": [
+    "Ermenegilda",
+    "Ermenegildo"
+   ],
+   "not": [
+    "Santi"
+   ]
+  },
+  {
+   "para": "c30p134",
+   "kind": "shows",
+   "who": "Ermenegilda",
+   "event": "ricorda che Santi, a pranzo ventidue giorni prima, per poco aveva svelato il segreto"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "flags": [
+  {
+   "a": "c09p027",
+   "b": "c56p020",
+   "what": "mio suocero: il disordine in persona vs non tollera una sola cosa fuori di posto",
+   "sure": true,
+   "group": "suocero"
+  },
+  {
+   "a": "c43p026",
+   "b": "c48p001",
+   "what": "Angela: sorella maggiore di Giulia vs cugina di Giulia",
+   "sure": true,
+   "group": "giulia"
+  },
+  {
+   "a": "c18p034",
+   "b": "c18p100",
+   "what": "mio suocero: non si occupa di seta, bozzoli né bachi vs allevatore di bachi",
+   "sure": true,
+   "group": "suocero"
+  },
+  {
+   "a": "c18p034",
+   "b": "c54p008",
+   "what": "mio suocero: non si occupa di seta vs lavora nella filanda di Monza",
+   "sure": false,
+   "group": "suocero"
+  },
+  {
+   "a": "c06p026",
+   "b": "c09p016",
+   "what": "mio suocero: abita in campagna vs abita a Monza",
+   "sure": false,
+   "group": "suocero"
+  },
+  {
+   "a": "c62p019",
+   "b": "c09p016",
+   "what": "il nonno: vissuto a Como vs il suocero che vive a Monza",
+   "sure": false,
+   "group": "nonno"
+  },
+  {
+   "a": "c68p019",
+   "b": "c69p017",
+   "what": "mio suocero: in prima fila al processo vs giace in camposanto",
+   "sure": false,
+   "group": "suocero"
+  },
+  {
+   "a": "c58p008",
+   "b": "c59p065",
+   "what": "De' Liberi: da più di un anno non tocca un pianoforte vs suona in casa del Cavaliere",
+   "sure": false,
+   "group": "signor"
+  },
+  {
+   "a": "c67p009",
+   "b": "c70p050",
+   "what": "narratore: assorto nei pensieri rallenta vs quando fantastica corre",
+   "sure": false,
+   "group": "narratore"
+  },
+  {
+   "a": "c03p017",
+   "b": "c13p046",
+   "what": "il medico: abita al primo piano vs al terzo piano",
+   "sure": false,
+   "group": "medico"
+  }
+ ]
+}
