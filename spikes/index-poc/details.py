@@ -25,10 +25,11 @@ def names(s):
 def group_rows(rows):
     """Group rows so both sides of a clash meet, whatever name each side uses.
 
-    A row joins the group of every name it mentions in subject or value (a subject with no
+    A row joins the group of every name it mentions in subject, property or value (a subject with no
     name, or only titles: the group of its first word). Names that appear together in one subject
-    ("<Nick> (<Title> of <Surname>)") are the same group. Names seen beside many different
-    names are titles or common words and link nothing.
+    ("<Nick> (<Title> of <Surname>)") are the same group. A name seen beside many different
+    names and seldom alone as a subject is a title and links nothing (a main character is
+    often alone, so it links; its group can be large).
     """
     subj = [names(d["subject"]) for d in rows]
     partners = defaultdict(set)
