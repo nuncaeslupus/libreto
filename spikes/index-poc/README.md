@@ -1087,6 +1087,7 @@ and no judge saw them together. `details.py` now groups by names, not by first w
 - names written together in one subject ("<Nick> (<Title> of <Surname>)") join one group;
 - a name seen beside many different names (a title, "Mister", "Countess") links nothing;
 - a subject with no name keeps its first-word group.
+- detail-step rows (lists of kinds) use the same grouping now; that path was not re-run.
 
 Code-only check (both sides of a seed in one judge file): Spanish 12 → 15, Italian 14 → 14.
 One judge pass (5 group files per call, judge wording as in run 20) + verify:
