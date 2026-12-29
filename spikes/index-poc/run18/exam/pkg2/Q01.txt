@@ -1,0 +1,131 @@
+# Index package
+Question: What book is Evelyn secretly reading in the chestnut tree, where exactly does she sit, and how did she get the book? chapter 07 chapter 03 Evelyn Hellwege Julie Hellwege know
+
+## Scenes of c03
+{"paras": ["c03p001", "c03p031"], "mode": "scene", "pov": "external", "time": "Nachmittag, gegen sechs Uhr; einige Minuten", "place": "Julies Zimmer", "present": ["Evelyn", "Julie"], "summary": "Evelyn lernt verstimmt ein Gesangbuchlied, während Julie in Brownings Gedichten liest. Im Gespräch über die Konfirmation erklärt Julie, sie würde ihre Kinder nicht drängen und richte ihr Leben nur nach ihrer eigenen Freude ein.", "goal": "Evelyn will das Lied für morgen können", "conflict": "Die Verse wollen nicht sitzen; Julie hält vom Glauben und vom Konfirmieren nichts", "outcome": "no", "value_shift": "Pflicht: gehorsam → verdrossen, ohne Wende", "tension": 2, "pace": "slow", "tone": ["spöttisch", "verdrossen"], "turning_point": false, "open": ["Wird Evelyn das Lied lernen?"], "closed": []}
+{"paras": ["c03p032", "c03p038"], "mode": "scene", "pov": "Julie", "time": "unmittelbar danach; wenige Minuten", "place": "Julies Zimmer", "present": ["Julie", "Evelyn", "Agnes Elisabeth"], "summary": "Agnes Elisabeth erscheint im Laken und blauen Badeanzug und lädt die Schwestern zum Baden ein. Evelyn strahlt, und Julie sagt zu, nachzukommen.", "goal": "Julie will in Ruhe weiterarbeiten", "conflict": "Die Einladung der Schwestern zum Bad", "outcome": "yes, but", "value_shift": "Ruhe: ungestört → unterbrochen", "tension": 2, "pace": "even", "tone": ["leicht", "spielerisch"], "turning_point": false, "open": ["Kommt Julie zum Baden?"], "closed": []}
+{"paras": ["c03p039", "c03p062"], "mode": "scene", "pov": "Marianne", "time": "unmittelbar danach, später Nachmittag; etwa eine halbe Stunde", "place": "Garten, Laube und Fluss", "present": ["Agnes Elisabeth", "Marianne", "Evelyn", "Julie"], "summary": "Die vier jungen Frauen baden im Fluss. Marianne steht nackt im Gras, von Evelyn bewundert, und Julie spottet über die Kuh am Ufer; zuletzt tanzen sie gemeinsam im Wasser.", "goal": "Marianne will sich im warmen Wasser treiben lassen", "conflict": "Die Schwestern rufen und necken, und Agnes Elisabeth drängt auf das Ende des Bades", "outcome": "yes", "value_shift": "Unbefangenheit: sorglos → erotisch beobachtet", "tension": 3, "pace": "slow", "tone": ["sinnlich", "ausgelassen", "schwül"], "turning_point": false, "open": ["Wer sieht die Mädchen im Wasser?"], "closed": ["Kommt Julie nach?"]}
+{"paras": ["c03p063", "c03p067"], "mode": "scene", "pov": "Julie", "time": "kurz darauf; wenige Minuten", "place": "Garten, Fluss und Kiesweg zum Haus", "present": ["Julie", "Marianne", "Evelyn", "Agnes Elisabeth", "Magd (ungenannt)"], "summary": "Eine Magd platzt herein und meldet den Pastor, der auf sie wartet. Agnes Elisabeth ist entsetzt, und Julie zieht sich rasch an und geht Heliotropen pflückend zum Haus.", "goal": "Julie will sich schnell anziehen und dem Pastor begegnen", "conflict": "Die Magd und die nassen, unbekleideten Schwestern", "outcome": "yes", "value_shift": "Verletzlichkeit: entblößt → angezogen", "tension": 4, "pace": "fast", "tone": ["komisch", "hastig"], "turning_point": true, "open": ["Was will der Pastor?"], "closed": ["Wird jemand die Mädchen sehen?"]}
+{"paras": ["c03p069", "c03p099"], "mode": "scene", "pov": "Pastor", "time": "Abend, vor dem Abendbrot; etwa eine Stunde", "place": "Wohnzimmer", "present": ["Pastor", "Julie"], "summary": "Der Pastor besucht Julie, spricht über Grabinschriften für ihre Mutter und Julies Unglauben an ein Wiedersehen. Er bittet sie, Evelyn in ihrem Glauben nicht zu beeinflussen; Julie weist jeden Einfluss zurück.", "goal": "Julie an den Glauben heranführen und Evelyn schützen", "conflict": "Julies Unglaube und Hochmut; die eigene Begierde des Pastors, die ihn verwirrt", "outcome": "no, and", "value_shift": "Einfluss des Pastors: Hoffnung → abgewiesen", "tension": 4, "pace": "even", "tone": ["angespannt", "sinnlich"], "turning_point": false, "open": ["Was wird aus der Sorge um Evelyn?", "Nimmt Julie den Rat des Pastors an?"], "closed": ["Was will der Pastor?"]}
+{"paras": ["c03p100", "c03p102"], "mode": "sequel", "pov": "Julie", "time": "gleich nach dem Abschied des Pastors, Abend; wenige Minuten", "place": "Wohnzimmer", "present": ["Julie"], "summary": "Nach dem Abschied des Pastors steht Julie allein unter dem Kronleuchter, lächelt im Dämmerlicht und hört helle Stimmen auf der Diele nahen.", "goal": "", "conflict": "", "outcome": "", "value_shift": "Abgeschiedenheit: still → Stimmen nahen", "tension": 2, "pace": "slow", "tone": ["still", "geheimnisvoll"], "turning_point": false, "open": ["Wer kommt auf der Diele?"], "closed": ["Wie endet das Gespräch mit dem Pastor?"]}
+
+## Structure of c03
+{"when": {"anchor": "Nachmittag bis Abend ('schlug sechs', c03p015; 'Der Abend kam mit nassen Lichtern', c03p079); Konfirmation 'zu Ostern' (c03p094); 'morgen' (c03p011)", "relative": ["Die Szene liegt nach dem Begräbnis; der Pastor kommt 'erst heute wieder den Weg' (c03p074), also nach dem Besuch in c02", "Vor Ostern, dem Konfirmationstermin (c03p094)"]}, "knowledge": [{"para": "c03p070", "who": "Julie", "act": "learns", "what": "Der Pastor steht am Fenster, und unten ist der Fluss; sie sieht, dass er die Schwestern beobachtet haben könnte"}, {"para": "c03p089", "who": "Der Pastor", "act": "learns", "what": "Julie glaubt nicht an ein Wiedersehen"}, {"para": "c03p020", "who": "Julie", "act": "knows", "what": "Frau Hellwege riet zur Konfirmation und dass man nach Schönheit dort vergeblich sucht"}, {"para": "c03p094", "who": "Der Pastor", "act": "knows", "what": "Evelyn soll zu Ostern ihren Glauben vor dem Altar bekennen"}], "states": [{"para": "c03p084", "who": "Frau Hellwege", "change": "bekommt einen Grabstein mit Name, Geburts- und Todestag (Julies Wunsch)"}, {"para": "c03p011", "who": "Evelyn", "change": "muss die Verse am nächsten Tag können"}], "threads": [{"para": "c03p094", "act": "opens", "what": "Evelyns Glaubensbekenntnis vor dem Altar zu Ostern; der Pastor fürchtet Julies Einfluss"}, {"para": "c03p099", "act": "opens", "what": "Der Pastor bietet Julie geistliche Hilfe an: 'Ich warte auf Sie!'"}, {"para": "c03p011", "act": "opens", "what": "Evelyn muss die Gesangbuchverse am nächsten Tag können"}, {"para": "c03p081", "act": "opens", "what": "Die Sprüche für Frau Hellweges Grabstein sind noch nicht ausgewählt; Julie will nur Name und Daten"}, {"para": "c03p089", "act": "opens", "what": "Julies Unglaube an das Wiedersehen wird vom Pastor angezweifelt ('Sie werden wieder davon abkommen')"}], "secrets": [{"para": "c03p069", "what": "Der Pastor sieht vom Wohnzimmerfenster aus die badenden Mädchen", "seen_by": []}, {"para": "c03p049", "what": "Marianne liegt allein im Wasser und lässt sich treiben, ohne dass die anderen es als besonders sehen", "seen_by": ["Agnes Elisabeth", "Evelyn", "Julie"]}]}
+
+## Scenes of c07
+{"paras": ["c07p001", "c07p001"], "mode": "description", "pov": "narrator", "time": "Nachmittag nach Tisch; Augenblick, wiederkehrend", "place": "Kastanie, siebenter Ast", "present": ["Evelyn"], "summary": "Der Erzähler beschreibt den siebenten Ast der breiten Kastanie, einen grünen Laubsaal mit Dämmerlicht und einem bequemen Platz am Stamm. Der Ast ist für eine dünne, nicht allzu große Person gemacht, also für Evelyn.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "slow", "tone": ["verträumt", "still"], "turning_point": false, "open": ["Was tut Evelyn hier Heimliches?"], "closed": []}
+{"paras": ["c07p002", "c07p002"], "mode": "summary", "pov": "narrator", "time": "jeden Tag nach Tisch, seit Wochen; erzählte Zeit: Wochen", "place": "Kastanie; Haus und Laube (die anderen)", "present": ["Evelyn"], "summary": "Jeden Tag sitzt Evelyn nach dem Essen oben im Baum, während Agnes Elisabeth im Haushalt arbeitet, Julie in ihrem Zimmer liest und Marianne in der Laube schreibt. Marianne hält seit einigen Wochen Gefühle in ihrem Tagebuch fest.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "fast", "tone": ["beiläufig", "ruhig"], "turning_point": false, "open": ["Warum zieht sich Evelyn unbemerkt zurück?"], "closed": []}
+{"paras": ["c07p003", "c07p007"], "mode": "dream", "pov": "Evelyn", "time": "dieselben Nachmittage; Augenblick", "place": "Kastanie, siebenter Ast", "present": ["Evelyn"], "summary": "Oben im Ast träumt Evelyn von weiten Möglichkeiten: der Laubsaal wird mal zur Halle mit Bogenfenstern, mal zum Garten mit fremden Bäumen, und Schmetterlinge kommen als Kavaliere oder Boten aus Märchenufern. Alles formt sich, wie es ihr beliebt.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "slow", "tone": ["träumerisch", "frei"], "turning_point": false, "open": [], "closed": []}
+{"paras": ["c07p008", "c07p011"], "mode": "scene", "pov": "Evelyn", "time": "seit acht Tagen, an den Nachmittagen; Dauer: einige Minuten Lesezeit", "place": "Kastanie, siebenter Ast", "present": ["Evelyn"], "summary": "Seit acht Tagen liegt ein grünes Buch zwischen den Ästen, und Evelyn liest darin Jakobsens »Frau Marie Grubbe« von den seltsamen Dingen der Welt. Mit kühlem Grausen streckt sie zum ersten Mal die Hände nach des Lebens Wirklichkeiten aus.", "goal": "die Wirklichkeiten des Lebens im Buch kennenlernen", "conflict": "das Gelesene ist fremd und erschreckend, und das Buch gehört zum Verbotenen", "outcome": "yes, but", "value_shift": "Unschuld: behütet → erschüttert", "tension": 3, "pace": "even", "tone": ["heimlich", "grausend", "neugierig"], "turning_point": true, "open": ["Was steht in dem Buch, das Julie verbergen wollte?", "Wird Evelyn weiterlesen?"], "closed": ["Was ist das Heimliche? (Sie liest das Buch)"]}
+{"paras": ["c07p012", "c07p012"], "mode": "flashback", "pov": "narrator", "time": "früher, vor dem Lesen; Augenblick (zurückliegend)", "place": "Haus (nicht genauer bestimmt)", "present": ["Julie", "Evelyn"], "summary": "Nachträglich wird erzählt, wie Evelyn an das Buch kam: Julie wollte es ihr nicht geben, Evelyn hat es sich trotzdem genommen. Das Heimliche besteht also darin, dass sie gegen Julies Willen handelte.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 2, "pace": "fast", "tone": ["trotzig", "schalkhaft"], "turning_point": false, "open": [], "closed": ["Wie kam Evelyn an das Buch? (Sie nahm es sich gegen Julies Willen)"]}
+
+## Structure of c07
+{"when": {"anchor": "seit acht Tagen (c07p008); jeden Tag, nach Tisch (c07p002)", "relative": ["Spielt nach dem Auftauchen des Buchs vor acht Tagen, während einer laufenden Nachmittagsgewohnheit; es heißt 'nach Tisch', also nach dem Mittagessen."]}, "knowledge": [{"para": "c07p012", "who": "Julie", "act": "knows", "what": "Julie weiß, dass das Buch heimlich ist, und will es Evelyn nicht geben"}, {"para": "c07p012", "who": "Evelyn", "act": "acts on", "what": "Evelyn nimmt sich das Buch, obwohl Julie
+
+## Claims matching kastanie, ast, baum, buch, lesen, browning, evelyn, gesangbuch
+  c03p001: Evelyn lernt Gesangbuchverse
+  c03p001: Evelyn hat ein dickes Gesangbuch
+  c03p011: Evelyn muss die Gesangbuchverse morgen können
+  c07p001: Evelyn tut etwas Heimliches in den Ästen der Kastanie
+  c07p001: Evelyn sitzt auf dem siebenten Ast der Kastanie
+  c03p012: Julie hat nie Gesangbuchverse gelernt
+  c04p007: Lukas Allm hat ein Buch über Moorkultur gelesen
+  c04p007: Evelyn Hellwege schreibt mit feinen Buchstaben
+  c07p003: Evelyn träumt auf dem Ast ahnungsvoll von weiten Möglichkeiten
+  c07p004: Evelyn sitzt mit angehockten Knien im Ast
+  c07p010: Evelyn liest im Buch von seltsamen Dingen, die es in der Welt gibt
+  c07p012: Julie wollte Evelyn das Buch nicht geben
+  c07p012: Evelyn hat sich das Buch genommen, obwohl Julie es ihr nicht geben wollte
+  c09p064: Evelyn sitzt allein und blättert in einem Bilderbuch
+  c10p067: Agnes Elisabeth sieht in einiger Entfernung zwei Gestalten, die zwischen den Kastanienstämmen verschwinden
+  c14p007: Evelyn trägt das rote Buch von Marie Grubbe bei sich
+  c01p009: Evelyn hat blaßblondes Haar
+  c01p010: Evelyn legt einen großen Strauß Wiesen-Vergißmeinnicht auf den Sarg
+  c01p010: Evelyn hat kindliche nackte Füße
+  c01p012: Evelyn hat graublaue Augen
+  c01p027: Evelyn hat ihre Mutter lieber als alle anderen
+  c01p031: Evelyn ist noch ein Kind
+  c01p045: Evelyn schrie auf, als sie eine haarige Raupe sah
+  c01p073: Marianne liest jeden Abend in einem Goldschnittbuch über Teintpflege
+  c01p087: Evelyn weint am Tisch
+  c01p091: Agnes Elisabeth ist nun Evelyns Mutter
+  c02p016: Evelyn hat blasse Wangen mit Tränenspuren
+  c02p034: Evelyn hat Stunden, die in der Stadt wünschenswert sind
+  c02p068: Evelyn kommt Ostern zu Tante Sophie
+  c02p068: Frau Hellwege hat Tante Sophie versprochen, dass Evelyn Ostern kommt
+  c02p077: Tante Laura gab Evelyn einen lauten Kuss
+  c03p003: Evelyn hat einen bloßen Fuß
+  c03p013: Der Pastor hat den Kindern die Verse aufgegeben
+  c03p014: Julie liest in Brownings Gedichten
+  c03p016: Evelyn soll konfirmiert werden
+  c03p019: Evelyns Konfirmation hält Evelyn für sinnlos
+  c03p048: Evelyn hat kindliche Formen
+  c03p048: Evelyn hat langes Haar
+  c03p050: Evelyns Haar war nicht aufgebunden
+  c03p064: Das Mädchen sagt, der Herr Pastoor ist da
+  c03p064: Der Pastor wartet, bis die Schwestern aus dem Wasser sind
+  c03p069: Der Pastor hat eine Glatze
+  c03p069: Der Pastor steht am Wohnzimmerfenster und sieht nicht die Mädchen im Wasser
+  c03p069: Der Pastor hat sinnliche Phantasien über die Mädchen
+  c03p074: Der Pastor hat in den letzten Tagen viel zu tun gehabt
+  c03p081: Der Pastor hat einen Zettel mit Sprüchen für Frau Hellweges Leichenstein
+  c03p089: Der Pastor erfährt, dass Julie nicht an ein Wiedersehen glaubt
+  c03p094: Evelyn soll zu Ostern ihren Glauben vor dem Altar bekennen
+  c03p097: Der Pastor ist verheiratet
+  c04p004: Lukas Allm hat ein paar gute und viele mittelmäßige Bücher gelesen
+  c04p007: Lukas Allm erteilt Evelyn Hellwege Privatstunden
+  c04p007: Evelyn Hellwege hat ihren Aufsatz in der letzten Privatstunde abgegeben
+  c04p008: Evelyn Hellwege hat das Thema des Aufsatzes selbst bestimmt
+  c04p008: Evelyn Hellwege schreibt ihre Arbeit über den Ernst und das Lachen
+  c04p008: Evelyn Hellwege hat für die Schuld der Jungfrau von Orleans nur ein Lächeln übrig
+  c04p015: Evelyn Hellwege hat den Aufsatz Der Ernst und das Lachen geschrieben
+  c04p023: Die Mutter hätte nicht gedacht, dass Evelyn Hellwege sich zum Schreiben hinsetzt
+  c04p025: Evelyn Hellwege hat keinen Vater und keine Mutter mehr
+  c04p028: Evelyn Hellwege ist freundlich, nett und wirtschaftlich
+  c04p039: Evelyn Hellwege ist zu Hause
+  c05p010: Evelyn Hellwege sitzt auf dem Rasen unter einem Hängerosenbusch
+  c05p010: Im Garten liegt Pfauengefieder neben Evelyn Hellwege
+  c05p010: Evelyn Hellwege sieht aus wie eine Märchenprinzessin
+  c05p012: Evelyn Hellwege ist Tante Sophies Patenkind
+  c05p014:
+
+# Book map
+
+Cast: Julie Hellwege; Agnes Elisabeth Hellwege; Marianne; Evelyn Hellwege; Lukas Allm; Wilhelm Craner; Frau Hellwege; Heinrich Craner; Peter Owen; Gesche Margret; Sophie Craner; Hinrich Teetje; Pastor Gottfried Gerlach; Professor Stockmann; Doktor Johannes Stockmann; Frau Allm; Rechtsanwalt Hellwege; Martha Stockmann; Ellinor Grünhagen; Niels; Laura Bassemann; Die alte Nortorf; Rena; Thea Allenbach; Fräulein Meusel; Fräulein Liecke; der alte Gertelmann; Ernst; Frau Klattenberg; Der junge Klattenberg; Lukas' Schwester; der Fremde; Betty; Hermann; Mine; die Gouvernante; die hübsche Französin; der Bahnassistent; Frau Hempel; Lenchen
+
+c01: Der Sarg steht aufgebahrt auf der Diele, umgeben von Kränzen, Licht und Stille. Frau Hellwege ist am Dienstag gestorben, und die vier Töchter sollen das Haus ve
+c02: Das abgedunkelte Zimmer mit Blick auf Kiesweg und Hecke; vom Dorf her klingt die Glocke des Begräbnisses nach, und auf der Diele erwacht das Stimmengewirr. Mari
+c03: Evelyn lernt verstimmt ein Gesangbuchlied, während Julie in Brownings Gedichten liest. Im Gespräch über die Konfirmation erklärt Julie, sie würde ihre Kinder ni
+c04: Das Schulhaus, der Garten und die blaue Veranda des Lehrers Lukas Allm werden beschrieben. Dazu kommt seine Vorgeschichte: Er ist aus der Stadt aufs Land gezoge
+c05: Craner kommt mit dem Rad zum Hellwege-Haus und wird von Margret eingelassen. Er wird durch die dämmerige Diele in die Wohnstube geführt. In der kühlen Wohnstube
+c06: Ein Früh-August-Mittag im Garten: rosa Kleid, Himbeeren, Blütenduft und Bienensummen. Marianne spricht von der Röte ihres Blutes, geht ins Haus und kündigt Gesc
+c07: Der Erzähler beschreibt den siebenten Ast der breiten Kastanie, einen grünen Laubsaal mit Dämmerlicht und einem bequemen Platz am Stamm. Der Ast ist für eine dü
+c08: Im herbstlichen Garten näht Agnes Elisabeth an einem Kleid für Evelyn und denkt, dass Marianne so angegriffen aussieht. Ein Brief von Heinrich Craner wird ihr g
+c09: Gottfried Gerlach beschließt im Bett, sich um die verwaisten Hellwege-Schwestern zu kümmern. Beim Waschen bringt er seine Frau Betty dazu, die Schwestern und di
+c10: Der Wind fegt über das Torfmoor, dessen Haufen wie verlassene Städte stehen. Agnes Elisabeth geht allein die Dorfstraße entlang, und der Sturm drängt sich an si
+c11: Nach einer frostigen Nacht ist die Schule aus, und die Kinder lärmen vor dem Schulhaus, bevor sie in Gruppen nach Hause ziehen. Das helle Wintertreiben wird aus
+c12: Der Erzähler stellt die Regel auf, dass die Einrichtung der Räume mehr über einen Menschen verrät als seine Worte, und führt zum Eßzimmer der Craners über. Das 
+c13: Die Heide schläft unter Nebeln, und die Tage gleichen einander wie die Wolken. Im Dezember fällt der erste Schnee, und man weiß, dass Weihnachten bald ist. Bei 
+c14: Der Erzähler reflektiert über den Konfirmationstag als Schwelle vom Kind zum Erwachsenen und über die Gefahr, die Kinderseele zu zerbrechen. Evelyn geht mit Vor
+c15: Tante Sophie Craner plaudert auf dem Rasen mit dem Schwager des Bräutigams, einem kleinen Bahnassistenten, der sich um weltmännische Haltung bemüht. Er setzt si
+c16: Heinrich Craner erhält von seinem Bruder die Nachricht, dass Julie Hellwege am 17. Mai mittags in Berlin eintrifft. Er soll sie abholen und zu ihrer Pension am 
+c17: Julie findet Berlin zunächst enttäuschend, weil ihr das Gedränge fehlt. Im Wagen spricht sie mit Craner über Evelyn und das junge Paar; als sie Agnes Elisabeth 
+c18: Julie hat ihr Pensionszimmer mit Goldlack, Blumen und Büchern zu ihrem eigenen gemacht. Sie sitzt am geschlossenen Fenster und hält ihr Buch neben die Blumen. J
+c19: Der Erzähler beschreibt die Vorfahren der Stockmanns, Geistliche, deren Glaubenstreue im Pietismus zur leeren Tradition wurde. Die heutige Erziehung hat daraus 
+c20: Beim Abendessen prallen Julie und Johannes mit dem Professor und dem Pastor über Familie, Entsagung und Selbstbehauptung aneinander. Julie besteht darauf, nur a
+c21: Im Dorf beginnt ein besonderes Gerede über Agnes Elisabeth: Sie sei wunderlich, gehe nachts im weißen Kleid umher, besuche den Kirchhof und sei einmal tagelang 
+c22: Evelyn steht mitten in der großen Welt und sehnt sich nicht zurück nach ihren Träumen, Pfauen und ihrer Verachtung. Sie lebt im Heute und sammelt Schönheiten, w
+c23: Agnes Elisabeth beginnt ihren Brief an ihre Schwester Julie. Die Anrede steht allein am Anfang. Agnes entschuldigt ihr langes Schweigen und beschreibt den Garte
+c24: Der Erzähler entwirft eine neue Sittlichkeit der Ehe, die auf gegenseitiger Ehrfurcht und dem Suchen nach der eigenen Seele gründet. Die Ehe darf nicht bloß der
+c25: Peter und Julie sind täglich zusammen und geben einander, was sie können. Seine Malerei wird durch Julie farbiger, und sie gehen gemeinsam durch neues Land. Der
+c26: Professor Stockmann schreibt Julie, er wolle sie vor dem Fest in einer wichtigen Angelegenheit sprechen, und deutet dabei geheimnisvoll auf Weihnachtsfreude und
+c27: Julie hat die ganze Nacht nach Peter verlangt und begreift am Morgen, dass sie zu ihm gehen muss. Der Gedanke verändert alles, und sie erlebt den Tag, als wäre 
+c28: Der Regen peitscht gegen die Scheiben, Böen fegen durch die Straßen. Das Wetter bildet die Stimmung vor dem Gespräch. Julie spricht aus, was sie seit Weihnachte
+c29: Der Erzähler vergleicht das Leben mit einem Konzert, in dem die meisten eine ungewollte Musik hören. Nur wenige, darunter Julie und Peter, wählen ihre Stücke se
+c30: Peter hat gehofft, in der Zeit des Wartens bei Julie zu sein, gemeinsam zu lauschen und mit dem Kind zu spielen. Nichts davon tritt ein, weil Julie es anders wi
+c31: Julie kehrt an einem Sommertag nach Hause zurück. Teetje hat sie vom Bahnhof abgeholt; Agnes Elisabeth, die mitfahren wollte, war nirgends zu finden. Gesche beg
+c32: Auf dem Gartenweg erfährt Agnes Elisabeth, dass Julie ein Kind bekommt. Statt der erwarteten Worte streichelt sie Julies Haar, und Julie beginnt zu weinen, weil
+c33: Der überwucherte, glühende Garten wird in dichten Bildern beschrieben: Blumen, Hecken, Ranken, Licht und Düfte. Die Natur wirkt erstickend, undurchdringlich und
+c34: Julie bringt im Oktober ihren Sohn zur Welt und nennt ihn Niels. Nach den stillen Krankentagen wird sie im weichen Herbst in die Laube getragen, wo sie mit dem 
+c35: Die Schwestern laufen einige Tage über die vereisten Wiesen. Evelyn und Marianne geben das Laufen auf, Julie bleibt beim Kind, und Agnes Elisabeth bleibt allein
+c36: Am Morgen wird die Tote, die Lehrersfrau, unweit von Hellweges Haus gefunden. Der Knecht ruft über den Hof den Namen der Magd, und niemand denkt an die Lehrersf

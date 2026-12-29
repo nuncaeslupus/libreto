@@ -1,0 +1,120 @@
+# Index package
+Question: Where does the narration abandon dramatized scenes for summary, essay or figurative overview, and what does this do to the rhythm of the whole? chapter 01 chapter 12 chapter 19 chapter 24 chapter 29 chapter 33  structure
+
+## Scenes of c01
+{"paras": ["c01p001", "c01p008"], "mode": "description", "pov": "narrator", "time": "Nachmittag am Tag vor dem Begräbnis; Rückblick auf den Tod am Dienstag", "place": "Diele des Landhauses", "present": [], "summary": "Der Sarg steht aufgebahrt auf der Diele, umgeben von Kränzen, Licht und Stille. Frau Hellwege ist am Dienstag gestorben, und die vier Töchter sollen das Haus verlassen.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "slow", "tone": ["still", "elegisch"], "turning_point": false, "open": ["Wie tragen die Töchter den Verlust?"], "closed": []}
+{"paras": ["c01p009", "c01p012"], "mode": "scene", "pov": "Evelyn", "time": "Nachmittag, gleich darauf", "place": "Diele", "present": ["Evelyn"], "summary": "Evelyn legt Vergissmeinnicht auf den Sargdeckel und spricht zu ihrer toten Mutter. Ihr Blick geht in die Ferne, zur Kindheit und zur Zukunft.", "goal": "der toten Mutter nahe sein", "conflict": "die Trauer, die sie noch nicht fassen kann", "outcome": "yes", "value_shift": "", "tension": 2, "pace": "slow", "tone": ["zärtlich", "verträumt"], "turning_point": false, "open": ["Was sieht Evelyn in der Zukunft?"], "closed": []}
+{"paras": ["c01p013", "c01p052"], "mode": "scene", "pov": "Evelyn", "time": "Nachmittag, bis das Licht schwindet", "place": "Diele", "present": ["Evelyn", "Marianne"], "summary": "Marianne tritt hinzu. Die Schwestern reden über Sterben und Himmel: Evelyn erzählt von einer Wiese mit Blumen, Marianne fürchtet den Tod. Als Marianne sich zu den Kränzen legt, erschrickt Evelyn über eine Raupe am Sarg und weint.", "goal": "über den Tod sprechen und die Mutter als glücklich begreifen", "conflict": "Marianne weicht aus und hält die Trauer für unnötig", "outcome": "no, and", "value_shift": "Frieden über den Tod: ungebrochen → erschüttert", "tension": 3, "pace": "even", "tone": ["melancholisch", "spielerisch"], "turning_point": false, "open": ["Findet Evelyns Trauer einen Weg?"], "closed": []}
+{"paras": ["c01p053", "c01p057"], "mode": "scene", "pov": "Evelyn", "time": "kurz darauf, Abend", "place": "Diele, Tür zum Wohnzimmer", "present": ["Agnes Elisabeth", "Marianne", "Evelyn"], "summary": "Agnes Elisabeth ruft zum Abendbrot. Marianne löst Evelyns Hände von den Augen, und die Kleine folgt ihr ins Wohnzimmer.", "goal": "Evelyn beruhigen", "conflict": "Evelyns Schmerz", "outcome": "yes", "value_shift": "", "tension": 2, "pace": "even", "tone": ["sanft"], "turning_point": false, "open": [], "closed": ["Findet Evelyns Trauer einen Weg?"]}
+{"paras": ["c01p058", "c01p081"], "mode": "scene", "pov": "narrator", "time": "Abend, Abendbrot", "place": "Wohnzimmer", "present": ["Agnes Elisabeth", "Julie", "Evelyn", "Marianne"], "summary": "Die Schwestern essen ohne Tischtuch. Sie streiten über die Trauerkleider: Agnes Elisabeth will die Leute nicht verletzen, Julie bleibt in dem Kleid, das die Mutter gern sah. Marianne spricht über Schönheitspflege, Julie über ihre eigene Schönheit.", "goal": "eine gemeinsame Lösung für Trauer und Besucher finden", "conflict": "verschiedene Vorstellungen von Trauer und Eitelkeit", "outcome": "yes, but", "value_shift": "Zusammenhalt: einig → auseinander", "tension": 2, "pace": "even", "tone": ["ironisch", "vertraut"], "turning_point": false, "open": ["Wie gehen die Schwestern mit der Trauer um?"], "closed": []}
+{"paras": ["c01p082", "c01p086"], "mode": "scene", "pov": "narrator", "time": "Abend, gleich danach", "place": "Wohnzimmer, Tür zur Küche", "present": ["Gesche Margret", "Agnes Elisabeth", "Julie", "Evelyn", "Marianne"], "summary": "Gesche Margret bringt einen Kranz von Frau Klattenberg und fragt nach dem Gebäck für die Beerdigung. Agnes Elisabeth bestellt drei große Platten und viel Kaffee; Gesche schluchzt und geht.", "goal": "die Beerdigung vorbereiten", "conflict": "Gesches Trauer und Julies Spott über den Kranz", "outcome": "yes", "value_shift": "", "tension": 2, "pace": "even", "tone": ["praktisch", "wehmütig"], "turning_point": false, "open": [], "closed": []}
+{"paras": ["c01p087", "c01p094"], "mode": "scene", "pov": "Agnes Elisabeth", "time": "Abend, Stille nach dem Essen", "place": "Wohnzimmer", "present": ["Agnes Elisabeth", "Evelyn", "Julie", "Marianne"], "summary": "Evelyn weint auf dem Tisch. Agnes Elisabeth nimmt sie auf den Schoß und tröstet sie; dabei begreift sie, dass sie nun Evelyns Mutter ist und sie beschützen wird.", "goal": "Evelyn trösten", "conflict": "Evelyns Trauer, während die anderen schweigen", "outcome": "yes", "value_shift": "Rolle: Schwester → Mutter", "tension": 3, "pace": "slow", "tone": ["zärtlich", "schwer"], "turning_point": true, "open": ["Wie wird Agnes Elisabeth Evelyns Mutter sein?"], "closed": []}
+{"paras": ["c01p095", "c01p114"], "mode": "scene", "pov": "narrator", "time": "Abend, nach dem Trost", "place": "Wohnzimmer", "present": ["Julie", "Agnes Elisabeth", "Evelyn", "Marianne", "Gesche Margret"], "summary": "Julie holt die Briefe der Mutter vom Schreibtisch und ordnet sie. Die Schwestern fragen, ob es indiskret ist, sie zu lesen. Agnes Elisabeth sucht einen besonders schönen Brief heraus; Gesche Margret räumt ab.", "goal": "die Briefe ordnen", "conflict": "Indiskretion gegen Neugier", "outcome": "yes, but", "value_shift": "", "tension": 2, "pace": "slow", "tone": ["neugierig", "intim"], "turning_point": false, "open": ["Was steht in den Briefen?"], "closed": []}
+{"paras": ["c01p115", "c01p123"], "mode": "letter", "pov": "Julie", "time": "Abend, gleich darauf", "place": "Wohnzimmer", "present": ["Julie", "Agnes Elisabeth"], "summary": "Julie liest einen Brief der jungen Mutter an Ernst vor: Schönheit sei für ihr Leben so notwendig wie Essen; sie habe sich in ein kleines Haus voller Träume zurückgezogen und wolle nicht, dass man sie nur als Schmuck betrachtet.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 2, "pace": "slow", "tone": ["nostalgisch", "feierlich"], "turning_point": false, "open": ["Warum wollte die Mutter ihr kleines Haus nicht verlassen?"], "closed": ["Was steht in den Briefen?"]}
+{"paras": ["c01p124", "c01p137"], "mode": "scene", "pov": "Julie", "time": "Abend, später", "place": "Wohnzimmer, dann Schlafzimmer", "present": ["Julie", "Marianne", "Agnes Elisabeth", "Evelyn"], "summary": "Die Schwestern reagieren auf den Brief: Julie findet, Duft habe eine Farbe, Marianne möchte in Parfüm baden. Agnes Elisabeth bringt die müde Evelyn zu Bett, Marianne geht, Julie will in der Mutter Zimmer schlafen.", "goal": "den Abend mit dem Brief bei sich behalten", "conflict": "Marianne will Parfüm, Julie will frische Luft", "outcome": "no", "value_shift": "", "tension": 2, "pace": "even", "tone": ["spöttisch", "zärtlich"], "turning_point": false, "open": ["Warum bleibt Julie in Mutters Zimmer?"], "closed": []}
+{"paras": ["c01p138", "c01p139"], "mode": "summary", "pov": "narrator", "time": "späte Nacht", "place": "Haus", "present": [], "summary": "Nach dem Ornament-Trenner schläft das ganze Haus ein.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "fast", "tone": ["still"], "turning_point": false, "open": [], "closed": []}
+{"paras": ["c01p140", "c01p153"], "mode": "scene", "pov": "Agnes Elisabeth", "time": "späte Nacht, nachdem die Schwestern schlafen gegangen sind", "place": "Diele bei dem Sarg", "present": ["Agnes Elisabeth", "Miese"], "summary": "Agnes Elisabeth geht mit der Petroleumlampe zur Diele, wo der Sarg steht, und weint allein auf einem Strohstuhl. Die alte Katze Miese kommt, Agnes Elisabeth nimmt sie auf den Schoß und gibt ihr Milch; das Haus schläft.", "goal": "die Trauer allein aushalten", "conflict": "die Stille des Todes und ihre eigene Erschöpfung", "outcome": "yes, but", "value_shift": "Halt: gefasst → gebrochen, dann getröstet", "tension": 2, "pace": "slow", "tone": ["schwermütig", "still"], "turning_point": false, "open": ["Was folgt auf diese Nacht?"], "closed": ["Wie wird Agnes Elisabeth Evelyns Mutter sein?"]}
+
+## Structure of c01
+{"when": {"anchor": "Begräbnis am folgenden Tag ('morgen sollte sie das Landhaus verlassen', c01p002; 'wir nehmen drei große Platten', c01p085); Frau Hellwege starb 'am Dienstag' (c01p002)", "relative": ["Der Abend liegt vor dem Begräbnis, am Tag nach dem Tod am Dienstag (c01p002)", "Die Briefe im Schreibtisch stammen aus Frau Hellwegs Mädchenzeit; 'Mein lieber Ernst, 26. Juni' ist ein früher Brautbrief (c01p103)"]}, "knowledge": [{"para": "c01p069", "who": "Agnes Elisabeth", "act": "knows", "what": "Julie findet das Tischtuch hübscher"}, {"para": "c01p078", "who": "Agnes Elisabeth", "act": "knows", "what": "Tante Laura wurde bereits verletzt, weil die Schwestern sie nicht hier haben wollen"}, {"para": "c01p103", "who": "Julie", "act": "knows", "what": "Frau Hellwege hat früher an Ernst geschrieben, einen Brautbrief"}, {"para": "c01p114", "who": "Agnes Elisabeth", "act": "knows", "what": "Der Brief vom 17. Oktober enthält die Aussage über Schönheit"}, {"para": "c01p073", "who": "Evelyn", "act": "knows", "what": "Marianne liest abends über Teintpflege und braut Salben"}], "states": [{"para": "c01p024", "who": "Frau Hellwege", "change": "ist tot"}, {"para": "c01p011", "who": "Frau Hellwege", "change": "liegt im Sarg, auf der Diele"}, {"para": "c01p024", "who": "Der Sarg", "change": "wird verschlossen und nach dem Begräbnis weggetragen (in Evelyns Vorstellung)"}, {"para": "c01p137", "who": "Evelyn", "change": "verspricht frische Blumen für den Sarg am nächsten Tag"}], "threads": [{"para": "c01p137", "act": "opens", "what": "Evelyn verspricht, am nächsten Morgen frische Blumen zu bringen"}, {"para": "c01p114", "act": "opens", "what": "Der Brief vom 17. Oktober wird gelesen; die Antwort an Ernst ('Schreibe mir bald') bleibt offen (c01p122)"}, {"para": "c01p085", "act": "opens", "what": "Drei große Platten Botterkoken für das Begräbnis"}, {"para": "c01p070", "act": "opens", "what": "Das Abendessen ohne Tischtuch; die Kleider für das Begräbnis sind noch nicht geklärt (c01p080, c01p081)"}, {"para": "c01p103", "act": "opens", "what": "Die Briefe der Mutter, die Julie ordnet und verbrennen will (c01p107)"}], "secrets": [{"para": "c01p107", "what": "Die Briefe der Mutter lesen, ohne dass es erlaubt ist", "seen_by": []}, {"para": "c01p142", "what": "Agnes Elisabeth weint allein in der Nacht bei dem Sarg", "seen_by": []}]}
+
+## Scenes of c12
+{"paras": ["c12p001", "c12p002"], "mode": "sequel", "pov": "narrator", "time": "", "place": "", "present": [], "summary": "Der Erzähler stellt die Regel auf, dass die Einrichtung der Räume mehr über einen Menschen verrät als seine Worte, und führt zum Eßzimmer der Craners über.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "slow", 
+
+## Claims matching erzähler, betrachtung, regel, musik, gleichnis, garten, vorfahren, ehe
+  c05p074: Im Garten stehen Birnbäume
+  c31p045: Agnes Elisabeth harkt, um zu sehen, ob jemand im Garten war
+  c01p049: Marianne trug die Raupe in den Garten
+  c01p081: Julie trägt das Kleid, in dem Mama sie gern gesehen hat
+  c03p022: Frau Hellwege meinte, man müsse einmal den Weg zum Glück gehen, um umzukehren
+  c03p039: Der Garten hat eine lange Tannenallee und unten einen schmalen Fluss
+  c03p084: Auf dem Grabstein von Frau Hellwege sollen nur Name, Geburts- und Todestag stehen
+  c03p088: Julie glaubt nicht an ein Wiedersehen
+  c03p089: Der Pastor erfährt, dass Julie nicht an ein Wiedersehen glaubt
+  c04p001: Lukas Allm hat einen Garten mit Mohn, Kapuzinerkresse, Lavendel und Bohnen
+  c04p001: Am Zaun seines Gartens wächst feuerroter Mohn
+  c04p001: Im Garten von Lukas Allm wachsen Erbsen mit schneeweißen Blüten
+  c04p001: Auf dem Schulplatz stehen einige dürftige Turngeräte
+  c05p010: Im Garten gibt es eine Tannenallee
+  c05p010: Im Garten liegt Pfauengefieder neben Evelyn Hellwege
+  c05p077: Frau Hellwege bat Agnes Elisabeth, nicht von den Kindern zu gehen
+  c05p089: Im Alkoven stehen zwei brennende Kerzen
+  c05p103: Fräulein Julie will nun doch nach Berlin gehen
+  c06p007: Marianne entschließt sich zum Ausgehen
+  c06p008: Marianne sagt Gesche, dass sie noch ausgehen will
+  c06p011: Auf den Feldern stehen Kornfelder und Buchweizen
+  c07p005: Evelyn stellt sich den grünen Saal wechselnd vor, heute als Halle, morgen als Garten
+  c08p002: Agnes Elisabeth sitzt im Garten und näht ein Kleid für Evelyn
+  c08p004: Craner hat Agnes Elisabeth in den letzten sieben Jahren nur ein paar kurze Stunden gesehen
+  c08p025: Agnes Elisabeth bleibt plötzlich stehen und sieht sich um
+  c08p025: Agnes Elisabeth sieht die Herbstfarben des Gartens um sich
+  c09p060: Hinrich Teetje durfte in die Stadt gehen, weil sein Vater es erlaubte
+  c10p001: Im Moor stehen die Torfhaufen in geraden Straßen, die verlassen sind
+  c10p057: Agnes Elisabeth darf nicht so weit von den Schwestern weggehen
+  c11p002: Die Schule ist aus und die Kinder gehen nach Hause
+  c11p032: Lukas Allm darf Marianne nicht wiedersehen, bevor der Vormund entschieden hat
+  c12p004: Sophie Craner führt einen geregelten Haushalt und lässt das Personal schulen
+  c13p013: Julie sagt, die Frau sei in der Ehe nur ein Anhängsel
+  c13p020: Julie sagt, Empfindungen dürfe man in die Ehe nicht hineinbringen
+  c13p021: Für Julie ist die Ehe etwas Selbstverständliches, ja Gleichgültiges
+  c13p021: Julie sagt Marianne, die alte Wiege stehe noch auf dem Boden
+  c15p033: Evelyn und Julie sehen oft zur Flussbiegung im Wald
+  c15p036: Evelyn und Julie gehen ins Haus, um Marianne Lebewohl zu sagen
+  c15p036: Die alte Kalesche des Bauern Teetje hält vor dem Garten
+  c15p047: Evelyn sagt, sie hätte ihn nicht geheiratet
+  c17p029: Julie ist nicht musikalisch
+  c18p003: Julie denkt nicht daran, jetzt wieder aus Berlin fortzugehen
+  c18p011: Julie bleibt nicht träumend stehen
+  c19p001: Die Vorfahren der Stockmanns verteidigten im Dreißigjährigen Krieg den Protestantismus
+  c20p065: Johannes plant, eine Junggesellenwohnung zu beziehen
+  c21p006: Agnes Elisabeth geht tagelang wortlos durch Haus und Garten
+  c21p006: Agnes Elisabeth ist nachts in einem langen weißen Kleid gesehen worden
+  c21p022: Hinrich Teetje bleibt mitten auf der Straße stehen, bis die Nacht kommt
+  c21p024: Craner ist nicht mehr derselbe, der Agnes Elisabeths Gedanken beherrscht hat
+  c21p028: Marianne hat Ärzte und Karbolgeruch von jeher gern
+  c22p012: Der Gedanke an die Ehe macht Mr. Clavé für Evelyn alltäglich
+  c23p002: Agnes Elisabeth hat in der letzten Zeit viele alte Dinge nachzusehen
+  c23p002: Im Beet auf dem Rasenplatz stehen jetzt Begonien statt Rosen
+  c23p002: Agnes Elisabeth stand nachts mehrmals auf, um nach Eindringlingen zu sehen
+  c24p002: Peter Owen meint, eine Ehe, die nur Junggesellenfreuden und Pflichten verbindet, beginn
+
+# Book map
+
+Cast: Julie Hellwege; Agnes Elisabeth Hellwege; Marianne; Evelyn Hellwege; Lukas Allm; Wilhelm Craner; Frau Hellwege; Heinrich Craner; Peter Owen; Gesche Margret; Sophie Craner; Hinrich Teetje; Pastor Gottfried Gerlach; Professor Stockmann; Doktor Johannes Stockmann; Frau Allm; Rechtsanwalt Hellwege; Martha Stockmann; Ellinor Grünhagen; Niels; Laura Bassemann; Die alte Nortorf; Rena; Thea Allenbach; Fräulein Meusel; Fräulein Liecke; der alte Gertelmann; Ernst; Frau Klattenberg; Der junge Klattenberg; Lukas' Schwester; der Fremde; Betty; Hermann; Mine; die Gouvernante; die hübsche Französin; der Bahnassistent; Frau Hempel; Lenchen
+
+c01: Der Sarg steht aufgebahrt auf der Diele, umgeben von Kränzen, Licht und Stille. Frau Hellwege ist am Dienstag gestorben, und die vier Töchter sollen das Haus ve
+c02: Das abgedunkelte Zimmer mit Blick auf Kiesweg und Hecke; vom Dorf her klingt die Glocke des Begräbnisses nach, und auf der Diele erwacht das Stimmengewirr. Mari
+c03: Evelyn lernt verstimmt ein Gesangbuchlied, während Julie in Brownings Gedichten liest. Im Gespräch über die Konfirmation erklärt Julie, sie würde ihre Kinder ni
+c04: Das Schulhaus, der Garten und die blaue Veranda des Lehrers Lukas Allm werden beschrieben. Dazu kommt seine Vorgeschichte: Er ist aus der Stadt aufs Land gezoge
+c05: Craner kommt mit dem Rad zum Hellwege-Haus und wird von Margret eingelassen. Er wird durch die dämmerige Diele in die Wohnstube geführt. In der kühlen Wohnstube
+c06: Ein Früh-August-Mittag im Garten: rosa Kleid, Himbeeren, Blütenduft und Bienensummen. Marianne spricht von der Röte ihres Blutes, geht ins Haus und kündigt Gesc
+c07: Der Erzähler beschreibt den siebenten Ast der breiten Kastanie, einen grünen Laubsaal mit Dämmerlicht und einem bequemen Platz am Stamm. Der Ast ist für eine dü
+c08: Im herbstlichen Garten näht Agnes Elisabeth an einem Kleid für Evelyn und denkt, dass Marianne so angegriffen aussieht. Ein Brief von Heinrich Craner wird ihr g
+c09: Gottfried Gerlach beschließt im Bett, sich um die verwaisten Hellwege-Schwestern zu kümmern. Beim Waschen bringt er seine Frau Betty dazu, die Schwestern und di
+c10: Der Wind fegt über das Torfmoor, dessen Haufen wie verlassene Städte stehen. Agnes Elisabeth geht allein die Dorfstraße entlang, und der Sturm drängt sich an si
+c11: Nach einer frostigen Nacht ist die Schule aus, und die Kinder lärmen vor dem Schulhaus, bevor sie in Gruppen nach Hause ziehen. Das helle Wintertreiben wird aus
+c12: Der Erzähler stellt die Regel auf, dass die Einrichtung der Räume mehr über einen Menschen verrät als seine Worte, und führt zum Eßzimmer der Craners über. Das 
+c13: Die Heide schläft unter Nebeln, und die Tage gleichen einander wie die Wolken. Im Dezember fällt der erste Schnee, und man weiß, dass Weihnachten bald ist. Bei 
+c14: Der Erzähler reflektiert über den Konfirmationstag als Schwelle vom Kind zum Erwachsenen und über die Gefahr, die Kinderseele zu zerbrechen. Evelyn geht mit Vor
+c15: Tante Sophie Craner plaudert auf dem Rasen mit dem Schwager des Bräutigams, einem kleinen Bahnassistenten, der sich um weltmännische Haltung bemüht. Er setzt si
+c16: Heinrich Craner erhält von seinem Bruder die Nachricht, dass Julie Hellwege am 17. Mai mittags in Berlin eintrifft. Er soll sie abholen und zu ihrer Pension am 
+c17: Julie findet Berlin zunächst enttäuschend, weil ihr das Gedränge fehlt. Im Wagen spricht sie mit Craner über Evelyn und das junge Paar; als sie Agnes Elisabeth 
+c18: Julie hat ihr Pensionszimmer mit Goldlack, Blumen und Büchern zu ihrem eigenen gemacht. Sie sitzt am geschlossenen Fenster und hält ihr Buch neben die Blumen. J
+c19: Der Erzähler beschreibt die Vorfahren der Stockmanns, Geistliche, deren Glaubenstreue im Pietismus zur leeren Tradition wurde. Die heutige Erziehung hat daraus 
+c20: Beim Abendessen prallen Julie und Johannes mit dem Professor und dem Pastor über Familie, Entsagung und Selbstbehauptung aneinander. Julie besteht darauf, nur a
+c21: Im Dorf beginnt ein besonderes Gerede über Agnes Elisabeth: Sie sei wunderlich, gehe nachts im weißen Kleid umher, besuche den Kirchhof und sei einmal tagelang 
+c22: Evelyn steht mitten in der großen Welt und sehnt sich nicht zurück nach ihren Träumen, Pfauen und ihrer Verachtung. Sie lebt im Heute und sammelt Schönheiten, w
+c23: Agnes Elisabeth beginnt ihren Brief an ihre Schwester Julie. Die Anrede steht allein am Anfang. Agnes entschuldigt ihr langes Schweigen und beschreibt den Garte
+c24: Der Erzähler entwirft eine neue Sittlichkeit der Ehe, die auf gegenseitiger Ehrfurcht und dem Suchen nach der eigenen Seele gründet. Die Ehe darf nicht bloß der
+c25: Peter und Julie sind täglich zusammen und geben einander, was sie können. Seine Malerei wird durch Julie farbiger, und sie gehen gemeinsam durch neues Land. Der
+c26: Professor Stockmann schreibt Julie, er wolle sie vor dem Fest in einer wichtigen Angelegenheit sprechen, und deutet dabei geheimnisvoll auf Weihnachtsfreude und
+c27: Julie hat die ganze Nacht nach Peter verlangt und begreift am Morgen, dass sie zu ihm gehen muss. Der Gedanke verändert alles, und sie erlebt den Tag, als wäre 
+c28: Der Regen peitscht gegen die Scheiben, Böen fegen durch die Straßen. Das Wetter bildet die Stimmung vor dem Gespräch. Julie spricht aus, was sie seit Weihnachte
+c29: Der Erzähler vergleicht das Leben mit einem Konzert, in dem die meisten eine ungewollte Musik hören. Nur wenige, darunter Julie und Peter, wählen ihre Stücke se
+c30: Peter hat gehofft, in der Zeit des Wartens bei Julie zu sein, gemeinsam zu lauschen und mit dem Kind zu spielen. Nichts davon tritt ein, weil Julie es anders wi
+c31: Julie kehrt an einem Sommertag nach Hause zurück. Teetje hat sie vom Bahnhof abgeholt; Agnes Elisabeth, die mitfahren wollte, war nirgends zu finden. Gesche beg
+c32: Auf dem Gartenweg erfährt Agnes Elisabeth, dass Julie ein Kind bekommt. Statt der erwarteten Worte streichelt sie Julies Haar, und Julie beginnt zu weinen, weil
+c33: Der überwucherte, glühende Garten wird in dichten Bildern beschrieben: Blumen, Hecken, Ranken, Licht und Düfte. Die Natur wirkt erstickend, undurchdringlich und
+c34: Julie bringt im Oktober ihren Sohn zur Welt und nennt ihn Niels. Nach den stillen Krankentagen wird sie im weichen Herbst in die Laube getragen, wo sie mit dem 
+c35: Die Schwestern laufen einige Tage über die vereisten Wiesen. Evelyn und Marianne geben das Laufen auf, Julie bleibt beim Kind, und Agnes Elisabeth bleibt allein
+c36: Am Morgen wird die Tote, die Lehrersfrau, unweit von Hellweges Haus gefunden. Der Knecht ruft über den Hof den Namen der Magd, und niemand denkt an die Lehrersf

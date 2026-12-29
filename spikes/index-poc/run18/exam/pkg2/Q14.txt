@@ -1,0 +1,125 @@
+# Index package
+Question: Describe the stages of Agnes Elisabeth's decline and what drives each one. chapter 08 chapter 10 chapter 21 chapter 23 chapter 33 chapter 36 Agnes Elisabeth Hellwege structure know
+
+## Scenes of c08
+{"paras": ["c08p001", "c08p003"], "mode": "scene", "pov": "Agnes Elisabeth", "time": "Herbst, vor dem Brief; wenige Minuten", "place": "Garten", "present": ["Agnes Elisabeth"], "summary": "Im herbstlichen Garten näht Agnes Elisabeth an einem Kleid für Evelyn und denkt, dass Marianne so angegriffen aussieht. Ein Brief von Heinrich Craner wird ihr gebracht, und sie öffnet ihn, nachdem die Naht fertig ist.", "goal": "das Kleid für Evelyn zu Ende nähen", "conflict": "der Brief Craners unterbricht die gewohnte Arbeit", "outcome": "yes", "value_shift": "Ruhe: ungestört → unterbrochen", "tension": 2, "pace": "slow", "tone": ["ruhig", "nachdenklich"], "turning_point": false, "open": ["Was steht in dem Brief?", "Was ist mit Marianne los?"], "closed": []}
+{"paras": ["c08p004", "c08p020"], "mode": "letter", "pov": "Heinrich Craner", "time": "gleicher Tag; Lesezeit", "place": "Brief", "present": ["Agnes Elisabeth"], "summary": "Craner gesteht Agnes Elisabeth in einem Brief, dass er sie liebt, und erklärt, wie diese Liebe aus einer kühlen Überlegung gewachsen ist. Er bittet nicht um eine schnelle Antwort und kündigt an, am 29. Oktober zu kommen, um sie selbst zu holen.", "goal": "Agnes Elisabeth seine Liebe verständlich machen", "conflict": "ihre Gefühle sind ihm unbekannt, weil er sie nie wirklich kennen gelernt hat", "outcome": "yes, but", "value_shift": "Ungewissheit: offen → Liebesgeständnis mit Frist", "tension": 3, "pace": "slow", "tone": ["ernst", "werbend", "zurückhaltend"], "turning_point": true, "open": ["Wird Agnes Elisabeth ihn lieben?", "Was geschieht am 29. Oktober?"], "closed": ["Was steht in dem Brief?"]}
+{"paras": ["c08p021", "c08p021"], "mode": "sequel", "pov": "Agnes Elisabeth", "time": "unmittelbar nach dem Brief", "place": "Garten", "present": ["Agnes Elisabeth"], "summary": "Agnes Elisabeth sitzt fassungslos da und erkennt langsam den Sinn des Briefes. Ein Feuer der Erregung läuft durch ihren Körper, und sie begreift: Da war jemand, der sie lieb hatte.", "goal": "den Brief verstehen", "conflict": "Schreck und Überraschung lähmen sie", "outcome": "yes", "value_shift": "Gleichgewicht: ruhig → erschüttert", "tension": 3, "pace": "slow", "tone": ["überwältigt", "erregt"], "turning_point": false, "open": ["Was empfindet Agnes Elisabeth selbst für Craner?"], "closed": []}
+{"paras": ["c08p022", "c08p024"], "mode": "scene", "pov": "Agnes Elisabeth", "time": "kurz danach", "place": "Garten am Wasser", "present": ["Agnes Elisabeth", "Evelyn"], "summary": "Agnes Elisabeth springt auf und läuft zu Evelyn, die in der Sonne am Wasser sitzt. Sie jagt das Kind über den Rasen und durch die Tannenallee zum Wasser hinunter.", "goal": "Evelyn fangen und den Taumel abschütteln", "conflict": "das Gefühl des Taumels bleibt in ihr", "outcome": "yes, but", "value_shift": "Ausgelassenheit: spielerisch → von innen überschattet", "tension": 2, "pace": "fast", "tone": ["ausgelassen", "lebhaft"], "turning_point": false, "open": ["Warum hält der Taumel an?"], "closed": []}
+{"paras": ["c08p025", "c08p026"], "mode": "description", "pov": "Agnes Elisabeth", "time": "kurz danach", "place": "Tannenallee am Wasser", "present": ["Agnes Elisabeth"], "summary": "Agnes Elisabeth bleibt stehen und betrachtet die Herbstfarben von Rotbuche, Georginen, Haselnuss, Ahorn und Gebüsch. Die Pracht scheint ihr zuzujubeln, und sie möchte die Arme nach dem Leuchten ausbreiten.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 2, "pace": "slow", "tone": ["überschwänglich", "sinnlich"], "turning_point": false, "open": [], "closed": []}
+{"paras": ["c08p027", "c08p030"], "mode": "sequel", "pov": "Agnes Elisabeth", "time": "kurz danach", "place": "Weg zum Wasser", "present": ["Agnes Elisabeth"], "summary": "Agnes Elisabeth geht schwer weiter, denn das Glück erscheint ihr als Last, die sie tragen darf. Doch sie weiß noch nicht, was sie mit Craners Brief anfangen soll.", "goal": "den Brief und ihre Gefühle ordnen", "conflict": "Gewissheit über Craners Liebe, aber keine Klarheit über die eigene Antwort", "outcome": "no", "value_shift": "Gewissheit: gefühlt → unentschieden", "tension": 2, "pace": "slow", "tone": ["schwer", "nachdenklich"], "turning_point": false, "open": ["Wie wird Agnes Elisabeth auf Craner antworten?"], "closed": []}
+
+## Structure of c08
+{"when": {"anchor": "Herbst (c08p001); 'vor vier Monaten' (c08p017); 'am 29. Oktober' (c08p019)", "relative": ["Spielt im Herbst, vor dem angekündigten Besuch am 29. Oktober; Craner hat sie vor vier Monaten verlassen."]}, "knowledge": [{"para": "c08p021", "who": "Agnes Elisabeth", "act": "learns", "what": "Jemand hat sie lieb (Craners Liebe)"}, {"para": "c08p030", "who": "Agnes Elisabeth", "act": "does not know", "what": "wie sie auf Craners Brief antworten soll"}], "states": [], "threads": [{"para": "c08p019", "act": "opens", "what": "Craners Besuch am 29. Oktober, bei dem er sich seine Antwort selbst holen will"}, {"para": "c08p030", "act": "opens", "what": "die unbeantwortete Frage, was Agnes Elisabeth mit dem Brief anfangen soll"}], "secrets": []}
+
+## Scenes of c10
+{"paras": ["c10p001", "c10p004"], "mode": "description", "pov": "narrator", "time": "später Nachmittag im Herbst", "place": "Dorfstraße am Moor", "present": ["Agnes Elisabeth"], "summary": "Der Wind fegt über das Torfmoor, dessen Haufen wie verlassene Städte stehen. Agnes Elisabeth geht allein die Dorfstraße entlang, und der Sturm drängt sich an sie.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "slow", "tone": ["düster", "melancholisch"], "turning_point": false, "open": ["Wen erwartet Agnes Elisabeth?"], "closed": []}
+{"paras": ["c10p005", "c10p040"], "mode": "scene", "pov": "Agnes Elisabeth", "time": "Spätnachmittag, kurz vor Sonnenuntergang", "place": "Chaussee zum Moor, bei der Brücke", "present": ["Agnes Elisabeth", "Heinrich Craner"], "summary": "Agnes Elisabeth läuft Heinrich Craner entgegen, der nach seinem Brief kommt. Auf dem Weg über die Brücke gesteht er seine Liebe und sein Bedürfnis nach ihr, und sie gibt sich ihm im Kuss hin.", "goal": "Agnes Elisabeth will hören, dass Craner sie liebt, und ihm nahe sein", "conflict": "Craner spricht mehr über seine Einsamkeit als über Liebe, und ihre Scheu lässt sie kaum antworten", "outcome": "yes", "value_shift": "Liebe: Zweifel → Hingabe", "tension": 4, "pace": "even", "tone": ["leidenschaftlich", "zaghaft", "schicksalhaft"], "turning_point": true, "open": ["Hält Craners Liebe, was er verspricht?"], "closed": ["Wird sie überhaupt kommen?"]}
+{"paras": ["c10p041", "c10p064"], "mode": "scene", "pov": "Agnes Elisabeth", "time": "dieselbe Nacht, nach Einbruch der Dunkelheit", "place": "Chaussee am Moor, im Dunkeln", "present": ["Agnes Elisabeth", "Heinrich Craner"], "summary": "Die Nacht bricht herein, und Craner drängt Agnes Elisabeth, mit ihm zu gehen und seinen Bruder zu informieren. Sie weigert sich, weil sie der Mutter versprochen hat, bei den Schwestern zu bleiben, und geht allein zurück.", "goal": "Craner will Agnes Elisabeth gleich mitnehmen", "conflict": "Ihr Versprechen an die Mutter und ihre Pflicht gegenüber den Schwestern", "outcome": "no", "value_shift": "Glück: greifbar → aufgegeben", "tension": 4, "pace": "even", "tone": ["bitter", "hilflos"], "turning_point": true, "open": ["Kommt Agnes Elisabeth später zu ihm?", "Wird Craner mit seinem Bruder sprechen?"], "closed": ["Wird sie jetzt mit ihm gehen?"]}
+{"paras": ["c10p065", "c10p069"], "mode": "scene", "pov": "Agnes Elisabeth", "time": "dieselbe Nacht, auf dem Heimweg", "place": "Dorfstraße, am Hof der Teetjes", "present": ["Agnes Elisabeth"], "summary": "Auf dem Heimweg hört Agnes Elisabeth Stimmen vom Landweg und sieht zwei Gestalten zwischen den Kastanien verschwinden. Am Hof der Teetjes erkennt sie an einem Gang, dass eine davon Marianne sein könnte.", "goal": "Agnes Elisabeth will ungesehen nach Hause", "conflict": "Die Stimmen und die Gestalten im Halbdunkel", "outcome": "yes, but", "value_shift": "Verdacht: ahnungslos → wach", "tension": 3, "pace": "fast", "tone": ["gespannt", "verstohlen"], "turning_point": false, "open": ["Wer ist der Mann bei Marianne?"], "closed": ["Wer ist im Dunkeln unterwegs?"]}
+{"paras": ["c10p071", "c10p102"], "mode": "scene", "pov": "Agnes Elisabeth", "time": "am selben Abend", "place": "Wohnzimmer, im Lampenlicht", "present": ["Agnes Elisabeth", "Marianne"], "summary": "Agnes Elisabeth stellt Marianne zur Rede wegen ihrer heimlichen Treffen mit dem Lehrer Allm. Marianne gesteht ihre Liebe und ihre Verlobung und kontert mit einer Spitze über Agnes Elisabeths nächtliche Unruhe, dann verlässt sie das Zimmer.", "goal": "Agnes Elisabeth will Marianne zur Rede stellen und Vertrauen zwischen den Schwestern herstellen", "conflict": "Mariannes Trotz und ihr böses Gewissen", "outcome": "yes, but", "value_shift": "Vertrauen zwischen den Schwestern: gesucht → verwundet", "tension": 4, "pace": "slow", "tone": ["scharf", "bitter", "trotzig"], "turning_point": false, "open": ["Was hat Marianne über Agnes Elisabeths Nächte gesehen?"], "closed": ["Warum trifft sich Marianne heimlich?", "Ist Marianne verlobt?"]}
+{"paras": ["c10p103", "c10p105"], "mode": "sequel", "pov": "Agnes Elisabeth", "time": "am selben Abend, kurz danach", "place": "Wohnzimmer", "present": [], "summary": "Agnes Elisabeth ist über Mariannes Spott gedemütigt und fühlt eine graue, endlose Leere. Sie geht hinaus, um nach den anderen Schwestern zu sehen.", "goal": "", "conflict": "", "outcome": "", "value_shift": "Selbstachtung: gedemütigt → erbittert", "tension": 2, "pace": "slow", "tone": ["grau", "erbittert"], "turning_point": false, "open": ["Was wird Agnes Elisabeth den Schwestern sagen?"], "closed": ["Redet Agnes Elisabeth über ihre Nächte? Nein."]}
+{"paras": ["c10p106", "c10p113"], "mode": "scene", "pov": "Agnes Elisabeth", "time": "am selben Abend", "place": "Julies Zimmer", "present": ["Agnes Elisabeth", "Julie", "Marianne", "Evelyn"], "summary": "In Julies Zimmer verlangt Marianne einen Hochzeitsreigen, und Evelyn tanzt. Julie sieht weg und Evelyn erstarrt, und Agnes Elisabeth wird ausgelacht und zieht sich wieder zurück.", "goal": "Agnes Elisabeth will sich den Schwestern anvertrauen", "conflict": "Julies Kälte und der Übermut der anderen", "outcome": "no", "value_shift": "Zugehörigkeit: gesucht → ausgeschlossen", "tension": 3, "pace": "even", "tone": ["grell", "schmerzlich"], "turning_point": false, "open": ["Wird Agnes Elisabeth den Schwestern je erzählen, was geschehen ist?"], "closed": ["Findet Agnes Elisabeth bei den Schwestern Hilfe? Nein."]}
+{"paras": ["c10p114", "c10p115"], "mode": "sequel", "pov": "Agnes Elisabeth", "time": "später am Abend", "place": "Agnes Elisabeths Stube", "present": [], "summary": "Allein in ihrer Stube 
+
+## Claims matching kind, garten, schweigen, brief, krankheit, heide, moor, tod
+  c02p043: Das Dorf liegt im Moor und in der Heide
+  c21p006: Agnes Elisabeth war einmal zwei Tage verschwunden, in Heide oder Moor
+  c01p010: Evelyn hat kindliche nackte Füße
+  c01p031: Evelyn ist noch ein Kind
+  c01p049: Marianne trug die Raupe in den Garten
+  c01p058: Frau Hellwege schrieb ihre wenigen Briefe am zierlichen Damenschreibtisch im Wohnzimmer
+  c01p080: Agnes Elisabeth hat ein Kleid vom Tod des Vaters
+  c01p103: Frau Hellwege schrieb ihrem Bräutigam Ernst einen ersten Brautbrief
+  c01p108: Frau Hellwege las Agnes Elisabeth manchmal aus Briefen vor
+  c02p074: Wilhelm Craner hat einen Bruder, der ins Moor will
+  c02p088: Frau Hellwege ließ die Kinder trotz Craners Rat auf dem Land
+  c03p013: Der Pastor hat den Kindern die Verse aufgegeben
+  c03p020: Julie hat als Kind Mama nach der Konfirmation gefragt
+  c03p039: Der Garten hat eine lange Tannenallee und unten einen schmalen Fluss
+  c03p048: Evelyn hat kindliche Formen
+  c03p084: Auf dem Grabstein von Frau Hellwege sollen nur Name, Geburts- und Todestag stehen
+  c04p001: Lukas Allm hat einen Garten mit Mohn, Kapuzinerkresse, Lavendel und Bohnen
+  c04p001: Am Zaun seines Gartens wächst feuerroter Mohn
+  c04p001: Im Garten von Lukas Allm wachsen Erbsen mit schneeweißen Blüten
+  c04p003: Lukas Allm lebt im Heidedorf von Kohl und Speck
+  c04p003: Lukas Allm pflegt im Heidedorf seine Blumen
+  c04p003: Lukas Allm kam als Lehrer in das Heidedorf
+  c04p005: Lukas Allm hilft armen Kindern mit Schiefertafeln und alten Hosen aus
+  c04p007: Lukas Allm hat ein Buch über Moorkultur gelesen
+  c04p053: Lukas Allm ist das kleine Licht des Heidedorfs
+  c05p010: Im Garten gibt es eine Tannenallee
+  c05p010: Im Garten liegt Pfauengefieder neben Evelyn Hellwege
+  c05p012: Evelyn Hellwege ist Tante Sophies Patenkind
+  c05p028: Heinrich Craner ist Mediziner und studiert Tropenkrankheiten
+  c05p070: Die Landstraße führt von Hellweges Haus schnurgerade in die Heide
+  c05p074: Im Garten stehen Birnbäume
+  c05p077: Frau Hellwege bat Agnes Elisabeth, nicht von den Kindern zu gehen
+  c05p077: Die Kinder wurden gelehrt, zuerst sich selbst zu suchen
+  c05p078: Frau Hellwege hatte Angst vor dem Tod
+  c06p009: Marianne geht geradeaus mitten in die Heide hinein
+  c06p026: Lukas Allm geht nach der Schule in der Heide spazieren
+  c06p029: Lukas Allm geht sehr oft in der Heide spazieren
+  c06p079: Lukas Allm hat sich am 5. August in der Heide verlobt
+  c07p005: Evelyn stellt sich den grünen Saal wechselnd vor, heute als Halle, morgen als Garten
+  c08p001: Craners Brief kommt im Herbst an
+  c08p001: Craner schickt Agnes Elisabeth einen Brief
+  c08p002: Agnes Elisabeth sitzt im Garten und näht ein Kleid für Evelyn
+  c08p010: Craner kämpft sich seit Kindheit sein Glück selbst
+  c08p021: Agnes Elisabeth versteht den Brief zunächst nicht
+  c08p025: Agnes Elisabeth sieht die Herbstfarben des Gartens um sich
+  c08p030: Agnes Elisabeth weiß noch nicht, was sie mit Craners Brief anfangen soll
+  c09p028: Hermann ist sieben Jahre alt und Nachbarkind der Pastorenfamilie
+  c09p035: Gottfried Gerlach hat neulich einen Brief von Herrn Craner bekommen
+  c09p053: Hinrich Teetje muss sich entscheiden: lernen oder wirtschaften
+  c09p061: Gottfried Gerlach meint, Kindesliebe habe höheren Wert als das eigene Glück
+  c09p062: Hinrich Teetje bestreitet, dass es Kindesliebe ist
+  c09p067: Marianne hat sich mit Lukas Allm für den nächsten Mittag in der Heide verabredet
+  c09p067: Lukas Allm hat sich mit Marianne für den nächsten Mittag in der Heide verabredet
+  c10p001: Im Moor stehen die Torfhaufen in geraden Straßen, die verlassen sind
+  c10p012: Craner hat Agnes Elisabeth einen Brief geschrieben
+  c11p002: Die Schule ist aus und die Kinder gehen nach Hause
+  c11p037: Lukas Allm beginnt einen Brief an Wilhelm Craner mit »Hochgeehrter Herr Craner!«
+  c12p006: Vor drei Tagen ist ein Brief bei Wilhelm Craner eingetroffen
+  c12p008: Rena ist ein k
+
+# Book map
+
+Cast: Julie Hellwege; Agnes Elisabeth Hellwege; Marianne; Evelyn Hellwege; Lukas Allm; Wilhelm Craner; Frau Hellwege; Heinrich Craner; Peter Owen; Gesche Margret; Sophie Craner; Hinrich Teetje; Pastor Gottfried Gerlach; Professor Stockmann; Doktor Johannes Stockmann; Frau Allm; Rechtsanwalt Hellwege; Martha Stockmann; Ellinor Grünhagen; Niels; Laura Bassemann; Die alte Nortorf; Rena; Thea Allenbach; Fräulein Meusel; Fräulein Liecke; der alte Gertelmann; Ernst; Frau Klattenberg; Der junge Klattenberg; Lukas' Schwester; der Fremde; Betty; Hermann; Mine; die Gouvernante; die hübsche Französin; der Bahnassistent; Frau Hempel; Lenchen
+
+c01: Der Sarg steht aufgebahrt auf der Diele, umgeben von Kränzen, Licht und Stille. Frau Hellwege ist am Dienstag gestorben, und die vier Töchter sollen das Haus ve
+c02: Das abgedunkelte Zimmer mit Blick auf Kiesweg und Hecke; vom Dorf her klingt die Glocke des Begräbnisses nach, und auf der Diele erwacht das Stimmengewirr. Mari
+c03: Evelyn lernt verstimmt ein Gesangbuchlied, während Julie in Brownings Gedichten liest. Im Gespräch über die Konfirmation erklärt Julie, sie würde ihre Kinder ni
+c04: Das Schulhaus, der Garten und die blaue Veranda des Lehrers Lukas Allm werden beschrieben. Dazu kommt seine Vorgeschichte: Er ist aus der Stadt aufs Land gezoge
+c05: Craner kommt mit dem Rad zum Hellwege-Haus und wird von Margret eingelassen. Er wird durch die dämmerige Diele in die Wohnstube geführt. In der kühlen Wohnstube
+c06: Ein Früh-August-Mittag im Garten: rosa Kleid, Himbeeren, Blütenduft und Bienensummen. Marianne spricht von der Röte ihres Blutes, geht ins Haus und kündigt Gesc
+c07: Der Erzähler beschreibt den siebenten Ast der breiten Kastanie, einen grünen Laubsaal mit Dämmerlicht und einem bequemen Platz am Stamm. Der Ast ist für eine dü
+c08: Im herbstlichen Garten näht Agnes Elisabeth an einem Kleid für Evelyn und denkt, dass Marianne so angegriffen aussieht. Ein Brief von Heinrich Craner wird ihr g
+c09: Gottfried Gerlach beschließt im Bett, sich um die verwaisten Hellwege-Schwestern zu kümmern. Beim Waschen bringt er seine Frau Betty dazu, die Schwestern und di
+c10: Der Wind fegt über das Torfmoor, dessen Haufen wie verlassene Städte stehen. Agnes Elisabeth geht allein die Dorfstraße entlang, und der Sturm drängt sich an si
+c11: Nach einer frostigen Nacht ist die Schule aus, und die Kinder lärmen vor dem Schulhaus, bevor sie in Gruppen nach Hause ziehen. Das helle Wintertreiben wird aus
+c12: Der Erzähler stellt die Regel auf, dass die Einrichtung der Räume mehr über einen Menschen verrät als seine Worte, und führt zum Eßzimmer der Craners über. Das 
+c13: Die Heide schläft unter Nebeln, und die Tage gleichen einander wie die Wolken. Im Dezember fällt der erste Schnee, und man weiß, dass Weihnachten bald ist. Bei 
+c14: Der Erzähler reflektiert über den Konfirmationstag als Schwelle vom Kind zum Erwachsenen und über die Gefahr, die Kinderseele zu zerbrechen. Evelyn geht mit Vor
+c15: Tante Sophie Craner plaudert auf dem Rasen mit dem Schwager des Bräutigams, einem kleinen Bahnassistenten, der sich um weltmännische Haltung bemüht. Er setzt si
+c16: Heinrich Craner erhält von seinem Bruder die Nachricht, dass Julie Hellwege am 17. Mai mittags in Berlin eintrifft. Er soll sie abholen und zu ihrer Pension am 
+c17: Julie findet Berlin zunächst enttäuschend, weil ihr das Gedränge fehlt. Im Wagen spricht sie mit Craner über Evelyn und das junge Paar; als sie Agnes Elisabeth 
+c18: Julie hat ihr Pensionszimmer mit Goldlack, Blumen und Büchern zu ihrem eigenen gemacht. Sie sitzt am geschlossenen Fenster und hält ihr Buch neben die Blumen. J
+c19: Der Erzähler beschreibt die Vorfahren der Stockmanns, Geistliche, deren Glaubenstreue im Pietismus zur leeren Tradition wurde. Die heutige Erziehung hat daraus 
+c20: Beim Abendessen prallen Julie und Johannes mit dem Professor und dem Pastor über Familie, Entsagung und Selbstbehauptung aneinander. Julie besteht darauf, nur a
+c21: Im Dorf beginnt ein besonderes Gerede über Agnes Elisabeth: Sie sei wunderlich, gehe nachts im weißen Kleid umher, besuche den Kirchhof und sei einmal tagelang 
+c22: Evelyn steht mitten in der großen Welt und sehnt sich nicht zurück nach ihren Träumen, Pfauen und ihrer Verachtung. Sie lebt im Heute und sammelt Schönheiten, w
+c23: Agnes Elisabeth beginnt ihren Brief an ihre Schwester Julie. Die Anrede steht allein am Anfang. Agnes entschuldigt ihr langes Schweigen und beschreibt den Garte
+c24: Der Erzähler entwirft eine neue Sittlichkeit der Ehe, die auf gegenseitiger Ehrfurcht und dem Suchen nach der eigenen Seele gründet. Die Ehe darf nicht bloß der
+c25: Peter und Julie sind täglich zusammen und geben einander, was sie können. Seine Malerei wird durch Julie farbiger, und sie gehen gemeinsam durch neues Land. Der
+c26: Professor Stockmann schreibt Julie, er wolle sie vor dem Fest in einer wichtigen Angelegenheit sprechen, und deutet dabei geheimnisvoll auf Weihnachtsfreude und
+c27: Julie hat die ganze Nacht nach Peter verlangt und begreift am Morgen, dass sie zu ihm gehen muss. Der Gedanke verändert alles, und sie erlebt den Tag, als wäre 
+c28: Der Regen peitscht gegen die Scheiben, Böen fegen durch die Straßen. Das Wetter bildet die Stimmung vor dem Gespräch. Julie spricht aus, was sie seit Weihnachte
+c29: Der Erzähler vergleicht das Leben mit einem Konzert, in dem die meisten eine ungewollte Musik hören. Nur wenige, darunter Julie und Peter, wählen ihre Stücke se
+c30: Peter hat gehofft, in der Zeit des Wartens bei Julie zu sein, gemeinsam zu lauschen und mit dem Kind zu spielen. Nichts davon tritt ein, weil Julie es anders wi
+c31: Julie kehrt an einem Sommertag nach Hause zurück. Teetje hat sie vom Bahnhof abgeholt; Agnes Elisabeth, die mitfahren wollte, war nirgends zu finden. Gesche beg
+c32: Auf dem Gartenweg erfährt Agnes Elisabeth, dass Julie ein Kind bekommt. Statt der erwarteten Worte streichelt sie Julies Haar, und Julie beginnt zu weinen, weil
+c33: Der überwucherte, glühende Garten wird in dichten Bildern beschrieben: Blumen, Hecken, Ranken, Licht und Düfte. Die Natur wirkt erstickend, undurchdringlich und
+c34: Julie bringt im Oktober ihren Sohn zur Welt und nennt ihn Niels. Nach den stillen Krankentagen wird sie im weichen Herbst in die Laube getragen, wo sie mit dem 
+c35: Die Schwestern laufen einige Tage über die vereisten Wiesen. Evelyn und Marianne geben das Laufen auf, Julie bleibt beim Kind, und Agnes Elisabeth bleibt allein
+c36: Am Morgen wird die Tote, die Lehrersfrau, unweit von Hellweges Haus gefunden. Der Knecht ruft über den Hof den Namen der Magd, und niemand denkt an die Lehrersf

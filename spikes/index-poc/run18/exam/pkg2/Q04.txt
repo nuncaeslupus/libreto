@@ -1,0 +1,129 @@
+# Index package
+Question: When is Julie's child born, what is the child called, and where does the name come from? chapter 30 chapter 32 chapter 34 Julie Hellwege Agnes Elisabeth Hellwege know
+
+## Scenes of c30
+{"paras": ["c30p001", "c30p004"], "mode": "sequel", "pov": "Peter", "time": "vor Julies Abreise, in Erwartung der Geburt; Dauer unbestimmt", "place": "", "present": ["Peter", "Julie"], "summary": "Peter hat gehofft, in der Zeit des Wartens bei Julie zu sein, gemeinsam zu lauschen und mit dem Kind zu spielen. Nichts davon tritt ein, weil Julie es anders will, und Peter kann nicht traurig sein, sondern muss ihr recht geben.", "goal": "", "conflict": "", "outcome": "", "value_shift": "Nähe zu Julie in der Wartezeit: erhofft → ausgeschlagen", "tension": 2, "pace": "slow", "tone": ["wehmütig", "zart"], "turning_point": false, "open": ["Warum will Julie es anders?"], "closed": ["Wird das gemeinsame Warten stattfinden?"]}
+{"paras": ["c30p005", "c30p006"], "mode": "sequel", "pov": "Julie", "time": "nach dem Entschluss, vor der Geburt; Dauer unbestimmt", "place": "Heimat (geplant)", "present": ["Julie"], "summary": "Julie will nach Hause, in die vertraute Schönheit ihrer Heimat, um allein und nur für das Kind zu leben. Dort sollen weder der Lärm der Welt noch Peters Blick sie stören oder ihr Angst machen.", "goal": "", "conflict": "", "outcome": "", "value_shift": "Zuflucht in der Heimat: gesucht → gewählt", "tension": 2, "pace": "slow", "tone": ["sehnsüchtig", "andächtig"], "turning_point": true, "open": ["Wie wird Julie die Geburt allein erleben?", "Wird Peter ihr folgen?"], "closed": ["Warum will Julie es anders?"]}
+{"paras": ["c30p007", "c30p007"], "mode": "summary", "pov": "Peter", "time": "kurz danach, als Julie abreist", "place": "", "present": ["Peter", "Julie"], "summary": "Peter widerspricht ihr nicht. Er lässt Julie reisen.", "goal": "", "conflict": "", "outcome": "", "value_shift": "Peters Hoffnung auf das gemeinsame Warten: aufgegeben, ohne Widerspruch", "tension": 3, "pace": "fast", "tone": ["sachlich", "resigniert"], "turning_point": false, "open": ["Wann kehrt Peter zu ihr zurück?"], "closed": ["Wird Peter Julie aufhalten?"]}
+
+## Structure of c30
+{"when": {"anchor": "'wenn das Kind käme' (c30p002); 'während sie auf das Kind wartete' (c30p005)", "relative": ["before the birth, while Julie is pregnant (see c29p010), when she leaves for home to wait"]}, "knowledge": [{"para": "c30p006", "who": "Julie", "act": "knows", "what": "she fears Peter's eyes would turn away from her figure out of indulgence and emotion"}, {"para": "c30p007", "who": "Peter", "act": "acts on", "what": "lets Julie travel home"}], "states": [{"para": "c30p005", "who": "Julie", "change": "leaves home for a while to wait for the child, away from Peter"}], "threads": [{"para": "c30p002", "act": "opens", "what": "the shared plans of waiting together and playing with the child"}, {"para": "c30p003", "act": "closes", "what": "the shared plans did not happen; Julie wanted it otherwise"}, {"para": "c30p005", "act": "opens", "what": "Julie's stay at home, where the child is to be born"}], "secrets": []}
+
+## Scenes of c32
+{"paras": ["c32p001", "c32p009"], "mode": "scene", "pov": "Julie", "time": "an einem der nächsten Tage, am Vormittag", "place": "Garten, Weg um den großen Rasenplatz, Johannisbeersträucher", "present": ["Agnes Elisabeth", "Julie"], "summary": "Auf dem Gartenweg erfährt Agnes Elisabeth, dass Julie ein Kind bekommt. Statt der erwarteten Worte streichelt sie Julies Haar, und Julie beginnt zu weinen, weil sie an die Jahre denkt, in denen die Schwester ihr nie nahe war.", "goal": "Julie will von der Schwester Nähe und Anteilnahme erfahren.", "conflict": "Agnes Elisabeth bietet rauhe, praktische Fürsorge statt Zärtlichkeit, und ihre Hilfe wird vom Unkraut im Garten unterbrochen.", "outcome": "no, and", "value_shift": "Nähe: ersehnt → verwehrt und doch gereicht", "tension": 2, "pace": "even", "tone": ["wehmütig", "schmerzlich"], "turning_point": true, "open": ["Wie wird Julie das Kind annehmen?", "Wird Agnes Elisabeth Julie je wirklich nahe kommen?"], "closed": []}
+{"paras": ["c32p010", "c32p014"], "mode": "sequel", "pov": "Julie", "time": "unmittelbar danach", "place": "Bank am Wasser im Garten", "present": ["Julie", "Agnes Elisabeth"], "summary": "Julie sitzt auf einer Bank am Wasser und sieht die Schwester zwischen den Sträuchern hocken. Sie findet ihr eigenes Leben leer und hält sich nur an die Angst, die sie nicht loslässt.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 2, "pace": "slow", "tone": ["wehmütig", "bitter"], "turning_point": false, "open": ["Gibt es für Julie noch Hoffnung auf das Leben?"], "closed": []}
+{"paras": ["c32p016", "c32p018"], "mode": "sequel", "pov": "Agnes Elisabeth", "time": "wenig später, am selben Nachmittag", "place": "Gartenweg bei den Johannisbeersträuchern", "present": ["Agnes Elisabeth"], "summary": "Agnes Elisabeth kniet zwischen den Sträuchern und sucht Kräuter für einen Aberglauben-Zauber, während sie sich wünscht, bei der Geburt dabei zu sein, von der sie bei Marianne ausgeschlossen war. Sie denkt an den Arzt, an die Wiege und an den Tod der Mutter.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "slow", "tone": ["skurril", "sehnsüchtig"], "turning_point": false, "open": ["Darf Agnes Elisabeth bei der Geburt dabei sein?"], "closed": ["Wie reagiert Agnes Elisabeth auf die Schwangerschaft? Sie will das Kind."]}
+{"paras": ["c32p020", "c32p023"], "mode": "scene", "pov": "Julie", "time": "gleichzeitig am Nachmittag", "place": "Gartengitter, Blick auf die Chaussee", "present": ["Julie", "Marianne"], "summary": "Julie lehnt am Gartengitter und sieht einen Kinderwagen mit Mariannes gelbem und rosa Verdeck und Marianne im himmelblauen Kleid die Chaussee herankommen. Marianne blickt zur Seite und grüßt nicht, und Julie empfindet das als Demonstration.", "goal": "Julie will ins Haus zurückkehren, ohne Marianne zu begegnen.", "conflict": "Marianne geht vorüber und verweigert jeden Gruß.", "outcome": "no", "value_shift": "Versöhnung: möglich → verweigert", "tension": 3, "pace": "even", "tone": ["spitz", "komisch"], "turning_point": false, "open": ["Wird Marianne je mit Julie sprechen?"], "closed": ["Ist die Kinderwagen-Begegnung Marianne oder der Kleinen gegolten? Julie hält es für Marianne."]}
+{"paras": ["c32p025", "c32p037"], "mode": "scene", "pov": "Julie", "time": "gleich danach, am selben Nachmittag, wenige Minuten", "place": "Garten am Gartentor", "present": ["Julie", "Lukas"], "summary": "Lukas kommt, um Julie zu begrüßen, und erzählt strahlend von Marianne und dem Kind, das bereits vierundzwanzig Pfund wiegt. Er bittet Julie um Verständnis für Marianne, lehnt aber die Einladung ins Haus ab, weil er zu Pastor Gerlach muss und alte Bücher für eine Schulbibliothek sucht.", "goal": "Julie will Lukas ins Haus bitten und seine Lage verstehen.", "conflict": "Lukas hat keine Zeit und weicht aus, dabei bittet er um Verständnis für Marianne.", "outcome": "no", "value_shift": "Zugehörigkeit: Einladung → Abschied", "tension": 2, "pace": "even", "tone": ["freundlich", "verlegen"], "turning_point": false, "open": ["Erfüllt Lukas die Bitte nach alten Büchern?", "Hat Lukas Marianne gegenüber ein schlechtes Gewissen?"], "closed": ["Wie geht es Marianne und dem Kind? Gut, das Kind wiegt vierundzwanzig Pfund."]}
+{"paras": ["c32p038", "c32p039"], "mode": "sequel", "pov": "Julie", "time": "unmittelbar danach", "place": "Garten, Sommerluft", "present": ["Julie"], "summary": "Der Fliedergeruch verliert sich in der Sommerluft, und Julie begreift besser, warum man Lukas gern haben kann. Sie fragt sich aber, warum Marianne ihn so sehr liebt.", "goal": "", "conflict": "", "outcome": "", "value_shift": "", "tension": 1, "pace": "slow", "tone": ["nachdenklich", "ironisch"], "turning_point": false, "open": ["Warum liebt Marianne gerade Lukas?"], "closed": []}
+
+## Structure of c32
+{"when": {"anchor": "an einem der nächsten Tage (c32p001); bei zunehmendem Mond, der jetzt voller wird (c32p017); Mariannes Tochter kam im März zur Welt (c32p030)", "relative": ["Liegt nach der Ankunft Julies (Kapitel XXXI); Julies Schwangerschaft wird hier erst bekannt; der Sommer ist fortgeschritten"]}, "knowledge": [{"para": "c32p001", "who": "Agnes Elisabeth", "act": "learns", "what": "Julie erwartet ein Kind"}, {"para": "c32p014", "who": "Julie", "act": "does not know", "what": "Dass das Leben sie vergessen hat (erzählerische Ankündigung)"}, {"para": "c32p017", "who": "Agnes Elisabeth", "act": "acts on", "what": "Sie sucht Blätter für eine Zauberformel und plant, auf den Boden zu gehen, um Wiege und Kindersachen zu holen"}, {"para": "c32p034", "who": "Julie", "act": "knows", "what": "Wie Marianne ist (sie kennt sie)"}, {"para": "c32p035", "who": "Lukas", "act": "acts on", "what": "Er richtet mit Pastor Gerlach eine Schulbibliothek ein"}], "states": [{"para": "c32p001", "who": "Julie", "change": "erwartet ein Kind"}, {"para": "c32p018", "who": "Unkraut", "change": "wird wieder eingepflanzt, nachdem es ausgerupft war"}, {"para": "c32p028", "who": "Lukas", "change": "hat Marianne ohne ihre Zustimmung verlassen"}], "threads": [{"para": "c32p017", "act": "opens", "what": "Agnes Elisabeth will bei Julies Geburt dabei sein"}, {"para": "c32p017", "act": "opens", "what": "Der Doktor soll zur Geburt kommen"}, {"para": "c32p035", "act": "opens", "what": "Schulbibliothek: Lukas bittet Julie um alte Bücher"}, {"para": "c32p036", "act": "opens", "what": "Julie will nachsehen, ob sie alte Bücher hat"}, {"para": "c32p037", "act": "closes", "what": "Lukas nimmt jede Bücherspende mit Dank an"}], "secrets": [{"para": "c32p017", "what": "Agnes Elisabeth kniet allein zwischen den Johannisbeeren und plant ihre Zauberformel", "seen_by": []}]}
+
+## Scenes of c34
+{"paras": ["c34p001", "c34p002"], "mode": "summary", "pov": "narrator", "time": "Oktober, die ersten Tage nach der Geburt, dann die folgenden Herbsttage", "place": "Krankenzimmer, dann Garten (Laube)", "present": ["Julie", "Niels"], "summary": "Julie bringt im Oktober ihren Sohn zur Welt und nennt ihn Niels. Nach den stillen Krankentagen wird sie im weichen Herbst in die Laube getragen, wo sie mit dem Kind spricht.", "goal": "", "conflict": "", "outcome": "", "value_shift": "Julies Kräfte: geschwächt → wiederkehrend", "tension": 1, "pace": "fast", "tone": ["zart", "still"], "turning_point": false, "open": ["Wie wird sich Julie nach der schweren Geburt erholen?"], "closed": []}
+{"paras": ["c34p003", "c34p006"], "mode": "sequel", "pov": "Agnes Elisabeth", "time": "die ersten Tage nach der Geburt, aus der Rückschau", "place": "Haus", "present": [], "summary": "Agnes Elisabeth denkt unablässig an das Kind und erinnert sich, wie die alte Doris es ihr wegnahm. Sie fühlt sich von Niels und der ganzen Wirtschaft verdrängt und beschließt, nicht freiwillig zu gehen.", "goal": "", "conflict": "", "outcome": "", "value_shift": "Zugeh
+
+## Claims matching niels, geburt, oktober, sohn, name, kind, herbst, doris
+  c03p084: Auf dem Grabstein von Frau Hellwege sollen nur Name, Geburts- und Todestag stehen
+  c19p007: Mathildens Vater starb nicht lange nach der Geburt der Kinder
+  c34p001: Niels wird im Oktober geboren
+  c34p001: Peter Owen hat den zweiten Vornamen Niels
+  c34p003: Doris nahm Agnes Elisabeth das Kind weg
+  c34p005: Doris setzt Gesche für das Kind ein
+  c01p010: Evelyn hat kindliche nackte Füße
+  c01p031: Evelyn ist noch ein Kind
+  c02p034: Das Haus in der Stadt ist vermietet, der Kontrakt läuft zum Oktober ab
+  c02p088: Frau Hellwege ließ die Kinder trotz Craners Rat auf dem Land
+  c03p013: Der Pastor hat den Kindern die Verse aufgegeben
+  c03p020: Julie hat als Kind Mama nach der Konfirmation gefragt
+  c03p048: Evelyn hat kindliche Formen
+  c04p005: Lukas Allm hilft armen Kindern mit Schiefertafeln und alten Hosen aus
+  c05p012: Evelyn Hellwege ist Tante Sophies Patenkind
+  c05p077: Frau Hellwege bat Agnes Elisabeth, nicht von den Kindern zu gehen
+  c05p077: Die Kinder wurden gelehrt, zuerst sich selbst zu suchen
+  c08p001: Craners Brief kommt im Herbst an
+  c08p010: Craner kämpft sich seit Kindheit sein Glück selbst
+  c08p019: Craner wird am 29. Oktober zu Agnes Elisabeth kommen
+  c08p025: Agnes Elisabeth sieht die Herbstfarben des Gartens um sich
+  c09p028: Hermann ist sieben Jahre alt und Nachbarkind der Pastorenfamilie
+  c09p061: Gottfried Gerlach meint, Kindesliebe habe höheren Wert als das eigene Glück
+  c09p062: Hinrich Teetje bestreitet, dass es Kindesliebe ist
+  c10p002: Es ist Herbst; der Sommer ist vorbei
+  c11p002: Die Schule ist aus und die Kinder gehen nach Hause
+  c12p008: Rena ist ein kleines Kind an der Hand der Gouvernante
+  c12p029: Mama hat Agnes Elisabeth die Kinder anvertraut
+  c13p023: Marianne denkt von da an darüber nach, dass sie Kinder haben wird
+  c13p023: Marianne richtet ihre Gefühle größtenteils auf das Kind
+  c13p030: Frau Allm vergießt im Schwesternkreis Tränen über das Glück ihres Sohnes
+  c13p030: Lukas Allm ist Frau Allms Sohn
+  c14p001: Für Evelyn kommt der Tag, der die Kinderzeit abschließt
+  c15p002: Lukas Allm kennt die Leute, die Kinder hängen an ihm
+  c15p022: Evelyn kommt aus der Laube und nimmt Frau Hempel das Kind ab
+  c15p036: Frau Allm weint vor Rührung am Hals ihres Sohnes
+  c18p012: Ellen Key schreibt, die Frau wähle den Vater ihrer Kinder
+  c18p013: Julie hat den Gedanken an den Vater ihrer Kinder noch nicht bewusst ergriffen
+  c19p007: Martha ist das erste Kind von Mathilde und Professor Stockmann
+  c19p007: Mathilde liebte ihre Kinder mit leidenschaftlichem Muttergefühl
+  c19p007: Mathilde hat ihre Kinder nicht zur inneren Selbständigkeit gebracht
+  c19p008: Man erkannte an den Kindern noch die Mutter
+  c19p009: Martha liebt den Vater kindlich
+  c19p011: Professor Stockmann weiß, dass den Kindern der positive Glaube keine Herzenssache ist
+  c19p011: Die Kinder folgen dem Vater und tun es aus Überzeugung
+  c20p046: Julie spricht von ihren Kindern
+  c20p047: Julie spricht von ihren Kindern, was Johannes unangenehm ist
+  c20p066: Julie sprach hier von einem Kind
+  c21p012: Lukas freut sich auf das Christfest wie ein Kind
+  c21p028: Marianne erwartet um Weihnachten herum ein Kind
+  c21p030: Agnes Elisabeth weint um etwas anderes als um Mariannes Kind
+  c23p004: Marianne bekommt zu Weihnachten ein Kind
+  c23p004: Nortorf macht winzige Sachen für das Kind
+  c23p006: Julies Zimmer wurde zum Herbstreinemachen in Ordnung gebracht
+  c24p036: Peter Owen erinnert sich an seine Mutter und an seine Kindersehnsucht in der Dämmerung
+  c25p016: Julie sagt, Peter müsse Kinder furchtbar gern haben
+  c25p018: Julie hat genaue Vorstellungen davon, wie sie ihre Kinder erziehen würde
+  c26p027: Marianne erwartet ein Kind
+  c26p030: Johannes Stockmann ist der Sohn des Professors
+  c26p065: Professor Stockmann wollte Julie mit seinem Sohn verheiraten, ob sie ihn liebt oder nicht
+  c27p013: Julie hat bei Stockmanns in e
+
+# Book map
+
+Cast: Julie Hellwege; Agnes Elisabeth Hellwege; Marianne; Evelyn Hellwege; Lukas Allm; Wilhelm Craner; Frau Hellwege; Heinrich Craner; Peter Owen; Gesche Margret; Sophie Craner; Hinrich Teetje; Pastor Gottfried Gerlach; Professor Stockmann; Doktor Johannes Stockmann; Frau Allm; Rechtsanwalt Hellwege; Martha Stockmann; Ellinor Grünhagen; Niels; Laura Bassemann; Die alte Nortorf; Rena; Thea Allenbach; Fräulein Meusel; Fräulein Liecke; der alte Gertelmann; Ernst; Frau Klattenberg; Der junge Klattenberg; Lukas' Schwester; der Fremde; Betty; Hermann; Mine; die Gouvernante; die hübsche Französin; der Bahnassistent; Frau Hempel; Lenchen
+
+c01: Der Sarg steht aufgebahrt auf der Diele, umgeben von Kränzen, Licht und Stille. Frau Hellwege ist am Dienstag gestorben, und die vier Töchter sollen das Haus ve
+c02: Das abgedunkelte Zimmer mit Blick auf Kiesweg und Hecke; vom Dorf her klingt die Glocke des Begräbnisses nach, und auf der Diele erwacht das Stimmengewirr. Mari
+c03: Evelyn lernt verstimmt ein Gesangbuchlied, während Julie in Brownings Gedichten liest. Im Gespräch über die Konfirmation erklärt Julie, sie würde ihre Kinder ni
+c04: Das Schulhaus, der Garten und die blaue Veranda des Lehrers Lukas Allm werden beschrieben. Dazu kommt seine Vorgeschichte: Er ist aus der Stadt aufs Land gezoge
+c05: Craner kommt mit dem Rad zum Hellwege-Haus und wird von Margret eingelassen. Er wird durch die dämmerige Diele in die Wohnstube geführt. In der kühlen Wohnstube
+c06: Ein Früh-August-Mittag im Garten: rosa Kleid, Himbeeren, Blütenduft und Bienensummen. Marianne spricht von der Röte ihres Blutes, geht ins Haus und kündigt Gesc
+c07: Der Erzähler beschreibt den siebenten Ast der breiten Kastanie, einen grünen Laubsaal mit Dämmerlicht und einem bequemen Platz am Stamm. Der Ast ist für eine dü
+c08: Im herbstlichen Garten näht Agnes Elisabeth an einem Kleid für Evelyn und denkt, dass Marianne so angegriffen aussieht. Ein Brief von Heinrich Craner wird ihr g
+c09: Gottfried Gerlach beschließt im Bett, sich um die verwaisten Hellwege-Schwestern zu kümmern. Beim Waschen bringt er seine Frau Betty dazu, die Schwestern und di
+c10: Der Wind fegt über das Torfmoor, dessen Haufen wie verlassene Städte stehen. Agnes Elisabeth geht allein die Dorfstraße entlang, und der Sturm drängt sich an si
+c11: Nach einer frostigen Nacht ist die Schule aus, und die Kinder lärmen vor dem Schulhaus, bevor sie in Gruppen nach Hause ziehen. Das helle Wintertreiben wird aus
+c12: Der Erzähler stellt die Regel auf, dass die Einrichtung der Räume mehr über einen Menschen verrät als seine Worte, und führt zum Eßzimmer der Craners über. Das 
+c13: Die Heide schläft unter Nebeln, und die Tage gleichen einander wie die Wolken. Im Dezember fällt der erste Schnee, und man weiß, dass Weihnachten bald ist. Bei 
+c14: Der Erzähler reflektiert über den Konfirmationstag als Schwelle vom Kind zum Erwachsenen und über die Gefahr, die Kinderseele zu zerbrechen. Evelyn geht mit Vor
+c15: Tante Sophie Craner plaudert auf dem Rasen mit dem Schwager des Bräutigams, einem kleinen Bahnassistenten, der sich um weltmännische Haltung bemüht. Er setzt si
+c16: Heinrich Craner erhält von seinem Bruder die Nachricht, dass Julie Hellwege am 17. Mai mittags in Berlin eintrifft. Er soll sie abholen und zu ihrer Pension am 
+c17: Julie findet Berlin zunächst enttäuschend, weil ihr das Gedränge fehlt. Im Wagen spricht sie mit Craner über Evelyn und das junge Paar; als sie Agnes Elisabeth 
+c18: Julie hat ihr Pensionszimmer mit Goldlack, Blumen und Büchern zu ihrem eigenen gemacht. Sie sitzt am geschlossenen Fenster und hält ihr Buch neben die Blumen. J
+c19: Der Erzähler beschreibt die Vorfahren der Stockmanns, Geistliche, deren Glaubenstreue im Pietismus zur leeren Tradition wurde. Die heutige Erziehung hat daraus 
+c20: Beim Abendessen prallen Julie und Johannes mit dem Professor und dem Pastor über Familie, Entsagung und Selbstbehauptung aneinander. Julie besteht darauf, nur a
+c21: Im Dorf beginnt ein besonderes Gerede über Agnes Elisabeth: Sie sei wunderlich, gehe nachts im weißen Kleid umher, besuche den Kirchhof und sei einmal tagelang 
+c22: Evelyn steht mitten in der großen Welt und sehnt sich nicht zurück nach ihren Träumen, Pfauen und ihrer Verachtung. Sie lebt im Heute und sammelt Schönheiten, w
+c23: Agnes Elisabeth beginnt ihren Brief an ihre Schwester Julie. Die Anrede steht allein am Anfang. Agnes entschuldigt ihr langes Schweigen und beschreibt den Garte
+c24: Der Erzähler entwirft eine neue Sittlichkeit der Ehe, die auf gegenseitiger Ehrfurcht und dem Suchen nach der eigenen Seele gründet. Die Ehe darf nicht bloß der
+c25: Peter und Julie sind täglich zusammen und geben einander, was sie können. Seine Malerei wird durch Julie farbiger, und sie gehen gemeinsam durch neues Land. Der
+c26: Professor Stockmann schreibt Julie, er wolle sie vor dem Fest in einer wichtigen Angelegenheit sprechen, und deutet dabei geheimnisvoll auf Weihnachtsfreude und
+c27: Julie hat die ganze Nacht nach Peter verlangt und begreift am Morgen, dass sie zu ihm gehen muss. Der Gedanke verändert alles, und sie erlebt den Tag, als wäre 
+c28: Der Regen peitscht gegen die Scheiben, Böen fegen durch die Straßen. Das Wetter bildet die Stimmung vor dem Gespräch. Julie spricht aus, was sie seit Weihnachte
+c29: Der Erzähler vergleicht das Leben mit einem Konzert, in dem die meisten eine ungewollte Musik hören. Nur wenige, darunter Julie und Peter, wählen ihre Stücke se
+c30: Peter hat gehofft, in der Zeit des Wartens bei Julie zu sein, gemeinsam zu lauschen und mit dem Kind zu spielen. Nichts davon tritt ein, weil Julie es anders wi
+c31: Julie kehrt an einem Sommertag nach Hause zurück. Teetje hat sie vom Bahnhof abgeholt; Agnes Elisabeth, die mitfahren wollte, war nirgends zu finden. Gesche beg
+c32: Auf dem Gartenweg erfährt Agnes Elisabeth, dass Julie ein Kind bekommt. Statt der erwarteten Worte streichelt sie Julies Haar, und Julie beginnt zu weinen, weil
+c33: Der überwucherte, glühende Garten wird in dichten Bildern beschrieben: Blumen, Hecken, Ranken, Licht und Düfte. Die Natur wirkt erstickend, undurchdringlich und
+c34: Julie bringt im Oktober ihren Sohn zur Welt und nennt ihn Niels. Nach den stillen Krankentagen wird sie im weichen Herbst in die Laube getragen, wo sie mit dem 
+c35: Die Schwestern laufen einige Tage über die vereisten Wiesen. Evelyn und Marianne geben das Laufen auf, Julie bleibt beim Kind, und Agnes Elisabeth bleibt allein
+c36: Am Morgen wird die Tote, die Lehrersfrau, unweit von Hellweges Haus gefunden. Der Knecht ruft über den Hof den Namen der Magd, und niemand denkt an die Lehrersf

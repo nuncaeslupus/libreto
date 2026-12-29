@@ -641,3 +641,21 @@ advice (L6). The remaining gap is one cause (L2) and one theme (L5). This book i
 (51k words), so the whole book fits a model's context; the Index's advantage grows with
 length and with each question asked. Here the answerers browsed the stored files freely;
 a fixed small package per question is the next measurement.
+
+**Answers from a small package** (`ask.py`, `plan-step.md`). The answerers above browsed
+the stored files freely. A question should instead get a small package. Two ways were
+tried, with all four answer sets graded together, blind (`grades16c.json`):
+
+| Sources | L1 | L2 | L3 | L4 | L5 | L6 | Total /48 |
+|---------|----|----|----|----|----|----|-----------|
+| Index + scene layer, free browsing | 8 | 8 | 8 | 8 | 7 | 8 | 47 |
+| Package by code only (names, chapters, cue words; ≤ 16k chars) | 5 | 4 | 8 | 4 | 3 | 5 | 29 |
+| Package from a small-model plan (map → chapters, people, keywords in the book's language; ≤ 22k chars) | 6 | 3 | 5 | 4 | 5 | 6 | 29 |
+| Whole book | 8 | 8 | 8 | 8 | 8 | 8 | 48 |
+
+A one-shot package loses a third of the points. The free-browsing answerer looked things
+up in several steps: it read the profile, then the scenes of a chapter, then grepped the
+claims for a detail it had just learned the name of. That loop is what the question needs.
+So question time should be a short loop over the Index (map → fetch → read → fetch again),
+with a cap on steps, rather than one package. A second grader moved one set by 4 points,
+so differences under ~4 are noise.
