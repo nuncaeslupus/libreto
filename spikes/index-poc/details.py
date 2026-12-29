@@ -8,7 +8,7 @@ sorted so that rows about the same thing or person sit together, for one judge c
 import json
 import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from itertools import pairwise
 from pathlib import Path
 
@@ -35,7 +35,9 @@ def group_rows(rows):
     for ws in subj:
         for w in ws:
             partners[w].update(x for x in ws if x != w)
-    hub = {w for w, p in partners.items() if len(p) > 8}
+    alone = Counter(ws[0] for ws in subj if len(ws) == 1)
+    # a title is seen beside many names and seldom alone; a main character is often alone
+    hub = {w for w, p in partners.items() if len(p) > 8 and alone[w] < len(p)}
     known = set(partners)
     parent = {}
 
@@ -54,7 +56,7 @@ def group_rows(rows):
     for d, ws in zip(rows, subj):
         first = words(d["subject"])
         keys = {find(w) for w in ws if w not in hub} or {"~" + (first[0] if first else "?")}
-        keys |= {find(w) for w in names(d["value"]) if w in known and w not in hub}
+        keys |= {find(w) for w in names(d["attribute"] + " " + d["value"]) if w in known and w not in hub}
         for k in keys:
             groups[k].append(d)
     return groups

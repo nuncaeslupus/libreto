@@ -1099,3 +1099,32 @@ One judge pass (5 group files per call, judge wording as in run 20) + verify:
 
 Cost: ~1.4× rows in the group files (a row with two names appears twice). Evidence in
 `run20/generic-alias/` and `run18/generic-alias/`.
+
+### Main characters and names in the property (after run 20, second step)
+
+The misses left after linked names had one shape: two different people holding the same
+role towards a third ("<A> is <Main>'s godmother" in one chapter, "<B> is <Main>'s godmother"
+in another; two husbands of one woman; a parent present and absent). The third person is the
+link, but two rules hid it:
+
+- names were read from subject and value only, and the main character was often in the
+  property ("relation with <Main>");
+- a name seen beside many names was treated as a title and linked nothing, and main
+  characters are exactly that.
+
+Change in `details.py`: names are read from the property too, and a name counts as a title
+only when it is seldom a subject on its own (titles never are; main characters often are).
+Main characters now get one big group (~145k characters on both books, one judge call that
+reads it in pieces). Splitting it by property words was tried and lost seeds (synonyms
+scatter), so it stays whole.
+
+Code-only check (both sides in one judge file): Spanish 15 → 18, Italian 14 → 15, same total
+size. One judge pass + verify (judge wording as in run 20):
+
+| Book | First grouping | Linked names | + property, main characters |
+|------|---------------:|-------------:|----------------------------:|
+| Spanish (run 20, held out) | 8/20 | 11/20 | 13/20 |
+| Italian (run 18) | ~10/20 | 11/20 | 14/20 |
+
+0 traps on both; the other kept pairs (1 Spanish, 2 Italian) are real and in the examiner
+notes. Evidence in `run20/generic-v2/` and `run18/generic-v2/`.

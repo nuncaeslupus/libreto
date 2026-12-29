@@ -1,0 +1,25 @@
+{
+ "flags": [
+  {
+   "a": "c13p025",
+   "b": "c17p076",
+   "what": "Leopoldina Pastor: general Pastor is her brother vs her husband, both story",
+   "sure": true,
+   "group": "castillo"
+  },
+  {
+   "a": "c02p007",
+   "b": "c17p076",
+   "what": "Leopoldina Pastor: spinster vs married to general Pastor",
+   "sure": true,
+   "group": "castillo"
+  },
+  {
+   "a": "c17p069",
+   "b": "c17p069",
+   "what": "Debt direction: duquesa de Bara owes señora de López Moreno vs López Moreno owes the duquesa, both story (same paragraph, possibly extraction)",
+   "sure": false,
+   "group": "bara"
+  }
+ ]
+}
