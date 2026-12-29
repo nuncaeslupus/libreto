@@ -711,3 +711,10 @@ belief found, 1 false alarm (a character's account that is only loosely true). T
 version also marked a real contradiction between two narrated facts as "unclear", which
 would have hidden an error; the prompt now says narration is never a lie, and the second run
 kept that contradiction out. Results: `run18/factuality/lies-v1.json`, `lies-v2.json`.
+
+**Language check** (`langcheck.py`, code). Flags stored text fields whose words are mostly
+outside the book's own vocabulary (words used 3+ times), so it needs no language list. German
+book: discourse 7 %, structure 8 % in English (re-run), scenes 0 %; Spanish trap text:
+discourse 48 % in English. Small models drift to English on non-English books often enough
+that every step's output should pass this check before it is stored, with a re-run of the
+flagged chapters.
