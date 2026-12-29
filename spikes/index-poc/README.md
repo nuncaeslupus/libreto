@@ -787,3 +787,11 @@ stretches but loses the specific turns and images (and once confused two charact
 its craft advice rests on index scores rather than evidence. So the top layer is a cheap
 first answer and the starting point for the loop, not a replacement for it. Better pages
 need the large model or more room per arc; worth testing as "start the loop from book.md".
+
+**Loop that starts from the top page.** `look.py` got a `book [SECTION]` call, and the
+answerer is told to start arc, book and craft questions there, then check the turns it names
+with the other calls. German book, same 12 questions, graded blind against the earlier loop
+and the whole book (`run18/top/grades16k.json`): loop + page 23/24, loop alone 21/24, whole
+book 24/24, reading ~19k chars per question (the whole book is ~330k). The top page is worth
+keeping: on its own it gives the outline, and as the first step of the loop it closes most of
+the remaining gap on the hardest questions.

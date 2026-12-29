@@ -1,7 +1,8 @@
 """Question-time tools over the Index: a model calls these in a short loop.
 
 usage: python3 look.py WORK QID map | chapter cNN | person NAME | grep WORD [WORD…] | why WORD… | status WORD… |
-                       profile | issues | knowledge NAME
+                       profile | issues | knowledge NAME |
+                       book [SECTION]  (top layer: premise, themes, arcs, subplots, structure, pace, tone, motifs, craft notes)
 Each call prints at most 6000 chars and logs (QID, call, chars) to WORK/look-log.jsonl,
 so the cost of a question is the sum of what it read.
 """
@@ -47,6 +48,14 @@ def main(argv):
                     if all(k in t.lower() for k in kws):
                         out.append(f"{r.get('para')} {r.get('status')} ({r.get('holder')}): {r.get('event')}")
         out = "\n".join(out)
+    elif cmd == "book":
+        text = (w / "book.md").read_text(encoding="utf-8")
+        parts = text.split("\n## ")
+        if args:
+            want = " ".join(args).lower()
+            out = "\n## ".join(p for p in parts if want in p.split("\n", 1)[0].lower()) or "sections: " + ", ".join(p.split("\n", 1)[0] for p in parts)
+        else:
+            out = "sections: " + ", ".join(p.split("\n", 1)[0] for p in parts)
     elif cmd == "profile":
         out = (w / "profile.md").read_text(encoding="utf-8")
     elif cmd == "issues":
