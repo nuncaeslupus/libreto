@@ -19,7 +19,7 @@ def words(s):
 
 def names(s):
     """Capitalised words: the names a row mentions (any language with Latin script)."""
-    return [w.lower() for w in re.findall(r"\b[^\W\d_a-z]\w{2,}", s) if not w.isupper() or len(w) > 3]
+    return [w.lower() for w in re.findall(r"\b[^\W\d_]\w{2,}", s) if w[0].isupper() and (not w.isupper() or len(w) > 3)]
 
 
 def group_rows(rows):
