@@ -718,3 +718,25 @@ book: discourse 7 %, structure 8 % in English (re-run), scenes 0 %; Spanish trap
 discourse 48 % in English. Small models drift to English on non-English books often enough
 that every step's output should pass this check before it is stored, with a re-run of the
 flagged chapters.
+
+**Naming the language.** The step prompts already say "write in the language of the book",
+yet the small model wrote 48 % of one Spanish chapter's discourse in English. Adding one line
+that names the language ("the book is in Spanish; every text field in Spanish") brought it to
+0 % (`run18/factuality/lang/`), and 0/282 fields on two more chapters. The runner should detect
+the book's language once (or ask at setup) and name it in every step call; `langcheck.py`
+stays as the guard.
+
+**Hard traps** (`run18/factuality-hard/`). Another model wrote two new chapters (Spanish)
+with cases a careless index gets wrong: 2 lies nobody calls lies (only narration in the other
+chapter shows them false), a dream with no hint except that a dead woman talks, a character
+knowing something he could not know yet, 3 real contradictions said in passing (an age, a
+day, who was present), and 3 apparent ones (a forgetful old man, "I've told you a thousand
+times", irony). Small model for claims, discourse and the lie step; large model for the
+final check (reads only the stored index).
+- Real errors: 3/3 contradictions and 1/1 knowledge error found; 0/3 apparent flagged.
+- Lies: 2/2 found with the paragraph that shows them false. The lie step also marked three
+  white lies the key did not list (a daughter shielding her forgetful father), which the text
+  supports, and the old man's slips as false beliefs. No wrong lie.
+- Dream: the small discourse pass stored it as a "belief"; the large-model check found it
+  (a dead woman cannot talk). Dreams without a hint need the large model or a rule in the
+  discourse step: an event that contradicts a stored death or destruction is not plain fact.
