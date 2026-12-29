@@ -1,0 +1,27 @@
+{
+ "name": "base-r1",
+ "note": "base, judge+verify repeated (noise)",
+ "extract": [
+  {
+   "prompt": "fact-step.md",
+   "model": "haiku",
+   "words_per_call": 8000
+  }
+ ],
+ "group": {
+  "mode": "details"
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet",
+  "rep": 1
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet",
+  "rep": 1
+ }
+}

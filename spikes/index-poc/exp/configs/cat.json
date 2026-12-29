@@ -1,0 +1,26 @@
+{
+ "name": "cat",
+ "note": "groups = (entity word, property category from prop-cat-step), 15k files",
+ "extract": [
+  {
+   "prompt": "fact-step.md",
+   "model": "haiku",
+   "words_per_call": 8000
+  }
+ ],
+ "group": {
+  "mode": "cat",
+  "file_chars": 15000
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ }
+}

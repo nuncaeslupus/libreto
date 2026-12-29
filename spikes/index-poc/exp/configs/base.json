@@ -1,0 +1,6 @@
+{"name": "base",
+ "note": "current pipeline: one fact pass, details.py groups, one judge file per call, verifier",
+ "extract": [{"prompt": "fact-step.md", "model": "haiku", "words_per_call": 8000}],
+ "group": {"mode": "details"},
+ "judge": {"prompts": ["fact-judge-step.md", "detail-judge-groups.md"], "model": "sonnet"},
+ "verify": {"prompt": "detail-verify-step.md", "model": "sonnet"}}
