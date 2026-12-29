@@ -1,0 +1,25 @@
+{
+ "flags": [
+  {
+   "a": "c14p034",
+   "b": "c18p081",
+   "what": "Benedetta Corti's monthly pay demand: thirty-five lire when she asks it vs fifty-five lire when Epaminonda later recalls it",
+   "sure": true,
+   "group": "corti"
+  },
+  {
+   "a": "c15p015",
+   "b": "c21p001",
+   "what": "Epaminonda smokes a cigar vs Epaminonda does not smoke",
+   "sure": true,
+   "group": "epaminonda"
+  },
+  {
+   "a": "c11p003",
+   "b": "c18p068",
+   "what": "Epaminonda's home has four rooms vs five rooms (c18 is Epaminonda speaking, marked as future, so it may be a different or later home)",
+   "sure": false,
+   "group": "epaminonda"
+  }
+ ]
+}

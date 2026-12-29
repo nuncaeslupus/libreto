@@ -1,0 +1,39 @@
+{
+ "flags": [
+  {
+   "a": "c16p002",
+   "b": "c20p016",
+   "what": "Marianna's giovenca: white (the only one) vs black, both story",
+   "sure": true,
+   "group": "marianna"
+  },
+  {
+   "a": "c52p050",
+   "b": "c57p034",
+   "what": "Libero de' Liberi's wealth: ottocentomila franchi vs trecentomila franchi, both declared by him",
+   "sure": true,
+   "group": "libero"
+  },
+  {
+   "a": "c52p026",
+   "b": "c54p041",
+   "what": "Libero's age: 55 not yet completed vs cinquantacinque anni sonati",
+   "sure": false,
+   "group": "libero"
+  },
+  {
+   "a": "c52p026",
+   "b": "c54p049",
+   "what": "Libero's age: 55 not yet completed vs cinquantacinque anni sonati (Placidi to father-in-law)",
+   "sure": false,
+   "group": "libero"
+  },
+  {
+   "a": "c52p038",
+   "b": "c52p061",
+   "what": "Libero-Laura age difference given as quindici, while he is about 55 and she 16",
+   "sure": false,
+   "group": "libero"
+  }
+ ]
+}

@@ -1283,12 +1283,15 @@ pass; only names whose rows span 2+ chapters or are 5+ paragraphs apart. Same ju
 | 22 (Catalan) | 74k | 7 + 1 | 6 | 4 (S07, S11, S12, S13) | +3: a place, two relatives' names |
 | 20 (Spanish) | 341k | 27 + 1 | 7 | 6 | +1 (S13) |
 | 21 (same-chapter seeds) | same calls | | 6 + 1 trap | 5, trap dropped | 0 |
+| 18 (Italian, generic facts) | 123k | 9 | 6, all already found by the generic passes | not run | 0 |
 
 - Run 22 with the existing pipeline plus the name pass: **9/15** kept (S01, S05, S06,
   S07, S09, S11, S12, S13, S14), 0 traps, 0 unplanted issues.
 - Run 20: 10/20 → 11/20 kept, against the run-21 candidates of the same work folder.
   Seven other kept flags are other sides of planted seeds (the same fact stated elsewhere)
   or one doubtful pair (a child's name); none is a trap.
+- Over the two books not used to shape it (runs 18 and 20), the gain is +1 seed for 464k
+  extra characters. On the book it was shaped on, +3.
 - Cost grows with the number of minor names: 74k on a 22k-word book, 341k on a ~100k-word
   one. A cap of 60 rows halves run 20's text but keeps both sides of only 9 of 23 seeds
   (17 at 150).
