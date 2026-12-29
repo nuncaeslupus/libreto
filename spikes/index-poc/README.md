@@ -1209,3 +1209,33 @@ per call, then the verifier (`run21/acts/`):
 - Net 16/28 vs 17/28: within the ±2 a single call varies. As a second pass (union) it adds
   3 seeds for 7 Haiku and 12 Sonnet calls. Not adopted alone; worth it only if the giant
   group can be judged in parts without losing seeds (topic split above kept 22/25).
+
+## Run 22: Catalan, held out (L'escanya-pobres)
+
+Narcís Oller, *L'escanya-pobres* (1884, Project Gutenberg, 22k words, 11 chapters, 375
+paragraphs), a language not used before. An independent examiner (`run22/examiner-call.txt`)
+planted 15 errors and 3 traps; keys stayed outside the work folders until scoring.
+
+Pipeline as it stands after runs 20–21: two fact passes and one acts pass (Haiku, 12 calls),
+`details.py`, one judge file per call (Sonnet, 4 calls), verifier (1 call).
+
+| | Result |
+|-|-------:|
+| Both sides of a seed in one judged group | 15/15 |
+| Found by the judge | 6/15 + 1 trap |
+| Kept by the verifier | **5/15**, 0 traps |
+| Second judge pass | same seeds, nothing new |
+| Real issues not planted | 1 (a character says he never heard of someone he spoke of earlier) |
+
+- Found: a ransom detail, numbers, a date, one object and one kinship clash. Missed: 2 places,
+  2 minor-relative names, 1 object, 1 event retold, 1 knowledge, 1 date, 1 kinship. The
+  verifier dropped one true seed (S03).
+- Grouping is no longer the problem: all 15 seeds are in a judged group. On the misses I looked
+  at, the rows hold the clash but the judge passes over it, mostly inside one 89k-character
+  group (black mule vs white-bellied mule; an order given at midday in the orchard vs at
+  midnight in bed). Once, the clash detail was never extracted ("La Coma cannot see the town"
+  became "far from the town").
+- A second judge pass found nothing new, so this is not chance: the judge misses the same
+  rows each time. Next lever: a judge step that compares pairs by entity and time inside a
+  big group (code builds the pairs, the model only answers yes or no), instead of one call
+  that reads the whole group.

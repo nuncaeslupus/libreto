@@ -1,0 +1,812 @@
+{
+ "facts": [
+  {
+   "para": "c04p001",
+   "entity": "el matxo",
+   "property": "temperament",
+   "value": "enfellonit (fierce)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p001",
+   "entity": "l'Olaguer",
+   "property": "arrival at Pratbell",
+   "value": "less than twelve hours after the events",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p001",
+   "entity": "l'Olaguer",
+   "property": "nickname",
+   "value": "escanya-pobres",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p002",
+   "entity": "en Pere",
+   "property": "relation to Olaguer",
+   "value": "masover of Olaguer",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c04p002",
+   "entity": "en Pere",
+   "property": "plans",
+   "value": "leaving the farm",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c04p003",
+   "entity": "D. Magí (el Notari)",
+   "property": "profession",
+   "value": "notari",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p005",
+   "entity": "the season",
+   "property": "season",
+   "value": "winter",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p008",
+   "entity": "pagès cremat (new tenant of La Coma)",
+   "property": "workforce",
+   "value": "three men",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c04p009",
+   "entity": "D. Magí (el Notari)",
+   "property": "promised action",
+   "value": "will write to Pere that afternoon",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p009",
+   "entity": "D. Magí (el Notari)",
+   "property": "travel",
+   "value": "cannot go to La Coma for two or three days",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p011",
+   "entity": "l'Olaguer",
+   "property": "lodging",
+   "value": "hostal de Sant Roch, for now",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c04p014",
+   "entity": "D. Magí (el Notari)",
+   "property": "ownership",
+   "value": "owns the castle; took possession yesterday",
+   "when": "scene",
+   "account": "D. Magí says"
+  },
+  {
+   "para": "c04p014",
+   "entity": "D. Guillem",
+   "property": "status",
+   "value": "last of a five-century barony; died alone and unmarried in a Barcelona hospital",
+   "when": "before the purchase",
+   "account": "story"
+  },
+  {
+   "para": "c04p014",
+   "entity": "D. Guillem",
+   "property": "cause of ruin",
+   "value": "vice, cafés, brothels and gambling",
+   "when": "before the purchase",
+   "account": "story"
+  },
+  {
+   "para": "c04p014",
+   "entity": "el castell",
+   "property": "origin of purchase",
+   "value": "first purchase of D. Magí, taken from D. Guillem",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p017",
+   "entity": "fàbrica de trescents telers",
+   "property": "planned",
+   "value": "factory with 300 looms",
+   "when": "future",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c04p018",
+   "entity": "el castell",
+   "property": "state",
+   "value": "abandoned; would collapse like a house of cards if looms were placed",
+   "when": "scene",
+   "account": "D. Magí says"
+  },
+  {
+   "para": "c04p018",
+   "entity": "D. Magí (el Notari)",
+   "property": "plan",
+   "value": "will keep the castle guarded until it is rented",
+   "when": "future",
+   "account": "D. Magí says"
+  },
+  {
+   "para": "c04p022",
+   "entity": "Da. Tuyas",
+   "property": "rent",
+   "value": "will pay no more rent for the current house",
+   "when": "future",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c04p029",
+   "entity": "el castell",
+   "property": "rent agreed",
+   "value": "three pessetas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p029",
+   "entity": "l'Olaguer",
+   "property": "permission",
+   "value": "obtained permission to take the castle",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p029",
+   "entity": "Da. Tuyas",
+   "property": "visit",
+   "value": "had not yet seen the inside of the castle",
+   "when": "before this visit",
+   "account": "story"
+  },
+  {
+   "para": "c04p032",
+   "entity": "el camí del castell",
+   "property": "surface",
+   "value": "steep, paved with stones and sharpened marble slabs, covered with moss and grass",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p032",
+   "entity": "el matxo",
+   "property": "behaviour",
+   "value": "refuses to tread the path, rears and bucks",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p033",
+   "entity": "reixat del castell",
+   "property": "state",
+   "value": "rusted iron bars, permanently half-open",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p033",
+   "entity": "reixat del castell",
+   "property": "vegetation",
+   "value": "flowers and lianas climb the bars each spring",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p034",
+   "entity": "plassa del castell",
+   "property": "paving",
+   "value": "large uneven stone blocks",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p035",
+   "entity": "el castell",
+   "property": "date of construction",
+   "value": "14th century",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p035",
+   "entity": "el castell",
+   "property": "architecture",
+   "value": "trilobed windows; open-sky staircase in the vestibule",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c04p035",
+   "entity": "la mina del baró",
+   "property": "existence",
+   "value": "presumed to exist, to reach the river",
+   "when": "scene",
+   "account": "visitors imagine"
+  },
+  {
+   "para": "c04p036",
+   "entity": "les armadures",
+   "property": "state",
+   "value": "eaten by cork and rust",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p036",
+   "entity": "el castell",
+   "property": "contents",
+   "value": "only stone left; furnishings gone",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p037",
+   "entity": "D. Guillem",
+   "property": "sold furnishings",
+   "value": "all sold except about a hundred books and some lame chairs",
+   "when": "long ago",
+   "account": "story"
+  },
+  {
+   "para": "c04p037",
+   "entity": "el castell",
+   "property": "purchase price",
+   "value": "no more than 800 duros",
+   "when": "at purchase",
+   "account": "story"
+  },
+  {
+   "para": "c04p037",
+   "entity": "D. Magí (el Notari)",
+   "property": "eyewear",
+   "value": "wears green spectacles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p037",
+   "entity": "les sales del castell",
+   "property": "state",
+   "value": "empty; vaulted ceilings echo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p037",
+   "entity": "l'Olaguer",
+   "property": "stance on upper floor",
+   "value": "will not live upstairs",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c04p039",
+   "entity": "el castell",
+   "property": "rumour",
+   "value": "said to be haunted (ramor)",
+   "when": "always",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c04p044",
+   "entity": "la cuina del castell",
+   "property": "state",
+   "value": "large, well fitted and somewhat stocked",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p044",
+   "entity": "l'estable del castell",
+   "property": "state",
+   "value": "bare; easy to fill with hay from the barn",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p044",
+   "entity": "el paller",
+   "property": "location",
+   "value": "its top shows over the garden fence, two steps away",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p056",
+   "entity": "el castell",
+   "property": "impression of Da. Tuyas",
+   "value": "too big, full of rubble",
+   "when": "scene",
+   "account": "Tuyas thinks"
+  },
+  {
+   "para": "c04p056",
+   "entity": "el castell",
+   "property": "possible use",
+   "value": "pigs, pigeons, hens and a goat; garden for vegetables",
+   "when": "future",
+   "account": "Tuyas imagines"
+  },
+  {
+   "para": "c04p056",
+   "entity": "en Vives (de la Granja)",
+   "property": "role",
+   "value": "vain man of La Granja, possible buyer",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c04p056",
+   "entity": "en Vives (de la Granja)",
+   "property": "purchase",
+   "value": "would buy the castle and pay well",
+   "when": "future",
+   "account": "D. Magí expects"
+  },
+  {
+   "para": "c05p001",
+   "entity": "Da. Tuyas",
+   "property": "behaviour",
+   "value": "reproaches Magí daily over the castle purchase",
+   "when": "repeated",
+   "account": "story"
+  },
+  {
+   "para": "c05p004",
+   "entity": "D. Magí (el Notari)",
+   "property": "loan",
+   "value": "first 300 duros lent at 20%, then lowered to 12%",
+   "when": "past",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c05p004",
+   "entity": "D. Magí (el Notari)",
+   "property": "character",
+   "value": "a dreamer all his life",
+   "when": "always",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c05p006",
+   "entity": "el castell",
+   "property": "sale value",
+   "value": "nobody will buy it except at stone price",
+   "when": "future",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c05p007",
+   "entity": "D. Magí (el Notari)",
+   "property": "health",
+   "value": "declining; losing weight",
+   "when": "last days",
+   "account": "story"
+  },
+  {
+   "para": "c05p008",
+   "entity": "Da. Tuyas",
+   "property": "former status",
+   "value": "was Magí's maid before the marriage",
+   "when": "before marriage",
+   "account": "D. Magí says"
+  },
+  {
+   "para": "c05p008",
+   "entity": "Da. Tuyas",
+   "property": "dowry",
+   "value": "clothes brought as dowry were gifts from Magí",
+   "when": "before marriage",
+   "account": "D. Magí says"
+  },
+  {
+   "para": "c05p008",
+   "entity": "Da. Tuyas",
+   "property": "money",
+   "value": "her money came from Magí's work",
+   "when": "past",
+   "account": "D. Magí says"
+  },
+  {
+   "para": "c05p009",
+   "entity": "D. Magí (el Notari)",
+   "property": "cause of death",
+   "value": "blood rush to the head (cop de sangs al cap)",
+   "when": "two days later",
+   "account": "story"
+  },
+  {
+   "para": "c05p009",
+   "entity": "D. Magí (el Notari)",
+   "property": "place of death",
+   "value": "died in the arms of his scribe and a neighbour",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p011",
+   "entity": "Da. Tuyas",
+   "property": "whereabouts",
+   "value": "dining calmly when the scribe came to tell her",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c05p013",
+   "entity": "Da. Tuyas",
+   "property": "recent conduct",
+   "value": "showed coldness in the last days",
+   "when": "last days",
+   "account": "story"
+  },
+  {
+   "para": "c05p019",
+   "entity": "codicil de D. Magí",
+   "property": "funeral wish",
+   "value": "pauper's funeral, wrapped in a sheet",
+   "when": "at death",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c05p019",
+   "entity": "codicil de D. Magí",
+   "property": "authorship",
+   "value": "in Magí's hand and signed by him",
+   "when": "written before death",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c05p021",
+   "entity": "D. Magí (el Notari)",
+   "property": "body",
+   "value": "dressed in black, not in a sheet",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c05p021",
+   "entity": "vestit negre",
+   "property": "owner",
+   "value": "the scribe's best suit",
+   "when": "that night",
+   "account": "Tuyas suspects"
+  },
+  {
+   "para": "c06p001",
+   "entity": "Pere de las Borjas",
+   "property": "relation to land",
+   "value": "has farmed the land for many years",
+   "when": "past",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "Pere de las Borjas",
+   "property": "past act",
+   "value": "slapped Olaguer",
+   "when": "past",
+   "account": "story"
+  },
+  {
+   "para": "c06p001",
+   "entity": "Pere de las Borjas",
+   "property": "settlement",
+   "value": "accepted the settlement proposed by the notary",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p002",
+   "entity": "l'Aloy",
+   "property": "physique",
+   "value": "hunchbacked in body and soul",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p002",
+   "entity": "l'Aloy",
+   "property": "action",
+   "value": "left La Coma",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "l'Olaguer",
+   "property": "status in La Coma",
+   "value": "now the master; Pere a subordinate",
+   "when": "since the settlement",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "l'Olaguer",
+   "property": "property",
+   "value": "obtained a new horse",
+   "when": "since the settlement",
+   "account": "story"
+  },
+  {
+   "para": "c06p003",
+   "entity": "la Tecla (wife of Pere)",
+   "property": "behaviour",
+   "value": "speaks to Olaguer as if giving orders",
+   "when": "since the settlement",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "l'Olaguer",
+   "property": "behaviour",
+   "value": "avoids trips to La Coma",
+   "when": "since the humiliation",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "l'Olaguer",
+   "property": "sale of share",
+   "value": "his share (mesada) of La Coma; no buyer even at a low price",
+   "when": "until now",
+   "account": "story"
+  },
+  {
+   "para": "c06p004",
+   "entity": "el carril",
+   "property": "effect",
+   "value": "draws wealth from Pratbell to Barcelona",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p005",
+   "entity": "fàbrica, mines and miraculous spring of Pratbell",
+   "property": "existence",
+   "value": "exist only in the imagination",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p006",
+   "entity": "magatzem de l'Olaguer (carrer de La Roca)",
+   "property": "state",
+   "value": "door closed",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p006",
+   "entity": "l'Olaguer",
+   "property": "adviser",
+   "value": "left without adviser after the Notari's death",
+   "when": "after the death",
+   "account": "story"
+  },
+  {
+   "para": "c06p006",
+   "entity": "Las Paradas and hort dels Mínims",
+   "property": "status",
+   "value": "leased out (arrendats)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "l'Olaguer",
+   "property": "castle security",
+   "value": "changed the front-door lock; cherry-tree trunk as bar; propped windows",
+   "when": "since moving in",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "l'Olaguer",
+   "property": "hoard",
+   "value": "money bags hidden in several places, moved daily",
+   "when": "since moving in",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "l'Olaguer",
+   "property": "fuel",
+   "value": "burns old furniture and D. Guillem's books",
+   "when": "since moving in",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "l'Olaguer",
+   "property": "lamp oil",
+   "value": "half a jar of rancid oil",
+   "when": "since moving in",
+   "account": "story"
+  },
+  {
+   "para": "c06p007",
+   "entity": "el castell",
+   "property": "treasure",
+   "value": "treasures must be buried in the castle",
+   "when": "since moving in",
+   "account": "l'Olaguer believes"
+  },
+  {
+   "para": "c06p007",
+   "entity": "el castell",
+   "property": "location",
+   "value": "apart from the village by a dangerous slope; rarely visited",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c06p008",
+   "entity": "el castell",
+   "property": "rumour",
+   "value": "haunted; noises and ghosts",
+   "when": "current",
+   "account": "neighbours of the lane say"
+  },
+  {
+   "para": "c06p009",
+   "entity": "el castell",
+   "property": "rent or sale",
+   "value": "Da. Tuyas can neither rent nor sell it now",
+   "when": "now",
+   "account": "Da. Tuyas says"
+  },
+  {
+   "para": "c06p010",
+   "entity": "D. Magí (el Notari)",
+   "property": "time dead",
+   "value": "three months",
+   "when": "current",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Da. Tuyas",
+   "property": "notary office income",
+   "value": "dwindling; new notary will take the manuals",
+   "when": "future",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "uncle of D. Magí",
+   "property": "behaviour",
+   "value": "threatens lawsuits",
+   "when": "current",
+   "account": "story"
+  },
+  {
+   "para": "c06p010",
+   "entity": "Da. Tuyas",
+   "property": "plan",
+   "value": "rent a flat, and move to the castle if no tenant or buyer",
+   "when": "future",
+   "account": "Da. Tuyas plans"
+  },
+  {
+   "para": "c06p010",
+   "entity": "the scribe",
+   "property": "status",
+   "value": "will not return to the office",
+   "when": "current",
+   "account": "story"
+  },
+  {
+   "para": "c06p011",
+   "entity": "l'Olaguer",
+   "property": "whereabouts",
+   "value": "at La Coma, threshing with the mule, in mid-June",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p011",
+   "entity": "l'Olaguer",
+   "property": "diet",
+   "value": "eats only vegetables, cherries and pears",
+   "when": "at La Coma",
+   "account": "story"
+  },
+  {
+   "para": "c06p011",
+   "entity": "l'Olaguer",
+   "property": "hostal",
+   "value": "does not pay the inn at La Coma",
+   "when": "at La Coma",
+   "account": "story"
+  },
+  {
+   "para": "c06p012",
+   "entity": "criada de Da. Tuyas",
+   "property": "observation",
+   "value": "saw the castle gate barred from the top of the slope",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c06p014",
+   "entity": "el castell",
+   "property": "rumour",
+   "value": "rumour of haunting is true",
+   "when": "scene",
+   "account": "l'Olaguer says"
+  },
+  {
+   "para": "c06p019",
+   "entity": "l'Olaguer",
+   "property": "intention",
+   "value": "wants to stay in the castle for ever, robbing the widow's bread",
+   "when": "scene",
+   "account": "Da. Tuyas says"
+  },
+  {
+   "para": "c06p024",
+   "entity": "rumour of castle",
+   "property": "spreading",
+   "value": "Da. Tuyas will spread it",
+   "when": "future",
+   "account": "Da. Tuyas says"
+  },
+  {
+   "para": "c06p025",
+   "entity": "el castell",
+   "property": "risk",
+   "value": "could be set on fire if left alone",
+   "when": "future",
+   "account": "l'Olaguer threatens"
+  },
+  {
+   "para": "c06p029",
+   "entity": "D. Magí (el Notari)",
+   "property": "advice",
+   "value": "told Olaguer to marry; praised Tuyas's thrift",
+   "when": "past",
+   "account": "l'Olaguer says D. Magí said"
+  },
+  {
+   "para": "c06p029",
+   "entity": "Da. Tuyas",
+   "property": "marital status",
+   "value": "was married at the time",
+   "when": "past",
+   "account": "l'Olaguer says"
+  },
+  {
+   "para": "c06p036",
+   "entity": "la gent",
+   "property": "belief",
+   "value": "believes the castle is haunted",
+   "when": "current",
+   "account": "l'Olaguer says"
+  },
+  {
+   "para": "c06p037",
+   "entity": "Da. Tuyas",
+   "property": "decision deadline",
+   "value": "seven months to think",
+   "when": "future",
+   "account": "Da. Tuyas says"
+  }
+ ]
+}
