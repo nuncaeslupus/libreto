@@ -1,0 +1,683 @@
+{
+ "details": [
+  {
+   "para": "c19p002",
+   "kind": "relation",
+   "subject": "mio suocero",
+   "attribute": "relation to narrator",
+   "value": "suocero"
+  },
+  {
+   "para": "c19p004",
+   "kind": "thing",
+   "subject": "finestre",
+   "attribute": "state",
+   "value": "senza cortine"
+  },
+  {
+   "para": "c19p004",
+   "kind": "thing",
+   "subject": "calendario",
+   "attribute": "price",
+   "value": "a prezzo ribassato"
+  },
+  {
+   "para": "c19p004",
+   "kind": "thing",
+   "subject": "cappello",
+   "attribute": "kind",
+   "value": "cappello a staio delle nozze"
+  },
+  {
+   "para": "c19p004",
+   "kind": "holder",
+   "subject": "io (avvocato Placidi)",
+   "attribute": "wears",
+   "value": "cappello a staio delle nozze"
+  },
+  {
+   "para": "c19p005",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "wife of",
+   "value": "avvocato Placidi (mia moglie)"
+  },
+  {
+   "para": "c19p005",
+   "kind": "relation",
+   "subject": "mia madre",
+   "attribute": "relation to narrator",
+   "value": "madre; buon'anima"
+  },
+  {
+   "para": "c19p008",
+   "kind": "place",
+   "subject": "avvocato Placidi",
+   "attribute": "lives in",
+   "value": "casa dell'avvocato Placidi"
+  },
+  {
+   "para": "c19p008",
+   "kind": "thing",
+   "subject": "calendario",
+   "attribute": "state",
+   "value": "segnava tempo costante"
+  },
+  {
+   "para": "c19p009",
+   "kind": "thing",
+   "subject": "orologio d'oro (Vacheron di Ginevra)",
+   "attribute": "material",
+   "value": "oro"
+  },
+  {
+   "para": "c19p009",
+   "kind": "holder",
+   "subject": "avvocato Placidi",
+   "attribute": "carries",
+   "value": "orologio nel taschino del panciotto"
+  },
+  {
+   "para": "c19p009",
+   "kind": "thing",
+   "subject": "scatolino di cartone",
+   "attribute": "material",
+   "value": "cartone, con fiocchi di bambagia dentro"
+  },
+  {
+   "para": "c19p009",
+   "kind": "holder",
+   "subject": "avvocato Placidi",
+   "attribute": "carries",
+   "value": "scatolino col suo contenuto in una tasca"
+  },
+  {
+   "para": "c19p009",
+   "kind": "habit",
+   "subject": "avvocato Placidi",
+   "attribute": "habit",
+   "value": "si abbottona per resistere in strada all'istinto di guardar l'ora"
+  },
+  {
+   "para": "c19p013",
+   "kind": "place",
+   "subject": "viottola deserta",
+   "attribute": "location",
+   "value": "dove si apriva la porticina col numero 3"
+  },
+  {
+   "para": "c19p013",
+   "kind": "thing",
+   "subject": "porticina",
+   "attribute": "number",
+   "value": "3"
+  },
+  {
+   "para": "c19p014",
+   "kind": "holder",
+   "subject": "falegname del canto",
+   "attribute": "holds",
+   "value": "pialla in mano, sull'uscio"
+  },
+  {
+   "para": "c19p015",
+   "kind": "saw",
+   "subject": "falegname",
+   "attribute": "saw",
+   "value": "vede l'avvocato Placidi: 'È lui, l'amico del numero 3'"
+  },
+  {
+   "para": "c19p019",
+   "kind": "saw",
+   "subject": "due donnette",
+   "attribute": "saw",
+   "value": "guardano dalle finestre del primo piano; falegname e calzolaio: 'È entrato!'"
+  },
+  {
+   "para": "c19p020",
+   "kind": "place",
+   "subject": "sportello",
+   "attribute": "location",
+   "value": "dove la padrona riceve il pegno"
+  },
+  {
+   "para": "c19p020",
+   "kind": "holder",
+   "subject": "padrona",
+   "attribute": "gives",
+   "value": "cinquanta lire"
+  },
+  {
+   "para": "c19p020",
+   "kind": "holder",
+   "subject": "avvocato Placidi",
+   "attribute": "receives",
+   "value": "cinquanta lire"
+  },
+  {
+   "para": "c19p020",
+   "kind": "habit",
+   "subject": "padrona",
+   "attribute": "habit",
+   "value": "annuncia la somma prima di pagare: 'Cinquanta lire!'"
+  },
+  {
+   "para": "c19p021",
+   "kind": "holder",
+   "subject": "donne",
+   "attribute": "gives",
+   "value": "un lenzuolo o tre camicie, per due lire"
+  },
+  {
+   "para": "c19p030",
+   "kind": "thing",
+   "subject": "orologio",
+   "attribute": "state",
+   "value": "non caricato la notte prima; si fermerà alle dieci"
+  },
+  {
+   "para": "c19p034",
+   "kind": "habit",
+   "subject": "avvocato Placidi",
+   "attribute": "habit",
+   "value": "riscatta l'orologio la domenica e lo impegna di nuovo il lunedì"
+  },
+  {
+   "para": "c20p002",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "lives in",
+   "value": "Musocco, presso la balia"
+  },
+  {
+   "para": "c20p003",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "son of",
+   "value": "avvocato Placidi ed Evangelina (mio figlio)"
+  },
+  {
+   "para": "c20p005",
+   "kind": "place",
+   "subject": "avvocato Placidi",
+   "attribute": "goes to",
+   "value": "Milano, tribunale e clienti"
+  },
+  {
+   "para": "c20p016",
+   "kind": "relation",
+   "subject": "Marianna",
+   "attribute": "wet nurse of",
+   "value": "Augusto (la balia)"
+  },
+  {
+   "para": "c20p016",
+   "kind": "thing",
+   "subject": "giovenca",
+   "attribute": "colour",
+   "value": "nera"
+  },
+  {
+   "para": "c20p016",
+   "kind": "place",
+   "subject": "stalla",
+   "attribute": "location",
+   "value": "stalla con la giovenca nera"
+  },
+  {
+   "para": "c20p022",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "di notte, quando ha freddo, dorme nel letto della balia"
+  },
+  {
+   "para": "c20p033",
+   "kind": "thing",
+   "subject": "guscio d'un uovo",
+   "attribute": "use",
+   "value": "scodella di Augusto"
+  },
+  {
+   "para": "c20p043",
+   "kind": "thing",
+   "subject": "vasetto di estratto di carne",
+   "attribute": "frequency",
+   "value": "spesa mensile"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "calendario",
+   "attribute": "place",
+   "value": "nel mio studiolo"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "termometro",
+   "attribute": "kind",
+   "value": "termometro Réamur"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "cortine",
+   "attribute": "colour",
+   "value": "bianche, in quasi tutte le finestre"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "gradinata di legno",
+   "attribute": "material",
+   "value": "legno inverniciato a finto rovere, come la guardaroba"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "gradinata di legno",
+   "attribute": "place",
+   "value": "in anticamera"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "geranii, rose, garofani",
+   "attribute": "place",
+   "value": "in anticamera, sopra la gradinata"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "portasigari",
+   "attribute": "place",
+   "value": "sul tavolino della sala"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "portasigari",
+   "attribute": "state",
+   "value": "sempre pieno di virginie"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "orologio a muro",
+   "attribute": "kind",
+   "value": "suona le ore e le mezz'ore"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "cannocchiale",
+   "attribute": "kind",
+   "value": "cannocchiale da teatro"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "calamaio",
+   "attribute": "material",
+   "value": "vetro"
+  },
+  {
+   "para": "c21p001",
+   "kind": "thing",
+   "subject": "candelabri",
+   "attribute": "material",
+   "value": "porcellana, due"
+  },
+  {
+   "para": "c21p001",
+   "kind": "habit",
+   "subject": "avvocato Epaminonda",
+   "attribute": "habit",
+   "value": "non fuma"
+  },
+  {
+   "para": "c21p002",
+   "kind": "thing",
+   "subject": "albo di ritratti",
+   "attribute": "place",
+   "value": "sopra il tavolino"
+  },
+  {
+   "para": "c21p002",
+   "kind": "thing",
+   "subject": "gabbia",
+   "attribute": "state",
+   "value": "porta il lutto da più d'un anno"
+  },
+  {
+   "para": "c21p002",
+   "kind": "thing",
+   "subject": "merlo",
+   "attribute": "state",
+   "value": "nuovo merlo, successore del merlo buon'anima"
+  },
+  {
+   "para": "c21p008",
+   "kind": "thing",
+   "subject": "cestello",
+   "attribute": "material",
+   "value": "carta di varii colori, con ghirlande di carta"
+  },
+  {
+   "para": "c21p008",
+   "kind": "thing",
+   "subject": "cestello",
+   "attribute": "place",
+   "value": "appeso al mezzo del soffitto del salotto"
+  },
+  {
+   "para": "c21p019",
+   "kind": "thing",
+   "subject": "lampada",
+   "attribute": "place",
+   "value": "scende dal soffitto del salotto, nel mezzo sopra il tavolino"
+  },
+  {
+   "para": "c21p019",
+   "kind": "holder",
+   "subject": "facchino",
+   "attribute": "carries",
+   "value": "lampada"
+  },
+  {
+   "para": "c21p021",
+   "kind": "thing",
+   "subject": "cestello",
+   "attribute": "place",
+   "value": "nel vano della finestra"
+  },
+  {
+   "para": "c21p026",
+   "kind": "habit",
+   "subject": "avvocato Placidi",
+   "attribute": "habit",
+   "value": "si rade la mattina"
+  },
+  {
+   "para": "c21p027",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "looks for",
+   "value": "Augusto, dai vetri, in cortile"
+  },
+  {
+   "para": "c21p040",
+   "kind": "saw",
+   "subject": "avvocato Placidi",
+   "attribute": "saw",
+   "value": "Augusto che attraversa il cortile in braccio alla balia"
+  },
+  {
+   "para": "c21p048",
+   "kind": "thing",
+   "subject": "seggiole",
+   "attribute": "state",
+   "value": "nuove, imbottite"
+  },
+  {
+   "para": "c21p050",
+   "kind": "place",
+   "subject": "fantesca",
+   "attribute": "stays",
+   "value": "in cucina"
+  },
+  {
+   "para": "c21p054",
+   "kind": "thing",
+   "subject": "specchi",
+   "attribute": "number",
+   "value": "tre, compreso quello della barba"
+  },
+  {
+   "para": "c21p058",
+   "kind": "thing",
+   "subject": "scodellino",
+   "attribute": "holder",
+   "value": "Evangelina, dalla cucina"
+  },
+  {
+   "para": "c21p061",
+   "kind": "thing",
+   "subject": "camicino",
+   "attribute": "holder",
+   "value": "Augusto, indosso"
+  },
+  {
+   "para": "c22p002",
+   "kind": "thing",
+   "subject": "berretto",
+   "attribute": "holder",
+   "value": "Giuseppe, in una mano"
+  },
+  {
+   "para": "c22p014",
+   "kind": "place",
+   "subject": "via maestra",
+   "attribute": "location",
+   "value": "polverosa, nella pianura lombarda"
+  },
+  {
+   "para": "c22p016",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "allunga tutte e due le mani per l'uva"
+  },
+  {
+   "para": "c22p029",
+   "kind": "thing",
+   "subject": "viole",
+   "attribute": "holder",
+   "value": "Augusto, un mazzolino in ogni mano"
+  },
+  {
+   "para": "c22p030",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "dorme un sonnellino di un'ora nella culla"
+  },
+  {
+   "para": "c22p030",
+   "kind": "thing",
+   "subject": "culla",
+   "attribute": "place",
+   "value": "nella culla, dove dorme Augusto"
+  },
+  {
+   "para": "c22p032",
+   "kind": "thing",
+   "subject": "cappello",
+   "attribute": "use",
+   "value": "Giuseppe si asciuga le lagrime con l'ala del cappello"
+  },
+  {
+   "para": "c22p032",
+   "kind": "holder",
+   "subject": "Giuseppe",
+   "attribute": "holds",
+   "value": "cappello"
+  },
+  {
+   "para": "c22p049",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "lived in",
+   "value": "camerone enorme, in cui aveva passato tutta la sua esistenza"
+  },
+  {
+   "para": "c22p058",
+   "kind": "saw",
+   "subject": "vicino di casa",
+   "attribute": "overhears",
+   "value": "il pianto di Augusto attraverso la parete"
+  },
+  {
+   "para": "c22p064",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "fa le bizze al momento di andare a letto"
+  },
+  {
+   "para": "c22p065",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "allunga la mano per afferrare la barba del babbo"
+  },
+  {
+   "para": "c22p065",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "sta ritto senza cadere, appoggiato a una seggiola"
+  },
+  {
+   "para": "c22p065",
+   "kind": "thing",
+   "subject": "bubbolino",
+   "attribute": "kind",
+   "value": "bubbolino coi sonagli"
+  },
+  {
+   "para": "c22p065",
+   "kind": "holder",
+   "subject": "Augusto",
+   "attribute": "holds",
+   "value": "bubbolino coi sonagli"
+  },
+  {
+   "para": "c23p002",
+   "kind": "relation",
+   "subject": "Giuseppe",
+   "attribute": "husband of",
+   "value": "Marianna (la balia)"
+  },
+  {
+   "para": "c23p002",
+   "kind": "place",
+   "subject": "Marianna",
+   "attribute": "comes from",
+   "value": "Musocco"
+  },
+  {
+   "para": "c23p008",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "non piangeva da due notti (il narratore lo nega)"
+  },
+  {
+   "para": "c23p008",
+   "kind": "saw",
+   "subject": "Augusto",
+   "attribute": "told",
+   "value": "ha pianto anche ieri (affermazione del narratore)"
+  },
+  {
+   "para": "c23p016",
+   "kind": "thing",
+   "subject": "vestitino",
+   "attribute": "colour",
+   "value": "azzurro"
+  },
+  {
+   "para": "c23p016",
+   "kind": "holder",
+   "subject": "Augusto",
+   "attribute": "wears",
+   "value": "vestitino azzurro"
+  },
+  {
+   "para": "c23p029",
+   "kind": "thing",
+   "subject": "buco della serratura",
+   "attribute": "place",
+   "value": "uscio tra cucina e salotto"
+  },
+  {
+   "para": "c23p029",
+   "kind": "place",
+   "subject": "Marianna",
+   "attribute": "stays",
+   "value": "in cucina, dietro l'uscio"
+  },
+  {
+   "para": "c23p029",
+   "kind": "place",
+   "subject": "Evangelina",
+   "attribute": "stays",
+   "value": "in salotto, con Augusto"
+  },
+  {
+   "para": "c23p035",
+   "kind": "saw",
+   "subject": "Marianna",
+   "attribute": "saw",
+   "value": "Augusto dal buco della serratura"
+  },
+  {
+   "para": "c23p037",
+   "kind": "saw",
+   "subject": "Giuseppe",
+   "attribute": "saw",
+   "value": "Augusto dal buco della serratura"
+  },
+  {
+   "para": "c23p045",
+   "kind": "thing",
+   "subject": "sedia",
+   "attribute": "place",
+   "value": "accanto ad Augusto, a cui si appoggia"
+  },
+  {
+   "para": "c23p052",
+   "kind": "saw",
+   "subject": "Augusto",
+   "attribute": "told",
+   "value": "C'è qua anche il babbo"
+  },
+  {
+   "para": "c24p001",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "promette di studiare e di essere uno dei primi della scuola"
+  },
+  {
+   "para": "c24p003",
+   "kind": "relation",
+   "subject": "Panseri",
+   "attribute": "rival of",
+   "value": "Augusto a scuola, 'troppo forte'"
+  },
+  {
+   "para": "c24p005",
+   "kind": "place",
+   "subject": "scuole comunali",
+   "attribute": "location",
+   "value": "Milano"
+  },
+  {
+   "para": "c24p006",
+   "kind": "thing",
+   "subject": "panche",
+   "attribute": "place",
+   "value": "della scuola"
+  },
+  {
+   "para": "c24p006",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "immaginato curvo per lunghe ore sopra una lezione"
+  }
+ ]
+}

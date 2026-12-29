@@ -1,0 +1,543 @@
+{
+ "details": [
+  {
+   "para": "c25p001",
+   "kind": "thing",
+   "subject": "libri nuovi",
+   "attribute": "quantity",
+   "value": "un'infinità"
+  },
+  {
+   "para": "c25p001",
+   "kind": "thing",
+   "subject": "libri nuovi",
+   "attribute": "size",
+   "value": "grossi abbastanza"
+  },
+  {
+   "para": "c25p003",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "wife of",
+   "value": "narratore (mia moglie)"
+  },
+  {
+   "para": "c25p003",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "son of",
+   "value": "narratore (mio figlio)"
+  },
+  {
+   "para": "c25p004",
+   "kind": "thing",
+   "subject": "Compendio di Storia",
+   "attribute": "number",
+   "value": "uno"
+  },
+  {
+   "para": "c25p004",
+   "kind": "thing",
+   "subject": "Aritmetica",
+   "attribute": "number",
+   "value": "due"
+  },
+  {
+   "para": "c25p004",
+   "kind": "thing",
+   "subject": "Diritti e i doveri del cittadino",
+   "attribute": "number",
+   "value": "tre"
+  },
+  {
+   "para": "c25p008",
+   "kind": "thing",
+   "subject": "Grammatichetta",
+   "attribute": "state",
+   "value": "irriconoscibile; occhi e orecchi disegnati in ogni pagina"
+  },
+  {
+   "para": "c25p008",
+   "kind": "thing",
+   "subject": "Grammatichetta",
+   "attribute": "lives in",
+   "value": "cassetto (ma non più)"
+  },
+  {
+   "para": "c25p008",
+   "kind": "thing",
+   "subject": "Aritmetica",
+   "attribute": "state",
+   "value": "non stava meglio"
+  },
+  {
+   "para": "c25p008",
+   "kind": "thing",
+   "subject": "i due libriccini",
+   "attribute": "lives in",
+   "value": "cassetto (riposti da Evangelina)"
+  },
+  {
+   "para": "c25p010",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "liscia con amore la coperta dei libri"
+  },
+  {
+   "para": "c25p016",
+   "kind": "thing",
+   "subject": "libri nuovi",
+   "attribute": "holder",
+   "value": "Augusto, tutti in un fascio, a braccetto"
+  },
+  {
+   "para": "c25p018",
+   "kind": "thing",
+   "subject": "nuova Grammatica",
+   "attribute": "state",
+   "value": "novissima"
+  },
+  {
+   "para": "c25p018",
+   "kind": "thing",
+   "subject": "nuova Grammatica",
+   "attribute": "holder",
+   "value": "braccio di Augusto, poi caduta sul pianerottolo"
+  },
+  {
+   "para": "c25p019",
+   "kind": "place",
+   "subject": "pianerottolo di casa",
+   "attribute": "state",
+   "value": "pulito"
+  },
+  {
+   "para": "c25p019",
+   "kind": "thing",
+   "subject": "copertina della Grammatica",
+   "attribute": "colour",
+   "value": "azzurro"
+  },
+  {
+   "para": "c25p019",
+   "kind": "thing",
+   "subject": "copertina della Grammatica",
+   "attribute": "state",
+   "value": "immacolata"
+  },
+  {
+   "para": "c25p030",
+   "kind": "saw",
+   "subject": "Augusto",
+   "attribute": "heard",
+   "value": "la frase sull'amore delle coperte dei libri"
+  },
+  {
+   "para": "c25p039",
+   "kind": "thing",
+   "subject": "vocabolario",
+   "attribute": "state",
+   "value": "legato"
+  },
+  {
+   "para": "c25p039",
+   "kind": "thing",
+   "subject": "vocabolario",
+   "attribute": "size",
+   "value": "più grosso"
+  },
+  {
+   "para": "c26p001",
+   "kind": "relation",
+   "subject": "Laura",
+   "attribute": "sister of",
+   "value": "Augusto"
+  },
+  {
+   "para": "c26p001",
+   "kind": "thing",
+   "subject": "Laura",
+   "attribute": "height",
+   "value": "alta due spanne"
+  },
+  {
+   "para": "c26p001",
+   "kind": "habit",
+   "subject": "Laura",
+   "attribute": "reads",
+   "value": "non sa ancora leggere"
+  },
+  {
+   "para": "c26p002",
+   "kind": "thing",
+   "subject": "libro d'Augusto",
+   "attribute": "lives in",
+   "value": "tavola"
+  },
+  {
+   "para": "c26p003",
+   "kind": "thing",
+   "subject": "Compendio di Storia",
+   "attribute": "lives in",
+   "value": "tavolino"
+  },
+  {
+   "para": "c26p003",
+   "kind": "thing",
+   "subject": "tappeto",
+   "attribute": "state",
+   "value": "tirato da Laura, travolge il Compendio di Storia"
+  },
+  {
+   "para": "c26p003",
+   "kind": "thing",
+   "subject": "Compendio di Storia",
+   "attribute": "holder",
+   "value": "Laura, poi sulle ginocchia del babbo"
+  },
+  {
+   "para": "c26p003",
+   "kind": "saw",
+   "subject": "babbo (narratore)",
+   "attribute": "saw",
+   "value": "ha visto ogni cosa e rideva"
+  },
+  {
+   "para": "c26p005",
+   "kind": "thing",
+   "subject": "Compendio di Storia",
+   "attribute": "owner",
+   "value": "Augusto (suo fratello)"
+  },
+  {
+   "para": "c27p001",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "comes from",
+   "value": "scuola"
+  },
+  {
+   "para": "c27p035",
+   "kind": "relation",
+   "subject": "Ester",
+   "attribute": "uncle",
+   "value": "Mardocheo"
+  },
+  {
+   "para": "c27p035",
+   "kind": "relation",
+   "subject": "Ester",
+   "attribute": "wife of",
+   "value": "Dario"
+  },
+  {
+   "para": "c27p035",
+   "kind": "relation",
+   "subject": "Ester",
+   "attribute": "parents",
+   "value": "orfana"
+  },
+  {
+   "para": "c27p042",
+   "kind": "thing",
+   "subject": "grosso volume di Pandette",
+   "attribute": "size",
+   "value": "grosso"
+  },
+  {
+   "para": "c27p042",
+   "kind": "thing",
+   "subject": "grosso volume di Pandette",
+   "attribute": "holder",
+   "value": "narratore"
+  },
+  {
+   "para": "c28p001",
+   "kind": "thing",
+   "subject": "Pandette",
+   "attribute": "lives in",
+   "value": "davanti agli occhi"
+  },
+  {
+   "para": "c28p017",
+   "kind": "thing",
+   "subject": "zaino",
+   "attribute": "holder",
+   "value": "Augusto, ad armacollo"
+  },
+  {
+   "para": "c28p017",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "goes to",
+   "value": "scuola"
+  },
+  {
+   "para": "c28p018",
+   "kind": "thing",
+   "subject": "zaino",
+   "attribute": "size",
+   "value": "enorme"
+  },
+  {
+   "para": "c28p018",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "dà un bacio al padre prima di andare a scuola, con lo zaino"
+  },
+  {
+   "para": "c28p020",
+   "kind": "saw",
+   "subject": "spaccalegna",
+   "attribute": "told by Augusto",
+   "value": "che il babbo era più forte di lui"
+  },
+  {
+   "para": "c28p021",
+   "kind": "thing",
+   "subject": "libreria",
+   "attribute": "parts",
+   "value": "palchetti"
+  },
+  {
+   "para": "c28p026",
+   "kind": "thing",
+   "subject": "storia antica",
+   "attribute": "holder",
+   "value": "narratore, presa dalla libreria"
+  },
+  {
+   "para": "c28p038",
+   "kind": "place",
+   "subject": "narratore",
+   "attribute": "goes to",
+   "value": "tribunale"
+  },
+  {
+   "para": "c29p001",
+   "kind": "habit",
+   "subject": "narratore",
+   "attribute": "habit",
+   "value": "studia ogni sera mezz'ora"
+  },
+  {
+   "para": "c29p004",
+   "kind": "thing",
+   "subject": "libriccini (geografia, storia sacra, aritmetica)",
+   "attribute": "number",
+   "value": "tre"
+  },
+  {
+   "para": "c29p004",
+   "kind": "thing",
+   "subject": "libriccini (geografia, storia sacra, aritmetica)",
+   "attribute": "size",
+   "value": "poche pagine"
+  },
+  {
+   "para": "c29p008",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "risponde «L'ha detto il maestro!» alle correzioni del padre"
+  },
+  {
+   "para": "c30p008",
+   "kind": "thing",
+   "subject": "stanza del problema",
+   "attribute": "shape",
+   "value": "trapezoidale"
+  },
+  {
+   "para": "c30p013",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "goes to",
+   "value": "cortile"
+  },
+  {
+   "para": "c30p014",
+   "kind": "thing",
+   "subject": "comparsa",
+   "attribute": "lives in",
+   "value": "scrivania del narratore"
+  },
+  {
+   "para": "c30p014",
+   "kind": "thing",
+   "subject": "geometria piana",
+   "attribute": "holder",
+   "value": "narratore"
+  },
+  {
+   "para": "c30p014",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "saw",
+   "value": "guarda il narratore che rifà i calcoli"
+  },
+  {
+   "para": "c30p017",
+   "kind": "saw",
+   "subject": "Augusto",
+   "attribute": "saw",
+   "value": "trova il problema risolto"
+  },
+  {
+   "para": "c30p018",
+   "kind": "place",
+   "subject": "narratore",
+   "attribute": "goes to",
+   "value": "studio"
+  },
+  {
+   "para": "c30p019",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "goes to",
+   "value": "cucina"
+  },
+  {
+   "para": "c30p022",
+   "kind": "thing",
+   "subject": "mattoni",
+   "attribute": "number",
+   "value": "doveva dare 4526; ne dà 3916"
+  },
+  {
+   "para": "c30p024",
+   "kind": "thing",
+   "subject": "codice di procedura",
+   "attribute": "holder",
+   "value": "Laurina, arrampicata sulla poltrona"
+  },
+  {
+   "para": "c30p029",
+   "kind": "place",
+   "subject": "Ermenegildo ed Ermenegilda",
+   "attribute": "scene",
+   "value": "a tavola, alle frutta; aspettano il caffè"
+  },
+  {
+   "para": "c30p034",
+   "kind": "place",
+   "subject": "Ermenegilda",
+   "attribute": "comes from",
+   "value": "bottega della guantaia, sul Corso"
+  },
+  {
+   "para": "c30p039",
+   "kind": "place",
+   "subject": "Ermenegildo",
+   "attribute": "travels to",
+   "value": "un paese ignoto"
+  },
+  {
+   "para": "c30p047",
+   "kind": "place",
+   "subject": "Santi",
+   "attribute": "visits",
+   "value": "casa di Ermenegildo, a desinare"
+  },
+  {
+   "para": "c30p056",
+   "kind": "relation",
+   "subject": "Santi",
+   "attribute": "friend of",
+   "value": "amico di casa (di Ermenegildo)"
+  },
+  {
+   "para": "c30p062",
+   "kind": "habit",
+   "subject": "Ermenegildo ed Ermenegilda",
+   "attribute": "habit",
+   "value": "passeggiata dopo il desinare"
+  },
+  {
+   "para": "c30p062",
+   "kind": "saw",
+   "subject": "Ermenegilda",
+   "attribute": "absent",
+   "value": "rimasta a casa (quel mercoledì pioveva)"
+  },
+  {
+   "para": "c30p063",
+   "kind": "place",
+   "subject": "Santi",
+   "attribute": "takes",
+   "value": "treno delle undici e venti"
+  },
+  {
+   "para": "c30p066",
+   "kind": "habit",
+   "subject": "Santi",
+   "attribute": "habit",
+   "value": "dopo il desinare torna al suo studiolo a leggere e scrivere accanto al fuoco"
+  },
+  {
+   "para": "c30p086",
+   "kind": "habit",
+   "subject": "pittore Vaghi",
+   "attribute": "habit",
+   "value": "dice che gli uomini di scienze, arti o lettere non dovrebbero prender moglie"
+  },
+  {
+   "para": "c30p103",
+   "kind": "habit",
+   "subject": "Santi",
+   "attribute": "habit",
+   "value": "riceve lettere da una lontana amica"
+  },
+  {
+   "para": "c30p111",
+   "kind": "thing",
+   "subject": "lettere",
+   "attribute": "delivery",
+   "value": "recapito segreto"
+  },
+  {
+   "para": "c30p144",
+   "kind": "thing",
+   "subject": "foglio",
+   "attribute": "holder",
+   "value": "tasche di Ermenegilda, poi al marito"
+  },
+  {
+   "para": "c30p149",
+   "kind": "thing",
+   "subject": "foglio",
+   "attribute": "holder",
+   "value": "Ermenegildo: «questo foglio mi appartiene»"
+  },
+  {
+   "para": "c30p150",
+   "kind": "thing",
+   "subject": "cappellino di paglia di Firenze",
+   "attribute": "material",
+   "value": "paglia di Firenze"
+  },
+  {
+   "para": "c30p150",
+   "kind": "thing",
+   "subject": "cappellino di paglia di Firenze",
+   "attribute": "trim",
+   "value": "piume, nastri, blonde, fiori"
+  },
+  {
+   "para": "c30p150",
+   "kind": "thing",
+   "subject": "cappellino di paglia di Firenze",
+   "attribute": "state",
+   "value": "non ancora saldato"
+  },
+  {
+   "para": "c30p150",
+   "kind": "thing",
+   "subject": "cappellino di paglia di Firenze",
+   "attribute": "price",
+   "value": "costava meno di nulla"
+  }
+ ]
+}

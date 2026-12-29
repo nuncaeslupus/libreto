@@ -952,3 +952,39 @@ The voice gain holds (smaller: 5 → 6), and the loop reads less with the sample
 other losses are omitted examples (a stall in a summary chapter, a recurring image), the
 same kind as on the French book.
 
+## Detail layer: objects, habits, places, small ties (2026-12-29)
+
+The misses left after round 8 were small physical facts: a desk's wood, a window kept open
+or shut, a villa's town, who held an object, a husband's name. `detail-step.md` (small
+model, 6 chapters per call) lists every such detail as a row `para | kind | subject |
+attribute | value` (kinds: thing, holder, place, habit, relation, saw). `details.py` (code)
+sorts the rows so rows about the same thing or person sit together (`WORK/details.md`) and
+cuts the groups that span 2+ chapters into ~15k-char files (`details-multi-N.md`). A strong
+model then judges the whole table once (`detail-judge-step.md`) and each group file
+(`+ detail-judge-groups.md`).
+
+Cost per book (~80-100k words): 12-13 small-model calls, then 1 + 3 strong calls on
+70-85k chars. Rows: 971 (German), 1,159 (Dutch), 1,064 (Italian).
+
+| Book | Both sides of a seed in the rows | Seeds found, details only | Before (full path) | Full path + details |
+|--|--|--|--|--|
+| German (run 16), not held out | 18/20 | 14/20, whole table only | 16/20 | 19/20 |
+| Dutch (run 17), not held out | — | 10/20, whole table only | 14/20 | 16/20 |
+| Italian (run 18, new, held out) | 16/20 | 11/20, 2 of 3 traps flagged as unsure | not run | — |
+
+Not held out: the German and Dutch misses were known when `detail-step.md` was written,
+and its examples (open/closed, kind of picture) echo two of them. Run 18 is a new book
+(Farina, *Mio figlio!*, 1881, GITenberg 64810, 82k words, 70 chapters) with 20 seeds and 3
+traps planted by an examiner who did not know the tool (`run18/examiner-call.txt`); the
+detail prompts were fixed before it. One group-pass example list written after looking at
+run 18's misses was thrown away; the scored run uses the neutral wording now in
+`detail-judge-groups.md` (`run18/score.json`).
+
+Run 18 by kind: object 2/3, habit 2/3, place 2/3, knowledge 1/3, event 1/2, minor names
+1/2, numbers 1/3, kinship 1/1. The rows held both sides of 16 seeds, so the loss is in the
+comparison: the two judge passes vary (the same prompt found 9, 10 and 12 seeds on three
+runs) and their union is better than either. Of the 9 other flags, several are
+inconsistencies already in the original (`run18/examiner-notes.md`: smoking, rooms,
+ages). Knowledge ("who saw what") stays the weakest kind: a row says who saw something,
+but not who was absent, so the judge cannot tell.
+

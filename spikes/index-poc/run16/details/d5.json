@@ -1,0 +1,795 @@
+{
+ "details": [
+  {
+   "para": "c25p001",
+   "kind": "habit",
+   "subject": "Julie und Peter",
+   "attribute": "zusammen",
+   "value": "täglich beisammen"
+  },
+  {
+   "para": "c25p002",
+   "kind": "thing",
+   "subject": "Peters Bilder",
+   "attribute": "colour",
+   "value": "zu blaß"
+  },
+  {
+   "para": "c25p004",
+   "kind": "thing",
+   "subject": "Peters Kamin",
+   "attribute": "material",
+   "value": "Backstein"
+  },
+  {
+   "para": "c25p004",
+   "kind": "thing",
+   "subject": "Peters Kamin",
+   "attribute": "size",
+   "value": "geräumig"
+  },
+  {
+   "para": "c25p004",
+   "kind": "place",
+   "subject": "Julie",
+   "attribute": "besucht",
+   "value": "Peter Owens Wohnung, meist am dämmernden Nachmittag"
+  },
+  {
+   "para": "c25p004",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "sitzt am Kamin",
+   "value": "sieht zu, wie er den Tee macht"
+  },
+  {
+   "para": "c25p004",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "besucht Peter",
+   "value": "nicht jeden Tag"
+  },
+  {
+   "para": "c25p006",
+   "kind": "thing",
+   "subject": "Julies Haarnadel",
+   "attribute": "location",
+   "value": "im Halsausschnitt des Kleides gefallen"
+  },
+  {
+   "para": "c25p016",
+   "kind": "holder",
+   "subject": "Julie",
+   "attribute": "hält",
+   "value": "eine Lithographie an ihre kurzsichtigen Augen"
+  },
+  {
+   "para": "c25p016",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "Sehvermögen",
+   "value": "kurzsichtig"
+  },
+  {
+   "para": "c25p019",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "Sehvermögen",
+   "value": "kurzsichtig; Peter stützt sie bei jedem Straßenübergang"
+  },
+  {
+   "para": "c25p020",
+   "kind": "place",
+   "subject": "Peters Schlafzimmer",
+   "attribute": "Lage",
+   "value": "hinter einem Vorhang"
+  },
+  {
+   "para": "c25p020",
+   "kind": "thing",
+   "subject": "Vorhang",
+   "attribute": "location",
+   "value": "vor Peters Schlafzimmer"
+  },
+  {
+   "para": "c25p028",
+   "kind": "thing",
+   "subject": "Peters Bett",
+   "attribute": "state",
+   "value": "Decke ein bißchen zurückgeschlagen"
+  },
+  {
+   "para": "c25p036",
+   "kind": "place",
+   "subject": "Julie und Peter",
+   "attribute": "gehen durch",
+   "value": "den Tiergarten"
+  },
+  {
+   "para": "c25p036",
+   "kind": "saw",
+   "subject": "Stockmanns",
+   "attribute": "würden sehen",
+   "value": "Julie mit Peter zusammen (Entsetzen)"
+  },
+  {
+   "para": "c25p036",
+   "kind": "relation",
+   "subject": "Peter Owen",
+   "attribute": "Mutter",
+   "value": "seine Mutter (zu Hause)"
+  },
+  {
+   "para": "c26p001",
+   "kind": "holder",
+   "subject": "Brief von Professor Stockmann",
+   "attribute": "holder",
+   "value": "Julie, kurz vor Weihnachten"
+  },
+  {
+   "para": "c26p001",
+   "kind": "saw",
+   "subject": "Professor Stockmann",
+   "attribute": "schreibt an",
+   "value": "Julie"
+  },
+  {
+   "para": "c26p002",
+   "kind": "place",
+   "subject": "Julie",
+   "attribute": "geht zu",
+   "value": "Professor Stockmann am 23. Dezember"
+  },
+  {
+   "para": "c26p002",
+   "kind": "thing",
+   "subject": "Tannenbäume",
+   "attribute": "location",
+   "value": "auf der breiten Straße"
+  },
+  {
+   "para": "c26p003",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "Weihnachten",
+   "value": "bleibt hier, fährt nicht nach Hause"
+  },
+  {
+   "para": "c26p003",
+   "kind": "saw",
+   "subject": "Agnes Elisabeth",
+   "attribute": "abwesend",
+   "value": "Weihnachten ganz allein"
+  },
+  {
+   "para": "c26p003",
+   "kind": "holder",
+   "subject": "Bild und Bücher",
+   "attribute": "holder",
+   "value": "von Agnes Elisabeth an Julie geschickt"
+  },
+  {
+   "para": "c26p004",
+   "kind": "thing",
+   "subject": "Kostüm der Fräulein Grünhagen",
+   "attribute": "colour",
+   "value": "passt nicht zum Blau des Hutes"
+  },
+  {
+   "para": "c26p004",
+   "kind": "thing",
+   "subject": "Hut der Fräulein Grünhagen",
+   "attribute": "colour",
+   "value": "Blau"
+  },
+  {
+   "para": "c26p005",
+   "kind": "relation",
+   "subject": "Heinrich Craner",
+   "attribute": "Braut",
+   "value": "Fräulein Grünhagen"
+  },
+  {
+   "para": "c26p005",
+   "kind": "place",
+   "subject": "Heinrich Craner",
+   "attribute": "geht wieder nach",
+   "value": "Südafrika (ungewiß)"
+  },
+  {
+   "para": "c26p009",
+   "kind": "place",
+   "subject": "Heinrich Craner und Fräulein Grünhagen",
+   "attribute": "reisen nach",
+   "value": "Norwegen, nach der Hochzeit im Mai"
+  },
+  {
+   "para": "c26p015",
+   "kind": "relation",
+   "subject": "Fräulein Grünhagen",
+   "attribute": "Eltern",
+   "value": "ihre Eltern"
+  },
+  {
+   "para": "c26p016",
+   "kind": "place",
+   "subject": "Stockmanns Haus",
+   "attribute": "lage",
+   "value": "Rankestraße"
+  },
+  {
+   "para": "c26p017",
+   "kind": "relation",
+   "subject": "Martha",
+   "attribute": "Vater",
+   "value": "Professor Stockmann"
+  },
+  {
+   "para": "c26p018",
+   "kind": "place",
+   "subject": "Professor Stockmann",
+   "attribute": "ist in",
+   "value": "seinem Studierzimmer"
+  },
+  {
+   "para": "c26p020",
+   "kind": "thing",
+   "subject": "Studierzimmer",
+   "attribute": "smell",
+   "value": "Plüsch und kalte Zigarrenasche"
+  },
+  {
+   "para": "c26p020",
+   "kind": "thing",
+   "subject": "Studierzimmer",
+   "attribute": "air",
+   "value": "trocken"
+  },
+  {
+   "para": "c26p021",
+   "kind": "place",
+   "subject": "Professor Stockmann",
+   "attribute": "sitzt am",
+   "value": "Schreibtisch"
+  },
+  {
+   "para": "c26p023",
+   "kind": "holder",
+   "subject": "Professor Stockmann",
+   "attribute": "schiebt zu",
+   "value": "Julie einen Sessel"
+  },
+  {
+   "para": "c26p024",
+   "kind": "thing",
+   "subject": "Alpenveilchen",
+   "attribute": "colour",
+   "value": "rosa"
+  },
+  {
+   "para": "c26p024",
+   "kind": "thing",
+   "subject": "Alpenveilchen",
+   "attribute": "location",
+   "value": "hinter den gelblichen Stores"
+  },
+  {
+   "para": "c26p024",
+   "kind": "thing",
+   "subject": "Stores",
+   "attribute": "colour",
+   "value": "gelblich"
+  },
+  {
+   "para": "c26p026",
+   "kind": "relation",
+   "subject": "Professor Stockmann",
+   "attribute": "Ehefrau",
+   "value": "seit vielen Jahren verstorben"
+  },
+  {
+   "para": "c26p026",
+   "kind": "place",
+   "subject": "Julies Tante",
+   "attribute": "weilt",
+   "value": "im Süden, angegriffene Gesundheit"
+  },
+  {
+   "para": "c26p028",
+   "kind": "relation",
+   "subject": "Professor Stockmann",
+   "attribute": "Freund",
+   "value": "Julies seligen Vater"
+  },
+  {
+   "para": "c26p030",
+   "kind": "relation",
+   "subject": "Johannes Stockmann",
+   "attribute": "Sohn",
+   "value": "von Professor Stockmann"
+  },
+  {
+   "para": "c26p030",
+   "kind": "habit",
+   "subject": "Johannes Stockmann",
+   "attribute": "lebte",
+   "value": "still und treu nur seiner Arbeit"
+  },
+  {
+   "para": "c26p030",
+   "kind": "saw",
+   "subject": "Professor Stockmann",
+   "attribute": "weiß",
+   "value": "von Johannes' Liebe zu Julie"
+  },
+  {
+   "para": "c26p050",
+   "kind": "thing",
+   "subject": "Schirm",
+   "attribute": "location",
+   "value": "im Ständer"
+  },
+  {
+   "para": "c26p054",
+   "kind": "holder",
+   "subject": "Thea Allenbach",
+   "attribute": "trägt",
+   "value": "eine Reisetasche und zwei Pappschachteln"
+  },
+  {
+   "para": "c26p054",
+   "kind": "place",
+   "subject": "Pension",
+   "attribute": "lage",
+   "value": "am Savignyplatz"
+  },
+  {
+   "para": "c26p054",
+   "kind": "thing",
+   "subject": "Liecke",
+   "attribute": "holder",
+   "value": "Schleier vor dem Spiegel"
+  },
+  {
+   "para": "c26p055",
+   "kind": "thing",
+   "subject": "Theosophie (Buch)",
+   "attribute": "holder",
+   "value": "Thea (vergessen)"
+  },
+  {
+   "para": "c26p056",
+   "kind": "thing",
+   "subject": "Gummischuhe",
+   "attribute": "holder",
+   "value": "Liecke sucht sie"
+  },
+  {
+   "para": "c26p057",
+   "kind": "thing",
+   "subject": "kleiner Weihnachtsbaum (Fräulein Meusel)",
+   "attribute": "state",
+   "value": "schon angesteckt"
+  },
+  {
+   "para": "c26p063",
+   "kind": "thing",
+   "subject": "Peter Owen",
+   "attribute": "Haar",
+   "value": "blond"
+  },
+  {
+   "para": "c26p064",
+   "kind": "place",
+   "subject": "Julies Zimmer",
+   "attribute": "light",
+   "value": "dunkel, nur Straßenlichter an der Decke"
+  },
+  {
+   "para": "c26p066",
+   "kind": "place",
+   "subject": "Johannes Stockmann",
+   "attribute": "wohnt bei",
+   "value": "dem Vater"
+  },
+  {
+   "para": "c26p066",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "besucht",
+   "value": "oft bei Stockmanns, fast freundschaftlich mit Johannes"
+  },
+  {
+   "para": "c26p067",
+   "kind": "holder",
+   "subject": "Brief von Johannes Stockmann",
+   "attribute": "holder",
+   "value": "von dem Mädchen an Julie abgegeben"
+  },
+  {
+   "para": "c26p068",
+   "kind": "thing",
+   "subject": "Lampe",
+   "attribute": "holder",
+   "value": "das Mädchen bringt die Lampe"
+  },
+  {
+   "para": "c26p075",
+   "kind": "thing",
+   "subject": "Johannes Stockmanns Brief",
+   "attribute": "state",
+   "value": "zerrissen"
+  },
+  {
+   "para": "c27p002",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "besucht Peter",
+   "value": "schon oft"
+  },
+  {
+   "para": "c27p005",
+   "kind": "holder",
+   "subject": "Weihnachtspakete",
+   "attribute": "holder",
+   "value": "Julie, zwei Pakete"
+  },
+  {
+   "para": "c27p006",
+   "kind": "thing",
+   "subject": "Nelken und Veilchen",
+   "attribute": "holder",
+   "value": "von Evelyn an Julie"
+  },
+  {
+   "para": "c27p006",
+   "kind": "thing",
+   "subject": "Schreibmappe",
+   "attribute": "colour",
+   "value": "rot"
+  },
+  {
+   "para": "c27p006",
+   "kind": "thing",
+   "subject": "Schreibmappe",
+   "attribute": "material",
+   "value": "Juchten"
+  },
+  {
+   "para": "c27p006",
+   "kind": "holder",
+   "subject": "Schreibmappe",
+   "attribute": "holder",
+   "value": "von Marianne an Julie"
+  },
+  {
+   "para": "c27p006",
+   "kind": "thing",
+   "subject": "Bernsteinkette",
+   "attribute": "material",
+   "value": "Bernstein"
+  },
+  {
+   "para": "c27p006",
+   "kind": "holder",
+   "subject": "Bernsteinkette",
+   "attribute": "holder",
+   "value": "von Agnes Elisabeth an Julie"
+  },
+  {
+   "para": "c27p006",
+   "kind": "relation",
+   "subject": "Julie",
+   "attribute": "Schwestern",
+   "value": "Agnes Elisabeth, Marianne, Evelyn"
+  },
+  {
+   "para": "c27p006",
+   "kind": "saw",
+   "subject": "Schwestern",
+   "attribute": "abwesend",
+   "value": "weit entfernt"
+  },
+  {
+   "para": "c27p009",
+   "kind": "holder",
+   "subject": "Strauß Veilchen (Evelyn)",
+   "attribute": "holder",
+   "value": "Julie nimmt ihn mit"
+  },
+  {
+   "para": "c27p009",
+   "kind": "place",
+   "subject": "Julie",
+   "attribute": "soll sein bei",
+   "value": "Peter um fünf Uhr"
+  },
+  {
+   "para": "c27p011",
+   "kind": "place",
+   "subject": "Peter Owens Haus",
+   "attribute": "ankunft",
+   "value": "Julie kommt davor an"
+  },
+  {
+   "para": "c27p015",
+   "kind": "thing",
+   "subject": "Mahagonisessel",
+   "attribute": "material",
+   "value": "Mahagoni"
+  },
+  {
+   "para": "c27p015",
+   "kind": "holder",
+   "subject": "Peter Owen",
+   "attribute": "sitzt in",
+   "value": "Mahagonisessel"
+  },
+  {
+   "para": "c27p015",
+   "kind": "thing",
+   "subject": "zwei Messingleuchter",
+   "attribute": "material",
+   "value": "Messing"
+  },
+  {
+   "para": "c27p015",
+   "kind": "thing",
+   "subject": "zwei Messingleuchter",
+   "attribute": "location",
+   "value": "auf dem Schreibtisch"
+  },
+  {
+   "para": "c27p015",
+   "kind": "thing",
+   "subject": "dicke Wachskerzen",
+   "attribute": "state",
+   "value": "brennen still herunter"
+  },
+  {
+   "para": "c27p015",
+   "kind": "thing",
+   "subject": "Tee",
+   "attribute": "state",
+   "value": "kalt geworden"
+  },
+  {
+   "para": "c27p015",
+   "kind": "holder",
+   "subject": "Peter Owen",
+   "attribute": "bereitete",
+   "value": "Tee vor zwei Stunden, trank nichts"
+  },
+  {
+   "para": "c27p022",
+   "kind": "habit",
+   "subject": "Peter Owen",
+   "attribute": "raucht",
+   "value": "Pfeife"
+  },
+  {
+   "para": "c27p025",
+   "kind": "thing",
+   "subject": "Peter Owen",
+   "attribute": "Augen",
+   "value": "grau"
+  },
+  {
+   "para": "c27p028",
+   "kind": "relation",
+   "subject": "Julie",
+   "attribute": "Vormund",
+   "value": "hat einen Vormund"
+  },
+  {
+   "para": "c27p034",
+   "kind": "relation",
+   "subject": "Peter Owen",
+   "attribute": "Schulfreund",
+   "value": "ein alter Schulfreund"
+  },
+  {
+   "para": "c27p034",
+   "kind": "place",
+   "subject": "Schulfreund von Peter Owen",
+   "attribute": "lebt in",
+   "value": "Holstein"
+  },
+  {
+   "para": "c27p034",
+   "kind": "saw",
+   "subject": "Julie",
+   "attribute": "wurde gesagt",
+   "value": "Peter hat nur einen Schulfreund in Holstein"
+  },
+  {
+   "para": "c27p036",
+   "kind": "thing",
+   "subject": "Wachskerzen",
+   "attribute": "kind",
+   "value": "katholische Kirchenkerzen"
+  },
+  {
+   "para": "c27p052",
+   "kind": "place",
+   "subject": "Großeltern (Julies Kindheit)",
+   "attribute": "Haus",
+   "value": "Versteckspielen im Haus der Großeltern"
+  },
+  {
+   "para": "c27p052",
+   "kind": "thing",
+   "subject": "Hektor",
+   "attribute": "state",
+   "value": "gestorben"
+  },
+  {
+   "para": "c27p053",
+   "kind": "thing",
+   "subject": "Weihnachtsbaum",
+   "attribute": "size",
+   "value": "klein"
+  },
+  {
+   "para": "c27p053",
+   "kind": "holder",
+   "subject": "Peter Owen",
+   "attribute": "trägt",
+   "value": "Leuchter hinaus, Baum herein"
+  },
+  {
+   "para": "c27p054",
+   "kind": "thing",
+   "subject": "Verlobungsanzeige",
+   "attribute": "material",
+   "value": "großes Stück Papier, von Julie geschrieben"
+  },
+  {
+   "para": "c27p054",
+   "kind": "holder",
+   "subject": "Verlobungsanzeige",
+   "attribute": "holder",
+   "value": "Julie legt sie unter den Baum"
+  },
+  {
+   "para": "c27p056",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "Handarbeit",
+   "value": "Peter erwartet Börse gehäkelt und Brieftasche gestickt"
+  },
+  {
+   "para": "c28p005",
+   "kind": "place",
+   "subject": "Julie",
+   "attribute": "sitzt in",
+   "value": "Peters Atelier"
+  },
+  {
+   "para": "c28p005",
+   "kind": "thing",
+   "subject": "Mahagoni-Pult",
+   "attribute": "material",
+   "value": "Mahagoni"
+  },
+  {
+   "para": "c28p005",
+   "kind": "thing",
+   "subject": "Mahagoni-Pult",
+   "attribute": "location",
+   "value": "in Peters Atelier"
+  },
+  {
+   "para": "c28p006",
+   "kind": "holder",
+   "subject": "Peter Owen",
+   "attribute": "sitzt in",
+   "value": "einem Sessel"
+  },
+  {
+   "para": "c28p040",
+   "kind": "relation",
+   "subject": "Julie",
+   "attribute": "mündig",
+   "value": "seit einem halben Jahr"
+  },
+  {
+   "para": "c28p040",
+   "kind": "holder",
+   "subject": "Peter Owen",
+   "attribute": "schreibt",
+   "value": "Brief an den Vormund am selben Abend"
+  },
+  {
+   "para": "c28p040",
+   "kind": "relation",
+   "subject": "Herr Craner",
+   "attribute": "Familie",
+   "value": "Verwandtschaft mit Julie"
+  },
+  {
+   "para": "c28p041",
+   "kind": "saw",
+   "subject": "Familie",
+   "attribute": "hört von",
+   "value": "Peters Brief, Entsetzen"
+  },
+  {
+   "para": "c28p042",
+   "kind": "relation",
+   "subject": "Julie",
+   "attribute": "verheiratet mit",
+   "value": "Peter Owen, sechs Wochen später"
+  },
+  {
+   "para": "c29p013",
+   "kind": "place",
+   "subject": "Agnes Elisabeth",
+   "attribute": "lebt in",
+   "value": "ödes Haus"
+  },
+  {
+   "para": "c29p014",
+   "kind": "place",
+   "subject": "Lukas",
+   "attribute": "lebt in",
+   "value": "Lehrerhaus"
+  },
+  {
+   "para": "c29p014",
+   "kind": "relation",
+   "subject": "Lukas",
+   "attribute": "Lebensgemeinschaft",
+   "value": "im Lehrerhaus, zusammen mit Marianne"
+  },
+  {
+   "para": "c29p015",
+   "kind": "place",
+   "subject": "Evelyn",
+   "attribute": "lebt in",
+   "value": "Villa in Mentone"
+  },
+  {
+   "para": "c29p015",
+   "kind": "thing",
+   "subject": "Villa",
+   "attribute": "location",
+   "value": "am Meer in Mentone"
+  },
+  {
+   "para": "c29p016",
+   "kind": "place",
+   "subject": "Tante Sophie",
+   "attribute": "kehrt zurück",
+   "value": "im April nach Hause"
+  },
+  {
+   "para": "c29p016",
+   "kind": "thing",
+   "subject": "Abonnement (Tante Sophie)",
+   "attribute": "dauer",
+   "value": "auf Lebenszeit"
+  },
+  {
+   "para": "c30p005",
+   "kind": "place",
+   "subject": "Julie",
+   "attribute": "reist",
+   "value": "nach Hause (Heimat)"
+  },
+  {
+   "para": "c30p005",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "will sein",
+   "value": "allein in dieser Zeit, in der Heimat"
+  },
+  {
+   "para": "c30p007",
+   "kind": "place",
+   "subject": "Julie",
+   "attribute": "reist",
+   "value": "nach Hause (Heimat)"
+  }
+ ]
+}

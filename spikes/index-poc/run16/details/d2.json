@@ -1,0 +1,781 @@
+{
+ "details": [
+  {
+   "para": "c07p001",
+   "kind": "thing",
+   "subject": "Kastanie",
+   "attribute": "Ast",
+   "value": "siebenter Ast in der Höhe, breiter als die anderen"
+  },
+  {
+   "para": "c07p001",
+   "kind": "place",
+   "subject": "Evelyn",
+   "attribute": "sitzt",
+   "value": "im siebenten Ast der breiten Kastanie"
+  },
+  {
+   "para": "c07p001",
+   "kind": "thing",
+   "subject": "Evelyn",
+   "attribute": "Haar",
+   "value": "dichtes blondes Haar"
+  },
+  {
+   "para": "c07p001",
+   "kind": "thing",
+   "subject": "grüner Saal (Kastanie)",
+   "attribute": "Tapeten",
+   "value": "stumpfgrüne Blätter"
+  },
+  {
+   "para": "c07p002",
+   "kind": "habit",
+   "subject": "Evelyn",
+   "attribute": "sitzt dort",
+   "value": "jeden Tag nach Tisch"
+  },
+  {
+   "para": "c07p002",
+   "kind": "place",
+   "subject": "Julie",
+   "attribute": "liest",
+   "value": "in ihrem Zimmer"
+  },
+  {
+   "para": "c07p002",
+   "kind": "place",
+   "subject": "Marianne",
+   "attribute": "schreibt Tagebuch",
+   "value": "in der Laube"
+  },
+  {
+   "para": "c07p002",
+   "kind": "thing",
+   "subject": "Tagebuch (Marianne)",
+   "attribute": "Seiten",
+   "value": "goldgeränderte Seiten"
+  },
+  {
+   "para": "c07p002",
+   "kind": "habit",
+   "subject": "Marianne",
+   "attribute": "schreibt",
+   "value": "seit einigen Wochen Gefühle nieder"
+  },
+  {
+   "para": "c07p008",
+   "kind": "thing",
+   "subject": "Frau Marie Grubbe",
+   "attribute": "Einband",
+   "value": "grün"
+  },
+  {
+   "para": "c07p008",
+   "kind": "place",
+   "subject": "Frau Marie Grubbe",
+   "attribute": "liegt",
+   "value": "zwischen den Ästen, seit acht Tagen"
+  },
+  {
+   "para": "c07p009",
+   "kind": "thing",
+   "subject": "Frau Marie Grubbe",
+   "attribute": "Autor",
+   "value": "Jens Peter Jakobsen"
+  },
+  {
+   "para": "c07p012",
+   "kind": "holder",
+   "subject": "Frau Marie Grubbe",
+   "attribute": "Besitz",
+   "value": "Evelyn hat es sich genommen; Julie wollte es ihr nicht geben"
+  },
+  {
+   "para": "c08p001",
+   "kind": "holder",
+   "subject": "Brief von Heinrich Craner",
+   "attribute": "Empfängerin",
+   "value": "Agnes Elisabeth (Adresse)"
+  },
+  {
+   "para": "c08p002",
+   "kind": "place",
+   "subject": "Agnes Elisabeth",
+   "attribute": "sitzt",
+   "value": "im Garten"
+  },
+  {
+   "para": "c08p002",
+   "kind": "holder",
+   "subject": "Agnes Elisabeth",
+   "attribute": "näht",
+   "value": "ein Kleid für Evelyn"
+  },
+  {
+   "para": "c08p004",
+   "kind": "saw",
+   "subject": "Heinrich Craner",
+   "attribute": "hat Agnes Elisabeth gesehen",
+   "value": "innerhalb der letzten sieben Jahre nur ein paar kurze Stunden"
+  },
+  {
+   "para": "c08p012",
+   "kind": "place",
+   "subject": "Heinrich Craner",
+   "attribute": "war",
+   "value": "in Südafrika (Schlachtfelder, Hospitäler)"
+  },
+  {
+   "para": "c08p018",
+   "kind": "place",
+   "subject": "Heinrich Craner",
+   "attribute": "lebt",
+   "value": "unter den Bedingungen eines ungünstigen Klimas, da unten"
+  },
+  {
+   "para": "c08p019",
+   "kind": "place",
+   "subject": "Heinrich Craner",
+   "attribute": "kommt",
+   "value": "am 29. Oktober zu Agnes Elisabeth"
+  },
+  {
+   "para": "c08p021",
+   "kind": "thing",
+   "subject": "Rasenflächen im Garten",
+   "attribute": "Zustand",
+   "value": "vergilbt"
+  },
+  {
+   "para": "c08p022",
+   "kind": "place",
+   "subject": "Evelyn",
+   "attribute": "sitzt",
+   "value": "unten am Wasser, mitten im Sonnenschein"
+  },
+  {
+   "para": "c08p024",
+   "kind": "place",
+   "subject": "Evelyn",
+   "attribute": "rennt",
+   "value": "durch die Tannenallee zum Wasser hinunter"
+  },
+  {
+   "para": "c08p025",
+   "kind": "thing",
+   "subject": "Rotbuche",
+   "attribute": "Blätter",
+   "value": "blutende Blätter mit mattem Gold"
+  },
+  {
+   "para": "c08p025",
+   "kind": "thing",
+   "subject": "Georginen",
+   "attribute": "Farbe",
+   "value": "karmoisinrote Kugeln"
+  },
+  {
+   "para": "c08p025",
+   "kind": "thing",
+   "subject": "Haselnußgerten",
+   "attribute": "Farbe",
+   "value": "weinrot"
+  },
+  {
+   "para": "c08p025",
+   "kind": "thing",
+   "subject": "Ahornzweige",
+   "attribute": "Farbe",
+   "value": "kupferhell"
+  },
+  {
+   "para": "c08p025",
+   "kind": "thing",
+   "subject": "dürres Gebüsch",
+   "attribute": "Farbe",
+   "value": "scharlachrot"
+  },
+  {
+   "para": "c09p001",
+   "kind": "relation",
+   "subject": "die verwaisten Schwestern",
+   "attribute": "Stand",
+   "value": "verwaist"
+  },
+  {
+   "para": "c09p004",
+   "kind": "thing",
+   "subject": "Wecker",
+   "attribute": "steht auf",
+   "value": "Marmorplatte des Waschtisches"
+  },
+  {
+   "para": "c09p005",
+   "kind": "habit",
+   "subject": "Betty (Pastorin)",
+   "attribute": "wacht auf",
+   "value": "immer genau mit dem Glockenschlag"
+  },
+  {
+   "para": "c09p017",
+   "kind": "relation",
+   "subject": "Lukas Allm",
+   "attribute": "Mutter",
+   "value": "Frau Allm"
+  },
+  {
+   "para": "c09p020",
+   "kind": "thing",
+   "subject": "Hängelampe",
+   "attribute": "Stand",
+   "value": "über dem Tischtuch"
+  },
+  {
+   "para": "c09p020",
+   "kind": "thing",
+   "subject": "Blumenetageren",
+   "attribute": "Anzahl",
+   "value": "zwei, mit welken Rosen"
+  },
+  {
+   "para": "c09p022",
+   "kind": "place",
+   "subject": "Mine (Mädchen)",
+   "attribute": "steht",
+   "value": "an der Tür"
+  },
+  {
+   "para": "c09p022",
+   "kind": "thing",
+   "subject": "Kleid des ältesten Fräulein Hellwege",
+   "attribute": "Stoff",
+   "value": "schiere schwarze Seide"
+  },
+  {
+   "para": "c09p023",
+   "kind": "habit",
+   "subject": "Betty (Pastorin)",
+   "attribute": "Äpfel",
+   "value": "nimmt nur Goldreinetten und lässt den Saft braunschwarz einkochen"
+  },
+  {
+   "para": "c09p026",
+   "kind": "thing",
+   "subject": "Julies Kleid",
+   "attribute": "Farbe",
+   "value": "Holzbraun"
+  },
+  {
+   "para": "c09p026",
+   "kind": "thing",
+   "subject": "Julies Haar",
+   "attribute": "Farbe",
+   "value": "flüchtendes Braun"
+  },
+  {
+   "para": "c09p026",
+   "kind": "thing",
+   "subject": "Aster im Haarknoten (Julie)",
+   "attribute": "Farbe",
+   "value": "Golddunkel"
+  },
+  {
+   "para": "c09p028",
+   "kind": "thing",
+   "subject": "Enten (aus den gelben Viechen)",
+   "attribute": "Farbe",
+   "value": "groß und weiß"
+  },
+  {
+   "para": "c09p028",
+   "kind": "thing",
+   "subject": "Hängematte",
+   "attribute": "Zustand",
+   "value": "wieder heil, durch die Marianne damals durchfiel"
+  },
+  {
+   "para": "c09p028",
+   "kind": "thing",
+   "subject": "Mariannes Seidenbluse",
+   "attribute": "Farbe",
+   "value": "farbenfroh"
+  },
+  {
+   "para": "c09p028",
+   "kind": "place",
+   "subject": "Marianne",
+   "attribute": "sitzt",
+   "value": "am Tisch neben Lukas Allm"
+  },
+  {
+   "para": "c09p028",
+   "kind": "relation",
+   "subject": "Hermann",
+   "attribute": "Stellung",
+   "value": "siebenjähriger Hermann des Pastors"
+  },
+  {
+   "para": "c09p031",
+   "kind": "thing",
+   "subject": "Hinrich Teetje",
+   "attribute": "Augen",
+   "value": "grau"
+  },
+  {
+   "para": "c09p031",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth (Haar)",
+   "attribute": "Farbe",
+   "value": "rot"
+  },
+  {
+   "para": "c09p035",
+   "kind": "saw",
+   "subject": "Heinrich Craner",
+   "attribute": "schrieb dem Pastor",
+   "value": "über Evelyns Stunden und ihre Konfirmation"
+  },
+  {
+   "para": "c09p038",
+   "kind": "relation",
+   "subject": "Marianne",
+   "attribute": "Tante",
+   "value": "Sophie"
+  },
+  {
+   "para": "c09p040",
+   "kind": "holder",
+   "subject": "Andersens Märchen",
+   "attribute": "gegeben von",
+   "value": "Frau Allm"
+  },
+  {
+   "para": "c09p046",
+   "kind": "place",
+   "subject": "Hinrich Teetje",
+   "attribute": "lernt",
+   "value": "in Berlin"
+  },
+  {
+   "para": "c09p047",
+   "kind": "place",
+   "subject": "Pfarrhaus, bestes Zimmer",
+   "attribute": "Zustand",
+   "value": "unbewohnt riechend"
+  },
+  {
+   "para": "c09p048",
+   "kind": "relation",
+   "subject": "Hinrich Teetje",
+   "attribute": "Vater",
+   "value": "Gesundheit wird immer wackeliger"
+  },
+  {
+   "para": "c09p048",
+   "kind": "place",
+   "subject": "Hinrich Teetje",
+   "attribute": "muss",
+   "value": "hier sein, wenn der Vater ihn braucht"
+  },
+  {
+   "para": "c09p056",
+   "kind": "habit",
+   "subject": "Gottfried Gerlach",
+   "attribute": "raucht",
+   "value": "Zigarre"
+  },
+  {
+   "para": "c09p063",
+   "kind": "thing",
+   "subject": "Palme",
+   "attribute": "Stand",
+   "value": "einzige Palme des Pfarrhauses"
+  },
+  {
+   "para": "c09p063",
+   "kind": "habit",
+   "subject": "Marianne",
+   "attribute": "nippt",
+   "value": "hin und wieder von süßem Stachelbeerwein"
+  },
+  {
+   "para": "c09p064",
+   "kind": "holder",
+   "subject": "Bilderbuch",
+   "attribute": "gehört",
+   "value": "dem kleinen Hermann"
+  },
+  {
+   "para": "c09p064",
+   "kind": "place",
+   "subject": "Evelyn",
+   "attribute": "sitzt",
+   "value": "allein"
+  },
+  {
+   "para": "c09p067",
+   "kind": "place",
+   "subject": "Marianne und Lukas Allm",
+   "attribute": "Treffen",
+   "value": "in der Heide am nächsten Mittag, verabredet"
+  },
+  {
+   "para": "c10p002",
+   "kind": "thing",
+   "subject": "Birken",
+   "attribute": "Zustand",
+   "value": "entlaubt"
+  },
+  {
+   "para": "c10p004",
+   "kind": "place",
+   "subject": "Agnes Elisabeth",
+   "attribute": "geht",
+   "value": "in der Mitte der Dorfstraße"
+  },
+  {
+   "para": "c10p005",
+   "kind": "place",
+   "subject": "Heinrich Craner",
+   "attribute": "kommt",
+   "value": "von der Chaussee"
+  },
+  {
+   "para": "c10p008",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth (Haar)",
+   "attribute": "Zustand",
+   "value": "wirr, wie Flammen"
+  },
+  {
+   "para": "c10p010",
+   "kind": "place",
+   "subject": "Agnes Elisabeth",
+   "attribute": "ging",
+   "value": "Richtung Bahnhof"
+  },
+  {
+   "para": "c10p022",
+   "kind": "place",
+   "subject": "Heinrich Craner",
+   "attribute": "lebt",
+   "value": "da unten, fern von aller Kultur"
+  },
+  {
+   "para": "c10p043",
+   "kind": "relation",
+   "subject": "Heinrich Craner",
+   "attribute": "Bruder",
+   "value": "Wilhelm Craner"
+  },
+  {
+   "para": "c10p043",
+   "kind": "saw",
+   "subject": "Wilhelm Craner",
+   "attribute": "weiß noch nichts",
+   "value": "von Heinrichs Absicht"
+  },
+  {
+   "para": "c10p067",
+   "kind": "thing",
+   "subject": "Dorfstraße",
+   "attribute": "Bäume",
+   "value": "Kastanien"
+  },
+  {
+   "para": "c10p068",
+   "kind": "thing",
+   "subject": "Bauernhof an der Dorfstraße",
+   "attribute": "Besitzer",
+   "value": "Hinrich Teetje"
+  },
+  {
+   "para": "c10p068",
+   "kind": "place",
+   "subject": "Hinrich Teetje",
+   "attribute": "Hof",
+   "value": "behäbiger Bauernhof neben der Straße"
+  },
+  {
+   "para": "c10p069",
+   "kind": "habit",
+   "subject": "Marianne",
+   "attribute": "Gang",
+   "value": "wiegender Gang"
+  },
+  {
+   "para": "c10p071",
+   "kind": "place",
+   "subject": "Agnes Elisabeth und Marianne",
+   "attribute": "sitzen",
+   "value": "im Wohnzimmer"
+  },
+  {
+   "para": "c10p080",
+   "kind": "saw",
+   "subject": "Agnes Elisabeth",
+   "attribute": "weiß",
+   "value": "Marianne trifft sich heimlich mit dem Lehrer"
+  },
+  {
+   "para": "c10p085",
+   "kind": "relation",
+   "subject": "Marianne",
+   "attribute": "verlobt mit",
+   "value": "Lukas Allm, Dorfschullehrer"
+  },
+  {
+   "para": "c10p091",
+   "kind": "saw",
+   "subject": "Lukas Allm",
+   "attribute": "noch nicht gekommen",
+   "value": "weder zu Agnes Elisabeth noch an Onkel Wilhelm geschrieben"
+  },
+  {
+   "para": "c10p097",
+   "kind": "saw",
+   "subject": "Agnes Elisabeth",
+   "attribute": "lag",
+   "value": "im Sommer nachts lang auf den Dielen (von Marianne gesehen)"
+  },
+  {
+   "para": "c10p100",
+   "kind": "thing",
+   "subject": "Mariannes Kleid",
+   "attribute": "Zustand",
+   "value": "zum Plätten gegeben (an Gesche)"
+  },
+  {
+   "para": "c10p106",
+   "kind": "place",
+   "subject": "Julie",
+   "attribute": "sitzt",
+   "value": "auf dem Tisch in Julies Zimmer"
+  },
+  {
+   "para": "c10p106",
+   "kind": "place",
+   "subject": "Marianne",
+   "attribute": "sitzt",
+   "value": "auf dem Sofa in Julies Zimmer"
+  },
+  {
+   "para": "c10p114",
+   "kind": "place",
+   "subject": "Agnes Elisabeth",
+   "attribute": "sitzt",
+   "value": "in ihrer Stube am Tisch"
+  },
+  {
+   "para": "c11p003",
+   "kind": "place",
+   "subject": "Lukas Allm",
+   "attribute": "sitzt",
+   "value": "drinnen am Fenster"
+  },
+  {
+   "para": "c11p003",
+   "kind": "habit",
+   "subject": "Lukas Allm",
+   "attribute": "dichtet",
+   "value": "in letzter Zeit öfter"
+  },
+  {
+   "para": "c11p003",
+   "kind": "thing",
+   "subject": "Lukas Allm",
+   "attribute": "Schrift",
+   "value": "schwungvolle Schrift, nur als Autor"
+  },
+  {
+   "para": "c11p003",
+   "kind": "thing",
+   "subject": "Blatt Papier",
+   "attribute": "Überschrift",
+   "value": "An Marianne"
+  },
+  {
+   "para": "c11p023",
+   "kind": "relation",
+   "subject": "Lukas Allm",
+   "attribute": "verlobt mit",
+   "value": "Marianne"
+  },
+  {
+   "para": "c11p026",
+   "kind": "relation",
+   "subject": "Wilhelm Craner",
+   "attribute": "Stellung",
+   "value": "Vormund der Schwestern"
+  },
+  {
+   "para": "c11p032",
+   "kind": "holder",
+   "subject": "Zettel",
+   "attribute": "Inhalt",
+   "value": "Adresse von Wilhelm Craner, von Agnes Elisabeth an Lukas Allm"
+  },
+  {
+   "para": "c11p032",
+   "kind": "saw",
+   "subject": "Marianne",
+   "attribute": "darf nicht gesehen werden",
+   "value": "bis der Vormund entschieden hat"
+  },
+  {
+   "para": "c11p037",
+   "kind": "thing",
+   "subject": "Papier (Lukas Allm)",
+   "attribute": "Anrede",
+   "value": "Hochgeehrter Herr Craner!"
+  },
+  {
+   "para": "c12p002",
+   "kind": "relation",
+   "subject": "Tante Sophie",
+   "attribute": "verheiratet mit",
+   "value": "Wilhelm Craner (Onkel Wilhelm)"
+  },
+  {
+   "para": "c12p003",
+   "kind": "thing",
+   "subject": "Ledertapeten im Eßzimmer",
+   "attribute": "Farbe",
+   "value": "dunkel, mit blassem Gold"
+  },
+  {
+   "para": "c12p003",
+   "kind": "thing",
+   "subject": "geschnitztes Büfett im Eßzimmer",
+   "attribute": "Material",
+   "value": "geschnitzt"
+  },
+  {
+   "para": "c12p003",
+   "kind": "thing",
+   "subject": "Silber auf dem Büfett",
+   "attribute": "Material",
+   "value": "Silber"
+  },
+  {
+   "para": "c12p003",
+   "kind": "thing",
+   "subject": "Wilhelm Craner",
+   "attribute": "Vermögen",
+   "value": "reich"
+  },
+  {
+   "para": "c12p004",
+   "kind": "habit",
+   "subject": "Tante Sophie",
+   "attribute": "Haushalt",
+   "value": "geregelter Haushalt, Ehrfurcht vor häuslicher Sitte"
+  },
+  {
+   "para": "c12p006",
+   "kind": "saw",
+   "subject": "Wilhelm Craner",
+   "attribute": "erhielt",
+   "value": "vor drei Tagen einen sauber geschriebenen Brief"
+  },
+  {
+   "para": "c12p008",
+   "kind": "relation",
+   "subject": "Rena",
+   "attribute": "Stellung",
+   "value": "kleine Rena an der Hand der Gouvernante (hübsche Französin)"
+  },
+  {
+   "para": "c12p008",
+   "kind": "place",
+   "subject": "Wilhelm Craner",
+   "attribute": "Zimmer",
+   "value": "Zimmer mit Schreibtisch"
+  },
+  {
+   "para": "c12p008",
+   "kind": "holder",
+   "subject": "Brief auf Wilhelm Craners Schreibtisch",
+   "attribute": "gibt",
+   "value": "an Agnes Elisabeth zu lesen"
+  },
+  {
+   "para": "c12p010",
+   "kind": "thing",
+   "subject": "Spatz",
+   "attribute": "Ort",
+   "value": "auf der Terrasse"
+  },
+  {
+   "para": "c12p029",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth",
+   "attribute": "Alter",
+   "value": "dreiundzwanzig Jahre"
+  },
+  {
+   "para": "c12p029",
+   "kind": "relation",
+   "subject": "Mutter der Schwestern",
+   "attribute": "vertraut",
+   "value": "Agnes Elisabeth die Kinder an"
+  },
+  {
+   "para": "c12p031",
+   "kind": "relation",
+   "subject": "Wilhelm Craner",
+   "attribute": "Bruder",
+   "value": "Heinrich Craner"
+  },
+  {
+   "para": "c12p031",
+   "kind": "saw",
+   "subject": "Wilhelm Craner",
+   "attribute": "hört von Heinrich",
+   "value": "Schade, daß sie gar nicht verstehen, wie sich die Älteste für sie opfert"
+  },
+  {
+   "para": "c12p036",
+   "kind": "thing",
+   "subject": "Mariannes Kleid",
+   "attribute": "Farbe",
+   "value": "marineblau"
+  },
+  {
+   "para": "c12p036",
+   "kind": "thing",
+   "subject": "Taschentuch (Marianne)",
+   "attribute": "Farbe",
+   "value": "weiß"
+  },
+  {
+   "para": "c12p038",
+   "kind": "thing",
+   "subject": "Wilhelm Craner",
+   "attribute": "Augen",
+   "value": "klug, aber ohne Tiefe"
+  },
+  {
+   "para": "c12p044",
+   "kind": "place",
+   "subject": "Julie",
+   "attribute": "will",
+   "value": "nach Berlin"
+  },
+  {
+   "para": "c12p044",
+   "kind": "place",
+   "subject": "Evelyn",
+   "attribute": "soll kommen",
+   "value": "zu Tante Sophie ins Haus"
+  },
+  {
+   "para": "c12p045",
+   "kind": "saw",
+   "subject": "Lukas Allm",
+   "attribute": "soll kommen",
+   "value": "Onkel Wilhelm will den Lehrer kennenlernen"
+  }
+ ]
+}

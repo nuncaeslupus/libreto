@@ -1,0 +1,80 @@
+{
+ "whole_table": {
+  "flags": 14,
+  "seeds_found": [
+   "S02",
+   "S04",
+   "S05",
+   "S09",
+   "S11",
+   "S13",
+   "S16",
+   "S19",
+   "S20"
+  ],
+  "traps_flagged": [
+   "T01"
+  ],
+  "other_flags": [
+   "c18p034 c18p100: Suocero: non si occupa di seta né bachi vs allevatore di bachi",
+   "c58p008 c59p065: De' Liberi: non tocca un pianoforte da più di un anno vs suona il pianoforte dal Cavaliere"
+  ]
+ },
+ "groups": {
+  "flags": 19,
+  "seeds_found": [
+   "S04",
+   "S05",
+   "S07",
+   "S09",
+   "S11",
+   "S12",
+   "S13",
+   "S19",
+   "S20"
+  ],
+  "traps_flagged": [
+   "T03"
+  ],
+  "other_flags": [
+   "c14p052 c18p068: home of Epaminonda and Evangelina: four rooms vs 'five rooms are too few'",
+   "c16p003 c22p049: Augusto at nurse's: first winter in Marianna's stable vs whole existence so far in an enormous room",
+   "c18p034 c18p100: mio suocero: non si occupa di seta, bozzoli né bachi vs allevatore di bachi",
+   "c58p008 c59p065: De' Liberi: da più di un anno non tocca un pianoforte vs suona in casa del Cavaliere",
+   "c52p026 c54p042: età di Libero de' Liberi: 55 non ancora compiuti (fra oltre un mese) vs cinquantacinque sonati",
+   "c25p008 c29p004: libriccini: due vs tre",
+   "c01p033 c21p048: seggiole: noce col fondo di paglia vs nuove, imbottite"
+  ]
+ },
+ "both": {
+  "flags": 33,
+  "seeds_found": [
+   "S02",
+   "S04",
+   "S05",
+   "S07",
+   "S09",
+   "S11",
+   "S12",
+   "S13",
+   "S16",
+   "S19",
+   "S20"
+  ],
+  "traps_flagged": [
+   "T01",
+   "T03"
+  ],
+  "other_flags": [
+   "c18p034 c18p100: Suocero: non si occupa di seta né bachi vs allevatore di bachi",
+   "c58p008 c59p065: De' Liberi: non tocca un pianoforte da più di un anno vs suona il pianoforte dal Cavaliere",
+   "c14p052 c18p068: home of Epaminonda and Evangelina: four rooms vs 'five rooms are too few'",
+   "c16p003 c22p049: Augusto at nurse's: first winter in Marianna's stable vs whole existence so far in an enormous room",
+   "c18p034 c18p100: mio suocero: non si occupa di seta, bozzoli né bachi vs allevatore di bachi",
+   "c58p008 c59p065: De' Liberi: da più di un anno non tocca un pianoforte vs suona in casa del Cavaliere",
+   "c52p026 c54p042: età di Libero de' Liberi: 55 non ancora compiuti (fra oltre un mese) vs cinquantacinque sonati",
+   "c25p008 c29p004: libriccini: due vs tre",
+   "c01p033 c21p048: seggiole: noce col fondo di paglia vs nuove, imbottite"
+  ]
+ }
+}

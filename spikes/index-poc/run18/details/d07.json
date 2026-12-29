@@ -1,0 +1,550 @@
+{
+ "details": [
+  {
+   "para": "c37p001",
+   "kind": "thing",
+   "subject": "vestito",
+   "attribute": "holder",
+   "value": "io, sopra un letto"
+  },
+  {
+   "para": "c37p001",
+   "kind": "thing",
+   "subject": "letto",
+   "attribute": "place",
+   "value": "sopra un letto"
+  },
+  {
+   "para": "c37p004",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "stays",
+   "value": "in una camera ignota, in un letto non suo"
+  },
+  {
+   "para": "c37p005",
+   "kind": "relation",
+   "subject": "Laurina",
+   "attribute": "daughter of",
+   "value": "mia bimba"
+  },
+  {
+   "para": "c37p008",
+   "kind": "place",
+   "subject": "Evangelina",
+   "attribute": "stays",
+   "value": "nella camera vicina"
+  },
+  {
+   "para": "c37p008",
+   "kind": "place",
+   "subject": "io",
+   "attribute": "stays",
+   "value": "al capezzale di Augusto"
+  },
+  {
+   "para": "c37p008",
+   "kind": "relation",
+   "subject": "figli",
+   "attribute": "children of",
+   "value": "miei figli"
+  },
+  {
+   "para": "c37p009",
+   "kind": "relation",
+   "subject": "avvocato Righi",
+   "attribute": "rival of",
+   "value": "mio rivale"
+  },
+  {
+   "para": "c37p009",
+   "kind": "saw",
+   "subject": "cronista di una gazzetta",
+   "attribute": "saw",
+   "value": "ha scritto di me che ero troppo grave"
+  },
+  {
+   "para": "c37p017",
+   "kind": "place",
+   "subject": "io",
+   "attribute": "stays",
+   "value": "nel mio letto"
+  },
+  {
+   "para": "c37p018",
+   "kind": "thing",
+   "subject": "canterano",
+   "attribute": "state",
+   "value": "scricchiola"
+  },
+  {
+   "para": "c37p018",
+   "kind": "thing",
+   "subject": "armadio",
+   "attribute": "state",
+   "value": "gli risponde"
+  },
+  {
+   "para": "c37p019",
+   "kind": "place",
+   "subject": "cameretta",
+   "attribute": "place",
+   "value": "uscio della cameretta"
+  },
+  {
+   "para": "c37p020",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "mother of",
+   "value": "la povera madre"
+  },
+  {
+   "para": "c37p020",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "son of",
+   "value": "il nostro bambino"
+  },
+  {
+   "para": "c38p001",
+   "kind": "place",
+   "subject": "io",
+   "attribute": "stays",
+   "value": "in casa, non sono ancora uscito di casa"
+  },
+  {
+   "para": "c38p002",
+   "kind": "thing",
+   "subject": "finestra",
+   "attribute": "state",
+   "value": "chiusa"
+  },
+  {
+   "para": "c38p002",
+   "kind": "place",
+   "subject": "cortile",
+   "attribute": "place",
+   "value": "il cortile"
+  },
+  {
+   "para": "c38p002",
+   "kind": "thing",
+   "subject": "portone d'ingresso",
+   "attribute": "place",
+   "value": "il portone d'ingresso"
+  },
+  {
+   "para": "c38p003",
+   "kind": "thing",
+   "subject": "calzoni",
+   "attribute": "material",
+   "value": "tela"
+  },
+  {
+   "para": "c38p003",
+   "kind": "thing",
+   "subject": "calzoni",
+   "attribute": "colour",
+   "value": "azzurra"
+  },
+  {
+   "para": "c38p003",
+   "kind": "holder",
+   "subject": "calzoni",
+   "attribute": "holder",
+   "value": "operaio"
+  },
+  {
+   "para": "c38p003",
+   "kind": "thing",
+   "subject": "cenci",
+   "attribute": "holder",
+   "value": "accattone"
+  },
+  {
+   "para": "c38p003",
+   "kind": "thing",
+   "subject": "ciabatte",
+   "attribute": "kind",
+   "value": "senza tempo e senza nome"
+  },
+  {
+   "para": "c38p005",
+   "kind": "holder",
+   "subject": "chinino",
+   "attribute": "holder",
+   "value": "Augusto, preso poc'anzi"
+  },
+  {
+   "para": "c38p005",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "stays",
+   "value": "cameretta dove il mio bimbo soffre"
+  },
+  {
+   "para": "c38p007",
+   "kind": "habit",
+   "subject": "io",
+   "attribute": "habit",
+   "value": "giuoco di scommettere su chi passa"
+  },
+  {
+   "para": "c38p008",
+   "kind": "thing",
+   "subject": "stivali",
+   "attribute": "kind",
+   "value": "canterini"
+  },
+  {
+   "para": "c38p008",
+   "kind": "holder",
+   "subject": "stivali canterini",
+   "attribute": "holder",
+   "value": "damerino"
+  },
+  {
+   "para": "c38p009",
+   "kind": "thing",
+   "subject": "gambe sbilenche",
+   "attribute": "state",
+   "value": "sbilenche"
+  },
+  {
+   "para": "c38p014",
+   "kind": "thing",
+   "subject": "base di legno",
+   "attribute": "material",
+   "value": "legno"
+  },
+  {
+   "para": "c38p014",
+   "kind": "holder",
+   "subject": "base di legno",
+   "attribute": "holder",
+   "value": "uomo"
+  },
+  {
+   "para": "c38p014",
+   "kind": "thing",
+   "subject": "gambe",
+   "attribute": "state",
+   "value": "paralitiche e contorte"
+  },
+  {
+   "para": "c38p014",
+   "kind": "place",
+   "subject": "uomo",
+   "attribute": "stays",
+   "value": "in quel breve vano"
+  },
+  {
+   "para": "c38p015",
+   "kind": "thing",
+   "subject": "grossa ciabatta",
+   "attribute": "state",
+   "value": "grossa"
+  },
+  {
+   "para": "c38p015",
+   "kind": "holder",
+   "subject": "grossa ciabatta",
+   "attribute": "holder",
+   "value": "uomo, vi nasconde una mano"
+  },
+  {
+   "para": "c38p015",
+   "kind": "place",
+   "subject": "portone",
+   "attribute": "place",
+   "value": "dinanzi al portone quell'uomo si arresta"
+  },
+  {
+   "para": "c38p017",
+   "kind": "thing",
+   "subject": "letto di mio figlio",
+   "attribute": "place",
+   "value": "cameretta"
+  },
+  {
+   "para": "c38p018",
+   "kind": "holder",
+   "subject": "medicina",
+   "attribute": "holder",
+   "value": "Augusto, bisogna prendere la medicina"
+  },
+  {
+   "para": "c39p001",
+   "kind": "place",
+   "subject": "io",
+   "attribute": "goes to",
+   "value": "va a respirare una boccata d'aria buona"
+  },
+  {
+   "para": "c39p001",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "wife of",
+   "value": "mia moglie"
+  },
+  {
+   "para": "c39p002",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "va a spasso"
+  },
+  {
+   "para": "c39p004",
+   "kind": "place",
+   "subject": "cortile",
+   "attribute": "place",
+   "value": "Giunto sul cortile"
+  },
+  {
+   "para": "c39p005",
+   "kind": "saw",
+   "subject": "vicino di casa",
+   "attribute": "saw",
+   "value": "mi guarda curiosamente"
+  },
+  {
+   "para": "c39p006",
+   "kind": "place",
+   "subject": "giardini pubblici",
+   "attribute": "goes to",
+   "value": "andrò ai giardini pubblici"
+  },
+  {
+   "para": "c39p006",
+   "kind": "place",
+   "subject": "bastioni",
+   "attribute": "goes to",
+   "value": "un giro sui bastioni"
+  },
+  {
+   "para": "c39p006",
+   "kind": "place",
+   "subject": "Milano",
+   "attribute": "city",
+   "value": "l'aria di Milano è più buona"
+  },
+  {
+   "para": "c39p007",
+   "kind": "saw",
+   "subject": "gente che mi conosce",
+   "attribute": "saw",
+   "value": "mi guarda e mi saluta"
+  },
+  {
+   "para": "c39p007",
+   "kind": "relation",
+   "subject": "io",
+   "attribute": "name",
+   "value": "avvocato Placidi"
+  },
+  {
+   "para": "c39p012",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "lives in",
+   "value": "la casa in cui abita la mia Laurina"
+  },
+  {
+   "para": "c39p014",
+   "kind": "relation",
+   "subject": "un amico",
+   "attribute": "has daughter",
+   "value": "una figlioletta che adora"
+  },
+  {
+   "para": "c39p014",
+   "kind": "saw",
+   "subject": "un amico",
+   "attribute": "saw",
+   "value": "vedendomi da lontano, ha scantonato"
+  },
+  {
+   "para": "c39p015",
+   "kind": "holder",
+   "subject": "bambola",
+   "attribute": "holder",
+   "value": "Laurina, gioca con la bambola"
+  },
+  {
+   "para": "c39p015",
+   "kind": "thing",
+   "subject": "sedia",
+   "attribute": "place",
+   "value": "alla finestra"
+  },
+  {
+   "para": "c39p016",
+   "kind": "saw",
+   "subject": "donnetta volonterosa",
+   "attribute": "saw",
+   "value": "mi getta un'occhiata ad uncino"
+  },
+  {
+   "para": "c39p016",
+   "kind": "saw",
+   "subject": "gente che mi vede",
+   "attribute": "saw",
+   "value": "alza gli occhi quando guardo in su"
+  },
+  {
+   "para": "c39p018",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "comes from",
+   "value": "passeggiata"
+  },
+  {
+   "para": "c39p018",
+   "kind": "relation",
+   "subject": "fantesca",
+   "attribute": "accompanies",
+   "value": "con la fantesca"
+  },
+  {
+   "para": "c39p018",
+   "kind": "saw",
+   "subject": "Laurina",
+   "attribute": "saw",
+   "value": "mi ha visto da lontano"
+  },
+  {
+   "para": "c39p019",
+   "kind": "place",
+   "subject": "Laurina",
+   "attribute": "goes to",
+   "value": "voglio tornare a casa"
+  },
+  {
+   "para": "c39p024",
+   "kind": "thing",
+   "subject": "bambola nuova",
+   "attribute": "holder",
+   "value": "promessa a Laurina"
+  },
+  {
+   "para": "c40p001",
+   "kind": "saw",
+   "subject": "medico",
+   "attribute": "saw",
+   "value": "nota un leggero miglioramento"
+  },
+  {
+   "para": "c40p002",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "stays",
+   "value": "al capezzale"
+  },
+  {
+   "para": "c40p004",
+   "kind": "place",
+   "subject": "Evangelina",
+   "attribute": "goes to",
+   "value": "nella camera vicina"
+  },
+  {
+   "para": "c40p010",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "saw",
+   "value": "mi è sembrato di vederlo morto"
+  },
+  {
+   "para": "c41p001",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "fa cento domande difficili"
+  },
+  {
+   "para": "c41p001",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "son of",
+   "value": "mio figlio"
+  },
+  {
+   "para": "c41p003",
+   "kind": "relation",
+   "subject": "mio suocero",
+   "attribute": "relation",
+   "value": "mio suocero"
+  },
+  {
+   "para": "c41p006",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "goes to",
+   "value": "scuola pubblica"
+  },
+  {
+   "para": "c41p010",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "Non mangiare troppo in fretta"
+  },
+  {
+   "para": "c41p013",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "brother of",
+   "value": "l'enigmatico fratello"
+  },
+  {
+   "para": "c42p001",
+   "kind": "relation",
+   "subject": "Laurina",
+   "attribute": "daughter of",
+   "value": "mia figlia"
+  },
+  {
+   "para": "c42p003",
+   "kind": "holder",
+   "subject": "porzione di lesso",
+   "attribute": "holder",
+   "value": "Laurina"
+  },
+  {
+   "para": "c42p008",
+   "kind": "relation",
+   "subject": "il nostro direttore",
+   "attribute": "relation",
+   "value": "il nostro direttore"
+  },
+  {
+   "para": "c42p013",
+   "kind": "relation",
+   "subject": "Laurina",
+   "attribute": "fiancé",
+   "value": "suo fidanzato"
+  },
+  {
+   "para": "c42p023",
+   "kind": "holder",
+   "subject": "calzoni",
+   "attribute": "holder",
+   "value": "Laurina, dice che si metterà i calzoni"
+  },
+  {
+   "para": "c42p032",
+   "kind": "thing",
+   "subject": "pesce",
+   "attribute": "place",
+   "value": "in tavola"
+  },
+  {
+   "para": "c42p034",
+   "kind": "thing",
+   "subject": "porzioncella di pesce",
+   "attribute": "place",
+   "value": "nel piatto di Laurina"
+  }
+ ]
+}

@@ -1,0 +1,627 @@
+{
+ "details": [
+  {
+   "para": "c01p002",
+   "kind": "relation",
+   "subject": "narratore",
+   "attribute": "nome di battesimo",
+   "value": "Epaminonda"
+  },
+  {
+   "para": "c01p002",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "chiama il marito",
+   "value": "Onda"
+  },
+  {
+   "para": "c01p002",
+   "kind": "place",
+   "subject": "studio dell'avvocato Placidi",
+   "attribute": "stato",
+   "value": "poco più di una buona intenzione"
+  },
+  {
+   "para": "c01p005",
+   "kind": "relation",
+   "subject": "suocero",
+   "attribute": "figlia",
+   "value": "Evangelina, sua figliuola"
+  },
+  {
+   "para": "c01p007",
+   "kind": "relation",
+   "subject": "zia Simplicia",
+   "attribute": "parentela",
+   "value": "vecchia zia; si offre di tenere la creatura al fonte battesimale"
+  },
+  {
+   "para": "c01p013",
+   "kind": "habit",
+   "subject": "Evangelina",
+   "attribute": "abitudine",
+   "value": "spesso seduta in un canto, curva sul cucito"
+  },
+  {
+   "para": "c01p016",
+   "kind": "place",
+   "subject": "appartamento",
+   "attribute": "stanze",
+   "value": "quattro, senza contare un bugigattolo per la fantesca"
+  },
+  {
+   "para": "c01p016",
+   "kind": "place",
+   "subject": "bugigattolo",
+   "attribute": "usato da",
+   "value": "la fantesca"
+  },
+  {
+   "para": "c01p031",
+   "kind": "thing",
+   "subject": "quadri",
+   "attribute": "numero",
+   "value": "quattro od otto; il narratore ne ha la mezza dozzina"
+  },
+  {
+   "para": "c01p033",
+   "kind": "thing",
+   "subject": "sei seggiole",
+   "attribute": "numero",
+   "value": "sei: due ai capi della tavola, quattro lungo le pareti"
+  },
+  {
+   "para": "c01p033",
+   "kind": "thing",
+   "subject": "seggiole",
+   "attribute": "materiale",
+   "value": "noce"
+  },
+  {
+   "para": "c01p033",
+   "kind": "thing",
+   "subject": "seggiole",
+   "attribute": "fondo",
+   "value": "di paglia"
+  },
+  {
+   "para": "c01p040",
+   "kind": "habit",
+   "subject": "narratore",
+   "attribute": "abitudine",
+   "value": "aspetta la clientela con una certa impazienza"
+  },
+  {
+   "para": "c01p045",
+   "kind": "habit",
+   "subject": "narratore ed Evangelina",
+   "attribute": "abitudine",
+   "value": "andare al caffè la sera e al teatro"
+  },
+  {
+   "para": "c01p046",
+   "kind": "habit",
+   "subject": "narratore",
+   "attribute": "abitudine",
+   "value": "fuma il sigaro"
+  },
+  {
+   "para": "c02p001",
+   "kind": "habit",
+   "subject": "narratore ed Evangelina",
+   "attribute": "abitudine",
+   "value": "desinare alla trattoria, variando ogni giorno"
+  },
+  {
+   "para": "c02p002",
+   "kind": "place",
+   "subject": "trattoria",
+   "attribute": "sala d'inverno",
+   "value": "molto più larga delle quattro stanze insieme; deschetto accanto ai vetri"
+  },
+  {
+   "para": "c02p002",
+   "kind": "place",
+   "subject": "trattoria",
+   "attribute": "sala d'estate",
+   "value": "giardino"
+  },
+  {
+   "para": "c02p005",
+   "kind": "habit",
+   "subject": "vecchietti",
+   "attribute": "abitudine",
+   "value": "vengono ogni giorno alla trattoria"
+  },
+  {
+   "para": "c02p005",
+   "kind": "thing",
+   "subject": "cappellino della vecchietta",
+   "attribute": "forma",
+   "value": "pareva un imbuto"
+  },
+  {
+   "para": "c02p005",
+   "kind": "holder",
+   "subject": "vecchietta",
+   "attribute": "toglie il cappellino",
+   "value": "lei si toglieva un certo cappellino; lui lo appende all'attaccapanni"
+  },
+  {
+   "para": "c02p012",
+   "kind": "place",
+   "subject": "marmocchio del terzo piano",
+   "attribute": "abita in",
+   "value": "terzo piano"
+  },
+  {
+   "para": "c03p001",
+   "kind": "thing",
+   "subject": "merlo",
+   "attribute": "specie",
+   "value": "non era propriamente un merlo; cantava come un tenore"
+  },
+  {
+   "para": "c03p001",
+   "kind": "habit",
+   "subject": "merlo",
+   "attribute": "abitudine",
+   "value": "cantava tutto il giorno il nostro epitalamio"
+  },
+  {
+   "para": "c03p002",
+   "kind": "place",
+   "subject": "merlo",
+   "attribute": "abita in",
+   "value": "gabbia, un cantuccio"
+  },
+  {
+   "para": "c03p003",
+   "kind": "place",
+   "subject": "merlo",
+   "attribute": "sepolto",
+   "value": "in giardino"
+  },
+  {
+   "para": "c03p003",
+   "kind": "saw",
+   "subject": "portinaio",
+   "attribute": "dice al narratore",
+   "value": "il merlo è stato sepolto in giardino"
+  },
+  {
+   "para": "c03p002",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "tenuta all'oscuro",
+   "value": "del dramma dell'ago da cucire e della morte del merlo"
+  },
+  {
+   "para": "c03p004",
+   "kind": "habit",
+   "subject": "merlo",
+   "attribute": "abitudine",
+   "value": "beccava insetti e bricciole di carne con avidità"
+  },
+  {
+   "para": "c03p004",
+   "kind": "holder",
+   "subject": "ago da cucire",
+   "attribute": "preso da",
+   "value": "rubato a mia moglie"
+  },
+  {
+   "para": "c03p006",
+   "kind": "thing",
+   "subject": "gabbia",
+   "attribute": "stato",
+   "value": "vuota, dopo la morte del merlo"
+  },
+  {
+   "para": "c03p012",
+   "kind": "habit",
+   "subject": "narratore",
+   "attribute": "abitudine",
+   "value": "frugare nei codici dalla mattina alla sera, aspettando il primo cliente"
+  },
+  {
+   "para": "c03p012",
+   "kind": "thing",
+   "subject": "carte del narratore",
+   "attribute": "stato",
+   "value": "messe in fascio"
+  },
+  {
+   "para": "c03p014",
+   "kind": "habit",
+   "subject": "Evangelina",
+   "attribute": "abitudine",
+   "value": "da una settimana non mangiava quasi"
+  },
+  {
+   "para": "c03p017",
+   "kind": "place",
+   "subject": "medico celebre",
+   "attribute": "abita in",
+   "value": "primo piano"
+  },
+  {
+   "para": "c03p017",
+   "kind": "thing",
+   "subject": "carrozza del medico",
+   "attribute": "uso",
+   "value": "faceva le sue visite in carrozza"
+  },
+  {
+   "para": "c04p016",
+   "kind": "holder",
+   "subject": "fantesca",
+   "attribute": "porta",
+   "value": "il caffè"
+  },
+  {
+   "para": "c04p019",
+   "kind": "saw",
+   "subject": "fantesca",
+   "attribute": "sente dire",
+   "value": "Sono un po' costipata, non sarà nulla (bugia del narratore)"
+  },
+  {
+   "para": "c04p021",
+   "kind": "habit",
+   "subject": "fantesca",
+   "attribute": "abitudine",
+   "value": "ciarliera"
+  },
+  {
+   "para": "c04p021",
+   "kind": "place",
+   "subject": "cavalli del dottore",
+   "attribute": "stanno in",
+   "value": "scuderia"
+  },
+  {
+   "para": "c04p024",
+   "kind": "saw",
+   "subject": "padre di Evangelina",
+   "attribute": "sa",
+   "value": "della gravidanza, lui solo"
+  },
+  {
+   "para": "c05p002",
+   "kind": "place",
+   "subject": "inquilino del secondo piano",
+   "attribute": "abita in",
+   "value": "secondo piano"
+  },
+  {
+   "para": "c05p002",
+   "kind": "place",
+   "subject": "inquilino del secondo piano",
+   "attribute": "va verso",
+   "value": "bastioni"
+  },
+  {
+   "para": "c05p007",
+   "kind": "thing",
+   "subject": "Emilietto",
+   "attribute": "vestiti",
+   "value": "omeri ignudi"
+  },
+  {
+   "para": "c05p013",
+   "kind": "thing",
+   "subject": "bottoncino da camicia del narratore",
+   "attribute": "materiale",
+   "value": "vetro sfaccettato"
+  },
+  {
+   "para": "c05p014",
+   "kind": "relation",
+   "subject": "Emilietto",
+   "attribute": "figlio di",
+   "value": "la giovane madre"
+  },
+  {
+   "para": "c05p014",
+   "kind": "holder",
+   "subject": "Emilietto",
+   "attribute": "tenuto in braccio",
+   "value": "dal narratore, poi ripreso dalla madre"
+  },
+  {
+   "para": "c05p026",
+   "kind": "relation",
+   "subject": "narratore",
+   "attribute": "età",
+   "value": "settant'anni sonati, oggi"
+  },
+  {
+   "para": "c05p027",
+   "kind": "relation",
+   "subject": "narratore",
+   "attribute": "età",
+   "value": "venticinque anni, quel giorno"
+  },
+  {
+   "para": "c05p029",
+   "kind": "habit",
+   "subject": "narratore giovane",
+   "attribute": "abitudine",
+   "value": "cinico per vezzo, scioperato per abitudine"
+  },
+  {
+   "para": "c05p031",
+   "kind": "place",
+   "subject": "narratore",
+   "attribute": "esame di diritto canonico",
+   "value": "Università di Pavia"
+  },
+  {
+   "para": "c05p031",
+   "kind": "place",
+   "subject": "narratore",
+   "attribute": "matrimonio",
+   "value": "dinanzi al sindaco"
+  },
+  {
+   "para": "c05p031",
+   "kind": "thing",
+   "subject": "anello dottorale",
+   "attribute": "dimensione",
+   "value": "enorme"
+  },
+  {
+   "para": "c05p031",
+   "kind": "thing",
+   "subject": "toga",
+   "attribute": "dimensione",
+   "value": "sterminata"
+  },
+  {
+   "para": "c05p033",
+   "kind": "habit",
+   "subject": "vecchierello canuto",
+   "attribute": "abitudine",
+   "value": "siede sempre nella stessa panca, all'ombra delle acacie"
+  },
+  {
+   "para": "c05p033",
+   "kind": "thing",
+   "subject": "panca",
+   "attribute": "materiale",
+   "value": "granito"
+  },
+  {
+   "para": "c05p034",
+   "kind": "relation",
+   "subject": "vecchio",
+   "attribute": "figli",
+   "value": "morti (immaginato dal narratore)"
+  },
+  {
+   "para": "c05p038",
+   "kind": "thing",
+   "subject": "nido di fringuello",
+   "attribute": "stato",
+   "value": "incominciato"
+  },
+  {
+   "para": "c05p038",
+   "kind": "place",
+   "subject": "nido di fringuello",
+   "attribute": "sta in",
+   "value": "fitto dei rami dell'acacia"
+  },
+  {
+   "para": "c05p038",
+   "kind": "holder",
+   "subject": "fringuello",
+   "attribute": "tiene in bocca",
+   "value": "una pagliuzza"
+  },
+  {
+   "para": "c05p039",
+   "kind": "place",
+   "subject": "laghetto",
+   "attribute": "contiene",
+   "value": "anitrelle e pesciolini d'oro"
+  },
+  {
+   "para": "c05p048",
+   "kind": "thing",
+   "subject": "panca di sasso",
+   "attribute": "materiale",
+   "value": "sasso"
+  },
+  {
+   "para": "c05p048",
+   "kind": "place",
+   "subject": "panca di sasso",
+   "attribute": "sta in",
+   "value": "fra le spire della glicinia"
+  },
+  {
+   "para": "c05p049",
+   "kind": "thing",
+   "subject": "donnina",
+   "attribute": "capelli",
+   "value": "biondi, un monte di capelli"
+  },
+  {
+   "para": "c05p049",
+   "kind": "thing",
+   "subject": "donnina",
+   "attribute": "occhi",
+   "value": "azzurri"
+  },
+  {
+   "para": "c05p049",
+   "kind": "thing",
+   "subject": "donnina",
+   "attribute": "naso",
+   "value": "aquilino"
+  },
+  {
+   "para": "c05p052",
+   "kind": "thing",
+   "subject": "fiore del prato",
+   "attribute": "posto",
+   "value": "fra i capelli della donnina bionda"
+  },
+  {
+   "para": "c06p003",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "vede",
+   "value": "il marito dal finestrino"
+  },
+  {
+   "para": "c06p007",
+   "kind": "thing",
+   "subject": "orologio a pendolo",
+   "attribute": "numero",
+   "value": "unico, della casa"
+  },
+  {
+   "para": "c06p009",
+   "kind": "thing",
+   "subject": "limonata",
+   "attribute": "mancano",
+   "value": "zucchero e limone"
+  },
+  {
+   "para": "c06p023",
+   "kind": "thing",
+   "subject": "grosso volume in folio",
+   "attribute": "argomento",
+   "value": "ostetricia"
+  },
+  {
+   "para": "c06p023",
+   "kind": "place",
+   "subject": "grosso volume in folio",
+   "attribute": "posto",
+   "value": "ultimo palchetto della libreria del narratore"
+  },
+  {
+   "para": "c06p023",
+   "kind": "thing",
+   "subject": "scaleo della libreria",
+   "attribute": "uso",
+   "value": "Evangelina ci sale per prendere il volume"
+  },
+  {
+   "para": "c06p025",
+   "kind": "holder",
+   "subject": "grosso volume in folio",
+   "attribute": "tenuto da",
+   "value": "il narratore, poi chiuso a chiave nella scrivania"
+  },
+  {
+   "para": "c06p025",
+   "kind": "thing",
+   "subject": "scrivania",
+   "attribute": "stato",
+   "value": "chiusa a chiave"
+  },
+  {
+   "para": "c06p026",
+   "kind": "place",
+   "subject": "mio suocero",
+   "attribute": "abita in",
+   "value": "campagna"
+  },
+  {
+   "para": "c06p034",
+   "kind": "thing",
+   "subject": "figlio nascituro",
+   "attribute": "mese di nascita previsto",
+   "value": "gennaio"
+  },
+  {
+   "para": "c06p037",
+   "kind": "relation",
+   "subject": "mio padre e mio nonno",
+   "attribute": "malattie ereditarie",
+   "value": "non ne soffrivano"
+  },
+  {
+   "para": "c06p038",
+   "kind": "thing",
+   "subject": "puttini di gesso",
+   "attribute": "numero",
+   "value": "due, nudi, grassocci, tondi"
+  },
+  {
+   "para": "c06p038",
+   "kind": "thing",
+   "subject": "puttino di gesso che ride",
+   "attribute": "materiale",
+   "value": "gesso"
+  },
+  {
+   "para": "c06p038",
+   "kind": "place",
+   "subject": "puttino di gesso che ride",
+   "attribute": "sta in",
+   "value": "camera da letto"
+  },
+  {
+   "para": "c06p038",
+   "kind": "place",
+   "subject": "puttino di gesso che piange",
+   "attribute": "sta in",
+   "value": "salotto"
+  },
+  {
+   "para": "c06p038",
+   "kind": "habit",
+   "subject": "Evangelina",
+   "attribute": "abitudine",
+   "value": "sonnellino meridiano"
+  },
+  {
+   "para": "c06p040",
+   "kind": "saw",
+   "subject": "Evangelina",
+   "attribute": "consolata da",
+   "value": "la sarta"
+  },
+  {
+   "para": "c06p042",
+   "kind": "holder",
+   "subject": "camicini",
+   "attribute": "preparati da",
+   "value": "Evangelina"
+  },
+  {
+   "para": "c06p042",
+   "kind": "thing",
+   "subject": "camicini",
+   "attribute": "dimensione",
+   "value": "soverchiamente piccoli, secondo il narratore"
+  },
+  {
+   "para": "c06p043",
+   "kind": "holder",
+   "subject": "camicino",
+   "attribute": "preso da",
+   "value": "il narratore, nascostamente"
+  },
+  {
+   "para": "c06p043",
+   "kind": "thing",
+   "subject": "camicino",
+   "attribute": "dimensione",
+   "value": "un po' stretto, sul puttino di gesso"
+  },
+  {
+   "para": "c06p044",
+   "kind": "thing",
+   "subject": "camicino",
+   "attribute": "dimensione",
+   "value": "più grande del modello, secondo Evangelina"
+  }
+ ]
+}

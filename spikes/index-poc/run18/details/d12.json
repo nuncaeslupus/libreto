@@ -1,0 +1,669 @@
+{
+ "details": [
+  {
+   "para": "c66p001",
+   "kind": "habit",
+   "subject": "mio suocero",
+   "attribute": "habit",
+   "value": "fa la sua passeggiata solita"
+  },
+  {
+   "para": "c66p002",
+   "kind": "place",
+   "subject": "mio suocero",
+   "attribute": "stays in",
+   "value": "sua stanza (camera dell'ammalato)"
+  },
+  {
+   "para": "c66p005",
+   "kind": "habit",
+   "subject": "mio suocero",
+   "attribute": "habit",
+   "value": "non voleva sapere di medici; non ha mai avuto fiducia nelle medicine"
+  },
+  {
+   "para": "c66p008",
+   "kind": "place",
+   "subject": "medico",
+   "attribute": "enters",
+   "value": "camera dell'ammalato, in punta di piedi"
+  },
+  {
+   "para": "c66p010",
+   "kind": "habit",
+   "subject": "mio suocero",
+   "attribute": "habit",
+   "value": "essere sempre sano (decoro)"
+  },
+  {
+   "para": "c66p015",
+   "kind": "thing",
+   "subject": "pozione calmante",
+   "attribute": "kind",
+   "value": "pozione calmante, una buona cucchiaiata ogni ora"
+  },
+  {
+   "para": "c66p016",
+   "kind": "thing",
+   "subject": "pozione calmante",
+   "attribute": "sweetness",
+   "value": "non troppo dolce"
+  },
+  {
+   "para": "c66p018",
+   "kind": "saw",
+   "subject": "i ragazzi (figli)",
+   "attribute": "is told",
+   "value": "non devono sapere che è in fil di vita"
+  },
+  {
+   "para": "c66p023",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "daughter of",
+   "value": "mio suocero"
+  },
+  {
+   "para": "c66p026",
+   "kind": "place",
+   "subject": "Evangelina",
+   "attribute": "stays in",
+   "value": "al capezzale del padre"
+  },
+  {
+   "para": "c66p031",
+   "kind": "relation",
+   "subject": "Laurina",
+   "attribute": "married to",
+   "value": "dottor Lelli (pochi mesi di matrimonio)"
+  },
+  {
+   "para": "c66p031",
+   "kind": "relation",
+   "subject": "dottor Lelli",
+   "attribute": "relation",
+   "value": "nostro genero"
+  },
+  {
+   "para": "c66p031",
+   "kind": "saw",
+   "subject": "dottor Lelli",
+   "attribute": "is told",
+   "value": "con un telegramma, per un consulto"
+  },
+  {
+   "para": "c66p038",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "travels to",
+   "value": "Pisa, poi Firenze, Roma e Napoli"
+  },
+  {
+   "para": "c66p038",
+   "kind": "relation",
+   "subject": "Augusto",
+   "attribute": "brother of",
+   "value": "Laurina"
+  },
+  {
+   "para": "c66p041",
+   "kind": "saw",
+   "subject": "mio suocero",
+   "attribute": "is told",
+   "value": "la buona notizia, sussurrata da Laurina"
+  },
+  {
+   "para": "c66p047",
+   "kind": "saw",
+   "subject": "mio suocero",
+   "attribute": "is told",
+   "value": "una bugia: Laurina lo ha ingannato"
+  },
+  {
+   "para": "c66p081",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "stays in",
+   "value": "Napoli"
+  },
+  {
+   "para": "c67p001",
+   "kind": "holder",
+   "subject": "rosaio",
+   "attribute": "planted by",
+   "value": "io e mio genero"
+  },
+  {
+   "para": "c67p001",
+   "kind": "thing",
+   "subject": "rosaio",
+   "attribute": "kind",
+   "value": "piantato sulla sepoltura del nonno"
+  },
+  {
+   "para": "c67p001",
+   "kind": "place",
+   "subject": "tomba del nonno",
+   "attribute": "lies in",
+   "value": "sepoltura all'aperto"
+  },
+  {
+   "para": "c67p002",
+   "kind": "thing",
+   "subject": "passero",
+   "attribute": "where",
+   "value": "nel viale del cimitero, il giorno della sepoltura"
+  },
+  {
+   "para": "c67p004",
+   "kind": "holder",
+   "subject": "Augusto",
+   "attribute": "gives",
+   "value": "lettera ai genitori, scritta dal golfo di Napoli"
+  },
+  {
+   "para": "c67p004",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "stays in",
+   "value": "golfo di Napoli (Posilippo e Sorrento)"
+  },
+  {
+   "para": "c67p005",
+   "kind": "thing",
+   "subject": "telegramma",
+   "attribute": "text",
+   "value": "aspettami"
+  },
+  {
+   "para": "c67p009",
+   "kind": "habit",
+   "subject": "io (narratore)",
+   "attribute": "habit",
+   "value": "quando penso molto rallento fin quasi a fermarmi, e l'ho sempre fatto"
+  },
+  {
+   "para": "c67p010",
+   "kind": "thing",
+   "subject": "scrivania",
+   "attribute": "used by",
+   "value": "Evangelina, che vi si siede e scrive a suo figlio"
+  },
+  {
+   "para": "c67p010",
+   "kind": "thing",
+   "subject": "biglietto di carta",
+   "attribute": "kind",
+   "value": "primo biglietto di carta capitatole"
+  },
+  {
+   "para": "c67p010",
+   "kind": "holder",
+   "subject": "Evangelina",
+   "attribute": "writes to",
+   "value": "Augusto"
+  },
+  {
+   "para": "c67p011",
+   "kind": "thing",
+   "subject": "foglio (secondo)",
+   "attribute": "written by",
+   "value": "scrivano dell'avvocato Volli, in magnifico rondo, sottoscritto con uno sgorbio dell'avvocato Volli"
+  },
+  {
+   "para": "c67p011",
+   "kind": "relation",
+   "subject": "avvocato Volli",
+   "attribute": "relation",
+   "value": "mio avversario nella quistione di un prato irrigatorio"
+  },
+  {
+   "para": "c67p011",
+   "kind": "relation",
+   "subject": "Evangelina",
+   "attribute": "married to",
+   "value": "io (narratore)"
+  },
+  {
+   "para": "c67p016",
+   "kind": "relation",
+   "subject": "dottor Lelli",
+   "attribute": "relation",
+   "value": "mio genero"
+  },
+  {
+   "para": "c67p025",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "arrives",
+   "value": "di là, proprio dietro l'uscio"
+  },
+  {
+   "para": "c67p028",
+   "kind": "saw",
+   "subject": "Augusto",
+   "attribute": "is told",
+   "value": "da una lettera di sua sorella (Laurina)"
+  },
+  {
+   "para": "c67p029",
+   "kind": "thing",
+   "subject": "ritratto del vecchio",
+   "attribute": "where",
+   "value": "nella cameretta abbandonata dal nonno"
+  },
+  {
+   "para": "c67p029",
+   "kind": "place",
+   "subject": "cameretta del nonno",
+   "attribute": "state",
+   "value": "abbandonata"
+  },
+  {
+   "para": "c67p029",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "goes to",
+   "value": "cimitero"
+  },
+  {
+   "para": "c68p002",
+   "kind": "thing",
+   "subject": "domanda",
+   "attribute": "material",
+   "value": "carta bollata"
+  },
+  {
+   "para": "c68p002",
+   "kind": "relation",
+   "subject": "consigliere Longhi",
+   "attribute": "relation",
+   "value": "mio buon amico"
+  },
+  {
+   "para": "c68p003",
+   "kind": "holder",
+   "subject": "toga",
+   "attribute": "holder",
+   "value": "Augusto; poi consegnata al vecchio usciere"
+  },
+  {
+   "para": "c68p003",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "travels to",
+   "value": "tribunale"
+  },
+  {
+   "para": "c68p008",
+   "kind": "relation",
+   "subject": "Augusto (avvocato Placidi juniore)",
+   "attribute": "son of",
+   "value": "io (avvocato Placidi seniore)"
+  },
+  {
+   "para": "c68p008",
+   "kind": "place",
+   "subject": "avvocato Placidi seniore",
+   "attribute": "stays in",
+   "value": "in piedi, con le spalle al muro dell'aula"
+  },
+  {
+   "para": "c68p012",
+   "kind": "thing",
+   "subject": "toga",
+   "attribute": "state",
+   "value": "nuova"
+  },
+  {
+   "para": "c68p019",
+   "kind": "place",
+   "subject": "mio suocero",
+   "attribute": "sits in",
+   "value": "prima fila del processo"
+  },
+  {
+   "para": "c68p021",
+   "kind": "thing",
+   "subject": "orologio d'argento",
+   "attribute": "material",
+   "value": "argento"
+  },
+  {
+   "para": "c68p021",
+   "kind": "holder",
+   "subject": "orologio d'argento",
+   "attribute": "holder",
+   "value": "garzone macellaio, sotto il grembiale"
+  },
+  {
+   "para": "c68p021",
+   "kind": "thing",
+   "subject": "grembiale del macellaio",
+   "attribute": "state",
+   "value": "insanguinato"
+  },
+  {
+   "para": "c68p021",
+   "kind": "place",
+   "subject": "garzone macellaio",
+   "attribute": "goes to",
+   "value": "macello"
+  },
+  {
+   "para": "c68p022",
+   "kind": "place",
+   "subject": "primo cliente di Augusto",
+   "attribute": "lives in",
+   "value": "reclusione (carcere)"
+  },
+  {
+   "para": "c69p001",
+   "kind": "place",
+   "subject": "Augusto",
+   "attribute": "works in",
+   "value": "studio di suo padre"
+  },
+  {
+   "para": "c69p001",
+   "kind": "thing",
+   "subject": "cause nello studio",
+   "attribute": "number",
+   "value": "cinquanta, vecchie o nuove"
+  },
+  {
+   "para": "c69p005",
+   "kind": "place",
+   "subject": "Angela",
+   "attribute": "stays in",
+   "value": "vano della finestra"
+  },
+  {
+   "para": "c69p011",
+   "kind": "thing",
+   "subject": "porta della sala d'udienza",
+   "attribute": "state",
+   "value": "socchiusa"
+  },
+  {
+   "para": "c69p011",
+   "kind": "place",
+   "subject": "io (narratore)",
+   "attribute": "comes to",
+   "value": "tribunale, in ritardo"
+  },
+  {
+   "para": "c69p011",
+   "kind": "saw",
+   "subject": "io (narratore)",
+   "attribute": "overhears",
+   "value": "l'usciere: \"Suo padre parlava bene anche lui, ma questo qui...\""
+  },
+  {
+   "para": "c69p016",
+   "kind": "relation",
+   "subject": "agente di cambio",
+   "attribute": "neighbour",
+   "value": "uscio di casa dirimpetto al mio, nel medesimo pianerottolo"
+  },
+  {
+   "para": "c69p016",
+   "kind": "place",
+   "subject": "io (narratore)",
+   "attribute": "comes from",
+   "value": "mio paesello natale"
+  },
+  {
+   "para": "c69p017",
+   "kind": "place",
+   "subject": "io (narratore)",
+   "attribute": "is in",
+   "value": "sotto i portici del tribunale"
+  },
+  {
+   "para": "c69p017",
+   "kind": "place",
+   "subject": "mio suocero",
+   "attribute": "lies in",
+   "value": "camposanto"
+  },
+  {
+   "para": "c69p021",
+   "kind": "habit",
+   "subject": "io (narratore)",
+   "attribute": "habit",
+   "value": "decise di non parlare mai più in tribunale"
+  },
+  {
+   "para": "c69p025",
+   "kind": "habit",
+   "subject": "Augusto",
+   "attribute": "habit",
+   "value": "assicura che è verissimo; lo dice a tutti e a me stesso"
+  },
+  {
+   "para": "c70p011",
+   "kind": "relation",
+   "subject": "una delle bisnonne di Laurina",
+   "attribute": "had",
+   "value": "sei figli"
+  },
+  {
+   "para": "c70p011",
+   "kind": "relation",
+   "subject": "l'altra bisnonna di Laurina",
+   "attribute": "had",
+   "value": "nove figli, due dei quali gemelli"
+  },
+  {
+   "para": "c70p017",
+   "kind": "holder",
+   "subject": "lettera del dottor Lelli",
+   "attribute": "gives to",
+   "value": "suocero e suocera (io ed Evangelina)"
+  },
+  {
+   "para": "c70p027",
+   "kind": "place",
+   "subject": "io (narratore)",
+   "attribute": "lives in",
+   "value": "Pavia (la lascia)"
+  },
+  {
+   "para": "c70p027",
+   "kind": "place",
+   "subject": "io (narratore)",
+   "attribute": "travels to",
+   "value": "Milano"
+  },
+  {
+   "para": "c70p027",
+   "kind": "thing",
+   "subject": "treno",
+   "attribute": "kind",
+   "value": "omnibus"
+  },
+  {
+   "para": "c70p034",
+   "kind": "place",
+   "subject": "io (narratore)",
+   "attribute": "says he goes to",
+   "value": "tribunale"
+  },
+  {
+   "para": "c70p043",
+   "kind": "habit",
+   "subject": "io ed Evangelina",
+   "attribute": "habit",
+   "value": "voltarsi l'uno verso l'altra quando ci separiamo"
+  },
+  {
+   "para": "c70p045",
+   "kind": "place",
+   "subject": "io (narratore)",
+   "attribute": "goes to",
+   "value": "cimitero, non al tribunale"
+  },
+  {
+   "para": "c70p048",
+   "kind": "relation",
+   "subject": "io (narratore)",
+   "attribute": "relation",
+   "value": "nonno della neonata"
+  },
+  {
+   "para": "c70p049",
+   "kind": "thing",
+   "subject": "rosaio",
+   "attribute": "state",
+   "value": "scomparso (dalla mente del narratore)"
+  },
+  {
+   "para": "c70p049",
+   "kind": "thing",
+   "subject": "tomba di mio suocero",
+   "attribute": "decoration",
+   "value": "cortine di mussola bianca, come una culla"
+  },
+  {
+   "para": "c70p050",
+   "kind": "habit",
+   "subject": "io (narratore)",
+   "attribute": "habit",
+   "value": "quando fantastico, corro"
+  },
+  {
+   "para": "c70p062",
+   "kind": "thing",
+   "subject": "carrozza",
+   "attribute": "used by",
+   "value": "Evangelina, per andare al cimitero"
+  },
+  {
+   "para": "c70p068",
+   "kind": "thing",
+   "subject": "mazzolino di viole",
+   "attribute": "kind",
+   "value": "viole"
+  },
+  {
+   "para": "c70p068",
+   "kind": "holder",
+   "subject": "mazzolino di viole",
+   "attribute": "holder",
+   "value": "Evangelina, sotto il mantello"
+  },
+  {
+   "para": "c70p070",
+   "kind": "thing",
+   "subject": "salice",
+   "attribute": "location",
+   "value": "nasconde la colonnina della tomba"
+  },
+  {
+   "para": "c70p070",
+   "kind": "thing",
+   "subject": "colonnina della tomba",
+   "attribute": "decoration",
+   "value": "due corone sul capitello: a mio padre, a mio nonno"
+  },
+  {
+   "para": "c70p071",
+   "kind": "thing",
+   "subject": "rosaio",
+   "attribute": "state",
+   "value": "fiorito"
+  },
+  {
+   "para": "c70p073",
+   "kind": "thing",
+   "subject": "foglie accartocciate",
+   "attribute": "state",
+   "value": "accartocciate da un bruco per la sua famiglia"
+  },
+  {
+   "para": "c70p076",
+   "kind": "thing",
+   "subject": "ragno",
+   "attribute": "kind",
+   "value": "trappola (fili dalla colonna al rosaio)"
+  },
+  {
+   "para": "c70p077",
+   "kind": "thing",
+   "subject": "muricciuolo del cimitero",
+   "attribute": "state",
+   "value": "non ha trattenuto maggio"
+  },
+  {
+   "para": "c70p078",
+   "kind": "thing",
+   "subject": "lucertola",
+   "attribute": "colour",
+   "value": "bruna"
+  },
+  {
+   "para": "c70p078",
+   "kind": "thing",
+   "subject": "formicaio",
+   "attribute": "location",
+   "value": "ingresso sotto la terra della tomba di mio suocero"
+  },
+  {
+   "para": "c70p078",
+   "kind": "holder",
+   "subject": "poca terra della fossa",
+   "attribute": "holder",
+   "value": "mio suocero"
+  },
+  {
+   "para": "c70p079",
+   "kind": "place",
+   "subject": "formiche",
+   "attribute": "lives in",
+   "value": "fossa del nostro caro vecchio"
+  },
+  {
+   "para": "c70p080",
+   "kind": "thing",
+   "subject": "formiche (piccola gente)",
+   "attribute": "colour",
+   "value": "nera"
+  },
+  {
+   "para": "c70p086",
+   "kind": "relation",
+   "subject": "figli del narratore",
+   "attribute": "children",
+   "value": "due nati; il terzo ancora da nascere"
+  },
+  {
+   "para": "c70p089",
+   "kind": "holder",
+   "subject": "lettera del narratore",
+   "attribute": "gives to",
+   "value": "Laurina (nutrirsi bene, non correre)"
+  },
+  {
+   "para": "c70p091",
+   "kind": "holder",
+   "subject": "neonata (nipotina)",
+   "attribute": "held by",
+   "value": "il nonno (narratore), nelle braccia"
+  },
+  {
+   "para": "c70p099",
+   "kind": "thing",
+   "subject": "baffi del nonno (narratore)",
+   "attribute": "state",
+   "value": "ostacolo per baciare la neonata"
+  },
+  {
+   "para": "c70p101",
+   "kind": "relation",
+   "subject": "neonata (nipotina)",
+   "attribute": "resembles",
+   "value": "il nonno (narratore), negli occhi, nella fronte e nel naso"
+  }
+ ]
+}

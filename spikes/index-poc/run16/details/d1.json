@@ -1,0 +1,1978 @@
+{
+ "details": [
+  {
+   "para": "c01p002",
+   "kind": "relation",
+   "subject": "Frau Hellwege",
+   "attribute": "mother of",
+   "value": "vier Töchter"
+  },
+  {
+   "para": "c01p002",
+   "kind": "relation",
+   "subject": "Rechtsanwalt Hellwege",
+   "attribute": "husband of",
+   "value": "Frau Hellwege"
+  },
+  {
+   "para": "c01p002",
+   "kind": "place",
+   "subject": "Frau Hellwege",
+   "attribute": "lived in",
+   "value": "bäuerisches Landhaus"
+  },
+  {
+   "para": "c01p005",
+   "kind": "thing",
+   "subject": "Sarg",
+   "attribute": "stands on",
+   "value": "zwei Holzblöcken auf der Strohmatte"
+  },
+  {
+   "para": "c01p005",
+   "kind": "place",
+   "subject": "Diele",
+   "attribute": "description",
+   "value": "hoher, dämmeriger Raum"
+  },
+  {
+   "para": "c01p005",
+   "kind": "thing",
+   "subject": "Türen nach draußen",
+   "attribute": "state",
+   "value": "bis zu Kopfeshöhe geschlossen"
+  },
+  {
+   "para": "c01p005",
+   "kind": "thing",
+   "subject": "Wände der Diele",
+   "attribute": "colour",
+   "value": "bläulichweiß gekalkt"
+  },
+  {
+   "para": "c01p005",
+   "kind": "thing",
+   "subject": "Eichenlaubgirlanden",
+   "attribute": "state",
+   "value": "geringelt, Trauerschmuck an den Wänden"
+  },
+  {
+   "para": "c01p005",
+   "kind": "thing",
+   "subject": "Schranke und alte Truhen",
+   "attribute": "place",
+   "value": "vorn an den Wänden der Diele"
+  },
+  {
+   "para": "c01p006",
+   "kind": "thing",
+   "subject": "bäuerische Kränze",
+   "attribute": "place",
+   "value": "zu Füßen des Sarges auf der Strohmatte"
+  },
+  {
+   "para": "c01p006",
+   "kind": "thing",
+   "subject": "bäuerische Kränze",
+   "attribute": "colour",
+   "value": "robuste Farben"
+  },
+  {
+   "para": "c01p006",
+   "kind": "thing",
+   "subject": "vordere Tür",
+   "attribute": "state",
+   "value": "stand weit offen"
+  },
+  {
+   "para": "c01p006",
+   "kind": "thing",
+   "subject": "Decke der Diele",
+   "attribute": "state",
+   "value": "geschwärzt"
+  },
+  {
+   "para": "c01p010",
+   "kind": "holder",
+   "subject": "Evelyn",
+   "attribute": "gives",
+   "value": "großen Strauß Wiesen-Vergißmeinnicht auf den schwarzen Deckel des Sarges"
+  },
+  {
+   "para": "c01p010",
+   "kind": "thing",
+   "subject": "Sargdeckel",
+   "attribute": "colour",
+   "value": "schwarz"
+  },
+  {
+   "para": "c01p016",
+   "kind": "thing",
+   "subject": "Marianne's Konfirmationskleid",
+   "attribute": "size",
+   "value": "zu eng für ihre weichen Formen"
+  },
+  {
+   "para": "c01p016",
+   "kind": "thing",
+   "subject": "Marianne's Konfirmationskleid",
+   "attribute": "size",
+   "value": "Ärmel viel zu kurz"
+  },
+  {
+   "para": "c01p009",
+   "kind": "thing",
+   "subject": "Evelyn's Haar",
+   "attribute": "colour",
+   "value": "blaßblond"
+  },
+  {
+   "para": "c01p045",
+   "kind": "saw",
+   "subject": "Evelyn",
+   "attribute": "saw",
+   "value": "haarige Raupe kroch am Sarg hinauf"
+  },
+  {
+   "para": "c01p049",
+   "kind": "holder",
+   "subject": "Marianne",
+   "attribute": "carries",
+   "value": "Raupe in den Garten und legt sie auf den Rasen"
+  },
+  {
+   "para": "c01p058",
+   "kind": "place",
+   "subject": "Wohnzimmer",
+   "attribute": "description",
+   "value": "großer Raum mit vier niedrigen Fenstern"
+  },
+  {
+   "para": "c01p058",
+   "kind": "thing",
+   "subject": "Vorhänge",
+   "attribute": "material",
+   "value": "weiße Mullvorhänge mit roten Übergardinen"
+  },
+  {
+   "para": "c01p058",
+   "kind": "thing",
+   "subject": "Fensterbänke Geranien",
+   "attribute": "colour",
+   "value": "blutrot"
+  },
+  {
+   "para": "c01p058",
+   "kind": "thing",
+   "subject": "Zimmerlinden",
+   "attribute": "description",
+   "value": "schmächtig, große Blätter"
+  },
+  {
+   "para": "c01p058",
+   "kind": "thing",
+   "subject": "Sofa",
+   "attribute": "colour",
+   "value": "rot, mit altem Gobelinstoff überzogen"
+  },
+  {
+   "para": "c01p058",
+   "kind": "thing",
+   "subject": "Damenschreibtisch",
+   "attribute": "holder",
+   "value": "Frau Hellwege schrieb ihre wenigen Briefe daran"
+  },
+  {
+   "para": "c01p058",
+   "kind": "thing",
+   "subject": "Bärenfell",
+   "attribute": "colour",
+   "value": "weiß"
+  },
+  {
+   "para": "c01p058",
+   "kind": "thing",
+   "subject": "Bärenfell",
+   "attribute": "place",
+   "value": "vor dem Kamin"
+  },
+  {
+   "para": "c01p058",
+   "kind": "thing",
+   "subject": "runder Tisch",
+   "attribute": "description",
+   "value": "handfest, Holzplatte blankgescheuert"
+  },
+  {
+   "para": "c01p058",
+   "kind": "thing",
+   "subject": "Bauernstühle",
+   "attribute": "colour",
+   "value": "grüne Seidenkissen"
+  },
+  {
+   "para": "c01p058",
+   "kind": "thing",
+   "subject": "Tisch",
+   "attribute": "state",
+   "value": "zum Abendessen gedeckt"
+  },
+  {
+   "para": "c01p059",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth's Haar",
+   "attribute": "colour",
+   "value": "krauses rotgoldenes Haar"
+  },
+  {
+   "para": "c01p059",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth's Augen",
+   "attribute": "colour",
+   "value": "blaßgrau"
+  },
+  {
+   "para": "c01p059",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth",
+   "attribute": "description",
+   "value": "feinknochige Figur, Nase fein und fest"
+  },
+  {
+   "para": "c01p060",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "habit",
+   "value": "steht gern in der Dämmerung am Fenster"
+  },
+  {
+   "para": "c01p060",
+   "kind": "thing",
+   "subject": "Julie's Kleid",
+   "attribute": "colour",
+   "value": "blaßblaues Leinenkleid"
+  },
+  {
+   "para": "c01p061",
+   "kind": "thing",
+   "subject": "Teekanne Tine Schwenke",
+   "attribute": "colour",
+   "value": "große grünglasiert"
+  },
+  {
+   "para": "c01p061",
+   "kind": "thing",
+   "subject": "Tassen",
+   "attribute": "colour",
+   "value": "gelb, grün, blau"
+  },
+  {
+   "para": "c01p080",
+   "kind": "thing",
+   "subject": "Kleid von Vaters Tod",
+   "attribute": "holder",
+   "value": "Agnes Elisabeth zieht es an"
+  },
+  {
+   "para": "c01p081",
+   "kind": "thing",
+   "subject": "Julie's Kleid",
+   "attribute": "holder",
+   "value": "Julie behält das Kleid an, das sie trägt"
+  },
+  {
+   "para": "c01p082",
+   "kind": "thing",
+   "subject": "Kranz aus Lavendel, Reseden und Flocks",
+   "attribute": "holder",
+   "value": "Gesch Margret bringt ihn"
+  },
+  {
+   "para": "c01p082",
+   "kind": "relation",
+   "subject": "Gesch Margret",
+   "attribute": "role",
+   "value": "das Mädchen im Haus"
+  },
+  {
+   "para": "c01p087",
+   "kind": "thing",
+   "subject": "Marianne's Kleid",
+   "attribute": "colour",
+   "value": "schwarz"
+  },
+  {
+   "para": "c01p087",
+   "kind": "holder",
+   "subject": "Evelyn",
+   "attribute": "has",
+   "value": "Taschentuch, zieht es heraus"
+  },
+  {
+   "para": "c01p090",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth's Kleid",
+   "attribute": "colour",
+   "value": "blaßgrünes Kattunkleid"
+  },
+  {
+   "para": "c01p093",
+   "kind": "thing",
+   "subject": "Schal",
+   "attribute": "holder",
+   "value": "Agnes Elisabeth nimmt ihn vom Sessel und wickelt Evelyns Füße hinein"
+  },
+  {
+   "para": "c01p093",
+   "kind": "thing",
+   "subject": "Evelyns Füße",
+   "attribute": "state",
+   "value": "ganz kalt"
+  },
+  {
+   "para": "c01p095",
+   "kind": "holder",
+   "subject": "Julie",
+   "attribute": "takes",
+   "value": "Paket vom Schreibtisch"
+  },
+  {
+   "para": "c01p098",
+   "kind": "thing",
+   "subject": "Hängelampe",
+   "attribute": "state",
+   "value": "angezündet, seidener Schirm"
+  },
+  {
+   "para": "c01p103",
+   "kind": "holder",
+   "subject": "Frau Hellwege",
+   "attribute": "wrote",
+   "value": "Briefe in feiner Handschrift, Brief Mein lieber Ernst 26. Juni an die Großeltern"
+  },
+  {
+   "para": "c01p106",
+   "kind": "thing",
+   "subject": "Stickerei",
+   "attribute": "holder",
+   "value": "Marianne, von Frau Hellwege begonnen"
+  },
+  {
+   "para": "c01p113",
+   "kind": "thing",
+   "subject": "Brief vom 17. Oktober",
+   "attribute": "colour",
+   "value": "dünner blauer Bogen"
+  },
+  {
+   "para": "c01p126",
+   "kind": "thing",
+   "subject": "Briefblatt",
+   "attribute": "smell",
+   "value": "violetter Duft, Lavendel"
+  },
+  {
+   "para": "c01p129",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "likes",
+   "value": "frischen, herben Geruch von harzigem Holz oder nasser Wiesenerde"
+  },
+  {
+   "para": "c01p134",
+   "kind": "place",
+   "subject": "Julie",
+   "attribute": "sleeps in",
+   "value": "Mamas Zimmer"
+  },
+  {
+   "para": "c01p135",
+   "kind": "thing",
+   "subject": "Bett in Mamas Zimmer",
+   "attribute": "state",
+   "value": "eben erst jemand gestorben"
+  },
+  {
+   "para": "c01p137",
+   "kind": "holder",
+   "subject": "Evelyn",
+   "attribute": "will bring",
+   "value": "frische Blumen zum Sarg"
+  },
+  {
+   "para": "c01p140",
+   "kind": "thing",
+   "subject": "Petroleumlampe",
+   "attribute": "place",
+   "value": "auf einer Truhe an der Wand"
+  },
+  {
+   "para": "c01p140",
+   "kind": "thing",
+   "subject": "Petroleumlampe",
+   "attribute": "material",
+   "value": "Alabasterfuß rosig, trübes Petroleum"
+  },
+  {
+   "para": "c01p141",
+   "kind": "holder",
+   "subject": "alte Nortorf",
+   "attribute": "gives",
+   "value": "dünner Tannenkranz mit paar roten Fensterblumen"
+  },
+  {
+   "para": "c01p141",
+   "kind": "holder",
+   "subject": "Vormund",
+   "attribute": "gives",
+   "value": "Maréchal-Niel-Rosen"
+  },
+  {
+   "para": "c01p141",
+   "kind": "holder",
+   "subject": "reiche Bauern",
+   "attribute": "gives",
+   "value": "bunte Gewinde"
+  },
+  {
+   "para": "c01p141",
+   "kind": "relation",
+   "subject": "alte Nortorf",
+   "attribute": "work",
+   "value": "hatte so manches Kleid für Frau Hellwege gemacht"
+  },
+  {
+   "para": "c01p144",
+   "kind": "thing",
+   "subject": "grüner Schrank",
+   "attribute": "colour",
+   "value": "grün, oben Einmachegläser"
+  },
+  {
+   "para": "c01p144",
+   "kind": "thing",
+   "subject": "alte Katze Miese",
+   "attribute": "colour",
+   "value": "schwarz"
+  },
+  {
+   "para": "c01p144",
+   "kind": "thing",
+   "subject": "alte Katze Miese",
+   "attribute": "state",
+   "value": "glasige Augen"
+  },
+  {
+   "para": "c01p149",
+   "kind": "thing",
+   "subject": "Schale",
+   "attribute": "state",
+   "value": "lauwarme bläuliche Milch"
+  },
+  {
+   "para": "c01p089",
+   "kind": "place",
+   "subject": "Muttchen",
+   "attribute": "state",
+   "value": "nun hat sie keine Schmerzen mehr"
+  },
+  {
+   "para": "c01p145",
+   "kind": "place",
+   "subject": "Agnes Elisabeth",
+   "attribute": "location",
+   "value": "sitzt im alten Strohstuhl neben der Truhe"
+  },
+  {
+   "para": "c02p001",
+   "kind": "thing",
+   "subject": "blaue Rouleaus",
+   "attribute": "state",
+   "value": "heruntergelassen"
+  },
+  {
+   "para": "c02p001",
+   "kind": "thing",
+   "subject": "zwei Fenster nach der Schattenseite",
+   "attribute": "state",
+   "value": "offen"
+  },
+  {
+   "para": "c02p001",
+   "kind": "thing",
+   "subject": "goldener Empirespiegel",
+   "attribute": "colour",
+   "value": "golden"
+  },
+  {
+   "para": "c02p001",
+   "kind": "thing",
+   "subject": "Lampe mit Mullbeutel",
+   "attribute": "colour",
+   "value": "grauweiß, mit Fliegenpunkten bedeckt"
+  },
+  {
+   "para": "c02p001",
+   "kind": "place",
+   "subject": "Blick aus dem Zimmer",
+   "attribute": "description",
+   "value": "schmaler Kiesweg, dichte Hecke, Stück blauer Himmel"
+  },
+  {
+   "para": "c02p004",
+   "kind": "saw",
+   "subject": "Marianne",
+   "attribute": "saw",
+   "value": "Tante Laura zerdrückte die Tränen in den Augen"
+  },
+  {
+   "para": "c02p005",
+   "kind": "holder",
+   "subject": "Julie",
+   "attribute": "carries",
+   "value": "Teller mit Butterkuchen"
+  },
+  {
+   "para": "c02p008",
+   "kind": "saw",
+   "subject": "Julie",
+   "attribute": "saw",
+   "value": "der junge Klattenberg stand neben ihr, roch nach Pomade"
+  },
+  {
+   "para": "c02p008",
+   "kind": "thing",
+   "subject": "Sarg Frau Hellwege",
+   "attribute": "state",
+   "value": "hinuntergelassen"
+  },
+  {
+   "para": "c02p009",
+   "kind": "thing",
+   "subject": "Gesches Augen",
+   "attribute": "state",
+   "value": "rotgeschwollen"
+  },
+  {
+   "para": "c02p012",
+   "kind": "thing",
+   "subject": "Schullehrer Lukas Allm",
+   "attribute": "description",
+   "value": "große Hände"
+  },
+  {
+   "para": "c02p024",
+   "kind": "relation",
+   "subject": "Tante Sophie",
+   "attribute": "wife of",
+   "value": "Vormund Wilhelm Craner"
+  },
+  {
+   "para": "c02p024",
+   "kind": "thing",
+   "subject": "Vormund Wilhelm Craner",
+   "attribute": "description",
+   "value": "rötlichblonder Schnurrbart"
+  },
+  {
+   "para": "c02p024",
+   "kind": "thing",
+   "subject": "Taschentuch des Vormunds",
+   "attribute": "smell",
+   "value": "nach Kampfer"
+  },
+  {
+   "para": "c02p025",
+   "kind": "thing",
+   "subject": "Marianne's Finger",
+   "attribute": "description",
+   "value": "rund"
+  },
+  {
+   "para": "c02p034",
+   "kind": "thing",
+   "subject": "Haus in der Stadt",
+   "attribute": "state",
+   "value": "noch vermietet, Kontrakt läuft zum Oktober ab"
+  },
+  {
+   "para": "c02p034",
+   "kind": "holder",
+   "subject": "Vormund",
+   "attribute": "may give notice",
+   "value": "am 1. Juli"
+  },
+  {
+   "para": "c02p034",
+   "kind": "place",
+   "subject": "Stadt",
+   "attribute": "lives in",
+   "value": "im Winter, für Evelyns Stunden"
+  },
+  {
+   "para": "c02p043",
+   "kind": "place",
+   "subject": "Dorf",
+   "attribute": "description",
+   "value": "Moor, Heide, endlose Wasserzüge"
+  },
+  {
+   "para": "c02p050",
+   "kind": "thing",
+   "subject": "Tante Laura's Jettkette",
+   "attribute": "material",
+   "value": "Jett, klirrt"
+  },
+  {
+   "para": "c02p055",
+   "kind": "relation",
+   "subject": "Tante Laura",
+   "attribute": "offered",
+   "value": "Mutterstelle an den Schwestern"
+  },
+  {
+   "para": "c02p061",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth",
+   "attribute": "age",
+   "value": "26 Jahre"
+  },
+  {
+   "para": "c02p062",
+   "kind": "thing",
+   "subject": "Tante Laura",
+   "attribute": "description",
+   "value": "rote Sammetpolster der Wangen"
+  },
+  {
+   "para": "c02p068",
+   "kind": "place",
+   "subject": "Evelyn",
+   "attribute": "travels to",
+   "value": "Tante Sophie zu Ostern"
+  },
+  {
+   "para": "c02p070",
+   "kind": "thing",
+   "subject": "Pelerine Tante Laura",
+   "attribute": "holder",
+   "value": "Tante Laura knöpft sie zu"
+  },
+  {
+   "para": "c02p072",
+   "kind": "thing",
+   "subject": "Mamas alte Sachen",
+   "attribute": "holder",
+   "value": "Agnes Elisabeth, noch nicht entschieden"
+  },
+  {
+   "para": "c02p074",
+   "kind": "relation",
+   "subject": "Heinrich Craner",
+   "attribute": "brother of",
+   "value": "Wilhelm Craner Vormund"
+  },
+  {
+   "para": "c02p074",
+   "kind": "holder",
+   "subject": "Vormund",
+   "attribute": "will send",
+   "value": "Papiere zum Unterschreiben"
+  },
+  {
+   "para": "c02p079",
+   "kind": "thing",
+   "subject": "Linden",
+   "attribute": "state",
+   "value": "beschnitten, vor der Giebelseite"
+  },
+  {
+   "para": "c02p079",
+   "kind": "thing",
+   "subject": "grüne Bänke",
+   "attribute": "colour",
+   "value": "grün, links und rechts unter den Linden"
+  },
+  {
+   "para": "c02p079",
+   "kind": "thing",
+   "subject": "Lorbeerbäumchen",
+   "attribute": "holder",
+   "value": "in weißen Kübeln neben den Bänken"
+  },
+  {
+   "para": "c02p079",
+   "kind": "thing",
+   "subject": "Hauswand",
+   "attribute": "colour",
+   "value": "weißgetüncht"
+  },
+  {
+   "para": "c02p079",
+   "kind": "thing",
+   "subject": "Kiesweg",
+   "attribute": "description",
+   "value": "buchsbaumgefaßt, abschüssig"
+  },
+  {
+   "para": "c02p079",
+   "kind": "thing",
+   "subject": "Gitter",
+   "attribute": "material",
+   "value": "weißes Holzgitter"
+  },
+  {
+   "para": "c02p079",
+   "kind": "thing",
+   "subject": "Malven",
+   "attribute": "colour",
+   "value": "tiefrot und rosaweiß"
+  },
+  {
+   "para": "c02p081",
+   "kind": "holder",
+   "subject": "Agnes Elisabeth",
+   "attribute": "closes",
+   "value": "Pforte hinter den Gästen"
+  },
+  {
+   "para": "c02p081",
+   "kind": "place",
+   "subject": "Chaussee",
+   "attribute": "description",
+   "value": "Kastanien beiderseits, an den großen Bauernhöfen vorbei"
+  },
+  {
+   "para": "c02p086",
+   "kind": "relation",
+   "subject": "Laura Bassemann",
+   "attribute": "is",
+   "value": "Tante Laura"
+  },
+  {
+   "para": "c02p088",
+   "kind": "place",
+   "subject": "Frau Hellwege",
+   "attribute": "attached to",
+   "value": "kleines Haus"
+  },
+  {
+   "para": "c02p089",
+   "kind": "relation",
+   "subject": "Sophie Craner",
+   "attribute": "wife of",
+   "value": "Wilhelm Craner"
+  },
+  {
+   "para": "c02p095",
+   "kind": "thing",
+   "subject": "Stationsgebäude",
+   "attribute": "place",
+   "value": "abseits an einem Seitenweg"
+  },
+  {
+   "para": "c02p095",
+   "kind": "thing",
+   "subject": "Laternenpfahl",
+   "attribute": "state",
+   "value": "über und über mit Rosen bewuchert"
+  },
+  {
+   "para": "c02p095",
+   "kind": "thing",
+   "subject": "Vorsteher rote Mütze",
+   "attribute": "colour",
+   "value": "rot"
+  },
+  {
+   "para": "c02p098",
+   "kind": "thing",
+   "subject": "Tante Laura's Unterrock",
+   "attribute": "state",
+   "value": "steifgestärkt"
+  },
+  {
+   "para": "c02p098",
+   "kind": "thing",
+   "subject": "Tante Laura's Strümpfe",
+   "attribute": "colour",
+   "value": "weiß, baumwollen"
+  },
+  {
+   "para": "c02p100",
+   "kind": "thing",
+   "subject": "Sekundärbahn",
+   "attribute": "description",
+   "value": "kleine Maschine, vier Wagen"
+  },
+  {
+   "para": "c03p001",
+   "kind": "holder",
+   "subject": "Evelyn",
+   "attribute": "holds",
+   "value": "dickes Gesangbuch"
+  },
+  {
+   "para": "c03p001",
+   "kind": "thing",
+   "subject": "Gesangbuch",
+   "attribute": "material",
+   "value": "silberbeschlagene Ecken"
+  },
+  {
+   "para": "c03p001",
+   "kind": "place",
+   "subject": "Julies Zimmer",
+   "attribute": "holder",
+   "value": "Evelyn hockt auf einem Stuhl"
+  },
+  {
+   "para": "c03p014",
+   "kind": "thing",
+   "subject": "Schreibtisch",
+   "attribute": "material",
+   "value": "helles Kirschbaumholz"
+  },
+  {
+   "para": "c03p014",
+   "kind": "thing",
+   "subject": "Glockenblumen",
+   "attribute": "place",
+   "value": "in irdener Vase"
+  },
+  {
+   "para": "c03p014",
+   "kind": "thing",
+   "subject": "Bücher",
+   "attribute": "colour",
+   "value": "goldene Lettern"
+  },
+  {
+   "para": "c03p014",
+   "kind": "holder",
+   "subject": "Julie",
+   "attribute": "reads",
+   "value": "Brownings Gedichte"
+  },
+  {
+   "para": "c03p015",
+   "kind": "thing",
+   "subject": "Pendeluhr",
+   "attribute": "place",
+   "value": "alte, dicht am Ofen, schlug sechs"
+  },
+  {
+   "para": "c03p015",
+   "kind": "thing",
+   "subject": "Kupferstiche",
+   "attribute": "description",
+   "value": "goldgerahmt"
+  },
+  {
+   "para": "c03p015",
+   "kind": "thing",
+   "subject": "Silberkugel",
+   "attribute": "place",
+   "value": "draußen im Garten"
+  },
+  {
+   "para": "c03p024",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "habit",
+   "value": "muss immer offene Fenster in ihrem Zimmer haben"
+  },
+  {
+   "para": "c03p028",
+   "kind": "thing",
+   "subject": "Begonie",
+   "attribute": "holder",
+   "value": "Julie an der Brust, fällt zu Boden"
+  },
+  {
+   "para": "c03p029",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "habit",
+   "value": "tut nur, was ihr Freude macht"
+  },
+  {
+   "para": "c03p032",
+   "kind": "holder",
+   "subject": "Agnes Elisabeth",
+   "attribute": "has",
+   "value": "Laken"
+  },
+  {
+   "para": "c03p032",
+   "kind": "thing",
+   "subject": "Badeanzug Agnes Elisabeth",
+   "attribute": "material",
+   "value": "blauleinen"
+  },
+  {
+   "para": "c03p036",
+   "kind": "holder",
+   "subject": "Evelyn",
+   "attribute": "throws",
+   "value": "Buch auf das Sofa"
+  },
+  {
+   "para": "c03p039",
+   "kind": "place",
+   "subject": "Garten",
+   "attribute": "description",
+   "value": "altmodisch, Hecken, buchsbaumgefaßte Wege, Hollunderlauben, lange Tannenallee"
+  },
+  {
+   "para": "c03p039",
+   "kind": "place",
+   "subject": "Fluss",
+   "attribute": "location",
+   "value": "unten, schmal"
+  },
+  {
+   "para": "c03p039",
+   "kind": "place",
+   "subject": "Wiesen",
+   "attribute": "location",
+   "value": "jenseits Gestrüpp und Weide, grasendes Vieh"
+  },
+  {
+   "para": "c03p040",
+   "kind": "thing",
+   "subject": "Evelyn's Band",
+   "attribute": "holder",
+   "value": "Evelyn kann es nicht aufkriegen"
+  },
+  {
+   "para": "c03p041",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth's Haar",
+   "attribute": "colour",
+   "value": "brandig gelb im Wasser"
+  },
+  {
+   "para": "c03p041",
+   "kind": "place",
+   "subject": "Ufer",
+   "attribute": "description",
+   "value": "fettgrüne Böschung"
+  },
+  {
+   "para": "c03p044",
+   "kind": "thing",
+   "subject": "Marianne's Unterrock",
+   "attribute": "colour",
+   "value": "blaßblau"
+  },
+  {
+   "para": "c03p044",
+   "kind": "thing",
+   "subject": "Marianne's Strümpfe",
+   "attribute": "colour",
+   "value": "schwarz"
+  },
+  {
+   "para": "c03p044",
+   "kind": "thing",
+   "subject": "Marianne's Hemd",
+   "attribute": "holder",
+   "value": "lässt es zu Boden gleiten, weiß"
+  },
+  {
+   "para": "c03p050",
+   "kind": "thing",
+   "subject": "Evelyn's Haar",
+   "attribute": "state",
+   "value": "nicht aufgebunden"
+  },
+  {
+   "para": "c03p052",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "habit",
+   "value": "nie eingeschnürt, trägt kein Korsett"
+  },
+  {
+   "para": "c03p052",
+   "kind": "thing",
+   "subject": "Julie's Haut",
+   "attribute": "colour",
+   "value": "Bronzeton"
+  },
+  {
+   "para": "c03p053",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "habit",
+   "value": "badet ohne Badeanzug"
+  },
+  {
+   "para": "c03p054",
+   "kind": "habit",
+   "subject": "Agnes Elisabeth",
+   "attribute": "habit",
+   "value": "trägt Badeanzug beim Baden"
+  },
+  {
+   "para": "c03p058",
+   "kind": "place",
+   "subject": "Fluss",
+   "attribute": "state",
+   "value": "lau"
+  },
+  {
+   "para": "c03p063",
+   "kind": "thing",
+   "subject": "Gesche",
+   "attribute": "colour",
+   "value": "dickes rotes Etwas in blauem Kattunkleid"
+  },
+  {
+   "para": "c03p064",
+   "kind": "saw",
+   "subject": "Gesche",
+   "attribute": "told",
+   "value": "Pastor, Fräulein sind im Wasser"
+  },
+  {
+   "para": "c03p064",
+   "kind": "saw",
+   "subject": "Pastor",
+   "attribute": "waits",
+   "value": "bis die Schwestern aus dem Wasser sind"
+  },
+  {
+   "para": "c03p067",
+   "kind": "thing",
+   "subject": "Julie's Leinenkleid",
+   "attribute": "material",
+   "value": "Leinen"
+  },
+  {
+   "para": "c03p067",
+   "kind": "holder",
+   "subject": "Julie",
+   "attribute": "picks",
+   "value": "Heliotropen am Blumenbeet"
+  },
+  {
+   "para": "c03p069",
+   "kind": "place",
+   "subject": "Wohnzimmer",
+   "attribute": "location",
+   "value": "Fenster nach dem Garten"
+  },
+  {
+   "para": "c03p069",
+   "kind": "thing",
+   "subject": "Pastor",
+   "attribute": "description",
+   "value": "Glatze"
+  },
+  {
+   "para": "c03p077",
+   "kind": "thing",
+   "subject": "Mahagonimöbel",
+   "attribute": "material",
+   "value": "Mahagoni, tief"
+  },
+  {
+   "para": "c03p077",
+   "kind": "thing",
+   "subject": "Julie's Kleid",
+   "attribute": "smell",
+   "value": "Vanillegeruch der Heliotropen"
+  },
+  {
+   "para": "c03p081",
+   "kind": "holder",
+   "subject": "Pastor",
+   "attribute": "carries",
+   "value": "Brieftasche mit Zettel, Sprüche für Frau Hellweges Leichenstein"
+  },
+  {
+   "para": "c03p084",
+   "kind": "thing",
+   "subject": "Grabstein Frau Hellwege",
+   "attribute": "state",
+   "value": "nur Name, Geburts- und Todestag geplant"
+  },
+  {
+   "para": "c03p088",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "belief",
+   "value": "glaubt nicht an ein Wiedersehen"
+  },
+  {
+   "para": "c03p097",
+   "kind": "relation",
+   "subject": "Pastor",
+   "attribute": "wife of",
+   "value": "meine Frau wartet mit dem Abendbrot"
+  },
+  {
+   "para": "c03p101",
+   "kind": "thing",
+   "subject": "Kronleuchter",
+   "attribute": "place",
+   "value": "im Zimmer, unter ihm steht Julie"
+  },
+  {
+   "para": "c03p101",
+   "kind": "thing",
+   "subject": "Fenster",
+   "attribute": "state",
+   "value": "offen, kühl duftende Dämmerung"
+  },
+  {
+   "para": "c03p102",
+   "kind": "saw",
+   "subject": "Julie",
+   "attribute": "heard",
+   "value": "helle Stimmen auf der Diele"
+  },
+  {
+   "para": "c04p001",
+   "kind": "place",
+   "subject": "Lukas Allm",
+   "attribute": "lives in",
+   "value": "rotes Backsteinhaus neben der rosa getünchten Kirche"
+  },
+  {
+   "para": "c04p001",
+   "kind": "thing",
+   "subject": "Schulhaus",
+   "attribute": "description",
+   "value": "viereckige Linien, gleichmäßig verteilte Fenster"
+  },
+  {
+   "para": "c04p001",
+   "kind": "thing",
+   "subject": "Kirche",
+   "attribute": "colour",
+   "value": "rosa getüncht"
+  },
+  {
+   "para": "c04p001",
+   "kind": "thing",
+   "subject": "Turngeräte",
+   "attribute": "state",
+   "value": "dürftig, vereinsamt auf einem öden Platz"
+  },
+  {
+   "para": "c04p001",
+   "kind": "place",
+   "subject": "Garten des Schullehrers",
+   "attribute": "description",
+   "value": "bunt, hinter der Ecke, an der Wiese"
+  },
+  {
+   "para": "c04p001",
+   "kind": "thing",
+   "subject": "Mohn",
+   "attribute": "colour",
+   "value": "feuerrot, am Zaun"
+  },
+  {
+   "para": "c04p001",
+   "kind": "thing",
+   "subject": "Kapuzinerkresse Lavendel Porzellanblümchen",
+   "attribute": "place",
+   "value": "auf den schmalen Beeten"
+  },
+  {
+   "para": "c04p001",
+   "kind": "thing",
+   "subject": "Bohnen",
+   "attribute": "place",
+   "value": "in langen Reihen"
+  },
+  {
+   "para": "c04p001",
+   "kind": "thing",
+   "subject": "Erbsengeranke",
+   "attribute": "colour",
+   "value": "schneeweiße Blüten"
+  },
+  {
+   "para": "c04p002",
+   "kind": "thing",
+   "subject": "Veranda",
+   "attribute": "colour",
+   "value": "blaugemalt"
+  },
+  {
+   "para": "c04p002",
+   "kind": "holder",
+   "subject": "Lukas Allm",
+   "attribute": "paid for",
+   "value": "Veranda aus eignen Mitteln"
+  },
+  {
+   "para": "c04p002",
+   "kind": "thing",
+   "subject": "Glycinien",
+   "attribute": "place",
+   "value": "Trauben an der Veranda"
+  },
+  {
+   "para": "c04p003",
+   "kind": "place",
+   "subject": "Gasse in der Stadt",
+   "attribute": "lived in",
+   "value": "Lukas mit seiner Mutter, Grünkramläden und Straßenmüll"
+  },
+  {
+   "para": "c04p005",
+   "kind": "relation",
+   "subject": "Lukas Allm",
+   "attribute": "sister",
+   "value": "an einen kleinen Beamten im Westfälischen verheiratet"
+  },
+  {
+   "para": "c04p005",
+   "kind": "habit",
+   "subject": "Lukas Allm",
+   "attribute": "habit",
+   "value": "verlässt sein Haus, wenn das wirkliche Leben ihm gegenüber tritt"
+  },
+  {
+   "para": "c04p005",
+   "kind": "habit",
+   "subject": "Lukas Allm",
+   "attribute": "gave up",
+   "value": "Studien für das höhere Lehrfach der Mutter zuliebe"
+  },
+  {
+   "para": "c04p006",
+   "kind": "thing",
+   "subject": "Tischdecke Veranda",
+   "attribute": "description",
+   "value": "mit Blumen bestickt"
+  },
+  {
+   "para": "c04p006",
+   "kind": "thing",
+   "subject": "Tintenfaß",
+   "attribute": "place",
+   "value": "auf dem Tisch der Veranda"
+  },
+  {
+   "para": "c04p007",
+   "kind": "thing",
+   "subject": "Lukas Allm",
+   "attribute": "description",
+   "value": "braunen Vollbart"
+  },
+  {
+   "para": "c04p007",
+   "kind": "holder",
+   "subject": "Lukas Allm",
+   "attribute": "has",
+   "value": "Buch über Moorkultur, blauer Stoß Hefte"
+  },
+  {
+   "para": "c04p007",
+   "kind": "thing",
+   "subject": "Heft Evelyn Hellwege",
+   "attribute": "holder",
+   "value": "Evelyn gab es in der letzten Privatstunde ab"
+  },
+  {
+   "para": "c04p008",
+   "kind": "habit",
+   "subject": "Evelyn",
+   "attribute": "chose",
+   "value": "Aufsatzthema Ernst und das Lachen"
+  },
+  {
+   "para": "c04p009",
+   "kind": "thing",
+   "subject": "Wäsche",
+   "attribute": "holder",
+   "value": "Mutter trägt ein Pack Wäsche"
+  },
+  {
+   "para": "c04p023",
+   "kind": "thing",
+   "subject": "Mutter's Ohrringe",
+   "attribute": "description",
+   "value": "altmodisch, baumeln"
+  },
+  {
+   "para": "c04p024",
+   "kind": "thing",
+   "subject": "Mutter's Schürze",
+   "attribute": "holder",
+   "value": "Hände gefaltet darüber"
+  },
+  {
+   "para": "c04p030",
+   "kind": "thing",
+   "subject": "Fremder Kleidung",
+   "attribute": "description",
+   "value": "Jackettanzug mit Gamaschen, gelbbraune Stiefel, langgebundener roter Schlips"
+  },
+  {
+   "para": "c04p037",
+   "kind": "place",
+   "subject": "Chaussee",
+   "attribute": "route",
+   "value": "links hinunter, an den drei großen Bauernhöfen vorbei"
+  },
+  {
+   "para": "c04p037",
+   "kind": "thing",
+   "subject": "Haus der Fräuleins",
+   "attribute": "description",
+   "value": "weißes Gitter, ein bißchen absonderlicher"
+  },
+  {
+   "para": "c04p039",
+   "kind": "habit",
+   "subject": "Fräulein Hellwege",
+   "attribute": "habit",
+   "value": "Ausflüge nur bei Regen und Sturm"
+  },
+  {
+   "para": "c04p039",
+   "kind": "thing",
+   "subject": "Lukas Allm's Taschentuch",
+   "attribute": "material",
+   "value": "baumwollen"
+  },
+  {
+   "para": "c04p042",
+   "kind": "holder",
+   "subject": "Fremder",
+   "attribute": "has",
+   "value": "Rad, dort drüben an der Chaussee"
+  },
+  {
+   "para": "c04p044",
+   "kind": "thing",
+   "subject": "Barren",
+   "attribute": "state",
+   "value": "verwittert, auf dem Spielplatz"
+  },
+  {
+   "para": "c04p044",
+   "kind": "place",
+   "subject": "Spielplatz",
+   "attribute": "description",
+   "value": "Moorboden, elastisch"
+  },
+  {
+   "para": "c04p047",
+   "kind": "holder",
+   "subject": "Lukas Allm",
+   "attribute": "made",
+   "value": "Spielgeräte für die Bengels selbst gezimmert"
+  },
+  {
+   "para": "c04p049",
+   "kind": "holder",
+   "subject": "Fremder",
+   "attribute": "rides",
+   "value": "fuhr mit Schwung auf dem Rad in den Sonnenschein"
+  },
+  {
+   "para": "c05p001",
+   "kind": "holder",
+   "subject": "Heinrich Craner",
+   "attribute": "leans",
+   "value": "Rad an das weißgemalte Gitter"
+  },
+  {
+   "para": "c05p001",
+   "kind": "thing",
+   "subject": "Gitter",
+   "attribute": "colour",
+   "value": "weißgemalt"
+  },
+  {
+   "para": "c05p001",
+   "kind": "thing",
+   "subject": "grüne Tür",
+   "attribute": "state",
+   "value": "verschlossen"
+  },
+  {
+   "para": "c05p001",
+   "kind": "thing",
+   "subject": "Messingklopfer",
+   "attribute": "material",
+   "value": "Messing"
+  },
+  {
+   "para": "c05p001",
+   "kind": "thing",
+   "subject": "schwarze Katze",
+   "attribute": "colour",
+   "value": "schwarz, liegt vor der Tür"
+  },
+  {
+   "para": "c05p005",
+   "kind": "place",
+   "subject": "Wohnstube",
+   "attribute": "smell",
+   "value": "kühl, fein nach Lavendel"
+  },
+  {
+   "para": "c05p005",
+   "kind": "thing",
+   "subject": "Blumen",
+   "attribute": "place",
+   "value": "auf den Fensterbänken"
+  },
+  {
+   "para": "c05p008",
+   "kind": "saw",
+   "subject": "Heinrich Craner",
+   "attribute": "attended",
+   "value": "Papas Begräbnis"
+  },
+  {
+   "para": "c05p010",
+   "kind": "place",
+   "subject": "Tannenallee",
+   "attribute": "description",
+   "value": "seidenglatte Nadeln"
+  },
+  {
+   "para": "c05p010",
+   "kind": "holder",
+   "subject": "Evelyn",
+   "attribute": "sits",
+   "value": "auf dem Rasen unter einem Hängerosenbusch"
+  },
+  {
+   "para": "c05p010",
+   "kind": "thing",
+   "subject": "Pfauen",
+   "attribute": "place",
+   "value": "neben Evelyn, Pfauengefieder"
+  },
+  {
+   "para": "c05p010",
+   "kind": "relation",
+   "subject": "Evelyn",
+   "attribute": "godchild of",
+   "value": "Tante Sophie"
+  },
+  {
+   "para": "c05p011",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth's Kleid",
+   "attribute": "colour",
+   "value": "weiß und blaßlila gestreift"
+  },
+  {
+   "para": "c05p011",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth's Kleid",
+   "attribute": "description",
+   "value": "vielen Rosenrüschen, noch aus der Zeit der Großmutter"
+  },
+  {
+   "para": "c05p013",
+   "kind": "thing",
+   "subject": "Evelyn's Schuh",
+   "attribute": "state",
+   "value": "fehlt, sie sucht ihn"
+  },
+  {
+   "para": "c05p015",
+   "kind": "relation",
+   "subject": "Heinrich Craner",
+   "attribute": "brother of",
+   "value": "Onkel Wilhelm"
+  },
+  {
+   "para": "c05p020",
+   "kind": "place",
+   "subject": "Laube",
+   "attribute": "holder",
+   "value": "Marianne liegt in der Hängematte, dann Krach und Plumps"
+  },
+  {
+   "para": "c05p021",
+   "kind": "thing",
+   "subject": "Evelyn's Hängematte",
+   "attribute": "state",
+   "value": "heruntergefallen"
+  },
+  {
+   "para": "c05p023",
+   "kind": "holder",
+   "subject": "Julie",
+   "attribute": "holds",
+   "value": "Buch in den Händen"
+  },
+  {
+   "para": "c05p027",
+   "kind": "thing",
+   "subject": "Heinrich Craner's Kragen",
+   "attribute": "description",
+   "value": "etwas niedriger"
+  },
+  {
+   "para": "c05p027",
+   "kind": "thing",
+   "subject": "Heinrich Craner's Schlips",
+   "attribute": "colour",
+   "value": "ruhige Farbe"
+  },
+  {
+   "para": "c05p028",
+   "kind": "place",
+   "subject": "Berlin",
+   "attribute": "stays",
+   "value": "ein Jahr, bis zum nächsten August"
+  },
+  {
+   "para": "c05p028",
+   "kind": "place",
+   "subject": "drüben Kapstadt",
+   "attribute": "comes from",
+   "value": "Heinrich Craner, Material aus Tropenkrankheiten"
+  },
+  {
+   "para": "c05p029",
+   "kind": "habit",
+   "subject": "Marianne",
+   "attribute": "dislikes",
+   "value": "alle Ärzte, Operationen, Karbolgeruch"
+  },
+  {
+   "para": "c05p033",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "works for",
+   "value": "nur für sich selbst"
+  },
+  {
+   "para": "c05p041",
+   "kind": "habit",
+   "subject": "Agnes Elisabeth",
+   "attribute": "lives for",
+   "value": "die Schwestern"
+  },
+  {
+   "para": "c05p041",
+   "kind": "habit",
+   "subject": "Schwestern",
+   "attribute": "live",
+   "value": "nebeneinander, nicht füreinander"
+  },
+  {
+   "para": "c05p042",
+   "kind": "place",
+   "subject": "Kapstadt",
+   "attribute": "stayed",
+   "value": "Heinrich Craner's Aufenthalt"
+  },
+  {
+   "para": "c05p050",
+   "kind": "place",
+   "subject": "Laube",
+   "attribute": "colour",
+   "value": "grüngoldene Dämmerung"
+  },
+  {
+   "para": "c05p050",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth's Hände",
+   "attribute": "description",
+   "value": "kurz und weiß, auf dem Tisch"
+  },
+  {
+   "para": "c05p054",
+   "kind": "thing",
+   "subject": "Bank",
+   "attribute": "holder",
+   "value": "Agnes Elisabeth sitzt darauf"
+  },
+  {
+   "para": "c05p054",
+   "kind": "thing",
+   "subject": "Korbstuhl",
+   "attribute": "holder",
+   "value": "Craner zieht ihn heran"
+  },
+  {
+   "para": "c05p052",
+   "kind": "holder",
+   "subject": "Heinrich Craner",
+   "attribute": "holds",
+   "value": "Papiere von seinem Bruder"
+  },
+  {
+   "para": "c05p058",
+   "kind": "habit",
+   "subject": "Agnes Elisabeth",
+   "attribute": "lives",
+   "value": "Einsiedlerleben in engster Verbindung mit der Natur"
+  },
+  {
+   "para": "c05p069",
+   "kind": "holder",
+   "subject": "Evelyn",
+   "attribute": "carries",
+   "value": "riesiger Strauß Heliotropen und weiße Rosen"
+  },
+  {
+   "para": "c05p070",
+   "kind": "holder",
+   "subject": "Marianne",
+   "attribute": "sits",
+   "value": "auf der Bank vor dem Hause"
+  },
+  {
+   "para": "c05p070",
+   "kind": "place",
+   "subject": "Landstraße",
+   "attribute": "description",
+   "value": "schnurgerade in die Heide"
+  },
+  {
+   "para": "c05p074",
+   "kind": "thing",
+   "subject": "Birnbäume",
+   "attribute": "colour",
+   "value": "bekalkt, weiße krumpelige Stämme"
+  },
+  {
+   "para": "c05p074",
+   "kind": "thing",
+   "subject": "Fenster",
+   "attribute": "state",
+   "value": "weitgeöffnet"
+  },
+  {
+   "para": "c05p081",
+   "kind": "thing",
+   "subject": "Evelyns Hut",
+   "attribute": "place",
+   "value": "draußen auf dem Rasen"
+  },
+  {
+   "para": "c05p085",
+   "kind": "thing",
+   "subject": "Holzdielen",
+   "attribute": "material",
+   "value": "hart"
+  },
+  {
+   "para": "c05p089",
+   "kind": "thing",
+   "subject": "Kerzen",
+   "attribute": "state",
+   "value": "zwei brennende im Alkoven"
+  },
+  {
+   "para": "c05p089",
+   "kind": "place",
+   "subject": "Alkoven",
+   "attribute": "holder",
+   "value": "Agnes Elisabeth schläft dort"
+  },
+  {
+   "para": "c05p091",
+   "kind": "thing",
+   "subject": "Nachtlicht",
+   "attribute": "colour",
+   "value": "grünbeschirmt"
+  },
+  {
+   "para": "c05p091",
+   "kind": "holder",
+   "subject": "Julie",
+   "attribute": "carries",
+   "value": "Nachtlicht"
+  },
+  {
+   "para": "c05p093",
+   "kind": "saw",
+   "subject": "Agnes Elisabeth",
+   "attribute": "heard",
+   "value": "leisen Regen"
+  },
+  {
+   "para": "c05p097",
+   "kind": "thing",
+   "subject": "Regentonne",
+   "attribute": "place",
+   "value": "draußen, Glucksen"
+  },
+  {
+   "para": "c05p098",
+   "kind": "thing",
+   "subject": "Obstschüssel",
+   "attribute": "place",
+   "value": "vom Büfett auf der Diele"
+  },
+  {
+   "para": "c05p098",
+   "kind": "holder",
+   "subject": "Agnes Elisabeth",
+   "attribute": "fetches",
+   "value": "Obstschüssel"
+  },
+  {
+   "para": "c05p101",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth's Haar",
+   "attribute": "state",
+   "value": "in strammem Zopf geflochten"
+  },
+  {
+   "para": "c05p102",
+   "kind": "thing",
+   "subject": "Strohstuhl",
+   "attribute": "holder",
+   "value": "Julie setzt sich darauf"
+  },
+  {
+   "para": "c05p106",
+   "kind": "place",
+   "subject": "Stadt",
+   "attribute": "goes to",
+   "value": "Julie, um Bücher zu holen"
+  },
+  {
+   "para": "c05p108",
+   "kind": "place",
+   "subject": "Berlin",
+   "attribute": "stays",
+   "value": "Julie, ein, zwei, drei Jahre"
+  },
+  {
+   "para": "c05p113",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "habit",
+   "value": "Genießen ist die vornehmste Kunst"
+  },
+  {
+   "para": "c05p114",
+   "kind": "thing",
+   "subject": "Kerzen im Alkoven",
+   "attribute": "state",
+   "value": "verloschen"
+  },
+  {
+   "para": "c05p115",
+   "kind": "habit",
+   "subject": "Julie",
+   "attribute": "walks",
+   "value": "bloßen Füßen über die Diele"
+  },
+  {
+   "para": "c06p002",
+   "kind": "thing",
+   "subject": "Bastkorb",
+   "attribute": "holder",
+   "value": "Marianne, honiggoldene und graurote Himbeeren"
+  },
+  {
+   "para": "c06p002",
+   "kind": "thing",
+   "subject": "Kleid Marianne",
+   "attribute": "colour",
+   "value": "rosa"
+  },
+  {
+   "para": "c06p005",
+   "kind": "thing",
+   "subject": "Marianne's Blut",
+   "attribute": "colour",
+   "value": "Burgunder-Rot"
+  },
+  {
+   "para": "c06p005",
+   "kind": "thing",
+   "subject": "Julie's Blut",
+   "attribute": "colour",
+   "value": "hagebuttenrot"
+  },
+  {
+   "para": "c06p005",
+   "kind": "thing",
+   "subject": "Agnes Elisabeth's Blut",
+   "attribute": "colour",
+   "value": "geranienrot"
+  },
+  {
+   "para": "c06p007",
+   "kind": "place",
+   "subject": "Milchkeller",
+   "attribute": "description",
+   "value": "klingende Kühle, graugrünes Licht"
+  },
+  {
+   "para": "c06p007",
+   "kind": "thing",
+   "subject": "Holzregal",
+   "attribute": "place",
+   "value": "Bastkorb bleibt darauf stehen"
+  },
+  {
+   "para": "c06p007",
+   "kind": "thing",
+   "subject": "Strohhut Marianne",
+   "attribute": "holder",
+   "value": "hängt in der gerundeten Hand"
+  },
+  {
+   "para": "c06p008",
+   "kind": "thing",
+   "subject": "Hut Marianne",
+   "attribute": "state",
+   "value": "auf dem Haar"
+  },
+  {
+   "para": "c06p009",
+   "kind": "place",
+   "subject": "Heide",
+   "attribute": "description",
+   "value": "breite Hitze, weißer Staub"
+  },
+  {
+   "para": "c06p011",
+   "kind": "thing",
+   "subject": "Kornfelder",
+   "attribute": "colour",
+   "value": "hellgebacken"
+  },
+  {
+   "para": "c06p011",
+   "kind": "thing",
+   "subject": "Buchweizen",
+   "attribute": "smell",
+   "value": "nach Apfelgrütze"
+  },
+  {
+   "para": "c06p012",
+   "kind": "place",
+   "subject": "Weg",
+   "attribute": "description",
+   "value": "schmaler weißsandiger Weg, breite Furche"
+  },
+  {
+   "para": "c06p012",
+   "kind": "thing",
+   "subject": "Kiefern",
+   "attribute": "description",
+   "value": "krumpelig"
+  },
+  {
+   "para": "c06p014",
+   "kind": "place",
+   "subject": "Hügel",
+   "attribute": "description",
+   "value": "weiche Hügelbrust, Birke steht allein"
+  },
+  {
+   "para": "c06p014",
+   "kind": "holder",
+   "subject": "Marianne",
+   "attribute": "places",
+   "value": "Hut neben sich ins Heidekraut"
+  },
+  {
+   "para": "c06p014",
+   "kind": "thing",
+   "subject": "Taschentuch Marianne",
+   "attribute": "holder",
+   "value": "unter dem Kopf"
+  },
+  {
+   "para": "c06p018",
+   "kind": "thing",
+   "subject": "Strohhut",
+   "attribute": "holder",
+   "value": "Lukas Allm, blank"
+  },
+  {
+   "para": "c06p019",
+   "kind": "thing",
+   "subject": "Lukas Allm",
+   "attribute": "description",
+   "value": "rotes Gesicht, dunkler Bart, eckige Schultern, grauer Anzug"
+  },
+  {
+   "para": "c06p019",
+   "kind": "thing",
+   "subject": "Stock Lukas Allm",
+   "attribute": "holder",
+   "value": "hält er in der Hand"
+  },
+  {
+   "para": "c06p025",
+   "kind": "holder",
+   "subject": "Lukas Allm",
+   "attribute": "takes off",
+   "value": "Strohhut vom Kopf"
+  },
+  {
+   "para": "c06p026",
+   "kind": "habit",
+   "subject": "Lukas Allm",
+   "attribute": "habit",
+   "value": "geht oft in die Heide spazieren, wenn die Schule zu Ende ist"
+  },
+  {
+   "para": "c06p032",
+   "kind": "holder",
+   "subject": "Lukas Allm",
+   "attribute": "sits",
+   "value": "bescheiden gegenüber im Gestrüpp"
+  },
+  {
+   "para": "c06p042",
+   "kind": "place",
+   "subject": "Veranda",
+   "attribute": "location",
+   "value": "Lukas wäre gern dort"
+  },
+  {
+   "para": "c06p045",
+   "kind": "holder",
+   "subject": "Lukas Allm",
+   "attribute": "picks",
+   "value": "eine Blume"
+  },
+  {
+   "para": "c06p048",
+   "kind": "thing",
+   "subject": "Marianne's Augen",
+   "attribute": "colour",
+   "value": "dunkelblau, unter langen blonden Wimpern"
+  },
+  {
+   "para": "c06p052",
+   "kind": "thing",
+   "subject": "Käfer",
+   "attribute": "place",
+   "value": "krabbelt von Lukas' Rock auf Marianne's Kleid"
+  },
+  {
+   "para": "c06p079",
+   "kind": "relation",
+   "subject": "Marianne",
+   "attribute": "daughter of",
+   "value": "dritte Tochter des verstorbenen Rechtsanwalts Hellwege"
+  },
+  {
+   "para": "c06p079",
+   "kind": "holder",
+   "subject": "Lukas Allm",
+   "attribute": "engaged",
+   "value": "am 5. August nach der Schule, in der Heide"
+  }
+ ]
+}
