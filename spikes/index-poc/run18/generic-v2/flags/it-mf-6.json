@@ -1,0 +1,25 @@
+{
+ "flags": [
+  {
+   "a": "c09p016",
+   "b": "c62p019",
+   "what": "Father-in-law lives in Monza vs spent almost all his life in Como with his filanda",
+   "sure": true,
+   "group": "~suocero"
+  },
+  {
+   "a": "c18p110",
+   "b": "c62p019",
+   "what": "Father-in-law's residence Monza vs almost whole life in Como",
+   "sure": true,
+   "group": "~suocero"
+  },
+  {
+   "a": "c18p034",
+   "b": "c18p100",
+   "what": "Father-in-law has nothing to do with silk, cocoons or silkworms vs he is a silkworm breeder",
+   "sure": false,
+   "group": "~suocero"
+  }
+ ]
+}
