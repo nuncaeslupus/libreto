@@ -1,0 +1,46 @@
+{
+ "flags": [
+  {
+   "a": "c52p050",
+   "b": "c57p034",
+   "what": "De' Liberi's wealth: eight hundred thousand francs (told to Placidi) vs three hundred thousand (declared in company)",
+   "sure": true,
+   "group": "liberi"
+  },
+  {
+   "a": "c53p007",
+   "b": "c57p025",
+   "what": "Evangelina has Placidi's report of De' Liberi's words, yet later had never heard the name De' Liberi",
+   "sure": true,
+   "group": "liberi"
+  },
+  {
+   "a": "c52p026",
+   "b": "c54p041",
+   "what": "De' Liberi's age: not yet fifty-five (due in a month and seven days) vs fifty-five fully completed",
+   "sure": false,
+   "group": "liberi"
+  },
+  {
+   "a": "c52p026",
+   "b": "c54p049",
+   "what": "De' Liberi's age: not yet fifty-five vs 'cinquantacinque anni sonati' told to the father-in-law",
+   "sure": false,
+   "group": "liberi"
+  },
+  {
+   "a": "c52p038",
+   "b": "c55p018",
+   "what": "Age gap with Laura: 'quindici' years vs Laura sixteen while De' Liberi is about fifty-five",
+   "sure": false,
+   "group": "liberi"
+  },
+  {
+   "a": "c59p061",
+   "b": "c61p031",
+   "what": "Signor Paolo accompanies De' Liberi to the door (two people) vs signor De' Liberi and signor Paolo as one man",
+   "sure": false,
+   "group": "liberi"
+  }
+ ]
+}

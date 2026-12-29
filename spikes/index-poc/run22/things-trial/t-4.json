@@ -1,0 +1,804 @@
+{
+ "facts": [
+  {
+   "para": "c10p001",
+   "entity": "Tuyas",
+   "property": "husband",
+   "value": "Olaguer, el nou marit",
+   "when": "since the recent marriage",
+   "account": "story"
+  },
+  {
+   "para": "c10p001",
+   "entity": "Tuyas",
+   "property": "bit her husband",
+   "value": "mossegarlo (she has bitten him; resolves never again)",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p001",
+   "entity": "Tuyas",
+   "property": "husband tried to strangle her",
+   "value": "tentativa d'escanyarla",
+   "when": "before the scene",
+   "account": "story"
+  },
+  {
+   "para": "c10p001",
+   "entity": "Olaguer",
+   "property": "administers both his and Tuyas's property",
+   "value": "administrant lo d'un y altre",
+   "when": "that year",
+   "account": "story"
+  },
+  {
+   "para": "c10p001",
+   "entity": "La Coma",
+   "property": "tenant sought by Olaguer",
+   "value": "cercant debadas qui li llogués La Coma (no one found)",
+   "when": "that year",
+   "account": "story"
+  },
+  {
+   "para": "c10p001",
+   "entity": "Pere (settlement with Olaguer)",
+   "property": "amount taken from Olaguer",
+   "value": "cinquanta quatre duros nou rals y mitj",
+   "when": "that year",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "Olaguer",
+   "property": "nickname",
+   "value": "l'escanya-pobres",
+   "when": "the second year",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "Tuyas",
+   "property": "debt to husband's uncle",
+   "value": "trescentas lliuras (settlement, per tota avinensa)",
+   "when": "the second year",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "Olaguer's uncle (oncle de son marit)",
+   "property": "relation to Tuyas",
+   "value": "uncle of Tuyas's husband",
+   "when": "the second year",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "legitime claimed by Olaguer's uncle",
+   "property": "amount",
+   "value": "cinchcentas",
+   "when": "the second year",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "Olaguer",
+   "property": "left the notary's house with a silver paper",
+   "value": "un paper de plata",
+   "when": "that year",
+   "account": "story"
+  },
+  {
+   "para": "c10p002",
+   "entity": "Tuyas and Olaguer",
+   "property": "losses that year as they reckon it",
+   "value": "siscents duros",
+   "when": "that year",
+   "account": "Tuyas and Olaguer reckon it between them"
+  },
+  {
+   "para": "c10p003",
+   "entity": "Tuyas",
+   "property": "savings",
+   "value": "saves more each time; turns coins into gold as soon as the sum allows",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c10p003",
+   "entity": "Tuyas",
+   "property": "income from knitting",
+   "value": "vuyt ó deu ralets per setmana",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c10p003",
+   "entity": "aquella noya (the maid)",
+   "property": "weekly payment from Tuyas",
+   "value": "dos ralets, out of the weekly earnings; she did almost all the work",
+   "when": "always",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "Olaguer",
+   "property": "farms part of La Coma himself",
+   "value": "ab lo seu matxo (with his own mule)",
+   "when": "since no buyer or tenant was found",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "Olaguer",
+   "property": "weapon carried",
+   "value": "una pistola á la faixa",
+   "when": "current",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "Olaguer's carbine (carrabina)",
+   "property": "sold for",
+   "value": "quatre pessetas, to a passa-volant",
+   "when": "before the pistol",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "La Coma",
+   "property": "buyer",
+   "value": "Ningú li comprava (nobody buys it)",
+   "when": "this period",
+   "account": "story"
+  },
+  {
+   "para": "c10p004",
+   "entity": "Olaguer",
+   "property": "only precaution going to La Coma",
+   "value": "arribar al castell ab claror de sol",
+   "when": "current",
+   "account": "story"
+  },
+  {
+   "para": "c10p005",
+   "entity": "Olaguer",
+   "property": "absent at nightfall",
+   "value": "no arribava",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c10p005",
+   "entity": "Tuyas",
+   "property": "nightly visit to her treasure",
+   "value": "skipped (went to bed without it)",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c10p006",
+   "entity": "Olaguer",
+   "property": "Tuyas suspects he has run off robbing her",
+   "value": "Si m'haurá fugit robantme?",
+   "when": "that night",
+   "account": "Tuyas asks herself (suspicion)"
+  },
+  {
+   "para": "c10p007",
+   "entity": "Tuyas's treasure chest (sagrari)",
+   "property": "location",
+   "value": "behind the heavy bedhead (feixuga capsalera)",
+   "when": "that night",
+   "account": "Tuyas imagines"
+  },
+  {
+   "para": "c10p007",
+   "entity": "Tuyas's treasure chest (sagrari)",
+   "property": "opened with",
+   "value": "la clau falsa (a false key)",
+   "when": "that night",
+   "account": "Tuyas imagines"
+  },
+  {
+   "para": "c10p008",
+   "entity": "paper found at the gate (peu del portal)",
+   "property": "found by",
+   "value": "la coixeta, the next morning",
+   "when": "next morning",
+   "account": "story"
+  },
+  {
+   "para": "c10p008",
+   "entity": "Olaguer",
+   "property": "situation",
+   "value": "pres, amenassat de mort (held prisoner, threatened with death)",
+   "when": "current",
+   "account": "Olaguer's letter claims"
+  },
+  {
+   "para": "c10p008",
+   "entity": "ransom demanded in letter",
+   "property": "amount",
+   "value": "mil duros, sense mancarn'hi un",
+   "when": "that night",
+   "account": "Olaguer's letter demands"
+  },
+  {
+   "para": "c10p008",
+   "entity": "ransom demanded in letter",
+   "property": "drop-off place",
+   "value": "al peu del reixat, á má dreta",
+   "when": "that night",
+   "account": "Olaguer's letter demands"
+  },
+  {
+   "para": "c10p008",
+   "entity": "Olaguer's letter",
+   "property": "handwriting and signature",
+   "value": "es la meva lletra, hi poso la meva firma",
+   "when": "the morning after",
+   "account": "Olaguer's letter states"
+  },
+  {
+   "para": "c10p008",
+   "entity": "Olaguer's letter",
+   "property": "instruction to Tuyas",
+   "value": "no avisis per Deu á la justicia",
+   "when": "that night",
+   "account": "Olaguer's letter demands"
+  },
+  {
+   "para": "c10p009",
+   "entity": "Olaguer's letter",
+   "property": "signed by",
+   "value": "Olaguer",
+   "when": "the morning after",
+   "account": "Olaguer's letter"
+  },
+  {
+   "para": "c10p010",
+   "entity": "Olaguer's letter",
+   "property": "handwriting",
+   "value": "lletra tremolosa",
+   "when": "the morning after",
+   "account": "story"
+  },
+  {
+   "para": "c10p010",
+   "entity": "Olaguer's letter",
+   "property": "paper",
+   "value": "tan arrugat y enmascarat qu'ho feya boy ininteligible",
+   "when": "the morning after",
+   "account": "story"
+  },
+  {
+   "para": "c10p010",
+   "entity": "Tuyas",
+   "property": "eyes",
+   "value": "ulls enfonzats per la febra de la nit",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c10p013",
+   "entity": "robbers (lladres)",
+   "property": "suspected authors of the letter",
+   "value": "podrian ser lladres (could be robbers)",
+   "when": "the morning after",
+   "account": "the maid (coixeta) suggests"
+  },
+  {
+   "para": "c10p014",
+   "entity": "robbers (lladres)",
+   "property": "target",
+   "value": "no busquen als pobres (do not seek out the poor)",
+   "when": "present",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c10p015",
+   "entity": "Olaguer's first letter",
+   "property": "fate",
+   "value": "esqueixat en mil bocins, tirat al foch (torn up and burned)",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c10p015",
+   "entity": "Tuyas",
+   "property": "spent the day",
+   "value": "tancada al dormitori, furejant pe'l primer pis; no deixant eixir la coixeta ni al peu de la porta",
+   "when": "that day",
+   "account": "story"
+  },
+  {
+   "para": "c10p015",
+   "entity": "castle (castell)",
+   "property": "locked at dusk",
+   "value": "tancá ja'l castell; s'endugué totas las claus á la butxaca",
+   "when": "that evening",
+   "account": "story"
+  },
+  {
+   "para": "c10p015",
+   "entity": "Tuyas",
+   "property": "sleep",
+   "value": "no aclucá l'ull en tota la nit",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c10p016",
+   "entity": "second letter",
+   "property": "found",
+   "value": "sota una pedra, al llindar de la porta gran",
+   "when": "the next morning",
+   "account": "story"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Olaguer's second letter",
+   "property": "ransom",
+   "value": "altres tants (another thousand duros) at the right corner of the reixat, hidden under grass",
+   "when": "that night",
+   "account": "Olaguer's second letter demands"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Olaguer's second letter",
+   "property": "retracted prohibition",
+   "value": "No't recordis de lo que't deya; me'n desdich",
+   "when": "present",
+   "account": "Olaguer's second letter"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Olaguer's second letter",
+   "property": "promise to Tuyas",
+   "value": "te'n daré mil per tu (a thousand more for her, later)",
+   "when": "later",
+   "account": "Olaguer's second letter promises"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Olaguer's second letter",
+   "property": "deadline",
+   "value": "demá no hi serás á temps",
+   "when": "tomorrow",
+   "account": "Olaguer's second letter warns"
+  },
+  {
+   "para": "c10p017",
+   "entity": "Olaguer",
+   "property": "state",
+   "value": "mort esgarrifosa (horrifying death)",
+   "when": "current",
+   "account": "Olaguer's second letter claims"
+  },
+  {
+   "para": "c10p018",
+   "entity": "Olaguer's second letter",
+   "property": "signed by",
+   "value": "Olaguer",
+   "when": "the morning after",
+   "account": "Olaguer's second letter"
+  },
+  {
+   "para": "c10p019",
+   "entity": "Olaguer's second letter",
+   "property": "phrases Tuyas focuses on",
+   "value": "darrer mot; si no sí; demá no hi serás á temps",
+   "when": "the morning after",
+   "account": "story"
+  },
+  {
+   "para": "c10p019",
+   "entity": "Olaguer's second letter",
+   "property": "damage",
+   "value": "last half of the final phrase erased by a tear",
+   "when": "the morning after",
+   "account": "story"
+  },
+  {
+   "para": "c10p019",
+   "entity": "Olaguer's second letter",
+   "property": "fate",
+   "value": "cremat (burned) by Tuyas",
+   "when": "the morning after",
+   "account": "story"
+  },
+  {
+   "para": "c10p019",
+   "entity": "coixeta (the maid)",
+   "property": "roamed the castle",
+   "value": "tot lo matí, fins á mitj dia",
+   "when": "that morning",
+   "account": "story"
+  },
+  {
+   "para": "c10p019",
+   "entity": "three talegas (bags)",
+   "property": "location",
+   "value": "sota una rejola del quarto fosch (under a floor tile in the dark room)",
+   "when": "that day",
+   "account": "story"
+  },
+  {
+   "para": "c10p019",
+   "entity": "three talegas (bags)",
+   "property": "contents",
+   "value": "doblas (gold coins), counted and recounted",
+   "when": "that day",
+   "account": "story"
+  },
+  {
+   "para": "c10p019",
+   "entity": "coixeta (the maid)",
+   "property": "came out to eat",
+   "value": "not until las tres (three)",
+   "when": "that day",
+   "account": "story"
+  },
+  {
+   "para": "c10p020",
+   "entity": "castell (castell)",
+   "property": "closed",
+   "value": "tancá y barrá'l castell, after sunset",
+   "when": "that evening",
+   "account": "story"
+  },
+  {
+   "para": "c10p020",
+   "entity": "Tuyas's money",
+   "property": "counted",
+   "value": "mil duros en dobles de quatre",
+   "when": "that evening",
+   "account": "story"
+  },
+  {
+   "para": "c10p020",
+   "entity": "Tuyas's money",
+   "property": "stacked as",
+   "value": "dos pilanets d'or",
+   "when": "that evening",
+   "account": "story"
+  },
+  {
+   "para": "c10p022",
+   "entity": "Tuyas's money",
+   "property": "gathered into",
+   "value": "un cabás (basket) with unsas and durillos",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c10p022",
+   "entity": "Tuyas",
+   "property": "night position",
+   "value": "passá tota la nit en la cadira, al peu d'una finestra",
+   "when": "that night",
+   "account": "story"
+  },
+  {
+   "para": "c10p023",
+   "entity": "Tuyas",
+   "property": "another hiding place",
+   "value": "ja't tinch un amagatall més; d'altres te'n trobaré",
+   "when": "present",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c10p023",
+   "entity": "gold coins",
+   "property": "addressed as",
+   "value": "fillas mevas (my daughters)",
+   "when": "present",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c10p023",
+   "entity": "Tuyas",
+   "property": "plan",
+   "value": "aniré á veure'l jutje; demanaré civils pera'l castell",
+   "when": "tomorrow if Olaguer is dead",
+   "account": "Tuyas plans"
+  },
+  {
+   "para": "c10p023",
+   "entity": "Olaguer",
+   "property": "reason he married Tuyas",
+   "value": "pera heretarme; perque jo era vella y't creyas durar més tu",
+   "when": "past",
+   "account": "Tuyas accuses him"
+  },
+  {
+   "para": "c10p026",
+   "entity": "Olaguer",
+   "property": "said on the first night",
+   "value": "ni un xavo meu (not one penny of mine)",
+   "when": "the first night",
+   "account": "Tuyas remembers"
+  },
+  {
+   "para": "c10p026",
+   "entity": "Olaguer",
+   "property": "now offers money",
+   "value": "fins me'n promet paga (promises payment)",
+   "when": "present",
+   "account": "Tuyas reflects on the letters"
+  },
+  {
+   "para": "c10p026",
+   "entity": "Olaguer's orders",
+   "property": "given while",
+   "value": "estant seré (sober), in the vegetable garden at midday",
+   "when": "past",
+   "account": "Tuyas remembers"
+  },
+  {
+   "para": "c10p026",
+   "entity": "letters",
+   "property": "dictated by",
+   "value": "els lladres (robbers), not Olaguer",
+   "when": "present",
+   "account": "Tuyas believes"
+  },
+  {
+   "para": "c10p028",
+   "entity": "usual corner of the gate",
+   "property": "paper",
+   "value": "no hi havia cap paper",
+   "when": "next morning",
+   "account": "story"
+  },
+  {
+   "para": "c10p029",
+   "entity": "money",
+   "property": "owner",
+   "value": "tot es meu (all is mine)",
+   "when": "after the night",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c11p001",
+   "entity": "Pratbell",
+   "property": "time since the events",
+   "value": "vuyt mesos després",
+   "when": "eight months later",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "Urgell",
+   "property": "earlier shipped to Pratbell",
+   "value": "carretadas de blat (cartloads of wheat)",
+   "when": "before",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "Barcelona",
+   "property": "investing in Pratbell",
+   "value": "esmersava diner (spends money)",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "chalets planned by Barcelonans",
+   "property": "purpose",
+   "value": "per passar l'estiu (summer stays)",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "antichs molins (old mills)",
+   "property": "condition",
+   "value": "mitj enfondrats, rodas corcadas",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "farinera (flour mill)",
+   "property": "status",
+   "value": "being built near the old mills",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "Castell (the Castle)",
+   "property": "sold",
+   "value": "adquirit á la viuda per tres mil duros (á preu de pedra)",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "Castell (the Castle)",
+   "property": "being",
+   "value": "enderrocat (demolished) for a spinning mill",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "minas (mines)",
+   "property": "formal exploitation",
+   "value": "ben aviat un fet (soon to happen)",
+   "when": "future",
+   "account": "story"
+  },
+  {
+   "para": "c11p001",
+   "entity": "carril (railway)",
+   "property": "opened",
+   "value": "3 de Maig del 59",
+   "when": "1859",
+   "account": "story"
+  },
+  {
+   "para": "c11p002",
+   "entity": "comissió d'enginyers",
+   "property": "sent by",
+   "value": "la nova companyía carbonífera",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p002",
+   "entity": "comissió d'enginyers",
+   "property": "task",
+   "value": "estudiar las exploracions, recomensar los travalls, rescabalar als accionistas estafats",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "casalot (Habitacions)",
+   "property": "condition",
+   "value": "sense vidres, sense portas, ple de goteras",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "forja (forge)",
+   "property": "condition",
+   "value": "mitj enrunada",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "carrilets",
+   "property": "condition",
+   "value": "rovellats (rusted)",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "terraplens",
+   "property": "condition",
+   "value": "coberts d'herba",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "pou gran (great well)",
+   "property": "covered with",
+   "value": "taulons y feixinas",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "pou gran (great well)",
+   "property": "bottom contents",
+   "value": "truchs y carretons trabucats",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "matxo (mule) at bottom of well",
+   "property": "remains",
+   "value": "la carcanada ab las morrallas y bast",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p003",
+   "entity": "ginesteras (gorse)",
+   "property": "growth",
+   "value": "salpicavan de flors d'or",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "esquelet (skeleton)",
+   "property": "hung from",
+   "value": "travesser dels ternals, per sota las aixellas",
+   "when": "the commission visit",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "esquelet (skeleton)",
+   "property": "hands",
+   "value": "lligadas las peladas mans derrera",
+   "when": "the commission visit",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "esquelet (skeleton)",
+   "property": "headgear",
+   "value": "arnada barretina",
+   "when": "the commission visit",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "esquelet (skeleton)",
+   "property": "clothing",
+   "value": "trossos de roba, humits, encastats al costellám i als fémurs",
+   "when": "the commission visit",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "esquelet (skeleton)",
+   "property": "posture",
+   "value": "genolls revinclats, peus crispats, cap girat per amunt ab la barra oberta",
+   "when": "the commission visit",
+   "account": "story"
+  },
+  {
+   "para": "c11p004",
+   "entity": "enginyer (unnamed)",
+   "property": "felt",
+   "value": "rascada d'un objecte fret, punxós i brandajant al front",
+   "when": "the commission visit",
+   "account": "story"
+  },
+  {
+   "para": "c11p005",
+   "entity": "guia (guide)",
+   "property": "residence",
+   "value": "vehí de Pratbell",
+   "when": "now",
+   "account": "story"
+  },
+  {
+   "para": "c11p006",
+   "entity": "esquelet (skeleton)",
+   "property": "identity",
+   "value": "l'Escanya Pobres",
+   "when": "now",
+   "account": "the guide says"
+  },
+  {
+   "para": "c11p006",
+   "entity": "tros d'armilla (waistcoat scrap)",
+   "property": "belongs to",
+   "value": "del Notari",
+   "when": "now",
+   "account": "the guide says"
+  },
+  {
+   "para": "c11p009",
+   "entity": "chapter XI",
+   "property": "dateline",
+   "value": "Mars de 1884",
+   "when": "end of chapter",
+   "account": "story"
+  }
+ ]
+}

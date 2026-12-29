@@ -1,0 +1,67 @@
+{
+ "flags": [
+  {
+   "a": "c01p008",
+   "b": "c08p025",
+   "what": "Olaguer cooks porridge every Saturday and eats it all week, vs he has never in his life been able to swallow porridge; both story",
+   "sure": true,
+   "group": "coma"
+  },
+  {
+   "a": "c01p018",
+   "b": "c08p007",
+   "what": "Da. Tuyas brings out a pack and plays cards (bescambrilla) with the notary every Sunday, vs she has never touched cards and would not play bescambrilla for anything",
+   "sure": true,
+   "group": "coma"
+  },
+  {
+   "a": "c05p009",
+   "b": "c09p027",
+   "what": "Notary Xirinach dies of a stroke, yet later he is among the first to sign the subscription list",
+   "sure": true,
+   "group": "coma"
+  },
+  {
+   "a": "c03p002",
+   "b": "c08p031",
+   "what": "Pere has been at La Coma ten years (story) vs Pere says he has worked this farm for twenty-five years, only a couple of years later",
+   "sure": true,
+   "group": "coma"
+  },
+  {
+   "a": "c04p008",
+   "b": "c08p034",
+   "what": "Olaguer himself speaks of 'that devil of a hunchback' at La Coma, later says he has never heard of 'el geperut'",
+   "sure": false,
+   "group": "coma"
+  },
+  {
+   "a": "c03p001",
+   "b": "c08p040",
+   "what": "La Coma lies in a sheltered hollow surrounded by thick holm-oak wood, far from town, vs Pratbell with castle and bell tower is visible from its door",
+   "sure": false,
+   "group": "coma"
+  },
+  {
+   "a": "c07p041",
+   "b": "c09p036",
+   "what": "Aloy knows Olaguer told his wife not to pay even if a hundred ransom letters came; the order was given in private and no row lets Aloy hear it",
+   "sure": false,
+   "group": "aloy"
+  },
+  {
+   "a": "c01p018",
+   "b": "c04p037",
+   "what": "Don Magí's glasses are blue vs green (the green ones may be figurative)",
+   "sure": false,
+   "group": "coma"
+  },
+  {
+   "a": "c06p001",
+   "b": "c06p001",
+   "what": "Pere does not accept the settlement proposed by the notary vs Pere accepted it; both story",
+   "sure": false,
+   "group": "coma"
+  }
+ ]
+}

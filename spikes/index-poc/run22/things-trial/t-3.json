@@ -1,0 +1,1676 @@
+{
+ "facts": [
+  {
+   "para": "c07p001",
+   "entity": "els deutors",
+   "property": "pagament dels rèdits",
+   "value": "no pagavan",
+   "when": "aquells set mesos",
+   "account": "story"
+  },
+  {
+   "para": "c07p001",
+   "entity": "els manuals",
+   "property": "lloc",
+   "value": "havien desaparegut, en mans del Notari nou",
+   "when": "aquells set mesos",
+   "account": "story"
+  },
+  {
+   "para": "c07p001",
+   "entity": "l'oncle del difunt",
+   "property": "accions",
+   "value": "escriu cartes i més cartes amenaçant d'acudir als tribunals si no se li restitueix la part de llegítima gravada",
+   "when": "aquells set mesos",
+   "account": "story"
+  },
+  {
+   "para": "c07p001",
+   "entity": "el castell",
+   "property": "situació",
+   "value": "en poder de l'escanya-pobres",
+   "when": "aquells set mesos",
+   "account": "story"
+  },
+  {
+   "para": "c07p001",
+   "entity": "el castell",
+   "property": "compradors i llogaters",
+   "value": "ningú no hi pensa",
+   "when": "aquells set mesos",
+   "account": "story"
+  },
+  {
+   "para": "c07p001",
+   "entity": "D. Magí",
+   "property": "ofici",
+   "value": "curial",
+   "when": "passat",
+   "account": "story"
+  },
+  {
+   "para": "c07p002",
+   "entity": "Pratbell",
+   "property": "trens",
+   "value": "els trens passen d'esquitllébit",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p002",
+   "entity": "el pagès",
+   "property": "relació amb l'amo",
+   "value": "sempre pidolant per abonos i conreus",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p003",
+   "entity": "l'escanya-pobres (l'Olaguer)",
+   "property": "lloc",
+   "value": "reclòs en el castell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p003",
+   "entity": "l'escanya-pobres (l'Olaguer)",
+   "property": "sortides",
+   "value": "ha d'abandonar la vila per adinerar fruits",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p003",
+   "entity": "l'escanya-pobres (l'Olaguer)",
+   "property": "opinió sobre la centinella",
+   "value": "'lo Notari tenia rahó'",
+   "when": "passat",
+   "account": "his own words (earlier)"
+  },
+  {
+   "para": "c07p003",
+   "entity": "la Sileta",
+   "property": "record",
+   "value": "una estrella que pampallugava al cel de la passió",
+   "when": "passat",
+   "account": "l'escanya-pobres remembers"
+  },
+  {
+   "para": "c07p003",
+   "entity": "la Tuyas (la vella)",
+   "property": "riquesa",
+   "value": "és rica",
+   "when": "scene",
+   "account": "l'escanya-pobres thinks"
+  },
+  {
+   "para": "c07p003",
+   "entity": "l'adroguer (germà de la vella)",
+   "property": "ofici",
+   "value": "adroguer",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p004",
+   "entity": "l'Olaguer (el garnéu)",
+   "property": "visites a la viuda",
+   "value": "la visita sovint",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p004",
+   "entity": "l'Olaguer",
+   "property": "aparença davant la viuda",
+   "value": "es fa passar per ric",
+   "when": "scene",
+   "account": "Olaguer pretends"
+  },
+  {
+   "para": "c07p004",
+   "entity": "l'Olaguer",
+   "property": "feina amb els deutors",
+   "value": "ha aconseguit arrancar de malpagadors els rèdits desitjats",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p004",
+   "entity": "la viuda",
+   "property": "situació",
+   "value": "és sola; una dona no fa por",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p005",
+   "entity": "la viuda",
+   "property": "objectiu",
+   "value": "busca rasser i talegas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p005",
+   "entity": "el Notari",
+   "property": "relació amb la viuda",
+   "value": "dominat per la viuda",
+   "when": "passat",
+   "account": "story"
+  },
+  {
+   "para": "c07p005",
+   "entity": "l'Olaguer",
+   "property": "nom",
+   "value": "la viuda li diu Olagueret",
+   "when": "el dia que concertaren les esposalles",
+   "account": "story"
+  },
+  {
+   "para": "c07p005",
+   "entity": "la viuda",
+   "property": "nom",
+   "value": "ell li diu Tuyetas",
+   "when": "el dia que concertaren les esposalles",
+   "account": "story"
+  },
+  {
+   "para": "c07p006",
+   "entity": "els esposos",
+   "property": "espera",
+   "value": "passats els deu mesos de llei",
+   "when": "passats els deu mesos",
+   "account": "story"
+  },
+  {
+   "para": "c07p006",
+   "entity": "el casament",
+   "property": "celebració",
+   "value": "sense pompes ni caramadas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p006",
+   "entity": "la viuda",
+   "property": "vestimenta",
+   "value": "encara vestida de negre, tintada",
+   "when": "scene",
+   "account": "townspeople saw it"
+  },
+  {
+   "para": "c07p006",
+   "entity": "els contraents",
+   "property": "riquesa",
+   "value": "si no eren pobres, poc se'n mancava",
+   "when": "scene",
+   "account": "the town, from the couple's own words"
+  },
+  {
+   "para": "c07p007",
+   "entity": "la matinada",
+   "property": "mes",
+   "value": "d'Abril",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p007",
+   "entity": "la parella",
+   "property": "sortida",
+   "value": "surt de l'església quan la vila gairebé dorm encara",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p007",
+   "entity": "la viuda (la nubia)",
+   "property": "vestit",
+   "value": "vestida de negre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p007",
+   "entity": "la viuda (la nubia)",
+   "property": "perruca",
+   "value": "un xic més lluenta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p007",
+   "entity": "la viuda (la nubia)",
+   "property": "aparença",
+   "value": "front menys arrugat, galtes menys caigudes, nas un poc més prim",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p007",
+   "entity": "l'Olaguer (el nuvi)",
+   "property": "vestit",
+   "value": "bolet, americana ampla i curta, armilla de quadros i pantalón d'esca, tot del difunt",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p007",
+   "entity": "les robes de l'Olaguer",
+   "property": "coneixença",
+   "value": "tot Pratbell les coneix com a robes del difunt",
+   "when": "scene",
+   "account": "tot Pratbell knows"
+  },
+  {
+   "para": "c07p007",
+   "entity": "l'Olaguer (el nuvi)",
+   "property": "postura",
+   "value": "mans creuades a l'esquena, com si portés grillets",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p007",
+   "entity": "el nuvi",
+   "property": "semblança",
+   "value": "semblava fill de la viuda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p008",
+   "entity": "el Diable",
+   "property": "acció",
+   "value": "n'havia fet una de les seves",
+   "when": "scene",
+   "account": "narrator, ironic"
+  },
+  {
+   "para": "c07p009",
+   "entity": "el pis del notari Xirinach",
+   "property": "estat",
+   "value": "tancat, amb papers als ferros dels balcons",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p009",
+   "entity": "els mobles del pis del notari Xirinach",
+   "property": "destí",
+   "value": "traslladats al castell, excepte la taula i la cadira del escriptori",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p009",
+   "entity": "la taula de bayeta i la cadira de braços de l'escriptori",
+   "property": "destí",
+   "value": "venudes per pagar la muda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p009",
+   "entity": "la coixeta",
+   "property": "feina",
+   "value": "serveix el xocolate amb secalls",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p010",
+   "entity": "la coixeta",
+   "property": "passat",
+   "value": "òrfena de solemnitat; abans parava la mà al portal de l'església",
+   "when": "abans",
+   "account": "story"
+  },
+  {
+   "para": "c07p010",
+   "entity": "l'antiga criada",
+   "property": "por",
+   "value": "no va poder vèncer la por als fantasmes",
+   "when": "passat",
+   "account": "story"
+  },
+  {
+   "para": "c07p011",
+   "entity": "la coixeta",
+   "property": "cost",
+   "value": "costa",
+   "when": "scene",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c07p011",
+   "entity": "l'Olaguer",
+   "property": "destí",
+   "value": "anirà a plaça si la coixeta no fa prova",
+   "when": "scene",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c07p012",
+   "entity": "l'Olaguer",
+   "property": "estat",
+   "value": "és el marit de la Tuyas",
+   "when": "a partir d'aquella hora",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "el dormitori nupcial",
+   "property": "lloc",
+   "value": "al cap del corredor, immediat a la cuina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "el dormitori nupcial",
+   "property": "ús anterior",
+   "value": "destinat als porters; l'habitaren els guardians que hi tingué el baró",
+   "when": "fins a darrera hora",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "el dormitori nupcial",
+   "property": "orientació",
+   "value": "dona al migdia, calent",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "el dormitori nupcial",
+   "property": "sostre",
+   "value": "sota una torra amb volta de pedra per trespol",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "el dormitori nupcial",
+   "property": "fusteria i vidres",
+   "value": "ben aparellat de vidres i fustes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "la cal de les parets del dormitori",
+   "property": "estat",
+   "value": "rossa i escrostonada, amb llagas de pedra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "l'alcova",
+   "property": "capacitat",
+   "value": "només hi cap una cadira, amb el llit de matrimoni",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "la cambreta de la coixeta",
+   "property": "lloc",
+   "value": "del costat del rebost, darrere la llar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "el castell",
+   "property": "portes",
+   "value": "tres portes, comptant la forana",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "la saleta",
+   "property": "contingut",
+   "value": "la calaixera de la Tuyas amb el tocador, un bagul, un tres-peus i la carrabina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "la carrabina de l'Olaguer",
+   "property": "lloc",
+   "value": "penjada en un clau de ganxo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p012",
+   "entity": "D. Guillém",
+   "property": "fet",
+   "value": "va morir a l'hospital de Tarragona; mai no havia posat els peus al castell",
+   "when": "passat",
+   "account": "story"
+  },
+  {
+   "para": "c07p013",
+   "entity": "els esposos",
+   "property": "dinar",
+   "value": "frugal, perquè era primavera",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p013",
+   "entity": "la criada",
+   "property": "situació",
+   "value": "li donen comiat",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p014",
+   "entity": "la Tuyas",
+   "property": "títol",
+   "value": "des de la mort del Notari havia perdut el Don per tothom, llevat de les minyones",
+   "when": "des de la mort del Notari",
+   "account": "story"
+  },
+  {
+   "para": "c07p014",
+   "entity": "el Notari",
+   "property": "fet",
+   "value": "és mort",
+   "when": "passat",
+   "account": "story"
+  },
+  {
+   "para": "c07p015",
+   "entity": "l'Olaguer",
+   "property": "feina",
+   "value": "dóna pinso al matxo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p015",
+   "entity": "l'amagatall",
+   "property": "lloc",
+   "value": "en l'alcova, darrere la capçalera del llit",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p016",
+   "entity": "l'amagatall",
+   "property": "seguretat",
+   "value": "ningú no el sospitarà",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p017",
+   "entity": "la capçalera del llit",
+   "property": "ús",
+   "value": "es pot despenjar cada vespre per mirar els diners",
+   "when": "scene",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c07p018",
+   "entity": "els diners",
+   "property": "comptar",
+   "value": "es poden comptar",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p019",
+   "entity": "l'Olaguer",
+   "property": "gust",
+   "value": "li agrada comptar els diners",
+   "when": "scene",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c07p020",
+   "entity": "l'Olaguer",
+   "property": "diners",
+   "value": "posarà tots els seus diners a l'amagatall",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p021",
+   "entity": "la Tuyas",
+   "property": "diners",
+   "value": "posarà tots els seus diners a l'amagatall",
+   "when": "scene",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c07p022",
+   "entity": "els esposos",
+   "property": "testament",
+   "value": "es fan testament deixant-s'ho tot l'un a l'altre",
+   "when": "passat",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p025",
+   "entity": "el testament",
+   "property": "característica",
+   "value": "es fa i es desfà moltes vegades",
+   "when": "scene",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c07p026",
+   "entity": "la família de la Tuyas",
+   "property": "herència",
+   "value": "a casa no li van donar res",
+   "when": "passat",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c07p026",
+   "entity": "la Tuyas",
+   "property": "intenció",
+   "value": "deixarà els diners a l'Olaguer",
+   "when": "futur",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c07p027",
+   "entity": "la coixeta",
+   "property": "acció",
+   "value": "és cridada al castell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c07p028",
+   "entity": "l'amagatall",
+   "property": "millora",
+   "value": "encarregar-hi una porteta",
+   "when": "futur",
+   "account": "Tuyas tells Olaguer"
+  },
+  {
+   "para": "c07p029",
+   "entity": "la porteta",
+   "property": "data",
+   "value": "la clavaran demà",
+   "when": "demà",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p030",
+   "entity": "la coixeta",
+   "property": "dorm",
+   "value": "sota un llençol gruixut",
+   "when": "a mitja nit",
+   "account": "story"
+  },
+  {
+   "para": "c07p031",
+   "entity": "la rumor (dels espants)",
+   "property": "veritat",
+   "value": "mentida, segons l'Olaguer havia jurat",
+   "when": "scene",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c07p034",
+   "entity": "el matxo",
+   "property": "color",
+   "value": "negre com un carbó",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p034",
+   "entity": "el matxo",
+   "property": "estat",
+   "value": "té el diable al cos",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p034",
+   "entity": "el soroll de la nit (la Vespa)",
+   "property": "origen",
+   "value": "és la Vespa, no el lladre",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p034",
+   "entity": "l'Olaguer",
+   "property": "passat",
+   "value": "dormia a l'estable, amb el matxo a l'orella",
+   "when": "passat",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p038",
+   "entity": "l'Olaguer",
+   "property": "passat",
+   "value": "quan era un pelat no tenia ningú",
+   "when": "passat",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p041",
+   "entity": "l'Olaguer",
+   "property": "experiència",
+   "value": "ha passat moltes coses pel món",
+   "when": "passat",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c07p041",
+   "entity": "l'Olaguer",
+   "property": "rescat",
+   "value": "si fos segrestat, la Tuyas rebria cartes demanant diners pel seu rescat",
+   "when": "hipotètic",
+   "account": "Olaguer tells Tuyas (hypothetical)"
+  },
+  {
+   "para": "c07p043",
+   "entity": "D. Magí",
+   "property": "somni",
+   "value": "viu, amb les ulleres al front, demana comptes de les camises",
+   "when": "nit",
+   "account": "Olaguer dreams"
+  },
+  {
+   "para": "c08p001",
+   "entity": "la Tuyas i l'Olaguer",
+   "property": "relació",
+   "value": "amistansa ben ordenada i útil, no matrimoni en el sentit honrat",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p002",
+   "entity": "els rèdits de la Tuyas",
+   "property": "barreja",
+   "value": "barrejats amb els de l'Olaguer en un mateix sacquet",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p002",
+   "entity": "el mitger de La Coma",
+   "property": "relació amb l'Olaguer",
+   "value": "pidolaire que no calla per fems i planters; l'Olaguer el fa passar amb cançons i llenya del bòsch",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p002",
+   "entity": "els mobles arreconats al primer pis",
+   "property": "destí",
+   "value": "venuts per adinerar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p002",
+   "entity": "l'oncle del Notari",
+   "property": "relació amb l'Olaguer",
+   "value": "l'únic que no ha pogut posar a cartes; l'Olaguer pensa posar-lo a jou amb un viatge abans d'acabar l'any",
+   "when": "abans d'acabar l'any",
+   "account": "Olaguer's plan"
+  },
+  {
+   "para": "c08p003",
+   "entity": "la Tuyas",
+   "property": "hàbit",
+   "value": "no mou peu de casa, sinó per descobrir brometes dels deutors",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p004",
+   "entity": "la Tuyas",
+   "property": "coneixement",
+   "value": "ja ho sabia dels deutors",
+   "when": "scene",
+   "account": "Tuyas tells the debtor (bluff)"
+  },
+  {
+   "para": "c08p005",
+   "entity": "la Tuyas",
+   "property": "acció",
+   "value": "revela el descobriment al marit",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p006",
+   "entity": "els diners de la Tuyas",
+   "property": "lloc",
+   "value": "no tots estan al capçal del llit",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c08p007",
+   "entity": "la Tuyas",
+   "property": "feina",
+   "value": "apedassa i estira la roba i guarda la roba com al Notari; ajuda a treure comptes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p007",
+   "entity": "la Tuyas",
+   "property": "cartes",
+   "value": "mai no n'ha tocat cap; per res del món jugaria a la bescambrilla",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p008",
+   "entity": "les doblas",
+   "property": "propietat",
+   "value": "les de l'un i les de l'altre",
+   "when": "scene",
+   "account": "Olaguer and Tuyas say"
+  },
+  {
+   "para": "c08p012",
+   "entity": "les doblas de quatre",
+   "property": "aspecte",
+   "value": "semblen girasols",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c08p012",
+   "entity": "els diners",
+   "property": "quantitat",
+   "value": "n'hi ha prou fora de l'amagatall",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c08p014",
+   "entity": "els diners de la Tuyas",
+   "property": "quantitat",
+   "value": "duascentes",
+   "when": "scene",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c08p016",
+   "entity": "les doblas de la Tuyas",
+   "property": "quantitat",
+   "value": "en pot amagar deu més; l'Olaguer les va comptar ahir",
+   "when": "ahir",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c08p021",
+   "entity": "l'Olaguer",
+   "property": "diners",
+   "value": "té altres talegues que la Tuyas no sap",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p021",
+   "entity": "la Tuyas",
+   "property": "diners",
+   "value": "treu de la calaixera monedes que ni el Notari no havia vist mai",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p021",
+   "entity": "les monedes",
+   "property": "virtut",
+   "value": "curen la migranya posant-ne una als polsos",
+   "when": "scene",
+   "account": "Tuyas believes"
+  },
+  {
+   "para": "c08p021",
+   "entity": "els capdells de fil",
+   "property": "quantitat i colors",
+   "value": "gran munt de colors diferents, en un calaix ple de retalls",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p021",
+   "entity": "la Tuyas",
+   "property": "costum",
+   "value": "treu un parell de capdells i en descapdella un",
+   "when": "passat",
+   "account": "story"
+  },
+  {
+   "para": "c08p022",
+   "entity": "la Tuyas",
+   "property": "motiu",
+   "value": "ha acabat la mitja i no sap estar sense fer res",
+   "when": "scene",
+   "account": "Tuyas says"
+  },
+  {
+   "para": "c08p024",
+   "entity": "els capdells de fil",
+   "property": "contingut",
+   "value": "hi guarda els durillos d'aument",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p024",
+   "entity": "la coixeta",
+   "property": "saber",
+   "value": "no pot sospitar-ho",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p025",
+   "entity": "el diari de la plaça",
+   "property": "pagament",
+   "value": "el paguen per parts iguals marit i muller",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p025",
+   "entity": "un dels dos porcs de La Coma",
+   "property": "ús",
+   "value": "salat per l'hivern",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p025",
+   "entity": "les gallines",
+   "property": "lloc",
+   "value": "es mantenen a l'estable amb les sobrallas del matxo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p025",
+   "entity": "l'hort del castell",
+   "property": "planter",
+   "value": "refet amb planter de l'hort dels Mínims, de les Paradas i dels arrebassats del mas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p025",
+   "entity": "l'Olaguer",
+   "property": "menjar",
+   "value": "no pot empassar les farinetes, no ho ha pogut fer en tota la vida",
+   "when": "tota la vida",
+   "account": "story"
+  },
+  {
+   "para": "c08p026",
+   "entity": "la coixeta",
+   "property": "feina",
+   "value": "és un escarràs de feina, coneix la baratura",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p026",
+   "entity": "la ració de pa de la coixeta",
+   "property": "reducció",
+   "value": "escurçada en profit de la noia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p026",
+   "entity": "els esposos",
+   "property": "fills",
+   "value": "no tenen fills",
+   "when": "scene",
+   "account": "coixeta thinks"
+  },
+  {
+   "para": "c08p026",
+   "entity": "la coixeta",
+   "property": "expectativa",
+   "value": "serà del primer que ho arreplegui",
+   "when": "futur",
+   "account": "coixeta thinks"
+  },
+  {
+   "para": "c08p027",
+   "entity": "el castell",
+   "property": "estat",
+   "value": "una bassa d'oli",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p027",
+   "entity": "els sembrats de La Coma",
+   "property": "alçada",
+   "value": "no muntaven dos pams de terra",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p027",
+   "entity": "la vinya de La Coma",
+   "property": "estat",
+   "value": "sepultada per una mar d'agram, salpicada de rosellas i blauhets",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p027",
+   "entity": "l'hortalissa del quintar de La Coma",
+   "property": "estat",
+   "value": "escanyolida, amb les fulles com escaldades",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p027",
+   "entity": "l'Olaguer",
+   "property": "visita",
+   "value": "no hi havia estat de temps",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p028",
+   "entity": "el contracte",
+   "property": "estat",
+   "value": "acaba",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c08p029",
+   "entity": "l'Olaguer",
+   "property": "fet",
+   "value": "no va donar a la terra el que li demanava",
+   "when": "passat",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p031",
+   "entity": "les collites",
+   "property": "destí",
+   "value": "l'Olaguer les ha adinerat totes",
+   "when": "passat",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p031",
+   "entity": "Pere",
+   "property": "diners",
+   "value": "no n'ha tocat una malla",
+   "when": "passat",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p031",
+   "entity": "Pere",
+   "property": "feina",
+   "value": "es trenca l'esquena en aquest mas des de fa vint-i-cinc anys",
+   "when": "vint-i-cinc anys",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p032",
+   "entity": "el bòsch (La Coma)",
+   "property": "guany",
+   "value": "el brossam no ha donat res",
+   "when": "passat",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p033",
+   "entity": "Pere",
+   "property": "fet",
+   "value": "ha hagut d'empenyorar per mantenir la família",
+   "when": "passat",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p033",
+   "entity": "el geperut (l'Aloy)",
+   "property": "dit",
+   "value": "deia que el que calia era penjar-los sota un cep",
+   "when": "passat",
+   "account": "Pere reports"
+  },
+  {
+   "para": "c08p034",
+   "entity": "el geperut",
+   "property": "coneixença",
+   "value": "l'Olaguer diu que mai no l'ha sentit anomenar",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c08p035",
+   "entity": "la viuda de don Joseph",
+   "property": "relació amb Pere",
+   "value": "mai no van tenir dues paraulas",
+   "when": "passat",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p035",
+   "entity": "la Marcela",
+   "property": "parentiu",
+   "value": "germana de la dona de Pere",
+   "when": "scene",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p035",
+   "entity": "la Marcela",
+   "property": "fet",
+   "value": "feia el llit (a l'Olaguer, diu Pere)",
+   "when": "passat",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p035",
+   "entity": "La Coma",
+   "property": "aspecte",
+   "value": "llavors semblava un jardí",
+   "when": "passat",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p037",
+   "entity": "l'Olaguer",
+   "property": "títol",
+   "value": "és l'amo (de La Coma)",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c08p039",
+   "entity": "el pacte",
+   "property": "durada",
+   "value": "acaba pel juny",
+   "when": "pel juny",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p039",
+   "entity": "Pere",
+   "property": "feina",
+   "value": "ja té empleo",
+   "when": "scene",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p039",
+   "entity": "l'Aloy",
+   "property": "visita",
+   "value": "ha estat a La Coma aquesta tarda",
+   "when": "aquesta tarda",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p039",
+   "entity": "l'Aloy",
+   "property": "estat",
+   "value": "va mort de fam des de llavors",
+   "when": "des de llavors",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p039",
+   "entity": "l'Aloy",
+   "property": "vici",
+   "value": "té mals jòchs",
+   "when": "scene",
+   "account": "Pere says"
+  },
+  {
+   "para": "c08p040",
+   "entity": "el matxo",
+   "property": "situació",
+   "value": "deixat al voral del camí",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p040",
+   "entity": "Pratbell",
+   "property": "vista",
+   "value": "des del portal de La Coma s'hi veu el castell i el campanar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p041",
+   "entity": "l'Olaguer",
+   "property": "passat",
+   "value": "traginer jove, anava de nit per cingles i muntanyes, dormint dalt del matxo",
+   "when": "passat",
+   "account": "story"
+  },
+  {
+   "para": "c08p041",
+   "entity": "l'Olaguer",
+   "property": "situació",
+   "value": "dorm tancat amb tres portes dins d'un castell",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p041",
+   "entity": "el pobre (l'Aloy)",
+   "property": "lloc",
+   "value": "assegut a la cuneta del camí, espellissat i colltort",
+   "when": "scene",
+   "account": "Olaguer thinks he knows him"
+  },
+  {
+   "para": "c08p041",
+   "entity": "el matxo",
+   "property": "comportament",
+   "value": "bramava i s'encabritava",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p044",
+   "entity": "el pobre de la cuneta",
+   "property": "identitat",
+   "value": "era l'Aloy",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c08p048",
+   "entity": "Pere (el masover)",
+   "property": "acusació",
+   "value": "l'ha robat",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c08p049",
+   "entity": "l'Olaguer",
+   "property": "amenaça",
+   "value": "escanyarà la Tuyas si ho torna a fer",
+   "when": "scene",
+   "account": "Olaguer says"
+  },
+  {
+   "para": "c08p051",
+   "entity": "els esposos",
+   "property": "relació",
+   "value": "l'endemà, tan amics com sempre",
+   "when": "l'endemà",
+   "account": "story"
+  },
+  {
+   "para": "c09p001",
+   "entity": "els tres senyors",
+   "property": "arribada",
+   "value": "baixen del tren de Barcelona",
+   "when": "un dia",
+   "account": "story"
+  },
+  {
+   "para": "c09p001",
+   "entity": "els tres senyors",
+   "property": "hora i trajecte",
+   "value": "a la una, en tartana fins al peu del túnel de Malgual",
+   "when": "un dia, a la una",
+   "account": "story"
+  },
+  {
+   "para": "c09p001",
+   "entity": "en Vives",
+   "property": "descripció",
+   "value": "vanitós de la Granja",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p002",
+   "entity": "el guarda d'agulles",
+   "property": "dit",
+   "value": "no passarà cap tren",
+   "when": "scene",
+   "account": "guard says"
+  },
+  {
+   "para": "c09p004",
+   "entity": "la boca del túnel",
+   "property": "material",
+   "value": "fet de mahons, en forma d'arc triomfal",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p004",
+   "entity": "la via",
+   "property": "estat",
+   "value": "neta i blavosa, amb rails lluents",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p004",
+   "entity": "el túnel",
+   "property": "aigua",
+   "value": "un regarol d'aigua negrenca per filtracions del puig",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p005",
+   "entity": "el túnel",
+   "property": "sortida",
+   "value": "l'altre extrem és un forat lluminós, petit com la boca d'una mina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p007",
+   "entity": "el descobriment (la mina)",
+   "property": "veritat",
+   "value": "en Vives diu que sí; el guarda temia que fos una mangauixa",
+   "when": "scene",
+   "account": "guard reports Vives"
+  },
+  {
+   "para": "c09p009",
+   "entity": "el senyor alt de la catxutxa blanca",
+   "property": "ofici",
+   "value": "l'enginyer",
+   "when": "scene",
+   "account": "people say"
+  },
+  {
+   "para": "c09p009",
+   "entity": "mister Groc",
+   "property": "aspecte",
+   "value": "barballera roja",
+   "when": "scene",
+   "account": "guard says"
+  },
+  {
+   "para": "c09p009",
+   "entity": "mister Groc",
+   "property": "nacionalitat",
+   "value": "anglès",
+   "when": "scene",
+   "account": "guard has heard"
+  },
+  {
+   "para": "c09p009",
+   "entity": "mister Groc",
+   "property": "llengua",
+   "value": "parla molt poc i empatollat",
+   "when": "scene",
+   "account": "guard says"
+  },
+  {
+   "para": "c09p009",
+   "entity": "el senyor petit de la bossa",
+   "property": "ofici",
+   "value": "és l'amo dels quartos",
+   "when": "scene",
+   "account": "people say"
+  },
+  {
+   "para": "c09p011",
+   "entity": "el senyor petit de la bossa",
+   "property": "fet",
+   "value": "ha donat cigars al guarda",
+   "when": "scene",
+   "account": "guard says"
+  },
+  {
+   "para": "c09p011",
+   "entity": "el senyor petit de la bossa",
+   "property": "hàbit",
+   "value": "gasta bon tabaco i no l'escasseja",
+   "when": "scene",
+   "account": "guard says"
+  },
+  {
+   "para": "c09p013",
+   "entity": "els forasters",
+   "property": "llenguatge",
+   "value": "parlen d'antracífero, secundari, hullas, gredas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p016",
+   "entity": "el puig (el botjar)",
+   "property": "nom",
+   "value": "un botjar",
+   "when": "scene",
+   "account": "tartaner says"
+  },
+  {
+   "para": "c09p017",
+   "entity": "el botjar",
+   "property": "aspecte",
+   "value": "pelat com el cap, sense els pinatells que verdegen mitja muntanya",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p018",
+   "entity": "el camí (la rasa)",
+   "property": "estat",
+   "value": "feréstega; gairebé trenca les mollas, la tartana i el coll del animal",
+   "when": "scene",
+   "account": "tartaner says"
+  },
+  {
+   "para": "c09p019",
+   "entity": "les mines",
+   "property": "necessitat",
+   "value": "el primer és una bona carretera",
+   "when": "scene",
+   "account": "tartaner says"
+  },
+  {
+   "para": "c09p021",
+   "entity": "el guarda d'agulles",
+   "property": "feina",
+   "value": "només parla amb els conductors dels trens de càrrega; tot el dia dins la caseta",
+   "when": "scene",
+   "account": "guard says"
+  },
+  {
+   "para": "c09p023",
+   "entity": "els miners de carbó",
+   "property": "fama",
+   "value": "solen ser una genteta",
+   "when": "scene",
+   "account": "guard says"
+  },
+  {
+   "para": "c09p024",
+   "entity": "el Menut",
+   "property": "fet",
+   "value": "l'animal de la tartana, que cal desenganxar",
+   "when": "scene",
+   "account": "tartaner says"
+  },
+  {
+   "para": "c09p026",
+   "entity": "el guarda d'agulles",
+   "property": "nom",
+   "value": "també es diu Pere, com el masover de La Coma",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p027",
+   "entity": "el senyor de la bossa",
+   "property": "fet",
+   "value": "obre una subscripció d'accions",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p027",
+   "entity": "la subscripció d'accions",
+   "property": "import",
+   "value": "uns deu mil duros",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p027",
+   "entity": "l'oficina de les Carboníferas de Malgual",
+   "property": "lloc i rètol",
+   "value": "carrer Major, amb un lletrero que diu 'Carboníferas de Malgual'",
+   "when": "al cap de pocs dies",
+   "account": "story"
+  },
+  {
+   "para": "c09p027",
+   "entity": "mister Groc",
+   "property": "feina",
+   "value": "dirigeix un centenar d'homes a les obres",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p027",
+   "entity": "les Habitacions",
+   "property": "estat",
+   "value": "ja estan acabades",
+   "when": "scene",
+   "account": "Vives says"
+  },
+  {
+   "para": "c09p027",
+   "entity": "el pou",
+   "property": "fondària",
+   "value": "més de vint metres",
+   "when": "scene",
+   "account": "Vives says"
+  },
+  {
+   "para": "c09p027",
+   "entity": "la mina",
+   "property": "fondària",
+   "value": "dos-cents",
+   "when": "scene",
+   "account": "Vives says"
+  },
+  {
+   "para": "c09p027",
+   "entity": "la mina",
+   "property": "troballa",
+   "value": "troben pissarres i lignits",
+   "when": "scene",
+   "account": "Vives says"
+  },
+  {
+   "para": "c09p027",
+   "entity": "mister Groc",
+   "property": "insinuació",
+   "value": "deixa entendre que aviat seran al carbó",
+   "when": "scene",
+   "account": "Vives says"
+  },
+  {
+   "para": "c09p027",
+   "entity": "el notari Xirinach",
+   "property": "comportament",
+   "value": "amb les ulleres al nas, fou dels primers a firmar la llista",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p028",
+   "entity": "els treballadors de les mines",
+   "property": "procedència",
+   "value": "valencians, aragonesos, catalans de la vora de l'Ebre",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p028",
+   "entity": "les Habitacions",
+   "property": "construcció",
+   "value": "caserna com mig carrer Major, de mahó fins a uns vint pams d'alsaria, amb engrahellada de mig metre i mig",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p028",
+   "entity": "les Habitacions",
+   "property": "contingut",
+   "value": "establia, la forja, una quadra on dormen els treballadors, i aposentos per mister Groc i els capatassos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p028",
+   "entity": "el puig",
+   "property": "entorn",
+   "value": "sense cap casa ni altre senyal de vida, només els trens",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p029",
+   "entity": "les oficines",
+   "property": "fet",
+   "value": "no s'obriren un dissabte al matí, després de quatre mesos",
+   "when": "un dissabte, després de quatre mesos",
+   "account": "story"
+  },
+  {
+   "para": "c09p029",
+   "entity": "l'administrador",
+   "property": "fet",
+   "value": "havia marxat en el primer tren cap a Barcelona",
+   "when": "aquell dissabte",
+   "account": "story"
+  },
+  {
+   "para": "c09p029",
+   "entity": "mister Groc",
+   "property": "fet",
+   "value": "no duu la firma de la societat",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p029",
+   "entity": "en Vives",
+   "property": "títol",
+   "value": "amo del puig i individu del Consell de la Carbonífera de Malgual",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p029",
+   "entity": "en Vives",
+   "property": "fet",
+   "value": "li fa aprontar els diners",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p030",
+   "entity": "en Vives",
+   "property": "dit",
+   "value": "paga només avui; que despatxin els treballadors",
+   "when": "scene",
+   "account": "Vives says"
+  },
+  {
+   "para": "c09p032",
+   "entity": "en Vives",
+   "property": "creença",
+   "value": "hi creu, és una estafa",
+   "when": "scene",
+   "account": "Vives says"
+  },
+  {
+   "para": "c09p033",
+   "entity": "mister Groc",
+   "property": "fet",
+   "value": "despatxa tothom que volia esperar fins el dissabte",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p033",
+   "entity": "el capatàs (únic)",
+   "property": "fet",
+   "value": "és l'únic que queda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p033",
+   "entity": "els miners",
+   "property": "fet",
+   "value": "despatxen mister Groc a pedra seca",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p033",
+   "entity": "els miners",
+   "property": "fet",
+   "value": "s'ensenyoreixen de les claus, provisions, eines i armes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p033",
+   "entity": "els miners",
+   "property": "fet",
+   "value": "beuen mig barril de cervesa i dues garrafes de pipermint",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p036",
+   "entity": "l'escanya-pobres",
+   "property": "fet",
+   "value": "l'Aloy el farà pagar si l'atrapa",
+   "when": "scene",
+   "account": "Aloy says"
+  },
+  {
+   "para": "c09p036",
+   "entity": "la dona de l'escanya-pobres (la Tuyas)",
+   "property": "fet",
+   "value": "té ordre de no pagar, ni que li arribin cent cartes",
+   "when": "scene",
+   "account": "Aloy says"
+  },
+  {
+   "para": "c09p036",
+   "entity": "l'Aloy",
+   "property": "aspecte",
+   "value": "geperut i colltort",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p037",
+   "entity": "les armes",
+   "property": "lloc",
+   "value": "sobre la taula",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c09p037",
+   "entity": "la llum de petroli",
+   "property": "estat",
+   "value": "tota escurada i cremellejant",
+   "when": "scene",
+   "account": "story"
+  }
+ ]
+}

@@ -1258,3 +1258,43 @@ with one "unplanted" issue, which was S02.
   No change in wording or model reaches the remaining misses, and every split loses pairs.
   The misses are mostly places, minor names and dates: details that sit in rows about other
   things. The next lever is probably in how rows are written, not in the judge.
+
+## Run 22 follow-up: one row per detail, and one section per name
+
+Both ideas below were written after seeing the run-22 misses; run 20/21 (Spanish) is the
+check that was not used to shape them. Scoring as above: a flag hits a seed when one side
+is within 3 paragraphs of the planted paragraph and the other within 3 of a paragraph it
+clashes with.
+
+**One row per detail** (`run22/things-trial/fact-step-things.md`: fact-step plus "write a
+separate row for a detail about another thing"), replacing one of the two fact passes:
+7/15 after the verifier: the six seeds kept before plus the date S14 (first counted 6/15;
+CodeRabbit showed that E05 is the same pair as S02's C09). The rows were not the problem: for the missed place, relative-name and kinship seeds,
+both sides were already in the rows of both the old and the new pass. The judge passed
+over them inside large groups.
+
+**One section per name** (`names.py`): every row that mentions a name, as its own short
+section; names with more than 150 rows (main characters) are left to the `details.py`
+pass; only names whose rows span 2+ chapters or are 5+ paragraphs apart. Same judge
+(one file per call) and verifier.
+
+| Run | Extra text | Calls | Found by the judge | Kept by the verifier | New seeds kept |
+|-|-:|-:|-|-|-|
+| 22 (Catalan) | 74k | 7 + 1 | 6 | 5 (S02, S07, S11, S12, S13) | +3: a place, two relatives' names |
+| 20 (Spanish) | 341k | 27 + 1 | 7 | 6 | +1 (S13) |
+| 21 (same-chapter seeds) | same calls | | 6 + 1 trap | 5, trap dropped | 0 |
+| 18 (Italian, generic facts) | 123k | 9 | 6, all already found by the generic passes | not run | 0 |
+
+- Run 22, existing pipeline plus the name pass: **9/15** kept (S01, S02, S05, S06, S07,
+  S09, S11, S12, S13), 0 traps, 0 unplanted issues; with the one-row-per-detail trial as
+  well, 10/15 (adds S14).
+- Run 20: 10/20 → 11/20 kept, against the run-21 candidates of the same work folder.
+  Seven other kept flags are other sides of planted seeds (the same fact stated elsewhere)
+  or one doubtful pair (a child's name); none is a trap.
+- Over the two books not used to shape it (runs 18 and 20), the gain is +1 seed for 464k
+  extra characters. On the book it was shaped on, +3.
+- Cost grows with the number of minor names: 74k on a 22k-word book, 341k on a ~100k-word
+  one. A cap of 60 rows halves run 20's text but keeps both sides of only 9 of 23 seeds
+  (17 at 150).
+- Next: try a cheaper form (only names that are held by a relation to another name, or
+  only rows whose subject is not the name itself), and a new held-out book.
