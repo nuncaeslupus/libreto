@@ -3,7 +3,8 @@
 usage: python3 langcheck.py WORK [DIR ...]   (default DIR: discourse scenes structure)
 The book's own vocabulary (words used 3+ times) stands for its language. A text field of
 6+ words with under a quarter of its words in that vocabulary is flagged; a step whose share of flagged fields is
-over 5 % should be re-run (all flagged fields go to WORK/langcheck.json) with the language rule, since search at question time uses the
+over 5 % should be re-run. Scripts written without spaces (Chinese, Japanese, Thai) are
+not covered: their fields rarely reach 6 words. A step whose share is (all flagged fields go to WORK/langcheck.json) with the language rule, since search at question time uses the
 book's own words.
 """
 import json
@@ -54,7 +55,10 @@ def main(work, dirs):
                 if sum(t in top for t in ws) < len(ws) / 4:
                     bad += 1
                     flagged.append(f"{f.stem}: {s}")
-        share = bad / n if n else 0
+        if not n:
+            print(f"{d}: no fields checked (none with 6+ words)")
+            continue
+        share = bad / n
         print(f"{d}: {bad}/{n} fields in another language ({share:.0%})" + (" RE-RUN" if share > 0.05 else ""))
         for s in flagged[:3]:
             print("  ", s[:80])
