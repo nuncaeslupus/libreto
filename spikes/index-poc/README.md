@@ -1172,7 +1172,8 @@ the run-20 book (`run21/examiner-call.txt`). One judge file per call, then verif
   misses: disclosed) doubled the candidates (26 → 59) for +1 seed after the verifier (gains
   two, loses one: within the ±2 a single call varies). One delegation doubt in
   `flags-low/x21l-8.json` was merged into candidate C03 and never verified on its own.
-  The judge mostly does not miss clashes it is unsure of; it does not see them. Dropped.
+  A lower bar surfaced almost nothing new; the trials below point to missing details in the
+  rows as the main cause. Dropped.
 - Splitting the giant main-character group (1,551 rows) by meaning: one Haiku call put its
   1,012 distinct properties into 30 topics, each row went to its topic's chunk (13 judge
   files instead of 9). Both sides of 22 of the 25 seeds in that group still share a chunk,
