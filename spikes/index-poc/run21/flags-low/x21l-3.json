@@ -1,0 +1,67 @@
+{
+ "flags": [
+  {
+   "a": "c17p072",
+   "b": "c17p097",
+   "what": "Gonzalo: eldest son (primogénito) vs youngest of the duchess de Bara's children, both story",
+   "sure": true,
+   "group": "gonzalito"
+  },
+  {
+   "a": "c12p005",
+   "b": "c12p005",
+   "what": "Grand Hôtel address: Boulevard des Capucines vs Boulevard des Capucins, both story",
+   "sure": false,
+   "group": "hôtel"
+  },
+  {
+   "a": "c04p003",
+   "b": "c06p001",
+   "what": "don Joselito: announcing visitors is his only duty vs scrubbing the stair-carpet rods with lemon peel",
+   "sure": false,
+   "group": "joselito"
+  },
+  {
+   "a": "c04p003",
+   "b": "c06p015",
+   "what": "don Joselito: announcing visitors is his only duty vs serving lunch to the guests",
+   "sure": false,
+   "group": "joselito"
+  },
+  {
+   "a": "c05p016",
+   "b": "c09p020",
+   "what": "Kamschatka dog coat: yellowish white (Tock) vs black, both story",
+   "sure": false,
+   "group": "kamschatka"
+  },
+  {
+   "a": "c09p020",
+   "b": "c09p045",
+   "what": "Kamschatka dog coat: black vs yellowish, both story",
+   "sure": true,
+   "group": "kamschatka"
+  },
+  {
+   "a": "c08p008",
+   "b": "c08p025",
+   "what": "governor of Madrid's hands: long, dry and bony vs small and chubby, both story",
+   "sure": true,
+   "group": "madrid"
+  },
+  {
+   "a": "c03p084",
+   "b": "c08p008",
+   "what": "governor of Madrid: very plump vs long, dry, bony hands (possibly a different office holder)",
+   "sure": false,
+   "group": "madrid"
+  },
+  {
+   "a": "c08p005",
+   "b": "c09p037",
+   "what": "governor of Madrid talks to Martínez vs the governor is himself named Martínez",
+   "sure": false,
+   "group": "madrid"
+  }
+ ]
+}

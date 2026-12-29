@@ -1150,3 +1150,24 @@ Where the remaining misses sit (code check, no model):
   real manuscripts will need, but the tests cannot measure it yet;
 - so the judge is still the main loss; a second independent pass and the verifier remain the
   cheapest fix.
+
+### Clashes inside one chapter (run 21)
+
+`details.py` sent to the judge only groups with rows from two or more chapters. A group that
+lives in one chapter now goes too when its rows are at least 5 paragraphs apart (a writer
+can forget a page back). Cost: 86 → 100 groups, same number of judge files.
+
+Test: an independent examiner planted 8 same-chapter errors and 2 traps in four chapters of
+the run-20 book (`run21/examiner-call.txt`). One judge file per call, then verify:
+
+| | Same-chapter seeds (run 21) | Run-20 seeds, same files | Traps |
+|-|---------------------------:|-------------------------:|------:|
+| Judge as before | 5/8 | 13/20 | 1 (a marked lie read as story) |
+| Judge told to flag every doubtful pair | 5/8 | 13/20 | 1 |
+
+- 7 of the 8 seeds already had both sides in one group; most single-chapter facts belong to
+  people who appear in other chapters too, so their groups were judged before. The new rule
+  adds the rest at almost no cost.
+- Lowering the judge's bar (`run21/fact-judge-low.md`, wording written after seeing earlier
+  misses: disclosed) doubled the candidates (26 → 59) and found nothing more after the
+  verifier. The judge does not miss clashes it is unsure of; it does not see them. Dropped.

@@ -1,0 +1,46 @@
+{
+ "flags": [
+  {
+   "a": "c17p072",
+   "b": "c17p097",
+   "what": "Gonzalo/Gonzalito: eldest son of the duchess de Bara vs her youngest child, both story",
+   "sure": true,
+   "group": "gonzalito"
+  },
+  {
+   "a": "c05p016",
+   "b": "c09p020",
+   "what": "Tock, the Kamschatka dog: yellowish-white coat vs black coat, both story",
+   "sure": true,
+   "group": "kamschatka"
+  },
+  {
+   "a": "c09p020",
+   "b": "c09p045",
+   "what": "Kamschatka dog: black coat vs yellowish coat, both story",
+   "sure": true,
+   "group": "kamschatka"
+  },
+  {
+   "a": "c08p008",
+   "b": "c08p025",
+   "what": "Governor of Madrid: long, dry, bony hands vs small, chubby hands, both story",
+   "sure": true,
+   "group": "madrid"
+  },
+  {
+   "a": "c03p084",
+   "b": "c08p008",
+   "what": "Civil governor of Madrid: very plump vs long, dry, bony hands (may not be the same officeholder)",
+   "sure": false,
+   "group": "madrid"
+  },
+  {
+   "a": "c04p003",
+   "b": "c06p001",
+   "what": "Don Joselito: announcing visitors is his only duty vs he polishes the stair-carpet rods with lemon peel, both story",
+   "sure": false,
+   "group": "joselito"
+  }
+ ]
+}

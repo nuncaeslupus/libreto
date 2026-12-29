@@ -2,7 +2,7 @@
 sorted so that rows about the same thing or person sit together, for one judge call.
 
     python3 details.py WORK  ->  WORK/details.md (all groups, for one whole-table judge call)
-                                 WORK/details-multi-N.md (groups with rows from 2+ chapters,
+                                 WORK/details-multi-N.md (groups with rows from 2+ chapters or far apart in one,
                                  ~15k chars each, for the group pass)
 """
 import json
@@ -63,6 +63,9 @@ def group_rows(rows):
     return groups
 
 
+GAP = 5  # paragraphs
+
+
 def main(work):
     work = Path(work)
     rows = [d for f in sorted(work.glob("details/*.json")) for d in json.loads(f.read_text())["details"]]
@@ -81,7 +84,16 @@ def main(work):
             out.append(f"{d['para']}{kind} | {d['subject']} | {d['attribute']} | {d['value']}")
     (work / "details.md").write_text("\n".join(out).strip() + "\n")
     groups = "\n".join(out).strip().split("\n## ")
-    multi = [g.lstrip("# ") for g in groups if len({r[:3] for r in re.findall(r"^c\d+p\d+", g, re.MULTILINE)}) >= 2]
+    # a group goes to the judge when its rows come from 2+ chapters, or from 2+ paragraphs
+    # of one chapter far enough apart that the writer may have forgotten the first
+    def judged(g):
+        paras = sorted(set(re.findall(r"^c\d+p\d+", g, re.MULTILINE)))
+        if len({p[:3] for p in paras}) >= 2:
+            return True
+        nums = [int(p[4:]) for p in paras]
+        return bool(nums) and nums[-1] - nums[0] >= GAP
+
+    multi = [g.lstrip("# ") for g in groups if judged(g)]
     chunks, size = [[]], 0
     for g in multi:
         if size > 15000:

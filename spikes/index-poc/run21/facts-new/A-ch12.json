@@ -1,0 +1,604 @@
+{
+ "facts": [
+  {
+   "para": "c12p001",
+   "entity": "tren expreso de Marsella a París",
+   "property": "retraso a su llegada",
+   "value": "cuatro horas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "puente entre Gallician y Saint-Gilles",
+   "property": "estado",
+   "value": "roto",
+   "when": "la noche anterior",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "tren expreso de Marsella a París",
+   "property": "hora de llegada a París",
+   "value": "las cuatro y media",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "edad aparente",
+   "value": "unos treinta años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "llegada",
+   "value": "saltó el primero de un sleeping-car, en la gare de Lyon",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p002",
+   "entity": "equipaje de Jacobo",
+   "property": "contenido y forma",
+   "value": "una funda inglesa arrollada en correas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p003",
+   "entity": "cintita amarilla y blanca en el ojal de la americana de Jacobo",
+   "property": "significado",
+   "value": "condecoración que impresiona al cochero",
+   "when": "scene",
+   "account": "el cochero cree que Jacobo es un personaje condecorado"
+  },
+  {
+   "para": "c12p003",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "condecoración",
+   "value": "lleva una cintita amarilla y blanca en el ojal",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p005",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "destino del viaje en coche",
+   "value": "Grand Hôtel, Boulevard des Capucines",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p007",
+   "entity": "bolsa de viaje de Jacobo",
+   "property": "forma de llevarla",
+   "value": "cruzada en el pecho con la correa de derecha a izquierda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p008",
+   "entity": "bolsa de viaje, lado derecho",
+   "property": "contenido",
+   "value": "cartas abiertas, papeles sueltos y un atado de billetes de Banco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p008",
+   "entity": "bolsa de viaje, lado izquierdo",
+   "property": "contenido",
+   "value": "un gran cartapacio sellado con corona real sobre lacre rojo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p009",
+   "entity": "cartapacio",
+   "property": "destinatario",
+   "value": "A Su Alteza Real, el duque de Aosta, rey de España",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p010",
+   "entity": "letra del sobre del cartapacio",
+   "property": "autor",
+   "value": "mano acostumbrada a firmar y anotar, de estilo italiano",
+   "when": "scene",
+   "account": "narrador opina"
+  },
+  {
+   "para": "c12p012",
+   "entity": "cuentas de Jacobo (hoja de esperanzas)",
+   "property": "total de esperanzas",
+   "value": "doscientos mil duros y una cartera",
+   "when": "scene",
+   "account": "Jacobo's own reckoning in his notebook"
+  },
+  {
+   "para": "c12p012",
+   "entity": "cuentas de Jacobo (hoja de realidades)",
+   "property": "total de realidades",
+   "value": "cero",
+   "when": "scene",
+   "account": "Jacobo's own reckoning in his notebook"
+  },
+  {
+   "para": "c12p012",
+   "entity": "carterita de piel de Rusia de Jacobo",
+   "property": "contenido",
+   "value": "cuentas de esperanzas y realidades",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p013",
+   "entity": "deuda de Jacobo",
+   "property": "cantidad",
+   "value": "ciento cincuenta mil duros al 15 por 100",
+   "when": "scene",
+   "account": "Jacobo's own reckoning in his notebook"
+  },
+  {
+   "para": "c12p013",
+   "entity": "deuda de Jacobo",
+   "property": "rasgo",
+   "value": "única realidad que tiene en el mundo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p015",
+   "entity": "lápiz de Jacobo",
+   "property": "estado",
+   "value": "punta rota al apretarlo entre los dientes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "Plaza de la Concordia",
+   "property": "historia",
+   "value": "regada con sangre de María Antonieta y Luis XVI",
+   "when": "historia pasada",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "Tullerías",
+   "property": "estado",
+   "value": "muros calcinados por el incendio",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "Magdalena",
+   "property": "columnas",
+   "value": "cincuenta y dos columnas corintias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "obelisco de la Concordia",
+   "property": "descripción",
+   "value": "el decano de París, obelisco Luxor",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p018",
+   "entity": "Petit-Club (Baby)",
+   "property": "descripción",
+   "value": "terraza que domina la Plaza de la Concordia, punto de reunión de la haute gomme",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p019",
+   "entity": "pabellón del Círculo (Petit-Club)",
+   "property": "descripción",
+   "value": "de dril, listado de blanco y rojo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p020",
+   "entity": "Petit-Club (Baby)",
+   "property": "tipo de juego",
+   "value": "se juega gordo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p021",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "parecido",
+   "value": "como lord Byron en persona, según el narrador",
+   "when": "scene",
+   "account": "narrator compares him to Byron"
+  },
+  {
+   "para": "c12p022",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "rasgos",
+   "value": "cabello castaño, ojos pardos, barba un poco saliente, frente ancha",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p024",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "pie izquierdo",
+   "value": "no cojea, a diferencia de Byron",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p024",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "edad",
+   "value": "veinticinco años (en la comparación con Byron)",
+   "when": "scene",
+   "account": "narrator jokes about the Byron comparison"
+  },
+  {
+   "para": "c12p025",
+   "entity": "correas y cartera de Jacobo",
+   "property": "material y adornos",
+   "value": "piel de Rusia con hebillas y asa de plata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p026",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "precaución",
+   "value": "la cintita sirve de broquel ante impertinencias",
+   "when": "scene",
+   "account": "narrator's reading of his motive"
+  },
+  {
+   "para": "c12p027",
+   "entity": "Diógenes",
+   "property": "aspecto",
+   "value": "viejo alto, con grandes patillas blancas, camina arrastrando los pies",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p027",
+   "entity": "Diógenes",
+   "property": "lugar",
+   "value": "sale por la puerta del Grand Hôtel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p029",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "dinero",
+   "value": "trae dinero",
+   "when": "scene",
+   "account": "Diógenes guesses it"
+  },
+  {
+   "para": "c12p034",
+   "entity": "Diógenes",
+   "property": "situación económica",
+   "value": "pobre por enfermedad, no de nacimiento",
+   "when": "scene",
+   "account": "Diógenes says of himself"
+  },
+  {
+   "para": "c12p036",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "cargo anterior",
+   "value": "embajador (plenipotenciario) en Constantinopla",
+   "when": "antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c12p040",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "última procedencia",
+   "value": "viene de Génova",
+   "when": "scene",
+   "account": "Jacobo tells Diógenes"
+  },
+  {
+   "para": "c12p041",
+   "entity": "Diógenes",
+   "property": "pérdida de juego",
+   "value": "cinco mil francos perdidos de un golpe ante una sota",
+   "when": "la noche anterior",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p041",
+   "entity": "Diógenes",
+   "property": "afición al juego",
+   "value": "sigue jugando",
+   "when": "scene",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p043",
+   "entity": "Ponoski",
+   "property": "jugada",
+   "value": "hizo un copo de dos mil luises",
+   "when": "la noche anterior",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p043",
+   "entity": "Ponoski",
+   "property": "apodo",
+   "value": "guacamayo",
+   "when": "scene",
+   "account": "Diógenes calls him so"
+  },
+  {
+   "para": "c12p044",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "plan",
+   "value": "se va a Madrid mañana",
+   "when": "scene",
+   "account": "Jacobo tells Diógenes"
+  },
+  {
+   "para": "c12p049",
+   "entity": "Amadeo",
+   "property": "partida",
+   "value": "se ha ido a Lisboa esta mañana",
+   "when": "la mañana de la escena",
+   "account": "Diógenes tells Jacobo, from the papers"
+  },
+  {
+   "para": "c12p049",
+   "entity": "Figuerillas y el lorito de don Emilio",
+   "property": "papel en la noticia",
+   "value": "instalarán la República en Madrid",
+   "when": "scene",
+   "account": "Diógenes jokes"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Amadeo",
+   "property": "renuncia",
+   "value": "presentó su renuncia a las Cortes el día anterior, aceptada una hora después",
+   "when": "el día anterior",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Amadeo",
+   "property": "salida",
+   "value": "salió para Lisboa a las seis de la mañana",
+   "when": "la mañana de la escena",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Grand Hôtel",
+   "property": "telegramas",
+   "value": "más de veinte telegramas pidiendo cuartos",
+   "when": "scene",
+   "account": "Diógenes tells Jacobo"
+  },
+  {
+   "para": "c12p054",
+   "entity": "Juanito Velarde",
+   "property": "actitud",
+   "value": "fuma tranquilo entre los gomosos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p055",
+   "entity": "príncipe Alfonso",
+   "property": "expectativa",
+   "value": "algunos creen que ocupará el trono abandonado por Aosta",
+   "when": "scene",
+   "account": "some people in the terrace imagine it"
+  },
+  {
+   "para": "c12p056",
+   "entity": "tío Frasquito",
+   "property": "acción",
+   "value": "fue al pasaje Jouffroy en busca de noticias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p056",
+   "entity": "general Pastor y Cánovas del Castillo",
+   "property": "acción",
+   "value": "llamados con urgencia al palacio Basilewsky por la reina destronada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p057",
+   "entity": "Currita Albornoz y duquesa de Bara",
+   "property": "lugar",
+   "value": "sentadas en bancos de hierro a la derecha de la última puerta del salón de lectura",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p057",
+   "entity": "Leopoldina Pastor",
+   "property": "acción",
+   "value": "perora de pie en un grupo de hombres, proponiendo tomar las armas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p058",
+   "entity": "embajador español en París (don Salustiano)",
+   "property": "característica",
+   "value": "tiene vientre abundante (chanza de Leopoldina)",
+   "when": "scene",
+   "account": "Leopoldina jokes"
+  },
+  {
+   "para": "c12p058",
+   "entity": "colonia madrileña residente en París",
+   "property": "plan de Leopoldina",
+   "value": "asaltar la embajada y proclamar rey a Alfonso",
+   "when": "scene",
+   "account": "Leopoldina proposes"
+  },
+  {
+   "para": "c12p059",
+   "entity": "Miss Walker",
+   "property": "oficio y costumbre",
+   "value": "médica del Serrallo de Túnez, pasea los boulevards con calzones zuavos y chambergo",
+   "when": "aquellos días",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "esposa de Jacobo",
+   "property": "condición",
+   "value": "lleva un título ilustre entre la Grandeza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "separación",
+   "value": "separado de su mujer diez años antes",
+   "when": "hace diez años",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "vida en París e Italia",
+   "value": "lujosísima vida de soltero, hasta ser perseguido por acreedores",
+   "when": "hace años",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "Revolución de 1868",
+   "value": "tomó parte activísima y recorrió Andalucía con Prim",
+   "when": "1868",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "cargo",
+   "value": "diputado en las Cortes Constituyentes del 69",
+   "when": "1869",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "cargo",
+   "value": "ministro plenipotenciario en Constantinopla tras el asesinato de Prim",
+   "when": "tras el asesinato de Prim",
+   "account": "story"
+  },
+  {
+   "para": "c12p062",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "viaje reciente",
+   "value": "salió dos meses antes de Constantinopla hacia Turín, Florencia, Génova, la corniche, Bordighera, Niza y Mónaco",
+   "when": "dos meses antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c12p062",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "conocimiento de noticias",
+   "value": "no sabía nada hasta llegar a la gare du Nord",
+   "when": "scene",
+   "account": "narrator says he ignored or pretended to ignore it"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Currita Albornoz",
+   "property": "héroe",
+   "value": "Byron; tiene en su boudoir un busto de mármol blanco de Byron",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "matrimonio",
+   "value": "casado doce años antes con la marquesa de Sabadell",
+   "when": "hace doce años",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Currita Albornoz",
+   "property": "contacto con Jacobo",
+   "value": "no le ha visto desde su boda",
+   "when": "hace doce años",
+   "account": "story"
+  },
+  {
+   "para": "c12p064",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "matrimonio en Constantinopla",
+   "value": "se había casado con una turca",
+   "when": "rumor",
+   "account": "Leopoldina tells Currita, reporting a rumor"
+  },
+  {
+   "para": "c12p068",
+   "entity": "Currita Albornoz",
+   "property": "parentesco con Jacobo",
+   "value": "primos, con abuelas comunes (primas segundas)",
+   "when": "scene",
+   "account": "Currita says"
+  },
+  {
+   "para": "c12p069",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "separación de su mujer",
+   "value": "separado de su mujer hace dos años",
+   "when": "hace dos años",
+   "account": "story"
+  },
+  {
+   "para": "c12p071",
+   "entity": "Currita Albornoz",
+   "property": "vivienda",
+   "value": "segundo piso, número 120",
+   "when": "scene",
+   "account": "Currita tells Jacobo"
+  },
+  {
+   "para": "c12p071",
+   "entity": "Fernandito",
+   "property": "relación con Currita",
+   "value": "Currita quiere presentárselo a Jacobo",
+   "when": "scene",
+   "account": "Currita tells Jacobo"
+  },
+  {
+   "para": "c12p075",
+   "entity": "Fernandito",
+   "property": "chanza de la duquesa y Leopoldina",
+   "value": "insinúan que Fernandito es el marido de Currita, verde y con asa",
+   "when": "scene",
+   "account": "duquesa de Bara and Leopoldina joke"
+  }
+ ]
+}

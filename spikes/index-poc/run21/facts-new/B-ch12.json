@@ -1,0 +1,996 @@
+{
+ "facts": [
+  {
+   "para": "c12p001",
+   "entity": "tren expreso de Marsella a París",
+   "property": "retraso",
+   "value": "cuatro horas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "puente entre Gallician y Saint-Gilles",
+   "property": "estado",
+   "value": "roto",
+   "when": "la noche anterior",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "viajeros del tren expreso",
+   "property": "hora de llegada a París",
+   "value": "las cuatro y media",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "viajeros del tren expreso",
+   "property": "estación de llegada",
+   "value": "gare de Lyon",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p001",
+   "entity": "el viajero",
+   "property": "edad",
+   "value": "unos treinta años",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p002",
+   "entity": "el viajero",
+   "property": "equipaje",
+   "value": "una funda inglesa arrollada en correas",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p003",
+   "entity": "el viajero",
+   "property": "lleva en el ojal de la americana",
+   "value": "cintita amarilla y blanca (condecoración)",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p003",
+   "entity": "el viajero",
+   "property": "es",
+   "value": "un gran personaje, decorado",
+   "when": "scene",
+   "account": "el cochero cree (según la narración)"
+  },
+  {
+   "para": "c12p004",
+   "entity": "el viajero",
+   "property": "habla francés",
+   "value": "muy bien acentuado",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p005",
+   "entity": "el viajero",
+   "property": "destino del coche",
+   "value": "Grand Hôtel, Boulevard des Capucins",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p006",
+   "entity": "coche de alquiler",
+   "property": "avanza",
+   "value": "dando tumbos como un simón de nuestra España",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p007",
+   "entity": "plaza de la Bastilla",
+   "property": "desembocan en ella",
+   "value": "cuatro boulevards y diez calles",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p007",
+   "entity": "bolsa de viaje del viajero",
+   "property": "correa",
+   "value": "cruza el pecho de derecha a izquierda",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p008",
+   "entity": "bolsa de viaje del viajero, lado derecho",
+   "property": "contenido",
+   "value": "varias cartas abiertas, papeles sueltos y un pequeño atadito de billetes de Banco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p008",
+   "entity": "cartapacio, lado izquierdo de la bolsa",
+   "property": "sellado con",
+   "value": "corona real sobre lacre rojo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p009",
+   "entity": "cartapacio",
+   "property": "dirigido a",
+   "value": "A Su Alteza Real, el duque de Aosta, rey de España",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p010",
+   "entity": "quien escribió el sobre del cartapacio",
+   "property": "nacionalidad",
+   "value": "italiana",
+   "when": "scene",
+   "account": "narrator guesses"
+  },
+  {
+   "para": "c12p010",
+   "entity": "quien escribió el sobre del cartapacio",
+   "property": "costumbre de escritura",
+   "value": "más acostumbrada a firmar y anotar que a escribir extenso",
+   "when": "scene",
+   "account": "narrator guesses"
+  },
+  {
+   "para": "c12p011",
+   "entity": "el viajero",
+   "property": "mira",
+   "value": "no mira las vistas de París al llegar",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p011",
+   "entity": "el coche",
+   "property": "ruta",
+   "value": "bulevar Beaumarchais, Filles du Calvaire, bulevar del Temple, hacia bulevar des Italiens y Capucines",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p012",
+   "entity": "el viajero",
+   "property": "tiene",
+   "value": "carterita de piel de Rusia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p012",
+   "entity": "columna «esperanzas» de las cuentas del viajero",
+   "property": "total",
+   "value": "Doscientos mil duros y una cartera",
+   "when": "scene",
+   "account": "las cuentas del propio viajero (sus esperanzas)"
+  },
+  {
+   "para": "c12p012",
+   "entity": "columna «realidades» de las cuentas del viajero",
+   "property": "total",
+   "value": "Cero",
+   "when": "scene",
+   "account": "las cuentas del propio viajero"
+  },
+  {
+   "para": "c12p013",
+   "entity": "realidades del viajero",
+   "property": "total",
+   "value": "menos que cero: una deuda formidable, la única realidad que tiene",
+   "when": "scene",
+   "account": "las cuentas del propio viajero"
+  },
+  {
+   "para": "c12p014",
+   "entity": "deuda del viajero",
+   "property": "importe",
+   "value": "150.000 duros al 15 por 100",
+   "when": "scene",
+   "account": "las cuentas del propio viajero"
+  },
+  {
+   "para": "c12p016",
+   "entity": "Plaza de la Concordia",
+   "property": "historia",
+   "value": "regada con la sangre de María Antonieta y Luis XVI",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "iglesia de la Magdalena",
+   "property": "columnas",
+   "value": "cincuenta y dos gigantescas columnas corintias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "Tullerías",
+   "property": "estado",
+   "value": "muros calcinados por el incendio; atacadas por Rochefort y Luisa Michel",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "obelisco de la Concordia",
+   "property": "descripción",
+   "value": "el decano de París, en medio de la plaza entre dos fuentes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "Palacio Borbón",
+   "property": "ubicación",
+   "value": "detrás del puente de la Concordia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p016",
+   "entity": "Arco de la Estrella",
+   "property": "ubicación",
+   "value": "cierra los Campos Elíseos a enorme distancia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p018",
+   "entity": "Petit-Club (Baby)",
+   "property": "ubicación",
+   "value": "terraza que domina la Plaza de la Concordia",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p018",
+   "entity": "Petit-Club (Baby)",
+   "property": "otro nombre",
+   "value": "Baby",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p018",
+   "entity": "Petit-Club (Baby)",
+   "property": "clientela",
+   "value": "la haute gomme parisiense",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p019",
+   "entity": "pabellón del Círculo (Petit-Club)",
+   "property": "color",
+   "value": "dril listado de blanco y rojo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p019",
+   "entity": "calle de Boissy d'Anglas",
+   "property": "uso",
+   "value": "por ella se dirigen los carruajes al Bosque",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p019",
+   "entity": "el viajero",
+   "property": "acción",
+   "value": "se quita el sombrero ante el pabellón del club",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p020",
+   "entity": "Petit-Club (Baby)",
+   "property": "apuestas",
+   "value": "se juega gordo",
+   "when": "scene",
+   "account": "la narración dice que el viajero lo sabe"
+  },
+  {
+   "para": "c12p021",
+   "entity": "el viajero",
+   "property": "parece",
+   "value": "lord Byron en persona",
+   "when": "scene",
+   "account": "el narrador compara"
+  },
+  {
+   "para": "c12p022",
+   "entity": "el viajero",
+   "property": "ojos",
+   "value": "pardos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p022",
+   "entity": "el viajero",
+   "property": "cabello",
+   "value": "castaño, encrespado en remolinos naturales",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p022",
+   "entity": "el viajero",
+   "property": "barba",
+   "value": "un poco saliente",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p022",
+   "entity": "el viajero",
+   "property": "frente",
+   "value": "ancha",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p022",
+   "entity": "el viajero",
+   "property": "rostro",
+   "value": "óvalo perfecto",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p024",
+   "entity": "el viajero",
+   "property": "pie izquierdo",
+   "value": "no cojea",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p024",
+   "entity": "el viajero",
+   "property": "edad",
+   "value": "veinticinco años",
+   "when": "scene",
+   "account": "el narrador lo dice en comparación con Byron"
+  },
+  {
+   "para": "c12p024",
+   "entity": "el viajero",
+   "property": "motivo de ir a Grecia",
+   "value": "explotarla, no liberarla",
+   "when": "scene",
+   "account": "el narrador juzga"
+  },
+  {
+   "para": "c12p025",
+   "entity": "correas del equipaje del viajero",
+   "property": "material",
+   "value": "piel de Rusia con hebillas y asa de plata",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p026",
+   "entity": "cintita amarilla y blanca del viajero",
+   "property": "es",
+   "value": "cintajo honorífico que asegura respeto",
+   "when": "scene",
+   "account": "el narrador juzga"
+  },
+  {
+   "para": "c12p027",
+   "entity": "el viajero",
+   "property": "pagó al cochero",
+   "value": "con esplendidez",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p027",
+   "entity": "viejo de patillas blancas (Diógenes)",
+   "property": "descripción",
+   "value": "alto, con grandes patillas blancas, arrastra los pies",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p027",
+   "entity": "el viajero",
+   "property": "apodo",
+   "value": "nuevo lord Byron",
+   "when": "scene",
+   "account": "el narrador compara"
+  },
+  {
+   "para": "c12p028",
+   "entity": "viejo (Diógenes)",
+   "property": "habla",
+   "value": "castellano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p029",
+   "entity": "el viajero",
+   "property": "nombre",
+   "value": "Jacobo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p029",
+   "entity": "el viajero",
+   "property": "apodo",
+   "value": "Polaina",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p029",
+   "entity": "el viajero",
+   "property": "tiene dinero",
+   "value": "sí, trae dinero",
+   "when": "scene",
+   "account": "Diógenes lo dice en broma"
+  },
+  {
+   "para": "c12p030",
+   "entity": "viejo",
+   "property": "nombre",
+   "value": "Diógenes",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p032",
+   "entity": "Diógenes",
+   "property": "dice (sentencia)",
+   "value": "el hombre que nace pobre es como el frío: todos le huyen",
+   "when": "scene",
+   "account": "dicho de Diógenes (verso)"
+  },
+  {
+   "para": "c12p033",
+   "entity": "Diógenes",
+   "property": "nacido pobre",
+   "value": "no",
+   "when": "scene",
+   "account": "Jacobo lo afirma"
+  },
+  {
+   "para": "c12p034",
+   "entity": "Diógenes",
+   "property": "condición",
+   "value": "pobre por enfermedad, no de nacimiento",
+   "when": "scene",
+   "account": "dicho de Diógenes"
+  },
+  {
+   "para": "c12p036",
+   "entity": "el viajero (Jacobo)",
+   "property": "estuvo en",
+   "value": "Constantinopla",
+   "when": "hasta poco antes",
+   "account": "story"
+  },
+  {
+   "para": "c12p036",
+   "entity": "el viajero (Jacobo)",
+   "property": "cargo",
+   "value": "embajador (embajadorcillo)",
+   "when": "hasta poco antes",
+   "account": "dicho en broma por Diógenes"
+  },
+  {
+   "para": "c12p037",
+   "entity": "el viajero (Jacobo)",
+   "property": "equipaje",
+   "value": "exiguo",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p038",
+   "entity": "el viajero (Jacobo)",
+   "property": "riqueza",
+   "value": "todas sus riquezas van con él",
+   "when": "scene",
+   "account": "dicho de Jacobo en broma"
+  },
+  {
+   "para": "c12p039",
+   "entity": "el viajero (Jacobo)",
+   "property": "botín",
+   "value": "lo habrá dejado en la estación",
+   "when": "scene",
+   "account": "Diógenes sospecha"
+  },
+  {
+   "para": "c12p040",
+   "entity": "el viajero (Jacobo)",
+   "property": "viene de",
+   "value": "Génova",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p041",
+   "entity": "Diógenes",
+   "property": "pérdida anoche",
+   "value": "cinco mil francos",
+   "when": "la noche anterior",
+   "account": "dicho de Diógenes"
+  },
+  {
+   "para": "c12p041",
+   "entity": "Diógenes",
+   "property": "lo desplumó",
+   "value": "una sota",
+   "when": "la noche anterior",
+   "account": "dicho de Diógenes"
+  },
+  {
+   "para": "c12p042",
+   "entity": "Diógenes",
+   "property": "dejó el juego",
+   "value": "sí, según creía Jacobo",
+   "when": "scene",
+   "account": "lo cree Jacobo"
+  },
+  {
+   "para": "c12p043",
+   "entity": "Ponoski",
+   "property": "resultado anoche",
+   "value": "un copo de dos mil luises",
+   "when": "la noche anterior",
+   "account": "dicho de Diógenes"
+  },
+  {
+   "para": "c12p043",
+   "entity": "Petit-Club (Baby)",
+   "property": "apuestas",
+   "value": "se juega gordo",
+   "when": "scene",
+   "account": "dicho de Diógenes"
+  },
+  {
+   "para": "c12p044",
+   "entity": "el viajero (Jacobo)",
+   "property": "sale de París",
+   "value": "mañana",
+   "when": "al día siguiente",
+   "account": "story"
+  },
+  {
+   "para": "c12p046",
+   "entity": "el viajero (Jacobo)",
+   "property": "destino",
+   "value": "Madrid",
+   "when": "al día siguiente",
+   "account": "story"
+  },
+  {
+   "para": "c12p049",
+   "entity": "Amadeo",
+   "property": "se fue a",
+   "value": "Lisboa, diciendo «Ahí queda eso»",
+   "when": "hoy por la mañana",
+   "account": "dicho de Diógenes (noticia)"
+  },
+  {
+   "para": "c12p049",
+   "entity": "Figueras y el lorito de don Emilio",
+   "property": "acción en Madrid",
+   "value": "barriendo las calles para instalar la República",
+   "when": "después",
+   "account": "Diógenes supone"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Amadeo (el italiano)",
+   "property": "renuncia",
+   "value": "presentó su renuncia a las Cortes ayer; aceptada una hora después",
+   "when": "ayer",
+   "account": "dicho de Diógenes"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Amadeo (el italiano)",
+   "property": "salida",
+   "value": "Lisboa a las seis",
+   "when": "hoy",
+   "account": "dicho de Diógenes"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Grand Hôtel",
+   "property": "telegramas",
+   "value": "más de veinte pidiendo cuartos",
+   "when": "scene",
+   "account": "dicho de Diógenes"
+  },
+  {
+   "para": "c12p052",
+   "entity": "Madrid",
+   "property": "estado",
+   "value": "ardiendo",
+   "when": "scene",
+   "account": "Diógenes supone"
+  },
+  {
+   "para": "c12p054",
+   "entity": "terraza del Grand Hôtel",
+   "property": "lengua",
+   "value": "castellano",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p054",
+   "entity": "hombres políticos madrileños",
+   "property": "partido",
+   "value": "del partido de Isabel II",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p054",
+   "entity": "Juanito Velarde",
+   "property": "es",
+   "value": "gomoso de la aristocracia madrileña",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p055",
+   "entity": "príncipe Alfonso",
+   "property": "futuro",
+   "value": "rey en el trono que dejó Aosta",
+   "when": "scene",
+   "account": "unos en la terraza lo creen"
+  },
+  {
+   "para": "c12p055",
+   "entity": "la República",
+   "property": "futuro",
+   "value": "arraigada en Madrid, en el palacio vacío",
+   "when": "scene",
+   "account": "otros en la terraza se lo figuran"
+  },
+  {
+   "para": "c12p056",
+   "entity": "Madrid",
+   "property": "estado",
+   "value": "convertido en charco inmenso de sangre",
+   "when": "scene",
+   "account": "todos en la terraza lo suponen, por miedo"
+  },
+  {
+   "para": "c12p056",
+   "entity": "tío Frasquito",
+   "property": "acción",
+   "value": "fue al pasaje Jouffroy en busca de noticias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p056",
+   "entity": "general Pastor y Cánovas del Castillo",
+   "property": "acción",
+   "value": "llamados con urgencia al palacio Basilewsky por la reina destronada",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p057",
+   "entity": "Currita Albornoz",
+   "property": "sentada en",
+   "value": "banco de hierro de la terraza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p057",
+   "entity": "duquesa de Bara",
+   "property": "sentada en",
+   "value": "banco de hierro de la terraza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p057",
+   "entity": "Leopoldina Pastor",
+   "property": "propone",
+   "value": "empuñar las armas, plan estratégico",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p058",
+   "entity": "Leopoldina Pastor",
+   "property": "plan",
+   "value": "la colonia madrileña echa al embajador a la calle y proclama rey a Alfonso",
+   "when": "scene",
+   "account": "propuesta de Leopoldina"
+  },
+  {
+   "para": "c12p058",
+   "entity": "don Salustiano (el embajador)",
+   "property": "cargo",
+   "value": "embajador de España en París",
+   "when": "scene",
+   "account": "dicho por Leopoldina"
+  },
+  {
+   "para": "c12p058",
+   "entity": "don Salustiano (el embajador)",
+   "property": "vientre",
+   "value": "bastante para sobrenadar",
+   "when": "scene",
+   "account": "broma de Leopoldina"
+  },
+  {
+   "para": "c12p059",
+   "entity": "Miss Walker",
+   "property": "oficio",
+   "value": "médica del Serrallo de Túnez",
+   "when": "en aquellos días",
+   "account": "story"
+  },
+  {
+   "para": "c12p059",
+   "entity": "Miss Walker",
+   "property": "vestimenta",
+   "value": "calzones zuavos y chambergo",
+   "when": "en aquellos días",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "esposa de Jacobo",
+   "property": "título",
+   "value": "título ilustre entre la Grandeza",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "separado de su mujer",
+   "value": "diez años antes",
+   "when": "diez años antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "vida",
+   "value": "lujosísima vida de soltero en París e Italia",
+   "when": "tras la separación",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "vuelta a España",
+   "value": "el año 68, perseguido por sus acreedores",
+   "when": "1868",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "actividad",
+   "value": "con Prim, recorre las provincias andaluzas en la Revolución",
+   "when": "1868",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "cargo",
+   "value": "diputado en las Cortes Constituyentes del 69",
+   "when": "1869",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Jacobo",
+   "property": "cargo",
+   "value": "ministro plenipotenciario en Constantinopla",
+   "when": "después del asesinato de Prim",
+   "account": "story"
+  },
+  {
+   "para": "c12p060",
+   "entity": "Prim",
+   "property": "muerte",
+   "value": "asesinado",
+   "when": "cuando Jacobo desaparece de Madrid",
+   "account": "story"
+  },
+  {
+   "para": "c12p061",
+   "entity": "Jacobo",
+   "property": "abandonó",
+   "value": "su alto puesto en Constantinopla, en momentos críticos",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p062",
+   "entity": "Jacobo",
+   "property": "salió de Constantinopla",
+   "value": "hacia Turín",
+   "when": "dos meses antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c12p062",
+   "entity": "Jacobo",
+   "property": "viaje",
+   "value": "Turín, Florencia, Génova, Bordighera, Niza y Mónaco (cerca de una semana)",
+   "when": "antes de la escena",
+   "account": "story"
+  },
+  {
+   "para": "c12p062",
+   "entity": "Jacobo",
+   "property": "llegó a París",
+   "value": "en la gare du Nord",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p062",
+   "entity": "Jacobo",
+   "property": "noticias de España",
+   "value": "las ignora, o aparenta ignorarlas",
+   "when": "scene",
+   "account": "el narrador dice que Jacobo aparenta"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Currita",
+   "property": "héroe favorito",
+   "value": "lord Byron",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Currita",
+   "property": "tiene en su boudoir",
+   "value": "busto desnudo de Byron, de mármol blanco",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "casado con",
+   "value": "la marquesa de Sabadell",
+   "when": "hace doce años",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "marquesa de Sabadell",
+   "property": "parentesco",
+   "value": "prima lejana de Currita",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Currita",
+   "property": "contacto con Jacobo",
+   "value": "no lo ha vuelto a ver desde su boda",
+   "when": "hace doce años",
+   "account": "story"
+  },
+  {
+   "para": "c12p063",
+   "entity": "Jacobo Téllez-Ponce",
+   "property": "de joven",
+   "value": "débil jovencillo",
+   "when": "hace doce años",
+   "account": "story"
+  },
+  {
+   "para": "c12p064",
+   "entity": "Jacobo",
+   "property": "se casó",
+   "value": "en Constantinopla, con una turca",
+   "when": "rumor",
+   "account": "Leopoldina repite lo que decían"
+  },
+  {
+   "para": "c12p066",
+   "entity": "Jacobo",
+   "property": "se parece a",
+   "value": "lord Byron",
+   "when": "scene",
+   "account": "dicho por Currita"
+  },
+  {
+   "para": "c12p068",
+   "entity": "Jacobo",
+   "property": "parentesco con Currita",
+   "value": "primo",
+   "when": "scene",
+   "account": "dicho por Currita"
+  },
+  {
+   "para": "c12p068",
+   "entity": "abuela de la esposa de Jacobo y abuela de Currita",
+   "property": "parentesco",
+   "value": "primas segundas",
+   "when": "scene",
+   "account": "dicho por Currita"
+  },
+  {
+   "para": "c12p069",
+   "entity": "Jacobo",
+   "property": "separado de su mujer",
+   "value": "hace dos años",
+   "when": "hace dos años",
+   "account": "story"
+  },
+  {
+   "para": "c12p070",
+   "entity": "tío Frasquito",
+   "property": "acción",
+   "value": "vuelve del pasaje Jouffroy cargado de noticias",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p070",
+   "entity": "Currita",
+   "property": "parentesco con la esposa de Jacobo",
+   "value": "prima cuarta",
+   "when": "scene",
+   "account": "story"
+  },
+  {
+   "para": "c12p071",
+   "entity": "Currita y Fernandito",
+   "property": "vivienda",
+   "value": "segundo piso, número 120",
+   "when": "scene",
+   "account": "dicho por Currita"
+  },
+  {
+   "para": "c12p071",
+   "entity": "Fernandito",
+   "property": "acción",
+   "value": "Currita quiere presentarle a Jacobo",
+   "when": "scene",
+   "account": "dicho por Currita"
+  },
+  {
+   "para": "c12p076",
+   "entity": "Fernandito",
+   "property": "apodo jocoso",
+   "value": "alcarraza (verde y con asa)",
+   "when": "scene",
+   "account": "la duquesa y Leopoldina se burlan"
+  }
+ ]
+}
