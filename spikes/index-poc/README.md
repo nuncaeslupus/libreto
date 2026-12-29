@@ -1227,7 +1227,7 @@ Pipeline as it stands after runs 20–21: two fact passes and one acts pass (Hai
 | Second judge pass | same seeds, nothing new |
 | Real issues not planted | 1 (a character says he never heard of someone he spoke of earlier) |
 
-- Found: a ransom detail, numbers, a date, one object and one kinship clash. Missed: 2 places,
+- Found: 1 knowledge (who would pay a ransom), 2 habits, 1 event (a dead man signing), 1 number. Missed: 2 places,
   2 minor-relative names, 1 object, 1 event retold, 1 knowledge, 1 date, 1 kinship. The
   verifier dropped one true seed (S03).
 - Grouping is no longer the problem: all 15 seeds are in a judged group. On the misses I looked
