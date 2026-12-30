@@ -50,6 +50,17 @@ messaging tools and opening the keys folder.
 | coverage fill, repeated (`fill-r1`) | 43 | 38 | 0 |
 | oracle: judge sees only the rows of each seed + as many decoy groups | 48 | – | 5 decoy flags |
 | oracle: judge reads the paragraphs (±1) of each seed + decoys (`oracle-text`) | 54 | – | 2 decoy flags |
+| Opus judge (`opus-judge`, ~5× judge cost) | 42 | 38 | 0 |
+
+Model as a feature, other books:
+
+| config | books | kept | base kept |
+|---|---|---|---|
+| Haiku verifier (`haiku-verify`) | ix16, ix21, ix22 (train) | 17/62 | ~27/62 |
+| coverage fill (`fill`) | ix16, ix21, ix22 (train) | 36/62 | 34/62 (p 0.77) |
+| Sonnet extraction (`sonnet-extract`) | ix13, ix15 (dev) | 23/40, 0 traps | 17/40 (p 0.07) |
+
+Sonnet extraction writes ~3× the rows and leaves 14 % of ≥25-word paragraphs without a row (Haiku: 48–52 %).
 
 - **Noise**: the same config run twice gives 34 vs 39 kept (McNemar p = 0.125). A single run
   cannot show a gain under about 6/80; compare repeats or unions.
