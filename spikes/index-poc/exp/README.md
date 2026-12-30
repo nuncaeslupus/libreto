@@ -61,9 +61,13 @@ Model as a feature, other books:
 | Sonnet extraction (`sonnet-extract`) | all dev | 48/80, 0 traps | 34/80 (p 0.003) |
 | Sonnet extraction (`sonnet-extract`) | ix16, ix21, ix22 (train) | 38/62, 0 traps | 34/62 (p 0.45) |
 | Sonnet extraction, rows as TAB lines (`sonnet-tsv`, `format: tsv`) | ix13, ix15 (dev) | 25/40, 0 traps | 23/40 with JSON rows (p 0.69); 44 % fewer written characters |
+| Sonnet TSV rows, two judge passes united (`sonnet-tsv-2j`) | ix13, ix15 | 25/40 (judged 27 vs 26) | no gain |
+| Sonnet TSV rows sorted by property inside each name section (`sonnet-tsv-prop`) | ix13, ix15 | judged 23 vs 26 | worse, not verified |
+| Sonnet TSV rows, files over 60k cut in 3 runs judged pair by pair (`sonnet-tsv-pairs3`, 2× judge reading) | ix13, ix15 | judged 27 vs 26 | no gain, not verified |
+| oracle on Sonnet TSV rows (`oracle-rows-sonnet`) | ix13, ix15 | 31/40, 0 decoy flags | ceiling of one judge pass on these rows |
 | Haiku extraction + Sonnet fill (`fill-sonnet`, 16 Sonnet calls instead of 49) | all dev | 41/80, 0 traps | 34/80 (p 0.07) |
 
-Sonnet extraction reaches ~60 % on both splits (train books were already higher with Haiku: earlier prompts were shaped on them). It writes ~3× the rows and leaves 14 % of ≥25-word paragraphs without a row (Haiku: 48–52 %).
+Almost every seed (hit or miss) sits in the one giant file of main-character rows (150–450k chars); a second judge pass, property order and smaller pairwise files do not recover the oracle gap (31 vs 25/40), so the judge misses are not attention noise. Sonnet extraction reaches ~60 % on both splits (train books were already higher with Haiku: earlier prompts were shaped on them). It writes ~3× the rows and leaves 14 % of ≥25-word paragraphs without a row (Haiku: 48–52 %).
 
 - **Noise**: the same config run twice gives 34 vs 39 kept (McNemar p = 0.125). A single run
   cannot show a gain under about 6/80; compare repeats or unions.

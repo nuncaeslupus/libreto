@@ -12,6 +12,7 @@ Stages: extract (fact rows per chapter batch) -> group (code) -> judge (one file
 -> verify (candidates in batches). A config's `rep` gives an independent repeat.
 """
 import hashlib
+import itertools
 import json
 import math
 import os
@@ -183,6 +184,8 @@ def group_stage(book, cfg, xkeys):
             texts = pack(cat_blocks(book, work), g.get("file_chars", 15000))
         if g.get("split"):
             texts = pack(split_big(texts, g["split"]), g["split"])
+        if g.get("pair_chunks"):
+            texts = pair_chunks(texts, g["pair_chunks"], g.get("pair_min", 60000))
         for i, text in enumerate(texts, 1):
             if g.get("order") == "property":
                 text = order_by_property(text)
@@ -217,6 +220,30 @@ def split_big(texts, limit):
             for k, ls in sorted(groups.items(), key=lambda kv: (-len(kv[1]), kv[0])):
                 pieces.append(f"{title} / {k}\n" + "\n".join(ls))
     return pieces
+
+
+def pair_chunks(texts, k, min_chars):
+    """A file over min_chars is cut into k runs of rows (book order, section headers kept) and judged as every pair
+    of runs: any two rows of the file meet in at least one call, each call reads 2/k of the file."""
+    out = []
+    for text in texts:
+        if len(text) <= min_chars:
+            out.append(text)
+            continue
+        rows, head = [], ""
+        for line in text.split("\n"):
+            if line.startswith("## "):
+                head = line
+            elif PARA_RE.match(line):
+                rows.append((head, line))
+        n = -(-len(rows) // k)
+        runs = [rows[i:i + n] for i in range(0, len(rows), n)]
+        for i, j in itertools.combinations(range(len(runs)), 2):
+            sec = {}
+            for hd, line in runs[i] + runs[j]:
+                sec.setdefault(hd, []).append(line)
+            out.append("\n\n".join(hd + "\n" + "\n".join(sorted(ls)) for hd, ls in sec.items()) + "\n")
+    return out
 
 
 def cat_blocks(book, work):
@@ -285,14 +312,16 @@ def order_by_property(text):
 
 def judge_stage(book, cfg, gkey):
     j = cfg["judge"]
-    k = h("j", gkey, [prompt_text(p) for p in j["prompts"]], j["model"], j.get("rep", 0))
+    passes = j.get("passes", 1)
+    k = h("j", gkey, [prompt_text(p) for p in j["prompts"]], j["model"], j.get("rep", 0), *([passes] if passes > 1 else []))
     jobs = []
     lang = BOOKS[book]["lang"]
-    for f in sorted((EXP / book / f"g-{gkey}").glob("judge-*.md"), key=lambda f: int(f.stem.split("-")[1])):
-        out = EXP / book / f"j-{k}-{f.stem.split('-')[1]}.json"
+    files = sorted((EXP / book / f"g-{gkey}").glob("judge-*.md"), key=lambda f: int(f.stem.split("-")[1]))
+    for r, f in ((r, f) for r in range(passes) for f in files):
+        out = EXP / book / f"j-{k}-{f.stem.split('-')[1]}{f'r{r}' if r else ''}.json"
         if not out.exists():
             ins = " and ".join(str(POC / p) for p in j["prompts"])
-            jobs.append(job(j["model"], f"judge {book} {f.stem}",
+            jobs.append(job(j["model"], f"judge {book} {f.stem}" + (f" pass {r + 1}" if r else ""),
                             f"Read {ins}: they are your instructions. Apply them to {f} (part of the fact table "
                             f"of a novel in {lang}; it may be long: read it whole, in parts). Write the JSON to {out} "
                             "with python3 and check it loads. Read no other files. Reply only \"ok\" and the flag count."))

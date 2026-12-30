@@ -1,0 +1,27 @@
+{
+ "name": "sonnet-tsv-pairs3",
+ "note": "sonnet-tsv; files over 60k chars cut into 3 runs of rows, judged pair by pair (3 calls of 2/3 size)",
+ "extract": [
+  {
+   "prompt": "fact-step-tsv.md",
+   "model": "sonnet",
+   "words_per_call": 8000,
+   "format": "tsv"
+  }
+ ],
+ "group": {
+  "mode": "details",
+  "pair_chunks": 3
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ }
+}

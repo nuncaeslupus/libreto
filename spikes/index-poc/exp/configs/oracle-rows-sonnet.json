@@ -1,0 +1,27 @@
+{
+ "name": "oracle-rows-sonnet",
+ "note": "oracle on Sonnet TSV rows: judge sees only each seed rows (+-1) mixed with decoys",
+ "extract": [
+  {
+   "prompt": "fact-step-tsv.md",
+   "model": "sonnet",
+   "words_per_call": 8000,
+   "format": "tsv"
+  }
+ ],
+ "group": {
+  "mode": "details"
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ },
+ "oracle": "rows"
+}
