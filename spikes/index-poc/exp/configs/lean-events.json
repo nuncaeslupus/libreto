@@ -1,0 +1,33 @@
+{
+ "name": "lean-events",
+ "note": "lean + event gists (Haiku) and one event-judge call per book (Sonnet)",
+ "extract": [
+  {
+   "prompt": "fact-step-tsv-lean.md",
+   "model": "sonnet",
+   "words_per_call": 8000,
+   "format": "tsv"
+  }
+ ],
+ "group": {
+  "mode": "details"
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ },
+ "events": {
+  "gist_prompt": "event-gist-step.md",
+  "gist_model": "haiku",
+  "rows_per_call": 500,
+  "judge_prompt": "event-judge-step.md",
+  "judge_model": "sonnet"
+ }
+}

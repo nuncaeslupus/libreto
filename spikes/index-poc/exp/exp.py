@@ -169,7 +169,9 @@ def fill_stage(book, p, k, lang):
 
 def group_stage(book, cfg, xkeys):
     g = cfg.get("group", {"mode": "details"})
-    props = [f.read_text(encoding="utf-8") for f in sorted((EXP / "props").glob(f"{book}-[0-9]*.json"))] if g["mode"] == "cat" else []
+    pdir = EXP / g.get("cat_dir", "props")
+    props = [f.read_text(encoding="utf-8") for f in sorted(pdir.glob(f"{book}-[0-9]*.json"))] \
+        if g["mode"] == "cat" or g.get("order") == "cat" else []
     k = h("g", xkeys, json.dumps(g, sort_keys=True), (POC / "details.py").read_text(), (POC / "names.py").read_text(), *props)
     out = EXP / book / f"g-{k}"
     if not out.exists():
@@ -195,7 +197,7 @@ def group_stage(book, cfg, xkeys):
         files = sorted(work.glob("details-multi-*.md")) + sorted(work.glob("names-*.md"))
         texts = [f.read_text(encoding="utf-8") for f in files]
         if g["mode"] == "cat":
-            texts = pack(cat_blocks(book, work), g.get("file_chars", 15000))
+            texts = pack(cat_blocks(book, work, pdir), g.get("file_chars", 15000))
         if g.get("split"):
             texts = pack(split_big(texts, g["split"]), g["split"])
         if g.get("pair_chunks"):
@@ -203,6 +205,8 @@ def group_stage(book, cfg, xkeys):
         for i, text in enumerate(texts, 1):
             if g.get("order") == "property":
                 text = order_by_property(text)
+            if g.get("order") == "cat":
+                text = order_by_cat(text, cat_map(pdir, book))
             (tmp / f"judge-{i}.md").write_text(text, encoding="utf-8")
         tmp.rename(out)
         shutil.rmtree(work)
@@ -260,15 +264,10 @@ def pair_chunks(texts, k, min_chars):
     return out
 
 
-def cat_blocks(book, work):
+def cat_blocks(book, work, pdir):
     """One small section per (entity word, property category): rows that say the same kind of thing
-    about the same person, in book order. Categories come from prop-cat-step (EXP/props/<book>-N.json)."""
-    cat = {}
-    for f in sorted((EXP / "props").glob(f"{book}-[0-9]*.json")):
-        if not f.name.endswith("-in.json"):
-            cat.update({k.strip(): v for k, v in json.loads(f.read_text(encoding="utf-8")).items()})
-    if not cat:
-        raise SystemExit(f"{book}: no category maps in {EXP / 'props'}; run prop-cat-step first")
+    about the same person, in book order. Categories come from prop-cat-step (<pdir>/<book>-N.json)."""
+    cat = cat_map(pdir, book)
     rows = [r for f in sorted(work.glob("facts*/all.json")) for r in json.loads(f.read_text(encoding="utf-8"))["facts"]
             if PARA_RE.match(r.get("para", ""))]
     blocks = defaultdict(set)
@@ -311,6 +310,32 @@ def prop_key(line):
     return (re.sub(r"[^\w]", "", prop.lower())[:5], line[:7])
 
 
+def cat_map(pdir, book):
+    cat = {}
+    for f in sorted(pdir.glob(f"{book}-[0-9]*.json")):
+        if not f.name.endswith("-in.json"):
+            cat.update({k.strip(): v for k, v in json.loads(f.read_text(encoding="utf-8")).items()})
+    if not cat:
+        raise SystemExit(f"{book}: no category maps in {pdir}; run prop-cat-step first")
+    return cat
+
+
+def order_by_cat(text, cat):
+    """Inside each ## section, rows sorted by property category, then entity, then paragraph: rows that say
+    the same kind of thing about the same person sit side by side, whatever words the property used."""
+    def key(line):
+        cells = [c.strip() for c in line.split("|")]
+        prop = cells[2] if len(cells) > 2 else ""
+        return (cat.get(prop, "other"), " ".join(entity_words(line)), line[:7])
+    out = []
+    for sec in re.split(r"\n(?=## )", text):
+        lines = sec.split("\n")
+        rows = [ln for ln in lines if PARA_RE.match(ln)]
+        head = [ln for ln in lines if not PARA_RE.match(ln) and ln.strip()]
+        out.append("\n".join(head + sorted(rows, key=key)) + "\n")
+    return "\n".join(out)
+
+
 def order_by_property(text):
     """Inside each ## section, put rows with the same property next to each other."""
     parts = re.split(r"\n(?=## )", text)
@@ -342,6 +367,64 @@ def judge_stage(book, cfg, gkey):
     return k, jobs
 
 
+def load_obj(f):
+    """A JSON object from f, or None when missing, broken or not an object (the job is then planned again)."""
+    try:
+        d = json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return d if isinstance(d, dict) else None
+
+
+def group_rows(book, gkey):
+    """Every distinct fact row of the judge files, as 6-cell tuples, sorted (book order)."""
+    rows = set()
+    for f in (EXP / book / f"g-{gkey}").glob("judge-*.md"):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            cells = [c.strip() for c in line.split("|")]
+            if PARA_RE.match(line) and len(cells) >= 6:
+                rows.add(tuple(cells[:6]))
+    return sorted(rows)
+
+
+def events_stage(book, cfg, gkey):
+    """Happenings told twice: a cheap model writes one English gist per happening row (same words whatever
+    the language or teller), then one call reads every gist of the book and flags versions that clash."""
+    e = cfg.get("events")
+    if not e:
+        return None, [], []
+    n = e.get("rows_per_call", 500)
+    k = h("e", gkey, prompt_text(e["gist_prompt"]), e["gist_model"], n, prompt_text(e["judge_prompt"]), e["judge_model"])
+    rows = group_rows(book, gkey)
+    jobs, gists = [], {}
+    for c, i in enumerate(range(0, len(rows), n), 1):
+        fin, out = EXP / book / f"e-{k}-{c}-in.json", EXP / book / f"e-{k}-{c}.json"
+        if not fin.exists():
+            fin.write_text(json.dumps([[j, *rows[j]] for j in range(i, min(i + n, len(rows)))], ensure_ascii=False),
+                           encoding="utf-8")
+        d = load_obj(out)
+        if d is not None and all(str(a).isdigit() and isinstance(b, str) for a, b in d.items()):
+            gists.update({int(a): b for a, b in d.items()})
+        else:
+            jobs.append(job(e["gist_model"], f"gist {book} {c}",
+                            f"Read {POC / e['gist_prompt']}: it is your instruction. Apply it to the JSON list in {fin} "
+                            f"(fact rows of a novel in {BOOKS[book]['lang']}). Output path: {out}. Read no other files. "
+                            "Reply in one line."))
+    if jobs:
+        return k, jobs, []
+    ev, out = EXP / book / f"e-{k}-events.txt", EXP / book / f"e-{k}-flags.json"
+    if not ev.exists():
+        ev.write_text("".join(f"{rows[i][0][:7]} | {g} | {rows[i][4] or 'scene'} | {rows[i][5] or 'story'}\n"
+                              for i, g in sorted(gists.items()) if 0 <= i < len(rows)), encoding="utf-8")
+    d = load_obj(out)
+    if d is not None and isinstance(d.get("flags"), list):
+        return k, [], [x for x in d["flags"] if isinstance(x, dict) and "a" in x and "b" in x]
+    return k, [job(e["judge_model"], f"event judge {book}",
+                       f"Read {POC / e['judge_prompt']}: it is your instruction. Apply it to the lines in {ev} (read the "
+                       f"whole file, in parts if needed). Output path: {out}. Write it with python3 and check it loads. "
+                       "Read no other files. Reply only \"ok\" and the flag count.")], []
+
+
 def flags_of(book, jkey):
     return [x for f in sorted((EXP / book).glob(f"j-{jkey}-*.json"))
             for x in json.loads(f.read_text(encoding="utf-8")).get("flags", [])]
@@ -357,15 +440,19 @@ def complete(out, batch):
     return all(c["id"] in got for c in batch)
 
 
-def verify_stage(book, cfg, gkey, jkey):
+def verify_stage(book, cfg, gkey, jkey, ekey=None, eflags=()):
     v = cfg["verify"]
-    k = h("v", jkey, prompt_text(v["prompt"]), v["model"], v.get("rep", 0))
-    seen, cands = set(), []
-    for x in flags_of(book, jkey):
+    k = h("v", jkey, prompt_text(v["prompt"]), v["model"], v.get("rep", 0), *([ekey, "what-merge"] if ekey else []))
+    seen, cands = {}, []
+    for x in flags_of(book, jkey) + list(eflags):
         pair = tuple(sorted((x["a"][:7], x["b"][:7])))
-        if pair not in seen:
-            seen.add(pair)
-            cands.append({"id": f"C{len(cands) + 1:03d}", "a": pair[0], "b": pair[1], "what": x.get("what", "")})
+        if pair in seen:
+            c = seen[pair]
+            if ekey and x.get("what") and x["what"] not in c["what"]:
+                c["what"] += f" | also: {x['what']}"
+        else:
+            seen[pair] = {"id": f"C{len(cands) + 1:03d}", "a": pair[0], "b": pair[1], "what": x.get("what", "")}
+            cands.append(seen[pair])
     jobs = []
     for i in range(0, len(cands), VERIFY_BATCH):
         n = i // VERIFY_BATCH + 1
@@ -390,9 +477,10 @@ def walk(book, cfg):
         return jobs, None
     gkey = group_stage(book, cfg, xkeys)
     jkey, jobs = judge_stage(book, cfg, gkey)
-    if jobs:
-        return jobs, None
-    vkey, jobs, cands = verify_stage(book, cfg, gkey, jkey)
+    ekey, ejobs, eflags = events_stage(book, cfg, gkey)
+    if jobs or ejobs:
+        return jobs + ejobs, None
+    vkey, jobs, cands = verify_stage(book, cfg, gkey, jkey, ekey, eflags)
     if jobs:
         return jobs, None
     return [], {"x": xkeys, "g": gkey, "j": jkey, "v": vkey, "cands": cands}
