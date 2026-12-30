@@ -25,7 +25,7 @@ before it counts.
 | Event coreference and canonicalisation | Two tellings of the same happening become comparable even when names and words differ | Event coreference (ECB+), timelines (TimeML) | **Adopted**: `events` stage (`event-gist-step.md` + `event-judge-step.md`), 79–80 vs 75/120, 0 traps (PR 89) |
 | Hierarchical summaries (tree or community) | Fast questions at several levels of detail | RAPTOR, GraphRAG, MemWalker, ReadAgent | Already in use: `book.md` and the layers. They help questions, not fine contradiction checks (a summary drops the detail that clashes). |
 | Incremental update | When a chapter is edited, only its new facts are compared with the stored ones | Incremental view maintenance, `update.py` (delta sweep) | Earlier: one edited chapter cost 36k chars instead of 295k. Not yet wired into `exp.py`. |
-| Dense retrieval (embeddings) for candidate pairs | Links paraphrases and cross-language wording that word overlap misses | Vector search, bi-encoders | Not tried. The project chose no embeddings for v1. A small local multilingual model could be an optional add-on. |
+| Dense retrieval (embeddings) for candidate pairs | Links paraphrases and cross-language wording that word overlap misses | Vector search, bi-encoders | Tried (exp `embed_cover.py`, multilingual-e5-small): k=2 nearest rows from other chapters put both sides of 30/60 seeds in one pair (random 4) and cover 8 of 25 current misses, but the pairs are 2.6× today's judge input → not worth judging now. |
 | Self-consistency or ensembles | Two different views of the same data catch different misses | LLM ensembles | Union of the default and category-ordered judges: 34 vs 32/60. Cost doubles, so not adopted. |
 
 ## What the tests say so far
@@ -43,4 +43,4 @@ before it counts.
    values, on top of the default judge, and measure the gain against the extra cost.
 2. Incremental checking in production: store gists and slots per chapter, and re-judge only the
    slots and events that an edited chapter touches.
-3. An optional local embedding model, used only for candidate pairs.
+3. ~~An optional local embedding model, used only for candidate pairs~~: tested, coverage of misses too low for the cost (see `exp/README.md`).
