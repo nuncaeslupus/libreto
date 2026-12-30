@@ -64,6 +64,7 @@ Model as a feature, other books:
 | Sonnet TSV rows, two judge passes united (`sonnet-tsv-2j`) | ix13, ix15 | 25/40 (judged 27 vs 26) | no gain |
 | Sonnet TSV rows sorted by property inside each name section (`sonnet-tsv-prop`) | ix13, ix15 | judged 23 vs 26 | worse, not verified |
 | Sonnet TSV rows, files over 60k cut in 3 runs judged pair by pair (`sonnet-tsv-pairs3`, 2× judge reading) | ix13, ix15 | judged 27 vs 26 | no gain, not verified |
+| Sonnet TSV rows plus one short section per name (`sonnet-tsv-names`, +15 judge calls) | ix13, ix15 | 25/40 vs 25/40 (judged 28 vs 26), p 1.0 | no gain on dev |
 | oracle on Sonnet TSV rows (`oracle-rows-sonnet`) | ix13, ix15 | 31/40, 0 decoy flags | ceiling of one judge pass on these rows |
 | Haiku extraction + Sonnet fill (`fill-sonnet`, 16 Sonnet calls instead of 49) | all dev | 41/80, 0 traps | 34/80 (p 0.07) |
 
