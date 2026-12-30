@@ -1,0 +1,26 @@
+{
+ "name": "fill",
+ "note": "base + coverage fill: paragraphs (>=25 words) with no row re-extracted alone in one more Haiku pass",
+ "extract": [
+  {
+   "prompt": "fact-step.md",
+   "model": "haiku",
+   "words_per_call": 8000,
+   "fill": true
+  }
+ ],
+ "group": {
+  "mode": "details"
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ }
+}

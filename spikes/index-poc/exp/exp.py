@@ -22,7 +22,6 @@ import sys
 import tempfile
 import unicodedata
 from collections import Counter, defaultdict
-from itertools import pairwise
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -58,7 +57,10 @@ def prompt_text(rel):
 
 
 def chapters(book):
-    return sorted(path(BOOKS[book]["book"]).glob("ch*.txt"))
+    found = sorted(path(BOOKS[book]["book"]).glob("ch*.txt"))
+    if not found:
+        raise SystemExit(f"{book}: no chapter files in {path(BOOKS[book]['book'])}")
+    return found
 
 
 def batches(book, words):
@@ -98,12 +100,46 @@ def extract_stage(book, cfg):
                                 f"Your instructions are in {POC / p['prompt']}. The book's language is {lang}. "
                                 f"Apply them to {files} (read each whole). Write the JSON to {out} with python3 "
                                 "and check it loads. Read no other files. Reply only \"ok\" and the row count."))
+        if p.get("fill") and not jobs:
+            keys_f, jobs_f = fill_stage(book, p, k, lang)
+            keys += keys_f
+            jobs += jobs_f
     return keys, jobs
+
+
+def fill_stage(book, p, k, lang):
+    """Coverage fill: paragraphs of >= fill_min words that got no row are sent again, alone, in one more pass."""
+    have = {r["para"][:7] for f in (EXP / book).glob(f"x-{k}-*.json")
+            for r in json.loads(f.read_text(encoding="utf-8")).get("facts", []) if PARA_RE.match(r.get("para", ""))}
+    pm = para_map(book)
+    gap = [q for q, t in pm.items() if q not in have and len(t.split()) >= p.get("fill_min", 25)]
+    kf = h("xf", k, gap)
+    parts, cur, n = [], [], 0
+    for q in sorted(gap):
+        w = len(pm[q].split())
+        if cur and n + w > p.get("fill_words", 6000):
+            parts.append(cur)
+            cur, n = [], 0
+        cur.append(q)
+        n += w
+    parts += [cur] if cur else []
+    jobs = []
+    for i, part in enumerate(parts, 1):
+        src, out = EXP / book / f"fill-{kf}-{i}.txt", EXP / book / f"x-{kf}-{i}.json"
+        src.write_text("\n\n".join(f"[{q}] {pm[q]}" for q in part), encoding="utf-8")
+        if not out.exists():
+            jobs.append(job(p["model"], f"fill {book} {i}",
+                            f"Your instructions are in {POC / p['prompt']}. The book's language is {lang}. Apply them to "
+                            f"{src} (separate paragraphs of the book, each with its id; read it whole; every paragraph "
+                            f"should give rows). Write the JSON to {out} with python3 and check it loads. Read no other "
+                            "files. Reply only \"ok\" and the row count."))
+    return [kf], jobs
 
 
 def group_stage(book, cfg, xkeys):
     g = cfg.get("group", {"mode": "details"})
-    k = h("g", xkeys, json.dumps(g, sort_keys=True), (POC / "details.py").read_text(), (POC / "names.py").read_text())
+    props = [f.read_text(encoding="utf-8") for f in sorted((EXP / "props").glob(f"{book}-[0-9]*.json"))] if g["mode"] == "cat" else []
+    k = h("g", xkeys, json.dumps(g, sort_keys=True), (POC / "details.py").read_text(), (POC / "names.py").read_text(), *props)
     out = EXP / book / f"g-{k}"
     if not out.exists():
         work = Path(tempfile.mkdtemp())
@@ -122,7 +158,9 @@ def group_stage(book, cfg, xkeys):
             if g["mode"] in ("names", "details+names"):
                 import names
                 names.main(work)
-        out.mkdir(parents=True)
+        tmp = out.with_name(out.name + ".tmp")
+        shutil.rmtree(tmp, ignore_errors=True)
+        tmp.mkdir(parents=True)
         files = sorted(work.glob("details-multi-*.md")) + sorted(work.glob("names-*.md"))
         texts = [f.read_text(encoding="utf-8") for f in files]
         if g["mode"] == "cat":
@@ -132,7 +170,8 @@ def group_stage(book, cfg, xkeys):
         for i, text in enumerate(texts, 1):
             if g.get("order") == "property":
                 text = order_by_property(text)
-            (out / f"judge-{i}.md").write_text(text, encoding="utf-8")
+            (tmp / f"judge-{i}.md").write_text(text, encoding="utf-8")
+        tmp.rename(out)
         shutil.rmtree(work)
     return k
 
@@ -171,6 +210,8 @@ def cat_blocks(book, work):
     for f in sorted((EXP / "props").glob(f"{book}-[0-9]*.json")):
         if not f.name.endswith("-in.json"):
             cat.update({k.strip(): v for k, v in json.loads(f.read_text(encoding="utf-8")).items()})
+    if not cat:
+        raise SystemExit(f"{book}: no category maps in {EXP / 'props'}; run prop-cat-step first")
     rows = [r for f in sorted(work.glob("facts*/all.json")) for r in json.loads(f.read_text(encoding="utf-8"))["facts"]
             if PARA_RE.match(r.get("para", ""))]
     blocks = defaultdict(set)
@@ -181,7 +222,8 @@ def cat_blocks(book, work):
     out, seen = [], []
     for (w, c), ix in sorted(blocks.items(), key=lambda kv: (-len(kv[1]), kv[0])):
         paras = sorted({rows[i]["para"][:7] for i in ix})
-        if len(paras) < 2 or not any(a[:3] != b[:3] or int(b[4:7]) - int(a[4:7]) >= 5 for a, b in pairwise(paras)):
+        first, last_ = paras[0], paras[-1]
+        if len(paras) < 2 or (first[:3] == last_[:3] and int(last_[4:7]) - int(first[4:7]) < 5):
             continue
         if any(ix <= s for s in seen):
             continue
@@ -246,6 +288,16 @@ def flags_of(book, jkey):
             for x in json.loads(f.read_text(encoding="utf-8")).get("flags", [])]
 
 
+def complete(out, batch):
+    """A verifier file counts only when it parses and has a verdict for every candidate of its batch."""
+    try:
+        d = json.loads(out.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    got = {v.get("id") for v in d.get("verdicts", d if isinstance(d, list) else [])}
+    return all(c["id"] in got for c in batch)
+
+
 def verify_stage(book, cfg, gkey, jkey):
     v = cfg["verify"]
     k = h("v", jkey, prompt_text(v["prompt"]), v["model"], v.get("rep", 0))
@@ -261,7 +313,7 @@ def verify_stage(book, cfg, gkey, jkey):
         cf, out = EXP / book / f"v-{k}-{n}-cand.json", EXP / book / f"v-{k}-{n}.json"
         if not cf.exists():
             cf.write_text(json.dumps(cands[i:i + VERIFY_BATCH], ensure_ascii=False, indent=1), encoding="utf-8")
-        if not out.exists():
+        if not complete(out, cands[i:i + VERIFY_BATCH]):
             jobs.append(job(v["model"], f"verify {book} {n}",
                             f"Your instructions are in {POC / v['prompt']}. The candidates are in {cf}; the book "
                             f"({BOOKS[book]['lang']}) is in {path(BOOKS[book]['book'])}/chNN.txt. Use grep -n on the "
@@ -313,7 +365,7 @@ def score_book(book, state):
     traps = [s for s in key if s["trap"]]
     found = {s["id"]: any(hits(p, s) for p in kept) for s in seeds}
     other = [p for p in kept if not any(hits(p, s) for s in key)]
-    chars = sum(f.stat().st_size for f in (EXP / book / f"g-{state['g']}").glob("*.md"))
+    chars = sum(len(f.read_text(encoding="utf-8")) for f in (EXP / book / f"g-{state['g']}").glob("*.md"))
     return {"book": book, "found": found, "judge_found": sum(any(hits(p, s) for p in judged) for s in seeds),
             "traps": sum(any(hits(p, t) for p in kept) for t in traps), "other_real": len(other),
             "candidates": len(judged), "judge_chars": chars}
@@ -361,12 +413,15 @@ def last(name):
 
 
 def cmd_compare(a, b, bs):
+    a, b = Path(a).stem, Path(b).stem
     A, B = last(a), last(b)
     common = [x for x in (books(bs) if bs else A) if x in A and x in B]
     only_a = only_b = both = 0
     per_book = []
     for bk in common:
-        fa, fb = A[bk]["found"], B[bk]["found"]
+        shared = A[bk]["found"].keys() & B[bk]["found"].keys()
+        fa = {s: A[bk]["found"][s] for s in shared}
+        fb = {s: B[bk]["found"][s] for s in shared}
         oa = sum(fa[s] and not fb[s] for s in fa)
         ob = sum(fb[s] and not fa[s] for s in fa)
         only_a, only_b, both = only_a + oa, only_b + ob, both + sum(fa[s] and fb[s] for s in fa)
@@ -375,7 +430,7 @@ def cmd_compare(a, b, bs):
     n = only_a + only_b
     p = sum(math.comb(n, k) for k in range(min(only_a, only_b) + 1)) * 2 / 2 ** n if n else 1.0
     rnd = random.Random(0)
-    boots = sorted(sum(rnd.choice(per_book) for _ in per_book) for _ in range(2000)) if per_book else [0]
+    boots = sorted(sum(rnd.choice(per_book) for _ in per_book) for _ in range(2000)) if per_book else [0] * 2000
     print(f"both {both}, only {a} {only_a}, only {b} {only_b}; exact McNemar p = {min(p, 1.0):.3f}; "
           f"book-bootstrap 90% interval of the difference: [{boots[100]}, {boots[1900]}]")
 
@@ -403,7 +458,7 @@ def cmd_funnel(cfgfile, bs):
         rows = {r.get("para", "")[:7] for xk in xkeys for f in (EXP / b).glob(f"x-{xk}-*.json")
                 for r in json.loads(f.read_text(encoding="utf-8")).get("facts", [])}
         files = [set(PARA_RE.findall(f.read_text(encoding="utf-8"))) for f in (EXP / b / f"g-{gkey}").glob("*.md")]
-        chars = sum(f.stat().st_size for f in (EXP / b / f"g-{gkey}").glob("*.md"))
+        chars = sum(len(f.read_text(encoding="utf-8")) for f in (EXP / b / f"g-{gkey}").glob("*.md"))
         _, state = walk(b, cfg)
         line = {"seeds": len(seeds), "extracted": sum(side_ok(rows, s) for s in seeds),
                 "grouped": sum(any(side_ok(ids, s) for ids in files) for s in seeds), "judged": "-", "kept": "-",
@@ -419,9 +474,89 @@ def cmd_funnel(cfgfile, bs):
     print("TOTAL", " ".join(f"{k} {v}" for k, v in tot.items()))
 
 
+# ---- oracle: can the judge see each seed when shown only its rows? (extraction ceiling) ----
+
+
+def para_map(book):
+    out = {}
+    for f in chapters(book):
+        for m in re.finditer(r"^\[(c\d\dp\d\d\d)\] (.*)$", f.read_text(encoding="utf-8"), re.MULTILINE):
+            out[m[1]] = m[2]
+    return out
+
+
+def cmd_oracle(cfgfile, bs):
+    """Judge only the rows at +-1 paragraph of each seed's sides, mixed with as many decoy groups
+    (random paragraph pairs). Seeds found = what the rows can show at best; decoy flags = noise.
+    First run writes jobs; run again after the jobs to score."""
+    cfg = json.loads(Path(cfgfile).read_text())
+    jobs, tot, n = [], 0, 0
+    for b in books(bs):
+        xkeys, xjobs = extract_stage(b, cfg)
+        if xjobs:
+            print(b, "extraction incomplete")
+            continue
+        rows = [r for xk in xkeys for f in sorted((EXP / b).glob(f"x-{xk}-*.json"))
+                for r in json.loads(f.read_text(encoding="utf-8")).get("facts", []) if PARA_RE.match(r.get("para", ""))]
+        key = [s for s in json.loads(path(BOOKS[b]["key"]).read_text())
+               if not s["trap"] and s["id"] not in BOOKS[b].get("invalid_seeds", [])]
+        text_mode = cfg.get("oracle") == "text"
+        jp = cfg["judge"]["prompts"]
+        per = cfg.get("oracle_per_file", 0)
+        out = EXP / b / f"o-{h('o', 'text2' if text_mode else xkeys, per or '', *[prompt_text(p) for p in jp])}"
+        done = sorted(out.glob("j-*.json"))
+        nfiles = len(list(out.glob("judge-*.md")))
+        if nfiles and len(done) == nfiles:
+            fl = [(x["a"][:7], x["b"][:7]) for r in done for x in json.loads(r.read_text(encoding="utf-8")).get("flags", [])]
+            f = sum(any(hits(p, s) for p in fl) for s in key)
+            off = sum(not any(hits(p, s) for s in key) for p in fl)
+            print(f"{b:5} oracle {f}/{len(key)}  decoy flags {off}  files {nfiles}")
+            tot, n = tot + f, n + len(key)
+            continue
+        rnd = random.Random(7)
+        near1 = lambda x, p: x[:3] == p[:3] and abs(int(x[4:7]) - int(p[4:7])) <= 1
+        groups = [[r for r in rows if any(near1(r["para"], a) for a in [s["para"], *s["others"]])] for s in key]
+        paras = sorted({r["para"][:7] for r in rows})
+        for _ in key:
+            a, c = rnd.sample(paras, 2)
+            groups.append([r for r in rows if near1(r["para"], a) or near1(r["para"], c)])
+        rnd.shuffle(groups)
+        cols = ("para", "entity", "property", "value", "when", "account")
+        out.mkdir(parents=True, exist_ok=True)
+        if text_mode:
+            pm = para_map(b)
+            # text groups come from the paragraph ids themselves, so paragraphs without rows are shown too
+            pick = [[s["para"], *s["others"]] for s in key]
+            for _ in key:
+                pick.append(rnd.sample(sorted(pm), 2))
+            rnd.shuffle(pick)
+            win = lambda a: [f"{a[:4]}{n:03d}" for n in range(int(a[4:7]) - 1, int(a[4:7]) + 2)]
+            body = [f"## group {i}\n" + "\n".join(f"[{p}] {pm[p]}" for p in sorted({w for a in g for w in win(a)}) if p in pm)
+                    for i, g in enumerate(pick, 1)]
+        else:
+            body = [f"## group {i}\n" + "\n".join(" | ".join(str(r.get(k, "")) for k in cols) for r in sorted(g, key=lambda r: r["para"]))
+                    for i, g in enumerate(groups, 1)]
+        per = per or len(body)
+        ins = " and ".join(str(POC / p) for p in cfg["judge"]["prompts"])
+        for k in range(0, len(body), per):
+            i = k // per + 1
+            src, res = out / f"judge-{i}.md", out / f"j-{i}.json"
+            src.write_text("\n\n".join(body[k:k + per]), encoding="utf-8")
+            if not res.exists():
+                jobs.append(job(cfg["judge"]["model"], f"oracle {b} {i}",
+                                f"Read {ins}: they are your instructions. Apply them to {src} ({'passages' if text_mode else 'fact rows'} "
+                                f"of a novel in {BOOKS[b]['lang']}; read it whole). Write the JSON to {res} with python3 and "
+                                "check it loads. Read no other files. Reply only \"ok\" and the flag count."))
+    if jobs:
+        (EXP / "jobs.json").write_text(json.dumps(jobs, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(len(jobs), "jobs ->", EXP / "jobs.json")
+    if n:
+        print(f"TOTAL oracle {tot}/{n}")
+
+
 if __name__ == "__main__":
     cmd, *rest = sys.argv[1:]
     if cmd == "compare":
         cmd_compare(rest[0], rest[1], rest[2:])
     else:
-        {"plan": cmd_plan, "score": cmd_score, "funnel": cmd_funnel}[cmd](rest[0], rest[1:])
+        {"plan": cmd_plan, "score": cmd_score, "funnel": cmd_funnel, "oracle": cmd_oracle}[cmd](rest[0], rest[1:])

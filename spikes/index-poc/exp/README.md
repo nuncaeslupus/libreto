@@ -15,6 +15,7 @@ python3 exp.py plan   configs/base.json dev     # jobs.json: model calls still m
 python3 exp.py score  configs/base.json dev     # found / judged / traps / other / chars, appended to log.jsonl
 python3 exp.py funnel configs/base.json dev     # code only: where each seed is lost (rows, group, judge, verify)
 python3 exp.py compare base base-r1 dev         # paired per-seed comparison: McNemar p + book bootstrap
+python3 exp.py oracle configs/oracle-text.json dev  # ceiling: judge sees only each seed's rows or paragraphs + decoys
 ```
 
 Stages are cached by a hash of their inputs (prompt text, model, rep, code of details.py/names.py),
@@ -24,12 +25,14 @@ messaging tools and opening the keys folder.
 
 ## Config knobs
 
-- `extract`: list of passes `{prompt, model, words_per_call, rep}`
+- `extract`: list of passes `{prompt, model, words_per_call, rep}`; `fill: true` adds a coverage
+  pass over paragraphs (≥ `fill_min` words, default 25) that got no row, `fill_words` per call
 - `group.mode`: `details` | `names` | `details+names` | `cat` (one section per entity word +
   property category; needs `EXP/props/<book>-N.json` from `prop-cat-step.md`)
 - `group.order: "property"`: sort rows inside each section by property
 - `group.split: N`: cut sections over N chars by entity, pack files of at most N chars
 - `judge {prompts, model, rep}`, `verify {prompt, model, rep}`
+- `oracle: "text"` (oracle command only): show paragraphs instead of rows; `oracle_per_file: N`
 
 ## Results on dev (4 books, 80 planted errors, 2026-12-29/30)
 
@@ -41,6 +44,12 @@ messaging tools and opening the keys folder.
 | rows sorted by property | 37 | – | – |
 | giant group split by person (40k files) | 35 | – | – |
 | small groups person + property category | 15 | – | – |
+| Haiku judge (`base-hj`) | 26 | – | – |
+| running-sheet judge (`track`, prompt written after seeing dev misses) | 36 | – | – |
+| coverage fill (`fill`) | 44 | 42 | 0 |
+| coverage fill, repeated (`fill-r1`) | 43 | 38 | 0 |
+| oracle: judge sees only the rows of each seed + as many decoy groups | 48 | – | 5 decoy flags |
+| oracle: judge reads the paragraphs (±1) of each seed + decoys (`oracle-text`) | 54 | – | 2 decoy flags |
 
 - **Noise**: the same config run twice gives 34 vs 39 kept (McNemar p = 0.125). A single run
   cannot show a gain under about 6/80; compare repeats or unions.
@@ -52,3 +61,13 @@ messaging tools and opening the keys folder.
   groups than in the big ones. Long-list dilution is not the main cause here.
 - **Property language is mixed** (38–76 % of properties in the book's language; the rest English).
 - Code candidate pairs by shared words or by (entity, property category) reach only 9–34/80 seeds.
+- **Oracles** (`exp.py oracle`): even when the judge is shown only the right rows, it finds 48/80;
+  reading the paragraphs themselves, 54/80 (10 groups per file: same). So the ceiling of one judge
+  pass is ~60–65 %, and reading text beats reading rows by ~6 seeds. Never found even with the
+  text: mostly knowledge clashes (who was present needs the whole scene) and clashes the judge
+  excuses.
+- **Coverage gap**: 37–52 % of paragraphs with ≥25 words get no row from the fact pass. `fill`
+  sends only those paragraphs again (one more Haiku pass, about half the book): judged 44/43 vs
+  39/42 for base, kept 42/38 vs 34/39. Mean gain about +3: positive but inside the noise; keep it
+  as a candidate and re-test on train books.
+

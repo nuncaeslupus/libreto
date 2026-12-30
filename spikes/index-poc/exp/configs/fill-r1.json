@@ -1,0 +1,28 @@
+{
+ "name": "fill-r1",
+ "note": "fill, judge and verify repeated (rep 1)",
+ "extract": [
+  {
+   "prompt": "fact-step.md",
+   "model": "haiku",
+   "words_per_call": 8000,
+   "fill": true
+  }
+ ],
+ "group": {
+  "mode": "details"
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet",
+  "rep": 1
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet",
+  "rep": 1
+ }
+}
