@@ -1,0 +1,26 @@
+{
+ "name": "sonnet-tsv-names",
+ "note": "sonnet-tsv + per-name sections (details+names)",
+ "extract": [
+  {
+   "prompt": "fact-step-tsv.md",
+   "model": "sonnet",
+   "words_per_call": 8000,
+   "format": "tsv"
+  }
+ ],
+ "group": {
+  "mode": "details+names"
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ }
+}
