@@ -30,7 +30,7 @@ with `map.json` giving one command per tier, e.g. `{"haiku": ["gemini", "-m", "<
 "--yolo"], "sonnet": ["claude", "-p", "--model", "sonnet", "--permission-mode", "acceptEdits"]}`.
 A non-interactive command cannot ask for permission, so give it the right to read the book and
 write in the output folder (as above, or with allow rules). Plan again after each run; jobs that
-wrote nothing come back; delete a malformed output file first, since the plan skips existing files. A config may name any tier; the map decides which model runs it.
+wrote nothing come back; delete a malformed extraction or judge file first, since the plan skips those when they exist. A config may name any tier; the map decides which model runs it.
 
 ## Config knobs
 

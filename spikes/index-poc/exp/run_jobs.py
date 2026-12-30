@@ -10,8 +10,8 @@ to a command that reads the prompt on stdin and can read and write files, for ex
 
 Each job writes its own output file (the prompt names it); this runner only starts the
 commands and logs their replies to JOBS.log. Plan again afterwards: jobs that wrote nothing
-come back in the next plan. The plan skips any output file that exists, so delete a broken
-(half-written or malformed) output file before planning again.
+come back in the next plan. The plan skips extraction and judge files that exist (verifier files are checked),
+so delete a broken (half-written or malformed) extraction or judge file before planning again.
 A job that times out is stopped with every process it started.
 """
 import argparse
