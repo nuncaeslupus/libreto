@@ -38,9 +38,14 @@ wrote nothing come back; delete a malformed extraction or judge file first, sinc
   pass over paragraphs (≥ `fill_min` words, default 25) that got no row, `fill_words` per call
 - `group.mode`: `details` | `names` | `details+names` | `cat` (one section per entity word +
   property category; needs `EXP/props/<book>-N.json` from `prop-cat-step.md`)
-- `group.order: "property"`: sort rows inside each section by property
+- `group.order: "property"`: sort rows inside each section by property; `"cat"`: by property
+  category, then entity, then paragraph (needs `EXP/<cat_dir>/<book>-N.json`, `group.cat_dir`)
 - `group.split: N`: cut sections over N chars by entity, pack files of at most N chars
 - `judge {prompts, model, rep}`, `verify {prompt, model, rep}`
+- `events {gist_prompt, gist_model, rows_per_call, judge_prompt, judge_model}`: every distinct row
+  of the judge files goes to `event-gist-step.md` (one short English gist per happening, the same
+  whatever the language or the teller), then ONE `event-judge-step.md` call reads all gists of the
+  book and flags happenings told twice in ways that clash; its flags join the judge's before verify
 - `oracle: "text"` (oracle command only): show paragraphs instead of rows; `oracle_per_file: N`
 
 ## Results on dev (4 books, 80 planted errors, 2026-12-29/30)
@@ -80,6 +85,8 @@ Model as a feature, other books:
 | Sonnet TSV rows with empty fields for "same as the row above" (para, entity) and defaults (`when` scene, `account` story) (`sonnet-tsv-lean`, `fact-step-tsv-lean.md`) | ix3, ix13, ix15, ix17 (dev) | 48/80, 0 traps, every seed still in the rows; = Sonnet JSON extraction 48/80; ix13+ix15 27/40 vs 25/40 `sonnet-tsv` | written characters −30 % against `sonnet-tsv` (ix13, ix15), judge input −13 % against Sonnet JSON (fewer, tighter rows): about 20 % cheaper overall → **production recipe** |
 | `sonnet-tsv-lean` on two new train books, novels in letters (ix27 German, 27k words, no chapter headings → `prepare.py` cuts ~3,000-word parts; ix28 Portuguese, 65k words, 44 letters) | ix27, ix28 (train) | 16/20 and 11/20, 0 traps | book type adds no visible penalty; across 6 books the score falls with length (27k → 16, 45k → 15/12, 65k → 11, 106k → 11/10), not with language |
 | Judge files cut to ≤ 25k chars on the long books (`lean-split25`, `group.split`) | ix3, ix17, ix28 | 27/60 vs 32/60 lean, 0 traps; one seed lost in grouping | worse: smaller files do not fix the length effect → dropped |
+| Giant file sorted by property category (Haiku `prop-cat-step`, `lean-catorder`) | ix3, ix17, ix28 | 30/60 vs 32/60 lean, 0 traps | no gain → dropped. Duplicate rows (36 of 2,735) and code pairs by shared rare words (≤ 5 of 23 misses within a sane budget) not worth a run |
+| Event layer (`lean-events`): Haiku writes an English gist per happening row (`event-gist-step.md`), one Sonnet call per book reads all gists (`event-judge-step.md`) and flags happenings told twice that clash; flags join the judge's before verify | 6 books (ix3, ix13, ix15, ix17 dev; ix27, ix28 train) | 80/120 vs 75/120 lean (long books 36 vs 32/60, every one +1/+2; short 44 vs 43), 0 traps; McNemar p 0.23, book-bootstrap 90 % [+1, +9] | Misses in long books were the same happening retold far apart with other names and words; gists make them comparable. Cost: Haiku reads about the judge's input once (gists out ~20 % of it), the event judge reads ~⅓ of it → roughly +15 % per book. **Disclosed**: both prompts were written after reading ix17's misses (placeholder examples only); ix3, ix28 and the short books were not looked at → **candidate for production**, confirm on new books |
 | oracle on Sonnet TSV rows (`oracle-rows-sonnet`) | ix13, ix15 | 31/40, 0 decoy flags | ceiling of one judge pass on these rows |
 | Haiku extraction + Sonnet fill (`fill-sonnet`, 16 Sonnet calls instead of 49) | all dev | 41/80, 0 traps | 34/80 (p 0.07) |
 
