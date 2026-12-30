@@ -89,9 +89,22 @@ FIELDS = ("para", "entity", "property", "value", "when", "account")
 
 
 def tsv_to_json(src, out):
-    """Rows written as TAB-separated lines (about half the output tokens of JSON) -> the JSON every stage reads."""
-    rows = [dict(zip(FIELDS, (c.strip() for c in line.split("\t")))) for line in src.read_text(encoding="utf-8").splitlines()
-            if line.count("\t") == len(FIELDS) - 1]
+    """Rows written as TAB-separated lines (about half the output tokens of JSON) -> the JSON every stage reads.
+    An empty para or entity repeats the previous row's; an empty when is `scene`, an empty account `story`;
+    missing trailing fields count as empty."""
+    rows, prev = [], {}
+    for line in src.read_text(encoding="utf-8").splitlines():
+        cells = [c.strip() for c in line.split("\t")]
+        if not 4 <= len(cells) <= len(FIELDS):
+            continue
+        r = dict(zip(FIELDS, cells + [""] * (len(FIELDS) - len(cells))))
+        for f in ("para", "entity"):
+            r[f] = r[f] or prev.get(f, "")
+        r["when"] = r["when"] or "scene"
+        r["account"] = r["account"] or "story"
+        if r["para"] and r["entity"] and r["value"]:
+            rows.append(r)
+            prev = r
     out.write_text(json.dumps({"facts": rows}, ensure_ascii=False), encoding="utf-8")
 
 
