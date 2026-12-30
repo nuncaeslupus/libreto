@@ -171,7 +171,9 @@ def group_stage(book, cfg, xkeys):
     g = cfg.get("group", {"mode": "details"})
     pdir = EXP / g.get("cat_dir", "props")
     props = [f.read_text(encoding="utf-8") for f in sorted(pdir.glob(f"{book}-[0-9]*.json"))] \
-        if g["mode"] == "cat" or g.get("order") == "cat" else []
+        if g["mode"] in ("cat", "slots") or g.get("order") == "cat" else []
+    if g["mode"] == "slots":
+        props.append((EXP / g.get("er_dir", "er") / f"{book}.json").read_text(encoding="utf-8"))
     k = h("g", xkeys, json.dumps(g, sort_keys=True), (POC / "details.py").read_text(), (POC / "names.py").read_text(), *props)
     out = EXP / book / f"g-{k}"
     if not out.exists():
@@ -198,6 +200,8 @@ def group_stage(book, cfg, xkeys):
         texts = [f.read_text(encoding="utf-8") for f in files]
         if g["mode"] == "cat":
             texts = pack(cat_blocks(book, work, pdir), g.get("file_chars", 15000))
+        if g["mode"] == "slots":
+            texts = pack(slot_blocks(book, work, pdir, EXP / g.get("er_dir", "er")), g.get("file_chars", 20000))
         if g.get("split"):
             texts = pack(split_big(texts, g["split"]), g["split"])
         if g.get("pair_chunks"):
@@ -288,6 +292,21 @@ def cat_blocks(book, work, pdir):
                         for i in ix)
         out.append(f"## {w} · {c}\n" + "\n".join(lines))
     return out
+
+
+def slot_blocks(book, work, pdir, erdir):
+    """One section per slot (person id from entity-resolve-step, property category from prop-cat-step):
+    every row that says the same kind of thing about the same person, in book order. Slots whose rows all
+    sit in one chapter are left out (a clash inside one scene is rare and costly to look for)."""
+    cat, ids = cat_map(pdir, book), json.loads((erdir / f"{book}.json").read_text(encoding="utf-8"))
+    rows = sorted({tuple(str(r.get(k, "")).strip() for k in FIELDS)
+                   for f in sorted(work.glob("facts*/all.json")) for r in json.loads(f.read_text(encoding="utf-8"))["facts"]
+                   if PARA_RE.match(r.get("para", ""))})
+    slots = defaultdict(list)
+    for r in rows:
+        slots[(ids.get(r[1], r[1]), cat.get(r[2], "other"))].append(" | ".join(r))
+    return [f"## {who} · {c}\n" + "\n".join(ls) for (who, c), ls in sorted(slots.items())
+            if len({ln[:3] for ln in ls}) >= 2]
 
 
 def pack(pieces, limit):

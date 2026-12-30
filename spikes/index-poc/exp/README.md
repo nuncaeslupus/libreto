@@ -37,7 +37,8 @@ wrote nothing come back; delete a malformed extraction or judge file first, sinc
 - `extract`: list of passes `{prompt, model, words_per_call, rep}`; `fill: true` adds a coverage
   pass over paragraphs (≥ `fill_min` words, default 25) that got no row, `fill_words` per call
 - `group.mode`: `details` | `names` | `details+names` | `cat` (one section per entity word +
-  property category; needs `EXP/props/<book>-N.json` from `prop-cat-step.md`)
+  property category; needs `EXP/props/<book>-N.json` from `prop-cat-step.md`) | `slots` (person id ×
+  property category; needs `EXP/<er_dir>/<book>.json` from `entity-resolve-step.md` and category maps)
 - `group.order: "property"`: sort rows inside each section by property; `"cat"`: by property
   category, then entity, then paragraph (needs `EXP/<cat_dir>/<book>-N.json`, `group.cat_dir`)
 - `group.split: N`: cut sections over N chars by entity, pack files of at most N chars
@@ -87,6 +88,7 @@ Model as a feature, other books:
 | Judge files cut to ≤ 25k chars on the long books (`lean-split25`, `group.split`) | ix3, ix17, ix28 | 27/60 vs 32/60 lean, 0 traps; one seed lost in grouping | worse: smaller files do not fix the length effect → dropped |
 | Giant file sorted by property category (Haiku `prop-cat-step`, `lean-catorder`) | ix3, ix17, ix28 | 30/60 vs 32/60 lean, 0 traps | no gain → dropped. Duplicate rows (36 of 2,735) and code pairs by shared rare words (≤ 5 of 23 misses within a sane budget) not worth a run |
 | Event layer (`lean-events`): Haiku writes an English gist per happening row (`event-gist-step.md`), one Sonnet call per book reads all gists (`event-judge-step.md`) and flags happenings told twice that clash; flags join the judge's before verify | 6 books (ix3, ix13, ix15, ix17 dev; ix27, ix28 train) | 80/120 vs 75/120 lean (long books 36 vs 32/60, every one +1/+2; short 44 vs 43), 0 traps; McNemar p 0.23, book-bootstrap 90 % [+1, +9]. Re-verified after merging both descriptions of a pair flagged by judge and event judge: 79/120 (long 35/60), p 0.39, [0, +8] | Misses in long books were the same happening retold far apart with other names and words; gists make them comparable. Cost: Haiku reads about the judge's input once (gists out ~20 % of it), the event judge reads ~⅓ of it → roughly +15 % per book. **Disclosed**: both prompts were written after reading ix17's misses (placeholder examples only); ix3, ix28 and the short books were not looked at → **candidate for production**, confirm on new books |
+| Canonical slots instead of the default groups (`lean-slots`, `group.mode: slots`): person id from `entity-resolve-step.md` (one Sonnet call per book) × property category, slots that span ≥ 2 chapters, files ≤ 20k chars | ix3, ix17, ix28 | before verify 25 vs 35/60 (with the event judge 31 vs 39), 0 traps; judge input −42 % | cheaper but loses clashes that cross categories or person ids → dropped as a replacement; notes in `../research/storage-and-comparison-techniques.md` |
 | oracle on Sonnet TSV rows (`oracle-rows-sonnet`) | ix13, ix15 | 31/40, 0 decoy flags | ceiling of one judge pass on these rows |
 | Haiku extraction + Sonnet fill (`fill-sonnet`, 16 Sonnet calls instead of 49) | all dev | 41/80, 0 traps | 34/80 (p 0.07) |
 

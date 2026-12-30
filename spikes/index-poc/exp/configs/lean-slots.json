@@ -1,0 +1,29 @@
+{
+ "name": "lean-slots",
+ "note": "lean rows judged by slot: person id (entity-resolve-step) x property category (prop-cat-step)",
+ "extract": [
+  {
+   "prompt": "fact-step-tsv-lean.md",
+   "model": "sonnet",
+   "words_per_call": 8000,
+   "format": "tsv"
+  }
+ ],
+ "group": {
+  "mode": "slots",
+  "cat_dir": "props-lean",
+  "er_dir": "er",
+  "file_chars": 20000
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ }
+}
