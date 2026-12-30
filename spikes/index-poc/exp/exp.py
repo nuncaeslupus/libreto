@@ -49,7 +49,7 @@ def path(p):
 def books(args):
     out = []
     for a in args:
-        out += [b for b, v in BOOKS.items() if v["split"] == a] if a in ("train", "dev", "test") else [a]
+        out += [b for b, v in BOOKS.items() if v["split"] == a] if a in ("train", "dev", "test", "spent") else [a]
     return out
 
 

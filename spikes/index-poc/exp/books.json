@@ -64,27 +64,59 @@
   "key": "<home>/keys/norm/ix17.json"
  },
  "ix4": {
-  "split": "test",
+  "split": "spent",
   "lang": "Spanish",
   "book": "<home>/ix4/book",
-  "key": "<home>/keys/norm/ix4.json"
+  "key": "<home>/keys/norm/ix4.json",
+  "note": "test set opened once 2026-12-30 (final exam); now extra tuning data"
  },
  "ix5": {
-  "split": "test",
+  "split": "spent",
   "lang": "Spanish",
   "book": "<home>/ix5/book",
-  "key": "<home>/keys/norm/ix5.json"
+  "key": "<home>/keys/norm/ix5.json",
+  "note": "test set opened once 2026-12-30 (final exam); now extra tuning data"
  },
  "ix6": {
-  "split": "test",
+  "split": "spent",
   "lang": "Spanish",
   "book": "<home>/ix6/book",
-  "key": "<home>/keys/norm/ix6.json"
+  "key": "<home>/keys/norm/ix6.json",
+  "note": "test set opened once 2026-12-30 (final exam); now extra tuning data"
  },
  "ix14": {
-  "split": "test",
+  "split": "spent",
   "lang": "Italian",
   "book": "<home>/ix14/book",
-  "key": "<home>/keys/norm/ix14.json"
+  "key": "<home>/keys/norm/ix14.json",
+  "note": "test set opened once 2026-12-30 (final exam); now extra tuning data"
+ },
+ "ix23": {
+  "split": "test",
+  "lang": "Spanish",
+  "book": "<home>/ix23/book",
+  "key": "<home>/keys/norm/ix23.json",
+  "type": "novel, rural customs"
+ },
+ "ix24": {
+  "split": "test",
+  "lang": "French",
+  "book": "<home>/ix24/book",
+  "key": "<home>/keys/norm/ix24.json",
+  "type": "novel, provincial"
+ },
+ "ix25": {
+  "split": "test",
+  "lang": "Dutch",
+  "book": "<home>/ix25/book",
+  "key": "<home>/keys/norm/ix25.json",
+  "type": "novel, theatre/historical"
+ },
+ "ix26": {
+  "split": "test",
+  "lang": "English",
+  "book": "<home>/ix26/book",
+  "key": "<home>/keys/norm/ix26.json",
+  "type": "novel, family drama"
  }
 }

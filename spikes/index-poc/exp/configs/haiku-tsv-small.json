@@ -1,0 +1,26 @@
+{
+ "name": "haiku-tsv-small",
+ "note": "Haiku TSV extraction in small calls (2500 words) instead of Sonnet: cheaper coverage?",
+ "extract": [
+  {
+   "prompt": "fact-step-tsv.md",
+   "model": "haiku",
+   "words_per_call": 2500,
+   "format": "tsv"
+  }
+ ],
+ "group": {
+  "mode": "details"
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ }
+}
