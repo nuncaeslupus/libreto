@@ -10,7 +10,8 @@ Each language marks speech and sentences in its own way (and each edition adds i
   inside narration, so there they do not make a paragraph dialogue by themselves;
 - ’ is an apostrophe (l’, ’t, dell’), never a quote;
 - ¿ ¡ open Spanish questions and exclamations: they never end a sentence;
-- abbreviations with a dot (Sr., Mme., Dr., z.B.) do not end a sentence.
+- abbreviations with a dot (Sr., Mme., Dr., z.B.) do not end a sentence;
+- German capitalises every noun (`caps_nouns`), so a capital letter does not mark a name there.
 Code only, standard library; other modules import `detect`, `is_dialogue`, `sentences`.
 """
 import re
@@ -31,8 +32,11 @@ LANGS = {
     "fr": {"stop": "que les des une est pas pour qui dans avec sur elle mais",
            "open": "«", "pairs": [("«", "»")],
            "abbr": "M MM Mme Mmes Mlle Mlles Dr St Ste etc"},
+    "ca": {"stop": "amb ab dels els hi seu sa seva aquell aquella però perquè molt xich també",
+           "open": "«", "pairs": [("«", "»")],
+           "abbr": "Sr Sra Srta D Dr etc pàg"},
     "de": {"stop": "und die der nicht das sie ich ist mit sich des auf dem",
-           "open": "»„", "pairs": [("»", "«"), ("„", "“")],
+           "open": "»„", "pairs": [("»", "«"), ("„", "“")], "caps_nouns": True,
            "abbr": "Hr Fr Dr St bzw usw z.B d.h u.a"},
     "nl": {"stop": "het een van niet dat zijn met hij voor zij maar aan ook",
            "open": "»„“", "pairs": [("»", "«"), ("„", "”"), ("“", "”")],

@@ -554,9 +554,48 @@ def cmd_oracle(cfgfile, bs):
         print(f"TOTAL oracle {tot}/{n}")
 
 
+# ---- features: code-measured book traits (no model calls), to relate to per-book scores --------
+
+
+LANG_CODES = {"Spanish": "es", "Portuguese": "pt", "Italian": "it", "French": "fr", "German": "de",
+              "Dutch": "nl", "English": "en", "Catalan": "ca"}
+
+
+def book_features(book):
+    sys.path.insert(0, str(POC))
+    import typo
+    pm = para_map(book)
+    text = "\n".join(pm.values())
+    # the declared language wins (in the product the writer states it); detection is the fallback
+    lang = LANG_CODES.get(BOOKS[book].get("lang", ""), typo.detect(text))
+    words = [len(t.split()) for t in pm.values()]
+    sents = [s for t in pm.values() for s in typo.sentences(t, lang)]
+    caps = Counter(m for t in pm.values() for m in re.findall(r"(?<=[^.!?¿¡«\"“—–-] )[A-ZÀ-Ý][\w'’-]+", t))
+    total = sum(words) or 1
+    return {"lang": lang, "guess": typo.detect(text), "kwords": round(total / 1000), "chapters": len(chapters(book)), "paras": len(pm),
+            "w/para": round(total / max(1, len(pm))), "w/sent": round(total / max(1, len(sents)), 1),
+            "dialogue%": round(100 * sum(typo.is_dialogue(t, lang) for t in pm.values()) / max(1, len(pm))),
+            "names": "-" if typo.LANGS.get(lang, {}).get("caps_nouns") else sum(c >= 5 for c in caps.values()),
+            "digits/kw": round(1000 * len(re.findall(r"\d+", text)) / total, 1)}
+
+
+def cmd_features(cfgfile, bs):
+    scored = last(Path(cfgfile).stem) if cfgfile != "-" else {}
+    rows = []
+    for b in books(bs or ["train", "dev", "test"]):
+        f = {"book": b, "split": BOOKS[b]["split"], **book_features(b)}
+        r = scored.get(b)
+        f["found"] = f"{sum(r['found'].values())}/{len(r['found'])}" if r else ""
+        rows.append(f)
+    cols = list(rows[0])
+    print(" ".join(f"{c:>9}" for c in cols))
+    for f in rows:
+        print(" ".join(f"{f[c]!s:>9}" for c in cols))
+
+
 if __name__ == "__main__":
     cmd, *rest = sys.argv[1:]
     if cmd == "compare":
         cmd_compare(rest[0], rest[1], rest[2:])
     else:
-        {"plan": cmd_plan, "score": cmd_score, "funnel": cmd_funnel, "oracle": cmd_oracle}[cmd](rest[0], rest[1:])
+        {"plan": cmd_plan, "score": cmd_score, "funnel": cmd_funnel, "oracle": cmd_oracle, "features": cmd_features}[cmd](rest[0], rest[1:])
