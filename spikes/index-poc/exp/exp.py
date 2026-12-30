@@ -113,7 +113,8 @@ def fill_stage(book, p, k, lang):
             for r in json.loads(f.read_text(encoding="utf-8")).get("facts", []) if PARA_RE.match(r.get("para", ""))}
     pm = para_map(book)
     gap = [q for q, t in pm.items() if q not in have and len(t.split()) >= p.get("fill_min", 25)]
-    kf = h("xf", k, gap)
+    model = p.get("fill_model", p["model"])
+    kf = h("xf", k, gap) if model == p["model"] else h("xf", k, gap, model)
     parts, cur, n = [], [], 0
     for q in sorted(gap):
         w = len(pm[q].split())
@@ -128,7 +129,7 @@ def fill_stage(book, p, k, lang):
         src, out = EXP / book / f"fill-{kf}-{i}.txt", EXP / book / f"x-{kf}-{i}.json"
         src.write_text("\n\n".join(f"[{q}] {pm[q]}" for q in part), encoding="utf-8")
         if not out.exists():
-            jobs.append(job(p["model"], f"fill {book} {i}",
+            jobs.append(job(model, f"fill {book} {i}",
                             f"Your instructions are in {POC / p['prompt']}. The book's language is {lang}. Apply them to "
                             f"{src} (separate paragraphs of the book, each with its id; read it whole; every paragraph "
                             f"should give rows). Write the JSON to {out} with python3 and check it loads. Read no other "

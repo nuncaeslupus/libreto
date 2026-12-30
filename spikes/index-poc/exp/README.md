@@ -58,9 +58,11 @@ Model as a feature, other books:
 |---|---|---|---|
 | Haiku verifier (`haiku-verify`) | ix16, ix21, ix22 (train) | 17/62 | ~27/62 |
 | coverage fill (`fill`) | ix16, ix21, ix22 (train) | 36/62 | 34/62 (p 0.77) |
-| Sonnet extraction (`sonnet-extract`) | ix13, ix15 (dev) | 23/40, 0 traps | 17/40 (p 0.07) |
+| Sonnet extraction (`sonnet-extract`) | all dev | 48/80, 0 traps | 34/80 (p 0.003) |
+| Sonnet extraction (`sonnet-extract`) | ix16, ix21, ix22 (train) | 38/62, 0 traps | 34/62 (p 0.45) |
+| Haiku extraction + Sonnet fill (`fill-sonnet`, 16 Sonnet calls instead of 49) | all dev | 41/80, 0 traps | 34/80 (p 0.07) |
 
-Sonnet extraction writes ~3× the rows and leaves 14 % of ≥25-word paragraphs without a row (Haiku: 48–52 %).
+Sonnet extraction reaches ~60 % on both splits (train books were already higher with Haiku: earlier prompts were shaped on them). It writes ~3× the rows and leaves 14 % of ≥25-word paragraphs without a row (Haiku: 48–52 %).
 
 - **Noise**: the same config run twice gives 34 vs 39 kept (McNemar p = 0.125). A single run
   cannot show a gain under about 6/80; compare repeats or unions.
