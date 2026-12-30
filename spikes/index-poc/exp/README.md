@@ -4,6 +4,7 @@ Treat the pipeline like a model being trained: books are split once into **train
 (`books.json`), every change is a **config** (`configs/*.json`), every run is scored the same way
 and appended to `log.jsonl`. Changes are kept only if they beat the baseline on dev by more than
 the noise; test books are opened only at milestones.
+After the first test set was opened (2026-12-30) its books moved to split `spent` (usable for tuning); a new test set (ix23–ix26: es, fr, nl, en) was seeded by an independent examiner and stays closed.
 
 Books live outside the repo (`<home>/ixNN/book/chNN.txt`); answer keys too
 (`<home>/keys/norm/ixNN.json`, never visible to agents). Outputs go to `$EXP` (default `<home>/exp`).
@@ -22,6 +23,12 @@ Stages are cached by a hash of their inputs (prompt text, model, rep, code of de
 so a config only pays for the stages it changes. `rep` in a stage makes an independent repeat.
 Each job in `jobs.json` is one model call (`{model, description, prompt}`); the prompt forbids
 messaging tools and opening the keys folder.
+
+Jobs are agentic (the model reads the named files and writes its output file), so any
+command-line model with file tools can run them: `python3 run_jobs.py EXP/jobs.json map.json`
+with `map.json` giving one command per tier, e.g. `{"haiku": ["gemini", "-m", "<small model>",
+"--yolo"], "sonnet": ["claude", "-p", "--model", "sonnet"]}`. Plan again after each run; jobs
+that wrote nothing come back. A config may name any tier; the map decides which model runs it.
 
 ## Config knobs
 
@@ -66,6 +73,7 @@ Model as a feature, other books:
 | Sonnet TSV rows, files over 60k cut in 3 runs judged pair by pair (`sonnet-tsv-pairs3`, 2× judge reading) | ix13, ix15 | judged 27 vs 26 | no gain, not verified |
 | Sonnet TSV rows plus one short section per name (`sonnet-tsv-names`, +15 judge calls) | ix13, ix15 | 25/40 vs 25/40 (judged 28 vs 26), p 1.0 | no gain on dev |
 | **Final test** (opened once, 2026-12-30): base vs `sonnet-tsv` | ix4, ix5, ix6, ix14 (test, es+it) | 29/80 → 46/80, 0 traps both; every book +3 to +6; McNemar p 0.003 | Sonnet TSV extraction confirmed on unseen books |
+| **Cost** (6 opened books; tokens ≈ chars/3.6; relative prices Haiku 1/5, Sonnet 3/15 per M in/out; verifier not counted) | ix4, ix5, ix6, ix14, ix13, ix15 | base 3.2 vs `sonnet-tsv` 10.2 (3.2×); extraction output = 59 % of the Sonnet recipe | dropping rows of one-row entities and repeated rows cuts judge input 10 % and loses no seed (code check, not adopted yet) |
 | oracle on Sonnet TSV rows (`oracle-rows-sonnet`) | ix13, ix15 | 31/40, 0 decoy flags | ceiling of one judge pass on these rows |
 | Haiku extraction + Sonnet fill (`fill-sonnet`, 16 Sonnet calls instead of 49) | all dev | 41/80, 0 traps | 34/80 (p 0.07) |
 
