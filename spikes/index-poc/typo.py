@@ -32,7 +32,7 @@ LANGS = {
     "fr": {"stop": "que les des une est pas pour qui dans avec sur elle mais",
            "open": "«", "pairs": [("«", "»")],
            "abbr": "M MM Mme Mmes Mlle Mlles Dr St Ste etc"},
-    "ca": {"stop": "amb ab dels els hi seu sa seva aquell aquella però perquè molt xich també",
+    "ca": {"stop": "amb ab dels els hi seu sa seva aquell però perquè molt xich també",
            "open": "«", "pairs": [("«", "»")],
            "abbr": "Sr Sra Srta D Dr etc pàg"},
     "de": {"stop": "und die der nicht das sie ich ist mit sich des auf dem",

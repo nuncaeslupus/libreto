@@ -56,7 +56,7 @@ Model as a feature, other books:
 
 | config | books | kept | base kept |
 |---|---|---|---|
-| Haiku verifier (`haiku-verify`) | ix16, ix21, ix22 (train) | 17/62 | ~27/62 |
+| Haiku verifier (`haiku-verify`) | ix3, ix13, ix15 (dev) | 17/60 | 27/60 |
 | coverage fill (`fill`) | ix16, ix21, ix22 (train) | 36/62 | 34/62 (p 0.77) |
 | Sonnet extraction (`sonnet-extract`) | all dev | 48/80, 0 traps | 34/80 (p 0.003) |
 | Sonnet extraction (`sonnet-extract`) | ix16, ix21, ix22 (train) | 38/62, 0 traps | 34/62 (p 0.45) |

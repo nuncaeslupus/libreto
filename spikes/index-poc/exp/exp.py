@@ -130,7 +130,8 @@ def fill_stage(book, p, k, lang):
     pm = para_map(book)
     gap = [q for q, t in pm.items() if q not in have and len(t.split()) >= p.get("fill_min", 25)]
     model = p.get("fill_model", p["model"])
-    kf = h("xf", k, gap) if model == p["model"] else h("xf", k, gap, model)
+    fw = p.get("fill_words", 6000)
+    kf = h("xf", k, gap, *([] if model == p["model"] else [model]), *([] if fw == 6000 else [fw]))
     parts, cur, n = [], [], 0
     for q in sorted(gap):
         w = len(pm[q].split())
@@ -548,7 +549,8 @@ def cmd_oracle(cfgfile, bs):
         text_mode = cfg.get("oracle") == "text"
         jp = cfg["judge"]["prompts"]
         per = cfg.get("oracle_per_file", 0)
-        out = EXP / b / f"o-{h('o', 'text2' if text_mode else xkeys, per or '', *[prompt_text(p) for p in jp])}"
+        jm = [] if (cfg["judge"]["model"], cfg["judge"].get("rep", 0)) == ("sonnet", 0) else [cfg["judge"]["model"], cfg["judge"].get("rep", 0)]
+        out = EXP / b / f"o-{h('o', 'text2' if text_mode else xkeys, per or '', *[prompt_text(p) for p in jp], *jm)}"
         done = sorted(out.glob("j-*.json"))
         nfiles = len(list(out.glob("judge-*.md")))
         if nfiles and len(done) == nfiles:
@@ -560,12 +562,13 @@ def cmd_oracle(cfgfile, bs):
             continue
         rnd = random.Random(7)
         near1 = lambda x, p: x[:3] == p[:3] and abs(int(x[4:7]) - int(p[4:7])) <= 1
-        groups = [[r for r in rows if any(near1(r["para"], a) for a in [s["para"], *s["others"]])] for s in key]
-        paras = sorted({r["para"][:7] for r in rows})
-        for _ in key:
-            a, c = rnd.sample(paras, 2)
-            groups.append([r for r in rows if near1(r["para"], a) or near1(r["para"], c)])
-        rnd.shuffle(groups)
+        if not text_mode:
+            groups = [[r for r in rows if any(near1(r["para"], a) for a in [s["para"], *s["others"]])] for s in key]
+            paras = sorted({r["para"][:7] for r in rows})
+            for _ in key:
+                a, c = rnd.sample(paras, 2)
+                groups.append([r for r in rows if near1(r["para"], a) or near1(r["para"], c)])
+            rnd.shuffle(groups)
         cols = ("para", "entity", "property", "value", "when", "account")
         out.mkdir(parents=True, exist_ok=True)
         if text_mode:
