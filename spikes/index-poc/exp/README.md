@@ -74,6 +74,7 @@ Model as a feature, other books:
 | Sonnet TSV rows plus one short section per name (`sonnet-tsv-names`, +15 judge calls) | ix13, ix15 | 25/40 vs 25/40 (judged 28 vs 26), p 1.0 | no gain on dev |
 | **Final test** (opened once, 2026-12-30): base vs `sonnet-tsv` | ix4, ix5, ix6, ix14 (test, es+it) | 29/80 → 46/80, 0 traps both; every book +3 to +6; McNemar p 0.003 | Sonnet TSV extraction confirmed on unseen books |
 | **Cost** (6 opened books; tokens ≈ chars/3.6; relative prices Haiku 1/5, Sonnet 3/15 per M in/out; verifier not counted) | ix4, ix5, ix6, ix14, ix13, ix15 | base 3.2 vs `sonnet-tsv` 10.2 (3.2×); extraction output = 59 % of the Sonnet recipe | dropping rows of one-row entities and repeated rows cuts judge input 10 % and loses no seed (code check, not adopted yet) |
+| Haiku with the TSV prompt in small calls (`haiku-tsv-small`, 2,500 words per call) as a cheaper extractor | ix13 | rows hold 14/20 seeds vs 20/20 Sonnet TSV and 19/20 Haiku JSON base | dropped before judging |
 | oracle on Sonnet TSV rows (`oracle-rows-sonnet`) | ix13, ix15 | 31/40, 0 decoy flags | ceiling of one judge pass on these rows |
 | Haiku extraction + Sonnet fill (`fill-sonnet`, 16 Sonnet calls instead of 49) | all dev | 41/80, 0 traps | 34/80 (p 0.07) |
 
