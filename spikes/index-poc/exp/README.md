@@ -30,7 +30,7 @@ with `map.json` giving one command per tier, e.g. `{"haiku": ["gemini", "-m", "<
 "--yolo"], "sonnet": ["claude", "-p", "--model", "sonnet", "--permission-mode", "acceptEdits"]}`.
 A non-interactive command cannot ask for permission, so give it the right to read the book and
 write in the output folder (as above, or with allow rules). Plan again after each run; jobs that
-wrote nothing come back; delete a malformed output file first, since the plan skips existing files. A config may name any tier; the map decides which model runs it.
+wrote nothing come back; delete a malformed extraction or judge file first, since the plan skips those when they exist. A config may name any tier; the map decides which model runs it.
 
 ## Config knobs
 
@@ -77,6 +77,9 @@ Model as a feature, other books:
 | **Final test** (opened once, 2026-12-30): base vs `sonnet-tsv` | ix4, ix5, ix6, ix14 (test, es+it) | 29/80 → 46/80, 0 traps both; every book +3 to +6; McNemar p 0.003 | Sonnet TSV extraction confirmed on unseen books |
 | **Cost** (6 opened books; tokens ≈ chars/3.6; relative prices Haiku 1/5, Sonnet 3/15 per M in/out; verifier not counted) | ix4, ix5, ix6, ix14, ix13, ix15 | base 3.2 vs `sonnet-tsv` 10.2 (3.2×); extraction output = 59 % of the Sonnet recipe | dropping rows of one-row entities and repeated rows cuts judge input 10 % and loses no seed (code check, not adopted yet) |
 | Haiku with the TSV prompt in small calls (`haiku-tsv-small`, 2,500 words per call) as a cheaper extractor | ix13 | rows hold 14/20 seeds vs 20/20 Sonnet TSV and 19/20 Haiku JSON base | dropped before judging |
+| Sonnet TSV rows with empty fields for "same as the row above" (para, entity) and defaults (`when` scene, `account` story) (`sonnet-tsv-lean`, `fact-step-tsv-lean.md`) | ix3, ix13, ix15, ix17 (dev) | 48/80, 0 traps, every seed still in the rows; = Sonnet JSON extraction 48/80; ix13+ix15 27/40 vs 25/40 `sonnet-tsv` | written characters −30 % against `sonnet-tsv` (ix13, ix15), judge input −13 % against Sonnet JSON (fewer, tighter rows): about 20 % cheaper overall → **production recipe** |
+| `sonnet-tsv-lean` on two new train books, novels in letters (ix27 German, 27k words, no chapter headings → `prepare.py` cuts ~3,000-word parts; ix28 Portuguese, 65k words, 44 letters) | ix27, ix28 (train) | 16/20 and 11/20, 0 traps | book type adds no visible penalty; across 6 books the score falls with length (27k → 16, 45k → 15/12, 65k → 11, 106k → 11/10), not with language |
+| Judge files cut to ≤ 25k chars on the long books (`lean-split25`, `group.split`) | ix3, ix17, ix28 | 27/60 vs 32/60 lean, 0 traps; one seed lost in grouping | worse: smaller files do not fix the length effect → dropped |
 | oracle on Sonnet TSV rows (`oracle-rows-sonnet`) | ix13, ix15 | 31/40, 0 decoy flags | ceiling of one judge pass on these rows |
 | Haiku extraction + Sonnet fill (`fill-sonnet`, 16 Sonnet calls instead of 49) | all dev | 41/80, 0 traps | 34/80 (p 0.07) |
 

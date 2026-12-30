@@ -1,0 +1,26 @@
+{
+ "name": "sonnet-tsv-lean",
+ "note": "sonnet-tsv with empty fields for repeated para/entity and default when/account (fact-step-tsv-lean.md)",
+ "extract": [
+  {
+   "prompt": "fact-step-tsv-lean.md",
+   "model": "sonnet",
+   "words_per_call": 8000,
+   "format": "tsv"
+  }
+ ],
+ "group": {
+  "mode": "details"
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ }
+}

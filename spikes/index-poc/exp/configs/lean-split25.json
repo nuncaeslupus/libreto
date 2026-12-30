@@ -1,0 +1,27 @@
+{
+ "name": "lean-split25",
+ "note": "sonnet-tsv-lean with judge files of at most 25k chars (group.split)",
+ "extract": [
+  {
+   "prompt": "fact-step-tsv-lean.md",
+   "model": "sonnet",
+   "words_per_call": 8000,
+   "format": "tsv"
+  }
+ ],
+ "group": {
+  "mode": "details",
+  "split": 25000
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ }
+}
