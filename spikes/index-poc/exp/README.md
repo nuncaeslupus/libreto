@@ -60,6 +60,7 @@ Model as a feature, other books:
 | coverage fill (`fill`) | ix16, ix21, ix22 (train) | 36/62 | 34/62 (p 0.77) |
 | Sonnet extraction (`sonnet-extract`) | all dev | 48/80, 0 traps | 34/80 (p 0.003) |
 | Sonnet extraction (`sonnet-extract`) | ix16, ix21, ix22 (train) | 38/62, 0 traps | 34/62 (p 0.45) |
+| Sonnet extraction, rows as TAB lines (`sonnet-tsv`, `format: tsv`) | ix13, ix15 (dev) | 25/40, 0 traps | 23/40 with JSON rows (p 0.69); 44 % fewer written characters |
 | Haiku extraction + Sonnet fill (`fill-sonnet`, 16 Sonnet calls instead of 49) | all dev | 41/80, 0 traps | 34/80 (p 0.07) |
 
 Sonnet extraction reaches ~60 % on both splits (train books were already higher with Haiku: earlier prompts were shaped on them). It writes ~3× the rows and leaves 14 % of ≥25-word paragraphs without a row (Haiku: 48–52 %).

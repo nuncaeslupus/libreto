@@ -84,6 +84,16 @@ def job(model, desc, text):
 
 # ---- stages -------------------------------------------------------------------------
 
+FIELDS = ("para", "entity", "property", "value", "when", "account")
+
+
+def tsv_to_json(src, out):
+    """Rows written as TAB-separated lines (about half the output tokens of JSON) -> the JSON every stage reads."""
+    rows = [dict(zip(FIELDS, (c.strip() for c in line.split("\t")))) for line in src.read_text(encoding="utf-8").splitlines()
+            if line.count("\t") == len(FIELDS) - 1]
+    out.write_text(json.dumps({"facts": rows}, ensure_ascii=False), encoding="utf-8")
+
+
 def extract_stage(book, cfg):
     """One key per extraction pass; returns (keys, jobs)."""
     keys, jobs = [], []
@@ -92,14 +102,19 @@ def extract_stage(book, cfg):
         bs = batches(book, p.get("words_per_call", 8000))
         k = h("x", book, prompt_text(p["prompt"]), p["model"], p.get("rep", 0), [[f.name for f in b] for b in bs])
         keys.append(k)
+        tsv = p.get("format") == "tsv"
         for i, b in enumerate(bs, 1):
             out = EXP / book / f"x-{k}-{i}.json"
+            if tsv and not out.exists() and out.with_suffix(".tsv").exists():
+                tsv_to_json(out.with_suffix(".tsv"), out)
             if not out.exists():
                 files = ", ".join(str(f) for f in b)
+                write = (f"Write the lines to {out.with_suffix('.tsv')}." if tsv else
+                         f"Write the JSON to {out} with python3 and check it loads.")
                 jobs.append(job(p["model"], f"extract {book} {i}",
                                 f"Your instructions are in {POC / p['prompt']}. The book's language is {lang}. "
-                                f"Apply them to {files} (read each whole). Write the JSON to {out} with python3 "
-                                "and check it loads. Read no other files. Reply only \"ok\" and the row count."))
+                                f"Apply them to {files} (read each whole). {write} "
+                                "Read no other files. Reply only \"ok\" and the row count."))
         if p.get("fill") and not jobs:
             keys_f, jobs_f = fill_stage(book, p, k, lang)
             keys += keys_f
