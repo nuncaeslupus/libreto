@@ -27,8 +27,10 @@ messaging tools and opening the keys folder.
 Jobs are agentic (the model reads the named files and writes its output file), so any
 command-line model with file tools can run them: `python3 run_jobs.py EXP/jobs.json map.json`
 with `map.json` giving one command per tier, e.g. `{"haiku": ["gemini", "-m", "<small model>",
-"--yolo"], "sonnet": ["claude", "-p", "--model", "sonnet"]}`. Plan again after each run; jobs
-that wrote nothing come back. A config may name any tier; the map decides which model runs it.
+"--yolo"], "sonnet": ["claude", "-p", "--model", "sonnet", "--permission-mode", "acceptEdits"]}`.
+A non-interactive command cannot ask for permission, so give it the right to read the book and
+write in the output folder (as above, or with allow rules). Plan again after each run; jobs that
+wrote nothing come back; delete a malformed output file first, since the plan skips existing files. A config may name any tier; the map decides which model runs it.
 
 ## Config knobs
 

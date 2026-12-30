@@ -10,21 +10,40 @@ to a command that reads the prompt on stdin and can read and write files, for ex
 
 Each job writes its own output file (the prompt names it); this runner only starts the
 commands and logs their replies to JOBS.log. Plan again afterwards: jobs that wrote nothing
-or wrote a bad file come back in the next plan.
+come back in the next plan. The plan skips any output file that exists, so delete a broken
+(half-written or malformed) output file before planning again.
+A job that times out is stopped with every process it started.
 """
 import argparse
 import json
+import os
+import signal
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 
+def last_line(text):
+    return (text.strip().splitlines() or [""])[-1][:200]
+
+
 def run(cmd, job, timeout):
+    """Run one job in its own process group; on timeout kill the whole group."""
     try:
-        r = subprocess.run(cmd, input=job["prompt"], capture_output=True, text=True, timeout=timeout, check=False)
-        return r.returncode, (r.stdout.strip().splitlines() or [""])[-1][:200]
-    except (subprocess.TimeoutExpired, OSError) as e:
+        p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                             text=True, start_new_session=True)
+    except OSError as e:
         return -1, type(e).__name__
+    try:
+        out, err = p.communicate(job["prompt"], timeout=timeout)
+    except subprocess.TimeoutExpired:
+        os.killpg(p.pid, signal.SIGKILL)
+        p.communicate()
+        return -1, "TimeoutExpired"
+    reply = last_line(out)
+    if p.returncode:
+        reply = f"{reply} | stderr: {last_line(err)}"
+    return p.returncode, reply
 
 
 def main():
