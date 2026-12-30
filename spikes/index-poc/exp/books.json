@@ -118,5 +118,19 @@
   "book": "<home>/ix26/book",
   "key": "<home>/keys/norm/ix26.json",
   "type": "novel, family drama"
+ },
+ "ix27": {
+  "split": "train",
+  "lang": "German",
+  "book": "<home>/ix27/book",
+  "key": "<home>/keys/norm/ix27.json",
+  "type": "novel in letters, wartime"
+ },
+ "ix28": {
+  "split": "train",
+  "lang": "Portuguese",
+  "book": "<home>/ix28/book",
+  "key": "<home>/keys/norm/ix28.json",
+  "type": "novel in letters, mystery"
  }
 }

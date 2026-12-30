@@ -82,6 +82,12 @@ def main(src, out, seeds_file=None):
             continue
         ch["paras"].append(" ".join(p.split()))
     book = [c for c in book if len(c["paras"]) >= 3]  # a title page or a contents line is not a chapter
+    if not book and seeds_file:  # no chapter headings (letters, diaries): cut the text into parts of ~3,000 words
+        start = next((i + 1 for i, p in enumerate(paras) if re.search(r"START OF (THE |THIS )?PROJECT GUTENBERG", p, re.IGNORECASE)), 0)
+        for p in paras[start:]:
+            if not book or sum(len(q.split()) for q in book[-1]["paras"]) >= 3000:
+                book.append({"n": len(book) + 1, "title": f"Part {len(book) + 1}", "paras": []})
+            book[-1]["paras"].append(" ".join(p.split()))
     runs = []  # numbering that starts again is a table of contents (or a second book): keep the longest text
     for c in book:
         v = number(c["title"])
