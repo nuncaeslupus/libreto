@@ -1,0 +1,25 @@
+{
+ "name": "oracle-text",
+ "note": "oracle: judge reads the paragraphs (+-1) of each seed mixed with decoy pairs",
+ "extract": [
+  {
+   "prompt": "fact-step.md",
+   "model": "haiku",
+   "words_per_call": 8000
+  }
+ ],
+ "group": {
+  "mode": "details"
+ },
+ "judge": {
+  "prompts": [
+   "text-judge-step.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ },
+ "oracle": "text"
+}

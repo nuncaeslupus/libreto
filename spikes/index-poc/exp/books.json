@@ -1,0 +1,90 @@
+{
+ "ix2": {
+  "split": "train",
+  "lang": "Spanish",
+  "book": "<home>/ix2/book",
+  "key": "<home>/keys/norm/ix2.json"
+ },
+ "ix7": {
+  "split": "train",
+  "lang": "English",
+  "book": "<home>/ix7/book",
+  "key": "<home>/keys/norm/ix7.json"
+ },
+ "ix16": {
+  "split": "train",
+  "lang": "German",
+  "book": "<home>/ix16/book",
+  "key": "<home>/keys/norm/ix16.json"
+ },
+ "ix18": {
+  "split": "train",
+  "lang": "Italian",
+  "book": "<home>/ix18/book",
+  "key": "<home>/keys/norm/ix18.json"
+ },
+ "ix21": {
+  "split": "train",
+  "lang": "Spanish",
+  "book": "<home>/ix21/book",
+  "key": "<home>/keys/norm/ix21.json",
+  "note": "ix20 seeds (aS..) plus same-chapter seeds (bS..)"
+ },
+ "ix22": {
+  "split": "train",
+  "lang": "Catalan",
+  "book": "<home>/ix22/book",
+  "key": "<home>/keys/norm/ix22.json",
+  "invalid_seeds": [
+   "S04"
+  ]
+ },
+ "ix3": {
+  "split": "dev",
+  "lang": "Spanish",
+  "book": "<home>/ix3/book",
+  "key": "<home>/keys/norm/ix3.json"
+ },
+ "ix13": {
+  "split": "dev",
+  "lang": "Portuguese",
+  "book": "<home>/ix13/book",
+  "key": "<home>/keys/norm/ix13.json"
+ },
+ "ix15": {
+  "split": "dev",
+  "lang": "French",
+  "book": "<home>/ix15/book",
+  "key": "<home>/keys/norm/ix15.json"
+ },
+ "ix17": {
+  "split": "dev",
+  "lang": "Dutch",
+  "book": "<home>/ix17/book",
+  "key": "<home>/keys/norm/ix17.json"
+ },
+ "ix4": {
+  "split": "test",
+  "lang": "Spanish",
+  "book": "<home>/ix4/book",
+  "key": "<home>/keys/norm/ix4.json"
+ },
+ "ix5": {
+  "split": "test",
+  "lang": "Spanish",
+  "book": "<home>/ix5/book",
+  "key": "<home>/keys/norm/ix5.json"
+ },
+ "ix6": {
+  "split": "test",
+  "lang": "Spanish",
+  "book": "<home>/ix6/book",
+  "key": "<home>/keys/norm/ix6.json"
+ },
+ "ix14": {
+  "split": "test",
+  "lang": "Italian",
+  "book": "<home>/ix14/book",
+  "key": "<home>/keys/norm/ix14.json"
+ }
+}

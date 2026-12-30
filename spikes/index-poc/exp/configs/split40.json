@@ -1,0 +1,26 @@
+{
+ "name": "split40",
+ "note": "base + groups over 40k chars cut by entity, packed into 40k files",
+ "extract": [
+  {
+   "prompt": "fact-step.md",
+   "model": "haiku",
+   "words_per_call": 8000
+  }
+ ],
+ "group": {
+  "mode": "details",
+  "split": 40000
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ }
+}

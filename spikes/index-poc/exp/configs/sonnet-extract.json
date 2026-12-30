@@ -1,0 +1,25 @@
+{
+ "name": "sonnet-extract",
+ "note": "base with Sonnet extracting facts",
+ "extract": [
+  {
+   "prompt": "fact-step.md",
+   "model": "sonnet",
+   "words_per_call": 8000
+  }
+ ],
+ "group": {
+  "mode": "details"
+ },
+ "judge": {
+  "prompts": [
+   "fact-judge-step.md",
+   "detail-judge-groups.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "name": "oracle-text10",
+ "note": "oracle-text, 10 groups per file",
+ "extract": [
+  {
+   "prompt": "fact-step.md",
+   "model": "haiku",
+   "words_per_call": 8000
+  }
+ ],
+ "group": {
+  "mode": "details"
+ },
+ "judge": {
+  "prompts": [
+   "text-judge-step.md"
+  ],
+  "model": "sonnet"
+ },
+ "verify": {
+  "prompt": "detail-verify-step.md",
+  "model": "sonnet"
+ },
+ "oracle": "text",
+ "oracle_per_file": 10
+}
